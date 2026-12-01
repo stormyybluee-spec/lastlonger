@@ -1,6 +1,6 @@
 # Intelligence: will energy replace money? (the Desk)
 
-Stack: Intelligence. These are graded, dated findings, not settled facts. Check each as-of date and fetch current data before relying on a number. Web page: https://neetmonetary.netlify.app/#desk . Text built 2026-12-01.
+Stack: Intelligence. These are graded, dated findings, not settled facts. Check each as-of date and fetch current data before relying on a number. Web page: https://neetmonetary.netlify.app/#desk . Text built 2026-12-02.
 
 ## Scenario odds by horizon
 
@@ -130,6 +130,9 @@ Level 3, "The big arguments", now has its first chapter: "Is printing money a sc
 
 ### Round 20 in one paragraph (2026-12-01, Desk update and the first scorecard)
 The Desk now covers 23 October to 26 November 2026. The Fed held in October with two votes for a hike, and its minutes point to a December hike, though that meeting came before oil fell by about a sixth in one week. Long yields fell because expected inflation fell, while the real yield stayed near 2.8%. Central banks kept buying gold. US debt reached $40.79T against a $41.1T limit, and Democrats won both houses on 3 November. The first 37 pre-registered predictions were scored: Brier 0.117, or 0.138 with the two rules that depend on reading scored against the desk. On the 12 items with a market price the desk scored 0.095 and the market 0.115, but one thin French market decides that, so the page says plainly this cannot show the desk beats markets. Twenty new dated predictions were registered, and the scenario odds stay at 62/15/1/22 for 2028.
+
+### Round 21 in one paragraph (2026-12-02, the Desk evidence room: who gets paid)
+The owner shared a talk arguing that a fourth sector, value made by machines with almost no human work, is growing, so a person's place will depend more on what they own. The desk tested its 14 claims: 4 hold, 6 hold in part, 1 is wrong (the 1086 windmills) and 3 cannot be tested yet. The main correction: an automated sector is not a new slice of output, because sectors sort what is made and automation describes how. What can be measured is who gets paid. A new panel, to be re-checked every round, shows the US labor share at 53.0% in Q3 2026 (a record low on revised data), profits at 14.9% of GDP (a record when profits earned abroad count) and real wages down about 0.5% over the year, with each record's definition stated. The panel also covers Malaysia, where employees receive 33.9% of GDP against a 40% target. The owner's military, tech and finance "complexes" are measured by size, concentration, profit and lobbying, with the strongest sourced case that they are more than size, and a plain statement that these numbers show where money and influence pool, not who controls policy. Eight dated predictions were registered.
 
 ### Where everything lives
 | File | What |

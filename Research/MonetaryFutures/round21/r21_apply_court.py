@@ -41,6 +41,24 @@ for eid, old, new in edits:
     d = json.loads(s.replace(esc(old), esc(new)))
     news.append((eid, new))
 
+# 3. removals
+for rid in removals:
+    hit = False
+    for grp in d["groups"]:
+        k = [i for i, it in enumerate(grp["items"]) if it["id"] == rid]
+        if k:
+            del grp["items"][k[0]]; hit = True
+    if rid in [t["id"] for t in d["extra"]]:
+        d["extra"] = [t for t in d["extra"] if t["id"] != rid]; hit = True
+    if ":" in rid and rid.startswith("r21-t-"):
+        tid, cell = rid.split(":", 1)
+        t = next(x for x in d["extra"] if x["id"] == tid)
+        before = len(t["rows"])
+        t["rows"] = [row for row in t["rows"] if str(row[0]) != cell]
+        hit = len(t["rows"]) == before - 1
+    if not hit:
+        fail.append(f"remove {rid}: not found exactly")
+
 # 2. N blocks
 blocks = [(e.group(1), e.group(2), json.loads(e.group(3))) for e in re.finditer(
     r"\*\*(N\d+)\*\* \|([^\n]*)\n```json\n(.*?)\n```", sec, re.S)]
@@ -71,24 +89,6 @@ for nid, how, blk in blocks:
     else:
         fail.append(f"{nid}: cannot read target '{how.strip()}'"); continue
     news.append((nid, json.dumps(blk, ensure_ascii=False)[:60]))
-
-# 3. removals
-for rid in removals:
-    hit = False
-    for grp in d["groups"]:
-        k = [i for i, it in enumerate(grp["items"]) if it["id"] == rid]
-        if k:
-            del grp["items"][k[0]]; hit = True
-    if rid in [t["id"] for t in d["extra"]]:
-        d["extra"] = [t for t in d["extra"] if t["id"] != rid]; hit = True
-    if ":" in rid and rid.startswith("r21-t-"):
-        tid, cell = rid.split(":", 1)
-        t = next(x for x in d["extra"] if x["id"] == tid)
-        before = len(t["rows"])
-        t["rows"] = [row for row in t["rows"] if str(row[0]) != cell]
-        hit = len(t["rows"]) == before - 1
-    if not hit:
-        fail.append(f"remove {rid}: not found exactly")
 
 # verify after apply
 s = json.dumps(d, ensure_ascii=False)

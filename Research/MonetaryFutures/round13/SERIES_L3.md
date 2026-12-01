@@ -29,3 +29,6 @@ rb-future (question 6, paying for tomorrow) is published as chapter 06, and the 
 
 ## Update after Round 18 (2026-11-26)
 rb-printers (question 8, why the biggest printers end up poor) is published as chapter 07, and the epilogue rb-promise is now chapter 08. Two deep chapters remain: the gate and the lever. After them, the epilogue is to be revised with the owner's four points graded.
+
+## Update after Round 21 (2026-12-02)
+Round 21 was a Desk round (the automated sector and who gets paid). The deep chapter on the lever moves to Round 22. Round 19 (the gate) is still to be drafted. Round 21's who-gets-paid panel and ownership data are inputs for the lever chapter.

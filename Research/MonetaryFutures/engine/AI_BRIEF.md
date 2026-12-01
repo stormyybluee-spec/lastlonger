@@ -14,6 +14,8 @@ General education and research. Nothing here is personal financial advice, and y
 
 The Desk was last updated on 2026-12-01 with facts as of 2026-11-26 (Round 20). Its first scorecard (Brier 0.117 on 37 predictions) is too small to show that it beats markets, and the page says so. Some results due from 27 November to 1 December were still pending.
 
+Round 21 (2026-12-02) added a "who gets paid" panel to the Desk: labor share, pay and profit shares of GDP, real wages, income from owning, ownership concentration, and Malaysia. Each record there states its definition. Its measures of the military, tech and finance sectors show size and influence spending, not control.
+
 Do not quote an Intelligence finding as if it were a Fundamentals rule.
 
 ## How to use this for a new question
