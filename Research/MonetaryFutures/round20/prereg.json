@@ -28,7 +28,7 @@
   "desk": 7,
   "market": null,
   "market_source": "none",
-  "resolution_rule": "Federal Reserve FOMC statement and implementation note of 2026-12-09. Any one of the three counts as Yes",
+  "resolution_rule": "Federal Reserve FOMC statement and implementation note of 2026-12-09. Any one of the three counts as Yes. The desk's 7 is for any one of the three",
   "lane": "R20B",
   "status": "open"
  },
@@ -50,7 +50,7 @@
   "desk": 70,
   "market": null,
   "market_source": "none",
-  "resolution_rule": "Treasury TIC Major Foreign Holders table, line 'of which foreign official', October 2026, first print",
+  "resolution_rule": "Treasury TIC Major Foreign Holders table, line 'of which foreign official', October 2026, first print. Revisions to September do not change the base of $3,674.7B",
   "lane": "R20B",
   "status": "open"
  },
@@ -61,20 +61,20 @@
   "desk": 60,
   "market": null,
   "market_source": "none",
-  "resolution_rule": "Treasury TIC Major Foreign Holders table, Japan, October 2026, first print",
+  "resolution_rule": "Treasury TIC Major Foreign Holders table, Japan, October 2026, first print. Revisions to September do not change the base of $1,063.1B",
   "lane": "R20B",
   "status": "open"
  },
  {
   "id": "P20-07",
-  "event": "Japan MOF reports zero yen intervention for 29 October to 26 November 2026",
+  "event": "Japan MOF reports zero yen intervention for 29 October to 26 November 2026 (result pending: due by 30 November, not yet seen by the Desk)",
   "date": "2026-11-30",
   "desk": 85,
   "market": null,
-  "market_source": "none",
+  "market_source": "none. Wording kept as written on 2026-11-26. The lane row saying no intervention was reported (R20B-42) is unverified and not used",
   "resolution_rule": "Japan Ministry of Finance monthly Foreign Exchange Intervention Operations release for the period from 29 October 2026 (total JPY 0 counts as Yes). If the release period ends on another day in late November, score on that release",
   "lane": "R20B",
-  "status": "open"
+  "status": "pending"
  },
  {
   "id": "P20-08",
@@ -93,21 +93,21 @@
   "date": "2026-12-31",
   "desk": 72,
   "market": 80,
-  "market_source": "Trading Economics report of market rate pricing, about 80% for a 25bp December hike, 2026-11-12 (R20C-28). Rates pricing, not a prediction market",
-  "resolution_rule": "ECB press release on monetary policy decisions from the December 2026 Governing Council meeting. Score on the deposit facility rate. No December meeting by 2026-12-31 counts as No",
+  "market_source": "Trading Economics report of market rate pricing, about 80% for a 25bp December hike, 2026-11-12 (R20C-28). Rates pricing, not a prediction market, and 14 days older than the desk's odds. Not used in any desk against market score",
+  "resolution_rule": "ECB press release on monetary policy decisions from the December 2026 Governing Council meeting. Score on the deposit facility rate. No December meeting by 2026-12-31 counts as No. The market figure is rates pricing reported on 12 November, not a prediction market, and is not used in any desk against market score",
   "lane": "R20C",
   "status": "open"
  },
  {
   "id": "P20-10",
-  "event": "OPEC+ at its 29 November meeting announces a group-wide cut, with 2027 production levels below those in force for December 2026",
+  "event": "OPEC+ at its 29 November meeting sets total required production for the whole group in January 2027 below the total in force for December 2026 (result pending, not yet seen by the Desk)",
   "date": "2026-11-29",
   "desk": 25,
   "market": null,
   "market_source": "none",
-  "resolution_rule": "OPEC Secretariat press release on the OPEC and non-OPEC ministerial meeting of 2026-11-29 (opec.org). A delay of the meeting past 2026-12-31 counts as No",
+  "resolution_rule": "OPEC Secretariat press release on the OPEC and non-OPEC ministerial meeting of 2026-11-29 (opec.org). Yes only if the release sets total required production for the whole group in January 2027 below the total in force for December 2026. Changes to voluntary cuts by some members alone do not count. If the release uses new baselines that cannot be compared, the item is void. A delay of the meeting past 2026-12-31 counts as No. Rule clarified on 2026-12-01, before any result was seen",
   "lane": "R20C",
-  "status": "open"
+  "status": "pending"
  },
  {
   "id": "P20-11",
@@ -116,7 +116,7 @@
   "desk": 70,
   "market": null,
   "market_source": "none",
-  "resolution_rule": "Senate legislative file for the PLF 2027 (senat.fr) shows adoption of the whole bill on or before 2026-12-09. Rejection or no vote by that date counts as No",
+  "resolution_rule": "Senate legislative file for the PLF 2027 (senat.fr) shows adoption of the whole bill on or before 2026-12-09. Rejection or no vote by that date counts as No. If the Senate rejects the first part (revenue), the rest is not examined, and this counts as No",
   "lane": "R20C",
   "status": "open"
  },
@@ -137,14 +137,14 @@
   "date": "2027-01-31",
   "desk": 12,
   "market": null,
-  "market_source": "none",
-  "resolution_rule": "Agence France Trésor daily TEC10 minus the Bundesbank daily 10-year federal bond yield, same day, above 1.75 percentage points on any day in the window",
+  "market_source": "none. Starting level about 148bp on 26 November (4.74% minus 3.26%, Trading Economics, R20C-34 to R20C-36)",
+  "resolution_rule": "French 10-year yield minus German 10-year yield at the daily close on Trading Economics, the same quotes that gave about 148bp on 26 November. Yes if above 1.75 percentage points on any day in the window. Backup if those quotes are missing: Agence France Trésor daily TEC10 minus the Bundesbank daily 10-year federal bond yield, same day",
   "lane": "R20C",
   "status": "open"
  },
  {
   "id": "P20-14",
-  "event": "Two of Moody's, S&P and Fitch rate France in the BBB band (Baa1 or BBB+ or lower) by 31 January 2027 (conditional C11)",
+  "event": "Two of Moody's, S&P and Fitch rate France in the BBB band (Baa1 or BBB+ or lower) by 31 January 2027 (this would matter for the Desk's euro stress path)",
   "date": "2027-01-31",
   "desk": 2,
   "market": null,
@@ -160,7 +160,7 @@
   "desk": 70,
   "market": null,
   "market_source": "none",
-  "resolution_rule": "MOFCOM numbered announcement (with or without the General Administration of Customs) dated on or before 2027-01-10 Beijing time, covering Nos. 55 to 58, 61 and 62 of 2025. Partial extension, general licences in place of the suspension, or a lapse with no notice count as No",
+  "resolution_rule": "MOFCOM numbered announcement (with or without the General Administration of Customs) dated on or before 2027-01-10 Beijing time, covering Nos. 55 to 58, 61 and 62 of 2025. Partial extension, general licences in place of the suspension, or a lapse with no notice count as No. The MOFCOM text must be read in the original, not in a press summary",
   "lane": "R20B",
   "status": "open"
  },
@@ -171,7 +171,7 @@
   "desk": 60,
   "market": null,
   "market_source": "none",
-  "resolution_rule": "A Federal Register notice or White House statement that the hearing took place, or reports of it by at least two major news organisations, by 2026-12-31",
+  "resolution_rule": "A statement by the White House or the committee of inquiry that the hearing took place, or a letter from Cook's counsel saying so, by 2026-12-31. Backup if none is published: reports by at least two major news organisations",
   "lane": "R20B",
   "status": "open"
  },
@@ -182,30 +182,41 @@
   "desk": 30,
   "market": null,
   "market_source": "none",
-  "resolution_rule": "Statement by the committee, the White House or Cook's counsel, or reports by at least two major news organisations, by 2026-12-31. Letters about the procedure sent before the hearing do not count. No hearing counts as No",
+  "resolution_rule": "Scored on a statement by the committee or the White House, or a letter from Cook's counsel, by 2026-12-31. If these disagree or none is published, reports by at least two major news organisations decide. Letters about the procedure sent before the hearing do not count. No hearing counts as No",
   "lane": "R20B",
   "status": "open"
  },
  {
   "id": "P20-18",
-  "event": "The Federal Reserve Board or the FDIC publishes a final rule implementing the GENIUS stablecoin law by 18 January 2027",
+  "event": "The Federal Reserve Board finalises its GENIUS rule for issuers it supervises (proposed 24 September 2026), or the FDIC finalises its GENIUS rule (proposed in April 2026), by 18 January 2027",
   "date": "2027-01-18",
   "desk": 55,
   "market": null,
   "market_source": "none",
-  "resolution_rule": "Federal Register publication, or a Board or FDIC press release announcing a final rule, dated on or before 2027-01-18",
+  "resolution_rule": "Federal Register publication, or a Board or FDIC press release announcing one of these two final rules, dated on or before 2027-01-18. Other final rules by either agency do not count",
   "lane": "R20C",
   "status": "open"
  },
  {
   "id": "P20-19",
-  "event": "Bank Negara Malaysia holds the OPR at 2.75% at its first Monetary Policy Committee meeting of 2027",
+  "event": "Bank Negara Malaysia holds the OPR at 2.75% at its first Monetary Policy Committee meeting of 2027 (scheduled for 21 January, as reported)",
   "date": "2027-01-31",
   "desk": 85,
   "market": null,
   "market_source": "none",
   "resolution_rule": "Bank Negara Malaysia Monetary Policy Statement from the first 2027 meeting. If no meeting is held by 2027-01-31, the item is void and not scored",
   "lane": "R20C",
+  "status": "open"
+ },
+ {
+  "id": "P20-20",
+  "event": "The IEA Oil Market Report published in December 2026 still shows a global oil supply surplus for the first quarter of 2027",
+  "date": "2026-12-31",
+  "desk": 70,
+  "market": null,
+  "market_source": "none",
+  "resolution_rule": "IEA Oil Market Report published in December 2026, world supply and demand balance. Supply above demand for Q1 2027 counts as Yes. No December report by 2026-12-31 counts as No. This tests oil supply, not the power limit",
+  "lane": "Court (RT-14f)",
   "status": "open"
  }
 ]

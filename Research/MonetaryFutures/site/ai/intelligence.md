@@ -1,6 +1,6 @@
 # Intelligence: will energy replace money? (the Desk)
 
-Stack: Intelligence. These are graded, dated findings, not settled facts. Check each as-of date and fetch current data before relying on a number. Web page: https://neetmonetary.netlify.app/#desk . Text built 2026-11-26.
+Stack: Intelligence. These are graded, dated findings, not settled facts. Check each as-of date and fetch current data before relying on a number. Web page: https://neetmonetary.netlify.app/#desk . Text built 2026-12-01.
 
 ## Scenario odds by horizon
 
@@ -127,6 +127,9 @@ Level 3, "The big arguments", now has its first chapter: "Is printing money a sc
 
 ### Round 18 in one paragraph (2026-11-26, the fifth deep Level 3 chapter)
 "Why do the biggest printers end up poor? Speed, trust and the price of money" opens with Stefan Zweig paying 50,000 marks for a newspaper in the morning and 100,000 at night. Money growth and price rises go together over long periods and in high inflation, and loosely in calm times: the largest money creations of the 2010s barely moved shop prices for years, because much of the new money sat still. The speed at which money changes hands rises when trust falls. The four great printers paid their governments' bills with new money while another heavy blow struck, and the line between that and central bank bond buying is one of degree and trust. Malaysia catches part of the world's inflation through food and the dollar, kept prices far calmer than its neighbours in 1998 and than the West in 2022, and the state's budget paid much of the cost. Two deep chapters remain.
+
+### Round 20 in one paragraph (2026-12-01, Desk update and the first scorecard)
+The Desk now covers 23 October to 26 November 2026. The Fed held in October with two votes for a hike, and its minutes point to a December hike, though that meeting came before oil fell by about a sixth in one week. Long yields fell because expected inflation fell, while the real yield stayed near 2.8%. Central banks kept buying gold. US debt reached $40.79T against a $41.1T limit, and Democrats won both houses on 3 November. The first 37 pre-registered predictions were scored: Brier 0.117, or 0.138 with the two rules that depend on reading scored against the desk. On the 12 items with a market price the desk scored 0.095 and the market 0.115, but one thin French market decides that, so the page says plainly this cannot show the desk beats markets. Twenty new dated predictions were registered, and the scenario odds stay at 62/15/1/22 for 2028.
 
 ### Where everything lives
 | File | What |

@@ -12,6 +12,8 @@ General education and research. Nothing here is personal financial advice, and y
 
 **2. Intelligence: the Desk and the Landscape.** One live research question: will energy replace money? The findings are dated and graded. Each has an evidence tier, a status, a confidence and a test that would settle it. Treat them as graded hypotheses that age, not as settled facts.
 
+The Desk was last updated on 2026-12-01 with facts as of 2026-11-26 (Round 20). Its first scorecard (Brier 0.117 on 37 predictions) is too small to show that it beats markets, and the page says so. Some results due from 27 November to 1 December were still pending.
+
 Do not quote an Intelligence finding as if it were a Fundamentals rule.
 
 ## How to use this for a new question

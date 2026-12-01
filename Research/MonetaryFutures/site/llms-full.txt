@@ -1,6 +1,6 @@
 # Monetary Futures
 
-> A working knowledge base on how money works and where it is heading, built by a multi-agent research desk. Two stacks: Fundamentals (a four-level Rulebook and the method) and Intelligence (one live question: will energy replace money?). Every claim carries an evidence tier and a date. General education and research, not financial advice. Plan version 5.1, built 2026-11-26.
+> A working knowledge base on how money works and where it is heading, built by a multi-agent research desk. Two stacks: Fundamentals (a four-level Rulebook and the method) and Intelligence (one live question: will energy replace money?). Every claim carries an evidence tier and a date. General education and research, not financial advice. Plan version 5.1, built 2026-12-01.
 
 Read https://neetmonetary.netlify.app/ai/brief.md first. It says how far to trust each part and how to build on it. Fundamentals are stable reference. Intelligence findings are graded hypotheses that age: check the as-of dates and fetch current data.
 
@@ -103,6 +103,8 @@ General education and research. Nothing here is personal financial advice, and y
 
 **2. Intelligence: the Desk and the Landscape.** One live research question: will energy replace money? The findings are dated and graded. Each has an evidence tier, a status, a confidence and a test that would settle it. Treat them as graded hypotheses that age, not as settled facts.
 
+The Desk was last updated on 2026-12-01 with facts as of 2026-11-26 (Round 20). Its first scorecard (Brier 0.117 on 37 predictions) is too small to show that it beats markets, and the page says so. Some results due from 27 November to 1 December were still pending.
+
 Do not quote an Intelligence finding as if it were a Fundamentals rule.
 
 ## How to use this for a new question
@@ -177,14 +179,14 @@ Scenario odds, thesis cards and round summaries: https://neetmonetary.netlify.ap
 - [The full plan](https://neetmonetary.netlify.app/PLAN.md)
 - [Everything in one file](https://neetmonetary.netlify.app/llms-full.txt)
 
-Plan version 5.1. Pack built 2026-11-26.
+Plan version 5.1. Pack built 2026-12-01.
 
 
 ---
 
 # The method (from the Plan, version 5.1)
 
-Stack: Fundamentals. How the desk turns a raw question into an answer. Built 2026-11-26. The full plan, with the origin cases and the agent architecture, is at https://neetmonetary.netlify.app/PLAN.md
+Stack: Fundamentals. How the desk turns a raw question into an answer. Built 2026-12-01. The full plan, with the origin cases and the agent architecture, is at https://neetmonetary.netlify.app/PLAN.md
 
 
 ### 4.1 Evidence ladder
@@ -564,7 +566,7 @@ No. Banks also create deposits when they buy securities, the Fed creates them wh
 
 Rulebook Level 1 (Foundations), chapter 01. Stack: Fundamentals. Id: rb-01.
 
-Web page: https://neetmonetary.netlify.app/#rb-01 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-01 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Money is not a thing you hold. It is a promise that a whole society agrees to keep track of.*
 
@@ -642,7 +644,7 @@ A: Mainly the store of value, because savings lose buying power. The unit of acc
 
 Rulebook Level 1 (Foundations), chapter 02. Stack: Fundamentals. Id: rb-02.
 
-Web page: https://neetmonetary.netlify.app/#rb-02 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-02 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Tying money to a metal makes it honest. It also makes it stiff, and stiff money breaks people who owe it.*
 
@@ -717,7 +719,7 @@ A: When two moneys have the same face value but different real value, people spe
 
 Rulebook Level 1 (Foundations), chapter 03. Stack: Fundamentals. Id: rb-03.
 
-Web page: https://neetmonetary.netlify.app/#rb-03 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-03 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Two world wars moved the world's gold to America, and in 1944 the dollar became the hub of every other currency.*
 
@@ -788,7 +790,7 @@ A: The world needed a growing supply of dollars, which the US could only provide
 
 Rulebook Level 1 (Foundations), chapter 04. Stack: Fundamentals. Id: rb-04.
 
-Web page: https://neetmonetary.netlify.app/#rb-04 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-04 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Americans buy more than they sell, foreigners earn the difference in dollars, and those dollars come home as loans to the US government.*
 
@@ -869,7 +871,7 @@ A: Benefit: cheaper imported goods and lower loan rates. Cost: jobs lost in indu
 
 Rulebook Level 1 (Foundations), chapter 05. Stack: Fundamentals. Id: rb-05.
 
-Web page: https://neetmonetary.netlify.app/#rb-05 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-05 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *On a Sunday night in August 1971, the last thread between the dollar and gold was cut, and oil quietly took gold's place in the loop.*
 
@@ -952,7 +954,7 @@ A: Borrowers with fixed-rate loans and owners of real assets like gold, land and
 
 Rulebook Level 1 (Foundations), chapter 06. Stack: Fundamentals. Id: rb-06.
 
-Web page: https://neetmonetary.netlify.app/#rb-06 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-06 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Most new money is not printed by the government. It is typed into existence by a bank when it makes a loan.*
 
@@ -1037,7 +1039,7 @@ A: Not directly. The Treasury borrows by selling securities at auction to dealer
 
 Rulebook Level 1 (Foundations), chapter 07. Stack: Fundamentals. Id: rb-07.
 
-Web page: https://neetmonetary.netlify.app/#rb-07 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-07 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *If all money is borrowed and interest is owed on top, can everyone ever pay? The honest answer is yes in a quiet world, and not always in a real one.*
 
@@ -1115,7 +1117,7 @@ A: No. In a steady state, interest can be paid indefinitely as long as interest 
 
 Rulebook Level 1 (Foundations), chapter 08. Stack: Fundamentals. Id: rb-08.
 
-Web page: https://neetmonetary.netlify.app/#rb-08 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-08 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Money has weather. In some decades it melts, in others it hardens, and the same choice can make you rich in one season and poor in the next.*
 
@@ -1198,7 +1200,7 @@ A: Households, firms and banks were focused on repairing their balance sheets af
 
 Rulebook Level 1 (Foundations), chapter 09. Stack: Fundamentals. Id: rb-defl.
 
-Web page: https://neetmonetary.netlify.app/#rb-defl . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-defl . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *If a dollar buys more tomorrow, why spend it today? The oldest argument against hard money, why it never ends, and what both sides miss.*
 
@@ -1264,7 +1266,7 @@ A: Gresham's law. When two monies circulate side by side, people spend the one e
 
 Rulebook Level 1 (Foundations), chapter 10. Stack: Fundamentals. Id: rb-09.
 
-Web page: https://neetmonetary.netlify.app/#rb-09 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-09 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *No money has ruled forever. The ones that fell usually fell the same way: war, debt and a slow watering down of the promise.*
 
@@ -1350,7 +1352,7 @@ A: It is based on a small number of historical cases, its stages are clearer in 
 
 Rulebook Level 1 (Foundations), chapter 11. Stack: Fundamentals. Id: rb-leader.
 
-Web page: https://neetmonetary.netlify.app/#rb-leader . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-leader . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Why surplus nations park their savings in America, why climbing the leaderboard is so hard, and what it really took for each number one to get there and to fall.*
 
@@ -1463,7 +1465,7 @@ A: Because the value is captured mostly at later steps and by owners, while the 
 
 Rulebook Level 1 (Foundations), chapter 12. Stack: Fundamentals. Id: rb-em.
 
-Web page: https://neetmonetary.netlify.app/#rb-em . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-em . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Why a calm local price tag can hide a shrinking passport, how compulsory savings fund the home government, why talent and capital crowd into a few hubs, and whether Singapore was luck, strategy or someone else's plan.*
 
@@ -1577,7 +1579,7 @@ A: Yes. The degree is priced in dollars, so it now costs about 11% more ringgit.
 
 Rulebook Level 1 (Foundations), chapter 13. Stack: Fundamentals. Id: rb-10.
 
-Web page: https://neetmonetary.netlify.app/#rb-10 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-10 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *We measure prices with money, but money itself keeps changing size. It is like measuring a room with a rubber ruler.*
 
@@ -1653,7 +1655,7 @@ A: Because the consumer price index counts rents and an estimate of owners' rent
 
 Rulebook Level 1 (Foundations), chapter 14. Stack: Fundamentals. Id: rb-11.
 
-Web page: https://neetmonetary.netlify.app/#rb-11 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-11 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *In Monopoly the bank hands every player $1,500. In real life nobody does. So how does a new player get onto the board?*
 
@@ -1732,7 +1734,7 @@ A: Each gave non-owners a productive asset or credential that was large relative
 
 Rulebook Level 1 (Foundations), chapter 15. Stack: Fundamentals. Id: rb-12.
 
-Web page: https://neetmonetary.netlify.app/#rb-12 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-12 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *The money in your app may look new, but under it sit the oldest anchors in the system: government bonds, bank credit and gold.*
 
@@ -1812,7 +1814,7 @@ A: Because delivered energy is the scarce physical limit on how much real output
 
 Rulebook Level 1 (Foundations), chapter 16. Stack: Fundamentals. Id: rb-13.
 
-Web page: https://neetmonetary.netlify.app/#rb-13 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-13 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Sixteen quiet facts about money that, once seen, cannot be unseen.*
 
@@ -1871,7 +1873,7 @@ A: Because it creates the currency its debts are paid in. It records losses as a
 
 Rulebook Level 1 (Foundations), chapter 17. Stack: Fundamentals. Id: rb-buckets.
 
-Web page: https://neetmonetary.netlify.app/#rb-buckets . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-buckets . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *A 20% crash does not hand 20% to someone else. But money really does slosh between buckets, and the timing of when you enter a bucket is most of the game.*
 
@@ -1942,7 +1944,7 @@ A: Mostly nowhere. It was the paper value of all shares at the last traded price
 
 Rulebook Level 1 (Foundations), chapter 18. Stack: Fundamentals. Id: rb-nation.
 
-Web page: https://neetmonetary.netlify.app/#rb-nation . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-nation . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Is tax a scam? Why did the Torah and the Quran forbid interest? Is a tax-free hub like the UAE cheating? Read the world's countries as companies competing on one leaderboard and the answers fall into place.*
 
@@ -2017,7 +2019,7 @@ A: Because compounding interest in a farming world turned bad harvests into lost
 
 Rulebook Level 1 (Foundations), chapter 19. Stack: Fundamentals. Id: rb-titled.
 
-Web page: https://neetmonetary.netlify.app/#rb-titled . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-titled . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Divide the world's wealth by everyone and it looks like plenty. Here is why most of that plenty is a price set on future credit, why the base layer was titled long ago, and what role each big country plays in keeping a crowded system from tipping over.*
 
@@ -2173,7 +2175,7 @@ A: Because owners need newcomers to keep paying rent, interest and share prices.
 
 Rulebook Level 1 (Foundations), chapter 20. Stack: Fundamentals. Id: rb-crypto.
 
-Web page: https://neetmonetary.netlify.app/#rb-crypto . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-crypto . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Bitcoin, stablecoins and twenty million other tokens, sorted into three families, tested against the jobs of money, and taken apart with six questions you can use on any coin you ever hear about.*
 
@@ -2366,7 +2368,7 @@ A: Gresham's law from chapter 9: people spend the money they expect to lose valu
 
 Rulebook Level 1 (Foundations), chapter 21. Stack: Fundamentals. Id: rb-14.
 
-Web page: https://neetmonetary.netlify.app/#rb-14 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-14 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *What each generation learned the hard way, written down so the next one does not have to.*
 
@@ -2409,7 +2411,7 @@ A: Because the last crisis fades from memory, calm years breed confidence, and e
 
 Rulebook Level 2 (The machinery), chapter 01. Stack: Fundamentals. Id: rb-bonds.
 
-Web page: https://neetmonetary.netlify.app/#rb-bonds . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-bonds . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *A bond is a ticket you can resell: you pay RM100, it pays you RM4 a year, and you get RM100 back at the end. This chapter builds everything from that one ticket, then shows where bonds touch your own life, how to check your own exposure once a month, and how to weigh scary bond headlines before you feel them.*
 
@@ -3050,7 +3052,7 @@ A: About 1.5 points a year. Malaysian individuals generally pay no income tax on
 
 Rulebook Level 2 (The machinery), chapter 02. Stack: Fundamentals. Id: rb-moneymake.
 
-Web page: https://neetmonetary.netlify.app/#rb-moneymake . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-moneymake . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Bank loans are one door, the busiest one in normal years. Level 2 adds the others: the Fed, the Treasury, the sponges that soak money up, the shredders that destroy it, the brakes on each printer, and how other countries do it.*
 
@@ -3492,7 +3494,7 @@ A: 2008 to 2014 and 2020 to 2021. After 2021 the Fed shrank its bonds by about $
 
 Rulebook Level 2 (The machinery), chapter 03. Stack: Fundamentals. Id: rb-worldbs.
 
-Web page: https://neetmonetary.netlify.app/#rb-worldbs . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-worldbs . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *You may have heard that the world owes $300 trillion, or $500 trillion, or more. Each can be true, depending on what you count, and the world owes all of it to itself. This chapter shows what the world really owns, why its debts cancel but still matter, how the numbers grew, and how each big country is built.*
 
@@ -3877,7 +3879,7 @@ A: Inflation. Nominal output grew faster than debt, so the ratio fell without an
 
 Rulebook Level 2 (The machinery), chapter 04. Stack: Fundamentals. Id: rb-clubs.
 
-Web page: https://neetmonetary.netlify.app/#rb-clubs . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-clubs . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *The G7, G10 and G20 are clubs, not governments. This chapter shows what they can and cannot do, which countries can really print money and which cannot, why Malaysia sits outside every club but inside the game, and five questions that turn the world into a game board.*
 
@@ -4289,7 +4291,7 @@ A: The ringgit, and through it import prices. Not automatic: in 2026 the ringgit
 
 Rulebook Level 3 (The big arguments), chapter 01. Stack: Fundamentals. Id: rb-print.
 
-Web page: https://neetmonetary.netlify.app/#rb-print . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-print . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *You have heard it a hundred times: printing is theft, the dollar has lost 97%, the whole thing is a Ponzi. This chapter puts that charge on trial at full strength, then puts hard money on trial too, and ends with the question that matters more than either: who pays the toll, and who decides.*
 
@@ -4586,7 +4588,7 @@ US share of the world's reported official gold, not counting the Soviet Union: 5
 
 Rulebook Level 3 (The big arguments), chapter 02. Stack: Fundamentals. Id: rb-credit.
 
-Web page: https://neetmonetary.netlify.app/#rb-credit . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-credit . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *The last chapter put printing on trial and found a toll, not a scam. Now the defence makes a bigger claim: that money made from nothing is the reason ordinary people are no longer peasants. Seven hard questions test that claim, and the last section grades it line by line.*
 
@@ -4841,7 +4843,7 @@ From the reformers: some want banks stopped from creating money at all, so that 
 
 Rulebook Level 3 (The big arguments), chapter 03. Stack: Fundamentals. Id: rb-1971.
 
-Web page: https://neetmonetary.netlify.app/#rb-1971 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-1971 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *One weekend in August 1971 ended the dollar's last link to gold. A reader says that weekend is the hinge of modern money: before it credit was limited, after it borrowing became unlimited, under stable and controlled governance. This chapter tests each word of that claim.*
 
@@ -5077,7 +5079,7 @@ Some economists argue the system could have been saved. Michael Bordo and Robert
 
 Rulebook Level 3 (The big arguments), chapter 04. Stack: Fundamentals. Id: rb-peasant.
 
-Web page: https://neetmonetary.netlify.app/#rb-peasant . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-peasant . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *For most of history most people were poor, and stayed poor for centuries. A reader says the cause was a missing chain: money, credit, a strong state, schools and knowledge, each needing promises about the future to get started. This chapter tests that chain link by link.*
 
@@ -5330,7 +5332,7 @@ Deirdre McCloskey argues that secure property existed in China, India and much o
 
 Rulebook Level 3 (The big arguments), chapter 05. Stack: Fundamentals. Id: rb-law.
 
-Web page: https://neetmonetary.netlify.app/#rb-law . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-law . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Every country has a body that issues its money, and a law that says what that body is for. A reader says it exists to let output and progress grow, that it inflates a little on purpose for the public good, and that it is kept under control. This chapter reads the laws, follows the money, and visits the places that tried other rules.*
 
@@ -5602,7 +5604,7 @@ One plan is not known to have been tried on a whole country. It would stop banks
 
 Rulebook Level 3 (The big arguments), chapter 06. Stack: Fundamentals. Id: rb-future.
 
-Web page: https://neetmonetary.netlify.app/#rb-future . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-future . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Railways, electricity, microchips, the internet and rockets all cost a fortune before they paid anyone back. A reader says promises about the future, credit and money made by a central bank, are what paid for them. This chapter follows the money behind five great technologies, and then asks how Korea, Taiwan and Malaysia paid for theirs.*
 
@@ -5864,7 +5866,7 @@ The internet's first network was paid for by America's defence department from 1
 
 Rulebook Level 3 (The big arguments), chapter 07. Stack: Fundamentals. Id: rb-printers.
 
-Web page: https://neetmonetary.netlify.app/#rb-printers . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-printers . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Some countries printed so much money that it became worthless. Others created even larger sums and, for years, saw little rise in shop prices. A reader says money obeys supply and demand, that the speed at which it changes hands matters, and that a small country can catch inflation from abroad. This chapter tests all three, and ends at a market in Kuala Lumpur.*
 
@@ -6114,7 +6116,7 @@ Argentina. A senior official of Argentina's central bank has said that over two 
 
 Rulebook Level 3 (The big arguments), chapter 08. Stack: Fundamentals. Id: rb-promise.
 
-Web page: https://neetmonetary.netlify.app/#rb-promise . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-promise . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Two chapters put money on trial with tables and tests. This one tells what they found as a story, through people who might have lived it. The people are imagined. The numbers are not.*
 
@@ -6269,7 +6271,7 @@ The reader who wrote in has replied with four new points. Before 1971 credit res
 
 Rulebook Level 4 (Money in motion), chapter 01. Stack: Fundamentals. Id: rb-moves.
 
-Web page: https://neetmonetary.netlify.app/#rb-moves . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-moves . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *A pre-owned luxury watch can lose a third of its price and nobody puts a dollar figure on it. A share slips 5% and $236 billion of market value is wiped off the screen. This chapter follows the money behind both: who moves it, what season steers it, and the arithmetic that decides who keeps it.*
 
@@ -6548,7 +6550,7 @@ Sources: J. L. Kelly, A New Interpretation of Information Rate, Bell System Tech
 
 Rulebook Level 4 (Money in motion), chapter 02. Stack: Fundamentals. Id: rb-strc.
 
-Web page: https://neetmonetary.netlify.app/#rb-strc . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-strc . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Michael Saylor pitches Bitcoin as digital capital, STRC as digital credit paying 12%, and a future dollar token paying 8%. This chapter takes the pitch apart claim by claim, follows the money step by step, and asks what really moves when money moves between baskets.*
 
@@ -7098,7 +7100,7 @@ A: For example: is it a deposit or a share, who promises the $100, where does th
 
 # Intelligence: will energy replace money? (the Desk)
 
-Stack: Intelligence. These are graded, dated findings, not settled facts. Check each as-of date and fetch current data before relying on a number. Web page: https://neetmonetary.netlify.app/#desk . Text built 2026-11-26.
+Stack: Intelligence. These are graded, dated findings, not settled facts. Check each as-of date and fetch current data before relying on a number. Web page: https://neetmonetary.netlify.app/#desk . Text built 2026-12-01.
 
 ## Scenario odds by horizon
 
@@ -7226,6 +7228,9 @@ Level 3, "The big arguments", now has its first chapter: "Is printing money a sc
 ### Round 18 in one paragraph (2026-11-26, the fifth deep Level 3 chapter)
 "Why do the biggest printers end up poor? Speed, trust and the price of money" opens with Stefan Zweig paying 50,000 marks for a newspaper in the morning and 100,000 at night. Money growth and price rises go together over long periods and in high inflation, and loosely in calm times: the largest money creations of the 2010s barely moved shop prices for years, because much of the new money sat still. The speed at which money changes hands rises when trust falls. The four great printers paid their governments' bills with new money while another heavy blow struck, and the line between that and central bank bond buying is one of degree and trust. Malaysia catches part of the world's inflation through food and the dollar, kept prices far calmer than its neighbours in 1998 and than the West in 2022, and the state's budget paid much of the cost. Two deep chapters remain.
 
+### Round 20 in one paragraph (2026-12-01, Desk update and the first scorecard)
+The Desk now covers 23 October to 26 November 2026. The Fed held in October with two votes for a hike, and its minutes point to a December hike, though that meeting came before oil fell by about a sixth in one week. Long yields fell because expected inflation fell, while the real yield stayed near 2.8%. Central banks kept buying gold. US debt reached $40.79T against a $41.1T limit, and Democrats won both houses on 3 November. The first 37 pre-registered predictions were scored: Brier 0.117, or 0.138 with the two rules that depend on reading scored against the desk. On the 12 items with a market price the desk scored 0.095 and the market 0.115, but one thin French market decides that, so the page says plainly this cannot show the desk beats markets. Twenty new dated predictions were registered, and the scenario odds stay at 62/15/1/22 for 2028.
+
 ### Where everything lives
 | File | What |
 |---|---|
@@ -7273,7 +7278,7 @@ https://neetmonetary.netlify.app/claims.json holds the full ledger. Each entry h
 
 Landscape chapter 01. Stack: Intelligence (graded, dated findings). Id: ls-01. Facts as of 2026-10-23.
 
-Web page: https://neetmonetary.netlify.app/#ls-01 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#ls-01 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *A hunch about Washington, Tokyo and Paris became a test of how to find intent that nobody announces.*
 
@@ -7340,7 +7345,7 @@ A: Because it was money that actually moved (T0), and it broke the default patte
 
 Landscape chapter 02. Stack: Intelligence (graded, dated findings). Id: ls-02. Facts as of 2026-10-23.
 
-Web page: https://neetmonetary.netlify.app/#ls-02 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#ls-02 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *The US debt grows on its own, mainly because the government spends more than it taxes even before paying interest.*
 
@@ -7403,7 +7408,7 @@ A: No. Interest costs would fall over time, but the primary deficit of about 2.9
 
 Landscape chapter 03. Stack: Intelligence (graded, dated findings). Id: ls-03. Facts as of 2026-10-23.
 
-Web page: https://neetmonetary.netlify.app/#ls-03 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#ls-03 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *They are not shrinking the debt. They are managing who must buy it.*
 
@@ -7466,7 +7471,7 @@ A: Because bills reprice within months, so any rate rise hits the budget fast, a
 
 Landscape chapter 04. Stack: Intelligence (graded, dated findings). Id: ls-04. Facts as of 2026-10-23.
 
-Web page: https://neetmonetary.netlify.app/#ls-04 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#ls-04 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Intent and outcome are different things. Most players want more than they can get, and the gap shows where the real limits are.*
 
@@ -7534,7 +7539,7 @@ A: Because the Fed under Warsh is independent and hiking, the courts kept Govern
 
 Landscape chapter 05. Stack: Intelligence (graded, dated findings). Id: ls-05. Facts as of 2026-10-23.
 
-Web page: https://neetmonetary.netlify.app/#ls-05 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#ls-05 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *New digital money is being built on top of the old system, by law. It is an acquisition, not a merger.*
 
@@ -7601,7 +7606,7 @@ A: Not under current law. Compliant stablecoins must hold Treasury bills, pay ho
 
 Landscape chapter 06. Stack: Intelligence (graded, dated findings). Id: ls-06. Facts as of 2026-10-23.
 
-Web page: https://neetmonetary.netlify.app/#ls-06 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#ls-06 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Gold is gaining a job between nations. It is not coming back as the thing behind your dollars, and the math of revaluing it is smaller than the stories.*
 
@@ -7663,7 +7668,7 @@ A: No mechanism links gold to the debt. The ratio has wandered from 12x to 53x, 
 
 Landscape chapter 07. Stack: Intelligence (graded, dated findings). Id: ls-07. Facts as of 2026-10-23.
 
-Web page: https://neetmonetary.netlify.app/#ls-07 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#ls-07 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Energy will not replace the dollar you spend. It is replacing the job gold used to do: the scarce physical thing that limits what any money can buy.*
 
@@ -7721,7 +7726,7 @@ A: Because solar keeps pushing the cost of energy down. If a kWh gets cheaper fa
 
 Landscape chapter 08. Stack: Intelligence (graded, dated findings). Id: ls-08. Facts as of 2026-10-23.
 
-Web page: https://neetmonetary.netlify.app/#ls-08 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#ls-08 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Three tiers behave like two classes. A UHI is limited by rent and the tax base, not by robots, and ownership is what moves people across the line.*
 
@@ -7780,7 +7785,7 @@ A: Because almost half of UHI spending goes to housing, which robots cannot mult
 
 Landscape chapter 09. Stack: Intelligence (graded, dated findings). Id: ls-09. Facts as of 2026-10-23.
 
-Web page: https://neetmonetary.netlify.app/#ls-09 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#ls-09 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *The ladder was not pulled up. One rung broke, one got cheap but lottery-like, and ownership decides the climb.*
 
@@ -7833,7 +7838,7 @@ A: It is right that ownership decides outcomes. It is wrong that the door is shu
 
 Landscape chapter 10. Stack: Intelligence (graded, dated findings). Id: ls-10. Facts as of 2026-10-23.
 
-Web page: https://neetmonetary.netlify.app/#ls-10 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#ls-10 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *The rivals' strongest card is hardware, not currency. The shocks that matter in 2026 came from oil, the yen and Paris.*
 
@@ -7894,7 +7899,7 @@ A: Because the watt-dollar needs energy hardware that the US cannot print. A riv
 
 Landscape chapter 11. Stack: Intelligence (graded, dated findings). Id: ls-11. Facts as of 2026-10-23.
 
-Web page: https://neetmonetary.netlify.app/#ls-11 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#ls-11 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Information arbitrage: the most useful insights sit between topics, where a cause in one area quietly drives an effect in another.*
 
@@ -7944,7 +7949,7 @@ A: Oil pushed inflation up, central banks hiked, Japan sold Treasuries to defend
 
 Landscape chapter 12. Stack: Intelligence (graded, dated findings). Id: ls-12. Facts as of 2026-10-23.
 
-Web page: https://neetmonetary.netlify.app/#ls-12 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#ls-12 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Not a prophecy. The single most likely story the evidence supports, the dates where it could fork, and what it means for you.*
 
@@ -8016,7 +8021,7 @@ A: Not a bank holiday or a new currency. Several years of prices rising faster t
 
 Landscape chapter 13. Stack: Intelligence (graded, dated findings). Id: ls-13. Facts as of 2026-10-23.
 
-Web page: https://neetmonetary.netlify.app/#ls-13 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#ls-13 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *The owner asked who takes over if the US declines, whether Europe has to fall, and where its money would go. The short answers: nobody whole, no, and mostly West.*
 
@@ -8108,7 +8113,7 @@ A: Because financial money goes to the deepest, safest, most liquid market, not 
 
 Landscape chapter 14. Stack: Intelligence (graded, dated findings). Id: ls-14. Facts as of 2026-10-23.
 
-Web page: https://neetmonetary.netlify.app/#ls-14 . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#ls-14 . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *A three-hour interview claimed that oil dollars, Treasury buyers and the great powers move by hidden agreement. Much of that is not in any public document the desk could find. This chapter is the desk's first try at reasoning past where the documents stop, with every guess graded and dated.*
 

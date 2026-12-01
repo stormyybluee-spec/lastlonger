@@ -2,7 +2,7 @@
 
 Rulebook Level 3 (The big arguments), chapter 08. Stack: Fundamentals. Id: rb-promise.
 
-Web page: https://neetmonetary.netlify.app/#rb-promise . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-promise . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Two chapters put money on trial with tables and tests. This one tells what they found as a story, through people who might have lived it. The people are imagined. The numbers are not.*
 

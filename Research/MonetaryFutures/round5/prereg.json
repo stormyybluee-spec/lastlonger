@@ -8,7 +8,9 @@
   "market_source": "Kalshi KXFEDDECISION hold 92.5 ($7.1M on the leg), Polymarket no change 92.5 ($61.0M event), snapshot 2026-10-23",
   "resolution_rule": "Fed statement target range",
   "lane": "R5A",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-02",
@@ -19,7 +21,9 @@
   "market_source": "Kalshi 7.5 ($5.1M), Polymarket 6.5, snapshot 2026-10-23",
   "resolution_rule": "Fed statement target range",
   "lane": "R5A",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-03",
@@ -30,7 +34,9 @@
   "market_source": "Polymarket 1 minus '0 dissents' ($34k, thin)",
   "resolution_rule": "Vote list in the FOMC statement",
   "lane": "R5A",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-04",
@@ -41,7 +47,9 @@
   "market_source": "Polymarket (thin)",
   "resolution_rule": "Vote list in the FOMC statement",
   "lane": "R5A",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-05",
@@ -52,7 +60,9 @@
   "market_source": "none",
   "resolution_rule": "FOMC statement and implementation note",
   "lane": "R5A",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-06",
@@ -63,7 +73,9 @@
   "market_source": "none",
   "resolution_rule": "Text search of both documents",
   "lane": "R5A",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-07",
@@ -74,7 +86,9 @@
   "market_source": "none",
   "resolution_rule": "Treasury par yield 2026-10-28 minus 2026-10-27",
   "lane": "R5A",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-08",
@@ -85,7 +99,9 @@
   "market_source": "Kalshi KXGDP above 2.0 ($32k to $93k per leg)",
   "resolution_rule": "BEA advance release, 8:30 ET",
   "lane": "R5A",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-09",
@@ -96,7 +112,9 @@
   "market_source": "Kalshi KXGDP",
   "resolution_rule": "BEA advance release, 8:30 ET",
   "lane": "R5A",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-10",
@@ -107,7 +125,9 @@
   "market_source": "Kalshi KXGDP",
   "resolution_rule": "BEA advance release, 8:30 ET",
   "lane": "R5A",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-11",
@@ -118,7 +138,9 @@
   "market_source": "Kalshi KXGDP",
   "resolution_rule": "BEA advance release, 8:30 ET",
   "lane": "R5A",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-12",
@@ -129,7 +151,9 @@
   "market_source": "Kalshi above 0.2 about 90 ($4.5k to $4.9k, thin)",
   "resolution_rule": "BEA Personal Income and Outlays, 8:30 ET",
   "lane": "R5A",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-13",
@@ -140,7 +164,9 @@
   "market_source": "Kalshi (thin)",
   "resolution_rule": "BEA Personal Income and Outlays, 8:30 ET",
   "lane": "R5A",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-14",
@@ -151,7 +177,9 @@
   "market_source": "none",
   "resolution_rule": "BEA Personal Income and Outlays",
   "lane": "R5A",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-15",
@@ -162,7 +190,9 @@
   "market_source": "none",
   "resolution_rule": "Treasury borrowing estimate press release",
   "lane": "R5A",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-16",
@@ -173,7 +203,9 @@
   "market_source": "none (TBAC provisional table shows unchanged sizes)",
   "resolution_rule": "Refunding statement table (3-year $58B, 10-year $42B, 30-year $25B and the 2, 5 and 7-year sizes)",
   "lane": "R5A",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-17",
@@ -184,7 +216,9 @@
   "market_source": "none",
   "resolution_rule": "Refunding statement text compared with 2026-08-05",
   "lane": "R5A",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-18",
@@ -195,7 +229,9 @@
   "market_source": "none",
   "resolution_rule": "Refunding statement buyback schedule",
   "lane": "R5A",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-19",
@@ -206,7 +242,9 @@
   "market_source": "none",
   "resolution_rule": "Refunding statement",
   "lane": "R5A",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-20",
@@ -228,7 +266,9 @@
   "market_source": "none",
   "resolution_rule": "Credible press reports",
   "lane": "R5A",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-22",
@@ -316,7 +356,9 @@
   "market_source": "none (no market above $1M)",
   "resolution_rule": "MOFCOM or GAC numbered announcement dated on or before 2026-11-10 Beijing time",
   "lane": "R5B",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-30",
@@ -327,7 +369,9 @@
   "market_source": "none",
   "resolution_rule": "Same source. Partial if some measures lapse or licences replace the suspension",
   "lane": "R5B",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-31",
@@ -338,7 +382,9 @@
   "market_source": "none",
   "resolution_rule": "No notice by 2026-11-11 00:00 Beijing time",
   "lane": "R5B",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-32",
@@ -360,7 +406,9 @@
   "market_source": "none",
   "resolution_rule": "Headline central bank figure in the first Gold Demand Trends Q3 release",
   "lane": "R5B",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-34",
@@ -371,7 +419,9 @@
   "market_source": "none",
   "resolution_rule": "Same release",
   "lane": "R5B",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-35",
@@ -382,7 +432,9 @@
   "market_source": "none",
   "resolution_rule": "TIC table 'of which foreign official', September 2026, first print",
   "lane": "R5B",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-36",
@@ -393,7 +445,9 @@
   "market_source": "none",
   "resolution_rule": "TIC major foreign holders table, September 2026, first print",
   "lane": "R5B",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-37",
@@ -437,7 +491,9 @@
   "market_source": "none",
   "resolution_rule": "MOF monthly intervention release",
   "lane": "R5B",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-41",
@@ -470,7 +526,9 @@
   "market_source": "none",
   "resolution_rule": "FOMC statement or implementation note",
   "lane": "R5B",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-44",
@@ -536,7 +594,9 @@
   "market_source": "none",
   "resolution_rule": "PBoC or SAFE reserve data, gold ounces above September",
   "lane": "R5B",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-50",
@@ -613,7 +673,9 @@
   "market_source": "none",
   "resolution_rule": "Adopted by recorded vote. Rejection, a 49.3 instead of a vote, or postponement past 2026-11-10 count as No",
   "lane": "R5C",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-57",
@@ -712,7 +774,9 @@
   "market_source": "Polymarket no change ($656.7k event)",
   "resolution_rule": "ECB monetary policy decision",
   "lane": "R5C",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-66",
@@ -723,7 +787,9 @@
   "market_source": "none",
   "resolution_rule": "ECB transcript contains 'TPI' or 'Transmission Protection Instrument'",
   "lane": "R5C",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-67",
@@ -734,7 +800,9 @@
   "market_source": "none",
   "resolution_rule": "First print in the October 2026 New Residential Construction release",
   "lane": "R5D",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-68",
@@ -745,7 +813,9 @@
   "market_source": "none",
   "resolution_rule": "First print",
   "lane": "R5D",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-69",
@@ -767,7 +837,9 @@
   "market_source": "none",
   "resolution_rule": "Q3 2026 revenue divided by gross merchandise sales",
   "lane": "R5D",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-01"
  },
  {
   "id": "P5-71",
@@ -789,6 +861,8 @@
   "market_source": "Polymarket 87.5 (R3E) to 90.5 (R4E, $10.2k, thin), last trade 4 after the decision",
   "resolution_rule": "Polymarket rule: a rating cut announced by either agency by 2026-10-31. Moody's held Aa3 negative on 2026-10-23. Score on 2026-10-31 unless S&P acts off-calendar. If No: desk Brier 0.49, market 0.82",
   "lane": "R5X",
-  "status": "resolved-pending-score"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-01"
  }
 ]

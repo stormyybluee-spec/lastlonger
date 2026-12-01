@@ -2,7 +2,7 @@
 
 Rulebook Level 3 (The big arguments), chapter 07. Stack: Fundamentals. Id: rb-printers.
 
-Web page: https://neetmonetary.netlify.app/#rb-printers . Text built 2026-11-26. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#rb-printers . Text built 2026-12-01. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Some countries printed so much money that it became worthless. Others created even larger sums and, for years, saw little rise in shop prices. A reader says money obeys supply and demand, that the speed at which it changes hands matters, and that a small country can catch inflation from abroad. This chapter tests all three, and ends at a market in Kuala Lumpur.*
 
