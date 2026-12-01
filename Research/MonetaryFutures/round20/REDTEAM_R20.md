@@ -172,3 +172,61 @@ Every OLD text below is copied from the draft or from DESK_EDITS.md and was chec
 - Fix (c). OLD: `(conditional C11)`
   NEW: `(this matters for the Desk's euro stress path)`
 - Fix (f). Add a row: `| The IEA Oil Market Report of December 2026 still shows a global oil supply surplus for the first quarter of 2027 | 2026-12-31 | [Desk to set] | n/a | IEA Oil Market Report published in December 2026, table of world supply and demand balance. A surplus for Q1 2027 counts as Yes |`
+
+### Not blocking, but worth a line
+- [R20-7] and [R20-15] say stablecoins "by law will hold short bills". The law allows several kinds of reserve, such as bank deposits and repo, not only bills. Say "may hold".
+- [R20-8] "the strongest official quarter in a year" is a weak claim for 321 tonnes. Say what it is the strongest since, with the WGC as source.
+- [r20-t-hero] gives Brent for 20 November and breakevens for 25 November, while the page says facts as of 26 November. Use one date where possible.
+
+## 2. Six voices: the single most important miss for each
+
+- **A Fed watcher.** The minutes are used as proof of a December hike, but they describe a meeting held before oil fell about 16% in one week. The draft also skips the October CPI report (BLS, 10 November) and the fall in the 2-year yield from 4.81% to 4.63%. Together these say "probably one more hike, then a pause". The draft says "yes" without that context (RT-05).
+- **A bond market strategist.** The debt is about $0.3T below its $41.1T legal limit (RT-03). When the limit binds, Treasury usually cuts bill supply. That changes the bill story at the heart of [r20-treasury], the $850B cash balance the draft assumes for end of December, and the stablecoin demand for bills. A new Congress led by the other party will vote on the limit (RT-04).
+- **An energy analyst.** The update treats "energy" as oil when oil falls, and as power when it needs a limit. The thesis is about power for AI. Yet the window has no new power data: no grid prices, no new connection queues, no new auction. The PJM and ERCOT figures are from December 2025 and Q1 2026 (RT-06). The oil fall itself was one week of a risk premium leaving the price, not a month-long trend (RT-08).
+- **A forecaster who scores predictions.** The "beat the market" claim reverses if one thin market is removed: on the other 11 items the market scored 0.051 and the desk 0.059. The 12 items are only five events. Both disputed rules were scored in the Desk's favour. A fair headline is "a good first score, too few market items to judge" (RT-01, RT-02).
+- **A Malaysian reader.** "Cheaper oil helps the subsidy bill" leaves out that Malaysia sells oil and gas abroad, so cheaper oil also cuts government income. The ringgit move is shown as one day, 17 to 18 November, which makes a small move look like a turn (RT-13).
+- **A sceptic of the energy thesis.** Central banks bought 321 tonnes of gold in Q3, up 42% on a year, and kept buying as the price fell. The bodies that manage reserves are choosing gold, not energy, as their asset outside the dollar. And core inflation rose while oil fell. Both facts are in the draft, and neither is weighed against "energy is taking gold's old job" (RT-06).
+
+## 3. Flattery check
+
+### Where the update flatters the Desk
+- The headline "a first scorecard that beat the market" rests on one item. Without it, markets did slightly better (RT-01).
+- "Most of the market's gap came from one item" understates it. The item is more than the whole gap.
+- Both disputed rules are scored in the Desk's favour. The strict score is 0.138, not 0.117 (RT-02).
+- "The record supports its reading of scheduled data". On those items the desk mostly matched the market, for example 60 against 61.5 on Q3 growth above 3.0%, and 30 against 29.5 above 3.5%. Matching the market is not an edge.
+- The misses are framed as "political timetables". But the two gold items (25 and 45, both Yes) were misses on the asset the Desk says energy is replacing. That is a miss on the thesis itself, not on politics.
+- "The month made both halves clearer". Oil falling is read as proof of half one, and old power data as proof of half two. Any outcome confirms the answer (RT-06).
+- "The first strain showed" after a two-day fall in tech shares fits the Desk's AI debt story. One fall is not strain.
+- The gold fall is explained by real rates, which the Desk's model favours, though real rates barely moved (RT-09).
+
+### Where the update leans against the Desk to look balanced
+- "A coin pegged to a barrel of oil would have lost value just as fast." No one in the update argues for an oil coin, so this concession costs nothing.
+- "One new risk is worth naming" (AI debt). It is offered as a risk to the answer, but it also makes the "collateral" story sound more important.
+- D10 calls stablecoins "shrinking" on one month of a 5% fall. That overcorrects the Desk's own "wired to grow" line on thin data.
+- The Desk keeps its confidence at 65 and its scenario odds unchanged "for the court". This looks modest, but it also avoids lowering the 22% reset risk after its main path eased (RT-07 e).
+
+## 4. Clarity: three places an 18-year-old would get lost
+
+1. **The scorecard numbers.** "Brier score is 0.117", "0.095 against the market's 0.115", "37" and "12" all come in two sentences. A reader with English as a second language will not know which number is good.
+   Plain fix: `The score shows how close the desk's odds were to what happened. Lower is better. Always guessing 50% scores 0.25. The desk scored 0.117. On the 12 questions that also had a betting market, the desk and the market were close. One market was far off, and that one item decides who looks better.`
+2. **Yields, real yields and two growth rates.** The lead uses "10-year yield", "expected inflation", "real 10-year yield", "real growth of 2.3%" and "4.3% at an annual rate" in four sentences. The reader cannot see how they fit.
+   Plain fix: `A bond's yield has two parts. One part covers expected price rises. The other part is the real return. On 24 November the 10-year yield of 4.91% was about 2.12% for expected price rises and 2.79% real return. The yield fell because expected price rises fell. The real return did not fall. The economy grew at a 4.3% yearly pace in the third quarter, but only 2.3% over the whole year.`
+3. **Insider words.** "for the court", "lane", "tripwire", "S4", "bp", "custody centres", "FIMA" and "(conditional C11)" are never explained in the update.
+   Plain fix: explain each once where it first appears, or drop it. For example: `bp means basis points. 100bp is 1 percentage point.` And: `A tripwire is a level the Desk set in advance. If it is crossed, the Desk reviews its view.` And: `The court is the Desk's review step for its scenario odds.` (The Desk should check that this matches its own meaning.)
+
+## Sources used
+- Debt limit $41.1T: https://www.everycrsreport.com/files/2026-09-21_IF10292_c2e7be2cbda8c7c7acfafd40d64a2f6fc9b45aa8.html , https://www.crfb.org/sites/default/files/media/documents/QA_Debt_Ceiling_May_2026_1.pdf
+- Midterms: https://www.opb.org/article/2026/11/04/2026-midterms-democrats-win-the-senate/
+- October CPI: https://cbsnews.com/news/october-cpi-report-elevated-inflation , https://abc7.com/story/consumer-prices-increased-04-october-higher-expected/20029965/
+- Core PCE September: https://bea.gov/news/2026/personal-income-and-outlays-september-2026
+- FOMC 10 to 2: https://investinglive.com/central-banks/recap-fed-holds-at-3-75-4-in-10-2-vote-as-cook-dissents-for-a-hike-december-move-in-focus/
+- Brent: https://tradingeconomics.com/commodity/brent-crude-oil/news/600509
+- Gold: https://www.khaleejtimes.com/business/gold-drops-3-to-over-one-year-low-as-fading-middle-east-peace-hopes-fan-inflation-fears , https://www.khaleejtimes.com/gold-holds-near-14-month-low-as-fed-hike-bets-weigh
+- Japan intervention: https://www.morningstar.com/news/dow-jones/202611081345/japan-spent-record-50-billion-in-single-day-to-bolster-yen , https://www.mof.go.jp/english/policy/international_policy/reference/feio/quarter/2026_3Qe.html
+- NVIDIA: https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/
+- Oracle: https://thenextweb.com/news/oracle-10b-bond-sale-share-offering , https://fourweekmba.com/ai-oracle-prices-10b-of-bonds-at-spreads-up-to-175bp-over-feb/
+- Malaysia: https://www.malaymail.com/news/money/2026/11/05/ringgit-extends-gains-at-close-after-bank-negara-decision-to-hold-opr-at-275pc/242114 , https://www.bnm.gov.my/-/monetary-policy-statement-05112026 , https://www.fxstreet.com/news/malaysian-ringgit-range-consolidation-view-against-us-dollar-commerzbank-202611061938
+- OPEC+: https://www.ogj.com/general-interest/economics-markets/news/55335746/opec-keeps-output-increase-on-hold-approves-new-quota-system , https://engineeringnews.co.za/article/opec-keeps-december-oil-output-targets-steady-ahead-of-tougher-call-for-2027-2026-11-02
+- Events of 27 November to 1 December: I could not find the S&P France result (due 27 November), the OPEC+ result (29 November) or Japan's intervention figure for 29 October to 26 November. The Desk must check all three before publishing, because each touches a calendar row or a new prediction.
+
+Status: complete. 14 blocking points.
