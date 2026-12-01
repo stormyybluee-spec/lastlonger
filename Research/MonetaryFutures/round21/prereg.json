@@ -1,0 +1,90 @@
+[
+ {
+  "id": "P21-01",
+  "event": "BLS revised Q3 2026 nonfarm business labor share is 53.0% or lower",
+  "date": "2026-12-08",
+  "desk": 55,
+  "market": null,
+  "market_source": "none found (R21B)",
+  "resolution_rule": "YES if the revised Q3 2026 figure in the BLS Productivity and Costs release of 2026-12-08 is 53.0 or lower, as printed to one decimal (53.0 counts as YES). If the release is late, wait up to 60 days, then void.",
+  "lane": "R21B",
+  "status": "open"
+ },
+ {
+  "id": "P21-02",
+  "event": "BLS first estimate of the Q4 2026 nonfarm business labor share is below 53.5%",
+  "date": "2027-02-28",
+  "desk": 75,
+  "market": null,
+  "market_source": "none found (R21B)",
+  "resolution_rule": "First BLS Productivity and Costs release with Q4 2026 (expected early February 2027). YES if below 53.5, as printed to one decimal. Exactly 53.5 is NO. If not published by 2027-02-28, wait up to 60 days, then void.",
+  "lane": "R21B",
+  "status": "open"
+ },
+ {
+  "id": "P21-03",
+  "event": "US corporate profits (with IVA and CCAdj) are 14.5% of GDP or more in Q4 2026",
+  "date": "2027-03-31",
+  "desk": 60,
+  "market": null,
+  "market_source": "none found (R21B)",
+  "resolution_rule": "First BEA release with Q4 2026 profits. Profits divided by nominal GDP for Q4 2026, rounded to one decimal. 14.5 counts as YES. If not published by 2027-03-31, wait up to 60 days, then void.",
+  "lane": "R21B",
+  "status": "open"
+ },
+ {
+  "id": "P21-04",
+  "event": "The financial sector's share of US domestic corporate profits is below 24.0% in Q4 2026",
+  "date": "2027-03-31",
+  "desk": 70,
+  "market": null,
+  "market_source": "none found (R21B)",
+  "resolution_rule": "Same BEA release as P21-03. Financial industries line divided by domestic industries line (with IVA and CCAdj), one decimal. 24.0 is NO. Late rule as P21-03.",
+  "lane": "R21B",
+  "status": "open"
+ },
+ {
+  "id": "P21-05",
+  "event": "The top 1% share of US corporate equities and mutual fund shares is 51.0% or higher in 2026:Q3",
+  "date": "2027-01-31",
+  "desk": 50,
+  "market": null,
+  "market_source": "none found (R21B)",
+  "resolution_rule": "Federal Reserve Distributional Financial Accounts, first file containing 2026:Q3 (top 0.1% plus the next 0.9%). 51.0 counts as YES. If not published by 2027-01-31, wait up to 60 days, then void.",
+  "lane": "R21B",
+  "status": "open"
+ },
+ {
+  "id": "P21-06",
+  "event": "PNB declares an ASB distribution for financial year 2026 of 5.75 sen per unit or more",
+  "date": "2026-12-31",
+  "desk": 65,
+  "market": null,
+  "market_source": "none found (R21B)",
+  "resolution_rule": "Total ASB distribution per unit including any bonus, as announced by PNB. 5.75 counts as YES. If not announced by 2026-12-31, wait up to 60 days, then void.",
+  "lane": "R21B",
+  "status": "open"
+ },
+ {
+  "id": "P21-07",
+  "event": "EPF declares a 2026 dividend of 6.00% or more on conventional savings",
+  "date": "2027-05-31",
+  "desk": 60,
+  "market": null,
+  "market_source": "none found (R21B)",
+  "resolution_rule": "Conventional savings dividend rate as announced by EPF. 6.00 counts as YES. Void if not announced by 2027-05-31.",
+  "lane": "R21B",
+  "status": "open"
+ },
+ {
+  "id": "P21-08",
+  "event": "The five platform firms' self-filed federal lobbying spending for 2026 exceeds their 2025 total of USD 76.9 million",
+  "date": "2027-02-20",
+  "desk": 55,
+  "market": null,
+  "market_source": "none found (R21B)",
+  "resolution_rule": "Lobbying Disclosure Act filings for Meta, Alphabet (Google Client Services), Amazon, Apple and Microsoft, latest amendment per quarter, self-filed expenses only, summed by the desk. Exactly 76.9 million is NO. If any Q4 2026 filing is missing on 2027-02-20, wait up to 60 days, then void.",
+  "lane": "R21B",
+  "status": "open"
+ }
+]
