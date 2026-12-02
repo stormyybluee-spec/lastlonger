@@ -16,6 +16,8 @@ The Desk was last updated on 2026-12-01 with facts as of 2026-11-26 (Round 20). 
 
 Round 21 (2026-12-02) added a "who gets paid" panel to the Desk: labor share, pay and profit shares of GDP, real wages, income from owning, ownership concentration, and Malaysia. Each record there states its definition. Its measures of the military, tech and finance sectors show size and influence spending, not control.
 
+Round 23 (2026-12-02) caught the Desk up on summits and trade from 1 October to 2 December 2026, including the Xi, Putin and Trump meeting of 19 November in Shenzhen. It separates what was agreed, announced and proposed.
+
 Do not quote an Intelligence finding as if it were a Fundamentals rule.
 
 ## How to use this for a new question
