@@ -1,10 +1,22 @@
 # REDTEAM_R23: blind red team of the Round 23 Desk draft
 
-Read only FRAME_R23.md, DRAFT_R23.md, DESK_EDITS.md and prereg.json. Web checks run on 2026-12-02. Not advice. Work in progress, saved after each section.
+Read only FRAME_R23.md, DRAFT_R23.md, DESK_EDITS.md and prereg.json. Web checks run on 2026-12-02. Not advice.
 
 ## 1. Verdict (would you publish, blocking points)
 
-Pending, see section 2.
+Do not publish yet. Publish after five fixes. Most fixes are short additions, not rewrites.
+
+The core is sound. The owner's question is answered early and fairly: the Xi, Putin and Trump meeting in Shenzhen on 19 November 2026 is confirmed by the three governments' texts, the four points of the declaration match the published text, and no ASEAN and Russia meeting in China was found. The draft separates agreed, announced and proposed in the summit items and says clearly what the Shenzhen text left out (trade, tariffs, currencies, sanctions, Ukraine, Iran). The local-currency MoU of 13 November, the 9 November MOFCOM extension, the 25 November USTR proposal, the 16 November chip rule and the 1 December ACFTA 3.0 date all check out against outside sources.
+
+Blocking points (5):
+
+1. RT-01. The Iran war, the US blockade of Iranian oil and the Brent swing (about $118 in late October to $92.57 on 9 November) are missing, and the three-way fuel clause is read as a Russian fuel story without that context.
+2. RT-02. The Section 301 proposal is reported without the "net of" rule. Malaysia's "up to 18%" counts the 10% already paid, but the draft and D04 invite readers to add them. The comparison with the EU and Japan is not like for like, and Malaysia's peers are missing.
+3. RT-03. Malaysia's 10% forced-labour tariff is in court (argued 30 September, no ruling yet), and the 3 November US midterms changed control of Congress. The draft presents the tariff as open-ended and does not mention either.
+4. RT-04. The chip licence rule is described without its exemption for US-headquartered buyers (monthly reports instead of licences), which overstates the burden on Malaysia.
+5. RT-05. P23-08 (45%) ignores the Section 305 time limit, and P23-12 is close to trivially easy.
+
+Also important but not blocking: the April 2025 heavy rare earth controls remain, a 27 January 2027 gallium and germanium date is missing, the 9 October EU and China understanding is missing, the EU price cap was fixed in July, and several figures mix measures (SWIFT, Russia, refunds). See section 3.
 
 ## 2. Blocking points
 
@@ -26,4 +38,126 @@ Pending, see section 2.
 - The draft names only Malaysia, China and five rich economies. A Malaysian reader needs the peers: Thailand, Indonesia, Cambodia also up to 18% (fallback 25%), Singapore up to 20% (down to 10% with a deal), Vietnam up to 35% (down to 20% with a deal), India up to 25%, Bangladesh 18%. Mexico and Norway got no proposal. Malaysia sits with its peers, not behind them.
 - Fix: Add one plain sentence in R23-6 and R23-8: "The 18% is a total that already counts the 10% Malaysia pays now. If it is applied in full, Malaysia's general rate would rise from 10% to 18%." Add the peer list as a short table. Reword D04 to "10% now. Proposed total up to 18% (counting the 10%), fallback 25%". State the Section 232 exemption. Fix the China line.
 - Sources: https://www.troutman.com/insights/section-301-overcapacity-tariffs-ustr-puts-numbers-on-proposed-duties-for-14-economies/ , https://www.hklaw.com/en/insights/publications/2026/11/ustr-proposes-tariffs-following-14-section-301 , https://www.jdsupra.com/legalnews/ustr-proposes-section-301-overcapacity-9307148/
+
+### RT-03. Malaysia's 10% tariff is under a court challenge, and Congress changed hands, but the draft calls the tariff open-ended
+
+- Where: R23-6 ("no time limit once in force"), R23-7, R23-8 ("plan for 10% now"), measures table ("No end date"), DESK_EDITS D01 and D04.
+- Problem 1, the court: the Section 301 forced-labour tariffs on 60 economies (the 10% Malaysia pays) were challenged at the Court of International Trade (CIT) by businesses from 24 July 2026 and by a group of 25 US states. The court heard oral argument on 30 September 2026 in "In re Section 301 Forced Labor Cases". As of the latest reports found, no ruling had been issued and the duties were still collected. A ruling could come any week. The draft tells the reader the IEEPA story in detail and then presents the replacement tariff as settled. That repeats the pattern the draft itself describes (a tariff falls in court, another law is used) without telling the reader the new one is also in court.
+- Problem 2, Congress: on 3 November 2026 the Democratic Party won control of both the House and the Senate, as reported by AP and NPR, with the new Congress sitting from January 2027. The draft does not mention the midterm elections at all. Congress has the power over tariffs that the Supreme Court pointed to. This does not mean any change will happen, but it is a dated fact a reader needs before reading "no time limit once in force".
+- Fix: Add two sentences to R23-7: "Businesses and 25 US states have challenged the forced-labour tariffs in the CIT. The court heard the case on 30 September 2026 and had not ruled by 2 December." Add one sentence on the midterm result with its date, in neutral words. Change "No end date" to "No end date set. Court ruling pending". Add the ruling to the dated tests and consider a prediction on it.
+- Sources: https://shopappy.com/trade/tariffs-customs/cit-forced-labor-tariffs-hearing-ruling (hearing 30 September, no ruling, duties still collected), https://clearinghouse.net/case/48410/ (docket 1:26-cv-03345), https://supplychaindive.com/news/25-states-sue-trump-over-section-301-forced-labor-tariffs/826908 , https://www.opb.org/article/2026/11/04/2026-midterms-democrats-win-the-senate/ (midterm result).
+
+### RT-04. The chip licence rule is described without its US-company exemption, which overstates the burden on Malaysia
+
+- Where: Lead, R23-9, measures table, DESK_EDITS D04 ("Advanced AI chips to Malaysia need a US licence since 2026-11").
+- Problem: The 16 November BIS interim final rule (in force 19 November) does require a licence for advanced chips to or within Indonesia, Malaysia, Singapore, Thailand and Brazil. But the licence is not needed when the end user, or its ultimate parent, is headquartered in the US. Those shipments need monthly reports to BIS instead. Many of the large data centre projects in Malaysia are built for US-headquartered firms, so for them the change is a reporting duty, not a licence. The draft's line "Data centre projects in Malaysia should allow time for US licences" is therefore too broad. The rule also has a public comment deadline of 19 January 2027 and a 90-day window for existing remote-access services, which belong in the dated tests.
+- Fix: Add: "The licence is not needed if the buyer, or its parent company, is headquartered in the US. Those sales must be reported to the US every month instead." Change D04 to "need a US licence since 2026-11-19, unless the buyer is a US-headquartered firm". Add 19 January 2027 to R23-18 and the timeline.
+- Sources: https://www.gtlaw.com/ar/insights/2026/11/bis-interim-final-rule-targets-remote-access-to-advanced-semiconductors-rescinds-ai-diffusion-rule , https://www.beri.net/article/bis-remote-access-rule-ai-chips-12-million-tpp-data-center-license-singapore-malaysia-indonesia-thailand-brazil-monthly-reporting-gpu-capacity-contracts
+
+### RT-05. Two predictions ignore facts that move them a lot
+
+- P23-08 (final Section 301 overcapacity tariff on Malaysia in effect by 30 June 2027, Desk 45%): USTR announced "affirmative determinations" on 25 November 2026. Under Section 305 of the Trade Act, action must be put in place within 30 days of a determination, with a delay of at most 180 more days. If the 25 November notices start that clock, the latest date is about 23 June 2027, a week before the deadline in the question. If USTR treats only a later final notice as the determination, the statute still requires determinations within 12 months of the 11 March 2026 start, so by about 11 March 2027, and the outer limit moves to about October 2027. The Desk should say which reading it uses. A deal with Malaysia would most likely set a rate (the proposal itself ties the lower rate to the signed deal), not 0%. So the base case is YES unless USTR suspends, sets 0%, or the courts intervene. 45% needs a stated reason (for example, an expected suspension or a court ruling) or should rise. The draft gives no reasoning at all for 45%.
+- P23-12 (Malaysia's exports to the US in January to March 2027 above the same months of 2026, Desk 80%): exports to the US rose 73.0% in January to October and 107.8% in October alone, and the January to March 2026 base was before most of that rise. The question is close to trivially easy. Either keep it and say so, or set a harder bar (for example, growth of 25% or more) so it tests the Desk's claim that US policy is the main risk. Note one real risk the draft does not name: a stronger ringgit (about 4.04 per dollar on 5 November) lowers ringgit values of dollar sales.
+- Fix: Give one sentence of reasoning for each probability, revise P23-08 or explain the low number, and harden or label P23-12.
+- Sources: Section 305(a) of the Trade Act of 1974, 19 U.S.C. 2415, https://www.law.cornell.edu/uscode/text/19/2415 , https://www.hklaw.com/en/insights/publications/2026/11/ustr-proposes-tariffs-following-14-section-301 ("affirmative determinations"), https://newswav.com/article/ringgit-climbs-as-bnm-holds-opr-at-2-75-A2611_caAG61 (ringgit about 4.04 to 4.05 per dollar on 5 November, as reported).
+
+## 3. Non-blocking notes
+
+N-01. Rare earths, what stays controlled (R23-5, measures table). The 9 November MOFCOM extension pauses the October 2025 controls. China's April 2025 controls on seven medium and heavy rare earths (including terbium, dysprosium and yttrium) stay in force. "Covering rare earth items" reads as if all rare earth controls are paused. Add one sentence. Source: https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027
+
+N-02. A second China date is missing. On 26 November China extended its suspension of the gallium and germanium export ban to the US until 27 January 2027, as reported. Add it to R23-18 and the timeline, since it is not the same date as the 10 January truce. Source: https://source.benchmarkminerals.com/article/china-extends-pause-on-rare-earth-and-battery-export-controls-until-2027 (related item on the same page)
+
+N-03. A missed EU deal in the window. On 9 October 2026 the EU and China announced a preliminary understanding after trade talks in Beijing: lower Chinese tariffs on some EU goods, steps on rare earth supply, and, per the EU, a cut of up to half of Chinese electric and plug-in hybrid car imports into the EU. China's commerce ministry called it "an understanding" on hybrid cars. Nothing was signed. Next steps: a video meeting in January and a ministers' meeting in March 2027. This belongs in the measures table as "announced". Source: https://www.bnnbloomberg.ca/business/international/2026/10/09/eu-and-china-strike-interim-trade-deal-that-could-cut-chinese-hybrid-exports-eu-envoy-says/
+
+N-04. Japan is almost absent. China's dual-use export limits on Japan, in place since January 2026, sit outside the US and China truce, and a Reuters timeline reports a new seafood procedure dispute on 19 November. Japan's Prime Minister Takaichi attended the EAS and the Quad in Manila and APEC in Shenzhen. One neutral line would cover the frame's "Japan" item. Sources: https://www.internazionale.it/ultime-notizie-reuters/2026/11/19/how-japan-pm-s-taiwan-remarks-sparked-a-year-long-rift-with-china , https://www.mofa.go.jp/a_o/rp/pageite_000001_01932.html
+
+N-05. EU price cap (R23-13, measures table). The draft says later changes "could not be confirmed". The EU's 21st sanctions package of 23 July 2026 kept the cap at $44.10 and resumed the review from mid-July 2027. Replace the hedge with the fact. Sources: https://www.whitecase.com/insight-alert/eu-adopts-21st-sanctions-package-against-russia , https://www.themoscowtimes.com/2026/07/23/eu-agrees-21st-sanctions-package-against-russia-a93317
+
+N-06. Exchange rates are missing from a page about the dollar. In November the yuan reached its strongest level against the dollar in more than four years (central rate 6.7118 on 18 November, as reported), and the PBoC raised the foreign exchange reserve requirement ratio from 4% to 6% from 15 November to slow the rise. The ringgit was about 4.04 per dollar on 5 November when BNM held its policy rate at 2.75%. One short paragraph would ground "the dollar's role" in prices, not only in texts. Sources: https://tradingeconomics.com/china/currency/news/597478 , https://www.bnm.gov.my/-/monetary-policy-statement-05112026
+
+N-07. SWIFT figures (R23-15). "Another summary gave a lower figure, so read the payments share as about 2% to 3%" mixes two measures. SWIFT publishes a headline share (3.13% in January 2026) and a share that leaves out payments inside the euro area (2.42% in January 2026). Name both, and give the peak of 4.7% in July 2024 for scale. P23-11 already uses the headline figure, so the text should too. Sources: https://www.piie.com/blogs/realtime-economics/2026/has-chinese-yuans-rise-global-usage-hit-wall , https://www.swift.com/products/global-currency-tracker
+
+N-08. Russia's currency mix (R23-14). "Mostly in roubles" rests on the 69% figure, which is for exports to Asia in August. The 22% yuan figure is for all exports and its month is unclear. These are not like for like. Write "In trade with Asia, about 69% is now settled in roubles (August data, as reported). For all exports, the yuan share fell to about 22%." and soften the headline to "More in roubles".
+
+N-09. Refund numbers (R23-7, D01). "$128.4 billion, with interest" is set against "about $166 billion in total", which is duty without interest. Say "about $128 billion including interest had been sent to the Treasury for payment, against about $166 billion of duties collected". "Sent for payment" is not "paid". D01 also says Section 301 tariffs "replaced them", where "them" reads as the IEEPA tariffs. They replaced the Section 122 tariff, which the CIT had held unlawful in May 2026 and which ended on 24 July, as reported. Source: https://shopappy.com/trade/tariffs-customs/cit-forced-labor-tariffs-hearing-ruling
+
+N-10. ACFTA 3.0 (R23-10). The draft tells firms to "check whether their country has finished its legal steps". For the main reader the answer is known: Malaysia notified on 30 January 2026 and is among seven ASEAN members reported as done. Say so. Also, no confirmation dated after 1 December was found, so "entered into force" should read "was set to enter into force on 1 December, as announced on 16 November", unless the lane holds a notice dated 1 December. Sources: https://news.cgtn.com/news/2026-11-16/China-ASEAN-FTA-3-0-upgrade-protocol-to-take-effect-on-Dec-1-1S7uvBqOK1q/p.html , https://www.nationthailand.com/business/trade/40069344
+
+N-11. CPTPP (R23-18). Preparatory talks with Indonesia, the Philippines and the UAE were agreed on 26 June 2026. The red team found no text for the 27 November Hanoi step. Say exactly what was new in Hanoi (for example, formal accession working groups), or the item reads as a repeat of June. Source: https://www.gov.uk/government/publications/cptpp-joint-ministerial-statement-from-the-10th-commission-meeting-26-june-2026
+
+N-12. G20 context (R23-17). The host did not invite South Africa, a G20 member, and invited Poland, per reports. State it neutrally, since it bears on "the G20 split". Also, Shenzhen was reported as the third Trump and Xi meeting of 2026, and Miami would be the fourth. "One meeting is not a trend" fits the three-way meeting, not the US and China leaders' channel, which is now frequent. Sources: https://www.pbs.org/newshour/politics/trump-says-hes-barring-south-africa-from-participating-in-next-years-g20-summit , https://www.dailywire.com/news/trump-xi-barely-finish-state-visit-before-booking-two-more-meetings
+
+N-13. Abu Dhabi (R23-13). Reports say the 10 and 11 November round agreed a large prisoner exchange, with no deal on the main issues, and that US envoys then went to Moscow. "No breakthrough" is right, but the one agreed item should be listed under "agreed". Source: https://saudigazette.com.sa/article/666189/world/abu-dhabi-talks-end-with-russia-ukraine-deal-on-prisoner-swap
+
+N-14. Leaders' own words. The draft quotes Ushakov, Peskov, China's Foreign Ministry and MITI, but none of the three leaders. For balance, add one short neutral quote from each: Xi on 18 November that China and Russia should "lead" a move to a multipolar world, Putin calling the talks "very frank", Trump calling the meeting historic and saying Tehran cannot have a nuclear weapon. Sources: https://aljazeera.com/news/2026/11/18/president-xi-says-russia-and-china-should-lead-push-to-multipolar-world , https://www.aljazeera.com/amp/news/2026/11/19/groundbreaking-trump-xi-putin-summit-five-key-takeaways
+
+N-15. BRICS. The frame lists BRICS, and the draft is silent. Add one line: no BRICS leaders' meeting fell in the window. The 18th summit was in New Delhi on 12 and 13 September 2026. Source: https://newsonair.gov.in/india-to-host-18th-brics-summit-on-sept-12-13-in-new-delhi/
+
+N-16. Items the red team could not confirm from open sources: the ASEAN and Russia plan of action for 2026 to 2030, Lavrov as Russia's representative at the 17 November EAS, the MITI statement of 26 November (19% target, Q1 2027), the Anwar quotes, and the Peskov and Ukrainian negotiator quotes. These are not shown wrong. The lanes should hold a primary link for each before print, because they carry the owner's question and the Malaysia lines.
+
+N-17. Timeline table. Five rows fall before the window (2025-10-26, 2026-02-20, 2026-06-18, 2026-07-24, 2026-08-07). Mark them "background" so the reader does not count them as window events. Add 2026-11-03 (US midterms), 2026-11-09 (Brent at $92.57), 2026-11-26 (gallium and germanium pause), 2027-01-19 (chip rule comments) and the pending CIT ruling.
+
+N-18. Prediction rules, small points. P23-07: the US side items (Affiliates Rule pause, ship fees) are "as reported" in R23-5, so name the US notice that sets their 10 January end, or the rule may be hard to test. P23-09: under the "net of" reading the general rate is at most 18% unless the fallback is used, so 70% looks low unless the Desk expects the fallback or a court change. Say which. P23-02: 85% against a market at 96.5% is fine, but the stated reason (no Beijing confirmation) is weak, since China often confirms only a few days before. P23-01 and P23-03 are consistent with each other. P23-04, P23-05, P23-06, P23-10 and P23-11 look reasonable, with clear boundary and late rules. None is impossible.
+
+## 4. Five voices
+
+A Malaysian student (18, English as a second language): "I understood the answer to the owner's question in the first lines, and I liked that. But I got lost in the letters: IEEPA, CIT, CBP, OFAC, BIS, USTR, ART, DEFA, LCT, ACFTA, CEPA, CPTPP, HTS. When I read '10% now' and 'up to 18% proposed', I added them and got 28%. Nobody told me that is wrong. And petrol prices are the news my family talks about, but this page says almost nothing about oil."
+
+A Malaysian exporter (electronics parts, ships to the US): "Three things I need are missing or blurred. First, is the 18% on top of my 10% or instead of it? Second, the 10% itself is in court, and I read that elsewhere, not here. Third, the chip licence: my main buyer is a US company, so I may only need monthly reports, not a licence. Tell me the peer rates too. If Thailand and Indonesia face the same 18% and Vietnam faces 35%, my position looks different from what 'Malaysia up to 18%' alone suggests."
+
+A US trade analyst: "The Section 301 section is close, but it skips the parts that decide outcomes: the 'net of' rule, the Section 232 exemption in the non-China notices, the China rate stacking on the 2018 tariffs, the Section 305 clock, and the pending forced-labour case. Also say that a new Congress sits in January. None of this predicts a result, but it sets the limits. P23-08 at 45% looks out of line with the statute unless you expect a suspension."
+
+A Chinese economist: "The text is mostly fair and quotes our Foreign Ministry correctly. Two gaps. The truce pause does not cover the April 2025 heavy rare earth controls, so do not suggest all controls are off. And the yuan's move to a four-year high against the dollar, with the PBoC slowing it, is a real fact about currencies in this window that the page leaves out, while it spends space on the yuan's SWIFT share. Also, describing the fuel point as mainly about Russian fuel is one reading of a text that speaks of supply 'for the benefit of all nations'."
+
+A skeptic of the Desk: "Every item ends at the same place: the dollar's anchors stay, energy matters, routes change. The fuel clause gets read as a Russian energy story because that fits. The claim that export-control clauses keep partners on 'dollar rails' is asserted, not shown. And the biggest energy event of the year, a war with a naval blockade and oil above $100 for months, is nearly invisible, which is odd for a Desk that says energy takes gold's old job. Either the Desk tests its thesis against that event, or it should say why it leaves it out."
+
+## 5. Flattery check, both directions
+
+Toward the Desk's answer (fitting events to "energy takes gold's old job" and "the rails change while the anchors stay"):
+
+- The fuel clause. R23-2 and R23-13 read the three-way text as pointing to "more acceptance of Russian refined fuel". The text does not name Russia or any buyer, and it was adopted during a Middle East supply shock. This is the clearest case of reading an event to fit the energy theme. See RT-01.
+- "US market access pulls partners into US export controls, which keeps their trade tied to US rules and dollar rails" (R23-6, R23-16, confidence 65). The first half is shown (the Malaysia deal text, the chip rule). The second half, the link to dollar rails, has no evidence in the draft. Export controls govern goods, not the currency of payment. Either cite evidence or cut "and dollar rails".
+- "Energy is now a bargaining chip inside deals... priced in dollars" (R23-16, 55). Malaysia's LNG intention and one clause are thin support. The draft is honest that the pledges are not binding, which is good. Keep 55 or lower it, and add the blockade as a stronger, if different, example of energy used as leverage.
+- "None of this replaces the dollar. It changes the routes around it" (Lead). The routes evidence is small: one MoU with no volume target, one swap, CIPS volumes that are not shares. The line is fair as a summary, but it should not be the headline takeaway of a round whose main money news was tariffs, chips and oil.
+
+Away from the Desk's answer (over-correcting):
+
+- The draft repeats "one meeting is not a trend" and "one month is not a trend" often. That is fine for the three-way meeting, but it under-reads the US and China leaders' channel (third meeting of the year, a fourth planned) and Malaysia's export data (ten months in the same direction). The draft partly says this for exports. Say it for US and China too.
+- Gold gets confidence 45 with "no text mentions gold". That is honest. The draft does not over-correct here.
+- Overall: the draft does not hide evidence against the Desk on currencies (it reports the yuan's flat SWIFT share and the rouble shift away from the yuan, which cuts against a "yuan replaces dollar" story). The main tilt is in the energy reading, plus the omission of the Iran war, which would have tested the energy thesis in both directions.
+
+Owner's recollection, graded:
+
+- The grade is fair in tone. It confirms the three-way meeting with dates, place and texts, and it says plainly that an ASEAN and Russia agreement to meet in China was not found. It names the closest real events. It does not flatter or scold.
+- One improvement. The owner wrote one sentence: "ASEAN and Russia agreed to meet in China, a trilateral talk between Xi, Putin and Trump." A plausible reading is one memory, not two: that Russia and the US agreed to meet in China in a three-way talk with Xi. China announced the meeting on 16 November and it took place on 19 November, 13 days before the owner's message. On that reading the memory is right on the event, the place and the timing, and "ASEAN" is the only slip. The draft should give this reading in one sentence and credit the timing. "That is a common and fair mistake" can then become "Most of what you remembered is right".
+- The search shows no ASEAN and Russia meeting in China in the window. Source: https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/18/xi-putin-meet-ahead-of-historic-trump-trilateral-summit
+
+Fairness of wording:
+
+- Most wording is neutral. Governments are named as actors, and quotes are attributed.
+- "Kind words on peace and fuel" (R23-2, ordinary person) is an evaluation. Use "A short text on peace, fuel, courts and nuclear risk".
+- "China also says the US promised that duties would not exceed 20%" sets China's claim against no US source. The USTR proposal itself says it accounts for the 20% rate in the Kuala Lumpur arrangement. Cite that, so neither side is left as the only voice.
+- The Iran item, when added, must use the same neutral rule: name the governments and what each said, and give no blame to any people, nation or faith.
+
+## 6. Clarity notes
+
+C-01. The single most important number for the main reader is hidden. Put a short box near the top: "Malaysia and the US, in one look: tariff today 10% (in court). Proposed total up to 18%, counting the 10% (fallback 25%). Chips under Section 232 are left out. Malaysia aims for 19% or less. Decision expected early 2027." This is more useful than any summit line.
+
+C-02. Too many short forms. Count in the draft: more than 20 (IEEPA, CIT, CBP, OFAC, BIS, USTR, MOFCOM, PBoC, BNM, DOSM, MITI, ART, DEFA, LCT, ACFTA, CEPA, CPTPP, EAS, APEC, HTS, CIPS, E&E, ICC, GL). Each is spelled out once, but an 18-year-old reading in a second language will forget them. Add a small glossary at the end of the page, and in the body use plain names where possible ("the US trade office" for USTR, "the US trade court" for CIT, "the US export control office" for BIS).
+
+C-03. Unexplained labels. "(H0, confirmed, 95)" and "(H1, plausible, 65)" appear in every heading with no key. Explain once what H0 and H1 mean and what the number is (confidence that the answer is right).
+
+C-04. Long sentences with stacked clauses, for example R23-6 paragraph 2 (China's four rates in one sentence) and R23-7 paragraph 2. Break each into one fact per sentence. Use a small table for the 14 economies (see RT-02).
+
+C-05. Order. The page leads with the summit because the owner asked about it, which is right. But the summit group has four items and the money news (tariffs, chips, oil) comes later. Suggest: keep R23-1 and R23-3 (the owner's answer), merge R23-2 and R23-4 into one "what the summits agreed" item, then move straight to Malaysia and tariffs. Add the oil item (RT-01) before the Russia group.
+
+C-06. Items to cut or shrink. R23-13's Lukoil licence detail (GL 131L) is a narrow legal step with little meaning for the reader. Keep one line. R23-17 and R23-18 repeat the timeline and the prediction table, so shorten them to the three or four dates that matter most and point to the tables.
+
+C-07. "Agreed, announced, proposed". R23-2 does this well. Use the same three words in every item and in the measures table "Stage" column, so the reader learns one scale. Today the table mixes "in force", "signed", "adopted", "issued", "applied provisionally", "substantially concluded" and "announced by China". Map each to one of: in force, signed, agreed, announced, proposed.
+
+C-08. The ordinary person lines. Several say "no change for you". With oil prices, the ringgit and the possible tariff changes, some of them should say what a reader might notice (fuel prices, prices of imported goods, factory jobs) while keeping the not-advice line.
+
+C-09. Dates. Use one style. The draft mixes "19 November 2026", "2026-11-19" and "11-19" (in D02). For this reader, "19 November 2026" is clearest in text, and the ISO style can stay in tables.
+
+C-10. Style rules. The red team found no em-dashes, en-dashes or semi-colons in the draft text read. Keep it that way in the new items.
 
