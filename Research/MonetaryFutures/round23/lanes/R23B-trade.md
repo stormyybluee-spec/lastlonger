@@ -1,7 +1,7 @@
 # R23B: Trade deals, tariffs, payments and settlement (1 October to 2 December 2026)
 
 Lane R23B, Round 23. As-of date 2026-12-02. General education, not advice.
-Status: IN PROGRESS. Sections are filled one by one.
+Status: complete for this round. Primary sources were opened where noted. Rows marked plausible or unverified rest on secondary reports.
 
 ## 1. US and China: the truce
 
@@ -20,7 +20,7 @@ What is new in the window
 - 26 Nov 2026. China's foreign ministry spokesperson Guo Jiakun said tariff wars serve no one and differences should be settled by consultation, and Beijing said it could take "necessary measures".
 
 What happens next
-- 10 Jan 2027: both sides' pauses lapse unless extended again. Past pattern: every cliff so far was rolled over a day or two before it hit (10 Nov 2025 to 10 Nov 2026, then to 10 Jan 2027).
+- 10 Jan 2027: both sides' pauses lapse unless extended again. Past pattern: each cliff so far was rolled before it hit. The one-year pause to 10 Nov 2026 was extended to 10 Jan 2027. Bessent first signalled this around 23 to 24 Sep 2026, and the formal notices came on 5 to 9 Nov 2026. No extension beyond 10 Jan 2027 had been announced by 2 Dec 2026.
 - 5 Jan and 25 Jan 2027: the Section 301 overcapacity docket. A final China rate above 20% all-in would test China's stated "20% ceiling" and the truce.
 - About 18 Jan 2027: comments close on the BIS remote-access rule (estimate, 60 days from publication).
 
@@ -158,10 +158,139 @@ Latest data: October 2026, released by DOSM and MITI on 20 November 2026 (MITI p
 - Reading. Malaysia's export boom is an AI chip boom routed through the US and Taiwan. That makes it very exposed to one sector and to US tariff policy, but the chip exclusion has so far protected the biggest flow.
 
 ## 8. What it means for the Desk, and front-page claims at risk
-(pending)
 
-## 9. Proposed predictions
-(pending)
+Theme grades (confidence is the Desk's 0 to 100 scale)
+
+1. The dollar's role. US-China truce, Section 301 rebuild, ARTs.
+- Reading: the US uses market access to pull partners into its export-control system (Malaysia's ART pledge to "align" with US controls, the 16 Nov chip-licence rule for five countries). This ties allies' trade to US rules and dollar rails. It does not push them out. Confidence 65.
+- Shows it matters: a partner ratifies an ART with the export-control clause, or Malaysia issues licences that track the BIS rule. Shows it does not: ASEAN members refuse ART terms and still get the low Section 301 rate.
+
+2. Payment rails. ASEAN LCT MoU, CIPS volumes, China-Oman swap, Russia's rouble shift.
+- Reading: local-currency pairs keep growing, but in small steps. The yuan's global SWIFT share stays near 3%. Russia shows that sanctions can push trade out of the yuan as well as out of the dollar. Confidence 70 that this stays incremental to 2028.
+- Shows it matters: a published LCT volume for the four-bank framework, or yuan above 4% of SWIFT payments for three months. Shows it does not: yuan share flat near 3% and no LCT volume data through 2027.
+
+3. Energy. Purchase pledges (Malaysia LNG up to 5 million tonnes a year, China coal 10 million tonnes a year in 2027 and 2028), the Russian price cap, Lukoil asset sale.
+- Reading: energy is being used as a bargaining chip inside trade deals, priced in dollars. Supports the "keep energy priced in dollars" line. Confidence 55, because the pledges are non-binding.
+- Shows it matters: customs data show the pledged LNG or coal flows. Shows it does not: pledges stay on paper.
+
+4. Gold. No direct trade item in the window.
+- Reading: sanctions-driven shifts in settlement (Russia) and US secondary sanctions keep the motive for central banks without a Fed line to hold gold (R5 finding). Confidence 45, indirect.
+- Shows it matters: new buyers among sanctioned or tariff-hit states. Shows it does not: central bank buying slows while trade frictions rise.
+
+5. Malaysia. Record exports, chip-licence rule, Section 301 proposal, ACFTA 3.0, ASEAN LCT MoU.
+- Reading: Malaysia is a winner of the AI chip trade but now sits inside two US control systems at once (chip licences and Section 301 rates). It hedges with China (ACFTA 3.0 from 1 Dec 2026, PBoC swap RMB220 billion) and with ASEAN local currencies. Confidence 75 that US trade policy, not China, is the main near-term risk to Malaysia's exports.
+- Shows it matters: a final Malaysian Section 301 rate above 19% all in, or a fall in E&E exports to the US after a chip-tariff step. Shows it does not: semiconductors stay excluded and exports to the US keep growing in Q1 2027 data.
+
+Front-page claims these facts may overtake (checked against the live site/index.html and round20/DESK_NOW.md)
+1. Trump card, "Foreigners fund the state" row: "Replacement tariffs left an effective rate near 7%, with up to about $175B of refunds owed." Overtaken in part. Section 122 ended on 24 July 2026 and Section 301 forced-labour tariffs of 10% to 12.5% replaced it. CBP had sent $128.4 billion of refunds to Treasury by 5 Nov 2026 out of an estimated $166 billion. The 7% rate is now unverified. Suggested wording: "Section 301 tariffs of 10% to 12.5% replaced them in July. About $128B of refunds had been sent for payment by 5 November."
+2. Calendar: "2027-01-10 China's export-control pause ends unless renewed again." Still true, but incomplete. Add: 5 Jan 2027 Section 301 comment deadline and 25 Jan 2027 hearings on new US tariffs on China and 13 other economies, and the 16 Nov BIS chip rule.
+3. China lever text: "mBridge has handled about $55 billion in total." Not overtaken, but this lane found no official source for the figure. Suggest tagging it "as reported, unofficial".
+4. R20C-42 "no new ASEAN local-currency settlement item." Overtaken by the 13 Nov 2026 four-central-bank LCT MoU (BNM, BI, BOT, BSP).
+5. Malaysia block on the front page names the ringgit and rates but not trade. Gap, not an error: add the October record exports (RM239.2 billion, up 61.1%), the 10% US tariff in force, the proposed up to 18%, and the chip-licence rule.
+6. Trump card line "tariffs that change legal basis rather than vanish". Confirmed again by the 25 Nov Section 301 proposals. Keep.
+7. "Weaker dollar against the yen and yuan (6.67, a 4-year high)". Not checked by this lane.
+
+
+## 9. Proposed predictions (December 2026 to June 2027)
+
+General rules for all items. Times are as stated in the official document. "Official" means a government notice, Federal Register entry, ministry statement or central bank release. A press report alone does not resolve an item. Late rule: if the deciding document is published after the deadline but is dated on or before it, the document date counts, provided it is published within 14 days after the deadline. Otherwise the item resolves on what was public at the deadline.
+
+P23B-1. US and China truce rolled again
+- Claim: before 11 January 2027 (00:00 Beijing time), both governments officially extend, or replace with a longer arrangement, China's suspension of its extra 24% tariff and its export-control pause, and the US pause of its Section 301 ship fees and its Affiliates Rule.
+- Desk probability 80%. Reason: every earlier cliff (November 2025, November 2026) was rolled shortly before it hit, and both sides kept a working channel (Board of Trade, 13 Nov).
+- Market: Kalshi "Will the US and China extend their trade truce again?", before 11 Jan 2027: 85% Yes, before 1 Jan 2027: 61% Yes (aggregator snapshot dated 2 Dec 2026, very thin volume).
+- Resolution: YES if notices from both sides exist by the deadline. A one-sided extension resolves NO unless the other side confirms by the deadline. Boundary rule: an extension of only part of the package (for example rare earths but not the 24% tariff) resolves NO.
+
+P23B-2. Final US overcapacity tariff on Malaysia in force
+- Claim: by 30 June 2027, a final Section 301 overcapacity tariff on Malaysian goods has an effective date on or before 30 June 2027 in the Federal Register.
+- Desk probability 45%. Reason: hearings start 25 January and USTR says months away. MITI expects a decision in Q1 2027, but a negotiated deal could delay or replace it.
+- Market: none found.
+- Resolution: YES on a Federal Register notice of final action covering Malaysia with an effective date in range. Boundary rule: a final rate of 0% or a suspension resolves NO.
+
+P23B-3. Malaysia keeps the 19% ceiling
+- Claim: on 30 June 2027 the combined Section 301 rate (forced labour plus overcapacity) on general Malaysian goods not under Section 232 is 19% or less.
+- Desk probability 70%. Reason: today it is 10%, and even if the overcapacity layer arrives, the ART path offers a capped rate. Risk is the 25% fallback.
+- Market: none found.
+- Resolution: read from the HTS chapter 99 headings in force on 30 June 2027. Boundary rule: exactly 19.0% resolves YES. Product-specific rates above 19% do not count if the general rate is 19% or less.
+
+P23B-4. Vietnam signs its ART
+- Claim: the US and Vietnam sign an Agreement on Reciprocal Trade by 31 March 2027.
+- Desk probability 65%. Reason: Vietnam's Prime Minister said on 27 Nov 2026 talks are "essentially concluded", and a deal cuts the proposed rate from 35% to 20%.
+- Market: none found.
+- Resolution: YES on a White House or USTR statement that the agreement was signed. Boundary rule: a "substantial conclusion" joint statement (as with Thailand on 17 Nov) resolves NO.
+
+P23B-5. EU and India sign their FTA
+- Claim: the EU and India sign their free trade agreement by 31 January 2027.
+- Desk probability 75%. Reason: signing is reported for 16 December 2026 in Brussels, but the date is from media, not official sources.
+- Market: none found.
+- Resolution: YES on a Commission or Indian commerce ministry release of the signature. Boundary rule: initialling or a political declaration resolves NO.
+
+P23B-6. China lets its pause lapse
+- Claim: at any time before 30 June 2027, China lets at least one of the six suspended October 2025 export-control announcements take effect again (no extension in force on a given day).
+- Desk probability 20%. Reason: both sides have rolled the pause three times, and China gains leverage from the threat more than from use. The new Section 301 proposal on China raises the risk.
+- Market: none found.
+- Resolution: YES if a MOFCOM notice reinstates any of Nos. 55 to 58, 61, 62 of 2025, or if a suspension date passes with no extension notice dated on or before it. Boundary rule: new controls under different announcement numbers do not count.
+
+P23B-7. Yuan share of SWIFT payments
+- Claim: any SWIFT Global Currency Tracker edition published from 1 December 2026 to 30 June 2027 shows the yuan at 3.5% or more of global payments by value (the headline global figure, not the figure that leaves out the euro area).
+- Desk probability 20%. Reason: the share has sat near 2 to 3% through 2026 after a 4.74% peak in 2024, and Russia is moving from yuan to rouble.
+- Market: none found.
+- Resolution: read the headline "global" figure in each edition. Boundary rule: 3.50% resolves YES, 3.49% NO.
+
+P23B-8. Malaysia's exports to the US keep growing
+- Claim: DOSM's March 2027 trade release shows January to March 2027 exports to the US higher than January to March 2026 in ringgit.
+- Desk probability 80%. Reason: exports to the US rose 73% in January to October 2026 on AI chips, and the 10% tariff has not slowed them. Risk: a chip tariff or licence slowdown.
+- Market: none found.
+- Resolution: DOSM or MITI release for March 2027 (expected about 20 April 2027). Boundary rule: equal values resolve NO. If the release is delayed past 15 May 2027, the item is void.
 
 ## Ledger
-(pending)
+
+| id | claim | tier | status | source URL | source date | as-of date | falsifier |
+|---|---|---|---|---|---|---|---|
+| R23B-01 | China extended the pause of its six October 2025 export-control announcements to 10 Jan 2027 | T2 | confirmed | https://www.thenationalnews.com/news/us/2026/11/09/china-extends-pause-on-rare-earth-export-curbs-for-two-months/ | 2026-11-09 | 2026-12-02 | MOFCOM notice shows a different date or scope |
+| R23B-02 | China kept its extra 24% tariff on US goods suspended to 10 Jan 2027, with its 10% tariff still in place | T2 | confirmed | https://www.thenationalnews.com/news/us/2026/11/09/china-extends-pause-on-rare-earth-export-curbs-for-two-months/ | 2026-11-09 | 2026-12-02 | Finance ministry tariff commission notice differs |
+| R23B-03 | USTR kept the Section 301 ship-fee action suspended and extended 178 Section 301 exclusions for Chinese goods | T2 | plausible | https://www.thenationalnews.com/news/us/2026/11/09/china-extends-pause-on-rare-earth-export-curbs-for-two-months/ | 2026-11-09 | 2026-12-02 | Federal Register shows lapse or different count |
+| R23B-04 | Commerce BIS extended the suspension of its Affiliates Rule to 10 Jan 2027, and China's port fees on US-linked ships stay paused to the same date | T2 | plausible | https://www.china-briefing.com/news/apec-2026-in-shenzhen-what-the-leaders-meeting-and-trump-xi-talks-mean-for-business/ | 2026-11-20 | 2026-12-02 | BIS or MOFCOM notice shows another date |
+| R23B-05 | The US-China Board of Trade held its first meeting by video on 13 Nov 2026 with no agreement, negotiating cuts on about $30B of goods each way | T2 | plausible | https://www.china-briefing.com/news/apec-2026-in-shenzhen-what-the-leaders-meeting-and-trump-xi-talks-mean-for-business/ | 2026-11-20 | 2026-11-20 | Official readout gives another date or outcome |
+| R23B-06 | BIS interim final rule of 16 Nov 2026 requires licences for advanced AI chips to Indonesia, Malaysia, Singapore, Thailand and Brazil, covers data centres serving China-headquartered firms above 12 million TPP, and rescinds the AI Diffusion Rule | T2 | confirmed | https://www.nixonpeabody.com/insights/alerts/2026/11/16/bis-targets-remote-access-to-advanced-chips-through-overseas-data-centers | 2026-11-16 | 2026-11-19 | Federal Register text differs in countries or scope |
+| R23B-07 | The Trump and Xi meeting in Shenzhen on 19 Nov 2026 produced no new tariff cut, no new extension and no signed trade text | T2 | confirmed | https://www.china-briefing.com/news/apec-2026-in-shenzhen-what-the-leaders-meeting-and-trump-xi-talks-mean-for-business/ | 2026-11-20 | 2026-12-02 | A White House or MOFCOM document shows a trade agreement from that meeting |
+| R23B-08 | On 25 Nov 2026 USTR made Section 301 excess-capacity findings against 14 economies and proposed tariffs, none yet in force | T2 | confirmed | https://www.hklaw.com/en/insights/publications/2026/11/ustr-proposes-tariffs-following-14-section-301 | 2026-11-25 | 2026-12-02 | USTR notices show tariffs already in force |
+| R23B-09 | Proposed China rate up to 20% net of the forced-labour rate, 10% on Annex A, Annex B exempt, fallback up to 40% | T2 | confirmed | https://www.hklaw.com/en/insights/publications/2026/11/ustr-proposes-tariffs-following-14-section-301 | 2026-11-25 | 2026-12-02 | Docket USTR-2026-0278 shows other rates |
+| R23B-10 | Comments on the overcapacity proposals are due 5 Jan 2027 and hearings begin 25 Jan 2027 | T2 | confirmed | https://www.hklaw.com/en/insights/publications/2026/11/ustr-proposes-tariffs-following-14-section-301 | 2026-11-25 | 2026-12-02 | Federal Register notice gives other dates |
+| R23B-11 | China said on 26 Nov 2026 it could take "necessary measures", and says Washington promised duties would not exceed 20% | T2 | plausible | https://internationalfinance.com/trading/trumps-new-tariffs-are-a-pressure-play-not-a-fresh-war-with-china/ | 2026-11-26 | 2026-11-26 | Foreign ministry transcript shows different wording |
+| R23B-12 | The Supreme Court held 6 to 3 on 20 Feb 2026 that IEEPA does not authorise tariffs | T1 | confirmed | https://www.congress.gov/crs-product/LSB11398 | 2026-02 | 2026-12-02 | Opinion text shows another vote or holding |
+| R23B-13 | Section 301 forced-labour tariffs of 10% and 12.5% on 60 economies replaced the Section 122 tariff at 12:01 a.m. ET on 24 Jul 2026 | T2 | confirmed | https://www.hklaw.com/en/insights/publications/2026/07/and-the-tariff-beat-goes-on | 2026-07 | 2026-12-02 | Federal Register shows another date or rates |
+| R23B-14 | CBP reported $138.3B of IEEPA refunds accepted into CAPE and $128.4B with interest certified and sent to Treasury, data to 5 Nov 2026, against about $166B total | T2 | plausible | https://attorneywu.com/ieepa-refund-tracker/ | 2026-11 | 2026-11-05 | CBP declaration of 10 Nov shows other figures |
+| R23B-15 | The CIT certified an importer class in Freestyle World v. CBP on 8 Oct 2026, and the government's response on class refunds is due 9 Dec 2026 | T2 | plausible | https://attorneywu.com/ieepa-refund-tracker/ | 2026-11 | 2026-11-10 | CIT docket shows other dates |
+| R23B-16 | USTR proposed an overcapacity tariff of up to 18% on Malaysian goods, fallback up to 25%, basis the US-Malaysia ART | T2 | confirmed | https://www.hklaw.com/en/insights/publications/2026/11/ustr-proposes-tariffs-following-14-section-301 | 2026-11-25 | 2026-12-02 | Malaysia docket shows other rates |
+| R23B-17 | MITI Minister Johari said on 26 Nov 2026 Malaysia will negotiate to Q1 2027 to keep all US tariffs combined at 19% or less, and semiconductors are excluded for now | T2 | confirmed | https://theedgemalaysia.com/node/827399 | 2026-11-26 | 2026-11-26 | MITI statement gives a different target or timeline |
+| R23B-18 | MITI said on 21 Feb 2026 that Malaysia signed the ART but has not ratified it | T0 | confirmed | https://www.miti.gov.my/miti/resources/Media%20Release/PR_Malaysia_Safeguards_National_Trade_Interests_Following_U.S_._Court_Decision_latest_.pdf | 2026-02-21 | 2026-12-02 | An exchange of notes or ratification is published |
+| R23B-19 | The signed Malaysia ART commits Malaysia to align with US unilateral export controls, intends LNG purchases of up to 5 million tonnes a year and about $70B of US investment over 10 years "to the extent practicable" | T0 | plausible | https://ustr.gov/sites/default/files/files/agreements/ARTs/MALAYSIA%20ART.pdf | 2025-10-26 | 2026-12-02 | Signed text read in full shows different terms |
+| R23B-20 | Malaysia pays the 10% forced-labour tariff rate, because of its ART forced-labour import ban pledge | T2 | confirmed | https://www.malaymail.com/news/malaysia/2026/07/27/explainer-trumps-new-10pc-tariffs-on-malaysia-whats-exempted-and-what-comes-next/229067 | 2026-07-27 | 2026-12-02 | HTS chapter 99 shows 12.5% for Malaysia |
+| R23B-21 | The US and Thailand reached "substantial conclusion" of an ART, joint statement of 17 Nov 2026, no rate published | T0 | confirmed | https://www.whitehouse.gov/briefings-statements/2026/11/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-kingdom-of-thailand-on-reciprocal-trade/ | 2026-11-17 | 2026-12-02 | Statement withdrawn or text differs |
+| R23B-22 | Vietnam's Prime Minister said on 27 Nov 2026 that ART talks were essentially concluded and the rate will be well below 35% | T2 | plausible | https://technode.global/2026/11/27/vietnam-expects-trade-deal-with-us-soon-tariff-much-lower-than-proposed-35/ | 2026-11-27 | 2026-11-27 | Government statement contradicts |
+| R23B-23 | Cambodia (26 Oct 2025) and Indonesia (19 Feb 2026) have signed ARTs pending entry into force | T1 | plausible | https://ustr.gov/sites/default/files/files/Press/Releases/2026/2026%20Trade%20Policy%20Agenda%202025%20Annual%20Report.pdf | 2026-03 | 2026-12-02 | USTR reports either in force |
+| R23B-24 | ACFTA 3.0 upgrade protocol enters into force on 1 Dec 2026, announced at the China-ASEAN leaders' meeting in Manila on 16 Nov 2026 | T2 | confirmed | https://www.globaltimes.cn/page/202611/1374383.shtml | 2026-11-16 | 2026-12-02 | MOFCOM or ASEAN Secretariat notice gives another date |
+| R23B-25 | CPTPP ministers in Hanoi agreed on 27 Nov 2026 to open accession talks with the UAE, Indonesia and the Philippines | T2 | confirmed | https://en.sggp.org.vn/cptpp-launches-accession-talks-with-uae-indonesia-philippines-post131296.html | 2026-11-27 | 2026-12-01 | CPTPP communique lists different economies |
+| R23B-26 | The EU and Indonesia signed the CEPA and an investment protection agreement in Brussels on 21 Nov 2026 | T2 | confirmed | https://ieu-monitoring.com/editorial/eu-and-indonesia-sign-trade-deals-to-open-markets-and-secure-supply-chains/1255256 | 2026-11-21 | 2026-12-02 | Commission release gives another date |
+| R23B-27 | The EU and India are expected to sign their FTA on 16 Dec 2026 | T3 | speculative | https://news.metal.com/newscontent/KTV6X6SOITGOTPH75QMUXGFKE6B56V42MBIBU7Y-india-eu-fta-likely-to-be-signed-on-december-16-cbam-remains-a-concern-for-exporters | 2026-11 | 2026-12-02 | Signing not held by 31 Jan 2027 |
+| R23B-28 | The EU-Mercosur interim agreement has applied provisionally since 1 May 2026 and the Court of Justice refused to suspend it on 29 Sep 2026 | T1 | confirmed | https://curia.europa.eu/site/jcms/p1_1000088177/en/order-case-c-460/26-r-poland-v-council | 2026-09-29 | 2026-12-02 | Court opinion or order ends provisional application |
+| R23B-29 | The yuan's share of payments for Russian exports fell to about 22%, half its mid-2024 peak, and the rouble settles about 69% of export earnings from Asia | T2 | plausible | https://meduza.io/en/news/2026/11/11/russia-s-plan-to-replace-the-dollar-with-the-yuan-failed-because-of-u-s-secondary-sanctions | 2026-11-11 | 2026-08 | Bank of Russia data show other shares |
+| R23B-30 | OFAC issued GL 131L on 19 Nov 2026, allowing talks on the sale of Lukoil International to 19 Dec 2026 | T2 | plausible | https://www.akingump.com/en/insights/blogs/overruled-sanctions-export-controls-update/overruled-updates-20-Nov-2026 | 2026-11-20 | 2026-11-20 | OFAC page shows other terms |
+| R23B-31 | A consortium led by Eldridge agreed on 25 Nov 2026 to buy Lukoil International, subject to OFAC approval | T3 | unverified | https://www.lexology.com/library/detail.aspx?g=597af401-4854-45ff-9458-bc1be986f71b | 2026-11 | 2026-11-25 | Lukoil or OFAC denies a deal |
+| R23B-32 | The EU dynamic price cap on Russian crude was $44.10 a barrel from 1 Feb 2026 | T1 | confirmed | https://finance.ec.europa.eu/news/new-dynamic-mechanism-lower-price-cap-russian-crude-oil-4410-barrel-2026-01-15_en | 2026-01-15 | 2026-02-01 | Commission notice shows another level |
+| R23B-33 | BNM, Bank Indonesia, the Bank of Thailand and Bangko Sentral ng Pilipinas signed an MoU on a Local Currency Transaction Framework on 13 Nov 2026 | T0 | confirmed | https://www.bnm.gov.my/-/mou_lctf26 | 2026-11-13 | 2026-12-02 | Central bank releases show other parties or date |
+| R23B-34 | The PBoC and the Central Bank of Oman signed a five-year swap of 30 billion yuan in early November 2026 | T1 | confirmed | https://english.www.gov.cn/news/202611/04/content_WS6aeacc62c6d00ca5f9a0e176.html | 2026-11-04 | 2026-11-04 | PBoC release shows other size or term |
+| R23B-35 | CIPS handled 182.8 trillion yuan from January to October 2026, above the 2025 total | T2 | plausible | https://www.bloomberg.com/news/articles/2026-11-09/cross-border-yuan-flows-on-china-s-network-head-for-record-year | 2026-11-09 | 2026-10-31 | CIPS annual data show a lower total |
+| R23B-36 | The yuan had about 3.10% of SWIFT global payments by value in July 2026, rank 5, and about 8.43% of trade finance, rank 2 | T3 | plausible | https://axis-intelligence.com/global-payment-currency-share/ | 2026-08-25 | 2026-07-31 | SWIFT tracker shows other figures |
+| R23B-37 | mBridge has processed about $55.5B over about 4,000 transactions | T3 | unverified | https://www.pymnts.com/news/cross-border-commerce/cross-border-payments/2026/cross-border-payments-platform-project-mbridge-processed-55-49b-in-transaction-volume/ | 2026 | 2026-12-02 | An official mBridge or member central bank figure differs |
+| R23B-38 | BNM and the PBoC renewed their swap on 7 Aug 2026 for 2026 to 2031 at RMB220B / MYR130B | T0 | confirmed | https://www.bnm.gov.my/-/bcsa26-pboc | 2026-08-07 | 2026-12-02 | BNM page shows other size |
+| R23B-39 | Malaysia's October 2026 exports were RM239.20B, up 61.1%, with a RM41.80B surplus, the 78th in a row | T0 | confirmed | https://www.miti.gov.my/miti/resources/Media%20Release/Press_Release_Trade_Performance_Oct2026.pdf | 2026-11-20 | 2026-10-31 | DOSM revision |
+| R23B-40 | Malaysia's E&E exports were RM125.59B in October 2026, 52.5% of exports, up 87.2% | T0 | confirmed | https://www.miti.gov.my/miti/resources/Media%20Release/Press_Release_Trade_Performance_Oct2026.pdf | 2026-11-20 | 2026-10-31 | DOSM revision |
+| R23B-41 | October 2026 exports to the US RM38.29B (up 107.8%) and to China RM23.30B (up 34.8%), Taiwan RM31.84B (up 292.6%) | T0 | confirmed | https://www.miti.gov.my/miti/resources/Media%20Release/Press_Release_Trade_Performance_Oct2026.pdf | 2026-11-20 | 2026-10-31 | DOSM revision |
+| R23B-42 | January to October 2026 exports to the US RM320.37B (up 73.0%, about 17.7% of exports) and to China RM192.37B (up 24.8%) | T0 | confirmed | https://www.miti.gov.my/miti/resources/Media%20Release/Press_Release_Trade_Performance_Oct2026.pdf | 2026-11-20 | 2026-10-31 | DOSM revision |
+| R23B-43 | In September 2026 Bessent said China was meeting its 25 million tonne soybean pledge but lagging on about $17B a year of other farm goods | T2 | plausible | https://www.china-briefing.com/news/apec-2026-in-shenzhen-what-the-leaders-meeting-and-trump-xi-talks-mean-for-business/ | 2026-11-20 | 2026-09 | USDA export sales show purchases well under pace |
+| R23B-44 | A 25% Section 232 tariff on a narrow set of advanced chips has applied since 15 Jan 2026, and no broader chip tariff was found in the window | T1 | plausible | https://globaltaxnews.ey.com/news/2026-0209-us-section-232-proclamation-imposes-25-percent-tariff-on-certain-semiconductors | 2026-02-09 | 2026-12-02 | A proclamation in the window widens chip tariffs |
+| R23B-45 | Kalshi priced a further truce extension before 11 Jan 2027 at 85% and before 1 Jan 2027 at 61%, with very thin volume | T3 | plausible | https://probsee.com/predictions/event/kalshi/kxuschinatruce-27jan11 | 2026-12-02 | 2026-12-02 | Kalshi page shows other prices |
+| R23B-46 | BNM and Japan's Ministry of Finance agreed on 15 Sep 2026 to promote direct ringgit and yen settlement and doubled their swap line to $6B | T2 | plausible | https://www.centralbanking.com/central-banks/currency/7976903/japan-and-malaysia-to-promote-direct-yen-ringgit-settlement | 2026-09 | 2026-09-15 | BNM or Japan MoF release differs |
+| R23B-47 | The proposed Section 301 rates for the EU, Japan, Korea and Taiwan are up to 15%, with fallbacks of 20% to 25%, each tied to a 2025 framework deal | T2 | confirmed | https://www.hklaw.com/en/insights/publications/2026/11/ustr-proposes-tariffs-following-14-section-301 | 2026-11-25 | 2026-12-02 | Dockets show other rates |
