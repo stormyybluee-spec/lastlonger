@@ -1,0 +1,705 @@
+{
+ "lead": {
+  "title": "Who gets paid when machines do more of the work",
+  "paras": [
+   "The owner shared a talk called \"the real fourth sector\". Its story is simple. Economists split the economy into three sectors: taking from nature, making things, and serving people. The talk says a fourth sector is now growing, in which machines create value with almost no human work. If that is right, a person's place in the economy depends less on the work they do and more on what they own. The desk tested the talk's 14 claims against primary sources. Four hold, six hold in part, one is wrong, and three cannot be tested yet.",
+   "The main correction is about measurement. The three sectors sort what is produced: wheat, cars, haircuts. Automation describes how it is produced. Wheat cut by a robot is still farm output. So an automated sector cannot be counted as a fourth slice of output. What can be counted is how income is split between pay for work and returns to owners, and who the owners are. On those measures the talk's direction mostly fits the US data. In July to September 2026 (Q3), the US labor share was 53.0%, the lowest since the series began in 1947. Profits of US companies, counting what they earn abroad, were 14.9% of GDP, the highest since 1947. The richest 1% of households held 50.9% of the stocks and funds that households own directly, outside retirement accounts. Counting retirement accounts too, they held about 43%. These records depend on how they are measured. Real average hourly earnings fell slightly in the year to September 2026, and pay grew more slowly than productivity. The panel below gives the details.",
+   "The talk agrees with the desk's own earlier finding that the real split is between owning and not owning. That is exactly when the desk must be most careful. The labor share has fallen for several reasons, and machines are only one of them. This round sets out the case against the desk's reading next to the case for it. It also measures the owner's three \"complexes\" (military, tech and finance) by size, profit, concentration and lobbying. It sets out the strongest case that they are more than size, and says plainly what the numbers cannot show. This page is general education, not financial advice."
+  ]
+ },
+ "groups": [
+  {
+   "id": "r21-video",
+   "nav": "The talk, tested",
+   "eyebrow": "Round 21, lane R21A",
+   "title": "A good story with three wrong turns",
+   "intro": "The history in the talk is mostly right. Two claims are wrong or overstated: the windmills of 1086, and the idea that economists could not imagine output without workers. The third wrong turn is the biggest: an automated sector is not a fourth sector of output. It is a question of who gets paid.",
+   "items": [
+    {
+     "id": "R21-1",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 90,
+     "q": "Does the history in the talk hold up?",
+     "a": [
+      "Mostly, yes. Allan Fisher of New Zealand set out three sectors in a 1935 book. Colin Clark built on it in 1940 and measured the sectors by counting workers. The talk's numbers for England in 1381 match the estimates of the economic historians Broadberry, Campbell and van Leeuwen (2013). Farming was 45.5% of value added (what a sector adds after paying for its inputs), industry 28.8% and services 25.7%. For Britain in 1851 they give 18.7%, 32.1% and 49.2%. In 1851 industry employed 45.6% of workers, so the talk is right that jobs and value told different stories.",
+      "For the US today the talk says about 1%, under 20% and about 80%. The Bureau of Economic Analysis (BEA) gives farming 0.8% of value added in Q2 2026, or 2.4% with mining, goods 16.3%, and services 83.7% including government. US farm output is about three times its 1948 level (USDA Economic Research Service). So sectors shrink as a share without disappearing, as the talk says.",
+      "Two details are off. England did not have thousands of windmills in 1086. The Domesday Book records about 6,000 mills, nearly all water mills. English windmills appear from the late 1100s, and the first firm record is from 1185. And official statistics do not use three sectors. The US and UN systems use about 20 sectors, although the World Bank, the International Labour Organization and China also publish a three-way split. The quote that Fisher said services existed long before the modern economy was not found in his texts."
+     ],
+     "v": {
+      "g": "Sector shares before 1700 are careful estimates by historians, not records of the time. Use them for the broad picture, not for exact decimals.",
+      "b": "Value and jobs can move apart. In 1851 industry had the most workers, but services made the most value. The same gap may open again as machines take tasks.",
+      "p": "Food did not vanish when farming shrank. It got cheaper to make, so it became a small share of a much larger economy."
+     }
+    },
+    {
+     "id": "R21-2",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 85,
+     "q": "Could economists really not imagine output without workers?",
+     "a": [
+      "No, that claim is too strong. The textbook formula most students learn (the Cobb-Douglas production function) gives zero output when labor is zero. But many economists have studied the other case. Daron Acemoglu and Pascual Restrepo built models of tasks moving from people to machines (for example in 2022). Philippe Aghion, Benjamin Jones and Charles Jones asked what happens to growth when almost all tasks are automated (2017). William Nordhaus tested the data for signs of an \"economic singularity\" in 2021. Anton Korinek and Donghyun Suh modelled a full move to artificial general intelligence in 2024.",
+      "The talk also cites \"an economist at Google DeepMind\" on a \"relational sector\", where the human is the product. The talk names no one, but the idea fits Alex Imas, Director of AGI Economics there, writing with Koh and Legg on 29 October 2026 (the desk's inference). Their essay expects this human sector may employ much of the workforce at high real wages. It also says that in work machines can do, human pay is tied to the cost of computing. So the source sees a mixed ending, not the talk's forecast."
+     ],
+     "v": {
+      "g": "When a talk says experts never thought of something, check the literature first. Here the claim fails, but the talk's question is still a fair one.",
+      "b": "Research on automation is large and old. The live debate is not whether machines can replace work, but how fast prices, wages and new jobs adjust.",
+      "p": "Economists did imagine a world with little human work. They disagree about who would get the income in it."
+     }
+    },
+    {
+     "id": "R21-3",
+     "mod": false,
+     "h": "H1",
+     "s": "plausible",
+     "c": 75,
+     "q": "Is \"the automated sector\" a real fourth sector?",
+     "a": [
+      "Not as a sector of output. Fisher and Clark sorted the economy by what is produced: food and raw materials, made goods, services. \"Automated\" describes which input does the work. A robot farm is still farming, and an AI-written legal draft is still a legal service. So an automated sector would cut across all three sectors instead of sitting beside them. The talk accuses the fourth and fifth sector proposals of a category error. Its own fourth sector has a version of the same problem.",
+      "The strongest form of the talk's case is fair. \"Manufacturing\" first meant making by hand. Statisticians already publish \"satellite accounts\" that gather activity from many sectors into one total, such as Malaysia's account for information and communication technology (DOSM). An automation account of that kind would be legitimate. And the talk's practical point holds: the share of value that pays no wage matters for households, taxes and money, and GDP alone hides it.",
+      "No statistical office publishes \"the share of output made by machines\", and the desk found none. A robot factory's profit is paid to its owners, not to the robot, so machine value cannot be split from human value inside one firm. What can be measured now is the split of income between pay and returns to owners (the labor share), the share of household income that comes from owning things, and who owns. The panel below tracks those three."
+     ],
+     "v": {
+      "g": "Measure the split between pay and profit, and who owns the profit. Those numbers already exist and are revised on a fixed timetable.",
+      "b": "Calling it a new sector does not change the figures firms report. The useful question for a business is how much of its value added goes to pay.",
+      "p": "A machine does not earn a wage. Its earnings go to whoever owns it. So the question for a household is what it owns, not which sector it works in."
+     }
+    },
+    {
+     "id": "R21-4",
+     "mod": false,
+     "h": "H2",
+     "s": "plausible",
+     "c": 65,
+     "q": "Does the talk's \"ten times bigger\" arithmetic hold?",
+     "a": [
+      "The sum is right. If today's economy is 1 and it grows to 10, and machines make 90% of the value, then the human part is 1, the size of today's whole economy. The talk concludes that all new growth goes to the owners of the machines. That follows only if four things also hold.",
+      "First, prices must not fall. When output gets much cheaper to make, and people do not buy much more of it, its share of total value shrinks. Food is the classic case: farming was 45.5% of England's output in 1381 and is under 1% of America's now, while farms produce far more. Aghion, Jones and Jones show that if some tasks stay essential and hard to automate, the capital share can stay well below 100%. Second, workers buy the cheap automated goods, so their real living standards can rise even if their share falls. In the past year real hourly earnings fell slightly (see the panel). Third, automated firms still pay engineers and managers, which counts as labor income. Fourth, \"owners\" can include pension funds, public funds and the state through taxes. Who they are depends on policy and saving.",
+      "So the talk's conclusion is a real risk under today's very concentrated ownership (see the panel), not a law of arithmetic."
+     ],
+     "v": {
+      "g": "If more output comes without wages, the question of who gets paid becomes a question of who owns the machines and how their income is taxed.",
+      "b": "Cheaper output can shrink a sector's share of value even while its volume grows. A high automated share of value is an assumption, not a certainty.",
+      "p": "Your share of the pie can fall while your slice still grows. Whether it grows depends on prices, wages and whether you own any of the machines."
+     }
+    }
+   ]
+  },
+  {
+   "id": "r21-paid",
+   "nav": "Who gets paid",
+   "eyebrow": "Round 21, lanes R21A and R21B",
+   "title": "Who gets paid: a panel the desk will re-check every round",
+   "intro": "On the usual gross measures, pay to workers is at its lowest share of US output since 1947, and company profits, counting profits earned abroad, are at their highest. Income from owning things is about where it was in the late 1980s, and above 2000. Real pay grew more slowly than productivity over the past year. These facts mostly fit the talk's direction. They do not show that machines are the cause.",
+   "items": [
+    {
+     "id": "R21-5",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 90,
+     "q": "How much of US output goes to pay, and how much to profit?",
+     "a": [
+      "The Bureau of Labor Statistics (BLS) publishes the labor share: the part of business output paid to workers as pay and benefits. It was 53.0% in Q3 2026 (preliminary, released 5 November 2026), \"the lowest level in the series\", which begins in 1947. The 52.8% for Q2 2026 that this page quoted before came from an older version of the data, later revised up. A revised Q3 figure is due on 8 December 2026. A record on one quarter's first estimate is fragile: the record has been broken several times in a row, and each version was later revised.",
+      "Whether other measures are records depends on how they are counted. Pay to employees was 49.8% of GDP in Q3 2026, the lowest since 1947 (it peaked at 58.5% in Q1 1970). Measured after the wear and tear of machines, as a share of national income, pay was 59.3%. That is low, but above the 58.2% of 1948. Profits of US companies, counting what they earn abroad, were 14.9% of GDP, the highest since 1947. The previous high was 14.5% in Q2 2026. Counting only profits made inside the US, the share was higher in 1950. (These BEA shares are the desk's own sums from BEA data.)",
+      "What the labor share counts matters. It covers the nonfarm business sector and counts all pay, including a chief executive's. How the income of the self-employed is split between pay and capital changes the result (see the next item). The other 47% is not all profit. It includes interest, rent, and the cost of machines and software wearing out."
+     ],
+     "v": {
+      "g": "Judge the trend on revised data over several quarters. One first estimate can move.",
+      "b": "Profits are at a record share of GDP and pay at a record low share, on the gross measures. That does not by itself show why.",
+      "p": "For every 100 dollars of business output, about 53 go to the people who work there. In 1947 it was about 66."
+     }
+    },
+    {
+     "id": "R21-6",
+     "mod": false,
+     "h": "H1",
+     "s": "plausible",
+     "c": 70,
+     "q": "Is the fall in the labor share caused by machines, or by something else?",
+     "a": [
+      "Researchers have found many causes, and they overlap. One review (Grossman and Oberfield, 2022) says the papers together explain the fall \"many times over\". They fall into five groups. First, technology in a broad sense. Acemoglu and Restrepo (2022) link 50% to 70% of the change in US wage gaps over four decades to automation. Cheaper machines explain roughly half of the global fall in the corporate labor share, 1975 to 2012 (Karabarbounis and Neiman, 2014). Replacing workers with machines explains much of the US fall (Hubmer and Restrepo, 2021), and in factories output moved to very productive plants with low labor shares (Kehrig and Vincent, 2021).",
+      "Second, market power. Sales moved to a few very large \"superstar\" firms with low labor shares (Autor and others, 2020). Markups over marginal cost (the cost of making one more unit) rose from 21% in 1980 to 61% by 2016 (De Loecker, Eeckhout and Unger, 2020), though the method is disputed (Traina 2018, Basu 2019). These two groups overlap, because superstar firms often win through technology. Third, trade and offshoring, a leading cause in Elsby, Hobijn and Sahin (2013). Fourth, weaker worker bargaining power (Stansbury and Summers, 2020). Fifth, measurement. About a third of the headline fall comes from how the income of the self-employed is split (Elsby, Hobijn and Sahin). Counting software and research as investment explains most of the US fall (Koh and others, 2020). After wear and tear, the only long-term rise in the capital share is in housing (Rognlie, 2015).",
+      "The share drifted down from about 65% in 1960 to about 61% in 1995, rose in the late 1990s, then fell fast after 2000, as computers and the internet spread. The desk's verdict: the labor share is the right number to watch, but it is not \"the automated slice\". The technology case is strong, and so are the others. Reading every fall as automation would be flattery. Ruling technology out would be the opposite error. The desk keeps its reading that the split is between owning and not owning, rated plausible, not confirmed."
+     ],
+     "v": {
+      "g": "Different causes point to different policy debates, such as competition rules, trade, worker bargaining, or ownership and tax. The evidence supports more than one.",
+      "b": "Higher markups raise profits without any machine doing more work. Record margins do not by themselves show a technology shift.",
+      "p": "A falling share can come from robots, from bigger firms charging more, from trade, from weaker bargaining, or from accounting changes. The panel tries to tell these apart over time."
+     }
+    },
+    {
+     "id": "R21-7",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 85,
+     "q": "How much household income comes from owning things, and who owns?",
+     "a": [
+      "In October 2026, rent, interest and dividends were 21.4% of US personal income. That is about the same as in the late 1980s, when interest rates were high, and up from 18.7% in January 2000. Compared with pay and government transfers together, income from owning rose from 0.19 in 1970 to 0.27. This is a rough version of the talk's first proposed measure. It is not exact: \"interest\" includes interest earned inside pension funds, business owners' income mixes pay with returns on capital, and capital gains, the main return for the richest households, are left out. (These shares are the desk's own sums from BEA data.)",
+      "Ownership is very concentrated. In Q2 2026 the richest 1% of households by wealth held 50.9% of the stocks and investment funds that households own directly, outside retirement accounts. The richest 0.1% held 25.0%, and the poorer half held 0.6% (Federal Reserve Distributional Financial Accounts). Adding retirement accounts such as 401(k) plans, which also hold some bonds, the top 1% held about 43% and the poorer half about 1.5% (a sum from the same Fed data). The top 1% share of directly held stocks was 42.8% in 1989 and peaked at 52.3% in 2019. It moves with stock prices. For total wealth, the top 1% held 32.5% and the poorer half 2.3%.",
+      "The case against reading this as a closed club is real. The middle 40% of households by wealth hold 39.7% of the money in retirement accounts such as 401(k) plans. Government social benefits were 18.6% of personal income in October 2026. But real wages do not help this case right now. Real average hourly earnings fell about 0.5% in the year to September 2026, with prices up 3.7%. Real hourly compensation rose 1.0% over four quarters, while productivity rose 2.1% (BLS). Real median weekly earnings are about 11% above 2000."
+     ],
+     "v": {
+      "g": "Income from owning things is often taxed at lower rates than wages. As its share grows, so does the question of how it is taxed.",
+      "b": "Gains from record profits reach the richest households most directly. Others share in them through pensions and funds.",
+      "p": "The richest 1% of households hold about half of the stocks and funds that households own directly. Counting retirement accounts, they hold about 43 in every 100 dollars."
+     }
+    },
+    {
+     "id": "R21-8",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 85,
+     "q": "What does the panel show for Malaysia?",
+     "a": [
+      "Malaysian employees received 33.9% of GDP as pay in 2025, up from 33.6% in 2024 (Department of Statistics Malaysia, DOSM, released 29 July 2026). DOSM linked the rise partly to the minimum wage of RM1,700 and the new civil service pay scheme (as reported by The Star). The Twelfth Malaysia Plan aimed for 40% by 2025, and that target was missed. The Thirteenth Plan sets 40% by 2030, with 45% as a longer aim. 33.9% cannot be compared with the US 53.0%, which counts differently. A fairer comparison counts the self-employed in both countries. On that basis the labor share in 2023 was 39.7% in Malaysia and 56.8% in the US (Penn World Table).",
+      "In the 2024 household income survey, paid jobs gave 62.9% of mean household income, self-employment 14.8%, property and investment 11.7%, and transfers 10.6% (DOSM). The property figure may include the estimated rent of home owners, so it differs from the US measure. Many Malaysians also own capital through public funds. The EPF retirement fund for private sector employees paid a 6.15% dividend for 2025 on RM1,409 billion of investments. PNB manages RM365.3 billion. Its ASB fund, open to Bumiputera Malaysians, paid 5.75 sen per unit for 2025, RM10.4 billion to 11.4 million unitholders. Other ASNB funds, such as ASM, are open to all Malaysian citizens.",
+      "Malaysia has its own automation story. Information and communication technology (ICT) industries plus e-commerce were 23.5% of GDP in 2025, and the ICT industry alone 14.2% (DOSM). Data centres use about 9% of the country's electricity, and the energy ministry projects their peak demand in Peninsular Malaysia at 8.39 gigawatts by 2030. Who owns them and receives their profits is a who-gets-paid question the desk has not yet measured. Robots also do not simply lower the labor share. Korea has the most industrial robots per factory worker (1,066 per 10,000 in 2025, US 323, world average 152, IFR). Yet its labor share rose from 49.5% in 1980 to 54.6% in 2023, while the US share fell from 62.4% to 56.8% (Penn World Table)."
+     ],
+     "v": {
+      "g": "Malaysia already has an official target for the employee share. That makes the question of who gets paid a live policy question there, not only a forecast.",
+      "b": "Low employee share can come from structure, not only automation. Firms in Malaysia face wage policy aimed at lifting that share.",
+      "p": "For every 100 ringgit of Malaysia's output, about 34 go to employees as pay. Many people also own a small part of the country's capital through public funds such as EPF and ASNB."
+     }
+    },
+    {
+     "id": "R21-9",
+     "mod": false,
+     "h": "H1",
+     "s": "confirmed",
+     "c": 80,
+     "q": "Does anyone already pay income from wealth the public owns together?",
+     "a": [
+      "Yes, in a few places. This is the talk's second proposed measure. Norway's sovereign fund held NOK 22,014 billion at the end of Q3 2026, about NOK 3.9 million per resident (the desk's own sum). Norwegians do not receive it as cash. Under the country's fiscal rule, the state spends a capped share of the fund's expected return through the budget. Alaska is paying every eligible resident USD 1,200 for 2026, including a USD 200 energy relief payment, with payments from November 2026 to January 2027 (Alaska Department of Revenue). In Malaysia, PNB's unit trust funds paid a record RM15.3 billion to 13.1 million unitholders for 2025, but only people who hold units receive it.",
+      "No statistical office publishes \"the share of household income from publicly owned wealth\". In each case the payments are small next to wages. That gap is the honest reading today."
+     ],
+     "v": {
+      "g": "Some countries use public funds to share income from wealth. Each has its own rules on how much is spent and who receives it.",
+      "b": "Large public funds are major shareholders in listed firms around the world, so they already share in corporate profits.",
+      "p": "Some countries already give people a share of income from wealth held together. Today it is small next to wages."
+     }
+    }
+   ]
+  },
+  {
+   "id": "r21-complexes",
+   "nav": "Military, tech, finance",
+   "eyebrow": "Round 21, lane R21B",
+   "title": "Military, tech and finance by the numbers",
+   "intro": "The owner asked whether the military, tech and finance \"complexes\" can be measured. They can be measured by size, profit, concentration and lobbying spending. The numbers show where money and lobbying gather. This section also sets out the strongest case that they are more than size. The numbers cannot show that any group controls policy.",
+   "items": [
+    {
+     "id": "R21-10",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 85,
+     "q": "How big is the military side?",
+     "a": [
+      "The phrase \"military-industrial complex\" comes from President Eisenhower's farewell address of 17 January 1961. US national defense outlays (money actually spent) were USD 965.2 billion in fiscal year 2026, the US government's year to September 2026, up 5.3%. That is 13.1% of federal spending and about 3.0% of GDP (Monthly Treasury Statement, the desk's own sums). In the same year, net interest on the federal debt cost more: USD 1,051.8 billion. World military spending was USD 2,887 billion in 2025, and the US was 33% of it (SIPRI). SIPRI, which counts differently, puts US spending at USD 954 billion in 2025, down 7.5%, mostly because no new Ukraine aid was approved. It notes over USD 1 trillion approved for 2026 and a USD 1.5 trillion proposal for fiscal year 2027.",
+      "Contracts are concentrated. The Pentagon's own 2022 report on competition says the number of aerospace and defense prime contractors fell from 51 to 5 since the 1990s. A study by authors who argue for lower military spending (Hartung and Semler, 2025) finds that five firms (Lockheed Martin, RTX, Boeing, General Dynamics and Northrop Grumman) received USD 771 billion of USD 2.4 trillion in Pentagon contracts from 2020 to 2024, about a third. The same five firms reported USD 62.7 million in federal lobbying spending in 2025 (Lobbying Disclosure Act filings, the desk's own sum)."
+     ],
+     "v": {
+      "g": "Defense is a large and concentrated buyer. A third of contract money going to five firms is a fact about the market, not proof of how decisions are made.",
+      "b": "Defense firms depend on one main customer, which makes lobbying a normal part of their business.",
+      "p": "Of every 100 dollars the US federal government spent in 2026, about 13 went to defense and about 14 to interest on its debt."
+     }
+    },
+    {
+     "id": "R21-11",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 85,
+     "q": "How big is the tech side?",
+     "a": [
+      "President Biden warned of a possible \"tech-industrial complex\" in his farewell address of 15 January 2025. BEA's information industry was 5.9% of GDP in Q2 2026, up from 4.7% in 2007. That understates tech, because Amazon's shop counts as retail and Apple's devices as manufacturing.",
+      "Market measures show more weight. The ten largest companies were 38.5% of the S&P 500 index on 30 November 2026 (State Street's SPY fund holdings). Amazon, Alphabet, Microsoft and Meta spent about USD 209 billion on capital investment in Q3 2026 alone, roughly 2.5% of that quarter's US GDP, though some of it is spent outside the US (company releases, mixed definitions). Spending on computers and software was about 44% of US real growth in the four quarters to Q3 2026. That is before subtracting imports, and much of the equipment is imported, so the net effect on GDP is smaller. Five platform firms (Meta, Alphabet, Amazon, Apple and Microsoft) reported USD 76.9 million in federal lobbying spending in 2025."
+     ],
+     "v": {
+      "g": "A few firms now carry a large share of the stock market and of business investment. The desk's reasoning: that concentration could matter for financial stability as well as for policy.",
+      "b": "AI investment is large enough to move national growth figures, so its pace now matters for the whole economy.",
+      "p": "Ten companies make up more than a third of the main US share index. Many retirement savings depend on how they do."
+     }
+    },
+    {
+     "id": "R21-12",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 80,
+     "q": "How big is the finance side?",
+     "a": [
+      "The economist Jagdish Bhagwati wrote of a \"Wall Street-Treasury complex\" in Foreign Affairs in 1998. He used it for a shared view in favour of free capital flows, not a plot. An IMF official disputed it in the same journal. By size, finance is at a high. Finance and insurance were 9.0% of US GDP in Q2 2026, the highest in BEA's quarterly series, which starts in 2005 (7.5% in early 2007). By profits it is not. The financial sector earned 22.8% of domestic company profits in Q3 2026 (the desk's own sum from BEA data). That share was over 40% in late 2001 and about 28% in 2006 and 2019.",
+      "Index funds have grown. The three largest index fund managers held an average combined stake of 20.5% in S&P 500 companies in 2017, up from 5.2% in 1998, and cast about a quarter of the votes at their meetings (Bebchuk and Hirst, 2019). The desk found no newer peer-reviewed figure. Five big banks (JPMorgan Chase, Bank of America, Citigroup, Wells Fargo and Goldman Sachs) reported USD 19.3 million in lobbying spending in 2025. Finance also lobbies through trade groups such as SIFMA (USD 9.0 million) and the American Bankers Association (USD 7.6 million)."
+     ],
+     "v": {
+      "g": "Index managers hold stakes for millions of savers. Their voting power, about a quarter of votes in 2017 data, is a governance question the desk may take up later.",
+      "b": "Finance is at its highest share of output since 2005 but below past peaks in its share of profits. The bigger change is how much of company ownership now runs through a few fund managers.",
+      "p": "If you have a pension or index fund, you likely own a tiny part of these firms through a few large managers."
+     }
+    },
+    {
+     "id": "R21-17",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 70,
+     "q": "What is the strongest case that these are more than size?",
+     "a": [
+      "The case rests on links between firms and government, not on size alone. On the military side, besides the fall to 5 prime contractors, the Government Accountability Office found that 14 major defense contractors employed 1,718 recent former senior or buying officials of the Defense Department in 2019. Military and tech now overlap. In 2022 the Pentagon's cloud contract, worth up to USD 9 billion, went to Amazon, Google, Microsoft and Oracle. In July 2025 the Army agreed a deal with Palantir worth up to USD 10 billion over 10 years.",
+      "On finance, an IMF study (Igan, Mishra and Tressel) found that lenders that lobbied more took more risk before 2008 and were more likely to get rescue funds. Staff move between bank regulators and banks (Lucca, Seru and Trebbi, 2014). Shared index fund ownership has been linked to higher airline prices, a finding others dispute (Azar and others 2018, Dennis and others 2022). Election spending matters too: Fairshake, a crypto industry political committee, spent about USD 196 million in the 2024 US elections (FEC data). Gilens and Page (2014) find that business groups and the richest have more independent influence on US policy than average voters. Others dispute how much this matters (Enns, 2015).",
+      "This is evidence of access and of money spent on influence, not proof of control. No comparable official revolving door count was found for tech or finance. Proof of control would need records of how decisions were made, not bigger money totals."
+     ],
+     "v": {
+      "g": "Access can be measured: jobs moving between government and firms, contracts, and election spending. Control would need records of how decisions were made.",
+      "b": "Defense and tech now meet in large cloud and software contracts. That overlap is the part of the owner's idea the data can test most directly.",
+      "p": "Some studies find that business groups and the richest Americans have more say in policy than ordinary voters. Others dispute how much. This is evidence of access, not proof of control."
+     }
+    },
+    {
+     "id": "R21-13",
+     "mod": false,
+     "h": "H1",
+     "s": "plausible",
+     "c": 75,
+     "q": "What can these numbers show, and what can they not?",
+     "a": [
+      "They can show where money pools: profits at a record share of GDP, concentrated share ownership, and a handful of firms with a large share of military contracts and of the stock index. They can show where lobbying spending pools: in 2025 the five platform firms spent more than the five defense firms, which spent more than the five banks (company filings only). That ranking depends on which firms are chosen, and banks also lobby through trade groups. Total federal lobbying was about USD 5 billion in 2025, a record (secondary reports).",
+      "They cannot show that any group controls policy. Lobbying spending measures effort, not success, and many campaigns fail. They cannot show cause: concentration can come from scale, networks and better products, not only political links. And three sectors growing at the same time is not proof that they act together.",
+      "The strongest counter-reading: defense is about 3% of GDP and cost less than interest in 2026. Finance's share of profits is below past peaks, though its share of output is at a series high. USD 77 million of tech lobbying is tiny next to about USD 209 billion of investment in one quarter. Read together with the previous item, these numbers are a map of size, access and influence spending. They are not a map of power."
+     ],
+     "v": {
+      "g": "Measure, then argue. Size and lobbying are facts that can be checked each year. Claims of control need evidence about decisions, not only about money.",
+      "b": "Every large sector lobbies. Small lobbying totals next to the money at stake can be read two ways: as a sign of little influence, or as cheap influence that pays well when it works. Studies support both readings (Ansolabehere and others 2003, Kang 2016).",
+      "p": "Big numbers show where money gathers. They do not by themselves prove who is in charge."
+     }
+    }
+   ]
+  },
+  {
+   "id": "r21-money",
+   "nav": "What it means for money",
+   "eyebrow": "Round 21, lane R21B",
+   "title": "If pay shrinks as a share, the tax base and the budget feel it",
+   "intro": "The US federal budget leans on taxes on pay. If more income goes to owners and less to workers, those taxes grow more slowly than the economy. Malaysia's budget leans less on taxes on pay.",
+   "items": [
+    {
+     "id": "R21-14",
+     "mod": false,
+     "h": "H1",
+     "s": "plausible",
+     "c": 75,
+     "q": "What happens to taxes if pay shrinks as a share of income?",
+     "a": [
+      "In fiscal year 2026, US federal receipts were USD 5,403.3 billion. Individual income taxes were 52.7%, payroll taxes 33.5%, corporate income taxes 7.1% (down from 8.6% in 2025) and customs duties 3.2% (Monthly Treasury Statement, the desk's own shares). Social Security is paid mainly from payroll tax on wages up to a cap of USD 184,500 in 2026. The payroll tax does not apply to dividends, interest, rent or capital gains. The 2026 Trustees Report says the main retirement fund can pay full benefits until late 2032, and about 78% after that unless the law changes.",
+      "The desk's reasoning, not data: if more income goes to owners, the payroll tax base grows more slowly than the economy, and Social Security's finances get harder. Income from owning is often taxed at lower rates than wages, so federal receipts could fall as a share of GDP unless the law changes. One puzzle: corporate tax receipts fell 15.6% in fiscal 2026 while profits reached a record share of GDP. The Congressional Budget Office links the fall to larger deductions for business investment.",
+      "Interest on the federal debt now costs more than defense. Interest is income to bond holders. They include pension funds, ordinary savers through funds, foreign holders (about a third of marketable Treasury debt) and the Federal Reserve, which returns its profits to the Treasury. This links the who-gets-paid panel to the desk's core question about debt and money."
+     ],
+     "v": {
+      "g": "A tax system built on wages was designed for an economy where most income was wages. If that changes, the tax mix becomes a central policy question.",
+      "b": "Record profits are not turning into record corporate tax, for now. Watch whether that is a one-off from investment write-offs.",
+      "p": "Social Security is paid from taxes on pay. If pay grows more slowly than the economy, the system gets harder to fund."
+     }
+    },
+    {
+     "id": "R21-15",
+     "mod": false,
+     "h": "H1",
+     "s": "confirmed",
+     "c": 80,
+     "q": "How does Malaysia's budget compare?",
+     "a": [
+      "Malaysia's federal revenue was RM336.1 billion in 2025. Company income tax was 29.1%, individual income tax 13.5%, petroleum income tax 5.4%, sales and service tax 16.6%, and the government's investment income 13.1% (Ministry of Finance, Fiscal Outlook 2027).",
+      "So Malaysia already leans on company tax more than on personal income tax, the opposite of the US. And more than a tenth of revenue already comes from owning things. The desk's reasoning: in that narrow sense, Malaysia's budget is less exposed to a fall in the share of pay than the US budget. It is more exposed to company profits and oil."
+     ],
+     "v": {
+      "g": "Malaysia's tax mix already follows profits more than wages. Its risks come more from commodity prices and company earnings.",
+      "b": "Company tax is the largest single tax in Malaysia, so company profits matter directly for the budget.",
+      "p": "In Malaysia, more of the government's money comes from companies and from the government's own investments than from taxes on people's pay."
+     }
+    },
+    {
+     "id": "R21-16",
+     "mod": false,
+     "h": "H1",
+     "s": "plausible",
+     "c": 70,
+     "q": "What does this change in the desk's answer?",
+     "a": [
+      "The desk's core answer does not change: energy will not become the money people spend, but it is becoming the hard limit on what money can buy. This round adds a lens for the second half of that story, which is about who receives the income from the machines and power plants that money builds. The desk will re-check the who-gets-paid panel every round, and has written dated predictions on it.",
+      "What would count against the desk's ownership-gap reading: the labor share climbing back above 53.5%, the share of income from owning things falling, the top 1% share of directly held stocks falling, real pay rising faster than productivity, or evidence that the net capital share outside housing is flat. What would count for it: more record lows after revisions, the same lows on net measures, and rising concentration. The desk's scenario odds for 2028, shown on the front page, do not change, because this round adds a lens, not a new event."
+     ],
+     "v": {
+      "g": "The panel gives a fixed, dated set of numbers to judge policy by, instead of stories.",
+      "b": "The same panel helps a business see whether gains are reaching wages or margins.",
+      "p": "If machines make more of the value, ownership matters more for household incomes. The panel tracks whether that is really happening."
+     }
+    }
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "id": "r21-t-verdicts",
+   "nav": "Verdicts",
+   "eyebrow": "Round 21 data",
+   "title": "The talk's 14 claims, graded",
+   "cols": [
+    "Claim",
+    "Verdict",
+    "Why"
+   ],
+   "rows": [
+    [
+     "V01. With zero labor the textbook formula gives zero output, and economists could not imagine otherwise",
+     "Holds in part",
+     "True of the common Cobb-Douglas formula. False that it was unimagined: Acemoglu and Restrepo, Aghion, Jones and Jones 2017, Nordhaus 2021, Korinek and Suh 2024"
+    ],
+    [
+     "V02. Fisher (1935) and Clark (1940) built the three-sector model, Clark counted workers",
+     "Holds",
+     "Fisher's 1935 book made the term tertiary widely known. Clark measured by working population"
+    ],
+    [
+     "V03. Fisher said services existed long before the modern economy",
+     "Cannot be tested",
+     "Not found in Fisher's texts. Plausible in substance"
+    ],
+    [
+     "V04. England 1381: about 45%, under 30%, about 26%",
+     "Holds",
+     "Broadberry and others: 45.5%, 28.8%, 25.7%"
+    ],
+    [
+     "V05. Britain 1851: under 20%, about 32%, about 50% by value, industry nearly half of jobs",
+     "Holds",
+     "18.7%, 32.1%, 49.2%. Industry 45.6% of jobs"
+    ],
+    [
+     "V06. US today: about 1%, under 20%, about 80%, more food than ever",
+     "Holds in part",
+     "Farming 0.8% (2.4% with mining), goods 16.3%, services 83.7% with government (BEA, Q2 2026). Farm output about 3 times 1948"
+    ],
+    [
+     "V07. Fourth and fifth sector proposals sort jobs, so official statistics keep three sectors",
+     "Holds in part",
+     "Both versions are real. Only the textbook version sorts jobs. Official systems use about 20 sectors"
+    ],
+    [
+     "V08. A Google DeepMind economist describes a relational sector",
+     "Holds",
+     "Fits Alex Imas, with Koh and Legg, 29 October 2026 (the talk names no one). They expect it may employ much of the workforce"
+    ],
+    [
+     "V09. The real fourth sector is value made with negligible human input",
+     "Cannot be tested",
+     "A definition, not a fact. As a measure it mixes what is made with how it is made. Its fair point, the share of value that pays no wage, can be partly tracked (see the panel)"
+    ],
+    [
+     "V10. England had thousands of windmills by 1086",
+     "Wrong",
+     "Domesday's mills were nearly all water mills. English windmills appear from the late 1100s (first firm record 1185)"
+    ],
+    [
+     "V11. Labor share 52.8% in Q2, lowest since 1947",
+     "Holds in part",
+     "Right for the September 2026 data. Now 53.0% in Q3 2026, still a record low on revised data. Not a measure of automation"
+    ],
+    [
+     "V12. Ten times growth with 90% automated means all new growth goes to owners",
+     "Holds in part",
+     "The sum is right. The conclusion depends on prices, wages and who owns the machines"
+    ],
+    [
+     "V13. Two new measures: income from owning, and income from public wealth",
+     "Holds in part",
+     "The first can be roughly built from BEA data (21.4%). No official series exists for the second. The book was not confirmed from a primary source"
+    ],
+    [
+     "V14. Machines will make 75% to 90% of value within decades, and near 99% later",
+     "Cannot be tested",
+     "A forecast. The panel lists what would count for and against"
+    ]
+   ]
+  },
+  {
+   "id": "r21-t-panel",
+   "nav": "Who gets paid",
+   "eyebrow": "Round 21 data",
+   "title": "Who gets paid: the panel the desk will re-check",
+   "cols": [
+    "Measure",
+    "Reading",
+    "As of",
+    "Source",
+    "Next check"
+   ],
+   "rows": [
+    [
+     "US labor share, nonfarm business",
+     "53.0%, lowest since 1947",
+     "Q3 2026 (preliminary)",
+     "BLS, 2026-11-05",
+     "Revised 2026-12-08. Above 53.5% would weaken \"still falling\""
+    ],
+    [
+     "Labor share counting the self-employed (Penn World Table)",
+     "Korea 54.6% (49.5% in 1980), US 56.8% (62.4% in 1980), Malaysia 39.7%",
+     "2023",
+     "Penn World Table",
+     "Next edition"
+    ],
+    [
+     "US pay to employees, share of GDP",
+     "49.8%, lowest since 1947 on this gross measure (peak 58.5% in 1970)",
+     "Q3 2026",
+     "BEA, desk's own sum",
+     "Q4 2026 above 50.5% would make Q3 a low point"
+    ],
+    [
+     "US pay to employees, share of national income (after wear and tear)",
+     "59.3%, low but above the 58.2% of 1948",
+     "Q3 2026",
+     "BEA, desk's own sum",
+     "Q3 third estimate, late December 2026"
+    ],
+    [
+     "US company profits, share of GDP",
+     "14.9%, highest since 1947, counting profits earned abroad (profits made in the US were higher in 1950)",
+     "Q3 2026",
+     "BEA, desk's own sum",
+     "Q4 2026 profits, late February to March 2027"
+    ],
+    [
+     "US productivity and real pay, four quarters",
+     "Productivity up 2.1%, real hourly compensation up 1.0%. Real average hourly earnings down about 0.5% in the year to September 2026",
+     "Q3 2026",
+     "BLS, 2026-11-05, and FRED",
+     "Revised 2026-12-08"
+    ],
+    [
+     "US real median weekly earnings (in 1982 to 1984 dollars)",
+     "370 dollars (376 a year earlier, about 11% above 2000)",
+     "Q3 2026",
+     "BLS via FRED",
+     "Q4 2026 data, early 2027"
+    ],
+    [
+     "US income from rent, interest and dividends, share of personal income",
+     "21.4%, about the late 1980s level (18.7% in 2000, peak 22.1% in 2023). Leaves out capital gains",
+     "October 2026",
+     "BEA, desk's own sum",
+     "Falls first if interest rates fall"
+    ],
+    [
+     "US government social benefits, share of personal income",
+     "18.6% (all current transfers, including from business, 18.9%)",
+     "October 2026",
+     "BEA, desk's own sum",
+     "November data, late December 2026"
+    ],
+    [
+     "US stocks and funds held directly (outside retirement accounts) by the top 1% and by the poorer half",
+     "50.9% and 0.6% (top 1%: 42.8% in 1989, peak 52.3% in 2019). With retirement accounts, about 43% and 1.5%",
+     "Q2 2026",
+     "Federal Reserve DFA",
+     "Q3 2026 update, late December 2026"
+    ],
+    [
+     "US net worth held by the top 1% and by the poorer half",
+     "32.5% and 2.3%",
+     "Q2 2026",
+     "Federal Reserve DFA",
+     "Same update"
+    ],
+    [
+     "Industrial robots per 10,000 factory workers",
+     "Korea 1,066, US 323, China 193, world 152. Malaysia not named in the IFR release",
+     "2025 data",
+     "IFR World Robotics 2026",
+     "Do not compare across editions. China's count method changed"
+    ],
+    [
+     "Malaysia pay to employees, share of GDP",
+     "33.9% (target 40% by 2030)",
+     "2025",
+     "DOSM, 2026-07-29",
+     "Next release about July 2027"
+    ],
+    [
+     "Malaysia household income from property and investment",
+     "11.7% (paid jobs 62.9%, self-employment 14.8%, transfers 10.6%)",
+     "2024",
+     "DOSM Household Income Survey",
+     "May include estimated rent of home owners"
+    ],
+    [
+     "Malaysia EPF dividend and ASB payout",
+     "EPF 6.15%, ASB 5.75 sen per unit",
+     "2025",
+     "EPF, PNB",
+     "ASB late December 2026, EPF early 2027"
+    ],
+    [
+     "Malaysia ICT industry plus e-commerce, share of GDP",
+     "23.5% (ICT industry alone 14.2%)",
+     "2025",
+     "DOSM ICT Satellite Account",
+     "Next annual release"
+    ],
+    [
+     "Malaysia data centres, share of electricity use",
+     "About 9%. Peak demand in Peninsular Malaysia projected at 8.39 GW by 2030",
+     "2026 (as reported)",
+     "Energy ministry (PETRA), as reported",
+     "Next official update"
+    ]
+   ]
+  },
+  {
+   "id": "r21-t-complexes",
+   "nav": "Three complexes",
+   "eyebrow": "Round 21 data",
+   "title": "Military, tech and finance by the numbers",
+   "cols": [
+    "Measure",
+    "Military",
+    "Tech",
+    "Finance"
+   ],
+   "rows": [
+    [
+     "Where the term comes from",
+     "Eisenhower, 17 January 1961",
+     "Biden, 15 January 2025",
+     "Bhagwati, \"Wall Street-Treasury complex\", 1998"
+    ],
+    [
+     "Size",
+     "Defense USD 965.2B, about 3.0% of GDP (FY2026). Net interest was larger",
+     "Information industry 5.9% of GDP (Q2 2026), an undercount",
+     "Finance and insurance 9.0% of GDP (Q2 2026), highest since the quarterly series began in 2005"
+    ],
+    [
+     "Concentration",
+     "Prime contractors fell from 51 to 5 since the 1990s (Pentagon, 2022). Five firms got about a third of USD 2.4T in contracts, 2020 to 2024 (advocacy study)",
+     "Top ten firms 38.5% of the S&P 500 (2026-11-30)",
+     "Three index managers held 20.5% of S&P 500 firms on average (2017)"
+    ],
+    [
+     "Profit or investment",
+     "n/a",
+     "Four cloud firms invested about USD 209B in Q3 2026",
+     "22.8% of domestic company profits (Q3 2026), below past peaks"
+    ],
+    [
+     "Lobbying, five firms chosen by the desk, 2025",
+     "USD 62.7M",
+     "USD 76.9M",
+     "USD 19.3M, plus trade groups (SIFMA USD 9.0M, ABA USD 7.6M)"
+    ],
+    [
+     "Revolving door",
+     "14 contractors employed 1,718 recent former senior or buying officials (GAO, 2019)",
+     "No comparable official count found",
+     "Staff move between bank regulators and banks (Lucca, Seru and Trebbi, 2014). No official count found"
+    ],
+    [
+     "Military and tech overlap",
+     "Pentagon cloud contract up to USD 9B (Amazon, Google, Microsoft, Oracle, 2022). Army deal with Palantir up to USD 10B over 10 years (2025)",
+     "Same contracts",
+     "n/a"
+    ],
+    [
+     "Election spending",
+     "Not collected this round",
+     "Not collected this round",
+     "Fairshake (crypto industry) about USD 196M in the 2024 elections (FEC)"
+    ],
+    [
+     "What the numbers cannot show",
+     "Control of decisions or coordination",
+     "Control of decisions or coordination",
+     "Control of decisions or coordination"
+    ]
+   ]
+  },
+  {
+   "id": "r21-t-prereg",
+   "nav": "New predictions",
+   "eyebrow": "Round 21 data",
+   "title": "New predictions, written down before the results",
+   "cols": [
+    "Event",
+    "Date",
+    "Desk",
+    "Market",
+    "Resolution rule"
+   ],
+   "rows": [
+    [
+     "BLS revised Q3 2026 nonfarm business labor share, due 2026-12-08, is 53.0% or lower",
+     "2026-12-08",
+     "55",
+     "n/a",
+     "Use the Q3 2026 labor share level printed in the text of the BLS Productivity and Costs release of 2026-12-08, to one decimal. YES if 53.0 or lower (53.0 counts as YES). If the release does not print the level, void. If not published by 2026-12-08, the question stays open for 60 more days. A release in that window settles it. After that, void. Known on 2026-12-01: the preliminary value was 53.0, exactly on the line. The desk did not use BEA's second estimate of Q3 output, which feeds the revision."
+    ],
+    [
+     "BLS first estimate of the Q4 2026 nonfarm business labor share, due 2027-02-04, is below 53.5%",
+     "2027-02-28",
+     "80",
+     "n/a",
+     "Use the first BLS Productivity and Costs release with Q4 2026 (scheduled 2027-02-04), not the revised release of 2027-03-04. YES if the printed level is below 53.5, to one decimal. Exactly 53.5 is NO. If the release does not print the level, void. If not published by 2027-02-28, the question stays open for 60 more days. A release in that window settles it. After that, void. Known on 2026-12-01: Q3 2026 was 53.0 (preliminary) and revised Q2 2026 about 53.4."
+    ],
+    [
+     "US corporate profits (BEA's standard measure, including profits earned abroad) are 14.5% of GDP or more in Q4 2026",
+     "2027-03-31",
+     "60",
+     "n/a",
+     "Use the first BEA release with Q4 2026 profits (the second GDP estimate, expected late February 2027). Divide corporate profits with inventory valuation and capital consumption adjustments (FRED CPROFIT) by nominal GDP for Q4 2026, both from that release. YES if the ratio is 14.45% or more, which prints as 14.5 or higher to one decimal. If not published by 2027-03-31, the question stays open for 60 more days. A release in that window settles it. After that, void. Known on 2026-12-01: 14.46% in Q2 2026 and 14.87% in Q3 2026."
+    ],
+    [
+     "Financial companies earn less than 24.0% of US domestic corporate profits in Q4 2026",
+     "2027-03-31",
+     "70",
+     "n/a",
+     "Same BEA release as P21-03. Divide the domestic financial industries line by the total domestic industries line, both with inventory valuation and capital consumption adjustments (BEA Table 6.16D, FRED A587RC1Q027SBEA over A445RC1Q027SBEA). YES if the ratio is below 23.95%, which prints as 23.9 or lower. 24.0 is NO. Late rule as P21-03. Known on 2026-12-01: 25.2% in Q4 2025, 24.1% in Q1 2026, 23.7% in Q2 and 22.8% in Q3."
+    ],
+    [
+     "The top 1% share of US corporate equities and mutual fund shares held directly by households (outside retirement accounts) is 51.0% or higher in 2026:Q3",
+     "2027-01-31",
+     "50",
+     "n/a",
+     "Federal Reserve Distributional Financial Accounts, file dfa-networth-shares.csv, series Corporate equities and mutual fund shares, which leaves out holdings in defined contribution retirement accounts. Add the TopPt1 and RemainingTop1 shares for 2026:Q3 in the first file that contains 2026:Q3, whatever later files say and whatever happens to 2026:Q2. YES if the sum is 50.95 or more, which prints as 51.0 or higher. If not published by 2027-01-31, the question stays open for 60 more days. A release in that window settles it. After that, void. Known on 2026-12-01: 50.6 in 2025:Q4 and 50.9 in 2026:Q2. The desk did not use the stock market's change over Q3 2026, which drives most of the move."
+    ],
+    [
+     "PNB declares an Amanah Saham Bumiputera (ASB) distribution of 5.75 sen per unit or more for the financial year ending 31 December 2026",
+     "2026-12-31",
+     "65",
+     "n/a",
+     "Use the total distribution per ASB unit (dividend plus any bonus) in PNB's announcement for the financial year ending 31 December 2026. Other ASNB funds do not count. 5.75 counts as YES. If not announced by 2026-12-31, the question stays open for 60 more days. A announcement in that window settles it. After that, void. Known on 2026-12-01: ASB paid 5.75 sen for 2025 (5.20 sen dividend plus 0.55 sen bonus, announced 2025-12-19). This tracks income paid by a public fund. It is not a view on whether anyone should buy units or change their savings. Past payouts do not promise future ones."
+    ],
+    [
+     "EPF declares a 2026 dividend of 6.00% or more on Simpanan Konvensional (conventional savings)",
+     "2027-03-31",
+     "60",
+     "n/a",
+     "Use the 2026 dividend rate for Simpanan Konvensional as announced by EPF. The Shariah savings rate does not count. 6.00 counts as YES. If not announced by 2027-03-31, the question stays open for 60 more days. A announcement in that window settles it. After that, void. Known on 2026-12-01: 6.30% for 2024 and 6.15% for 2025. This tracks income paid by a public fund. It is not a view on whether anyone should buy units or change their savings. Past payouts do not promise future ones."
+    ],
+    [
+     "Five platform firms' self-filed federal lobbying spending for 2026 is higher than for 2025 (USD 76.94 million as computed on 2026-12-01)",
+     "2027-02-20",
+     "55",
+     "n/a",
+     "On 2027-02-20, recompute both years from Lobbying Disclosure Act filings for META PLATFORMS INC AND VARIOUS SUBSIDIARIES, GOOGLE CLIENT SERVICES LLC, AMAZON.COM SERVICES LLC, APPLE INC and MICROSOFT CORPORATION. Use the latest filing per quarter (amendments coded 1A to 4A count as latest) and self-filed expenses only, summed in whole dollars. YES if the 2026 total is greater than the 2025 total. A tie is NO. If any Q4 2026 filing is missing on 2027-02-20, the question stays open for 60 more days. A filing in that window settles it. After that, void. Known on 2026-12-01: Q1 to Q3 totals were USD 57.67 million in 2026 and USD 57.24 million in 2025, so Q4 2026 must exceed about USD 19.27 million, against USD 19.70 million in Q4 2025."
+    ]
+   ]
+  }
+ ]
+}
