@@ -1,7 +1,7 @@
 {
  "site": "https://neetmonetary.netlify.app",
- "plan_version": "5.1",
- "built": "2026-12-02",
+ "plan_version": "5.2",
+ "built": "2026-12-11",
  "stacks": {
   "fundamentals": [
    "ai/method.md",
@@ -14,7 +14,7 @@
   ]
  },
  "files": {
-  "ai/brief.md": 8811,
+  "ai/brief.md": 9083,
   "ai/index.html": 17807,
   "ai/intelligence.md": 30654,
   "ai/landscape/ls-01.md": 7138,
@@ -31,7 +31,7 @@
   "ai/landscape/ls-12.md": 9769,
   "ai/landscape/ls-13.md": 15434,
   "ai/landscape/ls-14.md": 20937,
-  "ai/method.md": 26809,
+  "ai/method.md": 29846,
   "ai/rulebook/glossary.md": 11453,
   "ai/rulebook/index.md": 12780,
   "ai/rulebook/rb-01.md": 8728,
@@ -70,7 +70,7 @@
   "ai/rulebook/rb-titled.md": 19510,
   "ai/rulebook/rb-worldbs.md": 47120,
   "ai/rulebook/rules.md": 19383,
-  "llms-full.txt": 991650,
+  "llms-full.txt": 994959,
   "llms.txt": 15952,
   "robots.txt": 78,
   "sitemap.xml": 6643

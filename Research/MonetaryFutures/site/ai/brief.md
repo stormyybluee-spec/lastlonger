@@ -18,6 +18,8 @@ Round 21 (2026-12-02) added a "who gets paid" panel to the Desk: labor share, pa
 
 Round 23 (2026-12-02) caught the Desk up on summits and trade from 1 October to 2 December 2026, including the Xi, Putin and Trump meeting of 19 November in Shenzhen. It separates what was agreed, announced and proposed.
 
+From plan version 5.2 (2026-12-11), every price shock on the Desk is read with a winners and losers table: whose seat a change looks good from, what kind of actor each party is, the official and shadow markets, where and when the price was set, and who could know first.
+
 Do not quote an Intelligence finding as if it were a Fundamentals rule.
 
 ## How to use this for a new question
@@ -92,4 +94,4 @@ Scenario odds, thesis cards and round summaries: https://neetmonetary.netlify.ap
 - [The full plan](https://neetmonetary.netlify.app/PLAN.md)
 - [Everything in one file](https://neetmonetary.netlify.app/llms-full.txt)
 
-Plan version 5.1. Pack built 2026-12-02.
+Plan version 5.2. Pack built 2026-12-11.

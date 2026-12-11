@@ -1,4 +1,4 @@
-# Engine role cards (version 5.0, 2026-11-11)
+# Engine role cards (version 5.2, 2026-12-11. Version 5.0 cards unchanged, 5.2 duties added below)
 
 Reusable prompt cards for every agent in the architecture in PLAN.md section 6. Paste the card into the agent's task, fill the brackets, and add the round's brief. Every card inherits these rules:
 - Read PLAN.md section 4.5 (the intel flow) and the round brief. Follow the evidence ladder T0 to T5 and the claims table format (id | claim | tier | status | source (URL) | source date | as-of date | falsifier).
@@ -106,6 +106,22 @@ After the answer spec, write the three likeliest ways this round's headline will
 - Data lane, footprint duty (Unseen mode): for each link the brief marks as inferred, write the marks it should leave before searching (PLAN 4.7 and 8.4), then search for them. Record marks found (with URL and date), marks looked for and not found (with where you looked), and whether the search was adequate.
 - Ledger lane, cap table duty (ownership and control topics): for each actor draw who is the legal owner, who gets the gains, who votes, who funds it, who guarantees it and who can remove the boss, each with a source. Keep legal ownership and control in separate columns.
 - Sweep lane, source card duty: for each recurring source in the round write or update its card in engine/SOURCES.md: who pays them, what they sell, their record on dated calls, known errors, what they would never say. Apply it to official and friendly sources too.
+
+## Duties added in version 5.2 (Case 4, PLAN section 2D and 4.8)
+- Cold framer: for any price shock, supply change or sanctions question, write the "whose seat" question into the brief (Lens 1) and give every actor a type (Lens 2). Ask "what kind of actor?", never only "which nation?".
+- Data lane: every price row carries venue, session, and settlement or intraday, with time zone (Lens 4). Separate the expectation move from the physical move. A move is called lasting only with a second dated reading.
+- Ledger lane: for a commodity, map the official and the shadow market side by side, with the footprints used to size or bound the shadow side (Lens 3, PLAN 8.4).
+- Red team: add a "five seats" pass for any price shock: a producing state's budget office, an importing state (Malaysia), a refiner or airline, a trader long and a trader short. Each says whether the change is good from its seat and why.
+- Verifier: a row whose only source is fiction (class F) or an AI search summary that was not fetched (T5) is never printed. Check that each cited page actually holds the number.
+- Court: a price shock may not be called good or bad without a winners and losers table. Rule on Lens 5 claims (who knew first) only on footprints, never on motive alone.
+
+## Standing lane: World events (every Desk round, version 5.2)
+Purpose: no summit, trade deal, sanctions action or supply shock in the round's window goes unrecorded (Rounds 20 and 23).
+Do:
+1. List the window's leaders' meetings, trade measures, sanctions actions and supply shocks, each with date, place, who, and whether it was agreed, announced or proposed, from official texts first.
+2. For each price shock, a winners and losers table (PLAN 4.8, Lens 1), with Malaysia always as a row.
+3. For each owner recollection or popular claim, grade it part by part: confirmed, partly confirmed, not found, with the closest real events.
+Output: roundN/lanes/RNx-world.md with a ledger in the standard format. Mid tier. Budget as other standing lanes.
 
 ## Pathfinder (Unseen mode only, top tier)
 Purpose: find the connections nobody states, as graded guesses with tests, never as findings.
