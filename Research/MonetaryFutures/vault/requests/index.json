@@ -207,5 +207,18 @@
    "Gartner page and CME notice blocked (BLK-004, BLK-005), waiting on the owner"
   ],
   "status": "done"
+ },
+ {
+  "id": "REQ-010",
+  "date": "2026-12-23",
+  "title": "Curiosity questions from the whole evidence stack",
+  "asks": [
+   "Read the whole evidence stack",
+   "As world-class and niche experts with curiosity, list the deep questions (asked or not asked) that the stack does not answer, about 10 as a start, more if useful"
+  ],
+  "rounds": [],
+  "landed": [],
+  "left_out": [],
+  "status": "in progress"
  }
 ]
