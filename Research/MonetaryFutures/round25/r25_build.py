@@ -4,7 +4,8 @@ Checks: banned characters and the price diet (PLAN 8.6)."""
 import json, os, re
 
 here = os.path.dirname(os.path.abspath(__file__))
-lane = open(os.path.join(here, "lanes", "R25A-ai.md"), encoding="utf-8").read()
+FINAL = os.path.join(here, "FINAL_R25.md")  # court output, same section format as the lane, wins when present
+lane = open(FINAL if os.path.exists(FINAL) else os.path.join(here, "lanes", "R25A-ai.md"), encoding="utf-8").read()
 FIX = {}  # card id -> list of (old, new) edits after the verifier
 if os.path.exists(os.path.join(here, "r25_fixes.json")):
     FIX = json.load(open(os.path.join(here, "r25_fixes.json"), encoding="utf-8"))
@@ -16,8 +17,6 @@ def section(n):
 
 
 cards = []
-for blk in re.split(r"^### (R25-\d+)\s*$", section(3), flags=re.M)[1:]:
-    pass
 parts = re.split(r"^### (R25-\d+)\s*$", section(3), flags=re.M)
 for cid, body in zip(parts[1::2], parts[2::2]):
     get = lambda k: re.search(rf"^- {k}: (.*)$", body, re.M).group(1).strip()
@@ -43,11 +42,12 @@ for m in re.finditer(r"^P25A-(\d+)\. (.*?)\n(.*?)(?=^P25A-\d+\.|\Z)", section(4)
     g = lambda k: (re.search(rf"^- {k}: (.*)$", body, re.M) or [None, ""])[1].strip()
     desk = int(re.search(r"(\d+) percent", g("Desk probability")).group(1))
     mk = re.search(r"([\d.]+)% YES", g("Market"))
-    date = {"1": "2027-02-28", "2": "2027-04-15", "3": "2027-06-30", "4": "2027-03-31"}[m.group(1)]
+    date = g("Resolve date") or {"1": "2027-02-28", "2": "2027-04-15", "3": "2027-06-30", "4": "2027-03-31"}[m.group(1)]
     preds.append({"id": f"P25-0{m.group(1)}", "event": g("Event"), "date": date, "desk": desk,
                   "market": float(mk.group(1)) if mk else None, "market_source": g("Market") if mk else None,
                   "resolution_rule": g("Resolution"), "lane": "R25A", "status": "open"})
 
+LEAD = re.search(r"^## 0\. Lead\s*$(.*?)(?=^## )", lane, re.S | re.M)
 lead = {"title": "Is Nvidia dying, and can money buy work? An X post and an AI article, checked",
         "paras": [
             "The owner shared two things from X: posts by the founder of a small chip company, Deepshard, saying \"Nvidia slowly dies\" and custom AI chips are coming, and a long article by investor Elad Gil, \"AI 10X acceleration in 2027\", which he calls musings, many probably wrong. Both are kept whole in the Vault (sources SRC-008A and SRC-008B). Each claim was checked and graded, the same way as the G20 speeches.",
@@ -66,6 +66,14 @@ data = {"lead": lead,
              "cols": ["Event", "Date", "Desk", "Market", "Resolution rule"],
              "rows": [[p["event"], p["date"], str(p["desk"]), (f"{p['market']:g} (Polymarket)" if p["market"] is not None else "none"), p["resolution_rule"]] for p in preds]}]}
 
+if LEAD:
+    lines = [l.strip() for l in LEAD.group(1).strip().split("\n\n") if l.strip()]
+    lead = {"title": lines[0].removeprefix("Title: "), "paras": lines[1:]}
+    data["lead"] = lead
+SEAT = re.search(r"^## 2b\. Seat table\s*$(.*?)(?=^## )", lane, re.S | re.M)
+if SEAT:
+    rows = [[x.strip() for x in l.strip().strip("|").split("|")] for l in SEAT.group(1).splitlines() if l.startswith("|") and "---" not in l]
+    data["extra"].insert(1, {"id": "r25-t-seat", "nav": "Who gains", "eyebrow": "Round 25 data", "title": "Who gains and who pays as custom AI chips and data centres grow", "cols": rows[0], "rows": rows[1:]})
 json.dump(data, open(os.path.join(here, "r25_data.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 json.dump(preds, open(os.path.join(here, "prereg.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 

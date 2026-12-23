@@ -31,6 +31,7 @@ blocks = [
     ("ROUND21_DATA", "R21", load("round21/r21_data.json")),
     ("ROUND23_DATA", "R23", load("round23/r23_data.json")),
     ("ROUND24_DATA", "R24", load("round24/r24_data.json")),
+    ("ROUND25_DATA", "R25", load("round25/r25_data.json")),
     ("LEARN_DATA", "LEARN", merged(["site/learn101.json", "site/r3_learn.json", "site/dc_learn.json", "site/r4_learn.json", "site/r5_learn.json"])),
     ("ODDS_DATA", "ODDS", merged(["site/r2_odds.json", "site/r3_odds.json", "site/dc_odds.json", "site/wif_odds.json", "site/r4_odds.json", "site/r5_odds.json"])),
     ("RULEBOOK_DATA", "RULEBOOK", load("site/rulebook.json")),

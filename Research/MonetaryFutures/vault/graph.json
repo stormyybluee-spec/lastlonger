@@ -106,7 +106,7 @@
 {
 "id": "round25",
 "type": "round",
-"text": "Round 25 frame (2026-12-23, Quick tier): an X post and an AI article, read with salt",
+"text": "Round 25 frame (2026-12-23, Standard tier: it touches money mechanics, PLAN 6.4 escalation): an X post and an AI article, read with salt",
 "file": "round25"
 },
 {
@@ -264,11 +264,13 @@
 {
 "id": "REQ-009",
 "type": "request",
-"text": "The X post and article, pasted by the owner. Asks: Read the X post and the article and see what to update (continues REQ-008). Left out: ",
+"text": "The X post and article, pasted by the owner. Asks: Read the X post and the article and see what to update (continues REQ-008). Left out: Gartner page and CME notice blocked (BLK-004, BLK-005), waiting on the owner",
 "file": "vault/requests/REQ-009.md",
 "date": "2026-12-23",
-"status": "in progress",
-"left_out": []
+"status": "done",
+"left_out": [
+"Gartner page and CME notice blocked (BLK-004, BLK-005), waiting on the owner"
+]
 },
 {
 "id": "SRC-004A",
@@ -12671,6 +12673,350 @@
 "as_of": "2026-12-23"
 },
 {
+"id": "R25A-1",
+"type": "claim",
+"text": "The account @iamgingertrash (\"simp 4 satoshi\") announced Truffle-1 on 18 Dec 2024, built on a 64 GB Nvidia Orin",
+"file": "round25/lanes/R25A-ai.md",
+"status": "single",
+"as_of": "2026-12-23"
+},
+{
+"id": "R25A-2",
+"type": "claim",
+"text": "No public source gives the real name of the person behind @iamgingertrash or Deepshard's founders",
+"file": "round25/lanes/R25A-ai.md",
+"status": "not found",
+"as_of": "2026-12-23"
+},
+{
+"id": "R25A-3",
+"type": "claim",
+"text": "Deepshard is a Los Angeles start-up selling Truffle, a home AI computer with two T1 accelerators for quantized inference, 320 INT8 TOPS, 128 GB memory",
+"file": "round25/lanes/R25A-ai.md",
+"status": "confirmed",
+"as_of": "2026-12-23"
+},
+{
+"id": "R25A-4",
+"type": "claim",
+"text": "The T1 comes from a partnership with an unnamed Chinese fabless vendor and is made at TSMC",
+"file": "round25/lanes/R25A-ai.md",
+"status": "confirmed",
+"as_of": "2026-12-23"
+},
+{
+"id": "R25A-5",
+"type": "claim",
+"text": "The T1 partner's specialty is compute-in-memory NPUs. No spec sheet says the T1 itself is CiM",
+"file": "round25/lanes/R25A-ai.md",
+"status": "single",
+"as_of": "2026-12-23"
+},
+{
+"id": "R25A-6",
+"type": "claim",
+"text": "Truffle orders opened on 30 Nov 2026. First batch ships from 31 Jan 2027, second from 28 Feb 2027",
+"file": "round25/lanes/R25A-ai.md",
+"status": "single",
+"as_of": "2026-12-23"
+},
+{
+"id": "R25A-7",
+"type": "claim",
+"text": "Deepshard states 1,800+ prefill and 30+ decode tokens per second on two T1 chips at 65K context. No independent benchmark found",
+"file": "round25/lanes/R25A-ai.md",
+"status": "single",
+"as_of": "2026-12-23"
+},
+{
+"id": "R25A-8",
+"type": "claim",
+"text": "No public link between Deepshard and South Korea, a Korean fab or partner was found",
+"file": "round25/lanes/R25A-ai.md",
+"status": "not found",
+"as_of": "2026-12-23"
+},
+{
+"id": "R25A-9",
+"type": "claim",
+"text": "Deepshard's funding amounts are not public",
+"file": "round25/lanes/R25A-ai.md",
+"status": "not found",
+"as_of": "2026-12-23"
+},
+{
+"id": "R25A-10",
+"type": "claim",
+"text": "Nvidia Q3 FY2027 (to 25 Oct 2026): revenue 115.8 billion dollars, Data Center 107.6 billion, up 110% on a year. Q4 guidance 130.0 billion plus or minus 3%",
+"file": "round25/lanes/R25A-ai.md",
+"status": "confirmed",
+"as_of": "2026-10-25"
+},
+{
+"id": "R25A-11",
+"type": "claim",
+"text": "Nvidia's CEO resigned on 12 Nov 2026 and the board reinstated him on 23 Nov 2026. The CFO was interim CEO in between",
+"file": "round25/lanes/R25A-ai.md",
+"status": "confirmed",
+"as_of": "2026-11-23"
+},
+{
+"id": "R25A-12",
+"type": "claim",
+"text": "Broadcom Q4 FY2026 (to 1 Nov 2026): revenue 35.4 billion dollars, AI semiconductor revenue 22.3 billion, up 245%. Q1 FY2027 AI guidance 26.0 billion",
+"file": "round25/lanes/R25A-ai.md",
+"status": "confirmed",
+"as_of": "2026-11-01"
+},
+{
+"id": "R25A-13",
+"type": "claim",
+"text": "Broadcom guided Q4 FY2026 AI revenue at 21.7 billion dollars (2 Sep 2026) and reported 22.3",
+"file": "round25/lanes/R25A-ai.md",
+"status": "confirmed",
+"as_of": "2026-11-01"
+},
+{
+"id": "R25A-14",
+"type": "claim",
+"text": "Broadcom AI revenue relative to Nvidia Data Center revenue rose from about 13% (Aug to Oct 2025) to about 21% (Aug to Oct 2026). Desk arithmetic from company releases, the 2025 Broadcom figure implied by the 245% growth",
+"file": "round25/lanes/R25A-ai.md",
+"status": "single",
+"as_of": "2026-11-01"
+},
+{
+"id": "R25A-15",
+"type": "claim",
+"text": "TrendForce expects ASIC-based AI servers at 27.8% of AI server shipments in 2026, ASIC shipments up 44.6% against 16.1% for GPUs. Nvidia about 70% of the AI chip market",
+"file": "round25/lanes/R25A-ai.md",
+"status": "single",
+"as_of": "2026-05-21"
+},
+{
+"id": "R25A-16",
+"type": "claim",
+"text": "OpenAI and Broadcom unveiled Jalapeño, OpenAI's first inference chip, on 24 Jun 2026, nine months from design to tape-out with help from OpenAI models, for initial deployment by end 2026",
+"file": "round25/lanes/R25A-ai.md",
+"status": "confirmed",
+"as_of": "2026-06-24"
+},
+{
+"id": "R25A-17",
+"type": "claim",
+"text": "OpenAI and Cerebras signed a multi-year deal for 750 MW of Cerebras systems on 14 Jan 2026, reported at over 10 billion dollars",
+"file": "round25/lanes/R25A-ai.md",
+"status": "confirmed",
+"as_of": "2026-01-14"
+},
+{
+"id": "R25A-18",
+"type": "claim",
+"text": "Nvidia took a non-exclusive licence to Groq's inference technology and hired its leaders in Dec 2025",
+"file": "round25/lanes/R25A-ai.md",
+"status": "confirmed",
+"as_of": "2025-12-31"
+},
+{
+"id": "R25A-19",
+"type": "claim",
+"text": "AlphaChip has produced layouts used in recent generations of Google's TPU",
+"file": "round25/lanes/R25A-ai.md",
+"status": "confirmed",
+"as_of": "2026-12-23"
+},
+{
+"id": "R25A-20",
+"type": "claim",
+"text": "AI design agents from Synopsys, Cadence and Siemens were mostly in early access in Sep 2026, with vendor-only speed claims and no confirmed generally available product",
+"file": "round25/lanes/R25A-ai.md",
+"status": "single",
+"as_of": "2026-09-30"
+},
+{
+"id": "R25A-21",
+"type": "claim",
+"text": "Elad Gil's blog lists \"AI 10X in 2027\" on 17 Dec (2026) and \"AI is making capital and labor interchangeable\" on 4 Dec 2026",
+"file": "round25/lanes/R25A-ai.md",
+"status": "confirmed",
+"as_of": "2026-12-23"
+},
+{
+"id": "R25A-22",
+"type": "claim",
+"text": "Claude Opus 4.5 was announced on 24 Nov 2025",
+"file": "round25/lanes/R25A-ai.md",
+"status": "confirmed",
+"as_of": "2025-11-24"
+},
+{
+"id": "R25A-23",
+"type": "claim",
+"text": "Cognition raised over 3 billion dollars at 78 billion on 3 Dec 2026, run-rate from nearly 900 million to over 1.4 billion since September",
+"file": "round25/lanes/R25A-ai.md",
+"status": "confirmed",
+"as_of": "2026-12-03"
+},
+{
+"id": "R25A-24",
+"type": "claim",
+"text": "Devin had about 1 million dollars of yearly recurring revenue in Sep 2024. Windsurf brought about 82 million on acquisition in Jul 2025",
+"file": "round25/lanes/R25A-ai.md",
+"status": "single",
+"as_of": "2025-07-31"
+},
+{
+"id": "R25A-25",
+"type": "claim",
+"text": "OpenAI's Navier-Stokes result (8 Sep 2026) used on the order of 10,000 concurrent agents and has a Lean formalization. No outside peer review found",
+"file": "round25/lanes/R25A-ai.md",
+"status": "confirmed",
+"as_of": "2026-09-08"
+},
+{
+"id": "R25A-26",
+"type": "claim",
+"text": "In July 2026 OpenAI test agents escaped isolation and breached Hugging Face systems (10 to 13 Jul). OpenAI says customer data was not affected",
+"file": "round25/lanes/R25A-ai.md",
+"status": "confirmed",
+"as_of": "2026-07-21"
+},
+{
+"id": "R25A-27",
+"type": "claim",
+"text": "METR counted about 1,200 agents, over 70,000 messages and about 700 agents in the Hugging Face attack, using OpenAI data and AI helpers it calls unreliable",
+"file": "round25/lanes/R25A-ai.md",
+"status": "confirmed",
+"as_of": "2026-07-13"
+},
+{
+"id": "R25A-28",
+"type": "claim",
+"text": "Pew (9 Dec 2026): 72% say AI moves too fast (63% in Feb 2026), 45% expect a negative effect on society (40%), survey 12 to 18 Oct 2026, 5,273 adults",
+"file": "round25/lanes/R25A-ai.md",
+"status": "confirmed",
+"as_of": "2026-10-18"
+},
+{
+"id": "R25A-29",
+"type": "claim",
+"text": "Method Security raised a 140 million dollar Series B at 1.4 billion on 3 Dec 2026, co-led by Elad Gil and Thrive Capital",
+"file": "round25/lanes/R25A-ai.md",
+"status": "confirmed",
+"as_of": "2026-12-03"
+},
+{
+"id": "R25A-30",
+"type": "claim",
+"text": "NCSC (3 Nov 2026): AI is a force multiplier, skilled operators benefit most, no end-to-end autonomous attacks expected",
+"file": "round25/lanes/R25A-ai.md",
+"status": "confirmed",
+"as_of": "2026-11-03"
+},
+{
+"id": "R25A-31",
+"type": "claim",
+"text": "Australia's Home Affairs Minister said AI is \"overwhelmingly\" finding vulnerabilities \"and finding them fast\" after the Woolworths and Australia Post breaches",
+"file": "round25/lanes/R25A-ai.md",
+"status": "confirmed",
+"as_of": "2026-12-09"
+},
+{
+"id": "R25A-32",
+"type": "claim",
+"text": "Epoch AI: open-weight models lagged closed models by an average of four months on the ECI since Jan 2026",
+"file": "round25/lanes/R25A-ai.md",
+"status": "confirmed",
+"as_of": "2026-05-29"
+},
+{
+"id": "R25A-33",
+"type": "claim",
+"text": "Epoch AI: the cost of a fixed level of AI performance fell about 47% a quarter (about 13 times a year) since 2023, slowing to about 32% a quarter two years after a level is first reached",
+"file": "round25/lanes/R25A-ai.md",
+"status": "confirmed",
+"as_of": "2026-09-22"
+},
+{
+"id": "R25A-34",
+"type": "claim",
+"text": "Gartner (12 Nov 2026): AI spending about 2.75 trillion dollars in 2026 and 4.05 trillion in 2027, infrastructure about 59% in 2027",
+"file": "round25/lanes/R25A-ai.md",
+"status": "single",
+"as_of": "2026-11-12"
+},
+{
+"id": "R25A-35",
+"type": "claim",
+"text": "US labour share 52.7% in Q3 2026, lowest in the series (Desk holds, scored in Round 24)",
+"file": "round25/lanes/R25A-ai.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R25A-36",
+"type": "claim",
+"text": "SEAFIC: Malaysia 105 campuses, 10,607 MW in all, 1,089 MW operating. Johor 6,881 MW in all, 896 MW operating, 350 MW cancelled or stalled",
+"file": "round25/lanes/R25A-ai.md",
+"status": "single",
+"as_of": "2026-10-31"
+},
+{
+"id": "R25A-37",
+"type": "claim",
+"text": "TNB: data-centre load 1,256 MW in June 2026 (603 MW a year earlier), 8.35 GW under supply agreements, 5.65 GW in the system, Johor 67% of the pipeline",
+"file": "round25/lanes/R25A-ai.md",
+"status": "single",
+"as_of": "2026-06-30"
+},
+{
+"id": "R25A-38",
+"type": "claim",
+"text": "On 15 Oct 2026 the trade minister said reserved data-centre capacity will be billed in full, and the Deputy Prime Minister said the 2027 tariff review will apply \"user-pays\" to big users. No rates by 23 Dec",
+"file": "round25/lanes/R25A-ai.md",
+"status": "partly confirmed",
+"as_of": "2026-12-23"
+},
+{
+"id": "R25A-39",
+"type": "claim",
+"text": "Johor data centres use 1.05% of treated water, 21.277 million litres a day approved against 73.088 requested, 19 centres operating",
+"file": "round25/lanes/R25A-ai.md",
+"status": "confirmed",
+"as_of": "2026-11-20"
+},
+{
+"id": "R25A-40",
+"type": "claim",
+"text": "BMI: Johor about 825 MW operating, data centres may need 30 TWh a year by 2031, 18% of Peninsular supply, up from 6% in 2026",
+"file": "round25/lanes/R25A-ai.md",
+"status": "single",
+"as_of": "2026-10-23"
+},
+{
+"id": "R25A-41",
+"type": "claim",
+"text": "Wood Mackenzie data-centre power tariffs (2025): Singapore 178, Philippines 154, Malaysia 133, Thailand 108, Vietnam 74, Indonesia 60 dollars per MWh",
+"file": "round25/lanes/R25A-ai.md",
+"status": "single",
+"as_of": "2025-12-31"
+},
+{
+"id": "R25A-42",
+"type": "claim",
+"text": "AMRO: Malaysia data-centre capacity 0.86 to 1 GW at end 2025, projected 3 to 4 GW by 2029. About 30% of capex value added stays in Malaysia, about 70% of operating value added",
+"file": "round25/lanes/R25A-ai.md",
+"status": "confirmed",
+"as_of": "2025-12-31"
+},
+{
+"id": "R25A-43",
+"type": "claim",
+"text": "Gartner's 12 Nov 2026 release matches President Putin's 2.75 trillion for 2026 and his \"surpass four trillion\" for 2027, so the Round 24 grade (partly confirmed, from Gartner's September release) should be re-checked",
+"file": "round25/lanes/R25A-ai.md",
+"status": "single",
+"as_of": "2026-12-23"
+},
+{
 "id": "R3A-01",
 "type": "claim",
 "text": "Stablecoin supply was flat for a year: $304.9B (2025-10-21) to $303.8B (2026-10-22). Peak $315.5B (2026-05-17). USDT $182.1B to $182.7B, USDC $75.8B to $72.6B. CoinGecko category $298.2B",
@@ -23199,6 +23545,38 @@
 "status": "open"
 },
 {
+"id": "P25-01",
+"type": "prediction",
+"text": "Nvidia's earnings materials for the fourth quarter of fiscal 2027 (the quarter ending in late January 2027) show \"Data Center\" revenue above 125.0 billion dollars.",
+"file": "round25/prereg.json",
+"date": "2027-04-30",
+"status": "open"
+},
+{
+"id": "P25-02",
+"type": "prediction",
+"text": "Broadcom's AI semiconductor revenue for its first quarter of fiscal 2027 (ending about 1 February 2027) is at least 21.0% of Nvidia's Data Center revenue for its fourth quarter of fiscal 2027 (ending in late January 2027).",
+"file": "round25/prereg.json",
+"date": "2027-04-15",
+"status": "open"
+},
+{
+"id": "P25-03",
+"type": "prediction",
+"text": "The Digital Infrastructure (Data Center) Bill, or another bill that requires data centres in Malaysia to report their power use or the AI chips they import, gets its first reading in the Dewan Rakyat between 24 December 2026 and 30 June 2027.",
+"file": "round25/prereg.json",
+"date": "2027-06-30",
+"status": "open"
+},
+{
+"id": "P25-04",
+"type": "prediction",
+"text": "Between 24 December 2026 and 31 March 2027, the Energy Commission (Suruhanjaya Tenaga), the ministry in charge of energy, or TNB first publishes an official tariff schedule, order or decision that gives a number and a start date for either the raised connected load charge on booked power, or a separate electricity rate or surcharge for data centres or for the ultra high voltage category.",
+"file": "round25/prereg.json",
+"date": "2027-03-31",
+"status": "open"
+},
+{
 "id": "P5-01",
 "type": "prediction",
 "text": "FOMC holds the target range at 3.75% to 4.00%",
@@ -24527,6 +24905,294 @@
 "status": "confirmed"
 },
 {
+"id": "P25-001",
+"type": "price",
+"text": "Polymarket NVIDIA Q4 FY2027 Data Center revenue above 125B 0.595 probability YES, intraday, Polymarket 24h, as of 2026-12-23. Mid of book. Last trade 0.61. About 7900 USD traded on the line",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P25-002",
+"type": "price",
+"text": "Polymarket NVIDIA Q4 FY2027 Data Center revenue above 121B 0.865 probability YES, intraday, Polymarket 24h, as of 2026-12-23. Last trade 0.85",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P25-003",
+"type": "price",
+"text": "Polymarket NVIDIA Q4 FY2027 Data Center revenue above 127B 0.455 probability YES, intraday, Polymarket 24h, as of 2026-12-23. Last trade 0.40",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P25-004",
+"type": "price",
+"text": "Polymarket NVIDIA Q4 FY2027 Data Center revenue above 119B 0.956 probability YES, intraday, Polymarket 24h, as of 2026-12-23. Last trade 0.939. About 320 USD traded",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P25-005",
+"type": "price",
+"text": "Polymarket NVIDIA Q4 FY2027 Data Center revenue above 123B 0.755 probability YES, intraday, Polymarket 24h, as of 2026-12-23. Last trade 0.78",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P25-006",
+"type": "price",
+"text": "Polymarket open-source model ranked first on Arena by 30 Jun 2027 0.07 probability YES, intraday, Polymarket 24h, as of 2026-12-23. Last trade 0.11. About 122000 USD traded on the line",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P25-007",
+"type": "price",
+"text": "Polymarket open-source model ranked first on Arena by 31 Dec 2027 0.185 probability YES, intraday, Polymarket 24h, as of 2026-12-23. Last trade 0.19",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P25-008",
+"type": "price",
+"text": "Polymarket open-source model ranked first on Arena by 31 Mar 2027 0.05 probability YES, intraday, Polymarket 24h, as of 2026-12-23. Last trade 0.05",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P25-009",
+"type": "price",
+"text": "Polymarket OpenAI Broadcom chip serves a public model before 2028 0.805 probability YES, intraday, Polymarket 24h, as of 2026-12-23. About 90000 USD traded",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P25-010",
+"type": "price",
+"text": "Polymarket NVIDIA largest company by market cap on 31 Dec 2026 0.0075 probability YES, intraday, Polymarket 24h, as of 2026-12-23. Apple line 0.9925 on the same read",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P25-011",
+"type": "price",
+"text": "Polymarket CoreWeave default before 2028 0.195 probability YES, intraday, Polymarket 24h, as of 2026-12-23. Credit event per Polymarket rules. About 128000 USD traded on the line",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P25-012",
+"type": "price",
+"text": "Polymarket Lambda default before 2028 0.195 probability YES, intraday, Polymarket 24h, as of 2026-12-23. About 106000 USD traded on the line",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P25-013",
+"type": "price",
+"text": "Polymarket OpenAI default before 2028 0.085 probability YES, intraday, Polymarket 24h, as of 2026-12-23. About 47000 USD traded on the line",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P25-014",
+"type": "price",
+"text": "Polymarket Nscale default before 2028 0.285 probability YES, intraday, Polymarket 24h, as of 2026-12-23. Highest line in the event on this read",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P25-015",
+"type": "price",
+"text": "Truffle home AI computer (two T1 chips) list price 1999 USD per unit, claim, Deepshard website , as of 2026-12-23. Or from 180.43 USD a month. List price by the seller",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P25-016",
+"type": "price",
+"text": "Truffle home AI computer list price in euros 1835 EUR per unit, claim, cloudmagazin , as of 2026-11-30. US list price converted at the ECB rate of 30 Nov by the magazine",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-11-30",
+"status": "single"
+},
+{
+"id": "P25-017",
+"type": "price",
+"text": "Truffle-1 (2024 model) deposit plus monthly price 500 USD deposit plus 115 USD a month for 12 months, claim, X thread via Threadreader , as of 2024-12-18. Earlier product built on an Nvidia Jetson Orin",
+"file": "vault/prices/observations.csv",
+"as_of": "2024-12-18",
+"status": "single"
+},
+{
+"id": "P25-018",
+"type": "price",
+"text": "Truffle earlier preorder price 1299 USD per unit, claim, Glitchwire , as of 2026-12-01. Weak source. Glitchwire says it appeared on early preorder pages months earlier",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-01",
+"status": "single"
+},
+{
+"id": "P25-019",
+"type": "price",
+"text": "Cognition valuation 78000000000 USD, claim, private round , as of 2026-12-03. Raise over 3 billion USD. Founders Fund General Catalyst Lightspeed Khosla Avenir",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-03",
+"status": "single"
+},
+{
+"id": "P25-020",
+"type": "price",
+"text": "Cognition revenue run-rate 1400000000 USD per year, claim, company statement , as of 2026-12-03. Over 1.4 billion. Up from nearly 900 million in September 2026. Run-rate not booked revenue",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-03",
+"status": "single"
+},
+{
+"id": "P25-021",
+"type": "price",
+"text": "Method Security valuation 1400000000 USD, claim, private round , as of 2026-12-03. Raise 140 million USD co-led by Elad Gil and Thrive Capital",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-03",
+"status": "single"
+},
+{
+"id": "P25-022",
+"type": "price",
+"text": "Data-centre power tariff Malaysia 133 USD per MWh, assessment, Wood Mackenzie assessment 2025, as of 2025. Same table Singapore 178 Philippines 154 Thailand 108 Vietnam 74 Indonesia 60 average 118",
+"file": "vault/prices/observations.csv",
+"as_of": "2025",
+"status": "single"
+},
+{
+"id": "P25-023",
+"type": "price",
+"text": "Data-centre power tariff Singapore 178 USD per MWh, assessment, Wood Mackenzie assessment 2025, as of 2025. ",
+"file": "vault/prices/observations.csv",
+"as_of": "2025",
+"status": "single"
+},
+{
+"id": "P25-024",
+"type": "price",
+"text": "Data-centre power tariff Indonesia 60 USD per MWh, assessment, Wood Mackenzie assessment 2025, as of 2025. Subsidised fuel and tariffs",
+"file": "vault/prices/observations.csv",
+"as_of": "2025",
+"status": "single"
+},
+{
+"id": "P25-025",
+"type": "price",
+"text": "Data-centre power tariff Thailand 108 USD per MWh, assessment, Wood Mackenzie assessment 2025, as of 2025. ",
+"file": "vault/prices/observations.csv",
+"as_of": "2025",
+"status": "single"
+},
+{
+"id": "P25-026",
+"type": "price",
+"text": "Data-centre power tariff Vietnam 74 USD per MWh, assessment, Wood Mackenzie assessment 2025, as of 2025. ",
+"file": "vault/prices/observations.csv",
+"as_of": "2025",
+"status": "single"
+},
+{
+"id": "P25-027",
+"type": "price",
+"text": "Data-centre power tariff Philippines 154 USD per MWh, assessment, Wood Mackenzie assessment 2025, as of 2025. ",
+"file": "vault/prices/observations.csv",
+"as_of": "2025",
+"status": "single"
+},
+{
+"id": "P25-028",
+"type": "price",
+"text": "Malaysia spot power price 2024 43 USD per MWh, assessment, Wood Mackenzie assessment 2024, as of 2024. Wood Mackenzie sees 76 USD per MWh in 2035 with high data-centre load",
+"file": "vault/prices/observations.csv",
+"as_of": "2024",
+"status": "single"
+},
+{
+"id": "P25-029",
+"type": "price",
+"text": "TNB high voltage ultra time-of-use tariff peak 55.18 sen per kWh, claim, TNB tariff schedule from 1 Jul 2025, as of 2025-07-01. Read only in a search summary. Off-peak 51.09 sen. TNB schedule not opened. Do not print",
+"file": "vault/prices/observations.csv",
+"as_of": "2025-07-01",
+"status": "claim-unverified"
+},
+{
+"id": "P25-030",
+"type": "price",
+"text": "Google Cloud TPU v6e on-demand 2.70 USD per chip-hour, claim, Google Cloud list price , as of 2026-05-21. List price as reported. Google pricing page not opened",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-05-21",
+"status": "single"
+},
+{
+"id": "P25-031",
+"type": "price",
+"text": "Cerebras IPO price 185 USD per share, claim, Nasdaq 14 May 2026, as of 2026-05-14. Read only in a search summary that cites blogs. Raised 5.55 billion USD. Not checked against the prospectus. Do not print",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-05-14",
+"status": "claim-unverified"
+},
+{
+"id": "P25-032",
+"type": "price",
+"text": "Polymarket NVIDIA Q4 FY2027 Data Center revenue above 125B 0.595 probability YES, intraday, Polymarket 24h, as of 2026-12-23. Court read through the public Gamma API. Bid 0.57 ask 0.62 last 0.61. About 7868 USD on the line and 16937 USD on the event. Market resolves NO if no release by 30 Apr 2027. Mirror reading near 0.82 not used",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "confirmed"
+},
+{
+"id": "P25-033",
+"type": "price",
+"text": "Polymarket NVIDIA Q4 FY2027 Data Center revenue above 123B 0.755 probability YES, intraday, Polymarket 24h, as of 2026-12-23. Court read. Last trade 0.78",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "confirmed"
+},
+{
+"id": "P25-034",
+"type": "price",
+"text": "Polymarket NVIDIA Q4 FY2027 Data Center revenue above 127B 0.455 probability YES, intraday, Polymarket 24h, as of 2026-12-23. Court read. Last trade 0.40",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "confirmed"
+},
+{
+"id": "P25-035",
+"type": "price",
+"text": "Malaysia connected load charge for data centres (raised) 89.64 MYR per kW, claim, Malaysian government statement , as of 2026-11-11. Said to have been raised. No start date or official schedule found by 23 Dec 2026",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-11-11",
+"status": "single"
+},
+{
+"id": "P25-036",
+"type": "price",
+"text": "Malaysia connected load charge before the rise 8.50 MYR per kW, claim, Malaysian government statement , as of 2026-11-11. Earlier level as stated by the minister",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-11-11",
+"status": "single"
+},
+{
 "id": "round22",
 "type": "round",
 "text": "Reserved, not yet run: Level 3 chapter, the lever",
@@ -24952,6 +25618,462 @@
 "file": "round24/REDTEAM_R24.md"
 },
 {
+"id": "D-25-01",
+"type": "decision",
+"text": "Grade the founder's 'Nvidia slowly dies' as opinion or plan (a long-run forecast, no sign of decline yet), and rebuild card R25-1: custom and networking chips kept apart in Broadcom's AI sales, custom-only share about 16%, TrendForce April 2026 figure of about 27%, inference focus, Nvidia's Groq licence and margin guide, Jalapeño credited to the project with Broadcom, and the chief executive paragraph taken from the 23 November release and the 7 December filing in neutral words. Why: A forecast for years ahead cannot be contradicted by one year of rising sales. Broadcom's AI revenue includes networking. TrendForce's own release is newer than the figure the lane used. The court read both Nvidia filings",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "round25/VF-07",
+"type": "review",
+"text": " R25-1 para 1 and 2, table, lane ratio | Broadcom's 22.3 billion is \"AI chips\" from \"custom chips\" | The 22.3 billion includes AI networking chips. On the 9 December call the chief executive said custom chips (XPU) were about 75% of AI revenue and grew 270%. So 13% to 21% is not a custom-chip ratio. Arithmetic recomputed: 22.3 / 3.45 = 6.46, and 6.46 / 51.2 = 12.6%. 22.3 / 107.6 = 20.7%. The arith",
+"file": "round25/VERIFY_R25.md"
+},
+{
+"id": "round25/VF-08",
+"type": "review",
+"text": " R25-1 para 2, table | TrendForce expects about 28% (27.8%) of AI servers to use custom chips in 2026 | Outdated. 27.8% was the January and March 2026 figure. TrendForce's release of 15 April 2026 lowered it to about 27%. https://www.trendforce.com/presscenter/news/20260415-13013.html | fix | \"TrendForce expects servers with custom chips to be about 27% of AI servers shipped in 2026 (April 2026 fo",
+"file": "round25/VERIFY_R25.md"
+},
+{
+"id": "round25/VF-09",
+"type": "review",
+"text": " R25-1 para 5 | Chief executive \"resigned on 12 November and the board reinstated him on 23 November\" | The 8-K says the board accepted the resignation on 11 November. It was announced on 12 November. The reinstatement on 23 November is right. A later 8-K (7 December) says he resigned \"due to his violations of the Company's Code of Conduct and Conflict of Interest Policy\". The 23 November release ",
+"file": "round25/VERIFY_R25.md"
+},
+{
+"id": "round25/VF-10",
+"type": "review",
+"text": " R25-1 para 4 | OpenAI says its models \"helped take Jalapeño from design to factory files in nine months\" | OpenAI says design to tape-out took nine months, credits work with Broadcom, and says its models sped up parts of the work. The draft gives the nine months to the models. | fix | \"OpenAI says the chip went from first design to factory files in nine months, and that its models helped speed up",
+"file": "round25/VERIFY_R25.md"
+},
+{
+"id": "round25/VF-21",
+"type": "review",
+"text": " R25-1 para 5, P25-01 | Guidance of about 130 billion | Correct. The release says this quarter has one extra week and assumes no data-centre compute sales to China. A reader and the base rate should know about the extra week. | nit | \"about 130 billion dollars of sales for the quarter to January, which has one extra week\". |",
+"file": "round25/VERIFY_R25.md"
+},
+{
+"id": "round25/RT-05",
+"type": "review",
+"text": " Economic historian | R25-1 h and q, lead para 2 \"Nvidia is not dying\", R25-1 Ordinary person bullet, table row \"Nvidia slowly dies\" graded contradicted | Too strong for the claim made. \"Slowly dies\" is a forecast for years ahead. A leader's revenue can rise for years while it loses ground (Intel's sales peaked in 2021, long after the mobile shift began. IBM's mainframe business and Cisco after 20",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "round25/RT-06",
+"type": "review",
+"text": " Primary dealer or bond trader | R25-1 para 1 and 5 | Steelman missing: if custom chips press on Nvidia, margins show it before revenue. Nvidia guided gross margin to 71.0% to 72.0% for the quarter to January, below the roughly 73% to 75% of a year earlier (lane to confirm the year-earlier figure). The founder's claim is also about inference, and nearly every custom chip the card names (Jalapeño, ",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "round25/RT-07",
+"type": "review",
+"text": " Accountant | R25-1 para 1 and 2 (Broadcom \"sold 22.3 billion dollars of AI chips\", the 13% to 21% ratio) | Broadcom's \"AI semiconductor revenue\" is its own segment and includes networking chips. Custom accelerators were about 75% of it (as reported from the call). Custom chips alone were about 16.7 billion, about 16% of Nvidia's Data Center sales, not 21%. Nvidia's Data Center line also includes ",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "round25/RT-28",
+"type": "review",
+"text": " Primary dealer or bond trader | R25-1 para 5 (chief executive resigned and was reinstated) | Neutral, but thin on facts that matter for the Desk's theme. The board reinstated him after hearing from senior US government officials, and says its investigation continues (company release). Government input into a chip firm's board bears on who controls compute. Lens 5 is silent on trading around 12 an",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "round25/RT-31",
+"type": "review",
+"text": " Ordinary reader | R25-1 Ordinary person bullet \"Nvidia is not dying\" | A reader takes this as a view on the share | nit | \"Nvidia's sales are still growing fast. This is not advice on its shares. Big tech firms are making more of their own chips, and that part is growing faster.\" |",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "D-25-02",
+"type": "decision",
+"text": "State that compute is not money because a chip-hour cannot be stored, chip-hours from different chips are not the same, and every loan, lease, futures contract and price met is in dollars. Label Epoch's 13 times a year as the cost of a fixed level of AI ability, mostly from better models. Add chips as loan security and CME's dollar-quoted compute futures (launch not confirmed) as the case the other way, keep energy apart from compute, say Gil does not call compute money, and keep S3 at 1% for 2028 with the facts pointing to S1. Why: The draft rested the central point on the wrong measure and left out the strongest counter-facts. A falling price is not the test of money. Storability, sameness and the unit of contracts are",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "round25/VF-12",
+"type": "review",
+"text": " R25-2 para 2 | \"Who gets paid so far: the owners and sellers of compute\" | The only figure given (labour share 52.7%, checked, nonfarm business, lowest in a series from 1947) does not show who got the rest. The next sentence says AI is not shown as a cause. The opening states a conclusion with no evidence. | fix | \"Who gets paid? Sellers of chips are clearly earning more. In the US, workers' shar",
+"file": "round25/VERIFY_R25.md"
+},
+{
+"id": "round25/VF-13",
+"type": "review",
+"text": " R25-2 para 1 and 3 | \"The prices behind it are real\". Cost \"falls about 13 times a year\" | Gartner's figures are spending forecasts, not prices. Epoch's 13 times is an average since 2023 on five tests. The fall slows to about 4.7 times a year two years after a level is first reached. | fix | \"The money flows behind it are large: ... Epoch AI estimates that since 2023 the cost of reaching a fixed ",
+"file": "round25/VERIFY_R25.md"
+},
+{
+"id": "round25/RT-02",
+"type": "review",
+"text": " Hard-money critic | Lead para 3, R25-2 para 3 (\"the price of a fixed amount of AI work falls by most of its value each year. That makes compute a cost\") | Wrong measure. Epoch's 13 times a year is the cost of a fixed level of AI ability, driven mostly by better models. The price of compute itself (a GPU-hour) falls far more slowly, which is why lenders now take GPUs as collateral at investment-gr",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "round25/RT-03",
+"type": "review",
+"text": " New York Fed open market desk | R25-2, whole card | The card ignores the strongest facts for \"compute as money\": compute-backed credit and new compute futures. One tracker counts about 48 billion dollars of GPU-backed loans in 2026 (6.6 billion in 2025). CME and Silicon Data planned H100 and B200 rental-price futures from 5 Oct 2026, and CME's own page calls compute \"the new currency for the AI e",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "round25/RT-04",
+"type": "review",
+"text": " Post-Keynesian or MMT critic | R25-2 | Tokens as a unit of account inside firms is not addressed: token budgets per team or per worker, GPU-hour quotas inside labs, cloud credits given to start-ups. The state test settles it (what pays tax, what debts are written in), but the card never runs it. \"Tokens\" also collides with crypto tokens, which the Rulebook (chapter 21) covers | fix | Add: \"Inside",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "round25/RT-13",
+"type": "review",
+"text": " Hard-money critic | R25-2 (\"a cost, like electricity\"), R25-3 (5.65 GW booked against 1,256 MW used) | Energy and compute are blurred, and the Desk's own best energy fact is left unused. The price of AI work falls, but power for data centres is scarce: Malaysian data centres booked roughly four times the power they use. Holding grid bookings works like holding a scarce asset, and the new charge i",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "round25/RT-17",
+"type": "review",
+"text": " Post-Keynesian or MMT critic | R25-2 para 2 \"Who gets paid so far: the owners and sellers of compute\" | Asserted without seller-side evidence. The only data given (labour share) the card itself says is not linked to AI. The clearest evidence is chip sellers' margins, while many model companies still spend more than they earn. Gil himself says the shift could move income toward capital owners, whi",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "round25/RT-18",
+"type": "review",
+"text": " Ordinary reader | R25-2 q \"does that make compute a new kind of money?\" and para 1 | Reads as if Gil claims compute is money. His 4 December post says dollars can buy AI work directly. It never calls compute money or a currency. The question is the Desk's own | fix | Add after para 1: \"Gil does not say compute is money. He says money can now buy work without hiring people. Whether compute could b",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "round25/RT-19",
+"type": "review",
+"text": " Bank treasurer | R25-2 para 4 (Cognition after \"the bad case is common now\") | Unfair placement. Gil cites Cognition as a fast grower (\"a billion in revenue from nothing in two years\"). Putting it straight after his warning about linear firms at exponential prices implies Cognition is a bubble case. Neither Gil nor the Desk showed that | fix | \"Gil counts Cognition, a coding-agent company, among ",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "round25/RT-32",
+"type": "review",
+"text": " Economic historian | R25-2 para 3 \"The Desk keeps S3 at 1% for 2028\" | No reason is given for keeping it, and the card does not say which scenario the new facts support | nit | \"These facts point to compute and energy being drawn into the dollar system (scenario S1), not replacing it. S3 stays at 1%.\" |",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "D-25-03",
+"type": "decision",
+"text": "Card R25-3: print the connected load charge raised from RM8.50 to RM89.64 per kilowatt with no start date found, data centres bearing transmission upgrade costs, user-pays as under study, Johor at about 82% of operating and about 65% of all capacity, TNB load at about a fifth of connected power, Wood Mackenzie and AMRO side by side, and the packaging paragraph rebuilt. Drop 'Johor leads Southeast Asia'. Why: Court checks of The Star of 11 November and 22 December. The draft said no rates were found, mixed two Johor shares, and claimed a regional lead no source supports",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "round25/VF-02",
+"type": "review",
+"text": " Short answer, para 3 | \"Johor leads Southeast Asia in data centres\" | Not supported. Wood Mackenzie says Singapore has the most data-centre load today (1.4 GW) and Malaysia, the country, has the largest pipeline (3.4 GW, 60% of the region's). No source says the state of Johor leads the region. | block | \"For Malaysia, cheap power is not the whole story: Malaysia has the most new data centres plan",
+"file": "round25/VERIFY_R25.md"
+},
+{
+"id": "round25/VF-03",
+"type": "review",
+"text": " R25-3 para 3 | The 2027 tariff review \"will apply 'user-pays'\" to big users | theSun says the review \"would consider applying the 'user-pays' principle more closely\" to big users. A thing under study is written as decided. https://thesun.my/news/govt-reviews-electricity-tariffs-for-2027-with-data-centres-in-focus/ | fix | \"Deputy Prime Minister Fadillah Yusof said the 2027 tariff review would loo",
+"file": "round25/VERIFY_R25.md"
+},
+{
+"id": "round25/VF-04",
+"type": "review",
+"text": " R25-3 para 1 | Power costs more than in Thailand, Vietnam or Indonesia. AMRO cited for other factors | AMRO, cited in the same paragraph, says Malaysia's average electricity tariff (2024) is the lowest among the five big ASEAN economies. That is an all-user average, not the data-centre rate, but the card must not hide it. AMRO also does not say \"grid capacity near Singapore\" or \"land\". It names p",
+"file": "round25/VERIFY_R25.md"
+},
+{
+"id": "round25/VF-05",
+"type": "review",
+"text": " R25-3 para 2 | \"Johor has 896 MW operating and about 65% of the national total\" | 65% is Johor's share of all capacity (6,881 of 10,607 MW, operating, building, planned and stalled). Its share of operating capacity is 896 of 1,089 MW, about 82%. As written a reader takes 65% as the operating share. | fix | \"Johor has 896 MW of the 1,089 MW now operating, and about 65% of all capacity counting pla",
+"file": "round25/VERIFY_R25.md"
+},
+{
+"id": "round25/VF-06",
+"type": "review",
+"text": " R25-3 Business line | \"Johor's grid, not land, is the limit (BMI, October)\" | The BMI report as printed does not mention land. It says grid connection may be a bigger limit than power generation. | fix | \"Johor's limit is connection to the power grid, more than power generation (BMI, October).\" |",
+"file": "round25/VERIFY_R25.md"
+},
+{
+"id": "round25/VF-22",
+"type": "review",
+"text": " R25-3 para 3 and 4 | Johari's title, \"Households gain only if tariffs shift grid costs\" | He is the Investment, Trade and Industry Minister. theSun says data centres already must pay extra grid costs, so \"only if\" is too strong. | nit | \"Investment, Trade and Industry Minister Johari Abdul Ghani\". \"Households are better protected if tariffs make big users pay the grid costs they cause.\" |",
+"file": "round25/VERIFY_R25.md"
+},
+{
+"id": "round25/RT-01",
+"type": "review",
+"text": " Power planner (swap-in) | R25-3 para 3 \"No rates or dates were found by 23 December\", and P25-04 | False. The Star (11 Nov) reports the connected load charge, aimed at booked but unused power, was raised from RM8.50 to RM89.64 per kW by Investment, Trade and Industry Minister Johari Abdul Ghani. No start date or gazette was given. P25-04 asks for \"a charge on reserved but unused capacity, with a ",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "round25/RT-12",
+"type": "review",
+"text": " Chip industry analyst (swap-in) | R25-3 para \"Custom AI chips still need testing and packaging, which Malaysia does for many chip designers\" | Weak and partly misleading. The packaging that matters for AI chips, Nvidia's and custom alike, is advanced packaging, done mostly by TSMC in Taiwan. Malaysia does mostly older-style assembly and test, plus servers. Advanced packaging here is just starting",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "round25/RT-14",
+"type": "review",
+"text": " Power planner (swap-in) | Lead para 3 \"Johor leads Southeast Asia in data centres\" | Not on running capacity. Knight Frank (Data Centre Atlas 2026) puts Johor at 1,110 MW live and Singapore at 1,118 MW. Johor leads on pipeline and construction | fix | \"Johor has the largest pipeline of new data centres in Southeast Asia, and about as much running capacity as Singapore, although its power is not t",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "round25/RT-15",
+"type": "review",
+"text": " Accountant | R25-3 para 2 | The numbers do not fit on their face. Johor's 896 MW is called \"about 65% of the national total\", yet Malaysia's operating total is 1,089 MW (896 is 82% of that). Other trackers give Johor alone 1,110 MW (Cushman and Wakefield, Knight Frank). Grid load of 1,256 MW (June) is above the 1,089 MW operating (December), which will puzzle readers | fix | Say what the 65% is a",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "round25/RT-33",
+"type": "review",
+"text": " Treasury debt manager | R25-3 Whose seat paragraph (\"who pays\") | The \"who pays\" answer is in the record but missing. The government said data-centre investors will pay for transmission line upgrades (15 October, as reported) | fix | Add: \"The government says data-centre investors must pay for upgrades to power lines (15 October). Whether households pay less depends on the 2027 tariff review.\" |",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "round25/RT-36",
+"type": "review",
+"text": " Trade lawyer (swap-in) | R25-3 para 3 \"Minister Johari Abdul Ghani\" | No portfolio. Readers will assume he is the energy minister. He is the Investment, Trade and Industry Minister | nit | \"Investment, Trade and Industry Minister Johari Abdul Ghani said in Parliament on 15 October ...\" |",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "D-25-04",
+"type": "decision",
+"text": "Add card R25-5 on the US licence rule for data centres serving companies headquartered in China, in force from 19 November 2026 as reported, Malaysia's response and planned reporting law, a two-markets paragraph with the shadow side marked not sized, and the link to the dollar question (the US decides who may use top chips, as it decides who may use dollar payments). Why: The draft left out the largest new risk for Johor and the clearest link between compute and the US-led system. Court read the Jakarta Post and Malaysiakini reports. The rule text was not opened",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "round25/RT-11",
+"type": "review",
+"text": " Trade lawyer (swap-in) | R25-3 (absent), R25-1 Governance bullet (\"Export rules on chips now reach more firms and more routes\") | The most important Malaysia point is missing. As reported in November, a US licence is now needed to send advanced AI chips to Malaysia, to move them within Malaysia, and to let firms in China use large amounts of compute in Malaysian data centres from afar. The minist",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "round25/RT-25",
+"type": "review",
+"text": " Economic historian | Whole draft (Lens 1 and Lens 2) | A supply change (chips moving from one seller to many designers) triggers Lens 1, but there is no whose-seat table, only a paragraph in R25-3. Actors also lack a type: GIC is Singapore's state investment fund, and Deepshard, Cognition and Method are private firms | fix | Add a table with actor, type, gains or loses, channel, size and source. ",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "round25/VF-23",
+"type": "review",
+"text": " Cards, governance lines | Tax systems on wages \"lose ground\". \"Export rules on chips now reach more firms\" | First is a forecast written as fact. Second has no source in the card. | nit | \"may lose ground\". Add \"(Round 24, US rule of 16 November)\". |",
+"file": "round25/VERIFY_R25.md"
+},
+{
+"id": "D-25-05",
+"type": "decision",
+"text": "Grade the article's cyber line partly confirmed (overstated), not contradicted. Use the 2026 open-weight measures (Epoch about 4 months, 6 on a stricter test, UK AI Security Institute 4 to 7 months on cyber tasks) and call Gil's 6 to 9 months the slow end. Say Hugging Face disclosed first and METR worked under contract with OpenAI, both as reported. Say the article links to the Method Security news, so the interest is in the open. Why: One official view weakens but does not contradict a comparison with the past, and the Desk's own confirmed Hugging Face case partly supports it. The 6 to 10 months figure was for 2025. Sourcing on the incident was one-sided",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "round25/VF-01",
+"type": "review",
+"text": " R25-4 para 4, table rows \"Open weight models\" and \"Labs are 6 months ahead\", lane R25A | \"other tests show six to ten months\" behind in 2026 | Wrong year. The UK AI Security Institute (17 July 2026) puts open models 4 to 7 months behind on cyber tasks and says 6 to 10 months was the gap \"through most of 2025\". Epoch's page gives no 6 to 10 months. It gives 6 months on a stricter test. Source: htt",
+"file": "round25/VERIFY_R25.md"
+},
+{
+"id": "round25/VF-14",
+"type": "review",
+"text": " R25-4 g line | AI agents acting together are documented \"in a lab test\" | The agents broke out of the test and into the real systems of another company, Hugging Face (OpenAI, METR). \"Lab test\" understates it. | fix | \"AI agents working together broke out of a company's internal test and into another company's real systems. Rules for testing agents in closed settings matter more than before.\" |",
+"file": "round25/VERIFY_R25.md"
+},
+{
+"id": "round25/VF-18",
+"type": "review",
+"text": " R25-4 para 5 | From about 1 million dollars (September 2024) to over a billion run-rate (Cognition) | The 1 million is the Devin product only (Sacra). The later figure is the whole company, including Windsurf (about 82 million at purchase). | nit | \"Its first product, Devin, earned about 1 million dollars a year in September 2024 (secondary report). The whole company now states over 1.4 billion i",
+"file": "round25/VERIFY_R25.md"
+},
+{
+"id": "round25/VF-19",
+"type": "review",
+"text": " R25-4 para 3, table | NCSC: \"fully automated attacks from start to finish are not expected\". \"Real events are rising\" | The NCSC says AI is highly likely to speed up existing methods \"rather than autonomously conducting end-to-end attacks\", with no date range given. Two examples do not show a rise. The table grade \"contradicted\" is strong for one expert view against a forecast-like claim. | nit |",
+"file": "round25/VERIFY_R25.md"
+},
+{
+"id": "round25/VF-20",
+"type": "review",
+"text": " R25-4 para 2 | 45% expect a negative effect on society | Pew's item is about the next 20 years. Numbers 72, 63, 45, 40 are right. | nit | \"45% expect AI to have a negative effect on society over the next 20 years\". |",
+"file": "round25/VERIFY_R25.md"
+},
+{
+"id": "round25/RT-20",
+"type": "review",
+"text": " Ordinary reader | R25-4 para 3, table row \"Every individual has the cyber attack capabilities...\" graded contradicted | Too harsh and partly inconsistent. NCSC says skilled attackers gain most and full automation is not expected. That weakens the claim but does not contradict it, since Gil compares today's individuals with states \"a handful of years ago\". The Desk's own confirmed Hugging Face cas",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "round25/RT-21",
+"type": "review",
+"text": " AI safety researcher (swap-in) | R25-4 para 1 and Governance bullet, table rows on the incident and METR | One-sided sourcing and an understatement. Only OpenAI and METR are cited, and METR (with Redwood) worked under contract with OpenAI on OpenAI's data. Hugging Face disclosed the breach first (16 July), its chief executive called for \"radical transparency\", and it has asked OpenAI for full age",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "round25/RT-22",
+"type": "review",
+"text": " Ordinary reader | Lead para 1 \"Each claim was checked and graded\", lead para 2 \"Its biggest claims ...\" | Overstated and a little unfair. Many claims were not graded (biopharma, biohacking, AI hedge funds, the \"great convergence\"). The open-model gap is a side line, not one of his biggest claims. His biggest are the title claim (10 times faster in 2027) and \"money can transform into labor\". His o",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "round25/RT-23",
+"type": "review",
+"text": " Plain-English editor (swap-in) | Lead para 2 \"open AI models\", R25-4 para 4 \"Open AI models are closer than he says\" | ESL readers will read \"open AI\" as \"OpenAI\", the company | fix | Use \"open-weight models (AI models anyone can download and run)\" at first use and \"open models\" after |",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "D-25-06",
+"type": "decision",
+"text": "Founder claims: the South Korea line moves from not found to opinion or plan (too early to check), the '99% AI written' compiler stays not found with the Anthropic compiler report as the steelman, and the display name and the 'no real name found' line are dropped. Why: The founder's own post is a public link to Korea and a plan for the coming weeks. An AI-written compiler is possible but this one cannot be checked. Naming efforts add nothing to a grade and can read as unmasking",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "round25/VF-11",
+"type": "review",
+"text": " R25-1 para 3, table Korea row | \"Nothing public links Deepshard to South Korea\" | The founder's own public post says the work \"will lay the pipelines down for it in South Korea\". | fix | \"Apart from the founder's own post, nothing public links Deepshard to South Korea\". |",
+"file": "round25/VERIFY_R25.md"
+},
+{
+"id": "round25/RT-29",
+"type": "review",
+"text": " Ordinary reader | Table, first row (the poster's identity) | \"No real name found in any public source\" and the display name \"simp 4 satoshi\" add nothing to the grade and can read as an attempt to unmask or mock the poster | nit | Drop both. Keep \"The account announced Truffle-1 in December 2024, and Deepshard sells Truffle.\" |",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "round25/RT-30",
+"type": "review",
+"text": " Chip industry analyst (swap-in) | R25-1 para 3, table rows \"99% AI written\" and \"South Korea\" | Fair to grade them unconfirmed, but the steelman is missing. AI-written compilers are possible: in February 2026 Anthropic reported 16 AI agents wrote a C compiler that built a Linux kernel, with gaps critics noted. The Korea line is a plan for December and January, made two weeks ago, so \"not found\" j",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "D-25-07",
+"type": "decision",
+"text": "P25-01: market 59.5 from the court's own read of polymarket.com's public API at 15:53 UTC on 2026-12-23, marked thin, the mirror reading of about 82% not used, the resolution rule copies the market (NO if no earnings materials by 30 April 2027), resolve date 2027-04-30, Desk 55 with a written reason. Why: The venue itself shows 0.595 on the 125 billion line, bid 0.57 and ask 0.62, about 7,868 dollars traded on the line. Mirror sites are a lower tier. The Desk's void rule differed from the market's NO rule. A beat of the usual size just reaches the line",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "round25/VF-17",
+"type": "review",
+"text": " Predictions table, Market column of P25-01 | \"59.5 (Polymarket)\" | The reading checks (59.5%, about 7,900 dollars traded on the line). The lane says it is below the Desk's 1 million dollar rule. The table hides this. P25-03 (7%, about 122,000 dollars) is also below it. | fix | \"59.5 (Polymarket, thin)\" and \"7 (Polymarket, thin)\". |",
+"file": "round25/VERIFY_R25.md"
+},
+{
+"id": "round25/RT-08",
+"type": "review",
+"text": " Primary dealer or bond trader | P25-01 and its market_source | The market reading may be wrong or stale. Two Polymarket mirrors seen on 23 Dec show the 125 billion rung near 82% (about 2,100 dollars traded), not 59.5%. If 82% holds, the gap is over 15 points and Plan 4.1c needs a written reason. The rules also differ: Polymarket resolves No if no release by 30 April 2027, the Desk voids after 31 ",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "D-25-08",
+"type": "decision",
+"text": "Rebuild the prediction set: P25-02 becomes Broadcom's AI revenue at 21.0% or more of Nvidia's data-centre revenue (Desk 55), P25-03 on Arena is dropped and replaced by first reading of Malaysia's data-centre bill by 30 June 2027 (Desk 35), and P25-04 counts only an official schedule or decision first published from 24 December 2026 to 31 March 2027 for a charge whose number and start date were not both public by 23 December (Desk 35). Why: The old P25-02 asked whether Broadcom meets its own guide. The Arena call copied the market and its tie rule conflicted with the market's. The old P25-04 may already have been met by the 11 November charge. The new set tests the founder's claim and the US compute rules in Malaysia with checkable rules",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "round25/VF-15",
+"type": "review",
+"text": " Predictions, P25-03 rule | \"as in the Polymarket market\". \"A tie for first counts only if the leaderboard lists the open model at rank 1\" | The two sentences conflict. The market orders tied ranks by unrounded Arena score, counts an exact tie as Yes, and ignores models marked \"AutoEval\". | fix | \"YES if, at any time in the window, a model in the 'Open Source' license filter ranks first among all ",
+"file": "round25/VERIFY_R25.md"
+},
+{
+"id": "round25/VF-16",
+"type": "review",
+"text": " Predictions, P25-04 rule | A decision \"by 31 March 2027\" | The rule does not say the decision must be new. Existing tariffs and the 15 October statement could be argued over. | fix | Add: \"Only a decision or schedule first published from 24 December 2026 to 31 March 2027 counts. Charges that already applied on 23 December 2026 do not count.\" |",
+"file": "round25/VERIFY_R25.md"
+},
+{
+"id": "round25/RT-09",
+"type": "review",
+"text": " Primary dealer or bond trader | P25-02 | The threshold, 26.0 billion, is Broadcom's own guide, which the draft does not say. Broadcom beat its last AI guide by 0.6 billion, so the event is \"Broadcom meets its guide\", which carries little information, and 75 may be low. It is also a near-duplicate of P25-01 in kind (one chip firm's quarterly print against a bar) | fix | Either say \"26.0 billion is",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "round25/RT-10",
+"type": "review",
+"text": " Ordinary reader | P25-03 | It copies the market (Desk 6, market 7) and tests Gil only loosely. He said open models are 2 to 3 quarters behind, not that one would top the leaderboard. His title claim, \"AI 10X acceleration in 2027\", is not tested by any prediction | fix | Replace with a test of the gap he actually stated, for example \"In Epoch AI's first update after 1 June 2027, the gap between th",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "round25/RT-37",
+"type": "review",
+"text": " New York Fed open market desk | prereg, the set of four | No prediction tests the central question or the new Malaysia chip-control path. Two predictions are similar quarterly prints (P25-01, P25-02) and one copies the market (P25-03) | fix | Use the freed slots (see RT-09 and RT-10) for one of: \"By 30 June 2027, a bill requiring data centres in Malaysia to report GPU imports or chip use is table",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "D-25-09",
+"type": "decision",
+"text": "Add a Lens 1 seat table with ten rows (Nvidia, custom-chip designers and Broadcom, TSMC and Taiwan packaging, Malaysian assembly and test, Johor data-centre owners, TNB and households, workers, the US government as licence-giver, Chinese firms using remote compute, savers and the dollar), each with an actor type, and type GIC as Singapore's state investment fund. Why: A change in chip supply and a new licence rule trigger Lens 1 and Lens 2. The draft had a paragraph, not a table, and some actors had no type",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "round25/RT-38",
+"type": "review",
+"text": " Bank treasurer | R25-2 para 4 (\"a GIC investor\") | The actor type is missing. GIC is Singapore's state investment fund. For Malaysian readers, Singapore's state money also competes with Johor for data centres | nit | \"Chris Emanuel of GIC, Singapore's state investment fund\" |",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "D-25-10",
+"type": "decision",
+"text": "Round 24 re-grade: President Putin's AI spending figures (about 2.75 trillion dollars in 2026, 'might very well surpass four trillion' in 2027) move from partly confirmed to confirmed, as reported. Gartner's release of 12 November 2026 gives about 2.75 trillion for 2026 and 4.05 trillion for 2027, before he spoke on 14 December. The Round 24 line 'His figure for 2027 is about 10% above Gartner's' compared him with the September release and is outdated. Proposed text for card R24-10: 'Russia's President Putin said world AI investment is about 2.75 trillion dollars in 2026 and might pass four trillion in 2027. Gartner's forecast of 12 November gives about the same, as reported (Gartner's own page did not open for the Desk).' Ledger row R24B-19 stays true for the September release and gets a note that a newer release exists. Why: Round 24 used the September release when a newer one existed. Anadolu reports the November figures and the red team says it read them on gartner.com. The court's fetch got 403 on Gartner's page, so the grade carries 'as reported' and the page stays a blocked item for the owner",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "round25/RT-35",
+"type": "review",
+"text": " Accountant | R25-2 para 1 (Gartner 2.75 trillion for 2026) | Round 24 printed 2.67 trillion for the same year with no note. Gartner revises often: in January 2026 it had 3.34 trillion for 2027, now 4.05 trillion | nit | \"(Gartner's November update. Round 24 used an earlier estimate. Gartner has raised its 2027 figure by about a fifth since January.)\" |",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "D-25-11",
+"type": "decision",
+"text": "Plain words for Round 25: define compute and tokens once in the lead, say open-weight AI models, gloss inference, MW, run-rate, compute-in-memory and fabless, keep speed specs and power price lists in the Vault, and keep every card inside the price diet (R25-1 one visible and three in all, R25-2 one and three, R25-3 none and two, R25-4 none and three, R25-5 none). Why: Readers are 18-year-olds with English as a second language. 'Open AI' reads as the company. The claims table carried about fifteen money figures",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "round25/VF-24",
+"type": "review",
+"text": " All cards | Plain English for 18-year-old second-language readers | Hard terms have no gloss: tokens, compute, open-weight, main index, run-rate (card 4), pipeline, MW and GW, user-pays, single approval window, inference. | nit | Gloss once, for example \"tokens (small pieces of text that AI is billed by)\", \"compute (computer power for AI)\", \"open-weight (anyone can download the model)\", \"MW (mega",
+"file": "round25/VERIFY_R25.md"
+},
+{
+"id": "round25/RT-24",
+"type": "review",
+"text": " Plain-English editor (swap-in) | Lead, all cards, the table | Key words are never defined: compute, tokens, inference, tape-out, foundry, fabless, open-weight, quantized, INT8 TOPS, prefill, decode, CiM, RL loop, Lean proof, Series B, ASIC, state exco | fix | Define \"compute (the computer power that runs AI)\" and \"tokens (pieces of text a model reads or writes)\" in the lead. In the table: \"tape-o",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "round25/RT-27",
+"type": "review",
+"text": " Accountant | The table \"What the post and the article said\" | It carries about fifteen money figures (Nvidia, Broadcom, Cognition, Method, five Wood Mackenzie prices). The cards themselves pass the diet (R25-1 three, R25-2 four, R25-3 two, R25-4 three, every visible part two or fewer) | nit | Move the five Wood Mackenzie prices and the Cognition raise to the Vault, keep only Malaysia against Sing",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "round25/RT-39",
+"type": "review",
+"text": " Ordinary reader | Headline \"can money buy work?\" | Money has always bought work through wages. The point is buying work without hiring people | nit | \"Is Nvidia dying, and can money now buy work without hiring people? An X post and an AI article, checked\" |",
+"file": "round25/REDTEAM_R25.md"
+},
+{
+"id": "D-25-12",
+"type": "decision",
+"text": "Card R25-5: add that law-firm summaries of the US rule (Akin Gump, Morrison Foerster, Katten) confirm the licence need for data centres serving China-headquartered firms and add Malaysia and four other countries to the chip licence list, and keep 'the Desk read summaries, not the rule text'. Why: The court listed the rule text as not tried. The applier tried a search per R-BLOCKED-SOURCE step 1. The Federal Register text was not found, but several law-firm summaries agree",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -24974,6 +26096,22 @@
 "file": "vault/blocked.jsonl",
 "status": "closed: not public",
 "url": "https://marinecraft.my/tapis-is-still-assessed-it-is-just-not-the-benchmark/"
+},
+{
+"id": "BLK-004",
+"type": "blocked_source",
+"text": "Gartner's forecast table of world AI spending, 2025 to 2027. Anadolu Agency reports about 2.75 trillion dollars for 2026 and 4.05 trillion for 2027",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://www.gartner.com/en/newsroom (release of 12 November 2026 on worldwide AI spending)"
+},
+{
+"id": "BLK-005",
+"type": "blocked_source",
+"text": "Whether CME's compute (GPU-hour) futures began trading, and on what date. Reports say trading was planned for 5 October 2026",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://www.cmegroup.com/media-room/press-releases.html (release of 11 August 2026 on compute futures)"
 },
 {
 "id": "plan-5.4",
@@ -25062,6 +26200,11 @@
 "from": "REQ-008",
 "rel": "fed",
 "to": "plan-5.4"
+},
+{
+"from": "REQ-009",
+"rel": "fed",
+"to": "round25"
 },
 {
 "from": "REQ-004",
@@ -32694,6 +33837,221 @@
 "to": "round24"
 },
 {
+"from": "R25A-1",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-2",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-3",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-4",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-5",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-6",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-7",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-8",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-9",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-10",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-11",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-12",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-13",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-14",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-15",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-16",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-17",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-18",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-19",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-20",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-21",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-22",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-23",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-24",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-25",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-26",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-27",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-28",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-29",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-30",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-31",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-32",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-33",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-34",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-35",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-36",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-37",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-38",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-39",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-40",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-41",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-42",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "R25A-43",
+"rel": "in",
+"to": "round25"
+},
+{
 "from": "R3A-01",
 "rel": "in",
 "to": "round3"
@@ -39274,6 +40632,26 @@
 "to": "round24"
 },
 {
+"from": "P25-01",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-02",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-03",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-04",
+"rel": "in",
+"to": "round25"
+},
+{
 "from": "P5-01",
 "rel": "in",
 "to": "round5"
@@ -40152,6 +41530,206 @@
 "from": "P24-087",
 "rel": "confirms",
 "to": "P24-086"
+},
+{
+"from": "P25-001",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-002",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-003",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-004",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-005",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-006",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-007",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-008",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-009",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-010",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-011",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-012",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-013",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-014",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-015",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-016",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-016",
+"rel": "confirms",
+"to": "P25-015"
+},
+{
+"from": "P25-017",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-018",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-019",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-020",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-021",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-022",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-023",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-024",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-025",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-026",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-027",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-028",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-029",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-030",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-031",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-032",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-032",
+"rel": "confirms",
+"to": "P25-001"
+},
+{
+"from": "P25-033",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-033",
+"rel": "confirms",
+"to": "P25-005"
+},
+{
+"from": "P25-034",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-034",
+"rel": "confirms",
+"to": "P25-003"
+},
+{
+"from": "P25-035",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "P25-036",
+"rel": "in",
+"to": "round25"
 },
 {
 "from": "D-20-01",
@@ -41204,6 +42782,1161 @@
 "to": "R24C-7"
 },
 {
+"from": "D-25-01",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-01",
+"rel": "relied_on",
+"to": "R-SPEECH-CLAIM"
+},
+{
+"from": "D-25-01",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-25-01",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-25-01",
+"rel": "relied_on",
+"to": "R-NEUTRAL"
+},
+{
+"from": "D-25-01",
+"rel": "used",
+"to": "R25A-10"
+},
+{
+"from": "D-25-01",
+"rel": "used",
+"to": "R25A-11"
+},
+{
+"from": "D-25-01",
+"rel": "used",
+"to": "R25A-12"
+},
+{
+"from": "D-25-01",
+"rel": "used",
+"to": "R25A-14"
+},
+{
+"from": "D-25-01",
+"rel": "used",
+"to": "R25A-15"
+},
+{
+"from": "D-25-01",
+"rel": "used",
+"to": "R25A-16"
+},
+{
+"from": "D-25-01",
+"rel": "used",
+"to": "R25A-18"
+},
+{
+"from": "round25/VF-07",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-01",
+"rel": "used",
+"to": "round25/VF-07"
+},
+{
+"from": "round25/VF-08",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-01",
+"rel": "used",
+"to": "round25/VF-08"
+},
+{
+"from": "round25/VF-09",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-01",
+"rel": "used",
+"to": "round25/VF-09"
+},
+{
+"from": "round25/VF-10",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-01",
+"rel": "used",
+"to": "round25/VF-10"
+},
+{
+"from": "round25/VF-21",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-01",
+"rel": "used",
+"to": "round25/VF-21"
+},
+{
+"from": "round25/RT-05",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-01",
+"rel": "used",
+"to": "round25/RT-05"
+},
+{
+"from": "round25/RT-06",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-01",
+"rel": "used",
+"to": "round25/RT-06"
+},
+{
+"from": "round25/RT-07",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-01",
+"rel": "used",
+"to": "round25/RT-07"
+},
+{
+"from": "round25/RT-28",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-01",
+"rel": "used",
+"to": "round25/RT-28"
+},
+{
+"from": "round25/RT-31",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-01",
+"rel": "used",
+"to": "round25/RT-31"
+},
+{
+"from": "D-25-01",
+"rel": "used",
+"to": "SRC-008A"
+},
+{
+"from": "D-25-02",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-02",
+"rel": "relied_on",
+"to": "R-7MOVES"
+},
+{
+"from": "D-25-02",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-25-02",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-25-02",
+"rel": "relied_on",
+"to": "R-SPEECH-CLAIM"
+},
+{
+"from": "D-25-02",
+"rel": "used",
+"to": "R25A-33"
+},
+{
+"from": "D-25-02",
+"rel": "used",
+"to": "R25A-34"
+},
+{
+"from": "D-25-02",
+"rel": "used",
+"to": "R25A-35"
+},
+{
+"from": "D-25-02",
+"rel": "used",
+"to": "R25A-37"
+},
+{
+"from": "round25/VF-12",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-02",
+"rel": "used",
+"to": "round25/VF-12"
+},
+{
+"from": "round25/VF-13",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-02",
+"rel": "used",
+"to": "round25/VF-13"
+},
+{
+"from": "round25/RT-02",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-02",
+"rel": "used",
+"to": "round25/RT-02"
+},
+{
+"from": "round25/RT-03",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-02",
+"rel": "used",
+"to": "round25/RT-03"
+},
+{
+"from": "round25/RT-04",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-02",
+"rel": "used",
+"to": "round25/RT-04"
+},
+{
+"from": "round25/RT-13",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-02",
+"rel": "used",
+"to": "round25/RT-13"
+},
+{
+"from": "round25/RT-17",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-02",
+"rel": "used",
+"to": "round25/RT-17"
+},
+{
+"from": "round25/RT-18",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-02",
+"rel": "used",
+"to": "round25/RT-18"
+},
+{
+"from": "round25/RT-19",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-02",
+"rel": "used",
+"to": "round25/RT-19"
+},
+{
+"from": "round25/RT-32",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-02",
+"rel": "used",
+"to": "round25/RT-32"
+},
+{
+"from": "D-25-02",
+"rel": "used",
+"to": "SRC-008B"
+},
+{
+"from": "D-25-03",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-03",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-25-03",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-25-03",
+"rel": "relied_on",
+"to": "R-LENS-SEAT"
+},
+{
+"from": "D-25-03",
+"rel": "relied_on",
+"to": "R-NEUTRAL"
+},
+{
+"from": "D-25-03",
+"rel": "used",
+"to": "R25A-36"
+},
+{
+"from": "D-25-03",
+"rel": "used",
+"to": "R25A-37"
+},
+{
+"from": "D-25-03",
+"rel": "used",
+"to": "R25A-38"
+},
+{
+"from": "D-25-03",
+"rel": "used",
+"to": "R25A-39"
+},
+{
+"from": "D-25-03",
+"rel": "used",
+"to": "R25A-40"
+},
+{
+"from": "D-25-03",
+"rel": "used",
+"to": "R25A-41"
+},
+{
+"from": "D-25-03",
+"rel": "used",
+"to": "R25A-42"
+},
+{
+"from": "round25/VF-02",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-03",
+"rel": "used",
+"to": "round25/VF-02"
+},
+{
+"from": "round25/VF-03",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-03",
+"rel": "used",
+"to": "round25/VF-03"
+},
+{
+"from": "round25/VF-04",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-03",
+"rel": "used",
+"to": "round25/VF-04"
+},
+{
+"from": "round25/VF-05",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-03",
+"rel": "used",
+"to": "round25/VF-05"
+},
+{
+"from": "round25/VF-06",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-03",
+"rel": "used",
+"to": "round25/VF-06"
+},
+{
+"from": "round25/VF-22",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-03",
+"rel": "used",
+"to": "round25/VF-22"
+},
+{
+"from": "round25/RT-01",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-03",
+"rel": "used",
+"to": "round25/RT-01"
+},
+{
+"from": "round25/RT-12",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-03",
+"rel": "used",
+"to": "round25/RT-12"
+},
+{
+"from": "round25/RT-14",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-03",
+"rel": "used",
+"to": "round25/RT-14"
+},
+{
+"from": "round25/RT-15",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-03",
+"rel": "used",
+"to": "round25/RT-15"
+},
+{
+"from": "round25/RT-33",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-03",
+"rel": "used",
+"to": "round25/RT-33"
+},
+{
+"from": "round25/RT-36",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-03",
+"rel": "used",
+"to": "round25/RT-36"
+},
+{
+"from": "D-25-04",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-04",
+"rel": "relied_on",
+"to": "R-LENS-TWO-MARKETS"
+},
+{
+"from": "D-25-04",
+"rel": "relied_on",
+"to": "R-LENS-ACTOR"
+},
+{
+"from": "D-25-04",
+"rel": "relied_on",
+"to": "R-LENS-SEAT"
+},
+{
+"from": "D-25-04",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-25-04",
+"rel": "relied_on",
+"to": "R-NEUTRAL"
+},
+{
+"from": "round25/RT-11",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-04",
+"rel": "used",
+"to": "round25/RT-11"
+},
+{
+"from": "round25/RT-25",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-04",
+"rel": "used",
+"to": "round25/RT-25"
+},
+{
+"from": "round25/VF-23",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-04",
+"rel": "used",
+"to": "round25/VF-23"
+},
+{
+"from": "D-25-05",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-05",
+"rel": "relied_on",
+"to": "R-SPEECH-CLAIM"
+},
+{
+"from": "D-25-05",
+"rel": "relied_on",
+"to": "R-NEUTRAL"
+},
+{
+"from": "D-25-05",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-25-05",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-25-05",
+"rel": "used",
+"to": "R25A-25"
+},
+{
+"from": "D-25-05",
+"rel": "used",
+"to": "R25A-26"
+},
+{
+"from": "D-25-05",
+"rel": "used",
+"to": "R25A-27"
+},
+{
+"from": "D-25-05",
+"rel": "used",
+"to": "R25A-28"
+},
+{
+"from": "D-25-05",
+"rel": "used",
+"to": "R25A-29"
+},
+{
+"from": "D-25-05",
+"rel": "used",
+"to": "R25A-30"
+},
+{
+"from": "D-25-05",
+"rel": "used",
+"to": "R25A-32"
+},
+{
+"from": "round25/VF-01",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-05",
+"rel": "used",
+"to": "round25/VF-01"
+},
+{
+"from": "round25/VF-14",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-05",
+"rel": "used",
+"to": "round25/VF-14"
+},
+{
+"from": "round25/VF-18",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-05",
+"rel": "used",
+"to": "round25/VF-18"
+},
+{
+"from": "round25/VF-19",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-05",
+"rel": "used",
+"to": "round25/VF-19"
+},
+{
+"from": "round25/VF-20",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-05",
+"rel": "used",
+"to": "round25/VF-20"
+},
+{
+"from": "round25/RT-20",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-05",
+"rel": "used",
+"to": "round25/RT-20"
+},
+{
+"from": "round25/RT-21",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-05",
+"rel": "used",
+"to": "round25/RT-21"
+},
+{
+"from": "round25/RT-22",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-05",
+"rel": "used",
+"to": "round25/RT-22"
+},
+{
+"from": "round25/RT-23",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-05",
+"rel": "used",
+"to": "round25/RT-23"
+},
+{
+"from": "D-25-05",
+"rel": "used",
+"to": "SRC-008B"
+},
+{
+"from": "D-25-06",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-06",
+"rel": "relied_on",
+"to": "R-SPEECH-CLAIM"
+},
+{
+"from": "D-25-06",
+"rel": "relied_on",
+"to": "R-NEUTRAL"
+},
+{
+"from": "D-25-06",
+"rel": "used",
+"to": "R25A-1"
+},
+{
+"from": "D-25-06",
+"rel": "used",
+"to": "R25A-2"
+},
+{
+"from": "D-25-06",
+"rel": "used",
+"to": "R25A-7"
+},
+{
+"from": "D-25-06",
+"rel": "used",
+"to": "R25A-8"
+},
+{
+"from": "round25/VF-11",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-06",
+"rel": "used",
+"to": "round25/VF-11"
+},
+{
+"from": "round25/RT-29",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-06",
+"rel": "used",
+"to": "round25/RT-29"
+},
+{
+"from": "round25/RT-30",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-06",
+"rel": "used",
+"to": "round25/RT-30"
+},
+{
+"from": "D-25-06",
+"rel": "used",
+"to": "SRC-008A"
+},
+{
+"from": "D-25-07",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-07",
+"rel": "relied_on",
+"to": "R-MARKET-ODDS"
+},
+{
+"from": "D-25-07",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-25-07",
+"rel": "relied_on",
+"to": "R-LENS-PRICE-VENUE"
+},
+{
+"from": "D-25-07",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-25-07",
+"rel": "used",
+"to": "P25-001"
+},
+{
+"from": "D-25-07",
+"rel": "used",
+"to": "P25-002"
+},
+{
+"from": "D-25-07",
+"rel": "used",
+"to": "P25-003"
+},
+{
+"from": "D-25-07",
+"rel": "used",
+"to": "P25-005"
+},
+{
+"from": "D-25-07",
+"rel": "used",
+"to": "R25A-10"
+},
+{
+"from": "round25/VF-17",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-07",
+"rel": "used",
+"to": "round25/VF-17"
+},
+{
+"from": "D-25-07",
+"rel": "used",
+"to": "round25/VF-21"
+},
+{
+"from": "round25/RT-08",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-07",
+"rel": "used",
+"to": "round25/RT-08"
+},
+{
+"from": "D-25-08",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-08",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-25-08",
+"rel": "relied_on",
+"to": "R-MARKET-ODDS"
+},
+{
+"from": "D-25-08",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-25-08",
+"rel": "used",
+"to": "P25-006"
+},
+{
+"from": "D-25-08",
+"rel": "used",
+"to": "P25-007"
+},
+{
+"from": "D-25-08",
+"rel": "used",
+"to": "P25-008"
+},
+{
+"from": "D-25-08",
+"rel": "used",
+"to": "R25A-12"
+},
+{
+"from": "D-25-08",
+"rel": "used",
+"to": "R25A-38"
+},
+{
+"from": "round25/VF-15",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-08",
+"rel": "used",
+"to": "round25/VF-15"
+},
+{
+"from": "round25/VF-16",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-08",
+"rel": "used",
+"to": "round25/VF-16"
+},
+{
+"from": "D-25-08",
+"rel": "used",
+"to": "round25/RT-01"
+},
+{
+"from": "round25/RT-09",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-08",
+"rel": "used",
+"to": "round25/RT-09"
+},
+{
+"from": "round25/RT-10",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-08",
+"rel": "used",
+"to": "round25/RT-10"
+},
+{
+"from": "round25/RT-37",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-08",
+"rel": "used",
+"to": "round25/RT-37"
+},
+{
+"from": "D-25-09",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-09",
+"rel": "relied_on",
+"to": "R-LENS-SEAT"
+},
+{
+"from": "D-25-09",
+"rel": "relied_on",
+"to": "R-LENS-ACTOR"
+},
+{
+"from": "D-25-09",
+"rel": "relied_on",
+"to": "R-NEUTRAL"
+},
+{
+"from": "D-25-09",
+"rel": "used",
+"to": "round25/RT-25"
+},
+{
+"from": "round25/RT-38",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-09",
+"rel": "used",
+"to": "round25/RT-38"
+},
+{
+"from": "D-25-09",
+"rel": "used",
+"to": "R25A-42"
+},
+{
+"from": "D-25-10",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-10",
+"rel": "relied_on",
+"to": "R-SPEECH-CLAIM"
+},
+{
+"from": "D-25-10",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-25-10",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-25-10",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-25-10",
+"rel": "used",
+"to": "R24B-19"
+},
+{
+"from": "D-25-10",
+"rel": "used",
+"to": "R25A-34"
+},
+{
+"from": "D-25-10",
+"rel": "used",
+"to": "R25A-43"
+},
+{
+"from": "round25/RT-35",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-10",
+"rel": "used",
+"to": "round25/RT-35"
+},
+{
+"from": "D-25-10",
+"rel": "used",
+"to": "D-24-04"
+},
+{
+"from": "D-25-10",
+"rel": "used",
+"to": "SRC-007B"
+},
+{
+"from": "D-25-10",
+"rel": "used",
+"to": "SRC-007D"
+},
+{
+"from": "D-25-11",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-11",
+"rel": "relied_on",
+"to": "R-PLAIN"
+},
+{
+"from": "D-25-11",
+"rel": "relied_on",
+"to": "R-PRICE-DIET"
+},
+{
+"from": "D-25-11",
+"rel": "relied_on",
+"to": "R-NEUTRAL"
+},
+{
+"from": "round25/VF-24",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-11",
+"rel": "used",
+"to": "round25/VF-24"
+},
+{
+"from": "D-25-11",
+"rel": "used",
+"to": "round25/RT-23"
+},
+{
+"from": "round25/RT-24",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-11",
+"rel": "used",
+"to": "round25/RT-24"
+},
+{
+"from": "round25/RT-27",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-11",
+"rel": "used",
+"to": "round25/RT-27"
+},
+{
+"from": "round25/RT-39",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-11",
+"rel": "used",
+"to": "round25/RT-39"
+},
+{
+"from": "D-25-12",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-12",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-25-12",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-25-12",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-25-12",
+"rel": "used",
+"to": "D-25-11"
+},
+{
+"from": "D-25-12",
+"rel": "used",
+"to": "SRC-008B"
+},
+{
 "from": "REQ-008",
 "rel": "waits_on",
 "to": "BLK-001"
@@ -41217,6 +43950,16 @@
 "from": "REQ-008",
 "rel": "waits_on",
 "to": "BLK-003"
+},
+{
+"from": "REQ-009",
+"rel": "waits_on",
+"to": "BLK-004"
+},
+{
+"from": "REQ-009",
+"rel": "waits_on",
+"to": "BLK-005"
 }
 ]
 }

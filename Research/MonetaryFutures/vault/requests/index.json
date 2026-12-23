@@ -194,9 +194,18 @@
   "asks": [
    "Read the X post and the article and see what to update (continues REQ-008)"
   ],
-  "rounds": [],
-  "landed": [],
-  "left_out": [],
-  "status": "in progress"
+  "rounds": [
+   "round25"
+  ],
+  "landed": [
+   "Post and article stored whole (SRC-008A, SRC-008B)",
+   "Round 25: 28 claims graded, 5 Desk cards, a who-gains table, 4 new predictions",
+   "Round 24 re-grade of the Putin AI spending line (D-25-10)",
+   "36 price rows in the Vault (P25-001 to P25-036)"
+  ],
+  "left_out": [
+   "Gartner page and CME notice blocked (BLK-004, BLK-005), waiting on the owner"
+  ],
+  "status": "done"
  }
 ]

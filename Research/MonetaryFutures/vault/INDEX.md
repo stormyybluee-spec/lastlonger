@@ -6,18 +6,18 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 
 | kind | count |
 |---|---|
-| blocked_source | 3 |
-| claim | 2783 |
-| decision | 20 |
+| blocked_source | 5 |
+| claim | 2826 |
+| decision | 32 |
 | plan_version | 1 |
-| prediction | 123 |
-| price | 94 |
+| prediction | 127 |
+| price | 130 |
 | request | 9 |
-| review | 43 |
+| review | 103 |
 | round | 28 |
 | rule | 25 |
 | source | 8 |
-| links | 3247 |
+| links | 3568 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
@@ -28,6 +28,8 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 ## Waiting on the owner: sources a tool could not open (PLAN 8.7)
 
 - BLK-001 (waiting on owner): SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Ask: Open the SWIFT RMB Tracker document centre in your browser, download the September 2026 edition (PDF), and attach it, or paste the page that shows the yuan share
+- BLK-004 (waiting on owner): Gartner's forecast table of world AI spending, 2025 to 2027. Ask: Open the Gartner release of 12 November 2026 on AI spending and paste the table of yearly totals
+- BLK-005 (waiting on owner): Whether CME's compute (GPU-hour) futures began trading, and on what date. Ask: Open CME's press releases and check whether GPU compute futures started trading on 5 October 2026
 
 ## Rule-change sweep: decisions to re-check
 
@@ -87,22 +89,43 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | Brent monthly average in ringgit | 390.0 MYR/bbl | monthly_avg | DOSM (source series not named) | 2026-11 | single | P24-022 |
 | Brent spot (Europe Brent FOB) | 83.33 USD/bbl | assessment | EIA spot price via FRED | 2026-12-15 | single | P24-038 |
 | Brent spot monthly average | 95.66 USD/bbl | monthly_avg | EIA spot price via FRED | 2026-11 | single | P24-021 |
+| Data-centre power tariff Indonesia | 60 USD per MWh | assessment | Wood Mackenzie assessment | 2025 | single | P25-024 |
+| Data-centre power tariff Malaysia | 133 USD per MWh | assessment | Wood Mackenzie assessment | 2025 | single | P25-022 |
+| Data-centre power tariff Philippines | 154 USD per MWh | assessment | Wood Mackenzie assessment | 2025 | single | P25-027 |
+| Data-centre power tariff Singapore | 178 USD per MWh | assessment | Wood Mackenzie assessment | 2025 | single | P25-023 |
+| Data-centre power tariff Thailand | 108 USD per MWh | assessment | Wood Mackenzie assessment | 2025 | single | P25-025 |
+| Data-centre power tariff Vietnam | 74 USD per MWh | assessment | Wood Mackenzie assessment | 2025 | single | P25-026 |
 | Dubai crude | 83.87 USD/bbl | assessment | OilMonster index (assessment source not named) | 2026-12-18 | single | P24-045 |
 | Henry Hub natural gas spot | 3.29 USD/MMBtu | assessment | EIA spot price via FRED | 2026-12-15 | single | P24-039 |
 | JKM LNG | 20.7 to 20.9 USD/MMBtu | assessment | JOGMEC summary of JKM | 2026-12-18 | single | P24-046 |
 | Kalshi Fed hikes 25bp at the January 2027 meeting | 0.87 probability YES | intraday | Kalshi | 2026-12-23 | single | P24-082 |
 | Kalshi Fed hikes more than 25bp at the January 2027 meeting | 0.02 probability YES | intraday | Kalshi | 2026-12-23 | single | P24-083 |
 | Kalshi Fed maintains rate at the January 2027 meeting | 0.13 probability YES | intraday | Kalshi | 2026-12-23 | single | P24-086 |
+| Malaysia spot power price 2024 | 43 USD per MWh | assessment | Wood Mackenzie assessment | 2024 | single | P25-028 |
+| Polymarket CoreWeave default before 2028 | 0.195 probability YES | intraday | Polymarket | 2026-12-23 | single | P25-011 |
 | Polymarket Fed decision in January 2027 25bp increase | 0.875 probability YES | intraday | Polymarket | 2026-12-23 | confirmed | P24-084 |
 | Polymarket Fed decision in January 2027 50bp or more increase | 0.0095 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-085 |
 | Polymarket Fed decision in January 2027 no change | 0.115 probability YES | intraday | Polymarket | 2026-12-23 | confirmed | P24-087 |
 | Polymarket Hormuz traffic returns to normal by 2027-03-31 | 0.07 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-079 |
+| Polymarket Lambda default before 2028 | 0.195 probability YES | intraday | Polymarket | 2026-12-23 | single | P25-012 |
+| Polymarket NVIDIA Q4 FY2027 Data Center revenue above 119B | 0.956 probability YES | intraday | Polymarket | 2026-12-23 | single | P25-004 |
+| Polymarket NVIDIA Q4 FY2027 Data Center revenue above 121B | 0.865 probability YES | intraday | Polymarket | 2026-12-23 | single | P25-002 |
+| Polymarket NVIDIA Q4 FY2027 Data Center revenue above 123B | 0.755 probability YES | intraday | Polymarket | 2026-12-23 | confirmed | P25-033 |
+| Polymarket NVIDIA Q4 FY2027 Data Center revenue above 125B | 0.595 probability YES | intraday | Polymarket | 2026-12-23 | confirmed | P25-032 |
+| Polymarket NVIDIA Q4 FY2027 Data Center revenue above 127B | 0.455 probability YES | intraday | Polymarket | 2026-12-23 | confirmed | P25-034 |
+| Polymarket NVIDIA largest company by market cap on 31 Dec 2026 | 0.0075 probability YES | intraday | Polymarket | 2026-12-23 | single | P25-010 |
+| Polymarket Nscale default before 2028 | 0.285 probability YES | intraday | Polymarket | 2026-12-23 | single | P25-014 |
+| Polymarket OpenAI Broadcom chip serves a public model before 2028 | 0.805 probability YES | intraday | Polymarket | 2026-12-23 | single | P25-009 |
+| Polymarket OpenAI default before 2028 | 0.085 probability YES | intraday | Polymarket | 2026-12-23 | single | P25-013 |
 | Polymarket Russia x Ukraine ceasefire by 2026-12-31 | 0.042 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-075 |
 | Polymarket Russia x Ukraine ceasefire by 2027-03-31 | 0.155 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-076 |
 | Polymarket Turkey rejoins F-35 program by 2027-06-30 | 0.36 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-080 |
 | Polymarket US announces end of Iranian blockade by 2026-12-31 | 0.017 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-078 |
 | Polymarket US lifts CAATSA sanctions on Turkey by 2026-12-31 | 0.055 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-081 |
 | Polymarket US-China-Russia nuclear deal by 2027-06-30 | 0.1065 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-077 |
+| Polymarket open-source model ranked first on Arena by 30 Jun 2027 | 0.07 probability YES | intraday | Polymarket | 2026-12-23 | single | P25-006 |
+| Polymarket open-source model ranked first on Arena by 31 Dec 2027 | 0.185 probability YES | intraday | Polymarket | 2026-12-23 | single | P25-007 |
+| Polymarket open-source model ranked first on Arena by 31 Mar 2027 | 0.05 probability YES | intraday | Polymarket | 2026-12-23 | single | P25-008 |
 | RBOB gasoline futures | 2.5033 USD/gal | settle | NYMEX (CME Group) | 2026-12-22 | single | P24-053 |
 | TTF natural gas | 22.5 USD/MMBtu | assessment | JOGMEC summary of TTF | 2026-12-18 | single | P24-047 |
 | US on-highway diesel retail | 4.786 USD/gal | retail_avg | EIA Gasoline and Diesel Fuel Update | 2026-12-21 | single | P24-064 |

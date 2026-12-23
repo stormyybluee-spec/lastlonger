@@ -118,7 +118,7 @@ g_money = {
         item(10, "H1", "partly confirmed", 80, "Are US fuel prices and growth as strong as claimed?", [
             "Partly. President Trump said pump prices fell \"almost 28%\" and that the most common price is under $3. The US Energy Information Administration's weekly average fell about 25% from the 2026 high in May to 14 December, and stood at $3.324 a gallon on 21 December.",
             "A report from about 1 December said 2.99 dollars was the most common price at single stations, but most drivers still pay more. Growth is strong. The US Bureau of Economic Analysis said on 23 December that the economy grew at a 4.3% yearly rate in the third quarter of 2026. The 4.4% figure is the average of two measures of the economy, not the main one. Spending on equipment rose about 22%, not 29%, and the AI build-out drives it: computer and data equipment rose much faster.",
-            "Russia's President Putin said world AI investment is about 2.75 trillion dollars in 2026. The research firm Gartner forecasts 2.67 trillion, so that is close. His figure for 2027 is about 10% above Gartner's.",
+            "Russia's President Putin said world AI investment is about 2.75 trillion dollars in 2026 and might pass four trillion in 2027. Gartner's forecast of 12 November gives about the same, as reported (Gartner's own page did not open for the Desk). Corrected in Round 25: this line first compared him with an older Gartner forecast from September.",
         ], "The US is growing fast on AI spending. That keeps the dollar strong and US rates high.",
            "A strong US economy is good for exporters to the US, but it keeps borrowing costs high everywhere.",
            "US growth is real and strong. Pump prices fell, but not as far as claimed."),
@@ -235,7 +235,7 @@ grades = [
     ["Trump", "Kazakhstan and Uzbekistan pledge money and 11 million tonnes a year", "partly confirmed", "Spoken at the signing, not in the signed text"],
     ["Merz (Germany)", "EU signs a trade deal with China in two days", "contradicted (as interpreted)", "No signing found. EU and India signed on 16 December. Merz spoke German, and the German original was not checked"],
     ["Merz", "Jamie Dimon spoke of Pearl Harbor on AI", "not found", "Reported only by Merz himself"],
-    ["Putin (Russia)", "World AI investment about 2.75 trillion dollars in 2026", "partly confirmed", "Gartner: 2.67 trillion in 2026, lower for 2027 than Putin said"],
+    ["Putin (Russia)", "World AI investment about 2.75 trillion dollars in 2026", "confirmed, as reported", "Gartner, 12 November: about 2.75 trillion in 2026 and 4.05 trillion in 2027, as reported by Anadolu (re-graded in Round 25)"],
     ["Costa (EU)", "The war cost Europe an extra 127 billion in energy imports", "confirmed", "The Commission President gave the same figure on 3 November. It is the EU's own estimate and the Commission text was not opened"],
     ["Carney (Canada)", "Global deficits about 5% of world output", "confirmed", "IMF Fiscal Monitor, April 2026"],
     ["Subianto (Indonesia)", "82 billion dollars left emerging markets in March", "partly confirmed", "OECD data agree. The IIF counted less"],
