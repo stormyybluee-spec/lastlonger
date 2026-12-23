@@ -104,6 +104,12 @@
 "file": "round24"
 },
 {
+"id": "round25",
+"type": "round",
+"text": "Round 25 frame (2026-12-23, Quick tier): an X post and an AI article, read with salt",
+"file": "round25"
+},
+{
 "id": "round3",
 "type": "round",
 "text": "Round 3 Debate Court: cross-examination and final rulings",
@@ -245,16 +251,24 @@
 {
 "id": "REQ-008",
 "type": "request",
-"text": "Plain answers, the open items, an X post, and a rule for blocked sites. Asks: Explain what '3 blocks' means / Fix the open items: SWIFT yuan share (P5-48) and Tapis and Kimanis prices / Explain the gallery preview picture and the price-diet question in plain words / Read an X post (iamgingertrash, status 2134149318164537851) and the article it points to, and see what to update / Add a standing instruction: when a site or PDF is blocked for AI tools, open it in a real browser (the Claude desktop browser) instead of giving up. Left out: P5-48 SWIFT yuan share: waiting on owner for the September 2026 tracker file (BLK-001) / X post and its article: waiting on owner to paste the text (BLK-002) / Price-diet slimming of 37 older cards: waiting on owner yes or no / Gallery preview picture: waiting on owner yes or no",
+"text": "Plain answers, the open items, an X post, and a rule for blocked sites. Asks: Explain what '3 blocks' means / Fix the open items: SWIFT yuan share (P5-48) and Tapis and Kimanis prices / Explain the gallery preview picture and the price-diet question in plain words / Read an X post (iamgingertrash, status 2134149318164537851) and the article it points to, and see what to update / Add a standing instruction: when a site or PDF is blocked for AI tools, open it in a real browser (the Claude desktop browser) instead of giving up. Left out: P5-48 SWIFT yuan share: waiting on owner for the September 2026 tracker file (BLK-001) / Price-diet slimming of 37 older cards: waiting on owner yes or no / Gallery preview picture: waiting on owner yes or no",
 "file": "vault/requests/REQ-008.md",
 "date": "2026-12-23",
 "status": "waiting on owner",
 "left_out": [
 "P5-48 SWIFT yuan share: waiting on owner for the September 2026 tracker file (BLK-001)",
-"X post and its article: waiting on owner to paste the text (BLK-002)",
 "Price-diet slimming of 37 older cards: waiting on owner yes or no",
 "Gallery preview picture: waiting on owner yes or no"
 ]
+},
+{
+"id": "REQ-009",
+"type": "request",
+"text": "The X post and article, pasted by the owner. Asks: Read the X post and the article and see what to update (continues REQ-008). Left out: ",
+"file": "vault/requests/REQ-009.md",
+"date": "2026-12-23",
+"status": "in progress",
+"left_out": []
 },
 {
 "id": "SRC-004A",
@@ -296,6 +310,20 @@
 "type": "source",
 "text": "G20 Miami 2026, White House video, transcript 4 https://www.youtube.com/watch?v=BBqtdu4nmqI",
 "file": "vault/sources/SRC-007D.md",
+"date": "2026-12-23"
+},
+{
+"id": "SRC-008A",
+"type": "source",
+"text": "X posts by @iamgingertrash (Deepshard) on the T1 chip and custom inference silicon, 9 and 19 Dec 2026 https://x.com/iamgingertrash/status/2134149318164537851",
+"file": "vault/sources/SRC-008A.md",
+"date": "2026-12-23"
+},
+{
+"id": "SRC-008B",
+"type": "source",
+"text": "X article \"AI 10X acceleration in 2027\" (So much is happening in AI. Some random musings, many probably wrong), pasted by the owner X article, link not given (pasted text)",
+"file": "vault/sources/SRC-008B.md",
 "date": "2026-12-23"
 },
 {
@@ -24936,7 +24964,7 @@
 "type": "blocked_source",
 "text": "An X post the owner asked the Desk to study, and the article it points to. none used. The post is not guessed from search results",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: owner pasted the text (SRC-008A, SRC-008B)",
 "url": "https://x.com/iamgingertrash/status/2134149318164537851"
 },
 {
@@ -25064,6 +25092,16 @@
 "from": "REQ-007",
 "rel": "contains",
 "to": "SRC-007D"
+},
+{
+"from": "REQ-009",
+"rel": "contains",
+"to": "SRC-008A"
+},
+{
+"from": "REQ-009",
+"rel": "contains",
+"to": "SRC-008B"
 },
 {
 "from": "L1-01",

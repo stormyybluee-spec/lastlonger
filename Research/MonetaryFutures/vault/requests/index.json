@@ -182,10 +182,21 @@
   ],
   "left_out": [
    "P5-48 SWIFT yuan share: waiting on owner for the September 2026 tracker file (BLK-001)",
-   "X post and its article: waiting on owner to paste the text (BLK-002)",
    "Price-diet slimming of 37 older cards: waiting on owner yes or no",
    "Gallery preview picture: waiting on owner yes or no"
   ],
   "status": "waiting on owner"
+ },
+ {
+  "id": "REQ-009",
+  "date": "2026-12-23",
+  "title": "The X post and article, pasted by the owner",
+  "asks": [
+   "Read the X post and the article and see what to update (continues REQ-008)"
+  ],
+  "rounds": [],
+  "landed": [],
+  "left_out": [],
+  "status": "in progress"
  }
 ]

@@ -58,5 +58,25 @@
   "sha256_16": "5e4edb76d4caba0b",
   "chars": 200357,
   "file": "vault/sources/SRC-007D.md"
+ },
+ {
+  "id": "SRC-008A",
+  "title": "X posts by @iamgingertrash (Deepshard) on the T1 chip and custom inference silicon, 9 and 19 Dec 2026",
+  "request": "REQ-009",
+  "received": "2026-12-23T15:27:27.377Z",
+  "link": "https://x.com/iamgingertrash/status/2134149318164537851",
+  "sha256_16": "195b98ae0b16d00c",
+  "chars": 1734,
+  "file": "vault/sources/SRC-008A.md"
+ },
+ {
+  "id": "SRC-008B",
+  "title": "X article \"AI 10X acceleration in 2027\" (So much is happening in AI. Some random musings, many probably wrong), pasted by the owner",
+  "request": "REQ-009",
+  "received": "2026-12-23T15:27:27.377Z",
+  "link": "X article, link not given (pasted text)",
+  "sha256_16": "9e0b723a0b07dd9a",
+  "chars": 19227,
+  "file": "vault/sources/SRC-008B.md"
  }
 ]
