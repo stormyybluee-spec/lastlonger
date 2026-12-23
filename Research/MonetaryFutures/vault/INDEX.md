@@ -9,6 +9,7 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 | blocked_source | 3 |
 | claim | 2783 |
 | decision | 20 |
+| plan_version | 1 |
 | prediction | 123 |
 | price | 94 |
 | request | 8 |
@@ -112,7 +113,3 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | WTI crude | 83.21 USD per barrel | close | NYMEX | 2026-11-20 | confirmed | P20-006 |
 | WTI futures | 81.48 USD/bbl | intraday | NYMEX (CME Group) | 2026-12-23 | single | P24-055 |
 | WTI spot (Cushing) | 79.19 USD/bbl | assessment | EIA spot price via FRED | 2026-12-14 | single | P24-034 |
-
-## Warnings
-
-- link to unknown node plan-5.4 (REQ-008 fed plan-5.4)

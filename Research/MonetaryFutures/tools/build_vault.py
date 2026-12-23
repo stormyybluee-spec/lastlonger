@@ -163,6 +163,12 @@ if (V / "blocked.jsonl").exists():
             if b.get("request"):
                 link(b["request"], "waits_on", b["id"])
 
+# plan versions named by requests or decisions
+for e in edges:
+    for end in (e["from"], e["to"]):
+        if str(end).startswith("plan-") and end not in nodes:
+            node(end, "plan_version", f"Plan upgrade to version {end[5:]} (PLAN.md round log)", "PLAN.md")
+
 # dangling links
 for e in edges:
     for end in (e["from"], e["to"]):
