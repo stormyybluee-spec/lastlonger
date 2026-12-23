@@ -8,13 +8,13 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 |---|---|
 | claim | 2673 |
 | decision | 10 |
-| prediction | 112 |
-| price | 7 |
+| prediction | 124 |
+| price | 88 |
 | request | 7 |
 | round | 26 |
 | rule | 24 |
 | source | 6 |
-| links | 2860 |
+| links | 2957 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
@@ -80,8 +80,31 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 
 | instrument | value | kind | venue | as of | status | id |
 |---|---|---|---|---|---|---|
+| Asian spot LNG (Northeast Asia) | 27 USD/MMBtu | assessment | Reuters industry survey | 2026-12-04 | conflicting | P24-023 |
 | Brent crude | 91.98 USD per barrel | close | ICE Futures Europe | 2026-11-20 | confirmed | P20-005 |
+| Brent futures | 90.56 USD/bbl | intraday | ICE Futures Europe | 2026-12-23 | single | P24-054 |
+| Brent monthly average in ringgit | 390.0 MYR/bbl | monthly_avg | DOSM (source series not named) | 2026-11 | single | P24-022 |
+| Brent spot (Europe Brent FOB) | 83.33 USD/bbl | assessment | EIA spot price via FRED | 2026-12-15 | single | P24-038 |
+| Brent spot monthly average | 95.66 USD/bbl | monthly_avg | EIA spot price via FRED | 2026-11 | single | P24-021 |
+| Dubai crude | 83.87 USD/bbl | assessment | OilMonster index (assessment source not named) | 2026-12-18 | single | P24-045 |
+| Henry Hub natural gas spot | 3.29 USD/MMBtu | assessment | EIA spot price via FRED | 2026-12-15 | single | P24-039 |
+| JKM LNG | 20.7 to 20.9 USD/MMBtu | assessment | JOGMEC summary of JKM | 2026-12-18 | single | P24-046 |
+| Polymarket Hormuz traffic returns to normal by 2027-03-31 | 0.07 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-079 |
+| Polymarket Russia x Ukraine ceasefire by 2026-12-31 | 0.042 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-075 |
+| Polymarket Russia x Ukraine ceasefire by 2027-03-31 | 0.155 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-076 |
+| Polymarket Turkey rejoins F-35 program by 2027-06-30 | 0.36 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-080 |
+| Polymarket US announces end of Iranian blockade by 2026-12-31 | 0.017 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-078 |
+| Polymarket US lifts CAATSA sanctions on Turkey by 2026-12-31 | 0.055 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-081 |
+| Polymarket US-China-Russia nuclear deal by 2027-06-30 | 0.1065 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-077 |
+| RBOB gasoline futures | 2.5033 USD/gal | settle | NYMEX (CME Group) | 2026-12-22 | single | P24-053 |
+| TTF natural gas | 22.5 USD/MMBtu | assessment | JOGMEC summary of TTF | 2026-12-18 | single | P24-047 |
+| US on-highway diesel retail | 4.786 USD/gal | retail_avg | EIA Gasoline and Diesel Fuel Update | 2026-12-21 | single | P24-064 |
+| US regular gasoline retail | 3.324 USD/gal | retail_avg | EIA Gasoline and Diesel Fuel Update | 2026-12-21 | single | P24-063 |
+| USD/BRL | 5.7925 BRL per USD | fix | Federal Reserve H.10 via FRED | 2026-12-15 | single | P24-074 |
+| USD/MYR | 4.1845 MYR per USD | close | Bernama interbank quote | 2026-12-21 | confirmed | P24-073 |
 | WTI crude | 83.21 USD per barrel | close | NYMEX | 2026-11-20 | confirmed | P20-006 |
+| WTI futures | 81.48 USD/bbl | intraday | NYMEX (CME Group) | 2026-12-23 | single | P24-055 |
+| WTI spot (Cushing) | 79.19 USD/bbl | assessment | EIA spot price via FRED | 2026-12-14 | single | P24-034 |
 
 ## Warnings
 

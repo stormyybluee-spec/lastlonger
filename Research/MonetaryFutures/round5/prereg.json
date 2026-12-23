@@ -279,7 +279,9 @@
   "market_source": "none",
   "resolution_rule": "Credible press reports of a written removal recommendation by 2026-11-30",
   "lane": "R5A",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-23"
  },
  {
   "id": "P5-23",
@@ -301,7 +303,9 @@
   "market_source": "Polymarket ($31.6k, thin)",
   "resolution_rule": "Fed Board roster no longer lists her",
   "lane": "R5A",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-23"
  },
  {
   "id": "P5-25",
@@ -323,7 +327,9 @@
   "market_source": "Kalshi 72 ($257k on the leg), Polymarket another hike in 2026 77.5 ($1.0M)",
   "resolution_rule": "Fed statement target range",
   "lane": "R5A",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-23"
  },
  {
   "id": "P5-27",
@@ -395,7 +401,9 @@
   "market_source": "none",
   "resolution_rule": "Numbered notice extending No. 72 by 2026-11-27",
   "lane": "R5B",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-23"
  },
  {
   "id": "P5-33",
@@ -708,7 +716,9 @@
   "market_source": "Polymarket 'Moody's or S&P by Nov 30' last 33 (bid 21, ask 81, $4.6k)",
   "resolution_rule": "S&P long-term foreign-currency rating of A or lower announced by 2026-11-30",
   "lane": "R5C",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-23"
  },
  {
   "id": "P5-60",
@@ -719,7 +729,9 @@
   "market_source": "none",
   "resolution_rule": "Either action announced by 2026-11-30",
   "lane": "R5C",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-23"
  },
  {
   "id": "P5-61",
@@ -741,7 +753,9 @@
   "market_source": "none (model 60 to 72)",
   "resolution_rule": "ideal-investisseur.fr daily close for 2026-11-30 (or last November close). Backup: AFT TEC10 minus Bundesbank 10-year",
   "lane": "R5C",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-23"
  },
  {
   "id": "P5-63",
@@ -752,7 +766,9 @@
   "market_source": "none (model 8 to 23)",
   "resolution_rule": "Same source and rule",
   "lane": "R5C",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-23"
  },
  {
   "id": "P5-64",
@@ -763,7 +779,9 @@
   "market_source": "none (model 9 to 23)",
   "resolution_rule": "Same source, 2026-10-26 to 2026-11-30",
   "lane": "R5C",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-23"
  },
  {
   "id": "P5-65",

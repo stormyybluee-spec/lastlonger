@@ -8,7 +8,9 @@
   "market_source": "none found (R21B)",
   "resolution_rule": "Use the Q3 2026 labor share level printed in the text of the BLS Productivity and Costs release of 2026-12-08, to one decimal. YES if 53.0 or lower (53.0 counts as YES). If the release does not print the level, void. If not published by 2026-12-08, the question stays open for 60 more days. A release in that window settles it. After that, void. Known on 2026-12-01: the preliminary value was 53.0, exactly on the line. The desk did not use BEA's second estimate of Q3 output, which feeds the revision.",
   "lane": "R21B",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-23"
  },
  {
   "id": "P21-02",

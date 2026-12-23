@@ -21860,7 +21860,7 @@
 "text": "FOMC raises the target range by 50bp or more on 9 December 2026",
 "file": "round20/prereg.json",
 "date": "2026-12-09",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P20-02",
@@ -21868,7 +21868,7 @@
 "text": "At least one dissent at the 9 December 2026 FOMC",
 "file": "round20/prereg.json",
 "date": "2026-12-09",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P20-03",
@@ -21876,7 +21876,7 @@
 "text": "The 9 December FOMC starts reserve management purchases above zero, starts long-end purchases, or names a Treasury yield level",
 "file": "round20/prereg.json",
 "date": "2026-12-09",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P20-04",
@@ -21884,7 +21884,7 @@
 "text": "November 2026 core CPI, month on month, rounded, 0.3% or more",
 "file": "round20/prereg.json",
 "date": "2026-12-10",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P20-05",
@@ -21892,7 +21892,7 @@
 "text": "TIC October: foreign official Treasury holdings below September's $3,674.7B",
 "file": "round20/prereg.json",
 "date": "2026-12-15",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P20-06",
@@ -21900,7 +21900,7 @@
 "text": "TIC October: Japan's Treasury holdings below September's $1,063.1B",
 "file": "round20/prereg.json",
 "date": "2026-12-15",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P20-07",
@@ -21908,7 +21908,7 @@
 "text": "Japan MOF reports zero yen intervention for 29 October to 26 November 2026 (result pending: due by 30 November, not yet seen by the Desk)",
 "file": "round20/prereg.json",
 "date": "2026-11-30",
-"status": "pending"
+"status": "scored"
 },
 {
 "id": "P20-08",
@@ -21916,7 +21916,7 @@
 "text": "Bank of Japan raises its policy rate to around 1.5% or higher at its December 2026 meeting",
 "file": "round20/prereg.json",
 "date": "2026-12-18",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P20-09",
@@ -21932,7 +21932,7 @@
 "text": "OPEC+ at its 29 November meeting sets total required production for the whole group in January 2027 below the total in force for December 2026 (result pending, not yet seen by the Desk)",
 "file": "round20/prereg.json",
 "date": "2026-11-29",
-"status": "pending"
+"status": "scored"
 },
 {
 "id": "P20-11",
@@ -21940,7 +21940,7 @@
 "text": "The French Senate adopts the 2027 finance bill (PLF 2027) in a vote on the whole bill by 9 December 2026",
 "file": "round20/prereg.json",
 "date": "2026-12-09",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P20-12",
@@ -22020,7 +22020,7 @@
 "text": "BLS revised Q3 2026 nonfarm business labor share, due 2026-12-08, is 53.0% or lower",
 "file": "round21/prereg.json",
 "date": "2026-12-08",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P21-02",
@@ -22084,7 +22084,7 @@
 "text": "Putin attends the G20 Leaders' Summit in Miami in person",
 "file": "round23/prereg.json",
 "date": "2026-12-15",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P23-02",
@@ -22172,6 +22172,102 @@
 "text": "Malaysia's exports to the US in January to March 2027 are above January to March 2026 in ringgit",
 "file": "round23/prereg.json",
 "date": "2027-04-20",
+"status": "open"
+},
+{
+"id": "P24-01",
+"type": "prediction",
+"text": "The third stage of the Russia and Ukraine prisoner exchange (at least 300 per side) takes place",
+"file": "round24/prereg.json",
+"date": "2026-12-31",
+"status": "open"
+},
+{
+"id": "P24-02",
+"type": "prediction",
+"text": "A general Russia and Ukraine ceasefire is in effect by 31 March 2027",
+"file": "round24/prereg.json",
+"date": "2027-03-31",
+"status": "open"
+},
+{
+"id": "P24-03",
+"type": "prediction",
+"text": "The US announces the end of the naval blockade of Iran",
+"file": "round24/prereg.json",
+"date": "2027-03-31",
+"status": "open"
+},
+{
+"id": "P24-04",
+"type": "prediction",
+"text": "The US certifies to Congress that Turkiye no longer has the S-400",
+"file": "round24/prereg.json",
+"date": "2027-06-30",
+"status": "open"
+},
+{
+"id": "P24-05",
+"type": "prediction",
+"text": "A G7 or EU government blames an AI-enabled cyberattack for an outage of a critical public service lasting 24 hours or more",
+"file": "round24/prereg.json",
+"date": "2027-06-15",
+"status": "open"
+},
+{
+"id": "P24-06",
+"type": "prediction",
+"text": "WHO or ECDC reports more than 15,227 cumulative confirmed Ebola cases in the DRC",
+"file": "round24/prereg.json",
+"date": "2027-03-31",
+"status": "open"
+},
+{
+"id": "P24-07",
+"type": "prediction",
+"text": "ICE Brent front-month settles at 85.00 dollars or more on 15 January 2027",
+"file": "round24/prereg.json",
+"date": "2027-01-15",
+"status": "open"
+},
+{
+"id": "P24-08",
+"type": "prediction",
+"text": "The EIA weekly US regular gasoline average for 11 January 2027 is below 3.300 dollars a gallon",
+"file": "round24/prereg.json",
+"date": "2027-01-11",
+"status": "open"
+},
+{
+"id": "P24-09",
+"type": "prediction",
+"text": "A US and China truce extension with an end date on or after 10 March 2027 is published",
+"file": "round24/prereg.json",
+"date": "2027-01-11",
+"status": "open"
+},
+{
+"id": "P24-10",
+"type": "prediction",
+"text": "The Fed raises its target range above 4.00% to 4.25% at its January 2027 meeting",
+"file": "round24/prereg.json",
+"date": "2027-01-28",
+"status": "open"
+},
+{
+"id": "P24-11",
+"type": "prediction",
+"text": "Malaysia's December 2026 exports are up 40% or more on December 2025",
+"file": "round24/prereg.json",
+"date": "2027-01-20",
+"status": "open"
+},
+{
+"id": "P24-12",
+"type": "prediction",
+"text": "ICE Brent front-month settles above 100.00 dollars on any trading day from 24 December 2026 to 31 March 2027",
+"file": "round24/prereg.json",
+"date": "2027-03-31",
 "status": "open"
 },
 {
@@ -22348,7 +22444,7 @@
 "text": "The panel's recommendation to remove Cook is reported",
 "file": "round5/prereg.json",
 "date": "2026-11-30",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P5-23",
@@ -22364,7 +22460,7 @@
 "text": "Cook officially out as governor by 30 November",
 "file": "round5/prereg.json",
 "date": "2026-11-30",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P5-25",
@@ -22380,7 +22476,7 @@
 "text": "December FOMC hikes 25bp",
 "file": "round5/prereg.json",
 "date": "2026-12-09",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P5-27",
@@ -22428,7 +22524,7 @@
 "text": "China extends Announcement No. 72 suspension (gallium, germanium, antimony to the US)",
 "file": "round5/prereg.json",
 "date": "2026-11-27",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P5-33",
@@ -22644,7 +22740,7 @@
 "text": "S&P cuts France below A+",
 "file": "round5/prereg.json",
 "date": "2026-11-30",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P5-60",
@@ -22652,7 +22748,7 @@
 "text": "S&P cuts France or moves its outlook to negative",
 "file": "round5/prereg.json",
 "date": "2026-11-30",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P5-61",
@@ -22668,7 +22764,7 @@
 "text": "OAT-Bund 10-year spread closes above 150bp",
 "file": "round5/prereg.json",
 "date": "2026-11-30",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P5-63",
@@ -22676,7 +22772,7 @@
 "text": "OAT-Bund 10-year spread closes above 200bp",
 "file": "round5/prereg.json",
 "date": "2026-11-30",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P5-64",
@@ -22684,7 +22780,7 @@
 "text": "Conditional C1a triggered: five consecutive closes above 200bp without TPI",
 "file": "round5/prereg.json",
 "date": "2026-11-30",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P5-65",
@@ -22804,6 +22900,654 @@
 "text": "Brent crude 110 USD per barrel, assessment, ICE Futures Europe start of November 2026, as of 2026-11-02. Backfill: the 'about $110' level the Desk held before Round 20. Venue and session were not recorded at the time, so kind is assessment.",
 "file": "vault/prices/observations.csv",
 "as_of": "2026-11-02",
+"status": "single"
+},
+{
+"id": "P24-001",
+"type": "price",
+"text": "Brent spot (Europe Brent FOB) 71.32 USD/bbl, assessment, EIA spot price via FRED EIA daily spot assessment (Thomson Reuters data), no time stated, as of 2026-02-27. Last spot day before the war began. Late Feb range 69.77 to 73.17",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-02-27",
+"status": "single"
+},
+{
+"id": "P24-002",
+"type": "price",
+"text": "Brent futures 72.48 USD/bbl, close, ICE Futures Europe weekly close, week ending 27 Feb, as of 2026-02-27. Weak source. Article says about 72.48 before the conflict began. Wikipedia chronology gives the same weekly figure",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-02-27",
+"status": "single"
+},
+{
+"id": "P24-003",
+"type": "price",
+"text": "Brent pre-war level (speaker number) 70 USD/bbl, claim, not stated not stated, as of 2026-02. Close to spot 70.7 to 73.2 and futures about 72.5 in late Feb 2026. Rounded",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-02",
+"status": "claim-confirmed"
+},
+{
+"id": "P24-004",
+"type": "price",
+"text": "Brent October level (speaker number) 116.72 USD/bbl, claim, not stated not stated, as of 2026-10. Exact number not found. In range of October futures settles (Dec contract 117.64 on 30 Oct) and below October spot (114.82 to 135.51). Likely one contract on one day",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-10",
+"status": "claim-unverified"
+},
+{
+"id": "P24-005",
+"type": "price",
+"text": "Brent on 14 December (speaker number) 117 USD/bbl, claim, not stated not stated, as of 2026-12-14. ICE Feb settle 84.78 and EIA spot 84.28 that day. No Brent measure near 117 in December. Possibly a slip for 30 Oct (117.64)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-14",
+"status": "claim-contradicted"
+},
+{
+"id": "P24-006",
+"type": "price",
+"text": "Brent futures 118.03 USD/bbl, settle, ICE Futures Europe settlement, as of 2026-04-29. Weak source. Highest 2026 settle in the chronology. Intraday high about 126 on 30 Apr",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-04-29",
+"status": "single"
+},
+{
+"id": "P24-007",
+"type": "price",
+"text": "Brent spot (Europe Brent FOB) 138.21 USD/bbl, assessment, EIA spot price via FRED EIA daily spot assessment (Thomson Reuters data), no time stated, as of 2026-04-07. Highest 2026 spot reading. Physical spot ran far above futures during the war",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-04-07",
+"status": "single"
+},
+{
+"id": "P24-008",
+"type": "price",
+"text": "Brent spot (Europe Brent FOB) 135.51 USD/bbl, assessment, EIA spot price via FRED EIA daily spot assessment (Thomson Reuters data), no time stated, as of 2026-10-02. October spot high",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-10-02",
+"status": "single"
+},
+{
+"id": "P24-009",
+"type": "price",
+"text": "Brent futures 109.55 USD/bbl, settle, ICE Futures Europe ICE settlement window 19:28 to 19:30 London (BST, UTC+1), as of 2026-10-20. Five-month high that day",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-10-20",
+"status": "single"
+},
+{
+"id": "P24-010",
+"type": "price",
+"text": "Brent futures 108.82 USD/bbl, settle, ICE Futures Europe ICE settlement window 19:28 to 19:30 London (BST, UTC+1), as of 2026-10-21. Up 0.03",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-10-21",
+"status": "single"
+},
+{
+"id": "P24-011",
+"type": "price",
+"text": "WTI futures 97.15 USD/bbl, settle, NYMEX (CME Group) NYMEX settlement 14:28 to 14:30 New York (EDT, UTC-4), as of 2026-10-21. Down 0.67",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-10-21",
+"status": "single"
+},
+{
+"id": "P24-012",
+"type": "price",
+"text": "Brent futures 110.11 USD/bbl, intraday, ICE Futures Europe Asian morning, 07:34 Thai time, as of 2026-10-22. Intraday print, not a settle",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-10-22",
+"status": "single"
+},
+{
+"id": "P24-013",
+"type": "price",
+"text": "JKM LNG 30.761 USD/MMBtu, assessment, Platts (S&P Global) assessment Platts Asia close, as of 2026-10-22. Four-year high. Read from search summary, page paywalled. Above 30 first on 19 Oct (30.432)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-10-22",
+"status": "single"
+},
+{
+"id": "P24-014",
+"type": "price",
+"text": "WTI spot (Cushing) 110.01 USD/bbl, assessment, EIA spot price via FRED EIA daily spot assessment (Thomson Reuters data), no time stated, as of 2026-10-19. October WTI spot high",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-10-19",
+"status": "single"
+},
+{
+"id": "P24-015",
+"type": "price",
+"text": "Brent futures 117.64 USD/bbl, settle, ICE Futures Europe ICE settlement window 19:28 to 19:30 London (GMT in winter), as of 2026-10-30. Expiring contract. Intraday high 118. Closest market number to Lula's October and December figures",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-10-30",
+"status": "single"
+},
+{
+"id": "P24-016",
+"type": "price",
+"text": "Brent futures 113.43 USD/bbl, settle, ICE Futures Europe ICE settlement window 19:28 to 19:30 London (GMT in winter), as of 2026-10-30. Article does not label it a settle. Shows a 4.21 gap to the expiring contract",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-10-30",
+"status": "single"
+},
+{
+"id": "P24-017",
+"type": "price",
+"text": "WTI futures 104.12 USD/bbl, settle, NYMEX (CME Group) NYMEX settlement 14:28 to 14:30 New York (EDT, UTC-4), as of 2026-10-30. Contract month not stated",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-10-30",
+"status": "single"
+},
+{
+"id": "P24-018",
+"type": "price",
+"text": "Brent spot monthly average 123.93 USD/bbl, monthly_avg, EIA spot price via FRED monthly mean of daily spot, as of 2026-10. October average",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-10",
+"status": "single"
+},
+{
+"id": "P24-019",
+"type": "price",
+"text": "Brent futures 92.57 USD/bbl, settle, ICE Futures Europe ICE settlement window 19:28 to 19:30 London (GMT in winter), as of 2026-11-09. Carried from Desk file R20C-02 for the trail",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-11-09",
+"status": "single"
+},
+{
+"id": "P24-020",
+"type": "price",
+"text": "Brent futures 92.44 USD/bbl, settle, ICE Futures Europe ICE settlement window 19:28 to 19:30 London (GMT in winter), as of 2026-11-16. Carried from Desk file R20C-01 for the trail",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-11-16",
+"status": "single"
+},
+{
+"id": "P24-021",
+"type": "price",
+"text": "Brent spot monthly average 95.66 USD/bbl, monthly_avg, EIA spot price via FRED monthly mean of daily spot, as of 2026-11. November average. Down about 23% on October",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-11",
+"status": "single"
+},
+{
+"id": "P24-022",
+"type": "price",
+"text": "Brent monthly average in ringgit 390.0 MYR/bbl, monthly_avg, DOSM (source series not named) monthly average, as of 2026-11. DOSM trade bulletin. Down 23.6% on October. Implies about 94 USD at 4.13 to 4.15 MYR per USD",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-11",
+"status": "single"
+},
+{
+"id": "P24-023",
+"type": "price",
+"text": "Asian spot LNG (Northeast Asia) 27 USD/MMBtu, assessment, Reuters industry survey weekly estimate, as of 2026-12-04. Down from 28.40 a week earlier. JOGMEC had JKM at low 24s the same day",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-04",
+"status": "conflicting"
+},
+{
+"id": "P24-024",
+"type": "price",
+"text": "JKM LNG 24.0 to 24.3 USD/MMBtu, assessment, JOGMEC summary of JKM daily, as of 2026-12-04. Reported as low USD 24s. Range is the meaning of that phrase, not an exact print",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-04",
+"status": "conflicting"
+},
+{
+"id": "P24-025",
+"type": "price",
+"text": "Brent futures 92.94 USD/bbl, settle, ICE Futures Europe ICE settlement window 19:28 to 19:30 London (GMT in winter), as of 2026-12-03. Down 2.39",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-03",
+"status": "single"
+},
+{
+"id": "P24-026",
+"type": "price",
+"text": "WTI futures 84.36 USD/bbl, settle, NYMEX (CME Group) NYMEX settlement 14:28 to 14:30 New York (EST, UTC-5), as of 2026-12-03. Down 2.63",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-03",
+"status": "single"
+},
+{
+"id": "P24-027",
+"type": "price",
+"text": "Brent futures 90.18 USD/bbl, settle, ICE Futures Europe ICE settlement window 19:28 to 19:30 London (GMT in winter), as of 2026-12-10. Weak source",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-10",
+"status": "single"
+},
+{
+"id": "P24-028",
+"type": "price",
+"text": "Brent futures 84.77 USD/bbl, settle, ICE Futures Europe ICE settlement window 19:28 to 19:30 London (GMT in winter), as of 2026-12-11. Weak source. Down 5.41 or 6.0% on the day. Lowest settle since August",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-11",
+"status": "single"
+},
+{
+"id": "P24-029",
+"type": "price",
+"text": "WTI futures 77.20 USD/bbl, settle, NYMEX (CME Group) NYMEX settlement 14:28 to 14:30 New York (EST, UTC-5), as of 2026-12-11. Weak source",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-11",
+"status": "single"
+},
+{
+"id": "P24-030",
+"type": "price",
+"text": "Brent futures 84.78 USD/bbl, settle, ICE Futures Europe ICE settlement window 19:28 to 19:30 London (GMT in winter), as of 2026-12-14. Up 0.01. Summit day 1. Read from search result headline",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-14",
+"status": "single"
+},
+{
+"id": "P24-031",
+"type": "price",
+"text": "Brent futures 84.78 USD/bbl, settle, ICE Futures Europe ICE settlement window 19:28 to 19:30 London (GMT in winter), as of 2026-12-14. Second independent report of the 14 Dec settle",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-14",
+"status": "confirmed"
+},
+{
+"id": "P24-032",
+"type": "price",
+"text": "WTI futures 77.52 USD/bbl, settle, NYMEX (CME Group) NYMEX settlement 14:28 to 14:30 New York (EST, UTC-5), as of 2026-12-14. Up 0.32",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-14",
+"status": "single"
+},
+{
+"id": "P24-033",
+"type": "price",
+"text": "Brent spot (Europe Brent FOB) 84.28 USD/bbl, assessment, EIA spot price via FRED EIA daily spot assessment (Thomson Reuters data), no time stated, as of 2026-12-14. Physical spot on the day Lula named 117",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-14",
+"status": "single"
+},
+{
+"id": "P24-034",
+"type": "price",
+"text": "WTI spot (Cushing) 79.19 USD/bbl, assessment, EIA spot price via FRED EIA daily spot assessment (Thomson Reuters data), no time stated, as of 2026-12-14. Spot 1.67 above the NYMEX settle the same day. Venue gap",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-14",
+"status": "single"
+},
+{
+"id": "P24-035",
+"type": "price",
+"text": "Brent futures 83.17 USD/bbl, settle, ICE Futures Europe ICE settlement window 19:28 to 19:30 London (GMT in winter), as of 2026-12-15. Lowest settle since 6 Aug. Summit day 2",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-15",
+"status": "single"
+},
+{
+"id": "P24-036",
+"type": "price",
+"text": "Brent futures 82.61 USD/bbl, intraday, ICE Futures Europe during the session, time not given, as of 2026-12-15. Four-month low touched. Article does not say intraday or settle, it is below the settle so treated as intraday",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-15",
+"status": "single"
+},
+{
+"id": "P24-037",
+"type": "price",
+"text": "WTI futures 76.08 USD/bbl, settle, NYMEX (CME Group) NYMEX settlement 14:28 to 14:30 New York (EST, UTC-5), as of 2026-12-15. Lowest since 5 Aug",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-15",
+"status": "single"
+},
+{
+"id": "P24-038",
+"type": "price",
+"text": "Brent spot (Europe Brent FOB) 83.33 USD/bbl, assessment, EIA spot price via FRED EIA daily spot assessment (Thomson Reuters data), no time stated, as of 2026-12-15. Latest spot on FRED at time of check",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-15",
+"status": "single"
+},
+{
+"id": "P24-039",
+"type": "price",
+"text": "Henry Hub natural gas spot 3.29 USD/MMBtu, assessment, EIA spot price via FRED EIA daily spot assessment (Thomson Reuters data), no time stated, as of 2026-12-15. US gas stays cheap while Asian LNG is near 21",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-15",
+"status": "single"
+},
+{
+"id": "P24-040",
+"type": "price",
+"text": "Brent futures 86.18 USD/bbl, settle, ICE Futures Europe ICE settlement window 19:28 to 19:30 London (GMT in winter), as of 2026-12-16. Implied by the 17 Dec move of plus 3.48 to 89.66. Headline elsewhere says up 3.62% on 16 Dec",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-16",
+"status": "single"
+},
+{
+"id": "P24-041",
+"type": "price",
+"text": "Brent futures 89.66 USD/bbl, settle, ICE Futures Europe ICE settlement window 19:28 to 19:30 London (GMT in winter), as of 2026-12-17. Up 3.48 or 4.04% after reports of strikes on at least eight tankers",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-17",
+"status": "single"
+},
+{
+"id": "P24-042",
+"type": "price",
+"text": "WTI futures 81.51 USD/bbl, settle, NYMEX (CME Group) NYMEX settlement 14:28 to 14:30 New York (EST, UTC-5), as of 2026-12-17. Up 3.17",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-17",
+"status": "single"
+},
+{
+"id": "P24-043",
+"type": "price",
+"text": "Brent futures 90.02 USD/bbl, close, ICE Futures Europe ICE settlement window 19:28 to 19:30 London (GMT in winter), as of 2026-12-18. Up 6.2% on the week. Article says closed",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-18",
+"status": "single"
+},
+{
+"id": "P24-044",
+"type": "price",
+"text": "WTI futures 81.25 USD/bbl, close, NYMEX (CME Group) not labelled, as of 2026-12-18. Basis not stated",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-18",
+"status": "single"
+},
+{
+"id": "P24-045",
+"type": "price",
+"text": "Dubai crude 83.87 USD/bbl, assessment, OilMonster index (assessment source not named) daily, as of 2026-12-18. Weak source. No Platts Dubai or Oman print found",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-18",
+"status": "single"
+},
+{
+"id": "P24-046",
+"type": "price",
+"text": "JKM LNG 20.7 to 20.9 USD/MMBtu, assessment, JOGMEC summary of JKM daily, as of 2026-12-18. Reported as high USD 20s, down from high 23s on 11 Dec. Mild winter forecasts",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-18",
+"status": "single"
+},
+{
+"id": "P24-047",
+"type": "price",
+"text": "TTF natural gas 22.5 USD/MMBtu, assessment, JOGMEC summary of TTF daily, as of 2026-12-18. Europe",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-18",
+"status": "single"
+},
+{
+"id": "P24-048",
+"type": "price",
+"text": "Brent futures 90.61 USD/bbl, settle, ICE Futures Europe ICE settlement window 19:28 to 19:30 London (GMT in winter), as of 2026-12-21. Weak source",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-21",
+"status": "single"
+},
+{
+"id": "P24-049",
+"type": "price",
+"text": "Brent futures 93.90 USD/bbl, settle, ICE Futures Europe ICE settlement window 19:28 to 19:30 London (GMT in winter), as of 2026-12-22. Weak source citing CNBC and Dow Jones. Up 3.29 or 3.6%. Highest settle since 2 Dec. Day range 90.12 to 94.20",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-22",
+"status": "single"
+},
+{
+"id": "P24-050",
+"type": "price",
+"text": "Brent futures 93.86 USD/bbl, close, ICE Futures Europe end of day, as of 2026-12-22. Second reading. Bloomberg headline also says Brent settled near 94",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-22",
+"status": "confirmed"
+},
+{
+"id": "P24-051",
+"type": "price",
+"text": "Brent futures 91.34 USD/bbl, settle, ICE Futures Europe ICE settlement window 19:28 to 19:30 London (GMT in winter), as of 2026-12-22. Weak source. Backwardation of 2.56 between Feb and Mar",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-22",
+"status": "single"
+},
+{
+"id": "P24-052",
+"type": "price",
+"text": "WTI futures 84.34 USD/bbl, settle, NYMEX (CME Group) NYMEX settlement 14:28 to 14:30 New York (EST, UTC-5), as of 2026-12-22. Weak source. Up 2.67",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-22",
+"status": "single"
+},
+{
+"id": "P24-053",
+"type": "price",
+"text": "RBOB gasoline futures 2.5033 USD/gal, settle, NYMEX (CME Group) NYMEX settlement 14:28 to 14:30 New York (EST, UTC-5), as of 2026-12-22. Weak source. Wholesale gasoline",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-22",
+"status": "single"
+},
+{
+"id": "P24-054",
+"type": "price",
+"text": "Brent futures 90.56 USD/bbl, intraday, ICE Futures Europe 06:29 New York, London morning, as of 2026-12-23. Weak source. Down 3.34 from the prior settle. Intraday only",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P24-055",
+"type": "price",
+"text": "WTI futures 81.48 USD/bbl, intraday, NYMEX (CME Group) 06:29 New York, as of 2026-12-23. Weak source. Intraday only",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P24-056",
+"type": "price",
+"text": "US regular gasoline retail 2.937 USD/gal, retail_avg, EIA Gasoline and Diesel Fuel Update Monday 08:00 Eastern survey, as of 2026-02-23. Week before the war",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-02-23",
+"status": "single"
+},
+{
+"id": "P24-057",
+"type": "price",
+"text": "US regular gasoline retail 4.500 USD/gal, retail_avg, EIA Gasoline and Diesel Fuel Update Monday 08:00 Eastern survey, as of 2026-05-11. 2026 weekly high",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-05-11",
+"status": "single"
+},
+{
+"id": "P24-058",
+"type": "price",
+"text": "US regular gasoline retail 4.478 USD/gal, retail_avg, EIA Gasoline and Diesel Fuel Update Monday 08:00 Eastern survey, as of 2026-09-21. Second peak",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-09-21",
+"status": "single"
+},
+{
+"id": "P24-059",
+"type": "price",
+"text": "US regular gasoline retail 4.269 USD/gal, retail_avg, EIA Gasoline and Diesel Fuel Update Monday 08:00 Eastern survey, as of 2026-10-26. ",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-10-26",
+"status": "single"
+},
+{
+"id": "P24-060",
+"type": "price",
+"text": "US regular gasoline retail 3.505 USD/gal, retail_avg, EIA Gasoline and Diesel Fuel Update Monday 08:00 Eastern survey, as of 2026-11-30. ",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-11-30",
+"status": "single"
+},
+{
+"id": "P24-061",
+"type": "price",
+"text": "US regular gasoline retail 3.464 USD/gal, retail_avg, EIA Gasoline and Diesel Fuel Update Monday 08:00 Eastern survey, as of 2026-12-07. ",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-07",
+"status": "single"
+},
+{
+"id": "P24-062",
+"type": "price",
+"text": "US regular gasoline retail 3.393 USD/gal, retail_avg, EIA Gasoline and Diesel Fuel Update Monday 08:00 Eastern survey, as of 2026-12-14. Survey day of summit day 1. Down 24.6% from the 4.500 high",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-14",
+"status": "single"
+},
+{
+"id": "P24-063",
+"type": "price",
+"text": "US regular gasoline retail 3.324 USD/gal, retail_avg, EIA Gasoline and Diesel Fuel Update Monday 08:00 Eastern survey, as of 2026-12-21. Latest. Up 0.483 on a year earlier",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-21",
+"status": "single"
+},
+{
+"id": "P24-064",
+"type": "price",
+"text": "US on-highway diesel retail 4.786 USD/gal, retail_avg, EIA Gasoline and Diesel Fuel Update Monday 08:00 Eastern survey, as of 2026-12-21. Down 0.229 on the week. AAA diesel record 6.5276 on 22 Sep 2026",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-21",
+"status": "single"
+},
+{
+"id": "P24-065",
+"type": "price",
+"text": "US regular gasoline retail 3.3662 USD/gal, retail_avg, AAA daily national average daily, as of 2026-12-17. AAA and EIA agree on about 3.37 to 3.39 in mid December",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-17",
+"status": "confirmed"
+},
+{
+"id": "P24-066",
+"type": "price",
+"text": "US pump price fall (speaker number) -28 percent, claim, not stated not stated, as of 2026-12-15. Direction right, size not found. EIA weekly fell 24.6% from the 2026 high (4.500 to 3.393). Quote in SRC-007B",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-15",
+"status": "claim-contradicted"
+},
+{
+"id": "P24-067",
+"type": "price",
+"text": "US most common pump price (speaker number) below 3.00 USD/gal, claim, not stated not stated, as of 2026-12-15. One secondary report, about 1 Dec, says GasBuddy found 2.99 the most common price. The national average was 3.39, so most drivers paid more than 3",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-15",
+"status": "claim-unverified"
+},
+{
+"id": "P24-068",
+"type": "price",
+"text": "Iowa pump price before the war (speaker number) 1.85 USD/gal, claim, single stations seen by the speaker not stated, as of 2026-02. Anecdote. EIA national average was 2.937 on 23 Feb 2026",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-02",
+"status": "claim-unverified"
+},
+{
+"id": "P24-069",
+"type": "price",
+"text": "Brent 2027 average (forecast) 85 USD/bbl, claim, EIA Short-Term Energy Outlook forecast of 3 Dec 2026, as of 2027. Forecast. Same level as Malaysia's Budget 2027 assumption",
+"file": "vault/prices/observations.csv",
+"as_of": "2027",
+"status": "claim-unverified"
+},
+{
+"id": "P24-070",
+"type": "price",
+"text": "Brent 2027 assumption (Malaysia Budget 2027) 85 USD/bbl, claim, Malaysia Ministry of Finance budget assumption, as of 2027. Forecast. Budget 2026 assumed 65. Apex Research rule of thumb RM1.25bn extra subsidy per 1 USD rise",
+"file": "vault/prices/observations.csv",
+"as_of": "2027",
+"status": "claim-unverified"
+},
+{
+"id": "P24-071",
+"type": "price",
+"text": "USD/MYR 4.0445 MYR per USD, close, Bernama interbank quote via Newswav after BNM decision, as of 2026-11-05. Ringgit level when BNM held OPR at 2.75%",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-11-05",
+"status": "single"
+},
+{
+"id": "P24-072",
+"type": "price",
+"text": "USD/MYR 4.1820 MYR per USD, fix, Federal Reserve H.10 via FRED noon buying rate in New York, as of 2026-12-18. Ringgit about 3.4% weaker than 5 Nov",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-18",
+"status": "single"
+},
+{
+"id": "P24-073",
+"type": "price",
+"text": "USD/MYR 4.1845 MYR per USD, close, Bernama interbank quote 18:00 Kuala Lumpur, as of 2026-12-21. Prior close 4.1820. Cabinet change on 21 Dec, new Finance Minister",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-21",
+"status": "confirmed"
+},
+{
+"id": "P24-074",
+"type": "price",
+"text": "USD/BRL 5.7925 BRL per USD, fix, Federal Reserve H.10 via FRED noon buying rate in New York, as of 2026-12-15. Used to convert Brazil's fuel support cost",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-15",
+"status": "single"
+},
+{
+"id": "P24-075",
+"type": "price",
+"text": "Polymarket Russia x Ukraine ceasefire by 2026-12-31 0.042 probability YES, intraday, Polymarket 24h, as of 2026-12-23. R23A-44 read 0.0255 on 2026-12-02 (lane id R24A-P09)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P24-076",
+"type": "price",
+"text": "Polymarket Russia x Ukraine ceasefire by 2027-03-31 0.155 probability YES, intraday, Polymarket 24h, as of 2026-12-23. R23A-44 read 0.135 on 2026-12-02 (lane id R24A-P10)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P24-077",
+"type": "price",
+"text": "Polymarket US-China-Russia nuclear deal by 2027-06-30 0.1065 probability YES, intraday, Polymarket 24h, as of 2026-12-23. R23A-46 read 0.1095 on 2026-12-02 (thin volume) (lane id R24A-P11)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P24-078",
+"type": "price",
+"text": "Polymarket US announces end of Iranian blockade by 2026-12-31 0.017 probability YES, intraday, Polymarket 24h, as of 2026-12-23. (lane id R24A-P12)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P24-079",
+"type": "price",
+"text": "Polymarket Hormuz traffic returns to normal by 2027-03-31 0.07 probability YES, intraday, Polymarket 24h, as of 2026-12-23. (lane id R24A-P13)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P24-080",
+"type": "price",
+"text": "Polymarket Turkey rejoins F-35 program by 2027-06-30 0.36 probability YES, intraday, Polymarket 24h, as of 2026-12-23. (lane id R24A-P14)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P24-081",
+"type": "price",
+"text": "Polymarket US lifts CAATSA sanctions on Turkey by 2026-12-31 0.055 probability YES, intraday, Polymarket 24h, as of 2026-12-23. (lane id R24A-P15)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
 "status": "single"
 },
 {
@@ -36559,6 +37303,66 @@
 "to": "round23"
 },
 {
+"from": "P24-01",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-02",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-03",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-04",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-05",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-06",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-07",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-08",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-09",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-10",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-11",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-12",
+"rel": "in",
+"to": "round24"
+},
+{
 "from": "P5-01",
 "rel": "in",
 "to": "round5"
@@ -36972,6 +37776,431 @@
 "from": "P20-007",
 "rel": "in",
 "to": "round20"
+},
+{
+"from": "P24-001",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-002",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-003",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-004",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-005",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-006",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-007",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-008",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-009",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-010",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-011",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-012",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-013",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-014",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-015",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-016",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-017",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-018",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-019",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-020",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-021",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-022",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-023",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-024",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-025",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-026",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-027",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-028",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-029",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-030",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-031",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-031",
+"rel": "confirms",
+"to": "P24-030"
+},
+{
+"from": "P24-032",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-033",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-034",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-035",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-036",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-037",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-038",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-039",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-040",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-041",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-042",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-043",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-044",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-045",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-046",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-047",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-048",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-049",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-050",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-050",
+"rel": "confirms",
+"to": "P24-049"
+},
+{
+"from": "P24-051",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-052",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-053",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-054",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-055",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-056",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-057",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-058",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-059",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-060",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-061",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-062",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-063",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-064",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-065",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-065",
+"rel": "confirms",
+"to": "P24-062"
+},
+{
+"from": "P24-066",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-067",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-068",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-069",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-070",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-071",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-072",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-073",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-073",
+"rel": "confirms",
+"to": "P24-072"
+},
+{
+"from": "P24-074",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-075",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-076",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-077",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-078",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-079",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-080",
+"rel": "in",
+"to": "round24"
+},
+{
+"from": "P24-081",
+"rel": "in",
+"to": "round24"
 },
 {
 "from": "D-20-01",

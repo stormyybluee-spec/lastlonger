@@ -8,7 +8,9 @@
   "market_source": "none recorded. The lanes recorded only the 25bp hike market (Polymarket 94, Kalshi 92, as reported on 2026-11-25, R20B-16)",
   "resolution_rule": "Federal Reserve FOMC statement of 2026-12-09: upper bound of the target range at 4.50% or higher",
   "lane": "R20B",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-23"
  },
  {
   "id": "P20-02",
@@ -19,7 +21,9 @@
   "market_source": "none recorded",
   "resolution_rule": "Vote list in the Federal Reserve FOMC statement of 2026-12-09",
   "lane": "R20B",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-23"
  },
  {
   "id": "P20-03",
@@ -30,7 +34,9 @@
   "market_source": "none",
   "resolution_rule": "Federal Reserve FOMC statement and implementation note of 2026-12-09. Any one of the three counts as Yes. The desk's 7 is for any one of the three",
   "lane": "R20B",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-23"
  },
  {
   "id": "P20-04",
@@ -41,7 +47,9 @@
   "market_source": "none recorded",
   "resolution_rule": "BLS CPI news release for November 2026: seasonally adjusted one-month change in all items less food and energy, as printed to one decimal",
   "lane": "R20B",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-23"
  },
  {
   "id": "P20-05",
@@ -52,7 +60,9 @@
   "market_source": "none",
   "resolution_rule": "Treasury TIC Major Foreign Holders table, line 'of which foreign official', October 2026, first print. Revisions to September do not change the base of $3,674.7B",
   "lane": "R20B",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-23"
  },
  {
   "id": "P20-06",
@@ -63,7 +73,9 @@
   "market_source": "none",
   "resolution_rule": "Treasury TIC Major Foreign Holders table, Japan, October 2026, first print. Revisions to September do not change the base of $1,063.1B",
   "lane": "R20B",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-23"
  },
  {
   "id": "P20-07",
@@ -74,7 +86,9 @@
   "market_source": "none. Wording kept as written on 2026-11-26. The lane row saying no intervention was reported (R20B-42) is unverified and not used",
   "resolution_rule": "Japan Ministry of Finance monthly Foreign Exchange Intervention Operations release for the period from 29 October 2026 (total JPY 0 counts as Yes). If the release period ends on another day in late November, score on that release",
   "lane": "R20B",
-  "status": "pending"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-23"
  },
  {
   "id": "P20-08",
@@ -85,7 +99,9 @@
   "market_source": "none recorded as a point price. Press reports say December hike odds are above 70% (Investing.com calendar and BigGo, secondary)",
   "resolution_rule": "Bank of Japan Statement on Monetary Policy from the December 2026 meeting: guideline for the uncollateralized overnight call rate at around 1.5% or higher",
   "lane": "R20B",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-23"
  },
  {
   "id": "P20-09",
@@ -107,7 +123,9 @@
   "market_source": "none",
   "resolution_rule": "OPEC Secretariat press release on the OPEC and non-OPEC ministerial meeting of 2026-11-29 (opec.org). Yes only if the release sets total required production for the whole group in January 2027 below the total in force for December 2026. Changes to voluntary cuts by some members alone do not count. If the release uses new baselines that cannot be compared, the item is void. A delay of the meeting past 2026-12-31 counts as No. Rule clarified on 2026-12-01, before any result was seen",
   "lane": "R20C",
-  "status": "pending"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-23"
  },
  {
   "id": "P20-11",
@@ -118,7 +136,9 @@
   "market_source": "none",
   "resolution_rule": "Senate legislative file for the PLF 2027 (senat.fr) shows adoption of the whole bill on or before 2026-12-09. Rejection or no vote by that date counts as No. If the Senate rejects the first part (revenue), the rest is not examined, and this counts as No",
   "lane": "R20C",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-23"
  },
  {
   "id": "P20-12",

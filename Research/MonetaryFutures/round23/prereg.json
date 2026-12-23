@@ -8,7 +8,9 @@
   "market_source": "Polymarket, Putin visits US by 31 Dec 2026, read 2026-12-02 (close, not the same question: any visit to the US counts there)",
   "resolution_rule": "Source: the Kremlin or the White House, or matching reports by Reuters, AP and Bloomberg. YES if Putin attends in person at least one official event of the G20 Leaders' Summit in Miami (a session, the leaders' dinner or the family photo) on 14 or 15 December 2026. Video, a stand-in such as a minister, or a visit to Miami with no official summit event does not count. Boundary: an official summit event that starts on 15 December, Miami time, counts. Late rule: if the summit moves, the question follows the new date up to 2027-03-31, otherwise void. If reports still conflict on 2027-01-31, void.",
   "lane": "R23A",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-23"
  },
  {
   "id": "P23-02",
