@@ -1,0 +1,214 @@
+"""Build the Vault: check it, link it, sweep it for rule changes, and write its index.
+
+Usage: python3 -I tools/build_vault.py <research_root> [--date YYYY-MM-DD]
+
+The Vault (vault/) is the background store of the Intelligence stack (PLAN 8.6, version 5.3).
+It keeps what the reading pages leave out:
+  vault/requests/      every owner request, verbatim, plus index.json (asks, where it landed, what was left out)
+  vault/sources/       every pasted source (transcripts, chats), whole, with a hash, plus index.json
+  vault/prices/observations.csv   every price reading with venue, session and kind (PLAN 4.8 Lens 4)
+  vault/decisions.jsonl           every court decision with the rules and plan version it relied on
+  vault/rules.json                every rule with the version and date it began and each later change
+  vault/rechecks.jsonl            re-checks done after a rule change (clears a sweep flag)
+This script reads those, plus claims.json and every round's prereg.json, and writes:
+  vault/graph.json     nodes and typed links between them (tools/ask_vault.py reads this)
+  vault/INDEX.md       counts, open carry-over items, the rule-change sweep, the price diet check, latest prices
+It exits with code 1 if a check fails (a broken link, a bad price row, a changed source file).
+"""
+import csv, json, re, sys, hashlib, pathlib, datetime
+
+args = sys.argv[1:]
+root = pathlib.Path(args[0])
+TODAY = args[args.index("--date") + 1] if "--date" in args else datetime.date.today().isoformat()
+V = root / "vault"
+errors, warnings = [], []
+nodes, edges = {}, []
+
+
+def node(nid, kind, text, file="", **extra):
+    nodes[nid] = {"id": nid, "type": kind, "text": text, "file": file, **extra}
+
+
+def link(a, rel, b):
+    edges.append({"from": a, "rel": rel, "to": b})
+
+
+def round_of(path):
+    m = re.match(r"(round\d+)", path)
+    return m.group(1) if m else None
+
+
+# rounds
+for d in sorted(root.glob("round*")):
+    if not d.is_dir():
+        continue
+    title = d.name
+    for pat in ("FRAME_R*.md", "DEBATE_R*.md", "*.md"):
+        fs = sorted(d.glob(pat))
+        if fs:
+            first = fs[0].read_text(encoding="utf-8").splitlines()[0].lstrip("# ").strip()
+            title = first or title
+            break
+    node(d.name, "round", title, str(d.relative_to(root)))
+for pv in ("plan-5.2", "plan-5.3"):
+    node(pv, "round", "Plan upgrade to version " + pv[5:], "PLAN.md")
+
+# requests
+reqs = json.loads((V / "requests" / "index.json").read_text(encoding="utf-8"))
+for r in reqs:
+    f = V / "requests" / (r["id"] + ".md")
+    if not f.exists():
+        errors.append(f"request file missing: {f}")
+    node(r["id"], "request", r["title"] + ". Asks: " + " / ".join(r["asks"]) + ". Left out: " + " / ".join(r["left_out"]),
+         str(f.relative_to(root)), date=r["date"], status=r["status"], left_out=r["left_out"])
+    for rd in r["rounds"]:
+        link(r["id"], "fed", rd)
+
+# sources (with integrity check)
+for s in json.loads((V / "sources" / "index.json").read_text(encoding="utf-8")):
+    f = root / s["file"]
+    if not f.exists():
+        errors.append(f"source file missing: {s['file']}")
+        continue
+    body = f.read_text(encoding="utf-8").split("\n---\n\n", 1)[1].rstrip("\n")
+    if hashlib.sha256(body.encode()).hexdigest()[:16] != s["sha256_16"]:
+        errors.append(f"source changed since it was stored (hash mismatch): {s['file']}")
+    node(s["id"], "source", s["title"] + " " + s["link"], s["file"], date=s["received"][:10])
+    link(s["request"], "contains", s["id"])
+
+# rules
+rules = {r["id"]: r for r in json.loads((V / "rules.json").read_text(encoding="utf-8"))}
+for r in rules.values():
+    hist = " / ".join(f"{c['version']} {c['date']}: {c['what']}" for c in r["changes"])
+    node(r["id"], "rule", r["name"] + (". Changed: " + hist if hist else ""), r["where"],
+         since=r["introduced"]["date"], version=r["introduced"]["version"])
+
+# claims and predictions
+claims = json.loads((root / "claims.json").read_text(encoding="utf-8"))["claims"]
+for c in claims:
+    nid = c["id"] if c["id"] not in nodes else c["id"] + "@" + c["file"]
+    node(nid, "claim", c["claim"], c["file"], status=c["status"], as_of=c["as_of"])
+    rd = round_of(c["file"])
+    if rd:
+        link(nid, "in", rd)
+for f in sorted(root.glob("round*/prereg.json")):
+    for p in json.loads(f.read_text(encoding="utf-8")):
+        node(p["id"], "prediction", p["event"], str(f.relative_to(root)), date=p["date"], status=p.get("status", ""))
+        link(p["id"], "in", f.parent.name)
+
+# prices
+KINDS = {"settle", "close", "intraday", "fix", "assessment", "monthly_avg", "retail_avg", "claim"}
+STATUS = {"single", "confirmed", "conflicting", "claim-unverified", "claim-confirmed", "claim-contradicted"}
+prices = list(csv.DictReader(open(V / "prices" / "observations.csv", encoding="utf-8")))
+ids = {p["id"] for p in prices}
+for p in prices:
+    where = f"price {p['id']}"
+    for k in ("id", "instrument", "value", "unit", "kind", "as_of", "round", "status"):
+        if not p.get(k):
+            errors.append(f"{where}: empty {k}")
+    if p["kind"] not in KINDS:
+        errors.append(f"{where}: kind '{p['kind']}' not one of {sorted(KINDS)}")
+    if p["status"] not in STATUS:
+        errors.append(f"{where}: status '{p['status']}' not one of {sorted(STATUS)}")
+    if p["kind"] != "claim" and p["kind"] != "assessment" and not p["venue"]:
+        errors.append(f"{where}: a market reading needs a venue")
+    if p["kind"] != "assessment" and not p["source_url"]:
+        warnings.append(f"{where}: no source URL")
+    if p["confirms"] and p["confirms"] not in ids:
+        errors.append(f"{where}: confirms unknown id {p['confirms']}")
+    node(p["id"], "price", f"{p['instrument']} {p['value']} {p['unit']}, {p['kind']}, {p['venue']} {p['session']}, as of {p['as_of']}. {p['note']}",
+         "vault/prices/observations.csv", as_of=p["as_of"], status=p["status"])
+    link(p["id"], "in", "round" + p["round"])
+    if p["confirms"]:
+        link(p["id"], "confirms", p["confirms"])
+
+# decisions
+decisions = [json.loads(l) for l in (V / "decisions.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
+for d in decisions:
+    node(d["id"], "decision", d["decision"] + ". Why: " + d["why"], "vault/decisions.jsonl", date=d["date"], plan_version=d["plan_version"])
+    link(d["id"], "in", d["round"])
+    for r in d["rules"]:
+        if r not in rules:
+            errors.append(f"decision {d['id']}: unknown rule {r}")
+        link(d["id"], "relied_on", r)
+    for i in d["inputs"]:
+        link(d["id"], "used", i)
+
+# dangling links
+for e in edges:
+    for end in (e["from"], e["to"]):
+        if end not in nodes:
+            warnings.append(f"link to unknown node {end} ({e['from']} {e['rel']} {e['to']})")
+
+# rule-change sweep
+done = set()
+rc = V / "rechecks.jsonl"
+if rc.exists():
+    for l in rc.read_text(encoding="utf-8").splitlines():
+        if l.strip():
+            x = json.loads(l)
+            done.add((x["decision"], x["rule"], x["change_date"]))
+flags = []
+for d in decisions:
+    for rid, r in rules.items():
+        relied = rid in d["rules"]
+        if relied:
+            for c in r["changes"]:
+                if c["date"] > d["date"] and (d["id"], rid, c["date"]) not in done:
+                    flags.append((d, rid, c["date"], f"rule changed in version {c['version']}: {c['what']}"))
+        elif r["introduced"]["date"] > d["date"] and set(r["scope"]) & set(d["scope"]) \
+                and (d["id"], rid, r["introduced"]["date"]) not in done:
+            flags.append((d, rid, r["introduced"]["date"], f"new rule since the decision ({r['name']}), same scope"))
+
+# price diet on the Desk data files
+PRICE = re.compile(r"(?:US\$|\$|RM ?|€|£|¥)\s?\d|\d+(?:\.\d+)? ?(?:a barrel|per barrel|an ounce|per ounce)")
+diet = []
+for f in sorted(root.glob("round*/r*_data.json")):
+    data = json.loads(f.read_text(encoding="utf-8"))
+    for g in data.get("groups", []):
+        for it in g.get("items", []):
+            a = it.get("a") or [""]
+            seen = len(PRICE.findall(" ".join([str(it.get("h", "")), str(it.get("q", "")), str(a[0])])))
+            total = len(PRICE.findall(json.dumps({k: it.get(k) for k in ("h", "q", "a", "v")}, ensure_ascii=False)))
+            if seen > 2 or total > 5:
+                diet.append((str(f.relative_to(root)), it.get("id", "?"), seen, total))
+
+# write graph and index
+(V / "graph.json").write_text(json.dumps({"built": TODAY, "nodes": list(nodes.values()), "edges": edges}, indent=0, ensure_ascii=False), encoding="utf-8")
+count = {}
+for n in nodes.values():
+    count[n["type"]] = count.get(n["type"], 0) + 1
+L = [f"# The Vault: index (built {TODAY})", "",
+     "Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 -I tools/ask_vault.py . \"your question\"`.", "",
+     "## What is stored", "", "| kind | count |", "|---|---|"]
+L += [f"| {k} | {v} |" for k, v in sorted(count.items())]
+L += [f"| links | {len(edges)} |", "", "## Open carry-over from owner requests (what was asked but not yet done)", ""]
+for r in reqs:
+    if r["status"] != "done" and r["left_out"]:
+        L.append(f"- {r['id']} ({r['date']}, {r['title']}): " + " / ".join(r["left_out"]))
+L += ["", "## Rule-change sweep: decisions to re-check", "",
+      "A flag means a rule this decision relied on has changed since, or a new rule now covers the same ground. "
+      "Re-check the decision under today's rules, then add a line to vault/rechecks.jsonl to clear the flag.", ""]
+if flags:
+    L += ["| decision | made | rule | since | why flagged |", "|---|---|---|---|---|"]
+    L += [f"| {d['id']} | {d['date']} (plan {d['plan_version']}) | {rid} | {cd} | {why} |" for d, rid, cd, why in flags]
+else:
+    L.append("None.")
+L += ["", "## Price diet check (PLAN 8.6: at most two prices or money figures in the visible part of a Desk card, five in the whole card)", "",
+      "Cards made before version 5.3 are listed so they can be slimmed when next touched.", ""]
+L += [f"- {f} item {i}: {a} visible, {b} in the whole card" for f, i, a, b in diet] or ["All Desk cards pass."]
+L += ["", "## Latest reading per instrument", "", "| instrument | value | kind | venue | as of | status | id |", "|---|---|---|---|---|---|---|"]
+latest = {}
+for p in prices:
+    if p["kind"] == "claim":
+        continue
+    if p["instrument"] not in latest or p["as_of"] >= latest[p["instrument"]]["as_of"]:
+        latest[p["instrument"]] = p
+L += [f"| {p['instrument']} | {p['value']} {p['unit']} | {p['kind']} | {p['venue']} | {p['as_of']} | {p['status']} | {p['id']} |" for p in sorted(latest.values(), key=lambda x: x["instrument"])]
+if warnings:
+    L += ["", "## Warnings", ""] + [f"- {w}" for w in warnings]
+(V / "INDEX.md").write_text("\n".join(L) + "\n", encoding="utf-8")
+print(f"vault: {len(nodes)} nodes, {len(edges)} links, {len(flags)} re-check flags, {len(diet)} price-diet warnings, {len(warnings)} warnings")
+if errors:
+    print("ERRORS:\n" + "\n".join(errors))
+    sys.exit(1)

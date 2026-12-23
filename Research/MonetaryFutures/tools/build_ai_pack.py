@@ -187,6 +187,14 @@ index_lines = [
     f"- [Claims ledger with sources (JSON)]({BASE}/claims.json)",
     f"- [The full plan]({BASE}/PLAN.md)",
     f"- [Everything in one file]({BASE}/llms-full.txt)"]
+# ---- the Vault (PLAN 8.6, version 5.3): prices, decisions and rules only. Owner requests and pasted sources stay private in the repo.
+vault = root / "vault"
+if (vault / "INDEX.md").exists():
+    index_lines.append(f"- [The Vault: every price reading with venue and session, court decisions with the rules they used, the rule register]({BASE}/ai/vault/index.md)")
+    write("ai/vault/index.md", f"# The Vault (Intelligence stack, background store)\n\nBuilt {DATE}. Files: {BASE}/ai/vault/prices.csv (one row per price reading: venue, session, settle or intraday, source), {BASE}/ai/vault/decisions.jsonl (each Desk decision with the rule ids and plan version it relied on), {BASE}/ai/vault/rules.json (each rule with its start date and changes). Owner requests and pasted transcripts are kept in the private repo, not here.\n\n" + re.sub(r"^# .*\n", "", open(vault / "INDEX.md", encoding="utf-8").read(), count=1))
+    write("ai/vault/prices.csv", open(vault / "prices" / "observations.csv", encoding="utf-8").read())
+    write("ai/vault/decisions.jsonl", open(vault / "decisions.jsonl", encoding="utf-8").read())
+    write("ai/vault/rules.json", open(vault / "rules.json", encoding="utf-8").read())
 brief = guide + f"\n## The current headline, Intelligence stack (as of {asof})\n\n{one_par}\n\nScenario odds, thesis cards and round summaries: {BASE}/ai/intelligence.md\n\n## Where everything is\n\n" + "\n".join(index_lines) + f"\n\nPlan version {version}. Pack built {DATE}.\n"
 write("ai/brief.md", brief)
 

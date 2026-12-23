@@ -1,0 +1,62 @@
+[
+ {
+  "id": "SRC-004A",
+  "title": "YouTube video transcript, \"the real fourth sector\"",
+  "request": "REQ-004",
+  "received": "2026-12-01T17:59:08.479Z",
+  "link": "https://www.youtube.com/watch?v=LMiadHKsf64&list=PLgImx0ljoCnaMY68IrUegAX7gqf0kFEsM&index=38",
+  "sha256_16": "cb45ca25dcd83e46",
+  "chars": 16457,
+  "file": "vault/sources/SRC-004A.md"
+ },
+ {
+  "id": "SRC-006A",
+  "title": "Pasted Google AI Mode conversation about Lioness S1",
+  "request": "REQ-006",
+  "received": "2026-12-11T00:37:54.900Z",
+  "link": "(pasted text, no URL)",
+  "sha256_16": "59c80c4b8b10e8c1",
+  "chars": 58253,
+  "file": "vault/sources/SRC-006A.md"
+ },
+ {
+  "id": "SRC-007A",
+  "title": "G20 Miami 2026, White House video, transcript 1",
+  "request": "REQ-007",
+  "received": "2026-12-23T13:59:42.647Z",
+  "link": "https://www.youtube.com/watch?v=9iAaT7uyQ-g",
+  "sha256_16": "cca66def26561ebc",
+  "chars": 69373,
+  "file": "vault/sources/SRC-007A.md"
+ },
+ {
+  "id": "SRC-007B",
+  "title": "G20 Miami 2026, White House video, transcript 2",
+  "request": "REQ-007",
+  "received": "2026-12-23T13:59:42.647Z",
+  "link": "https://www.youtube.com/watch?v=RlL2907AGDU",
+  "sha256_16": "bee09211b1eea2a3",
+  "chars": 94130,
+  "file": "vault/sources/SRC-007B.md"
+ },
+ {
+  "id": "SRC-007C",
+  "title": "G20 Miami 2026, White House video, transcript 3",
+  "request": "REQ-007",
+  "received": "2026-12-23T13:59:42.647Z",
+  "link": "https://www.youtube.com/watch?v=Ajheoxhv01U",
+  "sha256_16": "96c4f61f85e684f1",
+  "chars": 64173,
+  "file": "vault/sources/SRC-007C.md"
+ },
+ {
+  "id": "SRC-007D",
+  "title": "G20 Miami 2026, White House video, transcript 4",
+  "request": "REQ-007",
+  "received": "2026-12-23T13:59:42.647Z",
+  "link": "https://www.youtube.com/watch?v=BBqtdu4nmqI",
+  "sha256_16": "5e4edb76d4caba0b",
+  "chars": 200357,
+  "file": "vault/sources/SRC-007D.md"
+ }
+]

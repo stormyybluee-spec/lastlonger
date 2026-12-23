@@ -1,4 +1,4 @@
-# Engine role cards (version 5.2, 2026-12-11. Version 5.0 cards unchanged, 5.2 duties added below)
+# Engine role cards (version 5.3, 2026-12-23. Version 5.0 cards unchanged, 5.2 and 5.3 duties added below)
 
 Reusable prompt cards for every agent in the architecture in PLAN.md section 6. Paste the card into the agent's task, fill the brackets, and add the round's brief. Every card inherits these rules:
 - Read PLAN.md section 4.5 (the intel flow) and the round brief. Follow the evidence ladder T0 to T5 and the claims table format (id | claim | tier | status | source (URL) | source date | as-of date | falsifier).
@@ -114,6 +114,14 @@ After the answer spec, write the three likeliest ways this round's headline will
 - Red team: add a "five seats" pass for any price shock: a producing state's budget office, an importing state (Malaysia), a refiner or airline, a trader long and a trader short. Each says whether the change is good from its seat and why.
 - Verifier: a row whose only source is fiction (class F) or an AI search summary that was not fetched (T5) is never printed. Check that each cited page actually holds the number.
 - Court: a price shock may not be called good or bad without a winners and losers table. Rule on Lens 5 claims (who knew first) only on footprints, never on motive alone.
+
+## Duties added in version 5.3 (the Vault, PLAN section 8.6)
+- Triage (orchestrator): store the owner's request whole in `vault/requests/` and any pasted material in `vault/sources/` before writing the frame. Run `tools/ask_vault.py` on the question and put what the Vault already holds into the brief, so lanes look only for what is new or stale.
+- Every lane: a number said in a speech, video or interview is a claim by the speaker. Grade it confirmed, partly confirmed, contradicted, not found, or opinion, and name the speaker.
+- Data lane: write every price reading to the round's price CSV in the Vault format (`id,instrument,value,unit,venue,contract,session,kind,observed_at_utc,as_of,source_url,source_date,quoted_by,round,confirms,status,note`). Speaker numbers go in with kind `claim`.
+- Editor: keep each Desk card within the price diet (two prices or money figures in the visible part, five in the whole card). Cite the Vault for the rest.
+- Court: write each ruling that changes the Desk to `vault/decisions.jsonl` with the rule ids and plan version it relied on and what would reopen it. Work through the "Rule-change sweep" in `vault/INDEX.md` for decisions in the round's area and record each re-check in `vault/rechecks.jsonl`.
+- Scorekeeper: update `vault/requests/index.json` (where the request landed, what was left out) and run `tools/build_vault.py`, which must exit clean.
 
 ## Standing lane: World events (every Desk round, version 5.2)
 Purpose: no summit, trade deal, sanctions action or supply shock in the round's window goes unrecorded (Rounds 20 and 23).
