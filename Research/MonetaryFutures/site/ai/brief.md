@@ -20,6 +20,8 @@ Round 23 (2026-12-02) caught the Desk up on summits and trade from 1 October to 
 
 Round 24 (2026-12-23) covers the G20 summit in Miami (14 and 15 December 2026). Every number said by a leader there is graded as a claim: confirmed, partly confirmed, contradicted, not found, or opinion or plan. The counts describe the claims the Desk chose to check, not any leader. Price readings with venue, session and source, and the Desk's decisions with the rules behind them, are in the Vault files under ai/vault/.
 
+Round 25 (2026-12-23) checks an X post by a chip start-up founder and investor Elad Gil's article on AI in 2027, both pasted by the owner. Founder and investor forecasts are graded "opinion or plan". The Desk's view: compute is a cost priced in dollars, not a new money, and US chip licences now reach data centres in Malaysia. It also re-grades one Round 24 line (Putin on AI spending) against Gartner's newer forecast.
+
 From plan version 5.2 (2026-12-11), every price shock on the Desk is read with a winners and losers table: whose seat a change looks good from, what kind of actor each party is, the official and shadow markets, where and when the price was set, and who could know first.
 
 Do not quote an Intelligence finding as if it were a Fundamentals rule.
@@ -97,4 +99,4 @@ Scenario odds, thesis cards and round summaries: https://neetmonetary.netlify.ap
 - [Everything in one file](https://neetmonetary.netlify.app/llms-full.txt)
 - [The Vault: every price reading with venue and session, court decisions with the rules they used, the rule register](https://neetmonetary.netlify.app/ai/vault/index.md)
 
-Plan version 5.3. Pack built 2026-12-23.
+Plan version 5.4. Pack built 2026-12-23.

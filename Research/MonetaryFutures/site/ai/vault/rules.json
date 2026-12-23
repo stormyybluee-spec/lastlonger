@@ -343,5 +343,19 @@
   ],
   "changes": [],
   "status": "in force"
+ },
+ {
+  "id": "R-BLOCKED-SOURCE",
+  "name": "Blocked sources: when a site or PDF refuses an AI tool, try a real browser, then a browser on the owner's computer, then ask the owner for the file. Never guess the content, never treat a summary of a blocked file as the file, and never use tricks to get around a site's block. Log it in vault/blocked.jsonl",
+  "where": "PLAN.md section 8.7, engine/ROLES.md, engine/SOURCES.md",
+  "introduced": {
+   "version": "5.4",
+   "date": "2026-12-23"
+  },
+  "scope": [
+   "source"
+  ],
+  "changes": [],
+  "status": "active"
  }
 ]
