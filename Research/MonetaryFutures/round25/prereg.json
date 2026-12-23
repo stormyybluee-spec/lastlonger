@@ -1,0 +1,46 @@
+[
+ {
+  "id": "P25-01",
+  "event": "Nvidia's earnings release for the fourth quarter of fiscal 2027 (quarter ending late January 2027) shows \"Data Center\" revenue above 125.0 billion dollars.",
+  "date": "2027-02-28",
+  "desk": 50,
+  "market": 59.5,
+  "market_source": "Polymarket \"above 125B\" 59.5% YES, read 23 December 2026 about 15:35 UTC (thin, about 7,900 dollars traded on that line, below the 1 million dollar rule). Gap under 15 points.",
+  "resolution_rule": "the Data Center revenue figure in Nvidia's official earnings release, first print. If no release by 31 March 2027, void.",
+  "lane": "R25A",
+  "status": "open"
+ },
+ {
+  "id": "P25-02",
+  "event": "Broadcom's results for the first quarter of fiscal 2027 show AI semiconductor revenue of 26.0 billion dollars or more.",
+  "date": "2027-04-15",
+  "desk": 75,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "the AI semiconductor revenue figure in Broadcom's press release (SEC Form 8-K exhibit 99). If no release by 15 April 2027, void.",
+  "lane": "R25A",
+  "status": "open"
+ },
+ {
+  "id": "P25-03",
+  "event": "an open-source model ranks first on the arena.ai Text Arena (Overall) leaderboard, style control off, at any time from 23 December 2026 to 30 June 2027 (US Eastern time).",
+  "date": "2027-06-30",
+  "desk": 6,
+  "market": 7.0,
+  "market_source": "Polymarket 7% YES for 30 June 2027 (about 122,000 dollars traded on the line), 18.5% for 31 December 2027, read 23 December 2026. Gap under 15 points.",
+  "resolution_rule": "as in the Polymarket market \"Open-source model ranked #1 on Arena by...?\" (license filter \"Open Source\", ranking first among all models). A tie for first counts only if the leaderboard lists the open model at rank 1.",
+  "lane": "R25A",
+  "status": "open"
+ },
+ {
+  "id": "P25-04",
+  "event": "by 31 March 2027, the Malaysian government, the Energy Commission (Suruhanjaya Tenaga) or TNB publishes a tariff decision that sets either a separate electricity rate for data centres or a charge on reserved but unused capacity, with a number (sen per kWh, ringgit per kW, or a percentage) and a start date.",
+  "date": "2027-03-31",
+  "desk": 40,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "official statement or tariff schedule on the Energy Commission, ministry or TNB website, or reported by Bernama or The Star with the number and start date. Statements of intent without a number do not count.",
+  "lane": "R25A",
+  "status": "open"
+ }
+]

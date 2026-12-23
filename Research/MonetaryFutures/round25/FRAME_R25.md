@@ -1,4 +1,4 @@
-# Round 25 frame (2026-12-23, Quick tier): an X post and an AI article, read with salt
+# Round 25 frame (2026-12-23, Standard tier: it touches money mechanics, PLAN 6.4 escalation): an X post and an AI article, read with salt
 
 Stack: Intelligence (Desk). Plan version 5.4. Requests REQ-008 and REQ-009. Sources kept whole: vault/sources/SRC-008A.md (posts by @iamgingertrash, a founder of the chip start-up Deepshard, on its T1 chip: "Nvidia slowly dies, and completely custom inference silicon and compilers are coming", compiler "99% AI written", an "AI <> chip design RL loop" set up in South Korea) and vault/sources/SRC-008B.md (an X article, "AI 10X acceleration in 2027", author not named in the paste, self-described as musings, many probably wrong).
 
