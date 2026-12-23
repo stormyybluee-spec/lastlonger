@@ -1,6 +1,6 @@
-# The method (from the Plan, version 5.2)
+# The method (from the Plan, version 5.3)
 
-Stack: Fundamentals. How the desk turns a raw question into an answer. Built 2026-12-11. The full plan, with the origin cases and the agent architecture, is at https://neetmonetary.netlify.app/PLAN.md
+Stack: Fundamentals. How the desk turns a raw question into an answer. Built 2026-12-23. The full plan, with the origin cases and the agent architecture, is at https://neetmonetary.netlify.app/PLAN.md
 
 
 ### 4.1 Evidence ladder
@@ -217,7 +217,7 @@ Built from Case 4 (section 2D). The seven moves stay. These five lenses are chec
 
 **Lens 3. Two markets (inside Move 5).** For a commodity, map the official market and the shadow market side by side: who supplies each, at what discount, through which footprints (section 8.4: dark periods of ship transponders, ship-to-ship transfer areas, mirror trade data, sanctioned grade discounts). Say which barrels would move between the two markets if a bottleneck were removed or added, and how fast. Pass: the shadow side is sized or bounded, or marked unknown with where the desk looked.
 
-**Lens 4. Where and when the price is set (inside Moves 4 and 6).** For every price the desk prints, record the venue, the session, and whether it is a settlement, a close or an intraday print, with its time zone. Separate the expectation move (futures and options) from the physical move (barrels loaded and delivered). Check offsetting actors before calling a move lasting (for oil: OPEC+ quotas, strategic stocks, the shadow market). Pass: price rows carry venue and session, and a move is called lasting only with a second dated reading.
+**Lens 4. Where and when the price is set (inside Moves 4 and 6).** For every price the desk prints, record the venue, the session, and whether it is a settlement, a close or an intraday print, with its time zone. Separate the expectation move (futures and options) from the physical move (barrels loaded and delivered). Check offsetting actors before calling a move lasting (for oil: OPEC+ quotas, strategic stocks, the shadow market). Pass: price rows carry venue and session, and a move is called lasting only with a second dated reading. Version 5.3: the record lives in the Vault price table (`vault/prices/observations.csv`, section 8.6), not on the page. The Desk prints only the prices that carry the argument (the price diet), and each one can be traced to its Vault row.
 
 **Lens 5. Who knows first (inside Move 7).** Ask who could know before the public, through which channel: official briefing tiers (the executive, then the congressional leaders and intelligence committees, then other members), legal private intelligence (former officials, political intelligence firms, satellite and ship-tracking data), and illegal channels (leaks, insider trading). Then name the footprint each would leave (section 8.4: options volume and open interest before the event, positioning reports, off-hours volume, enforcement actions). Pass: the answer says what the footprints show, or that none was found. It never names a person as trading on secret information without a documented case.
 

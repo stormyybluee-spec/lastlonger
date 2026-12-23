@@ -6,15 +6,16 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 
 | kind | count |
 |---|---|
-| claim | 2673 |
-| decision | 10 |
-| prediction | 124 |
-| price | 88 |
+| claim | 2783 |
+| decision | 20 |
+| prediction | 123 |
+| price | 94 |
 | request | 7 |
-| round | 26 |
+| review | 43 |
+| round | 27 |
 | rule | 24 |
 | source | 6 |
-| links | 2957 |
+| links | 3241 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
@@ -25,14 +26,7 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 
 A flag means a rule this decision relied on has changed since, or a new rule now covers the same ground. Re-check the decision under today's rules, then add a line to vault/rechecks.jsonl to clear the flag.
 
-| decision | made | rule | since | why flagged |
-|---|---|---|---|---|
-| D-20-01 | 2026-12-01 (plan 5.1) | R-LENS-SEAT | 2026-12-11 | new rule since the decision (Lens 1, whose seat: winners and losers table, Malaysia always a row), same scope |
-| D-20-01 | 2026-12-01 (plan 5.1) | R-LENS-TWO-MARKETS | 2026-12-11 | new rule since the decision (Lens 3, track the official and the shadow market side by side), same scope |
-| D-20-01 | 2026-12-01 (plan 5.1) | R-LENS-PRICE-VENUE | 2026-12-11 | new rule since the decision (Lens 4, every price records venue, session and kind, a move counts as lasting only after a second dated reading), same scope |
-| D-20-01 | 2026-12-01 (plan 5.1) | R-PRICE-DIET | 2026-12-23 | new rule since the decision (Price diet: the visible part of a Desk card (headline, question, first paragraph) carries at most two prices or money figures, the whole card at most five, every other reading lives in the Vault), same scope |
-| D-21-02 | 2026-12-02 (plan 5.1) | R-LENS-ACTOR | 2026-12-11 | new rule since the decision (Lens 2, what kind of actor, not only which nation), same scope |
-| D-21-02 | 2026-12-02 (plan 5.1) | R-SPEECH-CLAIM | 2026-12-23 | new rule since the decision (A number said in a speech or video is a claim by the speaker, graded confirmed, partly confirmed, contradicted, not found or opinion), same scope |
+None.
 
 ## Price diet check (PLAN 8.6: at most two prices or money figures in the visible part of a Desk card, five in the whole card)
 
@@ -58,7 +52,6 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 - round20/r20_data.json item R20-13: 7 visible, 12 in the whole card
 - round20/r20_data.json item R20-15: 4 visible, 5 in the whole card
 - round23/r23_data.json item R23-12: 3 visible, 7 in the whole card
-- round24/r24_data.json item R24-9: 3 visible, 6 in the whole card
 - round3/r3_data.json item R3-1: 6 visible, 14 in the whole card
 - round3/r3_data.json item R3-9: 7 visible, 13 in the whole card
 - round3/r3_data.json item R3-3: 5 visible, 9 in the whole card
@@ -90,6 +83,12 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | Dubai crude | 83.87 USD/bbl | assessment | OilMonster index (assessment source not named) | 2026-12-18 | single | P24-045 |
 | Henry Hub natural gas spot | 3.29 USD/MMBtu | assessment | EIA spot price via FRED | 2026-12-15 | single | P24-039 |
 | JKM LNG | 20.7 to 20.9 USD/MMBtu | assessment | JOGMEC summary of JKM | 2026-12-18 | single | P24-046 |
+| Kalshi Fed hikes 25bp at the January 2027 meeting | 0.87 probability YES | intraday | Kalshi | 2026-12-23 | single | P24-082 |
+| Kalshi Fed hikes more than 25bp at the January 2027 meeting | 0.02 probability YES | intraday | Kalshi | 2026-12-23 | single | P24-083 |
+| Kalshi Fed maintains rate at the January 2027 meeting | 0.13 probability YES | intraday | Kalshi | 2026-12-23 | single | P24-086 |
+| Polymarket Fed decision in January 2027 25bp increase | 0.875 probability YES | intraday | Polymarket | 2026-12-23 | confirmed | P24-084 |
+| Polymarket Fed decision in January 2027 50bp or more increase | 0.0095 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-085 |
+| Polymarket Fed decision in January 2027 no change | 0.115 probability YES | intraday | Polymarket | 2026-12-23 | confirmed | P24-087 |
 | Polymarket Hormuz traffic returns to normal by 2027-03-31 | 0.07 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-079 |
 | Polymarket Russia x Ukraine ceasefire by 2026-12-31 | 0.042 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-075 |
 | Polymarket Russia x Ukraine ceasefire by 2027-03-31 | 0.155 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-076 |
@@ -106,7 +105,3 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | WTI crude | 83.21 USD per barrel | close | NYMEX | 2026-11-20 | confirmed | P20-006 |
 | WTI futures | 81.48 USD/bbl | intraday | NYMEX (CME Group) | 2026-12-23 | single | P24-055 |
 | WTI spot (Cushing) | 79.19 USD/bbl | assessment | EIA spot price via FRED | 2026-12-14 | single | P24-034 |
-
-## Warnings
-
-- link to unknown node round22 (REQ-002 fed round22)

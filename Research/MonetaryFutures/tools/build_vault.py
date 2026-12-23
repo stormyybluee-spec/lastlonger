@@ -122,16 +122,36 @@ for p in prices:
     if p["confirms"]:
         link(p["id"], "confirms", p["confirms"])
 
+# rounds reserved in the plan but not yet run (PLAN.md section 10)
+for r, why in (("round19", "Level 3 chapter, the gate"), ("round22", "Level 3 chapter, the lever")):
+    if r not in nodes:
+        node(r, "round", f"Reserved, not yet run: {why}", "PLAN.md", status="reserved")
+
 # decisions
 decisions = [json.loads(l) for l in (V / "decisions.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
 for d in decisions:
     node(d["id"], "decision", d["decision"] + ". Why: " + d["why"], "vault/decisions.jsonl", date=d["date"], plan_version=d["plan_version"])
-    link(d["id"], "in", d["round"])
+    rnd = str(d["round"]) if str(d["round"]).startswith(("round", "plan-")) else "round" + str(d["round"])
+    if rnd.startswith("plan-") and rnd not in nodes:
+        node(rnd, "plan_version", f"Plan upgrade to version {rnd[5:]} (PLAN.md round log)", "PLAN.md")
+    link(d["id"], "in", rnd)
     for r in d["rules"]:
         if r not in rules:
             errors.append(f"decision {d['id']}: unknown rule {r}")
         link(d["id"], "relied_on", r)
     for i in d["inputs"]:
+        if re.match(r"(VF|RT)[A-Z0-9]*-[A-Z]?\d+$", i):  # review items are only unique inside their round
+            rid = f"{rnd}/{i}"
+            if rid not in nodes:
+                txt = ""
+                for f in sorted((root / rnd).glob("VERIFY*.md")) + sorted((root / rnd).glob("REDTEAM*.md")):
+                    m = re.search(r"^\|\s*" + re.escape(i) + r"\s*\|(.*)$", f.read_text(encoding="utf-8"), re.M)
+                    if m:
+                        txt, src = m.group(1)[:400], str(f.relative_to(root))
+                        break
+                node(rid, "review", txt or f"review item {i}", src if txt else rnd)
+                link(rid, "in", rnd)
+            i = rid
         link(d["id"], "used", i)
 
 # dangling links

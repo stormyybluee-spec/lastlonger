@@ -1,0 +1,347 @@
+[
+ {
+  "id": "R-LADDER",
+  "name": "Evidence ladder: tiers and statuses for every claim",
+  "where": "PLAN 4.1",
+  "introduced": {
+   "version": "1.0",
+   "date": "2026-10-22"
+  },
+  "scope": [
+   "claim"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-DATED",
+  "name": "Every figure carries a source, a source date and an as-of date",
+  "where": "PLAN 4.1 and engine/SOURCES.md",
+  "introduced": {
+   "version": "1.0",
+   "date": "2026-10-22"
+  },
+  "scope": [
+   "claim",
+   "desk-price"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-MARKET-ODDS",
+  "name": "Compare desk odds with a market price where one exists",
+  "where": "PLAN 4.1c",
+  "introduced": {
+   "version": "3.0",
+   "date": "2026-10-22"
+  },
+  "scope": [
+   "prediction"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-PREREG",
+  "name": "Predictions are written before the event with an exact resolution rule and scored after",
+  "where": "PLAN round log Round 5, tools/score_prereg.py",
+  "introduced": {
+   "version": "3.5",
+   "date": "2026-10-23"
+  },
+  "scope": [
+   "prediction"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-7MOVES",
+  "name": "The intel flow: seven moves with sourcing steps and pass tests",
+  "where": "PLAN 4.5",
+  "introduced": {
+   "version": "4.0",
+   "date": "2026-10-24"
+  },
+  "scope": [
+   "desk-claim"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-INDEPENDENCE",
+  "name": "Verifier and red team work blind and in parallel, the court decides",
+  "where": "PLAN 6.3",
+  "introduced": {
+   "version": "4.1",
+   "date": "2026-10-24"
+  },
+  "scope": [
+   "court"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-UNSEEN",
+  "name": "Unseen mode: graded guesses past where documents stop, never shown as findings",
+  "where": "PLAN 4.7",
+  "introduced": {
+   "version": "5.0",
+   "date": "2026-11-11"
+  },
+  "scope": [
+   "desk-claim"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-TWO-STACKS",
+  "name": "Fundamentals stack and Intelligence stack are kept apart",
+  "where": "PLAN 1.1",
+  "introduced": {
+   "version": "5.1",
+   "date": "2026-11-11"
+  },
+  "scope": [
+   "page"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-PLAIN",
+  "name": "Plain English for an 18-year-old reader with English as a second language",
+  "where": "PLAN 8.1",
+  "introduced": {
+   "version": "1.0",
+   "date": "2026-10-22"
+  },
+  "scope": [
+   "page"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-NEUTRAL",
+  "name": "No blame on any people, nation or faith, neutral words on leaders",
+  "where": "PLAN 8.1",
+  "introduced": {
+   "version": "1.0",
+   "date": "2026-10-22"
+  },
+  "scope": [
+   "page",
+   "desk-claim"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-LENS-SEAT",
+  "name": "Lens 1, whose seat: winners and losers table, Malaysia always a row",
+  "where": "PLAN 4.8",
+  "introduced": {
+   "version": "5.2",
+   "date": "2026-12-11"
+  },
+  "scope": [
+   "price-shock"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-LENS-ACTOR",
+  "name": "Lens 2, what kind of actor, not only which nation",
+  "where": "PLAN 4.8",
+  "introduced": {
+   "version": "5.2",
+   "date": "2026-12-11"
+  },
+  "scope": [
+   "actor"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-LENS-TWO-MARKETS",
+  "name": "Lens 3, track the official and the shadow market side by side",
+  "where": "PLAN 4.8",
+  "introduced": {
+   "version": "5.2",
+   "date": "2026-12-11"
+  },
+  "scope": [
+   "oil",
+   "sanctions"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-LENS-PRICE-VENUE",
+  "name": "Lens 4, every price records venue, session and kind, a move counts as lasting only after a second dated reading",
+  "where": "PLAN 4.8",
+  "introduced": {
+   "version": "5.2",
+   "date": "2026-12-11"
+  },
+  "scope": [
+   "desk-price"
+  ],
+  "changes": [
+   {
+    "version": "5.3",
+    "date": "2026-12-23",
+    "what": "The venue record moves to the Vault price table (vault/prices/observations.csv). The Desk prints only the one or two prices that carry an argument, each with its Vault id."
+   }
+  ],
+  "status": "in force"
+ },
+ {
+  "id": "R-LENS-WHO-KNOWS",
+  "name": "Lens 5, who knows first, and the footprints each channel leaves",
+  "where": "PLAN 4.8",
+  "introduced": {
+   "version": "5.2",
+   "date": "2026-12-11"
+  },
+  "scope": [
+   "insider"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-WORLD-LANE",
+  "name": "Standing world-events lane in every Desk round",
+  "where": "PLAN 6.5, engine/ROLES.md",
+  "introduced": {
+   "version": "5.2",
+   "date": "2026-12-11"
+  },
+  "scope": [
+   "round"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-SRC-FICTION",
+  "name": "Fiction is class F, a source of hypotheses only",
+  "where": "engine/SOURCES.md",
+  "introduced": {
+   "version": "5.2",
+   "date": "2026-12-11"
+  },
+  "scope": [
+   "claim"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-SRC-AISUMMARY",
+  "name": "An AI search summary is T5 until each claim is checked against the page it cites",
+  "where": "engine/SOURCES.md",
+  "introduced": {
+   "version": "5.2",
+   "date": "2026-12-11"
+  },
+  "scope": [
+   "claim"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-SPEECH-CLAIM",
+  "name": "A number said in a speech or video is a claim by the speaker, graded confirmed, partly confirmed, contradicted, not found or opinion",
+  "where": "PLAN 8.6",
+  "introduced": {
+   "version": "5.3",
+   "date": "2026-12-23"
+  },
+  "scope": [
+   "speech"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-VAULT-FIRST",
+  "name": "Before new research, ask the Vault (tools/ask_vault.py) and reuse what is there",
+  "where": "PLAN 8.6",
+  "introduced": {
+   "version": "5.3",
+   "date": "2026-12-23"
+  },
+  "scope": [
+   "round"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-VERBATIM",
+  "name": "Every owner request and every pasted source is stored whole in the Vault before any summary",
+  "where": "PLAN 8.6",
+  "introduced": {
+   "version": "5.3",
+   "date": "2026-12-23"
+  },
+  "scope": [
+   "request"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-DECISION-STAMP",
+  "name": "Every court decision is written to vault/decisions.jsonl with the rules and plan version it relied on",
+  "where": "PLAN 8.6",
+  "introduced": {
+   "version": "5.3",
+   "date": "2026-12-23"
+  },
+  "scope": [
+   "court"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-RULE-SWEEP",
+  "name": "When a rule is added or changed, tools/build_vault.py lists every earlier decision that relied on it or falls in its scope, for re-checking",
+  "where": "PLAN 8.6",
+  "introduced": {
+   "version": "5.3",
+   "date": "2026-12-23"
+  },
+  "scope": [
+   "court"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-PRICE-DIET",
+  "name": "Price diet: the visible part of a Desk card (headline, question, first paragraph) carries at most two prices or money figures, the whole card at most five, every other reading lives in the Vault",
+  "where": "PLAN 8.6",
+  "introduced": {
+   "version": "5.3",
+   "date": "2026-12-23"
+  },
+  "scope": [
+   "desk-price"
+  ],
+  "changes": [],
+  "status": "in force"
+ }
+]
