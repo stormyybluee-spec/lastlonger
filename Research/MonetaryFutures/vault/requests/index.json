@@ -229,5 +229,23 @@
    "Facts marked memory, to verify in the readers files were not fetched"
   ],
   "status": "waiting on owner"
+ },
+ {
+  "id": "REQ-011",
+  "date": "2026-12-23",
+  "title": "Run all three: self-audit, Malaysia round, 2027 debt-limit watch",
+  "asks": [
+   "Round 26: Desk self-audit (scoring rule for S1 to S4 tested on 1971 to 2025, blind re-estimate, fork ledger)",
+   "Round 27: Malaysia round (curiosity questions 5 to 8 and the Malaysia set)",
+   "Round 28: 2027 debt-limit and stablecoin-law watch, predictions before 18 January 2027"
+  ],
+  "rounds": [
+   "round26",
+   "round27",
+   "round28"
+  ],
+  "landed": [],
+  "left_out": [],
+  "status": "in progress"
  }
 ]
