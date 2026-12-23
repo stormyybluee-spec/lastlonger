@@ -12,18 +12,19 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 | plan_version | 1 |
 | prediction | 127 |
 | price | 130 |
-| request | 9 |
+| request | 10 |
 | review | 103 |
-| round | 28 |
+| round | 29 |
 | rule | 25 |
 | source | 8 |
-| links | 3568 |
+| links | 3569 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
 - REQ-002 (2026-11-16, Each of the seven questions becomes its own deeper chapter): Round 19 draft, review and publish / Round 22 the lever / Epilogue revision grading the owner's four points
 - REQ-006 (2026-12-11, Lioness S1 AI Mode conversation: oil, market plumbing, briefing tiers): Four leads in PLAN 5.8 still to verify: 23/5 US stock trading, relabelled Malaysian crude mirror-data test, supply-shock base rates, off-hours oil volume / No fact from the conversation went to the Desk
 - REQ-008 (2026-12-23, Plain answers, the open items, an X post, and a rule for blocked sites): P5-48 SWIFT yuan share: waiting on owner for the September 2026 tracker file (BLK-001) / Price-diet slimming of 37 older cards: waiting on owner yes or no / Gallery preview picture: waiting on owner yes or no
+- REQ-010 (2026-12-23, Curiosity questions from the whole evidence stack): No question researched yet: the owner chooses which to run / Facts marked memory, to verify in the readers files were not fetched
 
 ## Waiting on the owner: sources a tool could not open (PLAN 8.7)
 

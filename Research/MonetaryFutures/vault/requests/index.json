@@ -216,9 +216,18 @@
    "Read the whole evidence stack",
    "As world-class and niche experts with curiosity, list the deep questions (asked or not asked) that the stack does not answer, about 10 as a start, more if useful"
   ],
-  "rounds": [],
-  "landed": [],
-  "left_out": [],
-  "status": "in progress"
+  "rounds": [
+   "round26"
+  ],
+  "landed": [
+   "Five expert readers swept the whole stack (round26/curiosity/C-A to C-E)",
+   "53 gap-checked questions with first guesses, ten ranked first (round26/curiosity/CURIOSITY.md)",
+   "Three findings about the Desk itself, and PLAN 5.9 queue"
+  ],
+  "left_out": [
+   "No question researched yet: the owner chooses which to run",
+   "Facts marked memory, to verify in the readers files were not fetched"
+  ],
+  "status": "waiting on owner"
  }
 ]
