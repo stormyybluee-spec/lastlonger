@@ -1,4 +1,4 @@
-# Engine role cards (version 5.3, 2026-12-23. Version 5.0 cards unchanged, 5.2 and 5.3 duties added below)
+# Engine role cards (version 5.4, 2026-12-23. Version 5.0 cards unchanged, 5.2, 5.3 and 5.4 duties added below)
 
 Reusable prompt cards for every agent in the architecture in PLAN.md section 6. Paste the card into the agent's task, fill the brackets, and add the round's brief. Every card inherits these rules:
 - Read PLAN.md section 4.5 (the intel flow) and the round brief. Follow the evidence ladder T0 to T5 and the claims table format (id | claim | tier | status | source (URL) | source date | as-of date | falsifier).
@@ -122,6 +122,9 @@ After the answer spec, write the three likeliest ways this round's headline will
 - Editor: keep each Desk card within the price diet (two prices or money figures in the visible part, five in the whole card). Cite the Vault for the rest.
 - Court: write each ruling that changes the Desk to `vault/decisions.jsonl` with the rule ids and plan version it relied on and what would reopen it. Work through the "Rule-change sweep" in `vault/INDEX.md` for decisions in the round's area and record each re-check in `vault/rechecks.jsonl`.
 - Scorekeeper: update `vault/requests/index.json` (where the request landed, what was left out) and run `tools/build_vault.py`, which must exit clean.
+
+## Duty added in version 5.4 (blocked sources, PLAN section 8.7)
+- Every lane: when a page or PDF answers 403, a login wall or a bot check, follow the four steps in PLAN 8.7 (fetch tool, real browser, the owner's computer if linked, then ask the owner). Write the item to `vault/blocked.jsonl` with the exact address and what to look for. Never fill it from a guess, and never score a prediction on a summary of a blocked file.
 
 ## Standing lane: World events (every Desk round, version 5.2)
 Purpose: no summit, trade deal, sanctions action or supply shock in the round's window goes unrecorded (Rounds 20 and 23).

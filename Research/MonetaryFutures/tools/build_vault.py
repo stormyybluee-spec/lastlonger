@@ -154,6 +154,15 @@ for d in decisions:
             i = rid
         link(d["id"], "used", i)
 
+# blocked sources (PLAN 8.7)
+if (V / "blocked.jsonl").exists():
+    for l in (V / "blocked.jsonl").read_text(encoding="utf-8").splitlines():
+        if l.strip():
+            b = json.loads(l)
+            node(b["id"], "blocked_source", b["what"] + ". " + b.get("secondary", ""), "vault/blocked.jsonl", status=b["status"], url=b["url"])
+            if b.get("request"):
+                link(b["request"], "waits_on", b["id"])
+
 # dangling links
 for e in edges:
     for end in (e["from"], e["to"]):
@@ -206,6 +215,10 @@ L += [f"| links | {len(edges)} |", "", "## Open carry-over from owner requests (
 for r in reqs:
     if r["status"] != "done" and r["left_out"]:
         L.append(f"- {r['id']} ({r['date']}, {r['title']}): " + " / ".join(r["left_out"]))
+bf = V / "blocked.jsonl"
+blocked = [json.loads(l) for l in bf.read_text(encoding="utf-8").splitlines() if l.strip()] if bf.exists() else []
+L += ["", "## Waiting on the owner: sources a tool could not open (PLAN 8.7)", ""]
+L += [f"- {b['id']} ({b['status']}): {b['what']}. Ask: {b['ask_owner']}" for b in blocked if b["status"].startswith("waiting")] or ["None."]
 L += ["", "## Rule-change sweep: decisions to re-check", "",
       "A flag means a rule this decision relied on has changed since, or a new rule now covers the same ground. "
       "Re-check the decision under today's rules, then add a line to vault/rechecks.jsonl to clear the flag.", ""]

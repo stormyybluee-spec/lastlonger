@@ -243,6 +243,20 @@
 ]
 },
 {
+"id": "REQ-008",
+"type": "request",
+"text": "Plain answers, the open items, an X post, and a rule for blocked sites. Asks: Explain what '3 blocks' means / Fix the open items: SWIFT yuan share (P5-48) and Tapis and Kimanis prices / Explain the gallery preview picture and the price-diet question in plain words / Read an X post (iamgingertrash, status 2134149318164537851) and the article it points to, and see what to update / Add a standing instruction: when a site or PDF is blocked for AI tools, open it in a real browser (the Claude desktop browser) instead of giving up. Left out: P5-48 SWIFT yuan share: waiting on owner for the September 2026 tracker file (BLK-001) / X post and its article: waiting on owner to paste the text (BLK-002) / Price-diet slimming of 37 older cards: waiting on owner yes or no / Gallery preview picture: waiting on owner yes or no",
+"file": "vault/requests/REQ-008.md",
+"date": "2026-12-23",
+"status": "waiting on owner",
+"left_out": [
+"P5-48 SWIFT yuan share: waiting on owner for the September 2026 tracker file (BLK-001)",
+"X post and its article: waiting on owner to paste the text (BLK-002)",
+"Price-diet slimming of 37 older cards: waiting on owner yes or no",
+"Gallery preview picture: waiting on owner yes or no"
+]
+},
+{
 "id": "SRC-004A",
 "type": "source",
 "text": "YouTube video transcript, \"the real fourth sector\" https://www.youtube.com/watch?v=LMiadHKsf64&list=PLgImx0ljoCnaMY68IrUegAX7gqf0kFEsM&index=38",
@@ -475,6 +489,14 @@
 "file": "PLAN 8.6",
 "since": "2026-12-23",
 "version": "5.3"
+},
+{
+"id": "R-BLOCKED-SOURCE",
+"type": "rule",
+"text": "Blocked sources: when a site or PDF refuses an AI tool, try a real browser, then a browser on the owner's computer, then ask the owner for the file. Never guess the content, never treat a summary of a blocked file as the file, and never use tricks to get around a site's block. Log it in vault/blocked.jsonl",
+"file": "PLAN.md section 8.7, engine/ROLES.md, engine/SOURCES.md",
+"since": "2026-12-23",
+"version": "5.4"
 },
 {
 "id": "L1-01",
@@ -24900,6 +24922,30 @@
 "type": "review",
 "text": " DESK_EDITS D03 \"It started no bond buying\", R24-11 | True only of the FOMC statement. On 11 Dec the New York Fed restarted Treasury bill purchases (reserve management), about $10 billion a month. For a desk asking about the dollar's base, a Fed that raises rates and grows its balance sheet in the same week matters | R24C P20-03 note. Web check (political.org, Newsquawk) | D03 new: \"The Fed raised",
 "file": "round24/REDTEAM_R24.md"
+},
+{
+"id": "BLK-001",
+"type": "blocked_source",
+"text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://www.swift.com/our-solutions/compliance-and-shared-services/business-intelligence/renminbi/rmb-tracker/document-centre"
+},
+{
+"id": "BLK-002",
+"type": "blocked_source",
+"text": "An X post the owner asked the Desk to study, and the article it points to. none used. The post is not guessed from search results",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://x.com/iamgingertrash/status/2134149318164537851"
+},
+{
+"id": "BLK-003",
+"type": "blocked_source",
+"text": "Tapis and Kimanis crude prices for December 2026. Not blocked, but not public: Tapis is now assessed by price agencies as a difference to Dated Brent (MarineCraft, 11 Dec 2026), and those assessments are sold, not printed. Petronas sets a monthly official selling price for Malaysian crude, reported by Reuters. The December 2026 and January 2027 figures were not found. A December figure of 69.53 dollars found in search looks like December 2025 and is not used",
+"file": "vault/blocked.jsonl",
+"status": "closed: not public",
+"url": "https://marinecraft.my/tapis-is-still-assessed-it-is-just-not-the-benchmark/"
 }
 ],
 "edges": [
@@ -24977,6 +25023,11 @@
 "from": "REQ-007",
 "rel": "fed",
 "to": "round24"
+},
+{
+"from": "REQ-008",
+"rel": "fed",
+"to": "plan-5.4"
 },
 {
 "from": "REQ-004",
@@ -41107,6 +41158,21 @@
 "from": "D-24-10",
 "rel": "used",
 "to": "R24C-7"
+},
+{
+"from": "REQ-008",
+"rel": "waits_on",
+"to": "BLK-001"
+},
+{
+"from": "REQ-008",
+"rel": "waits_on",
+"to": "BLK-002"
+},
+{
+"from": "REQ-008",
+"rel": "waits_on",
+"to": "BLK-003"
 }
 ]
 }

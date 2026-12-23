@@ -6,21 +6,28 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 
 | kind | count |
 |---|---|
+| blocked_source | 3 |
 | claim | 2783 |
 | decision | 20 |
 | prediction | 123 |
 | price | 94 |
-| request | 7 |
+| request | 8 |
 | review | 43 |
 | round | 27 |
-| rule | 24 |
+| rule | 25 |
 | source | 6 |
-| links | 3241 |
+| links | 3245 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
 - REQ-002 (2026-11-16, Each of the seven questions becomes its own deeper chapter): Round 19 draft, review and publish / Round 22 the lever / Epilogue revision grading the owner's four points
 - REQ-006 (2026-12-11, Lioness S1 AI Mode conversation: oil, market plumbing, briefing tiers): Four leads in PLAN 5.8 still to verify: 23/5 US stock trading, relabelled Malaysian crude mirror-data test, supply-shock base rates, off-hours oil volume / No fact from the conversation went to the Desk
+- REQ-008 (2026-12-23, Plain answers, the open items, an X post, and a rule for blocked sites): P5-48 SWIFT yuan share: waiting on owner for the September 2026 tracker file (BLK-001) / X post and its article: waiting on owner to paste the text (BLK-002) / Price-diet slimming of 37 older cards: waiting on owner yes or no / Gallery preview picture: waiting on owner yes or no
+
+## Waiting on the owner: sources a tool could not open (PLAN 8.7)
+
+- BLK-001 (waiting on owner): SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Ask: Open the SWIFT RMB Tracker document centre in your browser, download the September 2026 edition (PDF), and attach it, or paste the page that shows the yuan share
+- BLK-002 (waiting on owner): An X post the owner asked the Desk to study, and the article it points to. Ask: Paste the post text and the article text (or a screenshot) into the chat. The article link did not come through in the message
 
 ## Rule-change sweep: decisions to re-check
 
@@ -105,3 +112,7 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | WTI crude | 83.21 USD per barrel | close | NYMEX | 2026-11-20 | confirmed | P20-006 |
 | WTI futures | 81.48 USD/bbl | intraday | NYMEX (CME Group) | 2026-12-23 | single | P24-055 |
 | WTI spot (Cushing) | 79.19 USD/bbl | assessment | EIA spot price via FRED | 2026-12-14 | single | P24-034 |
+
+## Warnings
+
+- link to unknown node plan-5.4 (REQ-008 fed plan-5.4)

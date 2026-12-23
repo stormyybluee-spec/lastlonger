@@ -159,5 +159,33 @@
    "Shadow oil market (Iran by land, Venezuela) not sized"
   ],
   "status": "done"
+ },
+ {
+  "id": "REQ-008",
+  "date": "2026-12-23",
+  "title": "Plain answers, the open items, an X post, and a rule for blocked sites",
+  "asks": [
+   "Explain what '3 blocks' means",
+   "Fix the open items: SWIFT yuan share (P5-48) and Tapis and Kimanis prices",
+   "Explain the gallery preview picture and the price-diet question in plain words",
+   "Read an X post (iamgingertrash, status 2134149318164537851) and the article it points to, and see what to update",
+   "Add a standing instruction: when a site or PDF is blocked for AI tools, open it in a real browser (the Claude desktop browser) instead of giving up"
+  ],
+  "rounds": [
+   "plan-5.4"
+  ],
+  "landed": [
+   "Plain answers in chat (blocks, preview picture, price diet)",
+   "PLAN 8.7 blocked sources, version 5.4, rule R-BLOCKED-SOURCE",
+   "vault/blocked.jsonl waiting list, shown in vault/INDEX.md",
+   "Tapis and Kimanis closed as not public (BLK-003)"
+  ],
+  "left_out": [
+   "P5-48 SWIFT yuan share: waiting on owner for the September 2026 tracker file (BLK-001)",
+   "X post and its article: waiting on owner to paste the text (BLK-002)",
+   "Price-diet slimming of 37 older cards: waiting on owner yes or no",
+   "Gallery preview picture: waiting on owner yes or no"
+  ],
+  "status": "waiting on owner"
  }
 ]
