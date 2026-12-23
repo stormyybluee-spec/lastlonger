@@ -58,12 +58,13 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 - round20/r20_data.json item R20-13: 7 visible, 12 in the whole card
 - round20/r20_data.json item R20-15: 4 visible, 5 in the whole card
 - round23/r23_data.json item R23-12: 3 visible, 7 in the whole card
+- round24/r24_data.json item R24-9: 3 visible, 6 in the whole card
 - round3/r3_data.json item R3-1: 6 visible, 14 in the whole card
 - round3/r3_data.json item R3-9: 7 visible, 13 in the whole card
 - round3/r3_data.json item R3-3: 5 visible, 9 in the whole card
 - round3/r3_data.json item R3-8: 6 visible, 6 in the whole card
-- round3/r3_data.json item R3-11: 2 visible, 12 in the whole card
-- round4/r4_data.json item R4-2: 3 visible, 8 in the whole card
+- round3/r3_data.json item R3-11: 2 visible, 13 in the whole card
+- round4/r4_data.json item R4-2: 3 visible, 9 in the whole card
 - round4/r4_data.json item R4-12: 6 visible, 8 in the whole card
 - round4/r4_data.json item R4-6: 3 visible, 3 in the whole card
 - round4/r4_data.json item R4-7: 1 visible, 12 in the whole card

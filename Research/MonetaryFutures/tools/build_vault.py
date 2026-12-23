@@ -161,7 +161,7 @@ for d in decisions:
             flags.append((d, rid, r["introduced"]["date"], f"new rule since the decision ({r['name']}), same scope"))
 
 # price diet on the Desk data files
-PRICE = re.compile(r"(?:US\$|\$|RM ?|€|£|¥)\s?\d|\d+(?:\.\d+)? ?(?:a barrel|per barrel|an ounce|per ounce)")
+PRICE = re.compile(r"(?:US\$|\$|RM ?|€|£|¥)\s?\d|\d+(?:\.\d+)? ?(?:a barrel|per barrel|an ounce|per ounce)|\d[\d,.]*(?: (?:billion|trillion|million))? (?:dollars|euros|ringgit|reais)\b")
 diet = []
 for f in sorted(root.glob("round*/r*_data.json")):
     data = json.loads(f.read_text(encoding="utf-8"))

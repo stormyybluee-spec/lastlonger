@@ -335,7 +335,7 @@ json.dump([{"id": i, "event": e, "date": d, "desk": k, "market": m, "market_sour
            for i, e, d, k, m, ms, r, l in prereg], open(P("prereg.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 
 # ---- checks: banned characters and the price diet
-PRICE = re.compile(r"(?:US\$|\$|RM ?|€|£|¥)\s?\d|\d+(?:\.\d+)? ?(?:a barrel|per barrel|an ounce|per ounce)")
+PRICE = re.compile(r"(?:US\$|\$|RM ?|€|£|¥)\s?\d|\d+(?:\.\d+)? ?(?:a barrel|per barrel|an ounce|per ounce)|\d[\d,.]*(?: (?:billion|trillion|million))? (?:dollars|euros|ringgit|reais)\b")
 txt = json.dumps(data, ensure_ascii=False)
 bad = [c for c in ("\u2014", "\u2013", ";") if c in txt]
 diet = []
