@@ -6,18 +6,18 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 
 | kind | count |
 |---|---|
-| blocked_source | 5 |
+| blocked_source | 8 |
 | claim | 2826 |
 | decision | 32 |
 | plan_version | 1 |
 | prediction | 127 |
 | price | 130 |
-| request | 10 |
+| request | 11 |
 | review | 103 |
-| round | 29 |
+| round | 31 |
 | rule | 25 |
 | source | 8 |
-| links | 3569 |
+| links | 3575 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
@@ -31,6 +31,9 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 - BLK-001 (waiting on owner): SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Ask: Open the SWIFT RMB Tracker document centre in your browser, download the September 2026 edition (PDF), and attach it, or paste the page that shows the yuan share
 - BLK-004 (waiting on owner): Gartner's forecast table of world AI spending, 2025 to 2027. Ask: Open the Gartner release of 12 November 2026 on AI spending and paste the table of yearly totals
 - BLK-005 (waiting on owner): Whether CME's compute (GPU-hour) futures began trading, and on what date. Ask: Open CME's press releases and check whether GPU compute futures started trading on 5 October 2026
+- BLK-006 (waiting on owner): Bank Negara's own Q3 2026 balance of payments and external debt tables, reserves, gold, and its tables of 2020 to 2022 EPF withdrawals by age and income. Ask: Open bnm.gov.my, the Q3 2026 Quarterly Bulletin and the two insight articles, and send the tables on reserves, short-term external debt and EPF withdrawals by age
+- BLK-007 (waiting on owner): Kalshi's market on when the US debt limit is raised or suspended. Ask: Open the Kalshi debt limit market and send a screenshot with the date
+- BLK-008 (waiting on owner): Counts and balances of gig workers' EPF savings, and the Khazanah Research Institute 2024 house price to income ratio by state and buyer age. Ask: Open the two Business Today pages and send the tables or numbers on gig workers' EPF balances and the KRI ratio by state
 
 ## Rule-change sweep: decisions to re-check
 

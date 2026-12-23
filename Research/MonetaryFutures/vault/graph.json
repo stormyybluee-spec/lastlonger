@@ -112,8 +112,20 @@
 {
 "id": "round26",
 "type": "round",
-"text": "round26",
+"text": "Round 26 frame (2026-12-23, Standard tier): the Desk self-audit",
 "file": "round26"
+},
+{
+"id": "round27",
+"type": "round",
+"text": "Round 27 frame (2026-12-23, Standard tier): the Malaysia round",
+"file": "round27"
+},
+{
+"id": "round28",
+"type": "round",
+"text": "Round 28 frame (2026-12-23, Standard tier): the 2027 plumbing watch",
+"file": "round28"
 },
 {
 "id": "round3",
@@ -289,6 +301,15 @@
 "No question researched yet: the owner chooses which to run",
 "Facts marked memory, to verify in the readers files were not fetched"
 ]
+},
+{
+"id": "REQ-011",
+"type": "request",
+"text": "Run all three: self-audit, Malaysia round, 2027 debt-limit watch. Asks: Round 26: Desk self-audit (scoring rule for S1 to S4 tested on 1971 to 2025, blind re-estimate, fork ledger) / Round 27: Malaysia round (curiosity questions 5 to 8 and the Malaysia set) / Round 28: 2027 debt-limit and stablecoin-law watch, predictions before 18 January 2027. Left out: ",
+"file": "vault/requests/REQ-011.md",
+"date": "2026-12-23",
+"status": "in progress",
+"left_out": []
 },
 {
 "id": "SRC-004A",
@@ -26132,6 +26153,30 @@
 "url": "https://www.cmegroup.com/media-room/press-releases.html (release of 11 August 2026 on compute futures)"
 },
 {
+"id": "BLK-006",
+"type": "blocked_source",
+"text": "Bank Negara's own Q3 2026 balance of payments and external debt tables, reserves, gold, and its tables of 2020 to 2022 EPF withdrawals by age and income. investmalaysia.gov.my copy of the Q3 bulletin, DOSM releases, Finance Ministry statements",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://www.bnm.gov.my/ (Quarterly Bulletin Q3 2026, international reserves, and the insight articles rebuilding-retirement-savings-and-financial-safety-nets-in-malaysia and emr2022b1)"
+},
+{
+"id": "BLK-007",
+"type": "blocked_source",
+"text": "Kalshi's market on when the US debt limit is raised or suspended. An undated search summary of about 4% for a rise before 1 January 2027, not used",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://kalshi.com/markets/kxdebtlimitincrease"
+},
+{
+"id": "BLK-008",
+"type": "blocked_source",
+"text": "Counts and balances of gig workers' EPF savings, and the Khazanah Research Institute 2024 house price to income ratio by state and buyer age. The 4.2 ratio for 2024 as quoted by other outlets",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://www.businesstoday.com.my/2026/07/08/gig-workers-retirement-gap-remains-key-concern-as-govt-defends-epf-incentives/ and https://www.businesstoday.com.my/2026/11/01/can-malaysians-really-pay-for-their-housing-khazanah-report/"
+},
+{
 "id": "plan-5.4",
 "type": "plan_version",
 "text": "Plan upgrade to version 5.4 (PLAN.md round log)",
@@ -26228,6 +26273,21 @@
 "from": "REQ-010",
 "rel": "fed",
 "to": "round26"
+},
+{
+"from": "REQ-011",
+"rel": "fed",
+"to": "round26"
+},
+{
+"from": "REQ-011",
+"rel": "fed",
+"to": "round27"
+},
+{
+"from": "REQ-011",
+"rel": "fed",
+"to": "round28"
 },
 {
 "from": "REQ-004",
@@ -43983,6 +44043,21 @@
 "from": "REQ-009",
 "rel": "waits_on",
 "to": "BLK-005"
+},
+{
+"from": "REQ-011",
+"rel": "waits_on",
+"to": "BLK-006"
+},
+{
+"from": "REQ-011",
+"rel": "waits_on",
+"to": "BLK-007"
+},
+{
+"from": "REQ-011",
+"rel": "waits_on",
+"to": "BLK-008"
 }
 ]
 }
