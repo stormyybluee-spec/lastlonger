@@ -50,7 +50,7 @@ Data pulled live for this lane: IMF COFER through 2026 Q3 (IMF API, updated 18 D
 - S1-3. M2 at or above 80%.
 - S1-4. The dollar part of world reserves (M1 times non-gold reserves) is larger than the gold part (M3 times total reserves).
 
-S1 with all four is "strong S1". S1 with only the core is "weak S1". S1 is the label when no other scenario passes. Reason: the Desk's 62 for S1 includes worlds where stablecoins stall, so the Desk already uses S1 to mean "the dollar order continues". The "new rails" idea is a tag (1.7), not a test.
+S1 is "strong" when every strength check that has data holds (S1-3 has no data before 1989 and is then skipped), and "weak" when one fails. S1 is the label when no other scenario passes. Reason: the Desk's 62 for S1 includes worlds where stablecoins stall, so the Desk already uses S1 to mean "the dollar order continues". The "new rails" idea is a tag (1.7), not a test.
 
 **S2 tests:**
 - S2-1. M3 at or above 30%.
@@ -116,7 +116,7 @@ How to score the Desk. Use the strict label to resolve the "dominant regime" odd
 4. For Malaysia the difference matters a lot (it has no Fed swap line), which is why the tag should be printed beside every S1 reading.
 
 ### 1.8 What the rule says now, and what each label would need in 2027 to 2028
-**Reading for 2025 and 2026 to date (not a resolution, a test run):** S1 under both readings, weak or strong depending on M2 (89.2% in 2025, so strong). Club tag: yes. Rails tag: no.
+**Reading for 2025 and 2026 to date (not a resolution, a test run):** S1 under both readings, strong (M2 89.2% in 2025, and the dollar part of reserves, about $7.4 trillion, is well above the gold part). Club tag: yes. Rails tag: no.
 | measure | latest | line | status |
 |---|---|---|---|
 | M1 dollar reserve share | 56.33% (2026 Q3), 56.82% (Q2, revised from the 56.70% in R14B-29) | 50% for the S1 core, a 3-point fall for S2-3 | S1 core holds |
@@ -151,10 +151,10 @@ Strict and loose labels use 1.6. Key data: dollar reserve share and gold share a
 |---|---|---|---|
 | 1971 to 1972 | S4 | S4 | Gold window closed 15 Aug 1971, Smithsonian devaluation Dec 1971 (N1, N2). Wage and price controls from Aug 1971 (C). Convertibility suspended under conversion pressure (E). Core CPI run 3 months. Dollar share about 76% (1973). Gold share 35.8% |
 | 1973 to 1974 | S4 | S4 | Second devaluation Feb 1973, float Mar 1973 (N1). Core CPI 11.3% by Dec 1974, run 12 (B). Price controls to Apr 1974 (C). Dollar index fall 11%. Gold share 52.2%, so S1-4 fails |
-| 1975 to 1976 | S1 (weak? no, strong, see note) | S4 | Jamaica accords Jan 1976 (N1) but only one stress sign: core CPI run 24 (B). Real rate below minus 3 for only 6 months. Dollar share 79.7%. Gold share 39.0%, dollar part still larger. S2-2 fails (IMF gold sales from 1976) |
+| 1975 to 1976 | S1 (strong) | S4 | Jamaica accords Jan 1976 (N1) but only one stress sign: core CPI run 24 (B). Real rate below minus 3 for only 6 months. Dollar share 79.7%. Gold share 39.0%, dollar part still larger. S2-2 fails (IMF gold sales from 1976) |
 | 1977 to 1978 | S4 | S4 | Core CPI run 24 (B). Nov 1978 rescue package with foreign currency Treasury bonds and an IMF drawing (E, N2). Dollar index fall 14%. Dollar share 76.9%. Gold share 42.6% |
 | 1979 to 1980 | S4 | S4 | Fed switch to reserve targeting Oct 1979 (N3). Core CPI peak 13.6%, run 24 (B). Credit controls Mar to Jul 1980 (C). Late payment on Treasury bills Apr to May 1979 (D). Dollar share 68.7%. Gold share 58.0% |
-| 1981 to 1982 | S1 (weak) | S4 | Core CPI run 23 (B), no N item. Real rate positive (about +3 or more). Dollar index up 22%. Dollar share 71.4%. Gold share 55.0%, so S1-4 fails |
+| 1981 to 1982 | S1 (weak) | S4 | Core CPI run 23 (B), no N item. Real rate stayed above +2.8. Dollar index up 22%. Dollar share 71.4%. Gold share 55.0%, so S1-4 fails |
 | 1983 to 1984 | S1 (weak) | S1 | Core CPI run 8. Dollar index up 18%. Dollar share 70.1%. Gold share 43.4% (gold part slightly larger) |
 | 1985 to 1986 | S1 (weak) | S4 | Plaza accord Sep 1985 (N2) and a 26.7% fall in the major-currency dollar index (E), one stress sign only. Dollar share 56.4% (ECUs separate). Gold share 44.4% |
 | 1987 to 1988 | S1 (weak) | S1 | Louvre accord Feb 1987 (N2), no stress sign (dollar fall 13.6%, core CPI under 5%). Dollar share 54.5%. Gold share 36.8% |
@@ -178,7 +178,7 @@ Strict and loose labels use 1.6. Key data: dollar reserve share and gold share a
 | 2023 to 2024 | S1 | S4 | 30-year tail 5.3 bp on 9 Nov 2023 (D). Core CPI run 5. Dollar share 58.4%. Gold share 18.0%. Buying above 1,000 t a year but S2-1 and S2-3 fail |
 | 2025 | S1 | S1 | One-year window. Broad dollar down 6.7%. Dollar share 56.5%. Gold share about 25%. Buying 863 t. Club tag (Argentina swap line). The closest S2 has come, still short on S2-1 and S2-3 |
 
-Note on 1975 to 1976: the strict label is S1 with all available strength checks met (S1-4 holds: dollar part about $169 billion against gold about $136 billion), so "strong S1" for that window. "Weak S1" means S1-3 (no turnover data before 1989 counts as not met only when another check also fails) or S1-4 failed. In 1981 to 1988 the weak grade comes from S1-4: the market value of gold was larger than the dollar part of reserves.
+Note on the S1 grade: "strong" means every strength check with data holds (S1-3 has no data before 1989 and is then skipped). In 1975 to 1976 the dollar part of reserves (about $169 billion) was larger than the gold part (about $136 billion), so that window is strong S1. In 1981 to 1988 the grade is weak because S1-4 fails: the market value of gold was larger than the dollar part of reserves. From 1991 on every S1 window is strong.
 
 ### 2.1 Counts
 | label | strict, 28 windows | loose, 28 windows | strict, 27 two-year windows | loose, 27 two-year windows |
@@ -319,7 +319,7 @@ Patterns:
 | R26A-18 | The broad dollar index rose 23% from 15 Jul 2008 to 3 Mar 2009 and 9% from 4 Feb to 23 Mar 2020 | I0 | computed | https://fred.stlouisfed.org/series/DTWEXBGS | 2026-12-23 | 2020-03-23 | Fed index revision |
 | R26A-19 | Central banks bought 863.3 t of gold in 2025 and 1,092.4 t in 2024 (WGC estimate with unreported buying), against 328 t and 345 t reported | I0 | confirmed | https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2025/central-banks | 2026-01-29 | 2025-12-31 | WGC revision |
 | R26A-20 | BIS Triennial 2025: dollar on one side of 89.2% of FX trades, up from 88.4% in 2022 | I0 | confirmed | https://www.bis.org/press/p250930.htm | 2025-09-30 | 2025-04-30 | BIS revision |
-| R26A-21 | Nixon closed the gold window and froze wages and prices on 15 Aug 1971 | I0 | confirmed | https://www.federalreserve.gov/newsevents/speech/files/ | 1971-08-15 | 1971-08-15 | n/a (historical) |
+| R26A-21 | Nixon closed the gold window and froze wages and prices on 15 Aug 1971 | I0 | confirmed | https://www.federalreservehistory.org/essays/gold-convertibility-ends | 2013 | 1971-08-15 | n/a (historical) |
 | R26A-22 | The Smithsonian Agreement of Dec 1971 set new rates around a devalued dollar | I0 | confirmed | https://www.federalreservehistory.org/essays/smithsonian-agreement | 2013 | 1971-12-18 | n/a (historical) |
 | R26A-23 | The Nov 1978 dollar rescue included foreign-currency Treasury borrowing and was reviewed by the Joint Economic Committee in Dec 1978 | I1 | confirmed | https://fraser.stlouisfed.org/title/dollar-rescue-operations-domestic-implications-6059 | 1978-12-14 | 1978-11-01 | JEC record shows no foreign-currency borrowing |
 | R26A-24 | The Fed switched to reserve targeting on 6 Oct 1979 | I0 | confirmed | https://www.federalreservehistory.org/essays/anti-inflation-measures | 2013 | 1979-10-06 | n/a (historical) |
