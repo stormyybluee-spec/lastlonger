@@ -168,7 +168,7 @@ What the record shows (R29B-26 to R29B-29): on 19 market-priced predictions the 
 
 First answer (confirmed arithmetic, confidence 90). No proof of signal yet. Near-copies of market odds teach little. Predictions that disagree with the market by 10 points or more, with written reasons, test skill much faster.
 
-Proposed rule for the owner's decision, not adopted: R-DISAGREE. Each round with market-priced events looks for at least two predictions where the Desk has a written reason to differ from the market by 10 points or more, with the evidence that would prove it wrong. If none is found, the round says so. Disagreeing without a reason is not allowed, because it would only add noise.
+Proposed rule for the owner's decision, not adopted: R-DISAGREE. Each round with market-priced events looks for at least two predictions where the Desk has a written reason to differ from the market by 10 points or more, with the evidence that would prove it wrong. If none is found, the round says so. Disagreeing without a reason is not allowed, because it would only add noise. Adopted on 24 December 2026 by the owner's yes (REQ-017, D-29-07).
 
 What would settle it. 30 or more such disagreement predictions scored.
 

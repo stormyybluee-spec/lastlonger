@@ -186,7 +186,7 @@
      "a": [
       "Not yet. On the 19 predictions where a market price was available, the Desk's error score is 0.084 and the market's 0.093 (lower is better). That gap is far too small to rule out luck. Without one prediction, on France's credit rating, the Desk trails.",
       "Why it is slow. In only 6 of the 19 did the Desk differ from the market by 5 points or more. Copying the market teaches little. At the current gap, about 615 comparable predictions would be needed to show the Desk is better with the usual confidence.",
-      "A faster test. Predictions where the Desk has a written reason to differ from the market by 10 points or more test skill much faster. The Desk proposes a rule (R-DISAGREE): each round looks for at least two such predictions, with the evidence that would prove them wrong, or says that none was found. It is not adopted. The owner decides.",
+      "A faster test. Predictions where the Desk has a written reason to differ from the market by 10 points or more test skill much faster. The Desk proposes a rule (R-DISAGREE): each round looks for at least two such predictions, with the evidence that would prove them wrong, or says that none was found. The owner adopted it on 24 December 2026, so it applies from the next round with market prices.",
       "A check on a famous claim. The line that superforecasters beat intelligence analysts with secret information by 30% rests on one newspaper column from 2013. The Good Judgment Project's published result is that its forecasters beat the other teams by 35% to 72%."
      ],
      "v": {
@@ -574,9 +574,9 @@
      "Too slow at the current gap"
     ],
     [
-     "Proposed rule R-DISAGREE",
+     "Rule R-DISAGREE",
      "At least two reasoned disagreements of 10 points or more per round, or 'none found'",
-     "For the owner's yes or no. Not adopted"
+     "Adopted by the owner on 24 December 2026"
     ]
    ]
   },

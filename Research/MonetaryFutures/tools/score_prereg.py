@@ -56,6 +56,13 @@ if scored:
         bd, n = brier(both, "desk")
         bm, _ = brier(both, "market")
         print(f"Head to head with markets on {n}: desk {bd:.3f}, market {bm:.3f}")
+        big = [r for r in both if abs(r["desk"] - r["market"]) >= 10]
+        if big:
+            bd2, n2 = brier(big, "desk")
+            bm2, _ = brier(big, "market")
+            print(f"  Where the Desk differs from the market by 10 points or more (R-DISAGREE) on {n2}: desk {bd2:.3f}, market {bm2:.3f}")
+        open_big = [r for r in items if r.get("status") != "scored" and isinstance(r.get("market"), (int, float)) and abs(r["desk"] - r["market"]) >= 10]
+        print(f"  Open items with a gap of 10 points or more: {len(open_big)} ({', '.join(r['id'] for r in open_big)})")
     by_lane = collections.defaultdict(list)
     for r in scored:
         by_lane[r.get("lane", "?")].append(r)

@@ -210,6 +210,13 @@
      "title": "Ten or more untapped questions from the whole stack on the owner's thesis: who pays for a universal income, the world's collateral, Musk on money, and the 2030 plans",
      "status": "done",
      "landed": "Round 29: round29/QUESTIONS_R29.md (14 questions, belief checks B1 to B4, next questions), three lane files with 87 claims, VERIFY_R29.md, REDTEAM_R29.md, 34 records with checksums, 14 Desk cards and 8 tables, predictions P29-01 to P29-08, decisions D-29-01 to D-29-06, the Fed wealth correction to Rounds 2 and 21"
+    },
+    {
+     "date": "2026-12-24",
+     "id": "REQ-017",
+     "title": "Adopt rule R-DISAGREE: the Desk's reasoned disagreements with markets",
+     "status": "done",
+     "landed": "Rule R-DISAGREE in vault/rules.json and PLAN 8.8.6, a target in 8.8.8, a disagreement line in tools/score_prereg.py, decision D-29-07, card R29-9 updated"
     }
    ],
    "outputs": [
@@ -600,6 +607,16 @@
      "area": "Desk",
      "title": "Scoring pass: nine of the 31 December predictions were already settled",
      "summary": "Using the version 6.0 method, the Desk checked the 24 predictions due on 31 December a week early and scored the 9 that official records already settle: the ECB rate rise, the Trump and Xi meeting in Miami, three IMF reserve-share items, France's 49.3 and...",
+     "round": null,
+     "link": "#desk"
+    },
+    {
+     "date": "2026-12-24",
+     "end": "2026-12-24",
+     "kind": "Update",
+     "area": "Desk",
+     "title": "Rule adopted: R-DISAGREE, the Desk's reasoned disagreements with markets",
+     "summary": "The owner said yes to the rule proposed in Round 29.",
      "round": null,
      "link": "#desk"
     },

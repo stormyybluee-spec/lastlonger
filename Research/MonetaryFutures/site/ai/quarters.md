@@ -46,7 +46,7 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 
 ## 2026 Q4 (October to December 2026)
 
-Requests in: 16. Rounds and updates out: 41. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 15.
+Requests in: 17. Rounds and updates out: 42. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 15.
 
 ### Inputs
 
@@ -68,6 +68,7 @@ Requests in: 16. Rounds and updates out: 41. Predictions scored: 70, Brier 0.131
 | 2026-12-24 | REQ-014 | A quarter menu beside Desk and Landscape, to track inputs and outputs by quarter | done |
 | 2026-12-24 | REQ-015 | Study how expert information hunters work, review the Desk's agents, and upgrade the stack with old and new listed side by side | done |
 | 2026-12-24 | REQ-016 | Ten or more untapped questions from the whole stack on the owner's thesis: who pays for a universal income, the world's collateral, Musk on money, and the 2030 plans | done |
+| 2026-12-24 | REQ-017 | Adopt rule R-DISAGREE: the Desk's reasoned disagreements with markets | done |
 
 ### Outputs
 
@@ -112,6 +113,7 @@ Requests in: 16. Rounds and updates out: 41. Predictions scored: 70, Brier 0.131
 | 2026-12-24 | Update (Desk) | Quarter log: a quarter menu beside Desk and Landscape | A new Quarter page with a menu beside Landscape. |
 | 2026-12-24 | Rule change (Plan) | Plan upgrade to version 6.0: deep collection, the agent review, old and new stack side by side | The Desk studied how expert information hunters work and reviewed its own 68 agents (837 searches, 3,031 claims, 70 scored predictions). |
 | 2026-12-24 | Update (Desk) | Scoring pass: nine of the 31 December predictions were already settled | Using the version 6.0 method, the Desk checked the 24 predictions due on 31 December a week early and scored the 9 that official records already settle: the ECB rate rise, the Trump and Xi meeting in Miami, three IMF reserve-share items, France's 49.3 and... |
+| 2026-12-24 | Update (Desk) | Rule adopted: R-DISAGREE, the Desk's reasoned disagreements with markets | The owner said yes to the rule proposed in Round 29. |
 | 2026-12-24 | Round (Desk) | Round 26: the Desk audits itself | The Desk audited itself: a written rule for judging the four futures, history from 1971 tested, a blind re-estimate, and the 2028 odds moved to 76/8/1/15. |
 | 2026-12-24 | Round (Desk) | Round 29: who pays for a universal income, fourteen untapped questions | The owner asked for ten or more untapped questions on who pays for a universal high income, the world's collateral, Musk on money and the 2030 plans. |
 

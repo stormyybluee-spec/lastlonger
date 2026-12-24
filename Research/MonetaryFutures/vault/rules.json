@@ -557,5 +557,19 @@
   ],
   "changes": [],
   "status": "in force"
+ },
+ {
+  "id": "R-DISAGREE",
+  "name": "Each round with market-priced events looks for at least two predictions where the Desk has a written reason to differ from the market by 10 points or more, with the evidence that would prove it wrong (field why_differ), or says none was found. No disagreement without a reason",
+  "where": "PLAN 8.8.6",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "new-prediction"
+  ],
+  "changes": [],
+  "status": "in force"
  }
 ]

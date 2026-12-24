@@ -11,16 +11,16 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 |---|---|
 | blocked_source | 10 |
 | claim | 3118 |
-| decision | 85 |
+| decision | 86 |
 | plan_version | 1 |
 | prediction | 151 |
 | price | 322 |
-| request | 16 |
+| request | 17 |
 | review | 185 |
 | round | 32 |
-| rule | 39 |
+| rule | 40 |
 | source | 9 |
-| links | 4641 |
+| links | 4646 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 

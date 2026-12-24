@@ -336,5 +336,17 @@
    "Searches with operators and separate disconfirming searches were mostly not run (scorecard: 0% and 2.1%)"
   ],
   "status": "done"
+ },
+ {
+  "id": "REQ-017",
+  "date": "2026-12-24",
+  "title": "Adopt rule R-DISAGREE: the Desk's reasoned disagreements with markets",
+  "asks": [
+   "Adopt the rule proposed in Round 29 for future rounds"
+  ],
+  "rounds": [],
+  "landed": "Rule R-DISAGREE in vault/rules.json and PLAN 8.8.6, a target in 8.8.8, a disagreement line in tools/score_prereg.py, decision D-29-07, card R29-9 updated",
+  "left_out": [],
+  "status": "done"
  }
 ]

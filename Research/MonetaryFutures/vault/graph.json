@@ -376,6 +376,15 @@
 ]
 },
 {
+"id": "REQ-017",
+"type": "request",
+"text": "Adopt rule R-DISAGREE: the Desk's reasoned disagreements with markets. Asks: Adopt the rule proposed in Round 29 for future rounds. Left out: ",
+"file": "vault/requests/REQ-017.md",
+"date": "2026-12-24",
+"status": "done",
+"left_out": []
+},
+{
 "id": "SRC-004A",
 "type": "source",
 "text": "YouTube video transcript, \"the real fourth sector\" https://www.youtube.com/watch?v=LMiadHKsf64&list=PLgImx0ljoCnaMY68IrUegAX7gqf0kFEsM&index=38",
@@ -747,6 +756,14 @@
 "type": "rule",
 "text": "Legal open sources only. No hacking, pretexting, paywall or bot-block workarounds, tracking of private persons, or material non-public information",
 "file": "PLAN 8.8",
+"since": "2026-12-24",
+"version": "6.0"
+},
+{
+"id": "R-DISAGREE",
+"type": "rule",
+"text": "Each round with market-priced events looks for at least two predictions where the Desk has a written reason to differ from the market by 10 points or more, with the evidence that would prove it wrong (field why_differ), or says none was found. No disagreement without a reason",
+"file": "PLAN 8.8.6",
 "since": "2026-12-24",
 "version": "6.0"
 },
@@ -31276,6 +31293,14 @@
 "plan_version": "6.0"
 },
 {
+"id": "D-29-07",
+"type": "decision",
+"text": "Rule R-DISAGREE is adopted on the owner's yes (REQ-017) and is in force for new predictions: each round with market-priced events looks for at least two predictions where the Desk has a written reason to differ from the market by 10 points or more, records the reason and the evidence that would prove it wrong in a why_differ field, or says none was found. Why: Proof of signal: on 19 scored market-priced items the Desk's lead is inside chance, and only 1 of them (P5-72) differed by 10 points or more. Near-copies of market odds would need about 615 items to show skill. The red team's guard (RT-11) stays: no disagreement without a reason",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -54517,6 +54542,31 @@
 "from": "D-29-06",
 "rel": "used",
 "to": "D-29-02"
+},
+{
+"from": "D-29-07",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "D-29-07",
+"rel": "relied_on",
+"to": "R-DISAGREE"
+},
+{
+"from": "D-29-07",
+"rel": "relied_on",
+"to": "R-MARKET-ODDS"
+},
+{
+"from": "D-29-07",
+"rel": "relied_on",
+"to": "R-CALIBRATION"
+},
+{
+"from": "D-29-07",
+"rel": "used",
+"to": "D-29-04"
 },
 {
 "from": "REQ-008",

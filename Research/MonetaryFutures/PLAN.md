@@ -15,7 +15,7 @@ This file is the backend. It is written so that any future AI (or human) can pic
 2b. Run every question through the intel flow in section 4.5 (the 7 moves, upgraded in version 4.0). It is built for the day the owner brings something nobody knows the answer to, so it must reach the expert answer without an answer key. Read Case 2 (section 2B) to see why it was rebuilt.
 2c. If the question is about hidden intent, a secret deal, who owns or controls something, or "who is really behind X", switch on Unseen mode (section 4.7). Read Case 3 (section 2C) first. An inferred claim is never written as a fact.
 2d. If the question involves a price shock, a supply change, sanctions or "who knew first", run the five lenses in section 4.8 (whose seat, what kind of actor, two markets, where and when the price is set, who knows first). Read Case 4 (section 2D) first. Fiction and unfetched AI search answers are hypotheses, never facts.
-2e. Before any search, read section 8.8 (deep collection, version 6.0): the reach map (`vault/reach.json`), the search protocol (8.8.3) and the proof checks (8.8.5).
+2e. Before any search, read section 8.8 (deep collection, version 6.0): the reach map (`vault/reach.json`), the search protocol (8.8.3) and the proof checks (8.8.5). When a round has market-priced events, apply R-DISAGREE (8.8.6).
 3. Pick a tier (Quick, Standard or Full) and run the process in section 6, using the role prompts in `engine/ROLES.md`. Write lane files, debate files, a reloop file, rebuild the ledger, update the site, update section 10 (round log) of this file.
 4. Rules that never change:
    - Owner style rule: never use em-dashes or semicolons in prose written for the owner.
@@ -1197,6 +1197,7 @@ Two lessons. Reachable is not the same as fresh: the DBnomics copy of the IMF re
 | R-CALIBRATION | Calibration bins each quarter. No extremizing before 150 scored items | scoring |
 | R-SCORECARD | An agent scorecard every round, for the round's time window | round |
 | R-OPEN-SOURCE-ETHICS | Legal open sources only. No hacking, pretexting, block workarounds, tracking of private persons, or material non-public information | source, search |
+| R-DISAGREE | Added on 24 December 2026 by the owner's yes (REQ-017). Each round with market-priced events looks for at least two predictions where the Desk has a written reason to differ from the market by 10 points or more, with the evidence that would prove it wrong (field `why_differ`), or says none was found. No disagreement without a reason | new-prediction |
 Process rules carry forward-only scopes (search, scoring, new-prediction), so the rule-change sweep (8.6) does not flag rulings they cannot change. A pre-registered prediction is never rewritten. The ten older decisions the new rules do touch were re-checked on 24 December 2026 (`vault/rechecks.jsonl`). All hold, and D-27-04 gains support from the new mass balance check.
 
 ### 8.8.7 Ethics boundary (all in one place)
@@ -1220,6 +1221,7 @@ Process rules carry forward-only scopes (search, scoring, new-prediction), so th
 | Checked items that are not a clean match | 43% to 56% | Under 30% | VERIFY files |
 | Agents over their search budget | 14 of 68 | None | Agent scorecard |
 | Settled predictions left open after a round | 5 on 24 December | 0 | `tools/early_yes.py` |
+| Reasoned disagreements with the market (R-DISAGREE, from 24 December 2026) | 1 of 19 scored market-priced items differed by 10 points or more | At least two per round with market-priced events, or "none found" | `tools/score_prereg.py` (disagreement line) |
 First reading, 24 December 2026 (the resolution pass, 15 searches, a small sample): operators 26.7%, other languages 33.3%, disconfirming 6.7%, primary records 8 of 9 downloads, 9 of the 24 predictions due on 31 December found already settled (`engine/scorecards/RESOLUTION_2026-12-24.md`).
 Round 29 reading (24 December 2026, tools/agent_scorecard.py for the round's window, one orchestrator, 48 searches): operators 0% (missed), other languages 14.6% (7 searches, Chinese, Japanese, Korean and Malay), disconfirming 2.1% (missed), downloads that reached a primary record 15 of 21 (71%, met), claims at depth D2 or D3 66% (met), T0 claims with no URL 0 after two fixes (met), checked numbers not a clean match 0 of 40 (met, but checked by the same agent), search budget about 45, used 48 (missed by 3), settled predictions left open 1 (P21-05, a NO held to its window end by R-EARLY-SCORE).
 
@@ -1584,3 +1586,10 @@ Proposed (owner's yes or no): rule R-DISAGREE, at least two reasoned Desk calls 
 Version 6.0 cost check (section 8.8): for this round's window the whole round used about 231k output tokens and 552k fresh input tokens (27.4M cached reads), inline. The added 6.0 work was not separated from the rest, so the estimate of 60k to 200k more tokens per round is neither confirmed nor refuted. Targets in 8.8.8: four met, three missed (operators, disconfirming searches, the search budget).
 Lessons: (1) A figure between survey years is an estimate. Say so, and re-check it at the next vintage before calling anything a record. (2) Search results lag official records by weeks. For any rule or law, read the register first. (3) Searches with operators and disconfirming searches were planned but not run. The search protocol needs a per-question checklist that is ticked, not only a plan.
 Open: Mongolia's payments, the full text of the 401(k) rule, the Malaysian names on the Entity List of 22 December, Budget 2027's Brent figure, and how much foreign demand lowers the rate on all US debt. The next questions N1 to N8 are in QUESTIONS_R29.md.
+
+### Rule adopted (2026-12-24): R-DISAGREE, the Desk's reasoned disagreements with markets
+Summary: The owner said yes to the rule proposed in Round 29. From now on, each round with market-priced events looks for at least two predictions where the Desk has a written reason to differ from the market by 10 points or more, or says none was found. It is the fastest honest way to learn whether the Desk has real skill.
+Request: REQ-017 (kept whole in vault/requests/REQ-017.md), a reply to the Round 29 question. Decision D-29-07.
+What changed: rule R-DISAGREE in vault/rules.json and section 8.8.6, with scope new-prediction, so no earlier ruling is re-opened. A target row in 8.8.8 and a pointer in quick-start step 2e. tools/score_prereg.py now prints a separate Brier score for scored items where the Desk and the market differ by 10 points or more, and lists the open ones. Predictions written under the rule carry a why_differ field: the reason and the evidence that would prove the Desk wrong. Card R29-9 and its table now say the rule is in force.
+First reading: of 19 scored items with a market price, 1 differed by 10 points or more (P5-72, Desk 70, market 90.5, outcome NO: Desk 0.490 against market 0.819). 3 open items do (P24-10, P28-01, P5-46). Round 29 had no market-priced items, so the rule first applies in the next round that has them.
+Guard: no disagreement without a reason (red team RT-11). Old predictions are never rewritten.
