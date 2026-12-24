@@ -108,5 +108,15 @@
   "sha256_16": "4e59f476b2c2dbac",
   "chars": 64111,
   "file": "vault/sources/SRC-021B.md"
+ },
+ {
+  "id": "SRC-022A",
+  "title": "YouTube interview transcript, Scott Stornetta on blockchain, money and AI (co-hosted interview, 2026)",
+  "request": "REQ-022",
+  "received": "2026-12-24T11:58:25.332Z",
+  "link": "https://www.youtube.com/watch?v=RYs_mEQ5ZX4",
+  "sha256_16": "c7187b2c35c1850a",
+  "chars": 61283,
+  "file": "vault/sources/SRC-022A.md"
  }
 ]

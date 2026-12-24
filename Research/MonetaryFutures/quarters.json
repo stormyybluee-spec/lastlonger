@@ -245,6 +245,13 @@
      "title": "Two video transcripts: China makes everything and buys nothing, and the top 100 breakthroughs of 2026 (productivity)",
      "status": "done",
      "landed": "Round 32: 17 Desk cards in four groups (the surplus, the home economy, the four exits, the machines) with 3 tables and 10 Show the odds panels. Every number in the two videos that the Desk used was checked against a record or marked as not checked: China's 2026 trade (a record surplus of about USD 1.17 trillion in eleven months, exports past 4 trillion), home spending, borrowing, prices and bond yields, the yuan and its real value, US and EU walls, gold and reserves, Japan after 1985, France 1927 to 1932, US and euro area productivity, the US labour share, METR's AI task length, the Erdős and Riemann news, robots, robotaxis and clean power, and who buys the output. 14 predictions"
+    },
+    {
+     "date": "2026-12-24",
+     "id": "REQ-022",
+     "title": "Go deeper on the money clubs and their size, then check an interview with a co-inventor of the time-stamped chain of records (blockchain)",
+     "status": "open",
+     "landed": ""
     }
    ],
    "outputs": [
@@ -717,6 +724,16 @@
      "summary": "The owner sent two video transcripts to take in: one on China's trade surplus, its weak home spending and the ways out of a surplus this big, and one listing the year's science and technology breakthroughs, as extra light on productivity and output.",
      "round": 32,
      "link": "#r32host"
+    },
+    {
+     "date": "2026-12-24",
+     "end": "2026-12-24",
+     "kind": "Round",
+     "area": "Desk",
+     "title": "Round 33: The money clubs, deeper: who owns the printers, who hides in the debt, and what gold says",
+     "summary": "The owner asked the Desk to go deeper on global institutions against inner circles, with some light-hearted questions, to keep the focus on the G7 money printers, China and Russia, and to add more on millionaires by country in US dollars.",
+     "round": 33,
+     "link": "#r33host"
     }
    ],
    "rounds": [
@@ -750,7 +767,8 @@
     29,
     30,
     31,
-    32
+    32,
+    33
    ],
    "scored": {
     "n": 70,
@@ -787,6 +805,24 @@
      "date": "2026-12-31",
      "desk": 95,
      "event": "The general US import tariff rate on goods from China on 31 December 2026 is at least 5% and below 15% (Polymarket's middle bracket)."
+    },
+    {
+     "id": "P33-01",
+     "date": "2026-12-31",
+     "desk": 55,
+     "event": "Total US public debt outstanding reaches USD 41 trillion on any day up to 31 December 2026 (Treasury's Debt to the Penny)."
+    },
+    {
+     "id": "P33-04",
+     "date": "2026-12-31",
+     "desk": 22,
+     "event": "The CME gold future for the active month (February 2027) settles at or below USD 3,500 an ounce on any trading day up to 31 December 2026."
+    },
+    {
+     "id": "P33-05",
+     "date": "2026-12-31",
+     "desk": 1,
+     "event": "Russia rejoins the G7 (making it the G8 again) before 1 January 2027."
     },
     {
      "id": "P5-20",
@@ -855,7 +891,7 @@
      "event": "Freddie Mac 30-year fixed rate above 7.00% on the last survey of 2026"
     }
    ],
-   "due_next": 47
+   "due_next": 56
   },
   {
    "key": "2027-Q1",
@@ -932,6 +968,12 @@
      "event": "China's exports in December 2026, in US dollars as reported by customs, are at least 20% higher than in December 2025."
     },
     {
+     "id": "P33-10",
+     "date": "2027-01-14",
+     "desk": 85,
+     "event": "US net interest exceeds national defence outlays for October to December 2026 (fiscal 2027 to date) in the Monthly Treasury Statement for December 2026."
+    },
+    {
      "id": "P24-07",
      "date": "2027-01-15",
      "desk": 65,
@@ -954,6 +996,36 @@
      "date": "2027-01-20",
      "desk": 60,
      "event": "Malaysia's December 2026 total exports in ringgit are up 60% or more on December 2025"
+    },
+    {
+     "id": "P33-06",
+     "date": "2027-01-20",
+     "desk": 25,
+     "event": "The ready money (liquid assets) of Russia's National Wealth Fund on 1 January 2027 is below 3.4 trillion roubles, as published by Russia's Finance Ministry."
+    },
+    {
+     "id": "P33-09",
+     "date": "2027-01-20",
+     "desk": 65,
+     "event": "Mainland China's holdings of US Treasuries for November 2026 in the Treasury's TIC table are below October's USD 558.7 billion."
+    },
+    {
+     "id": "P33-11",
+     "date": "2027-01-20",
+     "desk": 65,
+     "event": "The Cayman Islands' holdings of US Treasuries in the Treasury's table for November 2026 are higher than October's USD 490.4 billion."
+    },
+    {
+     "id": "P33-14",
+     "date": "2027-01-20",
+     "desk": 85,
+     "event": "BlackRock reports assets under management above USD 15 trillion at the end of 2026."
+    },
+    {
+     "id": "P33-02",
+     "date": "2027-01-22",
+     "desk": 95,
+     "event": "The Bank of Japan leaves its policy rate unchanged (around 1.5%) at the meeting ending 22 January 2027."
     },
     {
      "id": "P24-10",
@@ -1010,6 +1082,12 @@
      "event": "US nonfarm business labour productivity in the fourth quarter of 2026 is more than 2.0% above the fourth quarter of 2025, in the BLS's first estimate."
     },
     {
+     "id": "P33-03",
+     "date": "2027-02-04",
+     "desk": 92,
+     "event": "The ECB leaves its key interest rates unchanged at its monetary policy meeting of 4 February 2027."
+    },
+    {
      "id": "P31-03",
      "date": "2027-02-15",
      "desk": 70,
@@ -1026,6 +1104,12 @@
      "date": "2027-02-20",
      "desk": 55,
      "event": "Five platform firms' self-filed federal lobbying spending for 2026 is higher than for 2025 (USD 76.94 million as computed on 2026-12-01)"
+    },
+    {
+     "id": "P33-07",
+     "date": "2027-02-26",
+     "desk": 60,
+     "event": "The ECB reports a profit (not a loss) for the year 2026 in its annual accounts."
     },
     {
      "id": "P21-02",
@@ -1050,6 +1134,12 @@
      "date": "2027-02-28",
      "desk": 65,
      "event": "France's 2027 deficit target stays at or below 5.0% of GDP"
+    },
+    {
+     "id": "P33-08",
+     "date": "2027-03-05",
+     "desk": 88,
+     "event": "The Bundesbank's result for 2026 is a loss smaller than EUR 8.6 billion, or a profit."
     },
     {
      "id": "P21-03",
@@ -1154,7 +1244,7 @@
      "event": "INSEE's first estimate of the 2026 deficit is at or above 5.3% of GDP"
     }
    ],
-   "due_next": 21
+   "due_next": 22
   }
  ]
 }

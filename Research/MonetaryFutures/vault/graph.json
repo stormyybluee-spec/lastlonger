@@ -158,6 +158,12 @@
 "file": "round32"
 },
 {
+"id": "round33",
+"type": "round",
+"text": "Round 33 brief: the money clubs, deeper. Who owns the printers, who hides in the debt, and what gold says about all of it",
+"file": "round33"
+},
+{
 "id": "round4",
 "type": "round",
 "text": "Round 4 Court (R4X): cross-examination and final rulings",
@@ -451,6 +457,15 @@
 ]
 },
 {
+"id": "REQ-022",
+"type": "request",
+"text": "Go deeper on the money clubs and their size, then check an interview with a co-inventor of the time-stamped chain of records (blockchain). Asks: Ask 10 to 20 new and deeper questions, some light-hearted, on global institutions against inner circles and the hidden links between them, and answer them / Keep the focus on the big economies that move the most: the G7 money printers, China and Russia, not Malaysia / Go further on millionaires by country in US dollars: the US, UK, Australia, Japan, China, Russia, Singapore and others / Find related records for an interview with Scott Stornetta, co-author of the time-stamping papers cited in the Bitcoin white paper, and check its claims. Left out: ",
+"file": "vault/requests/REQ-022.md",
+"date": "2026-12-24",
+"status": "open",
+"left_out": []
+},
+{
 "id": "SRC-004A",
 "type": "source",
 "text": "YouTube video transcript, \"the real fourth sector\" https://www.youtube.com/watch?v=LMiadHKsf64&list=PLgImx0ljoCnaMY68IrUegAX7gqf0kFEsM&index=38",
@@ -525,6 +540,13 @@
 "type": "source",
 "text": "YouTube video transcript, \"TOP 100 Breakthroughs of 2026 In Science, Technology And Artificial Intelligence\" (SI COOKING), with the owner's note on productivity output https://www.youtube.com/watch?v=HDsy8vWVGNw",
 "file": "vault/sources/SRC-021B.md",
+"date": "2026-12-24"
+},
+{
+"id": "SRC-022A",
+"type": "source",
+"text": "YouTube interview transcript, Scott Stornetta on blockchain, money and AI (co-hosted interview, 2026) https://www.youtube.com/watch?v=RYs_mEQ5ZX4",
+"file": "vault/sources/SRC-022A.md",
 "date": "2026-12-24"
 },
 {
@@ -18608,6 +18630,686 @@
 "as_of": "2026-12-24"
 },
 {
+"id": "R33A-01",
+"type": "claim",
+"text": "UBS ranks the US second in the world for average wealth per adult (USD 696,277) and 28th for median wealth per adult (USD 68,998). The average is about 10.1 times the median",
+"file": "round33/lanes/R33A-wealth-gold.md",
+"status": "plausible (model estimate by a bank)",
+"as_of": "2025-12-31"
+},
+{
+"id": "R33A-02",
+"type": "claim",
+"text": "Average divided by median wealth per adult (UBS, end 2025): US 10.1, Germany 6.5, Switzerland 6.3, Singapore 5.5, Australia 2.9, France 2.8, Canada 2.7, UK 2.3, Italy 2.1, Japan 1.6. A high number means a few very rich adults pull the average far above the typical adult. China and Russia are not in the top 30 tables, so no ratio is given",
+"file": "round33/lanes/R33A-wealth-gold.md",
+"status": "plausible (arithmetic on model estimates)",
+"as_of": "2025-12-31"
+},
+{
+"id": "R33A-03",
+"type": "claim",
+"text": "UBS's wealth inequality score (Gini, 0 means equal, 1 means one person owns all) for 2025: Russia 0.82 (second highest of 56 markets), US 0.77, Singapore 0.69, Germany 0.67, China 0.60, UK 0.59, France 0.57, Italy 0.54, Japan 0.53, Australia 0.53",
+"file": "round33/lanes/R33A-wealth-gold.md",
+"status": "plausible (model estimate)",
+"as_of": "2025-12-31"
+},
+{
+"id": "R33A-04",
+"type": "claim",
+"text": "Adults with USD 5 million to 100 million (UBS, end 2025): US 4,122,000, mainland China 516,000, Germany 244,000, France 182,000, UK 172,000, Japan 164,000, Australia 121,000, Switzerland 114,000, Italy 95,000, Singapore 27,000. World 7,004,000. The US share is about 59%",
+"file": "round33/lanes/R33A-wealth-gold.md",
+"status": "plausible (model estimate)",
+"as_of": "2025-12-31"
+},
+{
+"id": "R33A-05",
+"type": "claim",
+"text": "Growth a year in the number of adults with USD 5 million to 10 million, 2000 to 2025, in US dollars (UBS): mainland China 22.7%, Australia 11.2%, Singapore 8.0%, US 7.2%, world 7.0%, France 6.3%, Germany 6.1%, UK 4.9%, Italy 4.0%, Japan 0.3%. UBS says a weak yen holds Japan's count down",
+"file": "round33/lanes/R33A-wealth-gold.md",
+"status": "plausible (model estimate, moves with exchange rates)",
+"as_of": "2025-12-31"
+},
+{
+"id": "R33A-06",
+"type": "claim",
+"text": "Most millionaires are \"everyday millionaires\" with USD 1 million to 5 million: UBS counts more than 50 million of them, against just over 7 million above USD 5 million. Since 2000 the wealth of the group above USD 5 million grew 6.1% a year after inflation (up 343%), the everyday millionaires' 4% a year (up 170%)",
+"file": "round33/lanes/R33A-wealth-gold.md",
+"status": "plausible (model estimate)",
+"as_of": "2025-12-31"
+},
+{
+"id": "R33A-07",
+"type": "claim",
+"text": "Real average wealth per adult in local money, 2020 to 2025 (UBS): South Korea up over 55%, Russia up 37%, France down 4.52%, the Netherlands down 14.36%, the UK down 23.2%. In median terms Japan rose most, by more than 50%",
+"file": "round33/lanes/R33A-wealth-gold.md",
+"status": "plausible (model estimate)",
+"as_of": "2025-12-31"
+},
+{
+"id": "R33A-08",
+"type": "claim",
+"text": "The inflation millionaire: the US consumer price index averaged 172.2 in 2000, 207.3 in 2007 and an estimated 333.2 in 2026 (Minneapolis Fed table, based on the third quarter). Prices are about 1.94 times the 2000 level and 1.61 times the 2007 level. USD 1 million today buys what about USD 517,000 bought in 2000, or USD 622,000 in 2007",
+"file": "round33/lanes/R33A-wealth-gold.md",
+"status": "confirmed (arithmetic on the official index)",
+"as_of": "2026"
+},
+{
+"id": "R33A-09",
+"type": "claim",
+"text": "The gold millionaire: at USD 265.9 an ounce (end 2000) USD 1 million bought about 3,761 ounces. At USD 3,661.25 (19 December 2026) it buys about 273. So in gold, today's million is worth what about USD 72,600 was worth in 2000. Someone who put USD 1 million into gold in 2000 would hold about USD 13.8 million today",
+"file": "round33/lanes/R33A-wealth-gold.md",
+"status": "plausible (arithmetic on market prices, 2000 price approximate)",
+"as_of": "2026-12-19"
+},
+{
+"id": "R33A-10",
+"type": "claim",
+"text": "Gold in US dollars an ounce, from the Bank of Russia's accounting prices: 265.9 (29 December 2000, middle of buy and sell), 829.8 (29 December 2007), 4,337.1 (31 December 2025), 5,405.0 (31 January 2026, the high of the period), 3,466.3 (27 November 2026, the low of 2026), 3,661.25 (19 December 2026) and 3,607.6 (24 December 2026). Gold fell about 33% from its January high to 24 December",
+"file": "round33/lanes/R33A-wealth-gold.md",
+"status": "confirmed (market price record, converted)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R33A-11",
+"type": "claim",
+"text": "All paper against gold since the end of 2007 (gold priced in each currency with the Fed's H.10 rates of 28 December 2007 and 18 December 2026): value lost against gold, Swiss franc 70.6%, Singapore dollar 74.8%, yuan 75.3%, US dollar 77.3%, Australian dollar 83.2%, euro 83.5%, yen 84.2%, Canadian dollar 84.6%, pound 85.5%, rouble 93.3%",
+"file": "round33/lanes/R33A-wealth-gold.md",
+"status": "confirmed (arithmetic on market prices)",
+"as_of": "2026-12-18"
+},
+{
+"id": "R33A-12",
+"type": "claim",
+"text": "Since the end of 2000 (approximate, see the note on the 2000 price): rouble 97.5%, yen 94.9%, pound 93.8%, US dollar 92.7%, Canadian dollar 92.4%, euro 91.7%, Australian dollar 91.5%, yuan 91.0%, Singapore dollar 90.3%, Swiss franc 86.5%",
+"file": "round33/lanes/R33A-wealth-gold.md",
+"status": "plausible (arithmetic, the 2000 gold price is a middle of two bank prices)",
+"as_of": "2026-12-18"
+},
+{
+"id": "R33A-13",
+"type": "claim",
+"text": "In 2026 the trend turned. From 31 December 2025 to 18 December 2026 each currency bought more gold: yuan up 23.6%, US dollar 18.5%, Singapore dollar 16.8%, yen 14.5%, Australian dollar 14.4%, Canadian dollar and pound 12.4%, rouble 11.0%, Swiss franc 7.9%, euro 7.7%. A paper loss against gold is not a one way street",
+"file": "round33/lanes/R33A-wealth-gold.md",
+"status": "confirmed (arithmetic on market prices)",
+"as_of": "2026-12-18"
+},
+{
+"id": "R33A-14",
+"type": "claim",
+"text": "A Federal Reserve note (3 September 2026): at the end of 2025 the world's official gold was worth USD 5.1 trillion, or 4.0 trillion without US gold, against 3.9 trillion of US Treasuries held by foreign governments. The note says this \"largely reflects large valuation changes\", and that by June 2026 Treasuries again passed world gold without the US. The US holds 22% of the world's official gold, and most official gold was bought before 1971",
+"file": "round33/lanes/R33A-wealth-gold.md",
+"status": "plausible (staff research, official data underneath)",
+"as_of": "2026-06-30"
+},
+{
+"id": "R33A-15",
+"type": "claim",
+"text": "Outside the five biggest gold holders (the US, Germany, France, Italy and the IMF), foreign official Treasuries were about USD 1 trillion larger than gold in June 2026, and about 0.6 trillion larger even after adding the World Gold Council's estimate of gold buying that countries did not report",
+"file": "round33/lanes/R33A-wealth-gold.md",
+"status": "plausible (staff research)",
+"as_of": "2026-06-30"
+},
+{
+"id": "R33A-16",
+"type": "claim",
+"text": "Central banks still buy gold, but less than before: about 850 tonnes in 2025, down from more than 1,000 tonnes a year in 2022 to 2024. Poland bought most in 2025 (about 100 tonnes), then Kazakhstan, Brazil, China and Türkiye (ECB report, June 2026)",
+"file": "round33/lanes/R33A-wealth-gold.md",
+"status": "plausible (official report citing industry data)",
+"as_of": "2025-12-31"
+},
+{
+"id": "R33A-17",
+"type": "claim",
+"text": "China's official gold: 74.19 million ounces at the end of January 2026 (worth USD 369.6 billion then, China's foreign exchange office table). News reports of the central bank's December release give 78.94 million ounces at the end of November 2026, the 25th month of buying in a row, about 2,455 tonnes. At USD 3,607.6 an ounce that is about USD 285 billion, about 8% of China's USD 3,384.1 billion of foreign exchange reserves",
+"file": "round33/lanes/R33A-wealth-gold.md",
+"status": "confirmed (January table), plausible (November figure from news of the release)",
+"as_of": "2026-11-30"
+},
+{
+"id": "R33A-18",
+"type": "claim",
+"text": "Desk reading on belief B3 (gold is quietly replacing the dollar): not supported. The crossover at the end of 2025 came from a price jump on old gold piles, it reversed by mid 2026, and gold then fell about a third from its January high. Some countries (China, Poland, Kazakhstan) do add gold every month, which is a real but slow change",
+"file": "round33/lanes/R33A-wealth-gold.md",
+"status": "plausible (the Desk's synthesis of R33A-10 and R33A-14 to R33A-17)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R33A-19",
+"type": "claim",
+"text": "The US government holds 261,498,926.241 fine troy ounces of gold (about 8,133.5 tonnes) on 30 November 2026, booked at USD 11,041,059,957.90, which is the legal price of USD 42.2222 an ounce",
+"file": "round33/lanes/R33A-wealth-gold.md",
+"status": "confirmed",
+"as_of": "2026-11-30"
+},
+{
+"id": "R33A-20",
+"type": "claim",
+"text": "Comic view, the gold at USD 42.22: at USD 3,661.25 an ounce the US gold is worth about USD 957 billion, about 87 times its book value. That is about 99% of what the US spent on national defence in fiscal 2026 (USD 965.2 billion), about 11 months of the government's net interest bill (USD 1,051.8 billion a year), and about 2.3% of the national debt (USD 40.87 trillion on 22 December 2026)",
+"file": "round33/lanes/R33A-wealth-gold.md",
+"status": "confirmed (arithmetic on official records and the market price)",
+"as_of": "2026-12-22"
+},
+{
+"id": "R33A-21",
+"type": "claim",
+"text": "A higher official gold price would not add one ounce. It would only raise the book value. Turning that paper gain into money the government can spend would need a change in how the Treasury and the Fed book gold. The Desk has no record of such a plan in 2026",
+"file": "round33/lanes/R33A-wealth-gold.md",
+"status": "speculative (the Desk's reading, no record of a decision)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R33B-01",
+"type": "claim",
+"text": "The Bank of Japan's capital is 100 million yen, 55% from the government and 45% from private holders (Bank of Japan Act, article 8). The holders have no general meeting and no right to vote",
+"file": "round33/lanes/R33B-printers.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R33B-02",
+"type": "claim",
+"text": "The dividend to holders needs the Finance Minister's approval and cannot exceed 5% a year of the paid in capital (article 53, paragraph 4). If the bank were wound up, holders would get back at most what they paid in plus a special reserve",
+"file": "round33/lanes/R33B-printers.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R33B-03",
+"type": "claim",
+"text": "For the year to March 2026 the Bank of Japan's net income was 1,926.3 billion yen. It put 96.3 billion into its legal reserve, paid a dividend of 5 million yen (5% of the paid in capital) and sent the remaining 1,830.0 billion yen to the national treasury. The private 45% of the dividend is about 2.25 million yen, roughly one yen for every 800,000 yen the state received",
+"file": "round33/lanes/R33B-printers.md",
+"status": "confirmed",
+"as_of": "2026-03-31"
+},
+{
+"id": "R33B-04",
+"type": "claim",
+"text": "The Swiss National Bank's share capital is CHF 25 million in 100,000 listed shares of CHF 250. About 55% is held by public shareholders (cantons, cantonal banks). The Confederation holds none. The dividend may not exceed 6% of capital (CHF 15 a share). The April 2026 meeting approved CHF 1.5 million in total",
+"file": "round33/lanes/R33B-printers.md",
+"status": "confirmed",
+"as_of": "2026-04-24"
+},
+{
+"id": "R33B-05",
+"type": "claim",
+"text": "Desk reading on belief B2 (the printers are a hidden profit machine for an inner circle): refuted for the Bank of Japan and the Swiss National Bank. Their private holders get a capped dividend and no say over policy, and the profit goes to the state. The real power sits with the boards that law appoints, not with the holders",
+"file": "round33/lanes/R33B-printers.md",
+"status": "refuted (for these two banks, by their own law and accounts)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R33B-06",
+"type": "claim",
+"text": "The Bank of England's bond buying fund (APF) sent a total of GBP 123.9 billion to the Treasury between 2009 and September 2022. Since October 2022 the Treasury pays the fund each quarter. By the end of the second quarter of 2026 the net was GBP 16.2 billion, so about GBP 107.7 billion has flowed back",
+"file": "round33/lanes/R33B-printers.md",
+"status": "confirmed",
+"as_of": "2026-06-30"
+},
+{
+"id": "R33B-07",
+"type": "claim",
+"text": "The ECB lost EUR 1,254 million in 2025, after EUR 7,944 million in 2024. The loss stays on its balance sheet to be covered by future profits, and there is no profit share for the euro area's national central banks for 2025. The ECB expects to return to profit \"in 2026 or the year after\"",
+"file": "round33/lanes/R33B-printers.md",
+"status": "confirmed",
+"as_of": "2025-12-31"
+},
+{
+"id": "R33B-08",
+"type": "claim",
+"text": "The Bundesbank lost EUR 8.6 billion in 2025, less than half of its 2024 loss. Its accumulated loss is EUR 27.8 billion. Its revaluation reserves were EUR 388 billion at the end of 2025. It expects another loss for 2026 and says it will cover the losses from future profits \"without external assistance\"",
+"file": "round33/lanes/R33B-printers.md",
+"status": "confirmed",
+"as_of": "2025-12-31"
+},
+{
+"id": "R33B-09",
+"type": "claim",
+"text": "Who pays the losses differs by country. In the UK the Treasury pays cash to the fund under its guarantee. In the euro area the losses are carried forward, so governments get no profit share until they are covered. Taxpayers pay in both cases, in the UK directly and in the euro area through missing income",
+"file": "round33/lanes/R33B-printers.md",
+"status": "plausible (the Desk's reading of R33B-06 to R33B-08)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R33B-10",
+"type": "claim",
+"text": "At the end of March 2026 the Bank of Japan's government bonds had a book value of 530.87 trillion yen and a market value of 485.43 trillion, an unrealised loss of 45.44 trillion yen (28.62 trillion a year earlier). Its stock funds (ETFs) had a book value of 37.12 trillion and a market value of 94.19 trillion, an unrealised gain of 57.07 trillion",
+"file": "round33/lanes/R33B-printers.md",
+"status": "confirmed",
+"as_of": "2026-03-31"
+},
+{
+"id": "R33B-11",
+"type": "claim",
+"text": "The stock funds pay the bank's way: their income was 1,740.9 billion yen in the year to March 2026, close to the bank's whole net income of 1,926.3 billion. The bank paid banks 2,710.4 billion yen of interest on their deposits with it",
+"file": "round33/lanes/R33B-printers.md",
+"status": "confirmed",
+"as_of": "2026-03-31"
+},
+{
+"id": "R33B-12",
+"type": "claim",
+"text": "In September 2025 the bank decided to sell its stock funds at about 330 billion yen a year at book value (and its property funds at 5 billion yen), starting January 2026",
+"file": "round33/lanes/R33B-printers.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R33B-13",
+"type": "claim",
+"text": "On 30 October 2026 the bank raised the pace to about 860 billion yen a year at book value (about 2,460 billion at market value, about 0.1% of stock market trading), from January 2027, by a unanimous vote. Its own table puts the years to finish at about 43, against about 112 before",
+"file": "round33/lanes/R33B-printers.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R33B-14",
+"type": "claim",
+"text": "Comic view: at the new pace the last stock fund would be sold around 2070. A child born when the faster sales begin (2027) would be about 43 at the end. The bank may also slow or pause the sales if markets wobble",
+"file": "round33/lanes/R33B-printers.md",
+"status": "confirmed (the bank's own years to finish, the dates are the Desk's arithmetic)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R33B-15",
+"type": "claim",
+"text": "The Bank of Japan raised its policy rate to about 1.5% on 18 December 2026 (7 votes to 2), effective 21 December. In October it had held at 1.25% (8 to 1, the one member against wanted 1.5% then)",
+"file": "round33/lanes/R33B-printers.md",
+"status": "confirmed",
+"as_of": "2026-12-21"
+},
+{
+"id": "R33B-16",
+"type": "claim",
+"text": "In fiscal 2026 (October 2025 to September 2026) the US paid USD 1,051.754 billion of net interest and spent USD 965.160 billion on national defence. In fiscal 2025 the figures were 970.359 and 916.649 billion. Total outlays in fiscal 2026 were USD 7,395.8 billion and receipts 5,403.3 billion",
+"file": "round33/lanes/R33B-printers.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R33B-17",
+"type": "claim",
+"text": "In the first two months of fiscal 2027 (October and November 2026) net interest was USD 210.2 billion and defence USD 205.6 billion. Net interest was about 14% of all federal spending in fiscal 2026 and about 53% of the deficit",
+"file": "round33/lanes/R33B-printers.md",
+"status": "confirmed (record and arithmetic)",
+"as_of": "2026-11-30"
+},
+{
+"id": "R33B-18",
+"type": "claim",
+"text": "Comic view: in fiscal 2026 the US paid about USD 2.9 billion of interest a day, more than its whole defence budget per day (about USD 2.6 billion). Lenders to the government now cost more than the armed forces",
+"file": "round33/lanes/R33B-printers.md",
+"status": "confirmed (arithmetic)",
+"as_of": "2026-09-30"
+},
+{
+"id": "R33B-19",
+"type": "claim",
+"text": "Total US public debt outstanding was USD 40,865.1 billion on 22 December 2026. It passed USD 39 trillion in March 2026 and USD 40 trillion in August 2026 (the dates come from the resolved Polymarket questions)",
+"file": "round33/lanes/R33B-printers.md",
+"status": "confirmed (debt level), plausible (crossing dates from market records)",
+"as_of": "2026-12-22"
+},
+{
+"id": "R33B-20",
+"type": "claim",
+"text": "In the last days of each half year the debt jumps: from 22 to 31 December 2025 it rose USD 135.6 billion (38,378.4 to 38,514.0 billion), and from 22 to 30 June 2026 USD 138.7 billion (39,323.7 to 39,462.4 billion), mostly on the last day, when trust funds are credited with interest and new notes settle. A similar jump from 22 December 2026 would end the year within about USD 5 billion of 41 trillion, so the Desk calls the crossing a coin flip",
+"file": "round33/lanes/R33B-printers.md",
+"status": "plausible (pattern in the official series, the jump is not fixed)",
+"as_of": "2026-12-22"
+},
+{
+"id": "R33B-21",
+"type": "claim",
+"text": "The Bank of England's own analysis: once lower government borrowing costs from its bond buying are counted, the gains \"significantly, or fully\" offset the net payments from the Treasury to the fund over its whole life. So the UK cash flows above are only part of the bill",
+"file": "round33/lanes/R33B-printers.md",
+"status": "plausible (the central bank's own estimate, depends on its assumptions)",
+"as_of": "2026-06-30"
+},
+{
+"id": "R33C-01",
+"type": "claim",
+"text": "Major foreign holders of US Treasuries at the end of October 2026 (USD billion): Japan 1,094.0, UK 944.9, mainland China 558.7, Belgium 503.4, Cayman Islands 490.4, Luxembourg 460.7. All foreign holders 9,326.0, of which foreign official 3,700.7",
+"file": "round33/lanes/R33C-hidden.md",
+"status": "confirmed",
+"as_of": "2026-10-31"
+},
+{
+"id": "R33C-02",
+"type": "claim",
+"text": "The Treasury's own note on the table: the data come mainly from US custodians and dealers, and securities held in custody abroad \"may not be attributed to the actual owners\". So Belgium (home of Euroclear) and Luxembourg (home of Clearstream) can stand for owners elsewhere",
+"file": "round33/lanes/R33C-hidden.md",
+"status": "plausible (the Treasury's warning, the custody link is the Desk's reading)",
+"as_of": "2026-10-31"
+},
+{
+"id": "R33C-03",
+"type": "claim",
+"text": "China's listed holdings fell from USD 695.3 billion (January 2026) to 558.7 billion (October 2026), down about 20% in nine months. Japan's fell from 1,239.3 billion (February) to 1,094.0 billion. Belgium's rose from 451.0 to 503.4 billion",
+"file": "round33/lanes/R33C-hidden.md",
+"status": "confirmed",
+"as_of": "2026-10-31"
+},
+{
+"id": "R33C-04",
+"type": "claim",
+"text": "Federal Reserve staff (15 October 2025): using the funds' own filings to the SEC, Cayman based hedge funds' Treasury holdings grew by about USD 1 trillion after 2022 to USD 1.85 trillion at the end of 2024. The Treasury's table appears to undercount them by about USD 1.4 trillion",
+"file": "round33/lanes/R33C-hidden.md",
+"status": "plausible (staff research on official filings)",
+"as_of": "2024-12-31"
+},
+{
+"id": "R33C-05",
+"type": "claim",
+"text": "The staff note's reason: the funds borrow against their Treasuries in repo deals, and once the bonds move as collateral the reporting chain loses track of who owns them. The trade behind it is the \"basis trade\", a bet on tiny price gaps between bonds and bond futures, done with borrowed money",
+"file": "round33/lanes/R33C-hidden.md",
+"status": "plausible (staff research)",
+"as_of": "2024-12-31"
+},
+{
+"id": "R33C-06",
+"type": "claim",
+"text": "Federal Reserve staff (22 June 2026): from 2023 to September 2025 large hedge funds' gross Treasury positions doubled to USD 4.0 trillion (2.4 trillion long, 1.6 trillion short). Their share of all Treasuries rose from about 4.5% to about 8.5%",
+"file": "round33/lanes/R33C-hidden.md",
+"status": "plausible (staff research)",
+"as_of": "2025-09-30"
+},
+{
+"id": "R33C-07",
+"type": "claim",
+"text": "Treasury's Office of Financial Research (19 August 2026): hedge funds' cash Treasury holdings reached USD 2 trillion at the end of 2025, nearly three times the level five years earlier, while marketable Treasury debt grew 29% to USD 28.9 trillion",
+"file": "round33/lanes/R33C-hidden.md",
+"status": "plausible (official researchers, views their own)",
+"as_of": "2025-12-31"
+},
+{
+"id": "R33C-08",
+"type": "claim",
+"text": "Comic view: by the Fed staff estimate, funds in the Cayman Islands held more Treasuries at the end of 2024 (USD 1.85 trillion) than Japan, the biggest holder in the official table, holds now (1,094.0 billion in October 2026). The dates differ, so this compares size only",
+"file": "round33/lanes/R33C-hidden.md",
+"status": "plausible (arithmetic on an estimate and a record)",
+"as_of": "2026-10-31"
+},
+{
+"id": "R33C-09",
+"type": "claim",
+"text": "Desk reading on belief B4 (hidden holders own much of the US debt): partly true, but the hidden holders the record finds are private funds using borrowed money, not a secret government. The Fed and the Treasury published the gap themselves. The risk they flag is a rush to sell in a panic, not a hidden owner",
+"file": "round33/lanes/R33C-hidden.md",
+"status": "plausible (the Desk's synthesis of R33C-02 to R33C-07)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R33C-10",
+"type": "claim",
+"text": "Russia's National Wealth Fund held 12,889.05 billion roubles at the end of November 2026 (that is, on 1 December), 5.5% of GDP, equal to USD 156.66 billion (Finance Ministry data file of 10 December 2026). The AK&M news agency wrote 12.8895 trillion, 0.45 billion more than the file, most likely a dropped zero (12.88905)",
+"file": "round33/lanes/R33C-hidden.md",
+"status": "confirmed",
+"as_of": "2026-12-01"
+},
+{
+"id": "R33C-11",
+"type": "claim",
+"text": "The fund's ready money (its accounts at the Bank of Russia) at the end of November 2026: 181.12 billion yuan, 132 tonnes of gold and 1.73 billion roubles. The rest of the fund, 9,405.08 billion roubles, sits in other assets (shares, loans, deposits). So the ready money is 3,483.97 billion roubles, about USD 42.3 billion and 1.5% of GDP. The news agency gives the same parts (gold as 131,999.8 kg) but dates them \"1 November\"",
+"file": "round33/lanes/R33C-hidden.md",
+"status": "confirmed",
+"as_of": "2026-12-01"
+},
+{
+"id": "R33C-12",
+"type": "claim",
+"text": "The date check: the ministry's file puts these parts at the end of November 2026, and pricing them at the Bank of Russia's official rates in force from 28 to 30 November (gold 9,466.70 roubles a gram, yuan 12.3270 roubles) gives exactly 3,484.0 billion roubles (gold 1,249.6, yuan 2,232.6, roubles 1.7). At end-October rates the same parts give about 3,567.5 billion. The dollar figure fits too (3,484 divided by 42.346 is 82.27 roubles a dollar, against the official 82.2732). So \"1 November\" in the agency's text is a slip",
+"file": "round33/lanes/R33C-hidden.md",
+"status": "confirmed (official file and official rates)",
+"as_of": "2026-12-01"
+},
+{
+"id": "R33C-13",
+"type": "claim",
+"text": "The ready money over time (the fund's total minus its other assets, ministry file): 9,693.5 billion roubles at the end of March 2022, 2,843.0 at the end of May 2025 (the lowest since mid 2019), 4,085.0 at the end of 2025, 3,998.0 at the end of August 2026, 3,578.5 at the end of October and 3,484.0 at the end of November 2026. In roubles it is about a third of the March 2022 level. The news figures for these dates (seen in search summaries) all match the file",
+"file": "round33/lanes/R33C-hidden.md",
+"status": "confirmed (arithmetic on the official file)",
+"as_of": "2026-12-01"
+},
+{
+"id": "R33C-14",
+"type": "claim",
+"text": "In mid 2025 economists at two Moscow institutes (RANEPA and the Gaidar Institute) warned that the ready money could run out in 2026 if oil stayed low and the rouble strong, and a deputy finance minister said the fund was enough to handle \"significant risks\" (news, seen in search summaries). The warnings did not come true: 3,484.0 billion roubles remained at the end of November 2026 (R33C-13)",
+"file": "round33/lanes/R33C-hidden.md",
+"status": "unverified (the warnings as relayed in news summaries, the institutes' papers were not opened)",
+"as_of": "2026-12-01"
+},
+{
+"id": "R33C-15",
+"type": "claim",
+"text": "The European Council (December 2025): Russia's assets \"will remain immobilised\" until Russia ends the war and pays for the damage. The EU used an emergency article (122) to freeze them on a lasting basis, and agreed a EUR 90 billion loan to Ukraine for 2026 and 2027 from EU borrowing, to be repaid by Ukraine only once reparations are received",
+"file": "round33/lanes/R33C-hidden.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R33C-16",
+"type": "claim",
+"text": "Most of the frozen money sits at Euroclear in Belgium. Search summaries of its results give EUR 202 billion of sanctioned Russian assets at the end of June 2026 (balance sheet EUR 241 billion) and EUR 204 billion at the end of September. Euroclear's own page refused the download",
+"file": "round33/lanes/R33C-hidden.md",
+"status": "unverified (search summaries only, BLK-011)",
+"as_of": "2026-09-30"
+},
+{
+"id": "R33C-17",
+"type": "claim",
+"text": "Does Russia still count the frozen money in its official reserves? A data site says yes. The Bank of Russia's own method note refused the download, so the Desk cannot confirm it. Round 31 left this open and it stays open",
+"file": "round33/lanes/R33C-hidden.md",
+"status": "unverified (BLK-017)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R33C-18",
+"type": "claim",
+"text": "Desk reading on belief B5 (Russia's war chest is running out): overstated. The ready part fell by about two thirds since April 2022 and is down to about 1.5% of GDP. But it did not hit zero, the ministry still sells yuan and gold from it, and the fund's other 9.4 trillion roubles (shares, loans, deposits at the state bank VEB) are hard to spend quickly",
+"file": "round33/lanes/R33C-hidden.md",
+"status": "plausible (the Desk's synthesis of R33C-10 to R33C-14)",
+"as_of": "2026-12-01"
+},
+{
+"id": "R33C-19",
+"type": "claim",
+"text": "China's Finance Ministry (8 November 2024): at the end of 2023 total government debt was 85 trillion yuan, 67.5% of GDP: national bonds 30 trillion, official local debt 40.7 trillion and hidden local debt 14.3 trillion",
+"file": "round33/lanes/R33C-hidden.md",
+"status": "confirmed",
+"as_of": "2023-12-31"
+},
+{
+"id": "R33C-20",
+"type": "claim",
+"text": "The swap plan approved on 8 November 2024: a 6 trillion yuan increase in the local debt limit to swap out hidden debt, plus 0.8 trillion a year for five years from special bonds (4 trillion), while 2 trillion of slum renewal debt due in 2029 or later is paid as contracted. Hidden debt to digest before 2028 falls from 14.3 to 2.3 trillion, and the ministry expects about 600 billion yuan of interest savings over five years",
+"file": "round33/lanes/R33C-hidden.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R33C-21",
+"type": "claim",
+"text": "The State Council's report for 2024 (September 2025, Wikisource copy): at the end of 2024 government debt including hidden debt was 92.6 trillion yuan: national bonds 34.6 trillion, official local debt 47.5 trillion, hidden local debt 10.5 trillion. Official debt was 60.9% of GDP (134.9 trillion yuan), 68.7% with the hidden debt",
+"file": "round33/lanes/R33C-hidden.md",
+"status": "plausible (official report, copy on a volunteer site)",
+"as_of": "2024-12-31"
+},
+{
+"id": "R33C-22",
+"type": "claim",
+"text": "The State Council's report for 2025 (given to the legislature's standing committee on 25 August 2026, Wikisource copy): at the end of 2025 government debt including hidden debt was 102.5 trillion yuan: national bonds 41.2 trillion, official local debt 54.8 trillion, hidden local debt 6.5 trillion. Official debt was 68.5% of GDP (140.2 trillion yuan), 73.2% with the hidden debt",
+"file": "round33/lanes/R33C-hidden.md",
+"status": "plausible (official report, copy on a volunteer site)",
+"as_of": "2025-12-31"
+},
+{
+"id": "R33C-23",
+"type": "claim",
+"text": "Comic view, the disappearing debt: from the end of 2023 to the end of 2025 hidden local debt fell 7.8 trillion yuan (14.3, then 10.5, then 6.5). Over the same two years official local debt rose 14.1 trillion (40.7, 47.5, 54.8), national bonds 11.2 trillion (30, 34.6, 41.2) and total government debt 17.5 trillion (85, 92.6, 102.5). The hidden debt mostly moved onto the official books",
+"file": "round33/lanes/R33C-hidden.md",
+"status": "plausible (arithmetic on official figures, 2024 and 2025 from copies)",
+"as_of": "2025-12-31"
+},
+{
+"id": "R33C-24",
+"type": "claim",
+"text": "In the same 2024 briefing the ministry compared debt ratios for the end of 2023: G20 average 118.2%, G7 average 123.4%, Japan 249.7%, Italy 134.6%, US 118.7%, France 109.9%, Canada 107.5%, UK 100%, Germany 62.7%, China 67.5%",
+"file": "round33/lanes/R33C-hidden.md",
+"status": "plausible (official comparison)",
+"as_of": "2023-12-31"
+},
+{
+"id": "R33C-25",
+"type": "claim",
+"text": "Desk reading on belief B6 (China hides a large debt): the hidden part is shrinking by China's own count, and the government now publishes it. Wider measures that add more borrowing by local government companies give larger totals. The Desk did not open such a measure this round (the IMF site refused downloads, BLK-013), so that part is not graded",
+"file": "round33/lanes/R33C-hidden.md",
+"status": "speculative (no record for the wider measure this round)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R33C-26",
+"type": "claim",
+"text": "The fund held no gold before June 2021. Its gold reached 405.71 tonnes in July 2021, rose to a peak of 554.91 tonnes from May to December 2022, and was 132 tonnes at the end of November 2026, so about 423 tonnes, more than three quarters of the peak, left the fund. Euros (38.56 billion at the end of March 2022) and pounds (4.18 billion) went to zero, and yuan fell from 226.78 billion to 181.12 billion. In 2022 to 2024 central banks elsewhere bought more than 1,000 tonnes of gold a year (R33A-16)",
+"file": "round33/lanes/R33C-hidden.md",
+"status": "confirmed (arithmetic on the official file)",
+"as_of": "2026-12-01"
+},
+{
+"id": "R33D-01",
+"type": "claim",
+"text": "Fichtner, Heemskerk and Garcia-Bernardo (2017, Business and Politics): BlackRock, Vanguard and State Street \"together constitute the largest shareholder in 88 percent of the S&P 500 firms\"",
+"file": "round33/lanes/R33D-owners.md",
+"status": "plausible (peer reviewed study, data from 2015 and 2016)",
+"as_of": "2016"
+},
+{
+"id": "R33D-02",
+"type": "claim",
+"text": "The same study finds that the three vote in a coordinated way, \"generally vote with management, except at director (re-)elections\", and may also use \"hidden power\" through private talks with company managers",
+"file": "round33/lanes/R33D-owners.md",
+"status": "plausible (peer reviewed study)",
+"as_of": "2016"
+},
+{
+"id": "R33D-03",
+"type": "claim",
+"text": "Fact checks and business schools add context: the three hold the shares for their fund clients and earn fees, not the companies' profits (CNBC). Their combined stake in the average S&P 500 company rose from about 7% in 2007 to more than a fifth (IMD), or about a quarter (Wharton). A fact checker in Australia rated a viral claim that two firms own everything false",
+"file": "round33/lanes/R33D-owners.md",
+"status": "plausible (search summaries of several outlets)",
+"as_of": "2024"
+},
+{
+"id": "R33D-04",
+"type": "claim",
+"text": "BlackRock ran about USD 15.49 trillion of client money at the end of September 2026, up from 13.46 trillion a year earlier, with USD 205.5 billion of new client money in the third quarter. About USD 6.36 trillion sat in its exchange traded funds (news reports of its results)",
+"file": "round33/lanes/R33D-owners.md",
+"status": "plausible (company results relayed in news, the company's page was not opened)",
+"as_of": "2026-09-30"
+},
+{
+"id": "R33D-05",
+"type": "claim",
+"text": "Desk reading on belief B7 (a few firms own everything): mixed. \"Own\" is wrong: the firms run other people's savings and cannot keep the profits. \"Control\" is partly right: they cast the votes, they are the largest holder in most big US companies and they talk to managers in private. The question for policy is voting power, not wealth",
+"file": "round33/lanes/R33D-owners.md",
+"status": "plausible (the Desk's synthesis of R33D-01 to R33D-04)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R33D-06",
+"type": "claim",
+"text": "Norway's state fund was worth 22,014 billion kroner at the end of September 2026: equities 15,875 billion (72.1%), bonds 25.8%, unlisted property 1.6%, renewable energy 0.5%",
+"file": "round33/lanes/R33D-owners.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R33D-07",
+"type": "claim",
+"text": "The fund holds shares in about 7,100 companies and on average owns 1.5% of all listed companies in the world. It may not own more than 10% of any listed company (property companies aside)",
+"file": "round33/lanes/R33D-owners.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R33D-08",
+"type": "claim",
+"text": "Of the fund's 22,014 billion kroner, 14,932 billion (about 68%) is return on its investments, 5,589 billion is money paid in by the government and 1,493 billion came from currency moves",
+"file": "round33/lanes/R33D-owners.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R33D-09",
+"type": "claim",
+"text": "Comic view, Norway's slice: at 9.9777 kroner a dollar (Fed rate of 18 December 2026) the fund is worth about USD 2.21 trillion. If all the world's listed companies were 100 cakes, Norway would own one and a half of them, cut into 7,100 thin slices",
+"file": "round33/lanes/R33D-owners.md",
+"status": "confirmed (arithmetic)",
+"as_of": "2026-12-18"
+},
+{
+"id": "R33D-10",
+"type": "claim",
+"text": "The World Economic Forum's board chose Larry Fink (head of BlackRock) and André Hoffmann (vice chair of Roche) as interim co-chairs on 15 August 2025, after the interim chair Peter Brabeck-Letmathe stepped down. The board said it had finished an investigation of claims made by anonymous whistleblowers. Its 2025 to 2026 annual report lists the two as co-chairs",
+"file": "round33/lanes/R33D-owners.md",
+"status": "plausible (the forum's own statements, seen only in search summaries, BLK-016)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R33D-11",
+"type": "claim",
+"text": "In February 2026 the co-chairs named Alois Zwinggi interim President and Chief Executive of the forum",
+"file": "round33/lanes/R33D-owners.md",
+"status": "plausible (search summary of the forum's press statement)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R33D-12",
+"type": "claim",
+"text": "The link in plain sight: the head of the biggest fund firm (R33D-04) co-chairs the best known private forum (R33D-10). This is a public fact, not a leak. It shows how close the largest pools of money sit to the forum where leaders meet",
+"file": "round33/lanes/R33D-owners.md",
+"status": "plausible (joins two public facts, both from search summaries)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R33D-13",
+"type": "claim",
+"text": "The forum's \"Great Reset\" was a real set of policy ideas it promoted in 2020. PolitiFact rated the claim that it is a secret plot to build a world government false, and Full Fact calls such claims a conspiracy theory. A Canadian news check notes that fair criticism of the forum's elite influence was mixed into the conspiracy versions",
+"file": "round33/lanes/R33D-owners.md",
+"status": "plausible (fact checkers, search summaries)",
+"as_of": "2024"
+},
+{
+"id": "R33D-14",
+"type": "claim",
+"text": "Desk reading on belief B8 (a private forum runs the world): not supported as stated. The forum can invite, talk and publish, but it cannot pass laws, tax or print money. It is best read as a club where the heads of the largest money pools and political leaders meet, which is influence, not rule",
+"file": "round33/lanes/R33D-owners.md",
+"status": "plausible (the Desk's reading, the forum's own pages were refused)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R33D-15",
+"type": "claim",
+"text": "Currencies against the US dollar from 28 December 2007 to 18 December 2026 (Fed H.10, Bank of Russia for the rouble on 29 December 2007 and 19 December 2026): Swiss franc up 29.9%, Singapore dollar up 11.1%, yuan up 9.0%, Australian dollar down 25.9%, euro down 27.3%, yen down 30.1%, Canadian dollar down 32.1%, pound down 35.8%, rouble down 70.6%",
+"file": "round33/lanes/R33D-owners.md",
+"status": "confirmed (arithmetic on market rates)",
+"as_of": "2026-12-19"
+},
+{
+"id": "R33D-16",
+"type": "claim",
+"text": "Government debt to GDP, 2007 against 2026 (IMF, Round 31 record): China 28.8% to 104.4% (3.6 times), UK 43.1% to 102.0% (2.4 times), Russia 8% to 19.3% (2.4 times), US 65% to 126.8% (2.0 times), France 65.5% to 118.5% (1.8 times), Canada 67.2% to 115.6% (1.7 times), Japan 150.4% to 199.4% (1.3 times), Italy 103.5% to 137.9% (1.3 times), Germany 63.7% to 64.6% (about flat)",
+"file": "round33/lanes/R33D-owners.md",
+"status": "confirmed (IMF estimates saved in Round 31)",
+"as_of": "2026"
+},
+{
+"id": "R33D-17",
+"type": "claim",
+"text": "Desk answer to Q16, who changed most since 2007: China in debt (ratio 3.6 times) and in money creation (the largest central bank balance sheet, Round 31). Russia in its currency (down 71% against the dollar, 93% against gold) and in the loss of access to its frozen reserves. Among the G7 printers the UK (debt 2.4 times, the pound lost the most of any G7 currency against gold). Germany least (debt about flat, the euro in the middle). The US changed most in size: its debt passed USD 40 trillion in 2026",
+"file": "round33/lanes/R33D-owners.md",
+"status": "plausible (the Desk's synthesis of R33A-11, R33D-15, R33D-16 and R33B-19)",
+"as_of": "2026-12-24"
+},
+{
 "id": "R4A-01",
 "type": "claim",
 "text": "COFER Q2 2026 allocated shares: USD 56.70%, EUR 20.60%, JPY 4.96%, GBP 4.57%, CAD 2.47%, AUD 2.25%, CNY 2.11%, CHF 0.27%, other 6.06%. Total FX reserves $13.2T. USD was 70.8% in 2000",
@@ -28392,6 +29094,118 @@
 "status": "open"
 },
 {
+"id": "P33-01",
+"type": "prediction",
+"text": "Total US public debt outstanding reaches USD 41 trillion on any day up to 31 December 2026 (Treasury's Debt to the Penny).",
+"file": "round33/prereg.json",
+"date": "2026-12-31",
+"status": "open"
+},
+{
+"id": "P33-02",
+"type": "prediction",
+"text": "The Bank of Japan leaves its policy rate unchanged (around 1.5%) at the meeting ending 22 January 2027.",
+"file": "round33/prereg.json",
+"date": "2027-01-22",
+"status": "open"
+},
+{
+"id": "P33-03",
+"type": "prediction",
+"text": "The ECB leaves its key interest rates unchanged at its monetary policy meeting of 4 February 2027.",
+"file": "round33/prereg.json",
+"date": "2027-02-04",
+"status": "open"
+},
+{
+"id": "P33-04",
+"type": "prediction",
+"text": "The CME gold future for the active month (February 2027) settles at or below USD 3,500 an ounce on any trading day up to 31 December 2026.",
+"file": "round33/prereg.json",
+"date": "2026-12-31",
+"status": "open"
+},
+{
+"id": "P33-05",
+"type": "prediction",
+"text": "Russia rejoins the G7 (making it the G8 again) before 1 January 2027.",
+"file": "round33/prereg.json",
+"date": "2026-12-31",
+"status": "open"
+},
+{
+"id": "P33-06",
+"type": "prediction",
+"text": "The ready money (liquid assets) of Russia's National Wealth Fund on 1 January 2027 is below 3.4 trillion roubles, as published by Russia's Finance Ministry.",
+"file": "round33/prereg.json",
+"date": "2027-01-20",
+"status": "open"
+},
+{
+"id": "P33-07",
+"type": "prediction",
+"text": "The ECB reports a profit (not a loss) for the year 2026 in its annual accounts.",
+"file": "round33/prereg.json",
+"date": "2027-02-26",
+"status": "open"
+},
+{
+"id": "P33-08",
+"type": "prediction",
+"text": "The Bundesbank's result for 2026 is a loss smaller than EUR 8.6 billion, or a profit.",
+"file": "round33/prereg.json",
+"date": "2027-03-05",
+"status": "open"
+},
+{
+"id": "P33-09",
+"type": "prediction",
+"text": "Mainland China's holdings of US Treasuries for November 2026 in the Treasury's TIC table are below October's USD 558.7 billion.",
+"file": "round33/prereg.json",
+"date": "2027-01-20",
+"status": "open"
+},
+{
+"id": "P33-10",
+"type": "prediction",
+"text": "US net interest exceeds national defence outlays for October to December 2026 (fiscal 2027 to date) in the Monthly Treasury Statement for December 2026.",
+"file": "round33/prereg.json",
+"date": "2027-01-14",
+"status": "open"
+},
+{
+"id": "P33-11",
+"type": "prediction",
+"text": "The Cayman Islands' holdings of US Treasuries in the Treasury's table for November 2026 are higher than October's USD 490.4 billion.",
+"file": "round33/prereg.json",
+"date": "2027-01-20",
+"status": "open"
+},
+{
+"id": "P33-12",
+"type": "prediction",
+"text": "Russia's central bank assets frozen in the EU stay immobilised up to 30 June 2027 (no EU decision releases them).",
+"file": "round33/prereg.json",
+"date": "2027-06-30",
+"status": "open"
+},
+{
+"id": "P33-13",
+"type": "prediction",
+"text": "China's State Council report on government debt for 2026 puts hidden local government debt at the end of 2026 below 4 trillion yuan.",
+"file": "round33/prereg.json",
+"date": "2027-09-30",
+"status": "open"
+},
+{
+"id": "P33-14",
+"type": "prediction",
+"text": "BlackRock reports assets under management above USD 15 trillion at the end of 2026.",
+"file": "round33/prereg.json",
+"date": "2027-01-20",
+"status": "open"
+},
+{
 "id": "P5-01",
 "type": "prediction",
 "text": "FOMC holds the target range at 3.75% to 4.00%",
@@ -33469,6 +34283,46 @@
 "plan_version": "6.0"
 },
 {
+"id": "D-33-01",
+"type": "decision",
+"text": "Gold prices in US dollars come from the Bank of Russia's daily accounting prices divided by its official dollar rate. For the end of 2000 the Desk uses the middle of the bank's buy and sell prices. Why: The London price page refused downloads (BLK-010, not retried). The Bank of Russia's series is an official daily record that can be recomputed from a saved file. The 2000 figure sits about 2.5% under the London price, which moves the loss figures by under one point, and the lanes say so",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-33-02",
+"type": "decision",
+"text": "Only one prediction in Round 33 differs from a market by 10 points or more (P33-01, US debt reaching USD 41 trillion by 31 December, Desk 55 against a last trade of 6.7). The four other priced predictions sit within 7 points of their markets. The round records this in ROUND.json instead of inventing a second gap. Why: R-DISAGREE asks for reasoned gaps where the Desk really differs from markets. Manufacturing a gap to meet a count would make the Desk less honest",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-33-03",
+"type": "decision",
+"text": "The first draft of P33-11 repeated P31-02 (China's gold at the end of December). It was replaced before registering by a new question on the Cayman Islands' Treasury holdings in the November table. Why: The resolution scan showed the overlap, the same slip as P32-13 in Round 32. One event should be scored once",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-33-04",
+"type": "decision",
+"text": "The Desk dates the parts of Russia's National Wealth Fund (181.12 billion yuan, 132 tonnes of gold) to 1 December 2026, from the Finance Ministry's own data file and a check at the Bank of Russia's own rates, not by choosing between two news reports. Why: At the rates in force from 28 to 30 November the parts add up to exactly 3,484.0 billion roubles, the reported total. At end-October rates they give 3,567.5. The ministry's data file, saved later in the round, puts the same parts in its column for November (end of month). Official records settle a date slip that the reports could not",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-33-05",
+"type": "decision",
+"text": "From Round 34 the Desk downloads records with plain curl commands, one record per command, instead of a helper script. Why: The session scorecard counts a download only when the command itself names the download tool. Round 33 used a helper, so the scorecard saw 7 of its downloads while the records index holds 51 (43 primary). The full count is reported in VERIFY_R33.md, and the scorecard figure is a lower bound",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -33587,6 +34441,22 @@
 "file": "vault/blocked.jsonl",
 "status": "waiting on owner",
 "url": "https://www.mofa.go.jp/ (j_us_rekishi.pdf, a history of Japan and US relations)"
+},
+{
+"id": "BLK-016",
+"type": "blocked_source",
+"text": "The World Economic Forum's own statement naming its co-chairs and its leadership and governance page. Search summaries of the forum's own pages and of news reports",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://www.weforum.org/ (August 2025 statement of the interim co-chairs, Annual Report 2025-2026 leadership page)"
+},
+{
+"id": "BLK-017",
+"type": "blocked_source",
+"text": "The Bank of Russia's answers on frozen reserves and its method note for reserve statistics. Search summaries (an encyclopedia entry and a data aggregator). The question stays open",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://cbr.ru/faq/w_fin_sector and https://cbr.ru/StaticHtml/File/105133/mra_m.pdf"
 },
 {
 "id": "plan-5.4",
@@ -33747,6 +34617,11 @@
 "to": "round32"
 },
 {
+"from": "REQ-022",
+"rel": "fed",
+"to": "round33"
+},
+{
 "from": "REQ-004",
 "rel": "contains",
 "to": "SRC-004A"
@@ -33800,6 +34675,11 @@
 "from": "REQ-021",
 "rel": "contains",
 "to": "SRC-021B"
+},
+{
+"from": "REQ-022",
+"rel": "contains",
+"to": "SRC-022A"
 },
 {
 "from": "L1-01",
@@ -44887,6 +45767,431 @@
 "to": "round32"
 },
 {
+"from": "R33A-01",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33A-02",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33A-03",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33A-04",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33A-05",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33A-06",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33A-07",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33A-08",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33A-09",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33A-10",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33A-11",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33A-12",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33A-13",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33A-14",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33A-15",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33A-16",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33A-17",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33A-18",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33A-19",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33A-20",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33A-21",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33B-01",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33B-02",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33B-03",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33B-04",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33B-05",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33B-06",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33B-07",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33B-08",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33B-09",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33B-10",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33B-11",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33B-12",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33B-13",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33B-14",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33B-15",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33B-16",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33B-17",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33B-18",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33B-19",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33B-20",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33B-21",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33C-01",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33C-02",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33C-03",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33C-04",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33C-05",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33C-06",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33C-07",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33C-08",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33C-09",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33C-10",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33C-11",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33C-12",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33C-13",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33C-14",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33C-15",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33C-16",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33C-17",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33C-18",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33C-19",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33C-20",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33C-21",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33C-22",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33C-23",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33C-24",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33C-25",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33C-26",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33D-01",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33D-02",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33D-03",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33D-04",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33D-05",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33D-06",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33D-07",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33D-08",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33D-09",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33D-10",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33D-11",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33D-12",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33D-13",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33D-14",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33D-15",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33D-16",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "R33D-17",
+"rel": "in",
+"to": "round33"
+},
+{
 "from": "R4A-01",
 "rel": "in",
 "to": "round4"
@@ -51000,6 +52305,76 @@
 "from": "P32-14",
 "rel": "in",
 "to": "round32"
+},
+{
+"from": "P33-01",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "P33-02",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "P33-03",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "P33-04",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "P33-05",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "P33-06",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "P33-07",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "P33-08",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "P33-09",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "P33-10",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "P33-11",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "P33-12",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "P33-13",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "P33-14",
+"rel": "in",
+"to": "round33"
 },
 {
 "from": "P5-01",
@@ -58347,6 +59722,126 @@
 "to": "R32D-06"
 },
 {
+"from": "D-33-01",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "D-33-01",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-33-01",
+"rel": "relied_on",
+"to": "R-OPEN-SOURCE-ETHICS"
+},
+{
+"from": "D-33-01",
+"rel": "used",
+"to": "R33A-10"
+},
+{
+"from": "D-33-01",
+"rel": "used",
+"to": "R33A-11"
+},
+{
+"from": "D-33-01",
+"rel": "used",
+"to": "R33A-12"
+},
+{
+"from": "D-33-02",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "D-33-02",
+"rel": "relied_on",
+"to": "R-DISAGREE"
+},
+{
+"from": "D-33-02",
+"rel": "relied_on",
+"to": "R-MARKET-ODDS"
+},
+{
+"from": "D-33-02",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-33-02",
+"rel": "used",
+"to": "R33B-20"
+},
+{
+"from": "D-33-02",
+"rel": "used",
+"to": "R33A-10"
+},
+{
+"from": "D-33-03",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "D-33-03",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-33-03",
+"rel": "used",
+"to": "R33C-01"
+},
+{
+"from": "D-33-03",
+"rel": "used",
+"to": "R33C-04"
+},
+{
+"from": "D-33-04",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "D-33-04",
+"rel": "relied_on",
+"to": "R-DEPTH"
+},
+{
+"from": "D-33-04",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-33-04",
+"rel": "used",
+"to": "R33C-10"
+},
+{
+"from": "D-33-04",
+"rel": "used",
+"to": "R33C-11"
+},
+{
+"from": "D-33-04",
+"rel": "used",
+"to": "R33C-12"
+},
+{
+"from": "D-33-05",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "D-33-05",
+"rel": "relied_on",
+"to": "R-ROUND-GATE"
+},
+{
 "from": "REQ-008",
 "rel": "waits_on",
 "to": "BLK-001"
@@ -58420,6 +59915,16 @@
 "from": "REQ-021",
 "rel": "waits_on",
 "to": "BLK-015"
+},
+{
+"from": "REQ-022",
+"rel": "waits_on",
+"to": "BLK-016"
+},
+{
+"from": "REQ-022",
+"rel": "waits_on",
+"to": "BLK-017"
 }
 ]
 }

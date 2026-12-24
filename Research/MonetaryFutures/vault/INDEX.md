@@ -6,18 +6,18 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 
 | kind | count |
 |---|---|
-| blocked_source | 15 |
-| claim | 3330 |
-| decision | 101 |
+| blocked_source | 17 |
+| claim | 3415 |
+| decision | 106 |
 | plan_version | 1 |
-| prediction | 182 |
+| prediction | 196 |
 | price | 322 |
-| request | 21 |
+| request | 22 |
 | review | 185 |
-| round | 35 |
+| round | 36 |
 | rule | 43 |
-| source | 11 |
-| links | 4965 |
+| source | 12 |
+| links | 5092 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
@@ -33,6 +33,8 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 - BLK-012 (waiting on owner): The official 2026 Bilderberg participant list and the meeting's own description of its rules. Ask: Only if you want the count of office holders: open bilderbergmeetings.org, Participants 2026, and send the list. The Desk will count public office holders only
 - BLK-013 (waiting on owner): The IMF's October 2025 World Economic Outlook tables (China's 2026 current account forecast) and the External Sector Report tables on the yuan. Ask: Only if you want the old forecast checked: open the IMF's October 2025 World Economic Outlook, Statistical Appendix, table on current account balances, and send China's row for 2026
 - BLK-015 (waiting on owner): Japan's foreign ministry file on the 1981 voluntary limit on car exports to the US. Ask: Only if you want the primary text: open the ministry's history file and send the page on the 1981 car agreement
+- BLK-016 (waiting on owner): The World Economic Forum's own statement naming its co-chairs and its leadership and governance page. Ask: Only if you want the primary text: open the forum's August 2025 statement and send it
+- BLK-017 (waiting on owner): The Bank of Russia's answers on frozen reserves and its method note for reserve statistics. Ask: Only if you want the answer: open the Bank of Russia's method note for international reserves and send the part on blocked assets
 
 ## Rule-change sweep: decisions to re-check
 

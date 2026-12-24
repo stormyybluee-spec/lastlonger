@@ -1,0 +1,34 @@
+# Round 33 red team: attack on the four lanes, the answers file, the predictions and the cards
+
+Red team, Round 33, written 2026-12-24. One agent covering the voices below (PLAN 4.1, Standard tier). The same agent wrote the lanes, which makes this a weaker check than an independent red team. Inputs read: round33/BRIEF_R33.md, REQS_R33.md, the four lane files, VERIFY_R33.md, QUESTIONS_R33.md, prereg.json, r33_data.json and site/r33_odds.json. General education, not advice.
+
+## Verdict
+
+Ready to register after fixes. The numbers are strong (24 recomputed checks and 76 quotes found word for word in the saved records, see VERIFY_R33.md). The biggest risk in a round about "inner circles" is tone: a reader can take a public fact (the head of the biggest fund firm co-chairs Davos) as proof of a hidden plot, or the Desk can sound like it is clearing powerful people. The cards state both what the record shows and what it does not. The second risk was a strong claim from weak data, for example "Cayman funds are bigger than Japan", which mixes an estimate for 2024 with a table for 2026. It is now marked as a size comparison only. Gaps that stay as stated gaps: whether Russia counts its frozen money in its reserves, Euroclear's own figures, the forum's own pages and a wider measure of China's debt.
+
+## Findings
+
+| finding | voice | where | attack | severity | fix | status |
+|---|---|---|---|---|---|---|
+| RT-01 | Conspiracy reader | R33D-12, card on the forum | "The head of BlackRock runs Davos. That proves the inner circle runs the world." | high | The card says what the link is (two public roles held by one person) and what it is not (no record of the forum making laws or deciding policy). R33D-14 gives the forum's real powers | fixed |
+| RT-02 | Establishment defender | R33D-05, R33C-09 | "The Desk calls hedge funds 'hidden holders'. That is a loaded word for ordinary custody." | medium | The text now says the Fed and the Treasury published the gap themselves, and that "hidden" means the official table does not show them, not that anyone hid them | fixed |
+| RT-03 | Statistician | R33C-08 | Comparing Cayman funds at the end of 2024 (estimate) with Japan in October 2026 (table) mixes dates and methods | medium | The row says the dates differ and it compares size only. The card repeats this | fixed |
+| RT-04 | Statistician | R33A-10, R33A-11 | Gold prices come from the Bank of Russia's accounting prices, not the London price. Is the dollar figure biased? | medium | The lane explains the method and that the 2000 figure is about 2.5% under London. The loss figures move by under one point with that gap. London's site refused downloads (BLK-010) | kept (method stated) |
+| RT-05 | Russia analyst | R33C-11, R33C-12 | The agency's text says "1 November" for the parts of the fund. Which date is right? | high | The Desk priced the holdings with the Bank of Russia's own rates: exactly 3,484.0 billion at end-November rates, 3,567.5 at end-October rates. The Finance Ministry's own data file, saved later in the round, puts the same parts at the end of November. Dated 1 December, the slip is named | fixed |
+| RT-06 | Russia analyst | R33C-18, B5 | "Two thirds gone" ignores that the fund also earns and gets new money in good years | low | R33C-18 says the fund did not hit zero, the ministry sells and buys, and the other 9.4 trillion roubles exist but are hard to spend | kept |
+| RT-07 | China analyst | R33C-23 | "Hidden debt moved onto the books" could suggest the swap was a trick. The aim was lower interest and less risk | medium | The card now says the swap turned costly hidden loans into cheaper official bonds (about 600 billion yuan of interest saved over five years, ministry figure), and that the total still rose | fixed |
+| RT-08 | China analyst | R33C-25 | Wider measures of local government company debt are much larger. Leaving them out flatters China | medium | R33C-25 says such measures exist, were not opened this round (the IMF refused downloads) and are not graded. Status speculative | kept (stated gap) |
+| RT-09 | Central banker | R33B-09 | "Taxpayers pay quietly" sounds like a scandal. The payments follow published agreements | medium | The card says the payments are published and follow agreements, and that the same funds paid the Treasury in earlier years | fixed |
+| RT-10 | Japan specialist | R33B-14 | "Selling until 2070" assumes the pace never changes. The bank can change it | low | The card says "at today's pace" and that the bank already changed the pace once (from 330 to 860 billion yen a year) | fixed |
+| RT-11 | Market trader | P33-01 | Desk 55 against a last trade of 6.7 is a big call on a market the Desk calls thin | high | The why_differ gives the evidence (two year-end jumps of 135.6 and 138.7 billion, 134.9 needed) and what would make it wrong (bill paydowns, a smaller jump). The bid and ask are shown | kept |
+| RT-12 | Market trader | P33-04 | The first draft treated the gold market as "settles at or below" without checking the rule | medium | Rule read from the saved record: official CME settlement of the active month only. The Desk's odds were recomputed from that price level | fixed |
+| RT-13 | Wealth researcher | R33A-01 to R33A-07 | UBS figures are model estimates, not counts of people. Calling 59% of the world's USD 5 to 100 million adults "in the US" sounds exact | medium | Status plausible, with "estimate" in the cards. The 59% is UBS's table divided, not a census | kept |
+| RT-14 | Gold bug | R33A-18, B3 | "Gold did not replace the dollar" ignores 25 months of Chinese buying and record central bank demand | medium | R33A-16 and R33A-17 keep the buying in view. The verdict is about the stock (Treasuries ahead again by June 2026), not the flow | kept |
+| RT-15 | Dollar bear | Q16 | The "changed most" answer leaves out the US, whose debt passed USD 40 trillion | low | R33D-17 adds that the US changed most in size | fixed |
+| RT-16 | Plain-language editor | all cards | Words like "custody", "repo", "basis trade" and "statutory" are hard for 18-year-old readers | medium | Each is explained in one sentence where it first appears (lane section 2 and the card text) | fixed |
+| RT-17 | Privacy officer | R33D-10 to R33D-12 | Naming people at the forum | low | Only public office holders in their public roles are named (D-31-04). No private persons, no leaks, no nicknames | no change |
+| RT-18 | Ethics reviewer | the whole round | Does any card blame a nation, faith or group for the debt or the printing? | high | Read through: cards describe institutions and numbers, not peoples. Verdicts on beliefs are about evidence | no change |
+
+## Voices used
+
+Conspiracy reader, establishment defender, statistician, Russia analyst, China analyst, central banker, Japan specialist, market trader, wealth researcher, gold bug, dollar bear, plain-language editor, privacy officer, ethics reviewer (14 voices).

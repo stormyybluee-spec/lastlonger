@@ -4,7 +4,7 @@ Built 2026-12-24 from the Desk's dated records (the Plan log, the request index 
 
 ## 2027 Q1 (January to March 2027), coming next
 
-Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the quarter and not yet scored: 47.
+Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the quarter and not yet scored: 56.
 
 ### Predictions due
 
@@ -20,10 +20,16 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 | P32-01 | 2027-01-14 | 97 | China's goods trade surplus for all of 2026, in US dollars as published by China's customs office in January 2027, is larger than its surplus for 2025. |
 | P32-02 | 2027-01-14 | 92 | China's goods exports for all of 2026, in US dollars as published by China's customs office in January 2027, are above USD 4.5 trillion. |
 | P32-13 | 2027-01-14 | 70 | China's exports in December 2026, in US dollars as reported by customs, are at least 20% higher than in December 2025. |
+| P33-10 | 2027-01-14 | 85 | US net interest exceeds national defence outlays for October to December 2026 (fiscal 2027 to date) in the Monthly Treasury Statement for December 2026. |
 | P24-07 | 2027-01-15 | 65 | ICE Brent front month (the March 2027 contract) settles at 85.00 dollars or more on 15 January 2027 |
 | P32-06 | 2027-01-15 | 97 | China's household loans fall over the whole of 2026, in the People's Bank of China's financial statistics for December 2026. |
 | P32-12 | 2027-01-19 | 95 | China's retail sales for all of 2026 grow less than 1.5% on 2025 (National Bureau of Statistics, January 2027). |
 | P24-11 | 2027-01-20 | 60 | Malaysia's December 2026 total exports in ringgit are up 60% or more on December 2025 |
+| P33-06 | 2027-01-20 | 25 | The ready money (liquid assets) of Russia's National Wealth Fund on 1 January 2027 is below 3.4 trillion roubles, as published by Russia's Finance Ministry. |
+| P33-09 | 2027-01-20 | 65 | Mainland China's holdings of US Treasuries for November 2026 in the Treasury's TIC table are below October's USD 558.7 billion. |
+| P33-11 | 2027-01-20 | 65 | The Cayman Islands' holdings of US Treasuries in the Treasury's table for November 2026 are higher than October's USD 490.4 billion. |
+| P33-14 | 2027-01-20 | 85 | BlackRock reports assets under management above USD 15 trillion at the end of 2026. |
+| P33-02 | 2027-01-22 | 95 | The Bank of Japan leaves its policy rate unchanged (around 1.5%) at the meeting ending 22 January 2027. |
 | P24-10 | 2027-01-27 | 75 | The Fed raises its target range above 4.00% to 4.25% at its meeting of 26 and 27 January 2027 |
 | P20-12 | 2027-01-31 | 15 | France brings its 2027 budget into force by ordinance under Article 47 of the Constitution by 31 January 2027 |
 | P20-13 | 2027-01-31 | 12 | France to Germany 10-year spread closes above 175bp on any day from 27 November 2026 to 31 January 2027 |
@@ -33,13 +39,16 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 | P27-01 | 2027-01-31 | 70 | China's customs record crude oil imports from Malaysia of less than 0.50 million tonnes in December 2026. |
 | P30-02 | 2027-01-31 | 92 | The Senate agrees to a resolution that names Elizabeth Warren chair of the Committee on Banking, Housing, and Urban Affairs on or before 31 January 2027. |
 | P32-07 | 2027-02-04 | 80 | US nonfarm business labour productivity in the fourth quarter of 2026 is more than 2.0% above the fourth quarter of 2025, in the BLS's first estimate. |
+| P33-03 | 2027-02-04 | 92 | The ECB leaves its key interest rates unchanged at its monetary policy meeting of 4 February 2027. |
 | P31-03 | 2027-02-15 | 70 | The World Gold Council's full year 2026 Gold Demand Trends shows central bank net purchases for 2026 at or above its figure for 2025 in the same report. |
 | P29-02 | 2027-02-16 | 85 | The Labor Department's final rule 'Fiduciary Duties in Selecting Designated Investment Alternatives' (91 FR 81280, 10 December 2026) takes effect on 16 February 2027 without a court order staying it and without a Federal Register notice delaying it. |
 | P21-08 | 2027-02-20 | 55 | Five platform firms' self-filed federal lobbying spending for 2026 is higher than for 2025 (USD 76.94 million as computed on 2026-12-01) |
+| P33-07 | 2027-02-26 | 60 | The ECB reports a profit (not a loss) for the year 2026 in its annual accounts. |
 | P21-02 | 2027-02-28 | 80 | BLS first estimate of the Q4 2026 nonfarm business labor share, due 2027-02-04, is below 53.5% |
 | P27-02 | 2027-02-28 | 70 | DOSM's first published full-year figure for Malaysia's 2026 primary income account shows a deficit of RM115.0 billion or more. |
 | P31-07 | 2027-02-28 | 55 | The Bank of Russia's first estimate of the 2026 balance of payments shows the financial account excluding reserve assets above USD 30 billion for the year. |
 | P5-57 | 2027-02-28 | 65 | France's 2027 deficit target stays at or below 5.0% of GDP |
+| P33-08 | 2027-03-05 | 88 | The Bundesbank's result for 2026 is a loss smaller than EUR 8.6 billion, or a profit. |
 | P21-03 | 2027-03-31 | 60 | US corporate profits (BEA's standard measure, including profits earned abroad) are 14.5% of GDP or more in Q4 2026 |
 | P21-04 | 2027-03-31 | 70 | Financial companies earn less than 24.0% of US domestic corporate profits in Q4 2026 |
 | P21-07 | 2027-03-31 | 60 | EPF declares a 2026 dividend of 6.00% or more on Simpanan Konvensional (conventional savings) |
@@ -60,7 +69,7 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 
 ## 2026 Q4 (October to December 2026)
 
-Requests in: 21. Rounds and updates out: 47. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 16.
+Requests in: 22. Rounds and updates out: 48. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
 
 ### Inputs
 
@@ -87,6 +96,7 @@ Requests in: 21. Rounds and updates out: 47. Predictions scored: 70, Brier 0.131
 | 2026-12-24 | REQ-019 | Who made Senator Warren the Banking chair, and can she do what an X post fears | done |
 | 2026-12-24 | REQ-020 | Show the odds on every card that needs it, then a round on the money clubs and their size | done |
 | 2026-12-24 | REQ-021 | Two video transcripts: China makes everything and buys nothing, and the top 100 breakthroughs of 2026 (productivity) | done |
+| 2026-12-24 | REQ-022 | Go deeper on the money clubs and their size, then check an interview with a co-inventor of the time-stamped chain of records (blockchain) | open |
 
 ### Outputs
 
@@ -139,6 +149,7 @@ Requests in: 21. Rounds and updates out: 47. Predictions scored: 70, Brier 0.131
 | 2026-12-24 | Round (Desk) | Round 30: Warren and the Banking gavel, a post and a chatbot reply checked claim by claim | A crypto account on X said Senator Warren will chair the Senate Banking Committee and can use it against crypto, and an AI chatbot reply (Grok) added details. |
 | 2026-12-24 | Round (Desk) | Round 31: The money clubs and their size: printers, millionaires, hidden money and who holds the votes | The owner asked for 10 to 20 deeper questions, some of them light-hearted, on global institutions against inner circles and the hidden links between them, with a focus on the size of the G7 money printers, China and Russia, and millionaire counts by... |
 | 2026-12-24 | Round (Desk) | Round 32: China makes everything and buys nothing, and the machines that make more: who buys the output? | The owner sent two video transcripts to take in: one on China's trade surplus, its weak home spending and the ways out of a surplus this big, and one listing the year's science and technology breakthroughs, as extra light on productivity and output. |
+| 2026-12-24 | Round (Desk) | Round 33: The money clubs, deeper: who owns the printers, who hides in the debt, and what gold says | The owner asked the Desk to go deeper on global institutions against inner circles, with some light-hearted questions, to keep the focus on the G7 money printers, China and Russia, and to add more on millionaires by country in US dollars. |
 
 ### Predictions due
 
@@ -149,6 +160,9 @@ Requests in: 21. Rounds and updates out: 47. Predictions scored: 70, Brier 0.131
 | P23-05 | 2026-12-31 | 35 | Russian and Ukrainian delegations meet in person in a new US-mediated round by 2026-12-31 |
 | P24-01 | 2026-12-31 | 60 | The third stage of the Russia and Ukraine prisoner exchange (at least 300 per side) takes place |
 | P32-04 | 2026-12-31 | 95 | The general US import tariff rate on goods from China on 31 December 2026 is at least 5% and below 15% (Polymarket's middle bracket). |
+| P33-01 | 2026-12-31 | 55 | Total US public debt outstanding reaches USD 41 trillion on any day up to 31 December 2026 (Treasury's Debt to the Penny). |
+| P33-04 | 2026-12-31 | 22 | The CME gold future for the active month (February 2027) settles at or below USD 3,500 an ounce on any trading day up to 31 December 2026. |
+| P33-05 | 2026-12-31 | 1 | Russia rejoins the G7 (making it the G8 again) before 1 January 2027. |
 | P5-20 | 2026-12-31 | 60 | Bills above 22.37% of marketable debt held by the public at end December |
 | P5-23 | 2026-12-31 | 40 | Trump issues a removal order for Cook |
 | P5-25 | 2026-12-31 | 8 | Cook officially out as governor by 31 December |
