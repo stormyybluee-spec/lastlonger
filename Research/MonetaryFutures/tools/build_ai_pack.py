@@ -45,12 +45,16 @@ for d in (out, out / "rulebook", out / "landscape"):
 
 book = json.load(open(site / "rulebook.json", encoding="utf-8"))
 land = json.load(open(site / "landscape.json", encoding="utf-8"))
+# the October 2026 Landscape is kept as an archive beside the new story (REQ-023)
+land1 = json.load(open(site / "landscape_v1.json", encoding="utf-8")) if (site / "landscape_v1.json").exists() else None
 plan = open(root / "PLAN.md", encoding="utf-8").read()
 report = open(root / "REPORT.md", encoding="utf-8").read()
 page = open(site / "index.html", encoding="utf-8").read()
 version = re.search(r"Version ([0-9.]+)\.", plan).group(1)
 titles = {c["id"]: c["title"] for c in book["chapters"]}
 titles.update({c["id"]: c["title"] for c in land["chapters"]})
+if land1:
+    titles.update({c["id"]: c["title"] + " (October 2026 archive)" for c in land1["chapters"]})
 levels = {l["n"]: l for l in book["levels"]}
 
 
@@ -62,7 +66,7 @@ def table(cols, rows):
 
 def ref(cid):
     if cid in titles:
-        folder = "landscape" if cid.startswith("ls-") else "rulebook"
+        folder = "landscape" if cid.startswith(("ls-", "ls2-")) else "rulebook"
         return f"[{titles[cid]}]({BASE}/ai/{folder}/{cid}.md)"
     return str(cid)
 
@@ -76,7 +80,22 @@ def block(b, depth=3):
     if t == "h":
         return "#" * depth + " " + b["text"]
     if t in ("list", "tldr"):
-        return ("**In short**\n" if t == "tldr" else "") + "\n".join("- " + x for x in b["items"])
+        return ("**In short**\n" if t == "tldr" else lab + "\n" if lab else "") + "\n".join("- " + x for x in b["items"])
+    # Landscape v2 blocks (the 2026 Q4 story)
+    if t == "tips":
+        return "**How to read this page**\n" + "\n".join("- " + x for x in b["items"])
+    if t == "pull":
+        return "> " + b["text"]
+    if t == "comic":
+        return f"> **Comic view, checked ({b['label']}).** {b['text']}"
+    if t == "fig":
+        return f"**Chart: {b['title']}**\n" + table(["Item", "Value"], [[r["label"], r["show"]] for r in b["rows"]]) + f"\n{b.get('caption', '')}"
+    if t == "split":
+        return f"**Chart: {b['title']}**\n" + table(["When"] + list(b["series"]), [[r["label"]] + [f"{v:g}" for v in r["values"]] for r in b["rows"]]) + f"\n{b.get('caption', '')}"
+    if t == "facts":
+        return lab + "\n" + "\n".join(f"- **{x['n']}**: {x['t']}" for x in b["items"])
+    if t == "dates":
+        return lab + "\n" + "\n".join(f"- **{x['d']}**: {x['t']}" for x in b["items"])
     if t == "steps":
         return "\n".join(f"{i}. {x}" for i, x in enumerate(b["items"], 1))
     if t == "cards":
@@ -117,17 +136,31 @@ def block(b, depth=3):
         return "#" * depth + f" Go deeper: {b.get('title', b.get('label', ''))}\n\n" + inner
     return ""
 
-def chapter_md(c, kind):
+# {R32-1, R33} in the story becomes [Desk: R32-1, R33]. DESK is the Desk's summary answer, STACK the prediction ledger
+REFS = re.compile(r"\s*\{([A-Za-z0-9 ,.\-]+)\}")
+REF_NAME = {"DESK": "Desk summary", "STACK": "prediction ledger", "DC": "decoded intent panel"}
+def refs(text):
+    return REFS.sub(lambda m: " [Desk: " + ", ".join(REF_NAME.get(x.strip(), x.strip()) for x in m.group(1).split(",")) + "]", text)
+
+def chapter_md(c, kind, src=None):
     lv = c.get("level", 1)
     head = [f"# {c['title']}"]
     if kind == "rulebook":
         head.append(f"Rulebook Level {lv} ({levels[lv]['name']}), chapter {c.get('num', '')}. Stack: Fundamentals. Id: {c['id']}.")
+    elif kind == "archive":
+        head.append(f"ARCHIVE. October 2026 Landscape, chapter {c.get('num', '')}. Id: {c['id']}. Facts as of {src.get('asOf', 'see text')}. "
+                    f"Replaced on {land.get('asOf', '')} by the new Landscape ({BASE}/ai/landscape/index.md). Kept so older links work. Some numbers here are out of date.")
     else:
-        head.append(f"Landscape chapter {c.get('num', '')}. Stack: Intelligence (graded, dated findings). Id: {c['id']}. Facts as of {land.get('asOf', 'see text')}.")
+        head.append(f"Landscape part {c.get('num', '')} of {len(land['chapters'])}. Stack: Intelligence (graded, dated findings told as one story). Id: {c['id']}. Facts as of {land.get('asOf', 'see text')}. "
+                    "Each [Desk: id] tag names the evidence card or round that holds the number.")
     head.append(f"Web page: {BASE}/#{c['id']} . Text built {DATE}. Guide for AI readers: {BASE}/llms.txt")
     if c.get("kicker"):
         head.append(f"*{c['kicker']}*")
     body = "\n\n".join(x for x in (block(b) for b in c["blocks"]) if x)
+    if kind == "landscape" and land.get("version") == 2:
+        body = refs(body)
+        if c.get("rounds"):
+            body += "\n\nRead for this part: " + ", ".join(REF_NAME.get(r, r) for r in c["rounds"]) + "."
     return "\n\n".join(head) + "\n\n" + body + "\n"
 
 def first_line(c):
@@ -163,9 +196,18 @@ rules = ["# The rules, the mistakes and the questions (Fundamentals)\n", "## The
 write("ai/rulebook/rules.md", "\n\n".join(rules) + "\n")
 write("ai/rulebook/glossary.md", "# Glossary (Fundamentals)\n\n" + "\n".join(f"- **{g['t']}:** {g['d']}" for g in book["glossary"]) + "\n")
 
-# ---- landscape
+# ---- landscape (the current story, then the October archive)
 for c in land["chapters"]:
     write(f"ai/landscape/{c['id']}.md", chapter_md(c, "landscape"))
+land_idx = [f"# Landscape: {land.get('title', '')}\n\n{land.get('subtitle', '')}. Facts as of {land.get('asOf', '')}. {land.get('covers', '')}. "
+            f"About {land.get('words', 0)} words in {len(land['chapters'])} parts. Every number in the story was traced to a Desk card before the page was built. Built {DATE}.",
+            "\n".join(f"- [{c.get('num', '')}. {c['title']}]({BASE}/ai/landscape/{c['id']}.md): {c.get('kicker', '')}" for c in land["chapters"])]
+if land1:
+    for c in land1["chapters"]:
+        write(f"ai/landscape/{c['id']}.md", chapter_md(c, "archive", land1))
+    land_idx.append(f"## Archive: the October 2026 Landscape\n\nWritten on {land1.get('asOf', '')} from Rounds 1 to 5 and Round 10. Kept whole so older links work. Some numbers are out of date.\n\n"
+                    + "\n".join(f"- [{c.get('num', '')}. {c['title']}]({BASE}/ai/landscape/{c['id']}.md)" for c in land1["chapters"]))
+write("ai/landscape/index.md", "\n\n".join(land_idx) + "\n")
 
 # ---- quarter log (built by tools/build_quarters.py)
 qf = root / "quarters.json"
@@ -195,7 +237,8 @@ intel = ["# Intelligence: will energy replace money? (the Desk)",
          "## Scenario odds by horizon\n\nS1 dollar extension, S2 neutral reserve layer, S3 energy or compute standard, S4 disorderly reset. Percent, as of the report date below.\n\n" + table(["Horizon", "S1", "S2", "S3", "S4"], [[f"{h} ({lab.split(' · ')[-1]})", a, b_, c_, d] for h, lab, a, b_, c_, d in scen]),
          "## Thesis cards\n\nStatus comes from the best evidence tier behind the card. Confidence is the desk's probability in percent.\n\n" + table(["Id", "Topic", "Statement", "Status", "Confidence", "Horizon"], [[i, clusters.get(cl, cl), st, status, conf, h] for i, cl, st, status, conf, h in cards]),
          "## The report\n\n" + re.sub(r"^# .*\n", "", report, count=1).replace("\n## ", "\n### ").strip(),
-         "## Landscape chapters (the findings reorganized as one story)\n\n" + "\n".join(f"- [{c.get('num', '')}. {c['title']}]({BASE}/ai/landscape/{c['id']}.md): {first_line(c)}" for c in land["chapters"]),
+         "## Landscape (the 2026 Q4 findings told as one story)\n\n" + "\n".join(f"- [{c.get('num', '')}. {c['title']}]({BASE}/ai/landscape/{c['id']}.md): {first_line(c)}" for c in land["chapters"])
+         + (f"\n\nThe October 2026 Landscape is kept as an archive: {BASE}/ai/landscape/index.md" if land1 else ""),
          f"## Every claim with its source\n\n{BASE}/claims.json holds the full ledger. Each entry has an id, the claim, an evidence tier, a status, a source URL, a source date, an as-of date and a falsifier."]
 write("ai/intelligence.md", "\n\n".join(intel) + "\n")
 
@@ -239,8 +282,9 @@ for lv in sorted(levels):
     chs = [c for c in book["chapters"] if c.get("level", 1) == lv]
     ll.append(f"## Fundamentals: Rulebook Level {lv}, {levels[lv]['name']}\n\n" + (chapter_list(chs, "rulebook") or "- Empty for now."))
 ll.append("## Fundamentals: reference\n\n" + "\n".join(index_lines[2:5]))
-ll.append("## Intelligence: the Landscape (findings as one story)\n\n" + chapter_list(land["chapters"], "landscape"))
-ll.append("## Optional\n\n" + "\n".join(index_lines[6:] + ([f"- [Quarter log]({BASE}/ai/quarters.md): what came in and what went out, quarter by quarter"] if qf.exists() else [])))
+ll.append("## Intelligence: the Landscape (the 2026 Q4 findings told as one story)\n\n" + chapter_list(land["chapters"], "landscape"))
+ll.append("## Optional\n\n" + "\n".join(index_lines[6:] + ([f"- [Quarter log]({BASE}/ai/quarters.md): what came in and what went out, quarter by quarter"] if qf.exists() else [])
+                                         + ([f"- [Landscape index and the October 2026 archive]({BASE}/ai/landscape/index.md): the earlier story, kept so older links work"] if land1 else [])))
 write("llms.txt", "\n\n".join(ll) + "\n")
 
 # ---- llms-full.txt

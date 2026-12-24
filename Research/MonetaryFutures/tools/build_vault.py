@@ -52,6 +52,10 @@ for d in sorted(root.glob("round*")):
     node(d.name, "round", title, str(d.relative_to(root)))
 for pv in ("plan-5.2", "plan-5.3"):
     node(pv, "round", "Plan upgrade to version " + pv[5:], "PLAN.md")
+# long-form pages built through the same flow as rounds (REQ-023): decisions can name them as their round
+for lid, title, rel in (("landscape-2", "Landscape version 2: the whole 2026 Q4 evidence stack told as one story", "landscape/STORY_2026Q4.md"),):
+    if (root / rel).exists():
+        node(lid, "round", title, rel)
 
 # requests
 reqs = json.loads((V / "requests" / "index.json").read_text(encoding="utf-8"))
@@ -131,7 +135,7 @@ for r, why in (("round19", "Level 3 chapter, the gate"), ("round22", "Level 3 ch
 decisions = [json.loads(l) for l in (V / "decisions.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
 for d in decisions:
     node(d["id"], "decision", d["decision"] + ". Why: " + d["why"], "vault/decisions.jsonl", date=d["date"], plan_version=d["plan_version"])
-    rnd = str(d["round"]) if str(d["round"]).startswith(("round", "plan-")) else "round" + str(d["round"])
+    rnd = str(d["round"]) if str(d["round"]).startswith(("round", "plan-", "landscape-")) else "round" + str(d["round"])
     if rnd.startswith("plan-") and rnd not in nodes:
         node(rnd, "plan_version", f"Plan upgrade to version {rnd[5:]} (PLAN.md round log)", "PLAN.md")
     link(d["id"], "in", rnd)

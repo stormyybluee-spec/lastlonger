@@ -72,7 +72,7 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 
 ## 2026 Q4 (October to December 2026)
 
-Requests in: 22. Rounds and updates out: 49. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
+Requests in: 23. Rounds and updates out: 50. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
 
 ### Inputs
 
@@ -100,6 +100,7 @@ Requests in: 22. Rounds and updates out: 49. Predictions scored: 70, Brier 0.131
 | 2026-12-24 | REQ-020 | Show the odds on every card that needs it, then a round on the money clubs and their size | done |
 | 2026-12-24 | REQ-021 | Two video transcripts: China makes everything and buys nothing, and the top 100 breakthroughs of 2026 (productivity) | done |
 | 2026-12-24 | REQ-022 | Go deeper on the money clubs and their size, then check an interview with a co-inventor of the time-stamped chain of records (blockchain) | done |
+| 2026-12-24 | REQ-023 | A new Landscape: the whole 2026 Q4 evidence stack retold as one long story, in the owner's visual taste | done |
 
 ### Outputs
 
@@ -147,6 +148,7 @@ Requests in: 22. Rounds and updates out: 49. Predictions scored: 70, Brier 0.131
 | 2026-12-24 | Update (Desk) | Rule adopted: R-DISAGREE, the Desk's reasoned disagreements with markets | The owner said yes to the rule proposed in Round 29. |
 | 2026-12-24 | Round (Desk) | Round gate: checks that do not depend on the effort level (owner's yes) | The owner asked whether running at high instead of max lowers quality, and how to keep max-level quality at high. |
 | 2026-12-24 | Update (Desk) | Odds audit: Show the odds on every plausible card | The owner noticed that newer Desk cards had no Show the odds button. |
+| 2026-12-24 | Update (Landscape) | Landscape version 2: the whole 2026 Q4 evidence stack told as one story, in the owner's taste | The owner asked for a new Landscape that retells everything the Desk found in 2026 Q4 as one long story, and for the whole section to follow the look of two reference videos. |
 | 2026-12-24 | Round (Desk) | Round 26: the Desk audits itself | The Desk audited itself: a written rule for judging the four futures, history from 1971 tested, a blind re-estimate, and the 2028 odds moved to 76/8/1/15. |
 | 2026-12-24 | Round (Desk) | Round 29: who pays for a universal income, fourteen untapped questions | The owner asked for ten or more untapped questions on who pays for a universal high income, the world's collateral, Musk on money and the 2030 plans. |
 | 2026-12-24 | Round (Desk) | Round 30: Warren and the Banking gavel, a post and a chatbot reply checked claim by claim | A crypto account on X said Senator Warren will chair the Senate Banking Committee and can use it against crypto, and an AI chatbot reply (Grok) added details. |

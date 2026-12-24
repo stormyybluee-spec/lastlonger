@@ -252,6 +252,13 @@
      "title": "Go deeper on the money clubs and their size, then check an interview with a co-inventor of the time-stamped chain of records (blockchain)",
      "status": "done",
      "landed": "Round 33: 16 Desk cards in four groups (wealth and gold, the printers, the hidden holders, owners and forums) with 4 tables, 8 Show the odds panels and 14 predictions: who owns the money printers and where their profits go, the largest hidden holders of US debt, Russia's wealth fund and China's hidden local debt, every currency against gold since 2000 and 2007, millionaires and wealth per adult in US dollars, and what the forums can and cannot do. Round 34: 15 Desk cards in four groups (the record keepers, Bitcoin as money, energy money, jobs and trust) with 4 tables, 12 Show the odds panels and 13 predictions: the Stornetta interview checked claim by claim, from the white paper's references and the 1990 patent to the 21 million cap, Bitcoin and gold in 2026, crypto crime, stablecoins, central bank digital money, kilowatt hour money and German negative power prices, the telephone operators of the 1920s, AI and jobs, 200 years of growth and the Hong Kong deepfake call"
+    },
+    {
+     "date": "2026-12-24",
+     "id": "REQ-023",
+     "title": "A new Landscape: the whole 2026 Q4 evidence stack retold as one long story, in the owner's visual taste",
+     "status": "done",
+     "landed": "Landscape version 2 on 24 December 2026. A 13-part story of about 10,400 words from the whole 2026 Q4 stack (landscape/STORY_2026Q4.md), every one of its 396 numbers traced to a Desk card by tools/build_landscape.py. The section follows the videos' taste with original work: a pixel desktop hero with one window per part over a dithered night sky, and a white reading page over a WebGL pond with koi, lily pads, pointer ripples and words that bend where a ripple passes. The October Landscape is kept whole as an archive below the story. AI pack: ai/landscape/ls2-*.md and an index. Plan log entry and decisions D-LS2-01 to D-LS2-05"
     }
    ],
    "outputs": [
@@ -674,6 +681,16 @@
      "summary": "The owner noticed that newer Desk cards had no Show the odds button.",
      "round": null,
      "link": "#desk"
+    },
+    {
+     "date": "2026-12-24",
+     "end": "2026-12-24",
+     "kind": "Update",
+     "area": "Landscape",
+     "title": "Landscape version 2: the whole 2026 Q4 evidence stack told as one story, in the owner's taste",
+     "summary": "The owner asked for a new Landscape that retells everything the Desk found in 2026 Q4 as one long story, and for the whole section to follow the look of two reference videos.",
+     "round": null,
+     "link": "#landscape"
     },
     {
      "date": "2026-12-24",

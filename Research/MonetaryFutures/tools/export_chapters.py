@@ -9,7 +9,9 @@ import json, sys, pathlib
 root = pathlib.Path(sys.argv[1])
 out_path, ids = sys.argv[2], sys.argv[3:]
 chapters = {}
-for f in ("site/rulebook.json", "site/landscape.json"):
+for f in ("site/rulebook.json", "site/landscape.json", "site/landscape_v1.json"):  # v1: the October 2026 Landscape archive
+    if not (root / f).exists():
+        continue
     for c in json.load(open(root / f, encoding="utf-8")).get("chapters", []):
         chapters[c["id"]] = c
 
@@ -57,6 +59,18 @@ def block(b, tag):
         lines += [f"- Band up to {x['max']}: {x['label']}: {x['text']}" for x in b.get("bands", [])]
         lines.append(f"- Footnote: {b.get('footnote', '')}")
         return "\n".join(lines)
+    # Landscape v2 (the 2026 Q4 story); refs stay as {R32-1} so a checker can trace them
+    if t in ("pull", "comic"):
+        return f"{tag} {('(' + b['label'] + ') ') if b.get('label') else ''}{b['text']}"
+    if t == "fig":
+        return f"{tag} {b.get('title')}\n" + "\n".join(f"- {r['label']}: {r['show']}" for r in b["rows"]) + f"\nCaption: {b.get('caption', '')}"
+    if t == "split":
+        return f"{tag} {b.get('title')} series={b['series']}\n" + "\n".join(f"- {r['label']}: {r['values']}" for r in b["rows"]) + f"\nCaption: {b.get('caption', '')}"
+    if t in ("facts", "dates"):
+        k = "n" if t == "facts" else "d"
+        return f"{tag} {b.get('label', '')}\n" + "\n".join(f"- {x[k]}: {x['t']}" for x in b["items"])
+    if t == "tips":
+        return tag + "\n" + "\n".join("- " + x for x in b["items"])
     return f"{tag} (unrendered type)"
 
 def walk(blocks, prefix):

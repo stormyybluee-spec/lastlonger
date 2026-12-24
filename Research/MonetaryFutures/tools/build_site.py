@@ -9,6 +9,8 @@ import json, sys, pathlib, subprocess
 root = pathlib.Path(sys.argv[1])
 # the quarter log is rebuilt on every site build, so new work lands in its quarter by itself
 subprocess.run([sys.executable, "-I", str(root / "tools" / "build_quarters.py"), str(root)], check=True)
+# the Landscape story is parsed and every number in it is traced to a Desk card; one untraced number stops the build
+subprocess.run([sys.executable, "-I", str(root / "tools" / "build_landscape.py"), str(root)], check=True)
 page = root / "site" / "index.html"
 s = page.read_text()
 
@@ -48,6 +50,7 @@ blocks = [
     ("ODDS_DATA", "ODDS", merged(sorted(str(p.relative_to(root)) for p in (root / "site").glob("*_odds.json")))),
     ("RULEBOOK_DATA", "RULEBOOK", load("site/rulebook.json")),
     ("LANDSCAPE_DATA", "LANDSCAPE", load("site/landscape.json")),
+    ("LANDSCAPE_V1_DATA", "LANDSCAPE_V1", load("site/landscape_v1.json")),
     ("QUARTERS_DATA", "QUARTERS", load("quarters.json")),
 ]
 for marker, name, data in blocks:
@@ -56,4 +59,14 @@ for marker, name, data in blocks:
     js = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     s = s[:i] + a + f"\nconst {name} = {js};\n" + s[j:]
     print(f"{name}: {'set' if data else 'empty'}")
+# the Landscape's own stylesheet and engine are kept as files and copied in whole
+for marker, rel in (("LANDSCAPE_CSS", "site/landscape.css"), ("LANDSCAPE_ENGINE", "site/landscape_engine.js")):
+    body = (root / rel).read_text(encoding="utf-8").rstrip()
+    low = body.lower()
+    if "</style" in low or "</script" in low or "_START */" in body or "_END */" in body:
+        sys.exit(f"{rel}: holds a closing tag or a build marker, which would break the page")
+    a, b = f"/* {marker}_START */", f"/* {marker}_END */"
+    i, j = s.index(a), s.index(b)
+    s = s[:i] + a + "\n" + body + "\n" + s[j:]
+    print(f"{marker}: {len(body)} characters")
 page.write_text(s)

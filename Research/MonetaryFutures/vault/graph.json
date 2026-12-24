@@ -218,6 +218,12 @@
 "file": "PLAN.md"
 },
 {
+"id": "landscape-2",
+"type": "round",
+"text": "Landscape version 2: the whole 2026 Q4 evidence stack told as one story",
+"file": "landscape/STORY_2026Q4.md"
+},
+{
 "id": "REQ-001",
 "type": "request",
 "text": "Level 3 chapter 1 read-through notes. Asks: Feedback on Level 3: first three questions answered well, go deeper on the rest. Left out: Pre-vault: the exact follow-ups were tracked only in PLAN.md round log entries for Rounds 12 and 13",
@@ -479,6 +485,19 @@
 "the IMF's El Salvador releases (BLK-025), the 1921 newspaper page (BLK-026) and the St. Louis Fed note (BLK-028)",
 "a primary source for the quote credited to Nvidia's chief executive",
 "Bitcoin as a unit of account, and the speaker's product claims (not tested)"
+]
+},
+{
+"id": "REQ-023",
+"type": "request",
+"text": "A new Landscape: the whole 2026 Q4 evidence stack retold as one long story, in the owner's visual taste. Asks: Use two reference videos as the owner's visual taste and apply it, as closely as possible, to the whole Landscape section. The first shows dithered retro computer art: small pixel windows with striped title bars, a blue, violet and pink palette, particle flowers and sound-wave shapes. The second shows a calm page of text over a living pond, where fish swim under the words, the text ripples as they pass and the pointer makes rings / Read the entire Desk evidence stack for 2026 Q4 and retell it as one long story in reading mode, not bound to the Desk's order / Replace the old Landscape, a summary from October, with this new version. Left out: The videos themselves are not stored, and no name, text, label, logo or code from them was reused (D-LS2-01, D-LS2-02) / Sound: the first video's sound-wave shapes are drawn, but the page plays no audio / The pond's bending of the words runs on computers with a mouse only. Phones get the pond without it, so scrolling stays smooth",
+"file": "vault/requests/REQ-023.md",
+"date": "2026-12-24",
+"status": "done",
+"left_out": [
+"The videos themselves are not stored, and no name, text, label, logo or code from them was reused (D-LS2-01, D-LS2-02)",
+"Sound: the first video's sound-wave shapes are drawn, but the page plays no audio",
+"The pond's bending of the words runs on computers with a mouse only. Phones get the pond without it, so scrolling stays smooth"
 ]
 },
 {
@@ -34971,6 +34990,46 @@
 "plan_version": "6.0"
 },
 {
+"id": "D-LS2-01",
+"type": "decision",
+"text": "The two reference videos for REQ-023 are not stored in the repository. The request record describes what they show in words. Why: They show other people's work: a pixel artist's piece and a person's own website, with their name and text on screen. They serve only as a reference for the look and feel",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-LS2-02",
+"type": "decision",
+"text": "The new Landscape follows the videos' taste with original work only: its own pixel font, drawings, labels, menu words, fish and code. No name, text, label, logo or code from either video is reused. Why: The owner asked for the taste 1:1. A look and a mood can be followed closely. Another person's words, labels and code cannot be copied",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-LS2-03",
+"type": "decision",
+"text": "Every number in the story is traced to the text of a Desk card or round before the site is built (tools/build_landscape.py). One untraced number, a block with numbers and no citation, a long dash or a semicolon stops the build. Why: A story that retells 18 rounds in new words is where a number drifts. The final run traced 396 numbers with 0 problems. The first run flagged 5 items, all the checker reading odds wording and a part pointer as numbers, so it was taught to skip them. The real wording fixes came from reading each part against its cards, which a number check cannot replace. The story adds no new facts, so the claims ledger gains no rows",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-LS2-04",
+"type": "decision",
+"text": "The October 2026 Landscape is kept whole as an archive (site/landscape_v1.json) below the new story, closed by default and labelled as out of date. Old links to its chapters still open it. Why: Readers and AI assistants may hold links to the October chapters. Its numbers date from 23 October and some have changed, so it must not read as current",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-LS2-05",
+"type": "decision",
+"text": "The moving pond is optional. A reader can switch it off (still water), it stops when the reader asks for less motion, and the page is plain text when the device has no WebGL. Phones get fewer fish and no bending of the words. Why: The words must stay readable on every device. The effect is decoration, the story is the content",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -61174,6 +61233,106 @@
 "from": "D-34-09",
 "rel": "relied_on",
 "to": "R-DATED"
+},
+{
+"from": "D-LS2-01",
+"rel": "in",
+"to": "landscape-2"
+},
+{
+"from": "D-LS2-01",
+"rel": "relied_on",
+"to": "R-VERBATIM"
+},
+{
+"from": "D-LS2-01",
+"rel": "relied_on",
+"to": "R-OPEN-SOURCE-ETHICS"
+},
+{
+"from": "D-LS2-01",
+"rel": "used",
+"to": "REQ-023"
+},
+{
+"from": "D-LS2-02",
+"rel": "in",
+"to": "landscape-2"
+},
+{
+"from": "D-LS2-02",
+"rel": "relied_on",
+"to": "R-OPEN-SOURCE-ETHICS"
+},
+{
+"from": "D-LS2-02",
+"rel": "relied_on",
+"to": "R-NEUTRAL"
+},
+{
+"from": "D-LS2-02",
+"rel": "used",
+"to": "REQ-023"
+},
+{
+"from": "D-LS2-03",
+"rel": "in",
+"to": "landscape-2"
+},
+{
+"from": "D-LS2-03",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-LS2-03",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-LS2-03",
+"rel": "relied_on",
+"to": "R-PLAIN"
+},
+{
+"from": "D-LS2-03",
+"rel": "used",
+"to": "REQ-023"
+},
+{
+"from": "D-LS2-04",
+"rel": "in",
+"to": "landscape-2"
+},
+{
+"from": "D-LS2-04",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-LS2-04",
+"rel": "relied_on",
+"to": "R-TWO-STACKS"
+},
+{
+"from": "D-LS2-04",
+"rel": "used",
+"to": "REQ-023"
+},
+{
+"from": "D-LS2-05",
+"rel": "in",
+"to": "landscape-2"
+},
+{
+"from": "D-LS2-05",
+"rel": "relied_on",
+"to": "R-PLAIN"
+},
+{
+"from": "D-LS2-05",
+"rel": "used",
+"to": "REQ-023"
 },
 {
 "from": "REQ-008",
