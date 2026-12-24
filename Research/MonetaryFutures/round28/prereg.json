@@ -1,0 +1,68 @@
+[
+ {
+  "id": "P28-01",
+  "event": "On or before 31 March 2027, the Treasury Secretary announces, by letter to Congress or press release, that extraordinary measures have started or will start, with a start date on or before 31 March 2027. Extraordinary measures means steps such as a \"debt issuance suspension period\" for the Civil Service Retirement fund or a suspension of new investment of the federal employees' G Fund. A suspension of State and Local Government Series (SLGS) sales alone does not count.",
+  "date": "2027-03-31",
+  "desk": 75,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "Treasury letters and press releases on home.treasury.gov. Backup sign: the Daily Treasury Statement (table IIIC) shows debt subject to the limit within 5 billion dollars of the limit on three business days in a row by 31 March 2027. YES if either. NO if a law that raises, suspends or repeals the limit, or lets the Treasury suspend it, comes first and no measures start by that date, or if neither sign appears.",
+  "lane": "R28A",
+  "status": "open"
+ },
+ {
+  "id": "P28-02",
+  "event": "The first Treasury letter to Congress or press release issued from 1 January 2027 that gives a date, a month or a window for when cash and extraordinary measures could run out names a date on or before 31 August 2027. A month counts as its first day and a window as its earliest day. A statement that they are unlikely to run out before a date counts as naming that date.",
+  "date": "2027-12-31",
+  "desk": 50,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "Treasury letters and press releases on home.treasury.gov, scored on the day the first such statement appears. Void if a law ends the episode before the Treasury gives any such date, or if none is given by 31 December 2027. Estimates by CBO or private forecasters do not count.",
+  "lane": "R28A",
+  "status": "open"
+ },
+ {
+  "id": "P28-03",
+  "event": "A law that raises, suspends or repeals the statutory debt limit, or lets the Treasury suspend it, is signed between 1 January and 30 June 2027.",
+  "date": "2027-06-30",
+  "desk": 40,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "The public law list on congress.gov, or a change in the limit line of the Daily Treasury Statement. A law only about government funding does not count.",
+  "lane": "R28A",
+  "status": "open"
+ },
+ {
+  "id": "P28-04",
+  "event": "A law that raises, suspends or repeals the debt limit, or lets the Treasury suspend it, is signed between 1 January and 31 December 2027, and within 120 calendar days after signing, SOFR minus IORB is more than 10 basis points on at least one ordinary day. An ordinary day is a business day that is not one of the first two or last two business days of its month and is not the mid-month settlement day (the 15th, or the next business day if the 15th is not a business day).",
+  "date": "2028-04-30",
+  "desk": 25,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "SOFR as first published by the New York Fed (markets.newyorkfed.org) for that business day and IORB from the Federal Reserve Board (FRED series IORB) in force that day, both in percent, with the gap in basis points rounded to a whole number. NO if no such law is signed in 2027 or no such day comes within 120 days. If a squeeze day falls within two weeks of 30 June 2027, the Desk records central clearing as a possible cause, and the day still counts.",
+  "lane": "R28A",
+  "status": "open"
+ },
+ {
+  "id": "P28-05",
+  "event": "The reserve management purchase amounts in the New York Fed's monthly purchase schedules whose periods start between 1 January and 31 December 2027 add up to more than 120 billion dollars. The schedule of 14 December 2026 to 14 January 2027 does not count. Reinvestment purchases from mortgage bond principal do not count.",
+  "date": "2027-12-31",
+  "desk": 45,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "Sum the approximate amounts stated for reserve management purchases in each schedule on the New York Fed's Treasury securities operational details page. A total of exactly 120 billion dollars is NO. Purchases the New York Fed describes as for reserve management count under any name.",
+  "lane": "R28A",
+  "status": "open"
+ },
+ {
+  "id": "P28-06",
+  "event": "The total supply of dollar stablecoins on 30 June 2027 is above 302.4 billion dollars, its level on 31 December 2025.",
+  "date": "2027-07-01",
+  "desk": 15,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "DefiLlama's stablecoin chart for all chains (stablecoins.llama.fi, stablecoincharts/all), the peggedUSD total circulating value for 30 June 2027 (UTC), read on or after 1 July 2027. If DefiLlama has revised its 31 December 2025 value by the reading day, the comparison uses the revised value for that date instead of 302.4.",
+  "lane": "R28A",
+  "status": "open"
+ }
+]

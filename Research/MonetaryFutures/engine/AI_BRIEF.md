@@ -22,6 +22,7 @@ Round 24 (2026-12-23) covers the G20 summit in Miami (14 and 15 December 2026). 
 
 Round 25 (2026-12-23) checks an X post by a chip start-up founder and investor Elad Gil's article on AI in 2027, both pasted by the owner. Founder and investor forecasts are graded "opinion or plan". The Desk's view: compute is a cost priced in dollars, not a new money, and US chip licences now reach data centres in Malaysia. It also re-grades one Round 24 line (Putin on AI spending) against Gartner's newer forecast.
 Round 27 (2026-12-23) is the Malaysia round. The "Malaysian" crude in China's customs data is graded "consistent with" relabelled Iranian and Venezuelan oil, never proven. A net primary income deficit is income owed abroad, not cash leaving. State the ASB eligibility rule plainly, without judgement. Bank Negara pages are blocked to the Desk (BLK-006).
+Round 28 (2026-12-23) is the 2027 plumbing watch. Never say no debt-limit fight caused a missed payment: in 1979 some checks were paid late, mainly through office problems. Thesis Db-01 is split into Db-01a (the Fed and regulated buyers, confirmed 75) and Db-01b (stablecoins, plausible 40). Debt-limit conditional rules are C-R28-1a to C-R28-6.
 
 From plan version 5.2 (2026-12-11), every price shock on the Desk is read with a winners and losers table: whose seat a change looks good from, what kind of actor each party is, the official and shadow markets, where and when the price was set, and who could know first.
 

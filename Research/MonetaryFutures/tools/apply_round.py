@@ -16,6 +16,7 @@ import csv, io, json, re, sys
 from pathlib import Path
 
 HEADER = "id,instrument,value,unit,venue,contract,session,kind,observed_at_utc,as_of,source_url,source_date,quoted_by,round,confirms,status,note"
+KINDS = {"assessment", "claim", "close", "fix", "intraday", "monthly_avg", "retail_avg", "settle"}
 STATUS = {"claim-confirmed", "claim-contradicted", "claim-unverified", "confirmed", "conflicting", "single"}
 
 
@@ -68,10 +69,10 @@ def main():
             rows[r["id"]] = r
     for r in csv_rows(debate):
         rows[r["id"]] = r
-    bad = [r["id"] for r in rows.values() if r["status"] not in STATUS]
     add_p = [r for r in rows.values() if r["id"] not in have_p]
+    bad = [r["id"] for r in add_p if r["status"] not in STATUS or r["kind"] not in KINDS]
 
-    print(f"round {n}: decisions +{len(add_d)} of {len(new_d)}, rechecks +{len(add_r)} of {len(new_r)}, prices +{len(add_p)} of {len(rows)}, bad status {bad}")
+    print(f"round {n}: decisions +{len(add_d)} of {len(new_d)}, rechecks +{len(add_r)} of {len(new_r)}, prices +{len(add_p)} of {len(rows)}, bad status or kind {bad}")
     if dry or bad:
         return 1 if bad else 0
     with dpath.open("a") as fh:

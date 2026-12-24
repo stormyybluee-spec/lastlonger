@@ -8,16 +8,16 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 |---|---|
 | blocked_source | 9 |
 | claim | 3031 |
-| decision | 45 |
+| decision | 59 |
 | plan_version | 1 |
-| prediction | 133 |
-| price | 232 |
+| prediction | 139 |
+| price | 292 |
 | request | 11 |
 | review | 185 |
 | round | 31 |
 | rule | 25 |
 | source | 8 |
-| links | 4209 |
+| links | 4347 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
@@ -89,6 +89,8 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | instrument | value | kind | venue | as of | status | id |
 |---|---|---|---|---|---|---|
 | Asian spot LNG (Northeast Asia) | 27 USD/MMBtu | assessment | Reuters industry survey | 2026-12-04 | conflicting | P24-023 |
+| Bank reserve balances at the Fed | 2919.5 USD billion | fix | Federal Reserve H.4.1 | 2026-12-16 | single | P28-016 |
+| Bill share of marketable debt held by the public | 23.4 percent | fix | Treasury Monthly Statement of the Public Debt table 1 | 2026-11-30 | single | P28-035 |
 | Brent crude | 91.98 USD per barrel | close | ICE Futures Europe | 2026-11-20 | confirmed | P20-005 |
 | Brent futures | 90.56 USD/bbl | intraday | ICE Futures Europe | 2026-12-23 | single | P24-054 |
 | Brent monthly average in ringgit | 390.0 MYR/bbl | monthly_avg | DOSM (source series not named) | 2026-11 | single | P24-022 |
@@ -102,23 +104,35 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | Data-centre power tariff Vietnam | 74 USD per MWh | assessment | Wood Mackenzie assessment | 2025 | single | P25-026 |
 | Diesel market price (average) | 4.88 MYR per litre | retail_avg | Fuel retail Malaysia | 2026-11 | single | P27-171 |
 | Diesel subsidised price (BUDI Diesel) | 2.10 MYR per litre | retail_avg | Fuel retail Malaysia | 2026-11 | confirmed | P27-170 |
+| Dollar stablecoin supply (all) | 278.2 USD billion | fix | DefiLlama stablecoins | 2026-12-24 | confirmed | P28-106 |
+| Dollar stablecoin supply (all) 2025 high | 305.2 USD billion | fix | DefiLlama stablecoins | 2025-12-21 | single | P28-105 |
+| Dollar stablecoin supply (all) 2026 high | 312.3 USD billion | fix | DefiLlama stablecoins | 2026-05-17 | single | P28-104 |
 | Dubai crude | 83.87 USD/bbl | assessment | OilMonster index (assessment source not named) | 2026-12-18 | single | P24-045 |
 | EPF average savings age 25 to 29 | 16505 MYR | monthly_avg | EPF member data | 2023-12-31 | single | P27-158 |
 | EPF median savings age 25 to 29 | 9642 MYR | monthly_avg | EPF member data | 2023-12-31 | single | P27-121 |
 | EPF median savings age 30 to 34 | 15572 MYR | monthly_avg | EPF member data | 2023-12-31 | single | P27-123 |
 | EPF median savings age under 25 | 3372 MYR | monthly_avg | EPF member data | 2023-12-31 | single | P27-122 |
+| Effective federal funds rate | 4.14 percent | fix | Federal Reserve Bank of New York | 2026-12-22 | single | P28-023 |
+| Fed Treasury bills held outright | 598.9 USD billion | fix | Federal Reserve H.4.1 | 2026-12-16 | single | P28-017 |
+| Fed gross Treasury bill purchases in 2026 | 372.3 USD billion | fix | New York Fed operation results | 2026-12-21 | single | P28-018 |
+| Fed overnight reverse repo (domestic ON RRP) | 0.262 USD billion | fix | Federal Reserve Bank of New York via FRED RRPONTSYD | 2026-12-22 | confirmed | P28-014 |
+| Fed reverse repo with foreign official accounts | 330.7 USD billion | fix | Federal Reserve H.4.1 | 2026-12-16 | single | P28-015 |
 | Henry Hub natural gas spot | 3.29 USD/MMBtu | assessment | EIA spot price via FRED | 2026-12-15 | single | P24-039 |
+| Interest on reserve balances (IORB) | 4.15 percent | fix | Federal Reserve Board | 2026-12-22 | confirmed | P28-022 |
 | JKM LNG | 20.7 to 20.9 USD/MMBtu | assessment | JOGMEC summary of JKM | 2026-12-18 | single | P24-046 |
 | Kalshi Fed hikes 25bp at the January 2027 meeting | 0.87 probability YES | intraday | Kalshi | 2026-12-23 | single | P24-082 |
 | Kalshi Fed hikes more than 25bp at the January 2027 meeting | 0.02 probability YES | intraday | Kalshi | 2026-12-23 | single | P24-083 |
 | Kalshi Fed maintains rate at the January 2027 meeting | 0.13 probability YES | intraday | Kalshi | 2026-12-23 | single | P24-086 |
+| Kalshi government shutdown in 2027 | 0.57 probability YES | intraday | Kalshi | 2026-12-23 | single | P28-044 |
 | Malaysia spot power price 2024 | 43 USD per MWh | assessment | Wood Mackenzie assessment | 2024 | single | P25-028 |
 | Malaysia weighted average lifting price (crude and condensate) | 102.70 USD/bbl | assessment | DOSM petroleum statistics | 2026-Q3 | single | P27-009 |
+| Marketable Treasury bills outstanding | 7608.6 USD billion | fix | Treasury Monthly Statement of the Public Debt table 1 | 2026-11-30 | single | P28-034 |
 | Median monthly salary and wage age 20 to 24 | 1931 MYR per month | monthly_avg | DOSM Salaries and Wages Survey | 2025 | single | P27-128 |
 | Median monthly salary and wage age 25 to 29 | 2285 MYR per month | monthly_avg | DOSM Salaries and Wages Survey | 2025 | single | P27-126 |
 | Median monthly salary and wage age 30 to 34 | 2884 MYR per month | monthly_avg | DOSM Salaries and Wages Survey | 2025 | single | P27-154 |
 | Median monthly salary and wage age all ages | 2793 MYR per month | monthly_avg | DOSM Salaries and Wages Survey | 2024 | single | P27-157 |
 | Median monthly salary and wage all ages | 2940 MYR per month | monthly_avg | DOSM Salaries and Wages Survey | 2025 | confirmed | P27-129 |
+| ON RRP offering rate | 4.00 percent | fix | Federal Reserve FOMC directive | 2026-12-22 | confirmed | P28-024 |
 | Polymarket CoreWeave default before 2028 | 0.195 probability YES | intraday | Polymarket | 2026-12-23 | single | P25-011 |
 | Polymarket Fed decision in January 2027 25bp increase | 0.875 probability YES | intraday | Polymarket | 2026-12-23 | confirmed | P24-084 |
 | Polymarket Fed decision in January 2027 50bp or more increase | 0.0095 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-085 |
@@ -140,6 +154,8 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | Polymarket US announces end of Iranian blockade by 2026-12-31 | 0.017 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-078 |
 | Polymarket US lifts CAATSA sanctions on Turkey by 2026-12-31 | 0.055 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-081 |
 | Polymarket US-China-Russia nuclear deal by 2027-06-30 | 0.1065 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-077 |
+| Polymarket government shutdown by 20 Mar 2027 | 0.315 probability YES | intraday | Polymarket | 2026-12-23 | single | P28-046 |
+| Polymarket government shutdown by 31 Dec 2027 | 0.535 probability YES | intraday | Polymarket | 2026-12-23 | confirmed | P28-045 |
 | Polymarket open-source model ranked first on Arena by 30 Jun 2027 | 0.07 probability YES | intraday | Polymarket | 2026-12-23 | single | P25-006 |
 | Polymarket open-source model ranked first on Arena by 31 Dec 2027 | 0.185 probability YES | intraday | Polymarket | 2026-12-23 | single | P25-007 |
 | Polymarket open-source model ranked first on Arena by 31 Mar 2027 | 0.05 probability YES | intraday | Polymarket | 2026-12-23 | single | P25-008 |
@@ -147,13 +163,36 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | RON95 market price (unsubsidised average) | 3.94 MYR per litre | retail_avg | Fuel retail Malaysia | 2026-11 | single | P27-169 |
 | RON95 subsidised pump price (BUDI95) | 1.99 MYR per litre | retail_avg | Fuel retail Malaysia | 2026-11 | confirmed | P27-168 |
 | Regulated gas price for power (Tier 1) | 34.14 MYR/MMBtu | assessment | Energy Commission (Suruhanjaya Tenaga) tariff adjustment | 2025-H1 | single | P27-012 |
+| Room under the debt limit | 437.7 USD billion | fix | Treasury Daily Treasury Statement table IIIC | 2026-12-21 | single | P28-003 |
+| SOFR | 4.17 percent | fix | Federal Reserve Bank of New York | 2026-12-22 | confirmed | P28-021 |
+| SOFR minus IORB | 13 basis points | fix | New York Fed and Fed Board | 2026-11-30 | single | P28-026 |
+| Standing repo facility rate | 4.25 percent | fix | Federal Reserve FOMC directive | 2026-12-22 | single | P28-025 |
+| Standing repo facility use | 22.354 USD billion | fix | Federal Reserve Bank of New York via FRED RPONTSYD | 2026-12-01 | single | P28-103 |
 | TNB shares | 14.56 MYR per share | close | Bursa Malaysia | 2026-07-21 | single | P27-015 |
 | TNB shares (off-market) | 12.46 MYR per share | close | Bursa Malaysia off-market (Bloomberg data) | 2025-12-04 | single | P27-016 |
 | TTF natural gas | 22.5 USD/MMBtu | assessment | JOGMEC summary of TTF | 2026-12-18 | single | P24-047 |
+| Tether US Treasury bills direct and indirect | 132.4 USD billion | assessment | Tether Q3 2026 attestation (BDO) | 2026-09-30 | single | P28-042 |
+| Tether tokens issued | 183.47 USD billion | assessment | Tether Q3 2026 attestation (BDO) | 2026-09-30 | single | P28-041 |
+| Tokenized US Treasury funds | 15.31 USD billion | fix | rwa.xyz | 2026-12-23 | single | P28-043 |
+| Total public debt outstanding | 40866.8 USD billion | fix | Treasury Debt to the Penny | 2026-12-21 | single | P28-008 |
+| Treasury 1 month minus 3 month par yield | 68 basis points | close | US Treasury via FRED DGS1MO and DGS3MO | 2023-05-26 | single | P28-033 |
+| Treasury General Account | 924.4 USD billion | fix | Federal Reserve H.4.1 | 2026-12-16 | single | P28-011 |
+| Treasury General Account closing balance | 916.2 USD billion | fix | Treasury Daily Treasury Statement | 2026-12-21 | single | P28-009 |
+| Treasury par yield 1 month | 4.35 percent | close | US Treasury daily par yield curve | 2026-12-23 | confirmed | P28-111 |
+| Treasury par yield 1 month minus 3 months | 22 basis points | close | US Treasury daily par yield curve | 2025-09-05 | single | P28-109 |
+| Treasury par yield 10 years | 5.02 percent | close | US Treasury daily par yield curve | 2026-12-22 | single | P28-032 |
+| Treasury par yield 3 months | 4.45 percent | close | US Treasury daily par yield curve | 2026-12-22 | single | P28-030 |
+| Treasury par yield 6 months | 4.65 percent | close | US Treasury daily par yield curve | 2026-12-22 | single | P28-031 |
+| US debt subject to limit | 40666251 USD million | fix | Treasury Daily Treasury Statement table IIIC | 2026-12-21 | single | P28-002 |
 | US on-highway diesel retail | 4.786 USD/gal | retail_avg | EIA Gasoline and Diesel Fuel Update | 2026-12-21 | single | P24-064 |
 | US regular gasoline retail | 3.324 USD/gal | retail_avg | EIA Gasoline and Diesel Fuel Update | 2026-12-21 | single | P24-063 |
+| US statutory debt limit | 41103996 USD million | fix | Treasury Daily Treasury Statement table IIIC | 2026-12-21 | confirmed | P28-001 |
 | USD/BRL | 5.7925 BRL per USD | fix | Federal Reserve H.10 via FRED | 2026-12-15 | single | P24-074 |
 | USD/MYR | 4.1845 MYR per USD | close | Bernama interbank quote | 2026-12-21 | confirmed | P24-073 |
+| USDC supply | 69.0 USD billion | fix | DefiLlama stablecoins | 2026-12-23 | single | P28-038 |
+| USDT lowest daily price in 90 days | 0.99819 USD | close | CoinGecko aggregate | 2026-10-30 | single | P28-040 |
+| USDT price | 0.99897 USD | close | CoinGecko aggregate | 2026-12-23 | single | P28-039 |
+| USDT supply | 169.7 USD billion | fix | DefiLlama stablecoins | 2026-12-23 | single | P28-037 |
 | WTI crude | 83.21 USD per barrel | close | NYMEX | 2026-11-20 | confirmed | P20-006 |
 | WTI futures | 81.48 USD/bbl | intraday | NYMEX (CME Group) | 2026-12-23 | single | P24-055 |
 | WTI spot (Cushing) | 79.19 USD/bbl | assessment | EIA spot price via FRED | 2026-12-14 | single | P24-034 |

@@ -24957,7 +24957,7 @@
 "text": "The Federal Reserve Board finalises its GENIUS rule for issuers it supervises (proposed 24 September 2026), or the FDIC finalises its GENIUS rule (proposed in April 2026), by 18 January 2027",
 "file": "round20/prereg.json",
 "date": "2027-01-18",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P20-19",
@@ -25301,6 +25301,54 @@
 "text": "DOSM's Salaries and Wages Survey for 2026 shows a median monthly salary and wage of RM2,400 or more for employees aged 25 to 29 (both sexes).",
 "file": "round27/prereg.json",
 "date": "2027-09-30",
+"status": "open"
+},
+{
+"id": "P28-01",
+"type": "prediction",
+"text": "On or before 31 March 2027, the Treasury Secretary announces, by letter to Congress or press release, that extraordinary measures have started or will start, with a start date on or before 31 March 2027. Extraordinary measures means steps such as a \"debt issuance suspension period\" for the Civil Service Retirement fund or a suspension of new investment of the federal employees' G Fund. A suspension of State and Local Government Series (SLGS) sales alone does not count.",
+"file": "round28/prereg.json",
+"date": "2027-03-31",
+"status": "open"
+},
+{
+"id": "P28-02",
+"type": "prediction",
+"text": "The first Treasury letter to Congress or press release issued from 1 January 2027 that gives a date, a month or a window for when cash and extraordinary measures could run out names a date on or before 31 August 2027. A month counts as its first day and a window as its earliest day. A statement that they are unlikely to run out before a date counts as naming that date.",
+"file": "round28/prereg.json",
+"date": "2027-12-31",
+"status": "open"
+},
+{
+"id": "P28-03",
+"type": "prediction",
+"text": "A law that raises, suspends or repeals the statutory debt limit, or lets the Treasury suspend it, is signed between 1 January and 30 June 2027.",
+"file": "round28/prereg.json",
+"date": "2027-06-30",
+"status": "open"
+},
+{
+"id": "P28-04",
+"type": "prediction",
+"text": "A law that raises, suspends or repeals the debt limit, or lets the Treasury suspend it, is signed between 1 January and 31 December 2027, and within 120 calendar days after signing, SOFR minus IORB is more than 10 basis points on at least one ordinary day. An ordinary day is a business day that is not one of the first two or last two business days of its month and is not the mid-month settlement day (the 15th, or the next business day if the 15th is not a business day).",
+"file": "round28/prereg.json",
+"date": "2028-04-30",
+"status": "open"
+},
+{
+"id": "P28-05",
+"type": "prediction",
+"text": "The reserve management purchase amounts in the New York Fed's monthly purchase schedules whose periods start between 1 January and 31 December 2027 add up to more than 120 billion dollars. The schedule of 14 December 2026 to 14 January 2027 does not count. Reinvestment purchases from mortgage bond principal do not count.",
+"file": "round28/prereg.json",
+"date": "2027-12-31",
+"status": "open"
+},
+{
+"id": "P28-06",
+"type": "prediction",
+"text": "The total supply of dollar stablecoins on 30 June 2027 is above 302.4 billion dollars, its level on 31 December 2025.",
+"file": "round28/prereg.json",
+"date": "2027-07-01",
 "status": "open"
 },
 {
@@ -27736,6 +27784,486 @@
 "status": "single"
 },
 {
+"id": "P28-001",
+"type": "price",
+"text": "US statutory debt limit 41103996 USD million, fix, Treasury Daily Treasury Statement table IIIC DTS for 21 Dec 2026, as of 2026-12-21. Same as CRS 41.1T used in Round 20. Unchanged on every December statement",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-21",
+"status": "confirmed"
+},
+{
+"id": "P28-002",
+"type": "price",
+"text": "US debt subject to limit 40666251 USD million, fix, Treasury Daily Treasury Statement table IIIC DTS for 21 Dec 2026, as of 2026-12-21. Desk sum of table lines 33078249 plus 7788563 minus 474 minus 196496 minus 3591",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-21",
+"status": "single"
+},
+{
+"id": "P28-003",
+"type": "price",
+"text": "Room under the debt limit 437.7 USD billion, fix, Treasury Daily Treasury Statement table IIIC DTS for 21 Dec 2026, as of 2026-12-21. Desk arithmetic",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-21",
+"status": "single"
+},
+{
+"id": "P28-004",
+"type": "price",
+"text": "Room under the debt limit 448.5 USD billion, fix, Treasury Daily Treasury Statement table IIIC DTS for 18 Dec 2026, as of 2026-12-18. Desk arithmetic from DTS gives 448.47. The press report says 448.5",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-18",
+"status": "confirmed"
+},
+{
+"id": "P28-005",
+"type": "price",
+"text": "Room under the debt limit 797.7 USD billion, fix, Treasury Daily Treasury Statement table IIIC DTS for 2 Nov 2026, as of 2026-11-02. Desk arithmetic",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-11-02",
+"status": "single"
+},
+{
+"id": "P28-006",
+"type": "price",
+"text": "Room under the debt limit 457.3 USD billion, fix, Treasury Daily Treasury Statement table IIIC DTS for 1 Dec 2026, as of 2026-12-01. Room fell about 340 billion in November",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-01",
+"status": "single"
+},
+{
+"id": "P28-007",
+"type": "price",
+"text": "Remaining borrowing authority (BPC number) 764 USD billion, claim, Bipartisan Policy Center issue brief not stated, as of 2026-11. As-of date not stated. Fits the DTS path between 2 Nov (797.7) and 1 Dec (457.3)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-11",
+"status": "claim-unverified"
+},
+{
+"id": "P28-008",
+"type": "price",
+"text": "Total public debt outstanding 40866.8 USD billion, fix, Treasury Debt to the Penny daily, as of 2026-12-21. Was 40793.3 on 24 Nov (Round 20)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-21",
+"status": "single"
+},
+{
+"id": "P28-009",
+"type": "price",
+"text": "Treasury General Account closing balance 916.2 USD billion, fix, Treasury Daily Treasury Statement DTS for 21 Dec 2026, as of 2026-12-21. ",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-21",
+"status": "single"
+},
+{
+"id": "P28-010",
+"type": "price",
+"text": "Treasury General Account closing balance 901.7 USD billion, fix, Treasury Daily Treasury Statement DTS for 18 Dec 2026, as of 2026-12-18. Press report matches",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-18",
+"status": "confirmed"
+},
+{
+"id": "P28-011",
+"type": "price",
+"text": "Treasury General Account 924.4 USD billion, fix, Federal Reserve H.4.1 Wednesday 16 Dec 2026, as of 2026-12-16. Week average 849.7",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-16",
+"status": "single"
+},
+{
+"id": "P28-012",
+"type": "price",
+"text": "Treasury cash balance assumption end December 2026 850 USD billion, claim, Treasury quarterly refunding statement not applicable, as of 2026-12-31. Official assumption. TBAC report adds about 1 trillion for end March 2027",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-31",
+"status": "single"
+},
+{
+"id": "P28-013",
+"type": "price",
+"text": "Treasury cash balance peak estimate 1025 USD billion, claim, Treasury quarterly refunding statement late November and late January, as of 2027-01. ",
+"file": "vault/prices/observations.csv",
+"as_of": "2027-01",
+"status": "single"
+},
+{
+"id": "P28-014",
+"type": "price",
+"text": "Fed overnight reverse repo (domestic ON RRP) 0.262 USD billion, fix, Federal Reserve Bank of New York via FRED RRPONTSYD daily operation 22 Dec 2026, as of 2026-12-22. Same size as R6V-14 (0.24 on 21 Oct). 2026 high 26.9 on 30 Jun",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-22",
+"status": "confirmed"
+},
+{
+"id": "P28-015",
+"type": "price",
+"text": "Fed reverse repo with foreign official accounts 330.7 USD billion, fix, Federal Reserve H.4.1 week ended 16 Dec 2026, as of 2026-12-16. This is the pool R9B-32 called reverse repo. Not the money-fund facility",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-16",
+"status": "single"
+},
+{
+"id": "P28-016",
+"type": "price",
+"text": "Bank reserve balances at the Fed 2919.5 USD billion, fix, Federal Reserve H.4.1 Wednesday 16 Dec 2026, as of 2026-12-16. Week average 2995.7",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-16",
+"status": "single"
+},
+{
+"id": "P28-017",
+"type": "price",
+"text": "Fed Treasury bills held outright 598.9 USD billion, fix, Federal Reserve H.4.1 Wednesday 16 Dec 2026, as of 2026-12-16. Up 394.4 on the year (week average). 195.5 on 3 Dec 2025 (FRED WSHOBL)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-16",
+"status": "single"
+},
+{
+"id": "P28-018",
+"type": "price",
+"text": "Fed gross Treasury bill purchases in 2026 372.3 USD billion, fix, New York Fed operation results operation results, as of 2026-12-21. Desk sum. RMPs plus reinvestment. Matches the size of R3A-04 (370)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-21",
+"status": "single"
+},
+{
+"id": "P28-019",
+"type": "price",
+"text": "Fed reserve management purchases planned 10 USD billion, claim, New York Fed monthly schedule, as of 2026-12-14. No RMPs 14 Aug to 11 Dec 2026. About 40 a month from 12 Dec 2025 to 13 Apr 2026",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-14",
+"status": "single"
+},
+{
+"id": "P28-020",
+"type": "price",
+"text": "Fed reinvestment bill purchases planned 12.4 USD billion, claim, New York Fed monthly schedule, as of 2026-12-14. Mortgage principal reinvested into bills",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-14",
+"status": "single"
+},
+{
+"id": "P28-021",
+"type": "price",
+"text": "SOFR 4.17 percent, fix, Federal Reserve Bank of New York published 23 Dec for 22 Dec 2026, as of 2026-12-22. FRED SOFR gives the same. Volume 3255 billion. 1st percentile 4.12 and 99th 4.25",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-22",
+"status": "confirmed"
+},
+{
+"id": "P28-022",
+"type": "price",
+"text": "Interest on reserve balances (IORB) 4.15 percent, fix, Federal Reserve Board effective 10 Dec 2026, as of 2026-12-22. FRED IORB gives the same",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-22",
+"status": "confirmed"
+},
+{
+"id": "P28-023",
+"type": "price",
+"text": "Effective federal funds rate 4.14 percent, fix, Federal Reserve Bank of New York published 23 Dec for 22 Dec 2026, as of 2026-12-22. Target range 4.00 to 4.25",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-22",
+"status": "single"
+},
+{
+"id": "P28-024",
+"type": "price",
+"text": "ON RRP offering rate 4.00 percent, fix, Federal Reserve FOMC directive effective 10 Dec 2026, as of 2026-12-22. FRED RRPONTSYAWARD gives the same. Per counterparty limit 160 billion a day",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-22",
+"status": "confirmed"
+},
+{
+"id": "P28-025",
+"type": "price",
+"text": "Standing repo facility rate 4.25 percent, fix, Federal Reserve FOMC directive effective 10 Dec 2026, as of 2026-12-22. Use on 22 Dec was 0.002 billion (FRED RPONTSYD)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-22",
+"status": "single"
+},
+{
+"id": "P28-026",
+"type": "price",
+"text": "SOFR minus IORB 13 basis points, fix, New York Fed and Fed Board 30 Nov 2026 month end, as of 2026-11-30. SOFR 4.03 against IORB 3.90. Highest gap since September 2026",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-11-30",
+"status": "single"
+},
+{
+"id": "P28-027",
+"type": "price",
+"text": "SOFR minus IORB 16 basis points, fix, New York Fed and Fed Board 28 Oct 2025 (not a month edge), as of 2025-10-28. Precedent after the 2025 refill. 32 at the 31 Oct 2025 month end",
+"file": "vault/prices/observations.csv",
+"as_of": "2025-10-28",
+"status": "single"
+},
+{
+"id": "P28-028",
+"type": "price",
+"text": "SOFR 5.25 percent, fix, Federal Reserve Bank of New York via FRED 17 Sep 2019, as of 2019-09-17. IOER was 2.10 that day (FRED IOER)",
+"file": "vault/prices/observations.csv",
+"as_of": "2019-09-17",
+"status": "single"
+},
+{
+"id": "P28-029",
+"type": "price",
+"text": "Treasury par yield 1 month 4.34 percent, close, US Treasury daily par yield curve end of day 22 Dec 2026, as of 2026-12-22. ",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-22",
+"status": "single"
+},
+{
+"id": "P28-030",
+"type": "price",
+"text": "Treasury par yield 3 months 4.45 percent, close, US Treasury daily par yield curve end of day 22 Dec 2026, as of 2026-12-22. 1 Mo minus 3 Mo is minus 11 basis points",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-22",
+"status": "single"
+},
+{
+"id": "P28-031",
+"type": "price",
+"text": "Treasury par yield 6 months 4.65 percent, close, US Treasury daily par yield curve end of day 22 Dec 2026, as of 2026-12-22. ",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-22",
+"status": "single"
+},
+{
+"id": "P28-032",
+"type": "price",
+"text": "Treasury par yield 10 years 5.02 percent, close, US Treasury daily par yield curve end of day 22 Dec 2026, as of 2026-12-22. ",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-22",
+"status": "single"
+},
+{
+"id": "P28-033",
+"type": "price",
+"text": "Treasury 1 month minus 3 month par yield 68 basis points, close, US Treasury via FRED DGS1MO and DGS3MO 26 May 2023, as of 2023-05-26. 1 month 6.02 against 3 months 5.34 before the June 2023 deal",
+"file": "vault/prices/observations.csv",
+"as_of": "2023-05-26",
+"status": "single"
+},
+{
+"id": "P28-034",
+"type": "price",
+"text": "Marketable Treasury bills outstanding 7608.6 USD billion, fix, Treasury Monthly Statement of the Public Debt table 1 month end, as of 2026-11-30. Up 885 billion in a year",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-11-30",
+"status": "single"
+},
+{
+"id": "P28-035",
+"type": "price",
+"text": "Bill share of marketable debt held by the public 23.4 percent, fix, Treasury Monthly Statement of the Public Debt table 1 month end, as of 2026-11-30. Desk arithmetic. 22.3 on 30 Nov 2025",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-11-30",
+"status": "single"
+},
+{
+"id": "P28-036",
+"type": "price",
+"text": "Dollar stablecoin supply (all) 278.5 USD billion, fix, DefiLlama stablecoins daily snapshot, as of 2026-12-23. 302.4 on 31 Dec 2025 and 305.7 on 31 Mar 2026",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P28-037",
+"type": "price",
+"text": "USDT supply 169.7 USD billion, fix, DefiLlama stablecoins daily snapshot, as of 2026-12-23. 187.1 on 31 Dec 2025",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P28-038",
+"type": "price",
+"text": "USDC supply 69.0 USD billion, fix, DefiLlama stablecoins daily snapshot, as of 2026-12-23. 76.0 on 31 Dec 2025. Circle page showed no amounts on 23 Dec",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P28-039",
+"type": "price",
+"text": "USDT price 0.99897 USD, close, CoinGecko aggregate daily, as of 2026-12-23. Aggregate of exchanges. DefiLlama shows 0.99886",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P28-040",
+"type": "price",
+"text": "USDT lowest daily price in 90 days 0.99819 USD, close, CoinGecko aggregate daily, as of 2026-10-30. USDC low the same day 0.99902",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-10-30",
+"status": "single"
+},
+{
+"id": "P28-041",
+"type": "price",
+"text": "Tether tokens issued 183.47 USD billion, assessment, Tether Q3 2026 attestation (BDO) as of 30 Sep 2026, as of 2026-09-30. Total assets 191.45. Excess reserves 7.95",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-09-30",
+"status": "single"
+},
+{
+"id": "P28-042",
+"type": "price",
+"text": "Tether US Treasury bills direct and indirect 132.4 USD billion, assessment, Tether Q3 2026 attestation (BDO) as of 30 Sep 2026, as of 2026-09-30. Secondary report gives 122.84 held directly. BDO report itself not opened",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-09-30",
+"status": "single"
+},
+{
+"id": "P28-043",
+"type": "price",
+"text": "Tokenized US Treasury funds 15.31 USD billion, fix, rwa.xyz dashboard, as of 2026-12-23. Up 8.74% in 30 days. Page shows no as-of date beside the total",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P28-044",
+"type": "price",
+"text": "Kalshi government shutdown in 2027 0.57 probability YES, intraday, Kalshi 24h, as of 2026-12-23. Bid 0.55 ask 0.57 last 0.57. Open interest about 11600 contracts",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P28-045",
+"type": "price",
+"text": "Polymarket government shutdown by 31 Dec 2027 0.535 probability YES, intraday, Polymarket 24h, as of 2026-12-23. Bid 0.53 ask 0.54. Agrees with Kalshi within 4 points",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "confirmed"
+},
+{
+"id": "P28-046",
+"type": "price",
+"text": "Polymarket government shutdown by 20 Mar 2027 0.315 probability YES, intraday, Polymarket 24h, as of 2026-12-23. Bid 0.29 ask 0.34. Funding runs to 19 March 2027",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P28-047",
+"type": "price",
+"text": "Kalshi debt limit increased before 1 Jan 2027 0.04 probability YES, claim, Kalshi not known, as of 2026-12. Page and API blocked (HTTP 429). Snapshot undated. Not for scoring",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12",
+"status": "claim-unverified"
+},
+{
+"id": "P28-101",
+"type": "price",
+"text": "SOFR 2.43 percent, fix, Federal Reserve Bank of New York via FRED 16 Sep 2019, as of 2019-09-16. Day before the 2019 spike. Next day 5.25 (P28-028). One-day jump 2.82 points",
+"file": "vault/prices/observations.csv",
+"as_of": "2019-09-16",
+"status": "single"
+},
+{
+"id": "P28-102",
+"type": "price",
+"text": "Standing repo facility use 22.75 USD billion, fix, Federal Reserve Bank of New York via FRED RPONTSYD 27 Nov 2026, as of 2026-11-27. Largest 2026 use. No aggregate limit since 11 Dec 2025",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-11-27",
+"status": "single"
+},
+{
+"id": "P28-103",
+"type": "price",
+"text": "Standing repo facility use 22.354 USD billion, fix, Federal Reserve Bank of New York via FRED RPONTSYD 1 Dec 2026, as of 2026-12-01. First business day of December. 19.5 on 2 Jan 2026 and 18.5 on 17 Feb 2026",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-01",
+"status": "single"
+},
+{
+"id": "P28-104",
+"type": "price",
+"text": "Dollar stablecoin supply (all) 2026 high 312.3 USD billion, fix, DefiLlama stablecoins daily snapshot, as of 2026-05-17. Court read. Threshold for Db-01b. Lane note on a March high was wrong",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-05-17",
+"status": "single"
+},
+{
+"id": "P28-105",
+"type": "price",
+"text": "Dollar stablecoin supply (all) 2025 high 305.2 USD billion, fix, DefiLlama stablecoins daily snapshot, as of 2025-12-21. Court read. 302.4 on 31 Dec 2025 and 305.7 on 31 Mar 2026 match the lane",
+"file": "vault/prices/observations.csv",
+"as_of": "2025-12-21",
+"status": "single"
+},
+{
+"id": "P28-106",
+"type": "price",
+"text": "Dollar stablecoin supply (all) 278.2 USD billion, fix, DefiLlama stablecoins daily snapshot, as of 2026-12-24. Second reading one day after the lane's 278.5",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-24",
+"status": "confirmed"
+},
+{
+"id": "P28-107",
+"type": "price",
+"text": "Treasury par yield 1 month minus 3 months 22 basis points, close, US Treasury daily par yield curve 8 Oct 2013, as of 2013-10-08. 0.27 against 0.05. Debt-limit kink",
+"file": "vault/prices/observations.csv",
+"as_of": "2013-10-08",
+"status": "single"
+},
+{
+"id": "P28-108",
+"type": "price",
+"text": "Treasury par yield 1 month minus 3 months 27 basis points, close, US Treasury daily par yield curve 5 Sep 2017, as of 2017-09-05. 1.30 against 1.03. Debt-limit kink",
+"file": "vault/prices/observations.csv",
+"as_of": "2017-09-05",
+"status": "single"
+},
+{
+"id": "P28-109",
+"type": "price",
+"text": "Treasury par yield 1 month minus 3 months 22 basis points, close, US Treasury daily par yield curve 5 Sep 2025, as of 2025-09-05. 4.29 against 4.07. After the July 2025 law. Expected Fed cuts not the limit",
+"file": "vault/prices/observations.csv",
+"as_of": "2025-09-05",
+"status": "single"
+},
+{
+"id": "P28-110",
+"type": "price",
+"text": "Treasury cash balance assumption end March 2027 1000 USD billion, claim, Treasury marketable borrowing estimates not applicable, as of 2027-03-31. Planning figure. The release read by the court does not mention the debt limit",
+"file": "vault/prices/observations.csv",
+"as_of": "2027-03-31",
+"status": "single"
+},
+{
+"id": "P28-111",
+"type": "price",
+"text": "Treasury par yield 1 month 4.35 percent, close, US Treasury daily par yield curve end of day 23 Dec 2026, as of 2026-12-23. 3 Mo 4.46 and 6 Mo 4.66 the same day. Gap minus 11",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "confirmed"
+},
+{
+"id": "P28-112",
+"type": "price",
+"text": "US marketable securities interest and redemption checks paid late in 1979 122 USD million, claim, Congressional Research Service report R44704 late April and early May 1979, as of 1979-05. CRS calls it an inadvertent payment delay. Debt was 32.5 billion below the limit when the first checks were late",
+"file": "vault/prices/observations.csv",
+"as_of": "1979-05",
+"status": "single"
+},
+{
+"id": "P28-113",
+"type": "price",
+"text": "Treasury fiscal resources at debt-limit contact (NTU estimate) 1500 USD billion, claim, National Taxpayers Union February 2027, as of 2027-02. Forecast not data. X-date by early December 2027",
+"file": "vault/prices/observations.csv",
+"as_of": "2027-02",
+"status": "claim-unverified"
+},
+{
 "id": "round22",
 "type": "round",
 "text": "Reserved, not yet run: Level 3 chapter, the lever",
@@ -29211,6 +29739,118 @@
 "type": "review",
 "text": " 9 reader | Whole round | What an 18-year-old Malaysian most wants is missing: (a) jobs, first pay and youth unemployment, how many local jobs the chip and data-centre boom made, and graduate underemployment, (b) working in Singapore across the Causeway, (c) car loans (RT-25), (d) where my EPF money goes (the overseas share, a curiosity question left open) and the 2026 EPF dividend (P21-07 pending",
 "file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "D-28-01",
+"type": "decision",
+"text": "Replace 'every past debt-limit episode ended before a missed payment' everywhere with the 1979 case as CRS report R44704 gives it: in late April and early May 1979 about 4,000 Treasury checks to individual investors for interest and maturing securities, about 122 million dollars, were sent late, chiefly because of back-office problems, with auctions delayed by a contentious debt-limit episode adding to the strain. CRS calls it an inadvertent payment delay. Card R28-1 says no fight ended in a lasting default. Why: The lane printed a memory claim at confidence 80. Both reviewers found the 1979 exception. The court read the CRS report. Also read: VF-02, RT-01, RT-31, R28A-ledger (lane and round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "D-28-02",
+"type": "decision",
+"text": "Stablecoin law wording: from 18 January 2027 a platform may offer a foreign issuer's coin in the US only if the issuer can and will comply with lawful orders (GENIUS Act section 3(b)(2)), and the wider ban on coins of non-permitted issuers starts on 18 July 2028 (section 3(b)(1)). The interest ban names US and foreign issuers (section 4(a)(11)). Two-business-day redemption is a rule of the OCC and the FDIC, the Act says timely. Both the OCC and the FDIC dropped the presumption that interest paid through a partner breaks the ban. Ledger rows L2-01 and DCA-22 get a note that the reserve list also allows overnight reverse repo backed by Treasury notes and bonds, government money funds and tokenized forms. Why: The lane said coins issued abroad were not covered until 2028. The court read the Act on govinfo.gov and the FDIC rule in the Federal Register. Also read: VF-03, VF-12, VF-13, RT-34 (lane and round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "D-28-03",
+"type": "decision",
+"text": "Score P20-18 YES. The FDIC final rule implementing the GENIUS Act (Federal Register document 2026-25361, RIN 3064-AG19 and 3064-AG20) was adopted by the FDIC Board on 10 December 2026, published on 14 December 2026 and takes effect on 18 January 2027. It finalises the proposal of April 2026 (document 2026-06974, RIN 3064-AG19) named in P20-18. The Scorekeeper records the outcome with event date 2026-12-10 and the Federal Register date 2026-12-14. Why: P20-18's rule counts a Federal Register publication of the FDIC rule dated on or before 18 January 2027. fdic.gov answered 403, so the court used the Federal Register and govinfo.gov, the primary record the rule names. Also read: VF-12 (lane and round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "D-28-04",
+"type": "decision",
+"text": "Split thesis card Db-01 (captive demand is the dominant revealed US debt strategy, confirmed 75). Db-01a: captive demand holds through the Fed's own bill purchases and regulated buyers such as banks and money funds, confirmed 75 (unchanged). Db-01b: stablecoins are a large captive buyer of Treasury bills, plausible 40, until dollar stablecoin supply passes its 2026 high (about 312 billion dollars on 17 May 2026, DefiLlama) or US-licensed issuers' monthly reserve reports show bills rising while bill supply shrinks. Why: In 2026 the Fed's bill holdings rose about 394 billion dollars (H.4.1, year to 16 December), about 45% of net new bills, while dollar stablecoins fell from about 302 to about 279 billion dollars. The stablecoin part of the claim is meeting its falsifier. The round did not pull money-fund holdings, so Db-01a stays at 75 rather than the red team's 80. Also read: RT-29, RT-12, Db-01 (lane and round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "D-28-05",
+"type": "decision",
+"text": "Drop the any-cause par-curve kink prediction (P28A-2). Print the corrected base rate: on the lane's rule, Treasury's par curve met it in 6 of 16 years from 2011 to 2026 (2013, 2017, 2020, 2023, 2024, 2025), and a kink caused by the debt limit showed in 3 of 8 debt-limit years (2013, 2017, 2023). Keep the debt-limit kink only as conditional rule C-R28-2, which is R26B's N2a on end-of-day prices by bill. Why: Court recount of Treasury's yield files matches the verifier. With any cause counting, the prediction is mostly a bet on a sudden swing to expected Fed cuts, and the par curve smooths over the single bill near the X-date. Also read: VF-04, RT-18, RT-10, N2a (lane and round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "D-28-06",
+"type": "decision",
+"text": "Repo squeeze prediction P28-04: an ordinary day is a business day that is not one of the first two or last two business days of its month and is not the mid-month settlement day (the 15th, or the next business day if the 15th is not one). SOFR as first published by the New York Fed, IORB from the Federal Reserve Board, gap more than 10 basis points, within 120 days after a 2027 debt-limit law. Desk 25, lowered from 35 because the standing repo facility has had no total limit since 11 December 2025 and the threshold equals its rate. Why: Court recount from FRED: 2 of 4 refills met the strict rule (2019, 8 days, 2025, 4 days). The red team showed the threshold is the Fed's own lending rate and that the facility is used. Also read: RT-03, RT-04, RT-15, RT-23, RT-24, RT-25, VF-05 (lane and round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "D-28-07",
+"type": "decision",
+"text": "Register six Round 28 predictions before 18 January 2027: P28-01 extraordinary measures start by 31 March 2027 (75), P28-02 the Treasury's first written X-date is on or before 31 August 2027 (50), P28-03 a law that raises, suspends or repeals the limit, or lets the Treasury suspend it, is signed by 30 June 2027 (40), P28-04 a repo squeeze after a 2027 law (25), P28-05 reserve management purchases in 2027 schedules above 120 billion dollars (45), P28-06 dollar stablecoin supply above 302.4 billion dollars on 30 June 2027 (15). Drop the lane's depeg and Tether predictions. Why: The red team showed the lane's set measured the calendar and a nearly settled Tether figure, and missed when the danger comes and how it ends. P28-02 and P28-03 test those. P28-06 is a forward test of Db-01b. Also read: RT-20, RT-21, RT-22, RT-39, RT-40, VF-08, VF-09, VF-10, VF-11, RT-16 (lane and round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "D-28-08",
+"type": "decision",
+"text": "Adopt one meter for Fed bill buying (rule C-R28-3). It counts reserve management purchases only. It reads 'financing' if, over two calendar quarters in a row that both start after the 2027 debt-limit episode ends and end by 31 December 2028, these purchases exceed the rise in the Treasury General Account plus currency in circulation (H.4.1) by more than 100 billion dollars while SOFR minus IORB averages 0 or less. Bill buying while SOFR minus IORB is above 10 basis points is reserve management and moves nothing. C-R28-3 and R26B's N4 form one family: if both fire, the family moves 2 points in H1, not 3. Why: The lane's C-R28-3 and its section 2.2 meter read the same event in opposite ways and had no number. Quarters while the limit binds are left out, because the Treasury's falling account would make any buying look like financing. Also read: RT-02, RT-12, N4, C-A Q3 (lane and round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "D-28-09",
+"type": "decision",
+"text": "Register conditional rules C-R28-1a, C-R28-1b, C-R28-2, C-R28-3, C-R28-4, C-R28-5 and C-R28-6, each with a break leg and a no-break leg (section 4 (e) of DEBATE_R28). C-R28-1b replaces R26B's N2b, which is not registered separately. C-R28-2 is R26B's N2a, registered once under this id. The no-break legs of C-R28-1a and 1b are booked once, on the day the episode ends, not each quarter. All except C-R28-1b count inside R26B's cap of 6 points of H0 moves a quarter. Why: The lane's three rules moved odds only toward S4 and one rested on a false memory claim. R26B had already drafted N2a and N2b, so merging avoids counting the same event twice. Also read: RT-01, RT-02, RT-08, RT-09, RT-10, RT-11, RT-28, N2a, N2b, N4 (lane and round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "D-28-10",
+"type": "decision",
+"text": "Add a debt-limit paths table with the Desk's rough odds: early law before special steps 10, law with the 19 March funding deadline 15, law from May to July 20, late law near the X-date 35, a change to the rule itself 8, no law in 2027 10, a late payment on a Treasury security 2. Describe positions only: the President and top Democrats have each talked about eliminating or remaking the limit, Democratic budget leaders back a Treasury-suspension design, a House Republican budget leader wants slower debt growth when the limit rises (Roll Call, 9 September 2026). Why: The lane's paths were thin and its 'no plan' line was contradicted by Roll Call, which the court read. Neutral wording on every party is required. Also read: RT-07, RT-08, VF-07 (lane and round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "D-28-11",
+"type": "decision",
+"text": "Plain words and price diet for Round 28: basis point defined once in the lead, 'ordinary day' defined in card R28-2 and P28-04, SOFR and IORB levels and shutdown odds kept out of the cards, every card at most two price figures in the visible part and five in all, counting rates and market odds a reader would call prices. Why: The red team counted rates and odds as prices and found R28-2 over the limit. Readers are 18-year-olds with English as a second language. Also read: RT-14, RT-32, RT-36 (lane and round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "D-28-12",
+"type": "decision",
+"text": "Vault corrections from the lane, confirmed by the verifier: R9B-32's 'reverse repo 335 billion dollars on 4 November 2026' is the foreign official pool, domestic overnight reverse repo was about 0.225 billion that day. Round 20's 'could bind around the turn of the year' is contradicted (room was about 438 billion dollars on 21 December 2026). Round 24 card R24-11 is partly confirmed: reserve management purchases restarted at about 10 billion dollars for 14 December 2026 to 14 January 2027, and reinvestment bill buying never stopped. Re-check of D-24-10 in (b). Why: Each correction rests on primary data the lane pulled and the verifier matched. Also read: R24-11 (lane and round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "D-28-13",
+"type": "decision",
+"text": "Kalshi's debt-limit and US default markets stay blocked (Vault BLK-007) and were not retried. Predictions P28-01 to P28-06 register with 'none found' as the market line. Polymarket's shutdown lines are printed in the calendar table as one venue's thin quotes, not used for scoring. Why: PLAN 8.7: never guess what a blocked page says, and a search summary is a lower tier that cannot be used as a market reading. Also read: VF-08, RT-40 (lane and round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "D-28-14",
+"type": "decision",
+"text": "No change to the scenario odds in Round 28 (H0 62/15/1/22). The 2027 episode moves them only through the registered rules C-R28-1 to C-R28-6 and R26B's other rules. Why: No rule fired by 23 December 2026. The lane proposed no change and the reviewers did not ask for one. Also read: R28A section 2.1, N2a, N2b (lane and round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
 },
 {
 "id": "BLK-001",
@@ -44898,6 +45538,36 @@
 "to": "round27"
 },
 {
+"from": "P28-01",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-02",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-03",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-04",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-05",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-06",
+"rel": "in",
+"to": "round28"
+},
+{
 "from": "P5-01",
 "rel": "in",
 "to": "round5"
@@ -46506,6 +47176,331 @@
 "from": "P27-212",
 "rel": "in",
 "to": "round27"
+},
+{
+"from": "P28-001",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-002",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-003",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-004",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-005",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-006",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-007",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-008",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-009",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-010",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-011",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-011",
+"rel": "confirms",
+"to": "P28-009"
+},
+{
+"from": "P28-012",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-013",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-014",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-015",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-016",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-017",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-018",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-019",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-020",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-021",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-022",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-023",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-024",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-025",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-026",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-027",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-028",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-029",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-030",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-031",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-032",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-033",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-034",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-035",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-036",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-037",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-037",
+"rel": "confirms",
+"to": "P28-041"
+},
+{
+"from": "P28-038",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-039",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-040",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-041",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-042",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-043",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-044",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-045",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-045",
+"rel": "confirms",
+"to": "P28-044"
+},
+{
+"from": "P28-046",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-047",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-101",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-102",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-103",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-104",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-105",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-106",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-106",
+"rel": "confirms",
+"to": "P28-036"
+},
+{
+"from": "P28-107",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-108",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-109",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-110",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-111",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-111",
+"rel": "confirms",
+"to": "P28-029"
+},
+{
+"from": "P28-112",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "P28-113",
+"rel": "in",
+"to": "round28"
 },
 {
 "from": "D-20-01",
@@ -50291,6 +51286,341 @@
 "from": "D-27-13",
 "rel": "used",
 "to": "R27B-30"
+},
+{
+"from": "D-28-01",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "D-28-01",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-28-01",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-28-01",
+"rel": "relied_on",
+"to": "R-NEUTRAL"
+},
+{
+"from": "D-28-02",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "D-28-02",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-28-02",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-28-02",
+"rel": "used",
+"to": "R28A-29"
+},
+{
+"from": "D-28-02",
+"rel": "used",
+"to": "R28A-31"
+},
+{
+"from": "D-28-02",
+"rel": "used",
+"to": "R28A-33"
+},
+{
+"from": "D-28-02",
+"rel": "used",
+"to": "R28A-35"
+},
+{
+"from": "D-28-02",
+"rel": "used",
+"to": "L2-01"
+},
+{
+"from": "D-28-02",
+"rel": "used",
+"to": "DCA-22"
+},
+{
+"from": "D-28-03",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "D-28-03",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-28-03",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-28-03",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-28-03",
+"rel": "used",
+"to": "P20-18"
+},
+{
+"from": "D-28-04",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "D-28-04",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-28-04",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-28-04",
+"rel": "used",
+"to": "R28A-18"
+},
+{
+"from": "D-28-04",
+"rel": "used",
+"to": "R28A-36"
+},
+{
+"from": "D-28-04",
+"rel": "used",
+"to": "R28A-42"
+},
+{
+"from": "D-28-05",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "D-28-05",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-28-05",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-28-06",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "D-28-06",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-28-06",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-28-07",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "D-28-07",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-28-07",
+"rel": "relied_on",
+"to": "R-MARKET-ODDS"
+},
+{
+"from": "D-28-07",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-28-08",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "D-28-08",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-28-08",
+"rel": "relied_on",
+"to": "R-UNSEEN"
+},
+{
+"from": "D-28-08",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-28-09",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "D-28-09",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-28-09",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-28-09",
+"rel": "relied_on",
+"to": "R-DECISION-STAMP"
+},
+{
+"from": "D-28-10",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "D-28-10",
+"rel": "relied_on",
+"to": "R-NEUTRAL"
+},
+{
+"from": "D-28-10",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-28-10",
+"rel": "relied_on",
+"to": "R-PLAIN"
+},
+{
+"from": "D-28-11",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "D-28-11",
+"rel": "relied_on",
+"to": "R-PLAIN"
+},
+{
+"from": "D-28-11",
+"rel": "relied_on",
+"to": "R-PRICE-DIET"
+},
+{
+"from": "D-28-12",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "D-28-12",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-28-12",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-28-12",
+"rel": "relied_on",
+"to": "R-DECISION-STAMP"
+},
+{
+"from": "D-28-12",
+"rel": "used",
+"to": "R28A-5"
+},
+{
+"from": "D-28-12",
+"rel": "used",
+"to": "R28A-16"
+},
+{
+"from": "D-28-12",
+"rel": "used",
+"to": "R28A-20"
+},
+{
+"from": "D-28-12",
+"rel": "used",
+"to": "R9B-32"
+},
+{
+"from": "D-28-12",
+"rel": "used",
+"to": "D-24-10"
+},
+{
+"from": "D-28-13",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "D-28-13",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-28-13",
+"rel": "relied_on",
+"to": "R-MARKET-ODDS"
+},
+{
+"from": "D-28-13",
+"rel": "relied_on",
+"to": "R-SRC-AISUMMARY"
+},
+{
+"from": "D-28-13",
+"rel": "used",
+"to": "BLK-007"
+},
+{
+"from": "D-28-13",
+"rel": "used",
+"to": "R28A-48"
+},
+{
+"from": "D-28-14",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "D-28-14",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-28-14",
+"rel": "relied_on",
+"to": "R-DECISION-STAMP"
 },
 {
 "from": "REQ-008",

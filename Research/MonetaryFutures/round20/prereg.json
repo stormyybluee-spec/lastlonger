@@ -215,7 +215,9 @@
   "market_source": "none",
   "resolution_rule": "Federal Register publication, or a Board or FDIC press release announcing one of these two final rules, dated on or before 2027-01-18. Other final rules by either agency do not count",
   "lane": "R20C",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-24"
  },
  {
   "id": "P20-19",
