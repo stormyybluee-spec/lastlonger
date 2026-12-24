@@ -43,7 +43,7 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 
 ## 2026 Q4 (October to December 2026)
 
-Requests in: 14. Rounds and updates out: 38. Predictions scored: 61, Brier 0.127. Due in the quarter and not yet scored: 24.
+Requests in: 15. Rounds and updates out: 40. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 15.
 
 ### Inputs
 
@@ -63,6 +63,7 @@ Requests in: 14. Rounds and updates out: 38. Predictions scored: 61, Brier 0.127
 | 2026-12-24 | REQ-012 | Owner delegates the choice of the scenario scoring rule to the Desk | done |
 | 2026-12-24 | REQ-013 | Apply the browsing chat's return note (eight blocked sources) | done |
 | 2026-12-24 | REQ-014 | A quarter menu beside Desk and Landscape, to track inputs and outputs by quarter | done |
+| 2026-12-24 | REQ-015 | Study how expert information hunters work, review the Desk's agents, and upgrade the stack with old and new listed side by side | done |
 
 ### Outputs
 
@@ -105,33 +106,26 @@ Requests in: 14. Rounds and updates out: 38. Predictions scored: 61, Brier 0.127
 | 2026-12-24 | Rule change (Plan) | Level 1 change: section 4.4a in force | The owner left the choice to the Desk, which put the rule for judging the four futures in force (one warning sign plus one new arrangement). |
 | 2026-12-24 | Update (Plan) | Carry-over: blocked pages read in the owner's browser (SRC-009, REQ-013) | A browsing chat read eight blocked websites in the owner's browser. Two predictions scored YES and five cards were corrected. |
 | 2026-12-24 | Update (Desk) | Quarter log: a quarter menu beside Desk and Landscape | A new Quarter page with a menu beside Landscape. |
+| 2026-12-24 | Rule change (Plan) | Plan upgrade to version 6.0: deep collection, the agent review, old and new stack side by side | The Desk studied how expert information hunters work and reviewed its own 68 agents (837 searches, 3,031 claims, 70 scored predictions). |
+| 2026-12-24 | Update (Desk) | Scoring pass: nine of the 31 December predictions were already settled | Using the version 6.0 method, the Desk checked the 24 predictions due on 31 December a week early and scored the 9 that official records already settle: the ECB rate rise, the Trump and Xi meeting in Miami, three IMF reserve-share items, France's 49.3 and... |
 | 2026-12-24 | Round (Desk) | Round 26: the Desk audits itself | The Desk audited itself: a written rule for judging the four futures, history from 1971 tested, a blind re-estimate, and the 2028 odds moved to 76/8/1/15. |
 
 ### Predictions due
 
 | Id | Due | Desk % | Event |
 |---|---|---|---|
-| P20-09 | 2026-12-31 | 72 | ECB raises the deposit facility rate to 2.75% or higher at its December 2026 meeting |
-| P20-16 | 2026-12-31 | 60 | The White House committee of inquiry holds its hearing on Governor Cook by 31 December 2026 (scheduled for 14 December) |
 | P20-17 | 2026-12-31 | 30 | Governor Cook or her counsel takes part in that hearing, in person, by video, or by a written submission entered into the hearing record |
 | P20-20 | 2026-12-31 | 70 | The IEA Oil Market Report published in December 2026 still shows a global oil supply surplus for the first quarter of 2027 |
-| P23-02 | 2026-12-31 | 90 | Trump and Xi meet in person between 2026-12-02 and 2026-12-31 |
 | P23-05 | 2026-12-31 | 35 | Russian and Ukrainian delegations meet in person in a new US-mediated round by 2026-12-31 |
 | P24-01 | 2026-12-31 | 60 | The third stage of the Russia and Ukraine prisoner exchange (at least 300 per side) takes place |
 | P5-20 | 2026-12-31 | 60 | Bills above 22.37% of marketable debt held by the public at end December |
 | P5-23 | 2026-12-31 | 40 | Trump issues a removal order for Cook |
 | P5-25 | 2026-12-31 | 8 | Cook officially out as governor by 31 December |
-| P5-37 | 2026-12-31 | 80 | IMF COFER Q3 2026: dollar share of allocated reserves below Q2's 56.70% (desk point 56.2%) |
-| P5-38 | 2026-12-31 | 30 | IMF COFER Q3 2026: dollar share below 56.0% |
-| P5-39 | 2026-12-31 | 3 | IMF COFER Q3 2026: yuan share above 2.5% |
 | P5-41 | 2026-12-31 | 20 | Any Japan yen-buying intervention |
 | P5-42 | 2026-12-31 | 8 | FIMA repo weekly average above $1B in any H.4.1 week |
 | P5-44 | 2026-12-31 | 7 | Public US dollar line (ESF or Fed) with a GCC state by end 2026 |
 | P5-46 | 2026-12-31 | 15 | USDT circulation reaches $200B on any day |
 | P5-47 | 2026-12-31 | 1 | Total USD stablecoins reach $500B |
 | P5-52 | 2026-12-31 | 40 | France's 2027 finance law (LFI 2027) is promulgated |
-| P5-53 | 2026-12-31 | 55 | Article 49.3 used on the 2027 state budget bill |
-| P5-54 | 2026-12-31 | 85 | At least one censure motion tabled against the government |
 | P5-55 | 2026-12-31 | 15 | A censure motion is adopted and the government falls |
-| P5-61 | 2026-12-31 | 7 | Fitch changes France's rating or outlook |
 | P5-69 | 2026-12-31 | 70 | Freddie Mac 30-year fixed rate above 7.00% on the last survey of 2026 |

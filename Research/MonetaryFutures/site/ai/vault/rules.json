@@ -357,5 +357,205 @@
   ],
   "changes": [],
   "status": "active"
+ },
+ {
+  "id": "R-COLLECTION-PLAN",
+  "name": "Every Standard or Full round writes its requirements and the record for each before Wave 1 (REQS_RN.md, the Collection manager)",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "round"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-SEARCH-PROTOCOL",
+  "name": "Each requirement gets a record query, a local-language query when an actor does not publish in English, and a disconfirming query",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "search"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-API-FIRST",
+  "name": "Read vault/reach.json and use the data API or the record itself before any news page",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "source"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-DEPTH",
+  "name": "Claims carry a depth: D3 the record, D2 an official page about it, D1 news quoting it, D0 no traceable origin. T0 and T1 claims need D2 or D3",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "claim"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-QUOTE-RECORD",
+  "name": "Every T0 to T2 claim carries the exact words or cell value it rests on, copied at lane time",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "claim"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-SOURCE-GRADE",
+  "name": "Each source carries reliability A to F and credibility 1 to 6 (NATO scale) next to the evidence tier",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "source"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-CIRCULAR",
+  "name": "Reports that trace to one origin (one wire story, press release or dataset) count as one source",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "claim",
+   "source"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-IDENTITY-CHECK",
+  "name": "A number with an accounting partner is checked against it: mass balance, mirror trade, unit price, the Treasury cash identity, sectoral balances",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "claim",
+   "oil",
+   "price-shock"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-EARLY-SCORE",
+  "name": "Every round runs tools/early_yes.py and scores the predictions that the source named in their rule has already settled. A NO is never scored before its window ends",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "scoring"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-CALENDAR",
+  "name": "Scheduled dates come from the issuer's own published calendar. A search that finds no date is not proof that there is none",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "new-prediction"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-STATUS-QUO",
+  "name": "A prediction of change inside a short window writes the base rate of nothing happening first",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "new-prediction"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-CALIBRATION",
+  "name": "Calibration bins each quarter. No extremizing of the Desk's odds before 150 scored predictions",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "scoring"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-SCORECARD",
+  "name": "An agent scorecard every round for the round's time window (tools/agent_scorecard.py)",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "round"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-OPEN-SOURCE-ETHICS",
+  "name": "Legal open sources only. No hacking, pretexting, paywall or bot-block workarounds, tracking of private persons, or material non-public information",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "source",
+   "search"
+  ],
+  "changes": [],
+  "status": "in force"
  }
 ]

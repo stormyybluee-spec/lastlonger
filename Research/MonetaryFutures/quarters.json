@@ -52,8 +52,8 @@
    ]
   }
  ],
- "brier_all": 0.127,
- "scored_all": 61,
+ "brier_all": 0.131,
+ "scored_all": 70,
  "quarters": [
   {
    "key": "2026-Q4",
@@ -196,6 +196,13 @@
      "title": "A quarter menu beside Desk and Landscape, to track inputs and outputs by quarter",
      "status": "done",
      "landed": "Quarter page and menu on the Intelligence tab (tools/build_quarters.py, quarters.json)"
+    },
+    {
+     "date": "2026-12-24",
+     "id": "REQ-015",
+     "title": "Study how expert information hunters work, review the Desk's agents, and upgrade the stack with old and new listed side by side",
+     "status": "done",
+     "landed": "Plan version 6.0 (section 8.8, 6.1c, 6.2, 6.6, 4.6, 8), engine/ROLES.md version 6.0 cards, 14 rules in vault/rules.json, tools/reach_test.py, tools/agent_scorecard.py, tools/early_yes.py, engine/scorecards/ (agent review and resolution pass), 9 predictions scored"
     }
    ],
    "outputs": [
@@ -572,6 +579,26 @@
     {
      "date": "2026-12-24",
      "end": "2026-12-24",
+     "kind": "Rule change",
+     "area": "Plan",
+     "title": "Plan upgrade to version 6.0: deep collection, the agent review, old and new stack side by side",
+     "summary": "The Desk studied how expert information hunters work and reviewed its own 68 agents (837 searches, 3,031 claims, 70 scored predictions).",
+     "round": null,
+     "link": "#plan"
+    },
+    {
+     "date": "2026-12-24",
+     "end": "2026-12-24",
+     "kind": "Update",
+     "area": "Desk",
+     "title": "Scoring pass: nine of the 31 December predictions were already settled",
+     "summary": "Using the version 6.0 method, the Desk checked the 24 predictions due on 31 December a week early and scored the 9 that official records already settle: the ECB rate rise, the Trump and Xi meeting in Miami, three IMF reserve-share items, France's 49.3 and...",
+     "round": null,
+     "link": "#desk"
+    },
+    {
+     "date": "2026-12-24",
+     "end": "2026-12-24",
      "kind": "Round",
      "area": "Desk",
      "title": "Round 26: the Desk audits itself",
@@ -610,23 +637,11 @@
     28
    ],
    "scored": {
-    "n": 61,
-    "brier": 0.127,
-    "yes": 32
+    "n": 70,
+    "brier": 0.131,
+    "yes": 39
    },
    "open_in_quarter": [
-    {
-     "id": "P20-09",
-     "date": "2026-12-31",
-     "desk": 72,
-     "event": "ECB raises the deposit facility rate to 2.75% or higher at its December 2026 meeting"
-    },
-    {
-     "id": "P20-16",
-     "date": "2026-12-31",
-     "desk": 60,
-     "event": "The White House committee of inquiry holds its hearing on Governor Cook by 31 December 2026 (scheduled for 14 December)"
-    },
     {
      "id": "P20-17",
      "date": "2026-12-31",
@@ -638,12 +653,6 @@
      "date": "2026-12-31",
      "desk": 70,
      "event": "The IEA Oil Market Report published in December 2026 still shows a global oil supply surplus for the first quarter of 2027"
-    },
-    {
-     "id": "P23-02",
-     "date": "2026-12-31",
-     "desk": 90,
-     "event": "Trump and Xi meet in person between 2026-12-02 and 2026-12-31"
     },
     {
      "id": "P23-05",
@@ -674,24 +683,6 @@
      "date": "2026-12-31",
      "desk": 8,
      "event": "Cook officially out as governor by 31 December"
-    },
-    {
-     "id": "P5-37",
-     "date": "2026-12-31",
-     "desk": 80,
-     "event": "IMF COFER Q3 2026: dollar share of allocated reserves below Q2's 56.70% (desk point 56.2%)"
-    },
-    {
-     "id": "P5-38",
-     "date": "2026-12-31",
-     "desk": 30,
-     "event": "IMF COFER Q3 2026: dollar share below 56.0%"
-    },
-    {
-     "id": "P5-39",
-     "date": "2026-12-31",
-     "desk": 3,
-     "event": "IMF COFER Q3 2026: yuan share above 2.5%"
     },
     {
      "id": "P5-41",
@@ -730,28 +721,10 @@
      "event": "France's 2027 finance law (LFI 2027) is promulgated"
     },
     {
-     "id": "P5-53",
-     "date": "2026-12-31",
-     "desk": 55,
-     "event": "Article 49.3 used on the 2027 state budget bill"
-    },
-    {
-     "id": "P5-54",
-     "date": "2026-12-31",
-     "desk": 85,
-     "event": "At least one censure motion tabled against the government"
-    },
-    {
      "id": "P5-55",
      "date": "2026-12-31",
      "desk": 15,
      "event": "A censure motion is adopted and the government falls"
-    },
-    {
-     "id": "P5-61",
-     "date": "2026-12-31",
-     "desk": 7,
-     "event": "Fitch changes France's rating or outlook"
     },
     {
      "id": "P5-69",

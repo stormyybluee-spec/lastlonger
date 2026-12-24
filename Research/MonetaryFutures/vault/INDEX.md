@@ -12,10 +12,10 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 | plan_version | 1 |
 | prediction | 143 |
 | price | 322 |
-| request | 14 |
+| request | 15 |
 | review | 185 |
 | round | 31 |
-| rule | 25 |
+| rule | 39 |
 | source | 9 |
 | links | 4511 |
 

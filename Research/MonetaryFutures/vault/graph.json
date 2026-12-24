@@ -342,6 +342,19 @@
 "left_out": []
 },
 {
+"id": "REQ-015",
+"type": "request",
+"text": "Study how expert information hunters work, review the Desk's agents, and upgrade the stack with old and new listed side by side. Asks: Study expert and unorthodox methods of finding information (intelligence, investigators, open-source researchers), including 'Euclidean methods' / Say how many new agents are needed and whether current agents need better search logic and search operators / Review how the agents performed in this conversation: searching, inputs and outputs / Apply the study to upgrade the stack, and list what changed with the old and new both kept. Left out: Helper agents were not started for the study (the orchestrator ran it alone) / The Wayback capture index and GDELT do not connect from this machine, so the Archivist's first run waits for the owner's browser / P20-20 (the IEA's Q1 2027 balance) needs the owner's browser",
+"file": "vault/requests/REQ-015.md",
+"date": "2026-12-24",
+"status": "done",
+"left_out": [
+"Helper agents were not started for the study (the orchestrator ran it alone)",
+"The Wayback capture index and GDELT do not connect from this machine, so the Archivist's first run waits for the owner's browser",
+"P20-20 (the IEA's Q1 2027 balance) needs the owner's browser"
+]
+},
+{
 "id": "SRC-004A",
 "type": "source",
 "text": "YouTube video transcript, \"the real fourth sector\" https://www.youtube.com/watch?v=LMiadHKsf64&list=PLgImx0ljoCnaMY68IrUegAX7gqf0kFEsM&index=38",
@@ -603,6 +616,118 @@
 "file": "PLAN.md section 8.7, engine/ROLES.md, engine/SOURCES.md",
 "since": "2026-12-23",
 "version": "5.4"
+},
+{
+"id": "R-COLLECTION-PLAN",
+"type": "rule",
+"text": "Every Standard or Full round writes its requirements and the record for each before Wave 1 (REQS_RN.md, the Collection manager)",
+"file": "PLAN 8.8",
+"since": "2026-12-24",
+"version": "6.0"
+},
+{
+"id": "R-SEARCH-PROTOCOL",
+"type": "rule",
+"text": "Each requirement gets a record query, a local-language query when an actor does not publish in English, and a disconfirming query",
+"file": "PLAN 8.8",
+"since": "2026-12-24",
+"version": "6.0"
+},
+{
+"id": "R-API-FIRST",
+"type": "rule",
+"text": "Read vault/reach.json and use the data API or the record itself before any news page",
+"file": "PLAN 8.8",
+"since": "2026-12-24",
+"version": "6.0"
+},
+{
+"id": "R-DEPTH",
+"type": "rule",
+"text": "Claims carry a depth: D3 the record, D2 an official page about it, D1 news quoting it, D0 no traceable origin. T0 and T1 claims need D2 or D3",
+"file": "PLAN 8.8",
+"since": "2026-12-24",
+"version": "6.0"
+},
+{
+"id": "R-QUOTE-RECORD",
+"type": "rule",
+"text": "Every T0 to T2 claim carries the exact words or cell value it rests on, copied at lane time",
+"file": "PLAN 8.8",
+"since": "2026-12-24",
+"version": "6.0"
+},
+{
+"id": "R-SOURCE-GRADE",
+"type": "rule",
+"text": "Each source carries reliability A to F and credibility 1 to 6 (NATO scale) next to the evidence tier",
+"file": "PLAN 8.8",
+"since": "2026-12-24",
+"version": "6.0"
+},
+{
+"id": "R-CIRCULAR",
+"type": "rule",
+"text": "Reports that trace to one origin (one wire story, press release or dataset) count as one source",
+"file": "PLAN 8.8",
+"since": "2026-12-24",
+"version": "6.0"
+},
+{
+"id": "R-IDENTITY-CHECK",
+"type": "rule",
+"text": "A number with an accounting partner is checked against it: mass balance, mirror trade, unit price, the Treasury cash identity, sectoral balances",
+"file": "PLAN 8.8",
+"since": "2026-12-24",
+"version": "6.0"
+},
+{
+"id": "R-EARLY-SCORE",
+"type": "rule",
+"text": "Every round runs tools/early_yes.py and scores the predictions that the source named in their rule has already settled. A NO is never scored before its window ends",
+"file": "PLAN 8.8",
+"since": "2026-12-24",
+"version": "6.0"
+},
+{
+"id": "R-CALENDAR",
+"type": "rule",
+"text": "Scheduled dates come from the issuer's own published calendar. A search that finds no date is not proof that there is none",
+"file": "PLAN 8.8",
+"since": "2026-12-24",
+"version": "6.0"
+},
+{
+"id": "R-STATUS-QUO",
+"type": "rule",
+"text": "A prediction of change inside a short window writes the base rate of nothing happening first",
+"file": "PLAN 8.8",
+"since": "2026-12-24",
+"version": "6.0"
+},
+{
+"id": "R-CALIBRATION",
+"type": "rule",
+"text": "Calibration bins each quarter. No extremizing of the Desk's odds before 150 scored predictions",
+"file": "PLAN 8.8",
+"since": "2026-12-24",
+"version": "6.0"
+},
+{
+"id": "R-SCORECARD",
+"type": "rule",
+"text": "An agent scorecard every round for the round's time window (tools/agent_scorecard.py)",
+"file": "PLAN 8.8",
+"since": "2026-12-24",
+"version": "6.0"
+},
+{
+"id": "R-OPEN-SOURCE-ETHICS",
+"type": "rule",
+"text": "Legal open sources only. No hacking, pretexting, paywall or bot-block workarounds, tracking of private persons, or material non-public information",
+"file": "PLAN 8.8",
+"since": "2026-12-24",
+"version": "6.0"
 },
 {
 "id": "L1-01",
@@ -24922,7 +25047,7 @@
 "text": "ECB raises the deposit facility rate to 2.75% or higher at its December 2026 meeting",
 "file": "round20/prereg.json",
 "date": "2026-12-31",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P20-10",
@@ -24978,7 +25103,7 @@
 "text": "The White House committee of inquiry holds its hearing on Governor Cook by 31 December 2026 (scheduled for 14 December)",
 "file": "round20/prereg.json",
 "date": "2026-12-31",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P20-17",
@@ -25090,7 +25215,7 @@
 "text": "Trump and Xi meet in person between 2026-12-02 and 2026-12-31",
 "file": "round23/prereg.json",
 "date": "2026-12-31",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P23-03",
@@ -25714,7 +25839,7 @@
 "text": "IMF COFER Q3 2026: dollar share of allocated reserves below Q2's 56.70% (desk point 56.2%)",
 "file": "round5/prereg.json",
 "date": "2026-12-31",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P5-38",
@@ -25722,7 +25847,7 @@
 "text": "IMF COFER Q3 2026: dollar share below 56.0%",
 "file": "round5/prereg.json",
 "date": "2026-12-31",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P5-39",
@@ -25730,7 +25855,7 @@
 "text": "IMF COFER Q3 2026: yuan share above 2.5%",
 "file": "round5/prereg.json",
 "date": "2026-12-31",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P5-40",
@@ -25842,7 +25967,7 @@
 "text": "Article 49.3 used on the 2027 state budget bill",
 "file": "round5/prereg.json",
 "date": "2026-12-31",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P5-54",
@@ -25850,7 +25975,7 @@
 "text": "At least one censure motion tabled against the government",
 "file": "round5/prereg.json",
 "date": "2026-12-31",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P5-55",
@@ -25906,7 +26031,7 @@
 "text": "Fitch changes France's rating or outlook",
 "file": "round5/prereg.json",
 "date": "2026-12-31",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P5-62",

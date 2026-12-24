@@ -466,7 +466,9 @@
   "market_source": "none",
   "resolution_rule": "USD share of allocated reserves for 2026 Q3, first IMF release",
   "lane": "R5B",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-24"
  },
  {
   "id": "P5-38",
@@ -477,7 +479,9 @@
   "market_source": "none",
   "resolution_rule": "Same release",
   "lane": "R5B",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-24"
  },
  {
   "id": "P5-39",
@@ -488,7 +492,9 @@
   "market_source": "none",
   "resolution_rule": "Same release",
   "lane": "R5B",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2026-12-24"
  },
  {
   "id": "P5-40",
@@ -650,7 +656,9 @@
   "market_source": "Kalshi KXFRANCE493 bid 61 ask 62 (559 contracts)",
   "resolution_rule": "Prime Minister engages responsibility under 49.3 on the PLF 2027 before 2027-01-01",
   "lane": "R5C",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-24"
  },
  {
   "id": "P5-54",
@@ -661,7 +669,9 @@
   "market_source": "none",
   "resolution_rule": "Any motion de censure filed under Article 49.2 or 49.3 from 2026-10-24 to 2026-12-31",
   "lane": "R5C",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-24"
  },
  {
   "id": "P5-55",
@@ -744,7 +754,9 @@
   "market_source": "none (Kalshi any-agency market unreadable, bid 30 ask 98)",
   "resolution_rule": "Any Fitch rating or outlook action on France before 2027",
   "lane": "R5C",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-24"
  },
  {
   "id": "P5-62",

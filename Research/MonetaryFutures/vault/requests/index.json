@@ -294,5 +294,24 @@
   "landed": "Quarter page and menu on the Intelligence tab (tools/build_quarters.py, quarters.json)",
   "left_out": [],
   "status": "done"
+ },
+ {
+  "id": "REQ-015",
+  "date": "2026-12-24",
+  "title": "Study how expert information hunters work, review the Desk's agents, and upgrade the stack with old and new listed side by side",
+  "asks": [
+   "Study expert and unorthodox methods of finding information (intelligence, investigators, open-source researchers), including 'Euclidean methods'",
+   "Say how many new agents are needed and whether current agents need better search logic and search operators",
+   "Review how the agents performed in this conversation: searching, inputs and outputs",
+   "Apply the study to upgrade the stack, and list what changed with the old and new both kept"
+  ],
+  "rounds": [],
+  "landed": "Plan version 6.0 (section 8.8, 6.1c, 6.2, 6.6, 4.6, 8), engine/ROLES.md version 6.0 cards, 14 rules in vault/rules.json, tools/reach_test.py, tools/agent_scorecard.py, tools/early_yes.py, engine/scorecards/ (agent review and resolution pass), 9 predictions scored",
+  "left_out": [
+   "Helper agents were not started for the study (the orchestrator ran it alone)",
+   "The Wayback capture index and GDELT do not connect from this machine, so the Archivist's first run waits for the owner's browser",
+   "P20-20 (the IEA's Q1 2027 balance) needs the owner's browser"
+  ],
+  "status": "done"
  }
 ]

@@ -112,7 +112,9 @@
   "market_source": "Trading Economics report of market rate pricing, about 80% for a 25bp December hike, 2026-11-12 (R20C-28). Rates pricing, not a prediction market, and 14 days older than the desk's odds. Not used in any desk against market score",
   "resolution_rule": "ECB press release on monetary policy decisions from the December 2026 Governing Council meeting. Score on the deposit facility rate. No December meeting by 2026-12-31 counts as No. The market figure is rates pricing reported on 12 November, not a prediction market, and is not used in any desk against market score",
   "lane": "R20C",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-24"
  },
  {
   "id": "P20-10",
@@ -193,7 +195,9 @@
   "market_source": "none",
   "resolution_rule": "A statement by the White House or the committee of inquiry that the hearing took place, or a letter from Cook's counsel saying so, by 2026-12-31. Backup if none is published: reports by at least two major news organisations",
   "lane": "R20B",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-24"
  },
  {
   "id": "P20-17",

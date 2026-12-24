@@ -1,6 +1,6 @@
 # Monetary Futures
 
-> A working knowledge base on how money works and where it is heading, built by a multi-agent research desk. Two stacks: Fundamentals (a four-level Rulebook and the method) and Intelligence (one live question: will energy replace money?). Every claim carries an evidence tier and a date. General education and research, not financial advice. Plan version 5.4, built 2026-12-24.
+> A working knowledge base on how money works and where it is heading, built by a multi-agent research desk. Two stacks: Fundamentals (a four-level Rulebook and the method) and Intelligence (one live question: will energy replace money?). Every claim carries an evidence tier and a date. General education and research, not financial advice. Plan version 6.0, built 2026-12-24.
 
 Read https://neetmonetary.netlify.app/ai/brief.md first. It says how far to trust each part and how to build on it. Fundamentals are stable reference. Intelligence findings are graded hypotheses that age: check the as-of dates and fetch current data.
 
@@ -119,6 +119,8 @@ Round 27 (2026-12-23) is the Malaysia round. The "Malaysian" crude in China's cu
 Round 28 (2026-12-23) is the 2027 plumbing watch. Never say no debt-limit fight caused a missed payment: in 1979 some checks were paid late, mainly through office problems. Thesis Db-01 is split into Db-01a (the Fed and regulated buyers, confirmed 75) and Db-01b (stablecoins, plausible 40). Debt-limit conditional rules are C-R28-1a to C-R28-6.
 On 24 December 2026 the owner's browser read the blocked pages (SRC-009). Bank Negara's last printed reserve cover is 0.9 (August 2026). ASNB lists five of 17 funds as Bumiputera only. CME compute futures had not started by 24 December. P5-48 and P21-06 scored YES. China customs shows 0.3044 Mt of crude from Malaysia in November 2026 (read on the customs site, matching wire reports).
 
+On 24 December 2026 the method moved to plan version 6.0, "deep collection" (PLAN section 8.8). Claims now carry a depth (D3 the record itself, D2 an official page about it, D1 news quoting it, D0 no traceable origin) and the exact words or figure they rest on. Reports that trace to one origin count as one source. Numbers with an accounting partner are checked against it (mass balance, mirror trade, unit price). The same day, 9 of the 24 predictions due on 31 December were found already settled and scored, including one the Desk had missed for 23 days (Fitch moved France's outlook on 30 October). The Desk's Brier score is 0.131 on 70 scored predictions, and 0.084 against the market's 0.093 on the 19 with a market price. That is still too few to claim the Desk beats markets.
+
 The Quarter page (#quarter, ai/quarters.md) files every request and every round or update under the quarter it happened in, and lists predictions due. It is built from dated records only, so a missing item means a missing dated record, not missing work.
 
 From plan version 5.2 (2026-12-11), every price shock on the Desk is read with a winners and losers table: whose seat a change looks good from, what kind of actor each party is, the official and shadow markets, where and when the price was set, and who could know first.
@@ -198,12 +200,12 @@ Scenario odds, thesis cards and round summaries: https://neetmonetary.netlify.ap
 - [Everything in one file](https://neetmonetary.netlify.app/llms-full.txt)
 - [The Vault: every price reading with venue and session, court decisions with the rules they used, the rule register](https://neetmonetary.netlify.app/ai/vault/index.md)
 
-Plan version 5.4. Pack built 2026-12-24.
+Plan version 6.0. Pack built 2026-12-24.
 
 
 ---
 
-# The method (from the Plan, version 5.4)
+# The method (from the Plan, version 6.0)
 
 Stack: Fundamentals. How the desk turns a raw question into an answer. Built 2026-12-24. The full plan, with the origin cases and the agent architecture, is at https://neetmonetary.netlify.app/PLAN.md
 
@@ -344,6 +346,9 @@ Correction ledger so far:
 | 2026-11-05 | Round 8 draft said digital credit dollars "never leave Set 1". True for trades, but it hid the creation channel (bank loans against Bitcoin, bank buyers). Rebuilt as three meters: dollars, ownership and risk, market value | Engine (blind red team), unprompted, before publication | Case 2 shape repeated: a true trade-level headline hiding the creation channel |
 | 2026-11-12 | The base-rate checker removed the 1974 Saudi "outside the auctions" detail as unsupported. The Round 10 blind exam found the 1979 GAO audit that documents it, and the row was restored | Engine (blind exam), unprompted | One checker's search budget. A second independent search caught it |
 | 2026-11-12 | The Round 10 court printed 46% for the alignment chain H4-02. The hole file computes 42% | Engine (orchestrator cross-check during cold-read fixes), unprompted | A court figure not recomputed from the hole file. Rule: chapter figures are copied from tools/check_chain.py output |
+| 2026-12-24 | Five predictions already settled by facts the Desk had on file stayed unscored: P5-61 (Fitch, on file since Round 20), P20-16 and P5-37 to P5-39 (on file in Round 26). Scored on 24 December | Engine, during the agent review the owner asked for (REQ-015) | The scorekeeper looked only at due dates, and nothing joined findings to open predictions. Rule R-EARLY-SCORE, `tools/early_yes.py` |
+| 2026-12-24 | Round 5 set 7% on a Fitch action because "no later 2026 Fitch date was found". Fitch moved France's outlook on 30 October | Engine, same review | A search that found nothing was used as proof that nothing existed. Rule R-CALENDAR |
+| 2026-12-24 | Plan section 8 said FRED CSV was bot-blocked. The record shows 85 reads and 5 refusals | Engine, same review | A tool note never re-tested. The reach map is re-run each quarter |
 
 Owner test bank (held-out questions with known expert answers). The Scorekeeper runs one per round as a blind exam (section 6.3) and grades it pass, partial or fail. Add a case every time the owner catches the engine out. Keys for the held-out tests live in `engine/test_bank_keys.md`, which examinees never open. Cases 1 and 2 are public training cases, so their keys stay here.
 | Case | Question | An expert answer must contain | Result |
@@ -7308,6 +7313,9 @@ Three dates shape the US money pipes in early 2027: a new Congress on 3 January,
 
 ### Round 26 in one paragraph (2026-12-24, the Desk audits itself)
 The Desk checked its own record and its biggest numbers. Its near-certain forecasts have been well judged, and its middle-range ones about as good as a coin. It wrote down, for the first time, a test for deciding which of the four futures came true, and ran that test on every two-year window from 1971 to 2025: a crisis followed by a new money arrangement happened often in the 1970s but only once since 1983. Three outside forecasters, who never saw the Desk's numbers, all put the chance of a disorderly reset by 2028 far below the Desk's 22%. Because they read the same history, the court counted them as one voice and moved the Desk part of the way: the dollar road to 2028 is now 76%, the neutral gold layer 8%, energy or compute money 1% and a disorderly reset 15%. The owner left the choice of test to the Desk, which put it in force on 24 December 2026. Famous dated calls of a dollar collapse have all missed so far. General education, not advice.
+
+### Plan version 6.0 in one paragraph (2026-12-24, deep collection)
+The owner asked the Desk to study how expert information hunters work and to review its own agents. The review of 837 searches, 1,048 fetches and downloads, 3,031 claims and 70 scored predictions found long English-only searches with almost no search operators, pages read more often than records (32% of page fetches reached an official record, against 77% of data downloads), half of checked first-draft items overstated or unsupported, and five predictions already settled by facts on file but never scored. Version 6.0 adds a Collection manager (a list of records to find before anyone searches), a Language lane and an Archivist, upgrades seven roles, and adds 14 rules: search for the record, quote it, grade its depth, count one origin once, check numbers against their accounting partners, and score early what is already settled. The same day, 9 of the 24 predictions due on 31 December were scored from official records. Brier 0.131 on 70. Old and new are side by side in PLAN 8.8.1.
 
 ### Where everything lives
 | File | What |

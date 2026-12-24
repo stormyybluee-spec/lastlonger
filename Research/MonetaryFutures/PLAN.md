@@ -1,6 +1,6 @@
 # Monetary Futures Intelligence Core: Master Plan
 
-Version 5.4. Last updated 2026-12-23. Version 5.4 adds a rule for blocked sources (section 8.7): when a site or a PDF refuses an AI tool, try a real browser, then a browser on the owner's computer, then ask the owner for the file, and keep a waiting list in the Vault. The full list of what changed from version 5.3 is in the round log under "Plan upgrade to version 5.4". Earlier versions, kept for the record: Version 5.3. Last updated 2026-12-23. Version 5.3 adds the Vault (section 8.6), the background store of the Intelligence stack: every owner request and every pasted source kept whole, a price table that holds the venue record so the Desk can stay light, court decisions stamped with the rules they relied on, a rule registry with dates, a link graph, a sweep that flags old decisions when a rule changes, and two tools to build and ask it. It also adds the speech-claim grading scale (engine/SOURCES.md). The full list of what changed from version 5.2 is in the round log under "Plan upgrade to version 5.3". Earlier versions, kept for the record: Version 5.2. Last updated 2026-12-11. Version 5.2 adds Case 4 (section 2D, the owner's fiction-to-mechanism test), five perspective and market-plumbing lenses in the intel flow (section 4.8), a standing world-events lane for every Desk round (section 6.5 and engine/ROLES.md), new footprint rows for shadow supply and trading around the clock (section 8.4), a source rule for fiction and AI search summaries (engine/SOURCES.md) and a queue of unverified leads (section 5.8). The full list of what changed from version 5.1 is in the round log under "Plan upgrade to version 5.2". Earlier versions, kept for the record: Version 5.1 adds the two-stack rule (section 1.1), the AI reading pack that lets any outside AI read and build on the site (section 8.5), and model tiers set for the owner's usual model (section 6.4b). Version 5.0 (section 2C, 4.7, 6 and 8.4) added Unseen mode, a graded way to reason past the point where documents stop, and a cost router that gives each role a model tier, moves checks into scripts and catches errors earlier. Rounds 6 to 8 added Rulebook Levels 2 and 4. Earlier status: Rounds 0 to 5 complete, plus a decoded-intent segment, a what-if lane and 23 Rulebook chapters. Version 4.0 rebuilt the backend after the owner's second test (Case 2, section 2B): the 7 moves are now a full intel flow with sourcing steps and pass tests (section 4.5), scored against known cases (section 4.6). Version 4.1 rebuilds the agent architecture around that flow (section 6): a cold framer, a librarian, standing Data, Ledger and Sweep lanes, a verifier, a blind red team, a completeness auditor, a propagator, a scorekeeper and tiers. Role prompts are in engine/ROLES.md. Run the flow on every question, above all on questions nobody on the desk knows the answer to.
+Version 6.0. Last updated 2026-12-24. Version 6.0, "deep collection", upgrades how agents find, check and prove information (section 8.8), after a study of expert methods and a review of the Desk's own agents (engine/scorecards/AGENTS_2026-12-24.md). It adds three agents (Collection manager, Language lane, Archivist), upgrades seven, keeps eleven, adds 14 rules, a reach map of primary data sources and three tools. The old and new stack are listed side by side in section 8.8.1. The full list of what changed from version 5.4 is in the round log under "Plan upgrade to version 6.0". Earlier versions, kept for the record: Version 5.4. Last updated 2026-12-23. Version 5.4 adds a rule for blocked sources (section 8.7): when a site or a PDF refuses an AI tool, try a real browser, then a browser on the owner's computer, then ask the owner for the file, and keep a waiting list in the Vault. The full list of what changed from version 5.3 is in the round log under "Plan upgrade to version 5.4". Earlier versions, kept for the record: Version 5.3. Last updated 2026-12-23. Version 5.3 adds the Vault (section 8.6), the background store of the Intelligence stack: every owner request and every pasted source kept whole, a price table that holds the venue record so the Desk can stay light, court decisions stamped with the rules they relied on, a rule registry with dates, a link graph, a sweep that flags old decisions when a rule changes, and two tools to build and ask it. It also adds the speech-claim grading scale (engine/SOURCES.md). The full list of what changed from version 5.2 is in the round log under "Plan upgrade to version 5.3". Earlier versions, kept for the record: Version 5.2. Last updated 2026-12-11. Version 5.2 adds Case 4 (section 2D, the owner's fiction-to-mechanism test), five perspective and market-plumbing lenses in the intel flow (section 4.8), a standing world-events lane for every Desk round (section 6.5 and engine/ROLES.md), new footprint rows for shadow supply and trading around the clock (section 8.4), a source rule for fiction and AI search summaries (engine/SOURCES.md) and a queue of unverified leads (section 5.8). The full list of what changed from version 5.1 is in the round log under "Plan upgrade to version 5.2". Earlier versions, kept for the record: Version 5.1 adds the two-stack rule (section 1.1), the AI reading pack that lets any outside AI read and build on the site (section 8.5), and model tiers set for the owner's usual model (section 6.4b). Version 5.0 (section 2C, 4.7, 6 and 8.4) added Unseen mode, a graded way to reason past the point where documents stop, and a cost router that gives each role a model tier, moves checks into scripts and catches errors earlier. Rounds 6 to 8 added Rulebook Levels 2 and 4. Earlier status: Rounds 0 to 5 complete, plus a decoded-intent segment, a what-if lane and 23 Rulebook chapters. Version 4.0 rebuilt the backend after the owner's second test (Case 2, section 2B): the 7 moves are now a full intel flow with sourcing steps and pass tests (section 4.5), scored against known cases (section 4.6). Version 4.1 rebuilds the agent architecture around that flow (section 6): a cold framer, a librarian, standing Data, Ledger and Sweep lanes, a verifier, a blind red team, a completeness auditor, a propagator, a scorekeeper and tiers. Role prompts are in engine/ROLES.md. Run the flow on every question, above all on questions nobody on the desk knows the answer to.
 Live site: https://claude.ai/artifact/2QJg4KuARQPAhm6FRbKmLq (header: Intelligence (sub-pages Desk and Landscape), Rulebook, Plan). Private until the owner shares it. The Plan page sits behind a password gate (ask the owner). The gate is a courtesy screen, not security: PLAN.md is also a published file of the artifact.
 
 This file is the backend. It is written so that any future AI (or human) can pick the project up cold and continue without the original conversation. Do not over-summarize when editing it. Keep the origin case (section 2) and the owner's thesis (section 3) intact: they define what "good" looks like.
@@ -15,6 +15,7 @@ This file is the backend. It is written so that any future AI (or human) can pic
 2b. Run every question through the intel flow in section 4.5 (the 7 moves, upgraded in version 4.0). It is built for the day the owner brings something nobody knows the answer to, so it must reach the expert answer without an answer key. Read Case 2 (section 2B) to see why it was rebuilt.
 2c. If the question is about hidden intent, a secret deal, who owns or controls something, or "who is really behind X", switch on Unseen mode (section 4.7). Read Case 3 (section 2C) first. An inferred claim is never written as a fact.
 2d. If the question involves a price shock, a supply change, sanctions or "who knew first", run the five lenses in section 4.8 (whose seat, what kind of actor, two markets, where and when the price is set, who knows first). Read Case 4 (section 2D) first. Fiction and unfetched AI search answers are hypotheses, never facts.
+2e. Before any search, read section 8.8 (deep collection, version 6.0): the reach map (`vault/reach.json`), the search protocol (8.8.3) and the proof checks (8.8.5).
 3. Pick a tier (Quick, Standard or Full) and run the process in section 6, using the role prompts in `engine/ROLES.md`. Write lane files, debate files, a reloop file, rebuild the ledger, update the site, update section 10 (round log) of this file.
 4. Rules that never change:
    - Owner style rule: never use em-dashes or semicolons in prose written for the owner.
@@ -28,6 +29,7 @@ This file is the backend. It is written so that any future AI (or human) can pic
    - State the model tier and the token budget of a round before it starts (section 6.4).
    - General research, not personal financial advice.
    - A blocked site or PDF is never guessed. Try a real browser, then the owner's computer, then ask the owner for the file (section 8.7). A search summary of a blocked file is not the file.
+   - Search for the record, not for news about it (version 6.0, section 8.8): read the reach map first, run a record query, a local-language query and a disconfirming query, copy the exact words or cell value a claim rests on, and score any prediction that later work has already settled (`tools/early_yes.py`).
 
 ### File map
 | Path | What it is |
@@ -57,6 +59,10 @@ This file is the backend. It is written so that any future AI (or human) can pic
 | `engine/test_bank_keys.md` | Held-out answer keys for the test bank. Scorekeeper only, never examinees |
 | `tools/xref.py` | Finds where the desk already says something (ledger, pages, data): `python3 -I tools/xref.py . "<regex>"` |
 | `tools/score_prereg.py` | Lists due predictions, records outcomes and reports Brier scores: `python3 -I tools/score_prereg.py .` |
+| `tools/early_yes.py` | Early-score sweep (version 6.0): lists open predictions that later rounds already settled: `python3 -I tools/early_yes.py .` |
+| `tools/reach_test.py`, `engine/reach_targets.json`, `vault/reach.json` | Reach map (version 6.0, section 8.8.4): which primary data sources open directly from the machine: `python3 -I tools/reach_test.py .` |
+| `tools/agent_scorecard.py` | Agent scorecard (version 6.0): how agents searched, read and cited, for a time window: `python3 -I tools/agent_scorecard.py . <session log folder> --since <time>` |
+| `engine/scorecards/` | Agent scorecards and resolution passes (version 6.0) |
 | `tools/apply_court_edits.py` | Applies a court's edit list to one chapter and verifies every new text landed: `python3 -I tools/apply_court_edits.py <site json> <out json> <DEBATE file> <chapter id>`. Replaces the Editor agent when the edit list is regular |
 | `round18/` | Round 18, the fifth deep Level 3 chapter (rb-printers): frame, lanes R18A and R18B with ledger tables, verifier, red team, court, cold reads, draft exports and five fix scripts |
 | `round17/` | Round 17, the fourth deep Level 3 chapter (rb-future): frame, lanes R17A and R17B with ledger tables, verifier, red team, court, cold reads, draft exports and four fix scripts |
@@ -439,6 +445,9 @@ Correction ledger so far:
 | 2026-11-05 | Round 8 draft said digital credit dollars "never leave Set 1". True for trades, but it hid the creation channel (bank loans against Bitcoin, bank buyers). Rebuilt as three meters: dollars, ownership and risk, market value | Engine (blind red team), unprompted, before publication | Case 2 shape repeated: a true trade-level headline hiding the creation channel |
 | 2026-11-12 | The base-rate checker removed the 1974 Saudi "outside the auctions" detail as unsupported. The Round 10 blind exam found the 1979 GAO audit that documents it, and the row was restored | Engine (blind exam), unprompted | One checker's search budget. A second independent search caught it |
 | 2026-11-12 | The Round 10 court printed 46% for the alignment chain H4-02. The hole file computes 42% | Engine (orchestrator cross-check during cold-read fixes), unprompted | A court figure not recomputed from the hole file. Rule: chapter figures are copied from tools/check_chain.py output |
+| 2026-12-24 | Five predictions already settled by facts the Desk had on file stayed unscored: P5-61 (Fitch, on file since Round 20), P20-16 and P5-37 to P5-39 (on file in Round 26). Scored on 24 December | Engine, during the agent review the owner asked for (REQ-015) | The scorekeeper looked only at due dates, and nothing joined findings to open predictions. Rule R-EARLY-SCORE, `tools/early_yes.py` |
+| 2026-12-24 | Round 5 set 7% on a Fitch action because "no later 2026 Fitch date was found". Fitch moved France's outlook on 30 October | Engine, same review | A search that found nothing was used as proof that nothing existed. Rule R-CALENDAR |
+| 2026-12-24 | Plan section 8 said FRED CSV was bot-blocked. The record shows 85 reads and 5 refusals | Engine, same review | A tool note never re-tested. The reach map is re-run each quarter |
 
 Owner test bank (held-out questions with known expert answers). The Scorekeeper runs one per round as a blind exam (section 6.3) and grades it pass, partial or fail. Add a case every time the owner catches the engine out. Keys for the held-out tests live in `engine/test_bank_keys.md`, which examinees never open. Cases 1 and 2 are public training cases, so their keys stay here.
 | Case | Question | An expert answer must contain | Result |
@@ -641,6 +650,18 @@ Version 5.0 keeps every stage of 4.1. It adds one mode and moves cost and error-
 | Long reports filled the orchestrator's context | Handbacks of several hundred words each | Handback limit: 150 words and a file path |
 | Rate limits stopped agents mid-run | Several stops in Rounds 6 to 8 | At most three agents at once, in waves |
 
+### 6.1c Why it changed in version 6.0
+Version 6.0 keeps every stage of 5.0. It adds three roles and upgrades seven (section 8.8.2), after the agent review of 2026-12-24 (engine/scorecards/AGENTS_2026-12-24.md).
+| Gap | What happened | New piece |
+|---|---|---|
+| Lanes searched without a list of records to find | 20 to 55 searches per lane, 4.2% with any operator | Collection manager and the search protocol (8.8.3) |
+| English only | 1.4% of searches in another language, while many actors publish in Malay, Chinese, French or Russian | Language lane |
+| Pages before records | 32% of page fetches reached a primary record, against 77% of API downloads | Reach map and API first (8.8.4), the Data desk |
+| Overstated first drafts | 43% to 56% of checked items not a clean match | Quote the record, depth ladder (8.8.1) |
+| One origin counted twice | 4.8% of claims cite two different sites | Circular-reporting check in the verifier |
+| Settled predictions left open | P5-61 stayed open 23 days after the answer was on file | Early-score sweep (`tools/early_yes.py`) |
+| Silences not watched | No step looked for changed or removed official pages | Archivist |
+
 ### 6.2 The pipeline (version 5.0)
 ```
  OWNER INPUT: a question, a paste, a proposal from the Plan page box
@@ -686,6 +707,23 @@ Version 5.0 keeps every stage of 4.1. It adds one mode and moves cost and error-
  SENTINEL (waits for funding, section 5.4)
 ```
 Every role has a prompt card in `engine/ROLES.md`. The version 4.1 diagram is kept in section 6.7.
+
+Version 6.0 additions. The 5.0 diagram above still runs. These boxes slot into it:
+```
+ COLD FRAMER + PRE-MORTEM + KEY ASSUMPTIONS CHECK        LIBRARIAN (script)
+                              |
+ COLLECTION MANAGER (strong, new): requirements, the record for each,
+   its place on the reach map, languages, a budget per requirement (REQS_RN.md)
+                              |
+ WAVE 1 adds:  LANGUAGE LANE (mid, new, when an actor does not publish in English)
+               ARCHIVIST (script first, new): earlier versions, stopped series
+               DATA DESK (was the Data lane): API first, identity checks
+                              |
+ VERIFIER adds quote, depth and circular-reporting checks
+ RED TEAM adds three disconfirming searches each and the status-quo check
+                              |
+ SCOREKEEPER adds the early-score sweep and the agent scorecard
+```
 
 ### 6.3 Who sees what (independence rules)
 | Agent | Sees | Must not see | Why |
@@ -754,7 +792,7 @@ Cost rules:
 - Standing world-events lane (version 5.2): every Desk round gets a lane for summits, diplomacy, trade, sanctions and shocks in its window, with a winners and losers table (section 4.8, Lens 1) for each price shock. Rounds 20 and 23 showed that without it, major events are missed (Round 20 missed the summits and trade talks of its window).
 - Handoff contract: each stage ticks its pass checklist at the top of its file. The orchestrator does not start the next stage until it is complete.
 - Checkpoints: agents write their files section by section. When a session limit stops an agent, resume it with a message or start a fresh one from its file (the Round 5 court was resumed this way).
-- Budgets: about 25 searches per lane, about 10 per verifier and red-team agent. The court argues from files with at most 5 fetches.
+- Budgets: about 25 searches per lane, about 10 per verifier and red-team agent. The court argues from files with at most 5 fetches. Version 6.0: the caps stay, counted in requirements answered. At the cap, write the open requirements as a collection gap (8.8.3).
 - Give the strongest available model to the framer, the red team, the completeness auditor and the Judge. Data pulls and formatting can use a faster one.
 - Unseen mode adds holes/ (one JSON file per rabbit hole, plus DEAD.md for dead ends), PATCHES.md (open patches with reveal dates) and RIVALS_RN.md (the rival-readings tables).
 - File layout per round: BRIEF_RN.md, FRAME_RN.md, CONTEXT_RN.md, lanes/, VERIFY_RN.md, REDTEAM_RN.md, DEBATE_RN.md, SCORE_RN.md, prereg.json, and rulebook/ for chapter claims (ids RBnn-01, where nn is the chapter number). `tools/build_ledger.py` reads lane, verifier, red-team, debate and rulebook claims tables.
@@ -766,6 +804,7 @@ Cost rules:
 1. Triage and intake: the owner's prompt verbatim, the Plan page proposals (section 0), the tier, Unseen mode on or off, the model tier of each role and the token budget.
 2. Cold framer with pre-mortem (FRAME_RN.md) and the librarian script (CONTEXT_RN.md), side by side.
 3. The orchestrator merges them into BRIEF_RN.md: questions, answer specs, blind spots, hidden hypotheses, lanes, budgets.
+3b. Version 6.0: the Collection manager writes REQS_RN.md from the brief (requirements, the record for each, its place on the reach map, languages, budgets).
 4. Wave 1, at most three at once: topic lanes plus the standing Data (with footprints), Ledger (with cap tables, for money and ownership topics) and Sweep (with source cards) lanes.
 5. Unseen mode only: the Pathfinder digs the holes named in the brief (roundN/holes/), and `tools/check_chain.py` must pass.
 6. Draft, then the lint scripts.
@@ -776,6 +815,7 @@ Cost rules:
 10b. Vault (version 5.3): add every price reading to `vault/prices/observations.csv`, every court decision to `vault/decisions.jsonl` with its rules and plan version, update `vault/requests/index.json` (where the request landed, what was left out), then run `tools/build_vault.py`. It must exit clean. Clear sweep flags only by a real re-check written to `vault/rechecks.jsonl`.
 11. Publish: rebuild the ledger and the site, then the AI reading pack (`tools/build_ai_pack.py`, section 8.5), update REPORT.md and section 10. The propagator writes edit files for every page that still carries a changed view (Level 1 edits wait for the owner).
 12. Scorekeeper: score due predictions and due inferred links, update the patch ledger and section 4.6, record the cost meter, run one blind exam.
+12b. Version 6.0: run `tools/early_yes.py` and score what the rule's own source has already settled, run the agent scorecard for the round's window, and add calibration bins each quarter.
 
 ### 6.7 Pipeline history: older versions (read only, not executed)
 Kept so the owner and the next AI can see what was upgraded and when. Rounds run on the current pipeline in sections 6.2 to 6.6. Nothing here is a step to execute.
@@ -896,11 +936,13 @@ Transcripts are fetched with the vidIQ connector tool (`mcp__MCP_Server__vidiq_v
 | Tool | Status |
 |---|---|
 | WebSearch | Works, but has a per-session budget that ran out in Round 1 |
+| WebSearch operators (version 6.0) | site:, filetype:pdf, OR and other languages work. after: and before: are ignored. Tested 24 December 2026 (8.8.3) |
+| Primary data reach map (version 6.0) | 32 of 42 sources open directly (8.8.4, `vault/reach.json`) |
 | WebFetch | Works. Use for primary pages |
 | vidIQ transcript | Works |
 | Treasury fiscaldata API | Works with `curl -g`, no key |
 | Treasury daily yield curve CSV | Works |
-| FRED CSV | Bot-blocked |
+| FRED CSV | Works. It was marked bot-blocked here until 2026-12-24, but the record shows 85 reads and 5 refusals (re-tested 24 December 2026) |
 | congress.gov, cbo.gov pages, cmegroup.com | Blocked (403). CBO RSS works |
 | Parallel sub-agents | Available. API session limits can pause them, resume with SendMessage |
 
@@ -922,7 +964,7 @@ Transcripts are fetched with the vidIQ connector tool (`mcp__MCP_Server__vidiq_v
 | Open Deep Research (github.com/langchain-ai/open_deep_research) | LangGraph graph: clarify, plan, parallel researcher subgraphs, synthesize, with MCP support | A reference design if this pipeline is ever run outside Claude Code on a schedule |
 | TradingAgents (github.com/TauricResearch/TradingAgents) | Multi-agent firm with bull and bear researchers, risk team and trader (v0.2.4, April 2026, research only) | Its bull versus bear debate rounds and risk-team veto as a second-opinion pass for the scenario odds. Its published returns are disputed, so borrow the structure, not the claims |
 | FinRobot (github.com/AI4Finance-Foundation/FinRobot) | Layered agent platform for equity research with a financial chain-of-thought | Its document-analysis agents for reading 10-K and central bank PDFs |
-| OpenBB Platform (github.com/OpenBB-finance/OpenBB, AGPLv3) | One Python interface to many data providers (macro, fixed income, FX, crypto) with a REST API | A single data layer for the quant lane instead of hand-built curl calls (FRED CSV is bot-blocked here, OpenBB with a FRED key would fix that) |
+| OpenBB Platform (github.com/OpenBB-finance/OpenBB, AGPLv3) | One Python interface to many data providers (macro, fixed income, FX, crypto) with a REST API | A single data layer for the quant lane instead of hand-built curl calls (FRED CSV is bot-blocked here, OpenBB with a FRED key would fix that. Note of 2026-12-24: FRED CSV works without a key, see 8.8.4) |
 | Awesome Deep Research (github.com/DavidZWZ/Awesome-Deep-Research) | Curated list of deep research agents and papers | Scout list for future upgrades |
 | Prediction markets (Kalshi, Polymarket public APIs) | Market-implied odds on Fed decisions, elections, some macro events | Calibration check: compare this desk's odds with market odds where both exist, and log the gap in each round |
 
@@ -936,13 +978,13 @@ Search patterns that find what the default answer misses: "<topic> critique", "<
 What works from this environment:
 - DBnomics mirrors of Federal Reserve releases work with no key: https://api.db.nomics.world/v22/series/FED/<dataset>/<series>?observations=1. Datasets used: H6_H6_M2 (M2.M monthly, from 1959), H8 (B1020NCBAM, all commercial bank loans and leases, monthly from 1947), H41 (RESPPALGUM_N.WW Fed Treasury holdings and RESPPALGASMO_N.WW mortgage bonds, weekly from 2002-12-18), Z1 (Financial Accounts annual series such as FL713061125.A Fed Treasuries, FL713061705.A Fed agency securities and FL703061105.A bank Treasuries). Search a dataset with ?q=... to find codes.
 - Caution: in this data, Z.1 Fed Treasury holdings for 2024 and 2025 (about $3.6T) do not match H.4.1 (about $4.2T to $4.3T). Prefer H.4.1 for the Fed from 2003 and Z.1 before.
-- The Fed Data Download Program returns CSV (federalreserve.gov/datadownload/Output.aspx). FRED CSV is bot-blocked. The Treasury fiscaldata API works with curl -g. BLS pages return 403, the BLS API works within a daily cap.
+- The Fed Data Download Program returns CSV (federalreserve.gov/datadownload/Output.aspx). FRED CSV was marked bot-blocked here, but it works (85 reads and 5 refusals in the record, re-tested 24 December 2026). The Treasury fiscaldata API works with curl -g. BLS pages return 403, the BLS API works within a daily cap.
 - YouTube: direct transcript downloads (youtube-transcript-api, yt-dlp captions) are IP-blocked. yt-dlp --flat-playlist lists playlists. Search and transcripts come through the vidIQ MCP tools. Keep transcripts in the scratchpad, never in the repository.
 - X posts: the public fxtwitter API gives a post, its quoted post and X's top-ranked replies (api.fxtwitter.com/2/conversation/<id>, cursor parameter c). It does not return every reply. Treat replies as T5 and never quote slurs.
 - Prediction markets: the Polymarket Gamma API and the Kalshi trade API v2 need no key.
 
 ## 8.4 Footprint registry: where undisclosed things leave public marks (version 5.0, 2026-11-11)
-Used by Unseen mode (section 4.7). Not yet fetch-tested from this environment: test each source on first use and record what works here, as section 8.3 does.
+Used by Unseen mode (section 4.7). Not yet fetch-tested from this environment: test each source on first use and record what works here, as section 8.3 does. Version 6.0 (2026-12-24): partly tested, see the reach map in 8.8.4. UN Comtrade's public preview, the OFAC list, CFTC, the Federal Register, GovInfo, H.4.1 and TIC open directly. CourtListener needs a free key. The Wayback capture index does not connect from this machine.
 | What is hidden | The mark it leaves | Where to look |
 |---|---|---|
 | Who really holds US government debt | Country tables with custody bias (Belgium, Luxembourg, Ireland and the Caymans stand in for others), the Fed's custody holdings for foreign officials, the Fed's own notes on hedge fund holdings | Treasury TIC tables, Fed H.4.1 memo items, FEDS Notes |
@@ -962,6 +1004,8 @@ Used by Unseen mode (section 4.7). Not yet fetch-tested from this environment: t
 | Shadow oil supply (version 5.2) | Tankers with transponder dark periods, ship-to-ship transfers in known areas, a country's reported crude imports from a partner far above that partner's own exports or output, sanctioned grades sold at a discount | UN Comtrade and national customs (mirror data), tanker and AIS trackers, sanctions designations of vessels (OFAC, the EU and the UK), price reporting agency discount quotes |
 | Trading around the clock (version 5.2) | Volume and price moves outside regular hours, weekend gaps at the Sunday open, the daily settlement price | Exchange session calendars (ICE, CME, Nasdaq, NYSE), settlement prices, CFTC Commitments of Traders |
 | Who was briefed, and when (version 5.2) | Statutory notification rules, committee hearing records, declassified briefing records | Congress.gov and CRS reports on intelligence notification, committee calendars, the CIA Reading Room |
+| A page that was changed or removed (version 6.0) | Earlier captures, revision notes, a release moved to another address | Wayback capture index (the owner's browser if blocked here), the publisher's own archive and revision notes |
+| A declared trade value that does not fit the market (version 6.0) | Value divided by quantity far from the benchmark for the month the cargo was priced | National customs (S9-014 and S9-015), UN Comtrade, Brent from EIA via FRED (8.8.5) |
 
 ---
 
@@ -1036,6 +1080,145 @@ Rules:
 - Do not use tricks to get around a site's block (mirror sites, scraping services, faked identities) unless the owner says so for that site. A browser the owner controls is not a trick.
 - If a figure is not public at all (sold only by a price agency, for example), say so and close the item as "not public", with the reason.
 - A blocked item that matters for a prediction keeps the prediction open, never scored on a guess.
+
+## 8.8 Deep collection: how agents find, check and prove information (version 6.0, 2026-12-24)
+Why (the owner's request of 2026-12-24, REQ-015, kept whole in `vault/requests/REQ-015.md`): the owner asked the engine to study how the best information hunters work, to review how the Desk's own agents performed, and to upgrade the stack so it digs layers deeper, with the old stack and the new one both listed so the change can be seen.
+
+What was studied: the US intelligence analytic standards (ICD 203, 2015), the CIA Tradecraft Primer (2009: key assumptions check, quality of information check, indicators of change), Heuer's analysis of competing hypotheses, the NATO source grading scale (AJP-2.1: reliability A to F, credibility 1 to 6), military collection planning (priority intelligence requirements broken into indicators and specific questions), investigative search (Henk van Ess, Daniel Russell), open-source investigation (Bellingcat's sun and shadow checks, tanker tracking with draft changes and dark periods), forensic trade data (Global Financial Integrity and UNESCAP: mirror data, unit prices, mass balance), short-seller forensics (a company's filings checked against its suppliers' filings), the mosaic rule (public and non-material information only), the Good Judgment Project (training, teaming, tracking), lateral reading and SIFT (stop, investigate the source, find better coverage, trace to the origin), circular reporting, the Wayback Machine's capture index, proxy indicators (the Li Keqiang index, night lights) and the BrowseComp test of browsing agents (persistence and creative search decide the hard finds). Links are in the round log entry "Plan upgrade to version 6.0".
+
+What was measured (`engine/scorecards/AGENTS_2026-12-24.md`: 837 searches, 1,048 fetches and downloads, 3,031 claims, 70 scored predictions). In one line: the agents searched in long English keyword strings with almost no operators, read pages more than records, cited a primary record for 37% of claims, wrote overstated or unsupported first drafts about half the time, ran over budget in 14 of 68 logs, and left five settled predictions unscored.
+
+"Euclidean method": no intelligence or open-source school uses that name (searched 24 December 2026). The Desk takes it in its two real senses (8.8.5): proof from fixed rules, the way Euclid proved from axioms (accounting identities that must hold), and geometry (distance, speed, time, sun and shadow).
+
+### 8.8.1 What changed in the stack: kept, upgraded and new
+Nothing from version 5.4 is removed. A "kept" row runs as before. An "upgraded" row keeps the old step and adds to it. A "new" row did not exist before.
+| # | Part of the stack | Version 5.4 (still in force) | Version 6.0 | Status | Why (evidence) |
+|---|---|---|---|---|---|
+| 1 | Questions for each lane | The brief lists questions and answer specs (6.6 step 3) | The Collection manager turns each question into requirements: what must be known, the marks it would leave, the exact record that would show it, where that record lives on the reach map, and the language | Upgraded | Military collection planning. Lanes searched 20 to 55 times without a list of records to find |
+| 2 | Search queries | Free keyword searches | The search protocol (8.8.3): per requirement a record query, a local-language query when an actor does not publish in English, and a disconfirming query | Upgraded | 4.2% of 837 searches used any operator, 1.4% were not in English, 1.7% looked for disconfirming evidence |
+| 3 | Where data comes from | Pages first, an API when someone knew one | API first: read `vault/reach.json`, then the data API or the record, then the official page, then news | Upgraded | Downloads reached a primary record 77% of the time, page fetches 32% |
+| 4 | Tool status notes | Section 8 table (FRED CSV marked bot-blocked) | Reach map: `tools/reach_test.py` over 42 primary sources, re-run each quarter. 32 open directly | Upgraded | FRED: 85 reads and 5 refusals in the record |
+| 5 | Grade of a claim | Evidence ladder T0 to T5 (4.1) | Same | Kept | It works |
+| 6 | Grade of a source | Source cards (engine/SOURCES.md) | Same, plus two marks in the claims table: reliability A (completely reliable) to F (cannot be judged) and credibility 1 (confirmed by other independent sources) to 6 (cannot be judged) | Upgraded | NATO AJP-2.1, ICD 203 sourcing standard |
+| 7 | Depth of a citation | None | Depth D0 to D3: D3 the record itself (data file, filing, law text, readout), D2 an official page about the record, D1 news quoting the record, D0 no traceable origin. A T0 or T1 claim needs D2 or D3 | New | 20% of T0 claims had no URL |
+| 8 | Quotes | A claim and a URL | Every T0 to T2 claim carries the exact words or the cell value it rests on, copied at lane time | New | First drafts: 43% to 56% of checked items were overstated or unsupported (Rounds 11 to 20) |
+| 9 | Independent sources | A count of sources | Circular-reporting check: reports that trace to one wire story, one press release or one dataset count as one source. Trace each to its origin (SIFT) | New | 4.8% of claims cite two different sites. Echoes of one origin are the classic false confirmation |
+| 10 | Assumptions | Pre-mortem: three likeliest ways the headline is wrong | Same, plus a Key Assumptions Check: each assumption the headline needs, how sure, what would break it | Upgraded | CIA Tradecraft Primer |
+| 11 | Rival readings | Unseen mode table (4.7) | Same, plus a diagnosticity column: evidence that fits every reading is set aside, and the reading with the most evidence against it goes first | Upgraded | Heuer, analysis of competing hypotheses |
+| 12 | Proof by arithmetic | Ledger lane T-accounts for money topics | Identity checks for every number that has a partner: mass balance, mirror trade, unit price, the Treasury cash identity, sectoral balances (8.8.5) | Upgraded | GFI and UNESCAP methods, the Round 27 Malaysia oil line |
+| 13 | Geometry checks | None | Distance, speed and time checks for any claim about movement. Sun and shadow checks on dated public images | New | Bellingcat, tanker trackers |
+| 14 | Archives and silences | Footprint row "Something that stopped" (8.4) | Archivist: what an official page said before (capture index, release archives, revision notes), series that stopped, releases that slipped | Upgraded | Wayback capture index method |
+| 15 | Scoring predictions | Scored on the due date (6.6 step 12) | Same, plus the early-score sweep each round: `tools/early_yes.py` lists open items that later work already settled, and they are scored that round | Upgraded | P5-61 stayed open 23 days after Round 20 recorded the answer. Five such items found on 24 December |
+| 16 | Scheduled dates | Lanes searched for calendars | Dates come from the issuer's own calendar (rating agency calendars for EU sovereigns, central bank meeting calendars, statistics release calendars). A search that finds no date is not proof that there is none | New | Round 5 missed Fitch's third 2026 review and set 7% |
+| 17 | Base rates | Reference classes (engine/BASE_RATES.md) | Same, plus a status-quo check: a prediction of change inside a short window writes the "nothing happens" base rate first | Upgraded | 6 of the 8 worst misses predicted a change that did not happen |
+| 18 | Calibration | Brier score and market head to head | Same, plus calibration bins each quarter. No extremizing until 150 items are scored | Upgraded | A little underconfident on 70 items, bins of 7 to 19 |
+| 19 | Search budgets | About 25 per lane, about 10 per verifier and red-team agent (6.5) | Same caps, counted in requirements answered. At the cap, the open requirements are written down as a collection gap | Upgraded | 14 of 68 agents went over 25 |
+| 20 | Agent review | None | Agent scorecard every round (`tools/agent_scorecard.py --since <round start>`) | New | REQ-015 |
+| 21 | Ethics | Personal data rule (section 0), no tricks around blocks (8.7) | Same, gathered in one place (8.8.7) with the mosaic rule, no pretexting and no tracking of private persons | Upgraded | Mosaic rule, legal limits of open sources |
+
+### 8.8.2 The agents: new, upgraded and kept
+The owner asked how many new agents are needed. Answer: three new roles, seven upgraded in their seats, eleven kept as they are, none removed. The 5.4 roster had 18 roles (the three red-team agents count as one role, scripts included). Version 6.0 has 21. Cards are in `engine/ROLES.md` under "Version 6.0".
+| Role | Status | What changes | Tier | Budget |
+|---|---|---|---|---|
+| Collection manager | New | Runs after the cold framer and before Wave 1. Writes `REQS_RN.md`: requirements, the marks each would leave, the record that would show it, its place on the reach map, the language, a budget per requirement. Tracks gaps through the round. Takes this part of the brief from the orchestrator | Strong | About 60k tokens, at most 5 reach checks |
+| Language lane | New, when needed | Searches and reads in the actors' languages (Malay, Chinese, French, Japanese, Russian, Ukrainian, Arabic and others). Quotes the original with a plain English translation | Mid | About 15 searches |
+| Archivist | New, mostly a script | Earlier versions of official pages, stopped series, slipped releases. Keeps `vault/reach.json` current (re-runs `tools/reach_test.py` each quarter) | Script, mid to read | About 10 fetches |
+| Cold framer | Upgraded | Adds the Key Assumptions Check to the pre-mortem | Strong | As before |
+| Topic lanes | Upgraded | Search protocol, quote the record, depth and source marks in the claims table | Strong | Caps as before, counted in requirements |
+| Data lane, now the Data desk | Upgraded | API first from the reach map. Identity checks (mass balance, mirror trade, unit price, cash identity) | Mid | As before |
+| Verifier | Upgraded | Checks each quote against its claim, the depth, and circular reporting | Mid | As before |
+| Red team | Upgraded | At least three disconfirming searches per agent, the status-quo check, the diagnosticity column | Strong | As before |
+| Propagator | Upgraded | A confirmed fact that settles an open prediction goes to the scorekeeper in the same round | Mid | As before |
+| Scorekeeper | Upgraded | Early-score sweep and agent scorecard every round, calibration bins each quarter, correction ledger every round | Mid and scripts | As before |
+| Kept as in 5.4 | Kept | Triage (orchestrator), librarian script, Ledger lane, Sweep lane, World events lane, Pathfinder, court docket (Judge and completeness auditor), Editor, cold readers, lint gate, Sentinel (still waiting for the owner) | As before | As before |
+What moves: the orchestrator hands the requirement list to the Collection manager. The Data lane becomes the Data desk. The scorekeeper keeps due-date scoring and adds the early sweep. "At most three agents at once" stays. A Standard round grows from 4 to 6 agents to 5 to 7, because the Collection manager is short, the Language lane runs only when needed and the Archivist is mostly a script. Expected cost: about 60k to 200k more tokens per Standard round, to be paid back by fewer verifier loops and fewer wasted searches. The scorekeeper checks this in Round 29.
+
+### 8.8.3 The search protocol (tested 24 December 2026 on this machine's search tool)
+For every requirement, in this order:
+1. Look in the Vault and the reach map first (R-VAULT-FIRST, R-API-FIRST).
+2. Record query: `site:` plus the official host, or `filetype:pdf`, plus words the record itself must contain.
+3. Local-language query when an actor does not publish in English.
+4. Disconfirming query: the claim plus words such as denied, postponed, cancelled, wrong, correction.
+5. Trace the best hit to its origin (SIFT). Read the record (D3 or D2). Copy the quote or the cell value.
+6. A second source that does not share the first one's origin.
+7. Stop at the requirement's budget. Write what is still unknown as a gap.
+
+| Operator | Example tested | Result on 24 December 2026 |
+|---|---|---|
+| site: | site:bnm.gov.my international reserves 2026 | Works. 15 of 15 results from bnm.gov.my |
+| filetype:pdf | filetype:pdf "Gold Demand Trends" Q3 2026 | Works. The World Gold Council PDF came first |
+| Exact quotes | "Monetary Futures Desk" | Partly. The tool may not hold to the exact words, so check the page |
+| OR | "swap line" Saudi OR UAE OR Qatar | Works |
+| Minus | -site:claude.ai | Accepted, no visible effect |
+| after: and before: | after:2026-12-10 | Ignored by the tool. Write the month and year as words instead |
+| Chinese | 2026年11月 马来西亚 原油 进口 海关总署 | Works. Chinese sources, answer in Chinese |
+| Malay | rizab antarabangsa Bank Negara Malaysia Disember 2026 | Works. Bank Negara Malay pages, RTM, Berita Harian |
+| Russian | обмен пленными декабрь 2026 | Works. Kommersant, Mediazona, Moscow Times |
+| French | 49.3 PLF 2027 motion de censure | Works. French legal and budget specialists |
+| The tool's domain filter | allowed_domains | Works, but used in 0.7% of past searches. Use it when site: is not enough |
+Words a record must contain (van Ess): "readout" (White House), "Statement on Monetary Policy" (Bank of Japan), "monetary policy decisions" (ECB), "会晤" or "会见" (China's Foreign Ministry), "loi n°" and "Journal officiel" (French law), "final rule" (US Federal Register), "Form 4" or "13F" (US filings), "Penyata Rasmi" (Malaysia's parliament record).
+
+### 8.8.4 The reach map: which primary sources open directly (tested 24 December 2026)
+`tools/reach_test.py` tries each source in `engine/reach_targets.json` once with plain curl (no retries, no mirrors, no faked identity) and writes `vault/reach.json`.
+| Result | Sources |
+|---|---|
+| Open directly (32) | Treasury fiscaldata (cash, debt limit, debt to the penny, debt statement), Treasury yield curve CSV, FRED CSV, New York Fed markets API, Fed H.4.1, Treasury TIC, Federal Register API, GovInfo API, CFTC Commitments of Traders, Kalshi and Polymarket APIs, DefiLlama stablecoins, ECB data API, Eurostat API, Bank of England database, IMF data API, DBnomics, World Bank API, UN Comtrade public preview, China customs main site, data.gov.my and the OpenDOSM files, Japan's Ministry of Finance intervention pages, World Gold Council PDFs, OFAC sanctions list, Wayback availability API |
+| Refused (6) | IEA (bot wall), LBMA prices, CourtListener (needs a free key), Bank Negara's site and its OpenAPI (bot wall), China customs query platform (script check) |
+| Down from here or capped (4) | Wayback capture index and GDELT (connection reset at this machine's network), BIS API (503 at test time), BLS API (no-key daily cap) |
+Two lessons. Reachable is not the same as fresh: the DBnomics copy of the IMF reserve data stopped in July 2025, so COFER comes from api.imf.org. A refusal is recorded, never fought: refused sources go to the owner's browser route (8.7). Free keys (BLS, CourtListener) are the owner's choice (8.2).
+
+### 8.8.5 Proof checks ("Euclidean" checks)
+(a) Proof from fixed rules. Numbers that must add up are checked against each other before they are printed.
+| Check | The rule | Worked example |
+|---|---|---|
+| Mass balance | A country cannot export more oil than it produces, imports and draws from stock | In 2025 China recorded 64.7 million tonnes of crude "from Malaysia" (UN Comtrade, about 1.3 million barrels a day). Malaysia's own figures show 9.7 million tonnes of crude exports to the whole world, 0.31 million to China. The China line is 6.7 times everything Malaysia exported, so most of it cannot be Malaysian oil. Both are annual totals compiled by the UN. Matches Round 27 |
+| Mirror trade | A's exports to B should match B's imports from A, once freight and insurance are allowed for (imports include them, exports do not) | Same pair: 206 times apart, far beyond any freight gap |
+| Unit price | Declared value divided by quantity, against the benchmark for the month the cargo was priced, often one to two months before it arrives | China's November 2026 "Malaysia" crude: 255.6 million dollars for 2.157 million barrels, 118.5 dollars a barrel. Brent averaged 95.7 dollars in November but 114.2 in September and 123.9 in October (EIA via FRED). The price fits cargoes bought in September and October. A same-month check would have flagged a false 24% premium |
+| Cash identity | Change in Treasury cash = receipts minus outlays plus net borrowing | Daily Treasury Statement (fiscaldata API) |
+| Sectoral balances | Government deficit = private surplus plus foreign surplus | BEA and the Fed's Financial Accounts |
+(b) Geometry. A claim about movement gets a distance, speed and time check (a tanker at 12 to 15 knots covers about 290 to 360 nautical miles a day). Dated public images can be checked with sun angle and shadow length (Bellingcat's method). Public images only, never private people.
+
+### 8.8.6 New rules in this version (registered in `vault/rules.json`)
+| Rule id | Rule | Scope |
+|---|---|---|
+| R-COLLECTION-PLAN | Every Standard or Full round writes its requirements and their records before Wave 1 (`REQS_RN.md`) | round |
+| R-SEARCH-PROTOCOL | Each requirement gets a record query, a local-language query when an actor does not publish in English, and a disconfirming query | search |
+| R-API-FIRST | Read `vault/reach.json` and use the data API or the record before any news page | source |
+| R-DEPTH | Claims carry a depth D0 to D3. T0 and T1 claims need D2 or D3 | claim |
+| R-QUOTE-RECORD | Every T0 to T2 claim carries the exact words or cell value it rests on, copied at lane time | claim |
+| R-SOURCE-GRADE | Each source carries reliability A to F and credibility 1 to 6 next to the tier | source |
+| R-CIRCULAR | Reports that trace to one origin count as one source | claim, source |
+| R-IDENTITY-CHECK | A number with an accounting partner is checked against it (mass balance, mirror trade, unit price, cash identity, sectoral balances) | claim, oil, price-shock |
+| R-EARLY-SCORE | Every round runs `tools/early_yes.py` and scores the items the rule's own source has already settled | scoring |
+| R-CALENDAR | Scheduled dates come from the issuer's own calendar. A search that finds no date is not proof | new-prediction |
+| R-STATUS-QUO | A prediction of change inside a short window writes the "nothing happens" base rate first | new-prediction |
+| R-CALIBRATION | Calibration bins each quarter. No extremizing before 150 scored items | scoring |
+| R-SCORECARD | An agent scorecard every round, for the round's time window | round |
+| R-OPEN-SOURCE-ETHICS | Legal open sources only. No hacking, pretexting, block workarounds, tracking of private persons, or material non-public information | source, search |
+Process rules carry forward-only scopes (search, scoring, new-prediction), so the rule-change sweep (8.6) does not flag rulings they cannot change. A pre-registered prediction is never rewritten. The ten older decisions the new rules do touch were re-checked on 24 December 2026 (`vault/rechecks.jsonl`). All hold, and D-27-04 gains support from the new mass balance check.
+
+### 8.8.7 Ethics boundary (all in one place)
+- Legal open sources only: public pages, public data, public filings and records, and paid sources the owner already has.
+- No hacking, no guessed passwords, no pretexting (posing as someone else to get information), no social engineering.
+- No way around a paywall or a bot block (8.7). The owner's own browser is not a way around.
+- No tracking, profiling or locating of private persons. Officials are studied in their public role only.
+- Mosaic rule: putting public, non-material pieces together is allowed. Material non-public information is never sought or used.
+- No personal data in any request, header or file (section 0).
+- Inferred claims stay labelled as inferred (4.7). No people, nation or faith is blamed (section 0).
+
+### 8.8.8 Targets and how they are measured
+| Measure | Record to 23 December 2026 | Target from Round 29 | Measured by |
+|---|---|---|---|
+| Searches with any operator | 4.2% | 25% or more | Agent scorecard |
+| Searches in the actor's language, when the actor does not publish in English | 1.4% of all searches | At least 1 in 3 of that requirement's queries | Agent scorecard |
+| Disconfirming searches | 1.7% | 10% or more | Agent scorecard |
+| Fetches and downloads that reach a primary record | 52% | 65% or more | Agent scorecard |
+| Claims citing a primary record | 37% | 50% or more | Claims ledger |
+| T0 claims with no URL | 20% | 0 | Claims ledger |
+| Checked items that are not a clean match | 43% to 56% | Under 30% | VERIFY files |
+| Agents over their search budget | 14 of 68 | None | Agent scorecard |
+| Settled predictions left open after a round | 5 on 24 December | 0 | `tools/early_yes.py` |
+First reading, 24 December 2026 (the resolution pass, 15 searches, a small sample): operators 26.7%, other languages 33.3%, disconfirming 6.7%, primary records 8 of 9 downloads, 9 of the 24 predictions due on 31 December found already settled (`engine/scorecards/RESOLUTION_2026-12-24.md`).
 
 ---
 
@@ -1365,3 +1548,25 @@ Summary: A new Quarter page with a menu beside Landscape. Pick a quarter to see 
 Request: REQ-014. Built by tools/build_quarters.py, which tools/build_site.py runs on every build. It reads only dated records: this Plan log (headings "### Title (YYYY-MM-DD)"), vault/requests/index.json (titles only, never the owner's verbatim words), round*/prereg.json (scores and due dates) and round3/scen.json. Output: quarters.json, injected into the site as QUARTERS, and ai/quarters.md in the AI pack.
 Rule for every later log entry: give it a dated heading and a "Summary:" line in plain words, and add the request to vault/requests/index.json. Then it lands in the right quarter on the next build with no other step. Older entries without a Summary line use vault/quarter_notes.json. The menu always shows the next quarter too, listing the predictions that fall due in it. A prediction scored early counts in the quarter it was scored.
 First view: 2026 Q4 has 14 requests in, 38 rounds and updates out, 61 predictions scored (Brier 0.127) and 24 due on 31 December still to score. 2027 Q1 has 30 predictions due.
+
+### Plan upgrade to version 6.0 (2026-12-24): deep collection, the agent review, old and new stack side by side
+Summary: The Desk studied how expert information hunters work and reviewed its own 68 agents (837 searches, 3,031 claims, 70 scored predictions). Version 6.0 adds three agents (Collection manager, Language lane, Archivist), upgrades seven, keeps eleven, adds 14 rules and three tools, and lists the old and new stack side by side in section 8.8.1.
+Request: REQ-015 (kept whole in vault/requests/REQ-015.md). Tier: Standard, run by the orchestrator alone, with no helper agents.
+What changed, by place:
+- Header and section 0: version 6.0 note, a new rule line, quick-start step 2e, four file-map rows.
+- 4.6: three correction-ledger rows (the first new rows since 12 November).
+- 6.1c (new): why the architecture changed. 6.2: the 6.0 boxes drawn under the 5.0 diagram, which still runs. 6.5: budgets counted in requirements. 6.6: steps 3b and 12b.
+- 8: the FRED row corrected (it was marked bot-blocked, the record shows 85 reads), rows for search operators and the reach map. 8.2 and 8.3: the same FRED correction, the old words kept. 8.4: tested status and two new footprint rows (changed or removed pages, declared trade values that do not fit the market).
+- 8.8 (new): deep collection. 8.8.1 kept, upgraded and new (21 rows). 8.8.2 the agents (3 new, 7 upgraded, 11 kept, none removed). 8.8.3 the search protocol, operators tested on this machine. 8.8.4 the reach map (32 of 42 primary sources open directly). 8.8.5 proof checks, the two real senses of the owner's "Euclidean" (accounting identities and geometry), with worked examples on the Desk's own Malaysia oil data. 8.8.6 the 14 rules. 8.8.7 the ethics boundary. 8.8.8 targets.
+- engine/ROLES.md: version 6.0 cards (Collection manager, Language lane, Archivist) and upgraded duties. vault/rules.json: 14 rules. vault/requests/index.json: REQ-015.
+- New tools: tools/reach_test.py with engine/reach_targets.json and vault/reach.json, tools/agent_scorecard.py, tools/early_yes.py. Review files: engine/scorecards/AGENTS_2026-12-24.md and RESOLUTION_2026-12-24.md.
+Main sources studied: ICD 203 (https://www.dni.gov/files/documents/ICD/ICD-203.pdf), the CIA Tradecraft Primer (https://www.cia.gov/resources/csi/static/955180a45afe3f5013772c313b16face/Tradecraft-Primer-apr09.pdf), Henk van Ess on search (https://gijn.org/tips-for-optimizing-google-search-in-investigations-from-online-expert-henk-van-ess/), Bellingcat on sun and shadows (https://www.bellingcat.com/resources/2020/12/03/using-the-sun-and-the-shadows-for-geolocation/) and its toolkit (https://bellingcat.gitbook.io/toolkit), Bloomberg's 2024 tanker study off Malaysia (https://www.bloomberg.com/graphics/2024-iran-south-china-sea-oil-trade/), Global Financial Integrity on mirror data (https://gfintegrity.org/research/trade-misinvoicing-mirror-analysis/), UNESCAP on trade asymmetries (https://www.unescap.org/sites/default/files/SD_Working_Paper_April2016_Asymmetries_in_International_Trade_Statistics.pdf), the IMF note on mirror data (https://www.imf.org/en/publications/tnm/issues/2023/09/26/the-use-of-mirror-data-by-customs-administrations-fromprinciplestopractice-537562), the World Customs Journal on unit prices (https://worldcustomsjournal.org/Archives/Volume%2013,%20Number%202%20(Sep%202019)/1886%2002%20WCJ%20v13n2%20Choi.pdf), the US Army on priority intelligence requirements (https://www.army.mil/article/285410), and BrowseComp (https://arxiv.org/abs/2504.12516). Also Heuer's competing hypotheses, the NATO source grading scale, SIFT and lateral reading, circular reporting, the Good Judgment Project, the mosaic rule, the Wayback capture index and the Li Keqiang index, read through search results.
+Lessons: (1) The largest gain was not a clever search trick. It was joining what the Desk already knew to what it had predicted: five settled items sat unscored. (2) A tool note that is never re-tested ages badly (FRED). (3) The search tool honours site:, filetype:pdf and other languages, but not date operators, so dates go in as words.
+
+### Scoring pass (2026-12-24): nine of the 31 December predictions were already settled (Intelligence tab, Desk)
+Summary: Using the version 6.0 method, the Desk checked the 24 predictions due on 31 December a week early and scored the 9 that official records already settle: the ECB rate rise, the Trump and Xi meeting in Miami, three IMF reserve-share items, France's 49.3 and its censure motions, the Cook hearing, and Fitch's October change of outlook on France, which had been missed for 23 days. Brier 0.131 on 70 (was 0.127 on 61).
+Request: REQ-015 (applying the upgrade). File: engine/scorecards/RESOLUTION_2026-12-24.md.
+Scored: P20-09 YES (ECB data API, deposit rate 2.75% from 23 December), P23-02 YES (China's Foreign Ministry readout of the 15 December dinner at Doral, Miami), P5-37 YES, P5-38 NO and P5-39 NO (IMF data API: dollar 56.33%, yuan 2.06% in 2026 Q3), P5-53 YES and P5-54 YES (49.3 on 11 December, motions voted 14 and 18 December), P20-16 YES (hearing held 14 December), P5-61 YES (Fitch, 30 October).
+Still open on 31 December: 15 items, each with today's reading in the resolution file. P20-20 (the IEA's Q1 2027 balance) needs the owner's browser, because iea.org refuses the machine.
+Head to head with markets: Desk 0.084, market 0.093 on 19 items.
+Lesson: P5-61 cost 0.865 Brier points. Round 5 set 7% because a search found no later Fitch date, and Round 20 then saw the change and did not score it. Two rules now cover both steps (R-CALENDAR, R-EARLY-SCORE).

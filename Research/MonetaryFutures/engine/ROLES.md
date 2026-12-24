@@ -1,4 +1,4 @@
-# Engine role cards (version 5.4, 2026-12-23. Version 5.0 cards unchanged, 5.2, 5.3 and 5.4 duties added below)
+# Engine role cards (version 6.0, 2026-12-24. Version 5.0 cards unchanged, 5.2, 5.3, 5.4 and 6.0 duties and cards added below)
 
 Reusable prompt cards for every agent in the architecture in PLAN.md section 6. Paste the card into the agent's task, fill the brackets, and add the round's brief. Every card inherits these rules:
 - Read PLAN.md section 4.5 (the intel flow) and the round brief. Follow the evidence ladder T0 to T5 and the claims table format (id | claim | tier | status | source (URL) | source date | as-of date | falsifier).
@@ -160,3 +160,45 @@ First read: the whole main path. Retest: only the changed blocks, each with the 
 ## Sentinel (continuous mode, only with the owner's approval)
 Purpose: wake the engine when the world moves, instead of waiting for the owner.
 Do: read the tripwire tables and the pre-registration dates. On a resolution date, start the Scorekeeper. When a tripwire fires, start a Quick run, or a Standard run if it moves a scenario. Creating a scheduled task needs the owner's approval first (PLAN section 5.4).
+
+---
+
+## Version 6.0: deep collection (PLAN section 8.8, 2026-12-24)
+Three new cards and seven upgraded roles. The cards above still apply. Where a 6.0 duty adds to an older card, do both.
+
+### Collection manager (new, strong tier, after the cold framer, before Wave 1)
+Purpose: turn the brief into a list of records to find, so lanes search for evidence, not for news.
+Do:
+1. For each question in the brief write requirements: what must be known, the marks it would leave if true and if false (PLAN 4.7 and 8.4), and the exact record that would show it (a data series, a filing, a law text, a readout, a release).
+2. For each record, look up `vault/reach.json` (PLAN 8.8.4): open directly, refused (owner's browser route, PLAN 8.7) or untested (test once with `tools/reach_test.py --only <id>` after adding a row to `engine/reach_targets.json`).
+3. Name the language of each actor. If an actor does not publish in English, assign the Language lane.
+4. Give each requirement a budget (searches and fetches) inside the lane caps (PLAN 6.5).
+5. Track the requirements through the round: answered (with the record), partly, or gap. Gaps go to the brief of the next round or to `vault/blocked.jsonl`.
+Output: roundN/REQS_RN.md. At most 5 reach checks of your own. About 60k tokens.
+
+### Language lane (new, mid tier, only when an actor does not publish in English)
+Purpose: read what actors say in their own language, where the first and fullest record usually is.
+Do:
+1. Run the requirement's queries in the actor's language (Malay, Chinese, French, Japanese, Russian, Ukrainian, Arabic and others). Use the words the record must contain (PLAN 8.8.3), for example "会晤" for a Chinese meeting readout, "Penyata Rasmi" for Malaysia's parliament record, "loi n°" for a French law.
+2. Prefer the official site in that language (site: plus the host).
+3. Quote the original words, then give a plain English translation. Mark any doubt in the translation.
+4. Fill the claims table as any lane does, with depth and source marks.
+Output: roundN/lanes/RNx-lang.md. About 15 searches.
+
+### Archivist (new, mostly a script, mid tier to read results)
+Purpose: watch what changed, what was removed and what stopped.
+Do:
+1. For each official page the round relies on, check whether it changed since the Desk last cited it (the publisher's revision notes, release archives, the Wayback capture index from the owner's browser when this machine cannot reach it).
+2. List series that stopped, releases that slipped past their calendar date, and pages that moved or vanished. Each is a footprint (PLAN 8.4).
+3. Once a quarter re-run `python3 -I tools/reach_test.py .` and report sources whose result changed.
+Output: a section in roundN/lanes/RNx-data.md, or roundN/ARCHIVE_RN.md for a large round. About 10 fetches.
+
+### Upgraded duties (version 6.0)
+- Cold framer: after the pre-mortem, write a Key Assumptions Check: each assumption the headline needs, how sure the Desk is, what would break it, and which stage checks it.
+- Topic lanes: follow the search protocol for every requirement (PLAN 8.8.3): a record query, a local-language query when an actor does not publish in English, a disconfirming query. Read the record, not a story about it. For every T0 to T2 claim copy the exact words or the cell value into the claims table. Add depth (D0 to D3) and source marks (reliability A to F, credibility 1 to 6). A T0 or T1 claim needs depth D2 or D3. At the budget, write open requirements as gaps and stop.
+- Data desk (was the Data lane): API first from `vault/reach.json`. Run the proof checks on every number that has an accounting partner (PLAN 8.8.5): mass balance, mirror trade (A's exports to B against B's imports from A), unit price (value over quantity against the benchmark of the month the cargo was priced), the Treasury cash identity, sectoral balances. Record each check and its result.
+- Verifier: check that each quote supports its claim word for word, that the depth meets the rule, and that two sources for one claim do not share one origin (the same wire story, press release or dataset counts once).
+- Red team: each agent runs at least three disconfirming searches (the claim plus denied, postponed, wrong, correction, or the rival reading). For any prediction of change inside a short window, write the "nothing happens" base rate first. In Unseen mode add a diagnosticity column to the rival-readings table: evidence that fits every reading is set aside.
+- Propagator: when a confirmed fact settles an open prediction, send the item id and the source to the scorekeeper in the same round.
+- Scorekeeper: every round run `python3 -I tools/early_yes.py .` and check each lead against the source named in the item's rule. Score what is settled. Never score a NO before its window ends. Run the agent scorecard for the round's window (`python3 -I tools/agent_scorecard.py . <session log folder> --since <round start>`) and add the counts to SCORE_RN.md. Each quarter, add calibration bins. Update the correction ledger in PLAN 4.6 every round.
+- Every role: the ethics boundary in PLAN 8.8.7. Legal open sources only. No hacking, pretexting, block workarounds, tracking of private persons, or material non-public information.

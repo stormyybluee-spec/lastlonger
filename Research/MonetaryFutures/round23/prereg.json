@@ -21,7 +21,9 @@
   "market_source": "Polymarket, Will Trump meet with Xi Jinping by December 31, 2026, read 2026-12-02, thin volume",
   "resolution_rule": "Source: a readout by China's Foreign Ministry or the White House of an in-person meeting between Trump and Xi held from 2026-12-02 to 2026-12-31. A direct talk at a summit counts if either readout calls it a meeting or talks. Phone or video calls do not count. Boundary: the date is read in local time at the meeting place, and a meeting that starts on 31 December counts. Late rule: readouts published by 2027-01-15 about a meeting inside the window count. If no such readout is published by then, the item resolves NO.",
   "lane": "R23A",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-24"
  },
  {
   "id": "P23-03",

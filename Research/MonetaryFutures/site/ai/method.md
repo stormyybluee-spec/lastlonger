@@ -1,4 +1,4 @@
-# The method (from the Plan, version 5.4)
+# The method (from the Plan, version 6.0)
 
 Stack: Fundamentals. How the desk turns a raw question into an answer. Built 2026-12-24. The full plan, with the origin cases and the agent architecture, is at https://neetmonetary.netlify.app/PLAN.md
 
@@ -139,6 +139,9 @@ Correction ledger so far:
 | 2026-11-05 | Round 8 draft said digital credit dollars "never leave Set 1". True for trades, but it hid the creation channel (bank loans against Bitcoin, bank buyers). Rebuilt as three meters: dollars, ownership and risk, market value | Engine (blind red team), unprompted, before publication | Case 2 shape repeated: a true trade-level headline hiding the creation channel |
 | 2026-11-12 | The base-rate checker removed the 1974 Saudi "outside the auctions" detail as unsupported. The Round 10 blind exam found the 1979 GAO audit that documents it, and the row was restored | Engine (blind exam), unprompted | One checker's search budget. A second independent search caught it |
 | 2026-11-12 | The Round 10 court printed 46% for the alignment chain H4-02. The hole file computes 42% | Engine (orchestrator cross-check during cold-read fixes), unprompted | A court figure not recomputed from the hole file. Rule: chapter figures are copied from tools/check_chain.py output |
+| 2026-12-24 | Five predictions already settled by facts the Desk had on file stayed unscored: P5-61 (Fitch, on file since Round 20), P20-16 and P5-37 to P5-39 (on file in Round 26). Scored on 24 December | Engine, during the agent review the owner asked for (REQ-015) | The scorekeeper looked only at due dates, and nothing joined findings to open predictions. Rule R-EARLY-SCORE, `tools/early_yes.py` |
+| 2026-12-24 | Round 5 set 7% on a Fitch action because "no later 2026 Fitch date was found". Fitch moved France's outlook on 30 October | Engine, same review | A search that found nothing was used as proof that nothing existed. Rule R-CALENDAR |
+| 2026-12-24 | Plan section 8 said FRED CSV was bot-blocked. The record shows 85 reads and 5 refusals | Engine, same review | A tool note never re-tested. The reach map is re-run each quarter |
 
 Owner test bank (held-out questions with known expert answers). The Scorekeeper runs one per round as a blind exam (section 6.3) and grades it pass, partial or fail. Add a case every time the owner catches the engine out. Keys for the held-out tests live in `engine/test_bank_keys.md`, which examinees never open. Cases 1 and 2 are public training cases, so their keys stay here.
 | Case | Question | An expert answer must contain | Result |
