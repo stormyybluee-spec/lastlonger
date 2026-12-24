@@ -4,18 +4,25 @@ Built 2026-12-24 from the Desk's dated records (the Plan log, the request index 
 
 ## 2027 Q1 (January to March 2027), coming next
 
-Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the quarter and not yet scored: 37.
+Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the quarter and not yet scored: 47.
 
 ### Predictions due
 
 | Id | Due | Desk % | Event |
 |---|---|---|---|
+| P32-09 | 2027-01-01 | 2 | Waymo announces 1 million paid rides a week before 1 January 2027. |
 | P20-15 | 2027-01-10 | 70 | China keeps all six suspended export-control measures suspended beyond 10 January 2027, or revokes them |
 | P23-07 | 2027-01-10 | 80 | The US and China roll their truce again before 2027-01-11 |
 | P31-02 | 2027-01-10 | 88 | China's official gold reserves at the end of December 2026 are higher than the 78.94 million ounces reported for the end of November 2026. |
+| P32-03 | 2027-01-10 | 70 | By 10 January 2027 the US or China publishes a new end date for the trade truce, or a signed text that replaces it. |
 | P24-08 | 2027-01-11 | 45 | The EIA weekly US regular gasoline average for 11 January 2027 is below 3.300 dollars a gallon |
 | P24-09 | 2027-01-11 | 50 | A US and China truce extension with an end date on or after 10 March 2027 is published by 11 January 2027 |
+| P32-01 | 2027-01-14 | 97 | China's goods trade surplus for all of 2026, in US dollars as published by China's customs office in January 2027, is larger than its surplus for 2025. |
+| P32-02 | 2027-01-14 | 92 | China's goods exports for all of 2026, in US dollars as published by China's customs office in January 2027, are above USD 4.5 trillion. |
+| P32-13 | 2027-01-14 | 70 | China's exports in December 2026, in US dollars as reported by customs, are at least 20% higher than in December 2025. |
 | P24-07 | 2027-01-15 | 65 | ICE Brent front month (the March 2027 contract) settles at 85.00 dollars or more on 15 January 2027 |
+| P32-06 | 2027-01-15 | 97 | China's household loans fall over the whole of 2026, in the People's Bank of China's financial statistics for December 2026. |
+| P32-12 | 2027-01-19 | 95 | China's retail sales for all of 2026 grow less than 1.5% on 2025 (National Bureau of Statistics, January 2027). |
 | P24-11 | 2027-01-20 | 60 | Malaysia's December 2026 total exports in ringgit are up 60% or more on December 2025 |
 | P24-10 | 2027-01-27 | 75 | The Fed raises its target range above 4.00% to 4.25% at its meeting of 26 and 27 January 2027 |
 | P20-12 | 2027-01-31 | 15 | France brings its 2027 budget into force by ordinance under Article 47 of the Constitution by 31 January 2027 |
@@ -25,6 +32,7 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 | P21-05 | 2027-01-31 | 50 | The top 1% share of US corporate equities and mutual fund shares held directly by households (outside retirement accounts) is 51.0% or higher in 2026:Q3 |
 | P27-01 | 2027-01-31 | 70 | China's customs record crude oil imports from Malaysia of less than 0.50 million tonnes in December 2026. |
 | P30-02 | 2027-01-31 | 92 | The Senate agrees to a resolution that names Elizabeth Warren chair of the Committee on Banking, Housing, and Urban Affairs on or before 31 January 2027. |
+| P32-07 | 2027-02-04 | 80 | US nonfarm business labour productivity in the fourth quarter of 2026 is more than 2.0% above the fourth quarter of 2025, in the BLS's first estimate. |
 | P31-03 | 2027-02-15 | 70 | The World Gold Council's full year 2026 Gold Demand Trends shows central bank net purchases for 2026 at or above its figure for 2025 in the same report. |
 | P29-02 | 2027-02-16 | 85 | The Labor Department's final rule 'Fiduciary Duties in Selecting Designated Investment Alternatives' (91 FR 81280, 10 December 2026) takes effect on 16 February 2027 without a court order staying it and without a Federal Register notice delaying it. |
 | P21-08 | 2027-02-20 | 55 | Five platform firms' self-filed federal lobbying spending for 2026 is higher than for 2025 (USD 76.94 million as computed on 2026-12-01) |
@@ -46,11 +54,13 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 | P28-01 | 2027-03-31 | 75 | On or before 31 March 2027, the Treasury Secretary announces, by letter to Congress or press release, that extraordinary measures have started or will start, with a start date on or before 31 March 2027. Extraordinary measures means steps such as a "debt issuance suspension period" for the Civil Service Retirement fund or a suspension of new investment of the federal employees' G Fund. A suspension of State and Local Government Series (SLGS) sales alone does not count. |
 | P29-01 | 2027-03-31 | 85 | BEA's first published estimate for 2026 Q4 shows the US balance on primary income below zero (seasonally adjusted, the quarter alone). |
 | P29-04 | 2027-03-31 | 90 | In the Fed's Distributional Financial Accounts for 2026 Q4, the top 1% share of US household net worth is 29.5% or less. |
+| P32-05 | 2027-03-31 | 65 | China's 10 year government bond yield is below 1.60% at the close on 31 March 2027. |
+| P32-11 | 2027-03-31 | 30 | The yuan is stronger than 6.60 per US dollar on 31 March 2027 (FRED DEXCHUS). |
 | P5-58 | 2027-03-31 | 70 | INSEE's first estimate of the 2026 deficit is at or above 5.3% of GDP |
 
 ## 2026 Q4 (October to December 2026)
 
-Requests in: 20. Rounds and updates out: 46. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 15.
+Requests in: 21. Rounds and updates out: 47. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 16.
 
 ### Inputs
 
@@ -76,6 +86,7 @@ Requests in: 20. Rounds and updates out: 46. Predictions scored: 70, Brier 0.131
 | 2026-12-24 | REQ-018 | Effort level and quality: build the round gate | done |
 | 2026-12-24 | REQ-019 | Who made Senator Warren the Banking chair, and can she do what an X post fears | done |
 | 2026-12-24 | REQ-020 | Show the odds on every card that needs it, then a round on the money clubs and their size | done |
+| 2026-12-24 | REQ-021 | Two video transcripts: China makes everything and buys nothing, and the top 100 breakthroughs of 2026 (productivity) | done |
 
 ### Outputs
 
@@ -127,6 +138,7 @@ Requests in: 20. Rounds and updates out: 46. Predictions scored: 70, Brier 0.131
 | 2026-12-24 | Round (Desk) | Round 29: who pays for a universal income, fourteen untapped questions | The owner asked for ten or more untapped questions on who pays for a universal high income, the world's collateral, Musk on money and the 2030 plans. |
 | 2026-12-24 | Round (Desk) | Round 30: Warren and the Banking gavel, a post and a chatbot reply checked claim by claim | A crypto account on X said Senator Warren will chair the Senate Banking Committee and can use it against crypto, and an AI chatbot reply (Grok) added details. |
 | 2026-12-24 | Round (Desk) | Round 31: The money clubs and their size: printers, millionaires, hidden money and who holds the votes | The owner asked for 10 to 20 deeper questions, some of them light-hearted, on global institutions against inner circles and the hidden links between them, with a focus on the size of the G7 money printers, China and Russia, and millionaire counts by... |
+| 2026-12-24 | Round (Desk) | Round 32: China makes everything and buys nothing, and the machines that make more: who buys the output? | The owner sent two video transcripts to take in: one on China's trade surplus, its weak home spending and the ways out of a surplus this big, and one listing the year's science and technology breakthroughs, as extra light on productivity and output. |
 
 ### Predictions due
 
@@ -136,6 +148,7 @@ Requests in: 20. Rounds and updates out: 46. Predictions scored: 70, Brier 0.131
 | P20-20 | 2026-12-31 | 70 | The IEA Oil Market Report published in December 2026 still shows a global oil supply surplus for the first quarter of 2027 |
 | P23-05 | 2026-12-31 | 35 | Russian and Ukrainian delegations meet in person in a new US-mediated round by 2026-12-31 |
 | P24-01 | 2026-12-31 | 60 | The third stage of the Russia and Ukraine prisoner exchange (at least 300 per side) takes place |
+| P32-04 | 2026-12-31 | 95 | The general US import tariff rate on goods from China on 31 December 2026 is at least 5% and below 15% (Polymarket's middle bracket). |
 | P5-20 | 2026-12-31 | 60 | Bills above 22.37% of marketable debt held by the public at end December |
 | P5-23 | 2026-12-31 | 40 | Trump issues a removal order for Cook |
 | P5-25 | 2026-12-31 | 8 | Cook officially out as governor by 31 December |

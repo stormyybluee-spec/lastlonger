@@ -400,5 +400,27 @@
    "an official 2026 PBoC balance sheet"
   ],
   "status": "done"
+ },
+ {
+  "id": "REQ-021",
+  "date": "2026-12-24",
+  "title": "Two video transcripts: China makes everything and buys nothing, and the top 100 breakthroughs of 2026 (productivity)",
+  "asks": [
+   "Take in a video on China's trade surplus, its weak home spending, its currency, the walls going up and its pile of foreign assets and gold, and update the Desk",
+   "Use a second video on the year's science and technology breakthroughs as background on how the technology sector might change productivity and output"
+  ],
+  "rounds": [
+   "round32"
+  ],
+  "landed": "Round 32: 17 Desk cards in four groups (the surplus, the home economy, the four exits, the machines) with 3 tables and 10 Show the odds panels. Every number in the two videos that the Desk used was checked against a record or marked as not checked: China's 2026 trade (a record surplus of about USD 1.17 trillion in eleven months, exports past 4 trillion), home spending, borrowing, prices and bond yields, the yuan and its real value, US and EU walls, gold and reserves, Japan after 1985, France 1927 to 1932, US and euro area productivity, the US labour share, METR's AI task length, the Erdős and Riemann news, robots, robotaxis and clean power, and who buys the output. 14 predictions",
+  "left_out": [
+   "what China imports, item by item (customs tables not opened)",
+   "the IMF's October 2025 forecast and its own currency estimate (blocked, BLK-013)",
+   "China's national savings rate, loss-making firms and local government debt",
+   "the video's count of trade defence cases (WTO tables not found)",
+   "the EU instrument and the hybrid car cap from the legal texts",
+   "US lending in the 1920s"
+  ],
+  "status": "done"
  }
 ]

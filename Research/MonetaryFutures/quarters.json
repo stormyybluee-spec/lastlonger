@@ -238,6 +238,13 @@
      "title": "Show the odds on every card that needs it, then a round on the money clubs and their size",
      "status": "done",
      "landed": "Part 1: 50 plausible cards in Rounds 20 to 30 got Show the odds panels, and the round gate now fails a plausible card without one. Part 2: Round 31 on the money clubs and their size, 16 Desk cards with 11 checked comic views, millionaires by country in US dollars (UBS, with Canada missing from its table), central bank balance sheets and broad money in US dollars, who holds US debt, hidden offshore money, Russia's frozen reserves, the clubs' members and votes, and 10 predictions"
+    },
+    {
+     "date": "2026-12-24",
+     "id": "REQ-021",
+     "title": "Two video transcripts: China makes everything and buys nothing, and the top 100 breakthroughs of 2026 (productivity)",
+     "status": "done",
+     "landed": "Round 32: 17 Desk cards in four groups (the surplus, the home economy, the four exits, the machines) with 3 tables and 10 Show the odds panels. Every number in the two videos that the Desk used was checked against a record or marked as not checked: China's 2026 trade (a record surplus of about USD 1.17 trillion in eleven months, exports past 4 trillion), home spending, borrowing, prices and bond yields, the yuan and its real value, US and EU walls, gold and reserves, Japan after 1985, France 1927 to 1932, US and euro area productivity, the US labour share, METR's AI task length, the Erdős and Riemann news, robots, robotaxis and clean power, and who buys the output. 14 predictions"
     }
    ],
    "outputs": [
@@ -700,6 +707,16 @@
      "summary": "The owner asked for 10 to 20 deeper questions, some of them light-hearted, on global institutions against inner circles and the hidden links between them, with a focus on the size of the G7 money printers, China and Russia, and millionaire counts by...",
      "round": 31,
      "link": "#r31host"
+    },
+    {
+     "date": "2026-12-24",
+     "end": "2026-12-24",
+     "kind": "Round",
+     "area": "Desk",
+     "title": "Round 32: China makes everything and buys nothing, and the machines that make more: who buys the output?",
+     "summary": "The owner sent two video transcripts to take in: one on China's trade surplus, its weak home spending and the ways out of a surplus this big, and one listing the year's science and technology breakthroughs, as extra light on productivity and output.",
+     "round": 32,
+     "link": "#r32host"
     }
    ],
    "rounds": [
@@ -732,7 +749,8 @@
     28,
     29,
     30,
-    31
+    31,
+    32
    ],
    "scored": {
     "n": 70,
@@ -763,6 +781,12 @@
      "date": "2026-12-31",
      "desk": 60,
      "event": "The third stage of the Russia and Ukraine prisoner exchange (at least 300 per side) takes place"
+    },
+    {
+     "id": "P32-04",
+     "date": "2026-12-31",
+     "desk": 95,
+     "event": "The general US import tariff rate on goods from China on 31 December 2026 is at least 5% and below 15% (Polymarket's middle bracket)."
     },
     {
      "id": "P5-20",
@@ -831,7 +855,7 @@
      "event": "Freddie Mac 30-year fixed rate above 7.00% on the last survey of 2026"
     }
    ],
-   "due_next": 37
+   "due_next": 47
   },
   {
    "key": "2027-Q1",
@@ -847,6 +871,12 @@
     "yes": 0
    },
    "open_in_quarter": [
+    {
+     "id": "P32-09",
+     "date": "2027-01-01",
+     "desk": 2,
+     "event": "Waymo announces 1 million paid rides a week before 1 January 2027."
+    },
     {
      "id": "P20-15",
      "date": "2027-01-10",
@@ -866,6 +896,12 @@
      "event": "China's official gold reserves at the end of December 2026 are higher than the 78.94 million ounces reported for the end of November 2026."
     },
     {
+     "id": "P32-03",
+     "date": "2027-01-10",
+     "desk": 70,
+     "event": "By 10 January 2027 the US or China publishes a new end date for the trade truce, or a signed text that replaces it."
+    },
+    {
      "id": "P24-08",
      "date": "2027-01-11",
      "desk": 45,
@@ -878,10 +914,40 @@
      "event": "A US and China truce extension with an end date on or after 10 March 2027 is published by 11 January 2027"
     },
     {
+     "id": "P32-01",
+     "date": "2027-01-14",
+     "desk": 97,
+     "event": "China's goods trade surplus for all of 2026, in US dollars as published by China's customs office in January 2027, is larger than its surplus for 2025."
+    },
+    {
+     "id": "P32-02",
+     "date": "2027-01-14",
+     "desk": 92,
+     "event": "China's goods exports for all of 2026, in US dollars as published by China's customs office in January 2027, are above USD 4.5 trillion."
+    },
+    {
+     "id": "P32-13",
+     "date": "2027-01-14",
+     "desk": 70,
+     "event": "China's exports in December 2026, in US dollars as reported by customs, are at least 20% higher than in December 2025."
+    },
+    {
      "id": "P24-07",
      "date": "2027-01-15",
      "desk": 65,
      "event": "ICE Brent front month (the March 2027 contract) settles at 85.00 dollars or more on 15 January 2027"
+    },
+    {
+     "id": "P32-06",
+     "date": "2027-01-15",
+     "desk": 97,
+     "event": "China's household loans fall over the whole of 2026, in the People's Bank of China's financial statistics for December 2026."
+    },
+    {
+     "id": "P32-12",
+     "date": "2027-01-19",
+     "desk": 95,
+     "event": "China's retail sales for all of 2026 grow less than 1.5% on 2025 (National Bureau of Statistics, January 2027)."
     },
     {
      "id": "P24-11",
@@ -936,6 +1002,12 @@
      "date": "2027-01-31",
      "desk": 92,
      "event": "The Senate agrees to a resolution that names Elizabeth Warren chair of the Committee on Banking, Housing, and Urban Affairs on or before 31 January 2027."
+    },
+    {
+     "id": "P32-07",
+     "date": "2027-02-04",
+     "desk": 80,
+     "event": "US nonfarm business labour productivity in the fourth quarter of 2026 is more than 2.0% above the fourth quarter of 2025, in the BLS's first estimate."
     },
     {
      "id": "P31-03",
@@ -1064,13 +1136,25 @@
      "event": "In the Fed's Distributional Financial Accounts for 2026 Q4, the top 1% share of US household net worth is 29.5% or less."
     },
     {
+     "id": "P32-05",
+     "date": "2027-03-31",
+     "desk": 65,
+     "event": "China's 10 year government bond yield is below 1.60% at the close on 31 March 2027."
+    },
+    {
+     "id": "P32-11",
+     "date": "2027-03-31",
+     "desk": 30,
+     "event": "The yuan is stronger than 6.60 per US dollar on 31 March 2027 (FRED DEXCHUS)."
+    },
+    {
      "id": "P5-58",
      "date": "2027-03-31",
      "desk": 70,
      "event": "INSEE's first estimate of the 2026 deficit is at or above 5.3% of GDP"
     }
    ],
-   "due_next": 19
+   "due_next": 21
   }
  ]
 }

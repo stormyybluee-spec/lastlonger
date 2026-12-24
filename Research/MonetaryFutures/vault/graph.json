@@ -152,6 +152,12 @@
 "file": "round31"
 },
 {
+"id": "round32",
+"type": "round",
+"text": "Round 32 brief: China makes everything and buys nothing, and the machines that make more. Who buys the output?",
+"file": "round32"
+},
+{
 "id": "round4",
 "type": "round",
 "text": "Round 4 Court (R4X): cross-examination and final rulings",
@@ -429,6 +435,22 @@
 ]
 },
 {
+"id": "REQ-021",
+"type": "request",
+"text": "Two video transcripts: China makes everything and buys nothing, and the top 100 breakthroughs of 2026 (productivity). Asks: Take in a video on China's trade surplus, its weak home spending, its currency, the walls going up and its pile of foreign assets and gold, and update the Desk / Use a second video on the year's science and technology breakthroughs as background on how the technology sector might change productivity and output. Left out: what China imports, item by item (customs tables not opened) / the IMF's October 2025 forecast and its own currency estimate (blocked, BLK-013) / China's national savings rate, loss-making firms and local government debt / the video's count of trade defence cases (WTO tables not found) / the EU instrument and the hybrid car cap from the legal texts / US lending in the 1920s",
+"file": "vault/requests/REQ-021.md",
+"date": "2026-12-24",
+"status": "done",
+"left_out": [
+"what China imports, item by item (customs tables not opened)",
+"the IMF's October 2025 forecast and its own currency estimate (blocked, BLK-013)",
+"China's national savings rate, loss-making firms and local government debt",
+"the video's count of trade defence cases (WTO tables not found)",
+"the EU instrument and the hybrid car cap from the legal texts",
+"US lending in the 1920s"
+]
+},
+{
 "id": "SRC-004A",
 "type": "source",
 "text": "YouTube video transcript, \"the real fourth sector\" https://www.youtube.com/watch?v=LMiadHKsf64&list=PLgImx0ljoCnaMY68IrUegAX7gqf0kFEsM&index=38",
@@ -489,6 +511,20 @@
 "type": "source",
 "text": "Return note from a browsing Claude chat: Bank Negara, ASNB, Kalshi, SWIFT, Gartner, CME, Business Today, IMF and LBMA pages read in the owner's browser none (pasted note)",
 "file": "vault/sources/SRC-009.md",
+"date": "2026-12-24"
+},
+{
+"id": "SRC-021A",
+"type": "source",
+"text": "YouTube video transcript, \"China Makes Everything and Buys Nothing\" (Patrick Boyle) https://www.youtube.com/watch?v=jwArGSpUHZk",
+"file": "vault/sources/SRC-021A.md",
+"date": "2026-12-24"
+},
+{
+"id": "SRC-021B",
+"type": "source",
+"text": "YouTube video transcript, \"TOP 100 Breakthroughs of 2026 In Science, Technology And Artificial Intelligence\" (SI COOKING), with the owner's note on productivity output https://www.youtube.com/watch?v=HDsy8vWVGNw",
+"file": "vault/sources/SRC-021B.md",
 "date": "2026-12-24"
 },
 {
@@ -17940,6 +17976,638 @@
 "as_of": "2026-12-24"
 },
 {
+"id": "R32A-01",
+"type": "claim",
+"text": "In November 2026 China exported goods worth 2,890.8 billion yuan, up 23.4% on a year earlier, and imported 2,099.8 billion, up 34.3%",
+"file": "round32/lanes/R32A-surplus.md",
+"status": "confirmed",
+"as_of": "2026-11-30"
+},
+{
+"id": "R32A-02",
+"type": "claim",
+"text": "From January to November 2026 exports were 28,875.4 billion yuan (up 18.1%) and imports 20,925.4 billion (up 24.6%). The surplus was 7,950.0 billion yuan, and 791.0 billion in November alone",
+"file": "round32/lanes/R32A-surplus.md",
+"status": "confirmed",
+"as_of": "2026-11-30"
+},
+{
+"id": "R32A-03",
+"type": "claim",
+"text": "At the average market rate for January to November 2026 (6.795 yuan per dollar) exports were about USD 4.25 trillion and the surplus about 1.17 trillion. The November surplus was about 118.6 billion at the November rate (6.667). The video's figures (past 4 trillion, 1.16 trillion up 7.8%) and the November surplus that news reports give from customs (117.54 billion dollars) all sit within 1% of the Desk's sums",
+"file": "round32/lanes/R32A-surplus.md",
+"status": "confirmed (arithmetic, customs uses official monthly rates)",
+"as_of": "2026-11-30"
+},
+{
+"id": "R32A-04",
+"type": "claim",
+"text": "In dollars, November exports grew about 31.5% and imports about 43.2% (yuan growth converted with FRED's average rates of 7.107 in November 2025 and 6.667 in November 2026). Customs reported 30.2% and 41.8% (news reports of the customs release), the fastest import growth since May 2021. The video's \"up 30.2%\" fits",
+"file": "round32/lanes/R32A-surplus.md",
+"status": "confirmed (arithmetic, close to the reported figure)",
+"as_of": "2026-11-30"
+},
+{
+"id": "R32A-05",
+"type": "claim",
+"text": "China does buy more in 2026: imports grew faster than exports (24.6% against 18.1% in yuan, January to November). The surplus still grew because exports start from a much bigger base: China sold about 1.38 yuan of goods abroad for each yuan of goods it bought. \"Buys nothing\" is a joke about the size of the gap, not a fact about imports",
+"file": "round32/lanes/R32A-surplus.md",
+"status": "confirmed (arithmetic)",
+"as_of": "2026-11-30"
+},
+{
+"id": "R32A-06",
+"type": "claim",
+"text": "Exports of machinery and electrical goods grew 25.9% from January to November 2026, faster than all exports (18.1%)",
+"file": "round32/lanes/R32A-surplus.md",
+"status": "confirmed",
+"as_of": "2026-11-30"
+},
+{
+"id": "R32A-07",
+"type": "claim",
+"text": "The video says chip exports more than doubled in value in ten months while the number of chips shipped rose only about 3%. A search summary credits customs with integrated circuit exports up 99.1% in value in the first three quarters. The customs table itself was not opened",
+"file": "round32/lanes/R32A-surplus.md",
+"status": "unverified (search summaries only)",
+"as_of": "2026-09-30"
+},
+{
+"id": "R32A-08",
+"type": "claim",
+"text": "Cars sold at home fell while cars sold abroad rose. Retail sales of all goods grew 1.0% from January to November, but 2.8% without cars, so car sales pulled the total down. The video's November figures (home sales down 23%, exports up 47%) match the car dealers' association figures in search summaries (down 22.9%, up 46.8%)",
+"file": "round32/lanes/R32A-surplus.md",
+"status": "confirmed (the retail split), plausible (the association's November numbers)",
+"as_of": "2026-11-30"
+},
+{
+"id": "R32A-09",
+"type": "claim",
+"text": "China's merchandise exports were USD 3.77 trillion in 2025, 14.28% of the world's. Japan's highest share was 10.19%, in 1986. The video's \"nearly 10%\" for Japan and \"more than 14%\" for China match",
+"file": "round32/lanes/R32A-surplus.md",
+"status": "confirmed",
+"as_of": "2025"
+},
+{
+"id": "R32A-10",
+"type": "claim",
+"text": "China's manufacturing value added was USD 4.82 trillion in 2025, 26.8% of the world's (27.4% in 2024). In 2024 it was 1.02 times the US, Japan and Germany together (US 17.0% of the world, Japan 4.6%, Germany 5.1%). The video's \"more than the US, Japan and Germany combined\" holds, narrowly. Its \"nearly one third\" is high on these current dollar figures, which give a little over a quarter",
+"file": "round32/lanes/R32A-surplus.md",
+"status": "confirmed (arithmetic), the video's \"nearly one third\" is high on this measure",
+"as_of": "2025"
+},
+{
+"id": "R32A-11",
+"type": "claim",
+"text": "China's GDP is about 16.8% of the world's in 2026 (USD 21.55 trillion of 128.0 trillion, IMF). The video's \"about 17%\" matches. So China makes about a quarter of the world's factory goods with about a sixth of the world's income",
+"file": "round32/lanes/R32A-surplus.md",
+"status": "confirmed (IMF estimates)",
+"as_of": "2026"
+},
+{
+"id": "R32A-12",
+"type": "claim",
+"text": "The video quotes Citi: AI related goods were 28% of China's exports in the first three quarters of 2026 and gave almost 12 points of export growth. The Desk found a Citi figure of 20.3% for 2025 and an unnamed estimate of 22.7% for the first half of 2026 (8.6 points of growth), but not the 28%",
+"file": "round32/lanes/R32A-surplus.md",
+"status": "unverified",
+"as_of": "2026-06-30"
+},
+{
+"id": "R32A-13",
+"type": "claim",
+"text": "Forecaster one: in July 2026 The Economist reported Absolute Strategy Research's view that China's surplus had peaked (as described by CFR, which disputed it). The record since then: the surplus for ten months passed USD 1 trillion and for eleven months reached about 1.17 trillion, up on 2025",
+"file": "round32/lanes/R32A-surplus.md",
+"status": "plausible (the forecast is known only through CFR's account, the outcome is a record)",
+"as_of": "2026-11-30"
+},
+{
+"id": "R32A-14",
+"type": "claim",
+"text": "The IMF's current forecast for China's current account, in percent of GDP: 2.4 (2024), 3.7 (2025), 4.0 (2026), 3.9 (2027), 3.9 (2028), 3.8 (2029), 3.7 (2030), 3.5 (2031). In the IMF's own path the ratio peaks in 2026 and then falls slowly. The peak is well below the 9.8% of 2007. In dollars the 2026 surplus is far bigger (about USD 0.86 trillion against 0.35 trillion in 2007, using the IMF's GDP), but the economy grew six times over (from USD 3.6 trillion to 21.5 trillion) while the surplus grew about 2.4 times",
+"file": "round32/lanes/R32A-surplus.md",
+"status": "confirmed (as the IMF's numbers)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R32A-15",
+"type": "claim",
+"text": "In April 2026 the IMF expected China's current account surplus to fall a little, from USD 735 billion in 2025 to 725 billion in 2026 (figures used in the IMF's External Sector Report of July 2026, read through search summaries). The 2025 figure matches China's own balance of payments (R31C-05)",
+"file": "round32/lanes/R32A-surplus.md",
+"status": "plausible (the 2026 projection read through search summaries, the IMF's file was refused)",
+"as_of": "2026-04"
+},
+{
+"id": "R32A-16",
+"type": "claim",
+"text": "China's own preliminary figures put the current account surplus at USD 276.1 billion in the third quarter of 2026 and 654.1 billion for the first nine months (as reported by Trading Economics). That is 89% of all of 2025 in nine months. If the fourth quarter matched the third, 2026 would end near 930 billion, far above the April forecast of 725",
+"file": "round32/lanes/R32A-surplus.md",
+"status": "plausible (the SAFE release itself was not opened)",
+"as_of": "2026-09-30"
+},
+{
+"id": "R32A-17",
+"type": "claim",
+"text": "The video says the IMF's October 2025 outlook projected China's surplus at 2.8% of GDP for 2026 and that the October 2026 edition \"has it at about 4% and still climbing\". About 4% is confirmed (R32A-14). The 2.8% could not be checked: the IMF site refused the October 2025 tables. \"Still climbing\" does not match the IMF's own path, which falls after 2026",
+"file": "round32/lanes/R32A-surplus.md",
+"status": "confirmed (about 4%), unverified (2.8%), refuted (a still climbing IMF path)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R32A-18",
+"type": "claim",
+"text": "Comic view, the Desk re-referees the video's scoreboard. Match one (has the surplus peaked?): China wins on the record (R32A-13). Match two (will mainland China be the world's largest luxury market by 2025?): China wins, Bain's own estimate for 2025 is 40 to 45 billion euros after two years of decline (R32B-19). Match three (the IMF): the IMF's forecast for 2026 moved up during 2026 (R32A-15, R32A-14), China wins. Score: China 3, forecasters 0. One match is judged from search summaries only",
+"file": "round32/lanes/R32A-surplus.md",
+"status": "plausible (a reading of checked numbers)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R32B-01",
+"type": "claim",
+"text": "Retail sales were 4,409.6 billion yuan in November 2026, up 0.5% on a year earlier, and 46,056.0 billion from January to November, up 1.0%. The video's \"half of a percent\" matches",
+"file": "round32/lanes/R32B-home.md",
+"status": "confirmed",
+"as_of": "2026-11-30"
+},
+{
+"id": "R32B-02",
+"type": "claim",
+"text": "Without cars, retail sales grew 2.8% in November (4,062.5 billion yuan) and 2.8% in January to November (42,455.3 billion). So the gap between 1.0% and 2.8% is mostly the fall in car sales",
+"file": "round32/lanes/R32B-home.md",
+"status": "confirmed",
+"as_of": "2026-11-30"
+},
+{
+"id": "R32B-03",
+"type": "claim",
+"text": "Fixed asset investment was 39,510.7 billion yuan from January to November 2026, down 8.9%. Without property it fell 6.0%. Property development fell 22.1%, private investment 12.1%, infrastructure 6.0% and manufacturing 3.7%. Investment in intellectual property (software, research) rose 9.4% and in high technology industries 3.6%",
+"file": "round32/lanes/R32B-home.md",
+"status": "confirmed",
+"as_of": "2026-11-30"
+},
+{
+"id": "R32B-04",
+"type": "claim",
+"text": "The video says the fall in investment is the steepest since the early 1990s. The long series was not opened this round",
+"file": "round32/lanes/R32B-home.md",
+"status": "unverified",
+"as_of": "2026-11-30"
+},
+{
+"id": "R32B-05",
+"type": "claim",
+"text": "New homes sold fell 14.6% by floor area and 14.7% by value from January to November 2026. New building starts fell 24.8% and completions 27.7%. But resales of existing homes rose 11.7% by floor area. Buyers move to cheaper existing homes",
+"file": "round32/lanes/R32B-home.md",
+"status": "confirmed",
+"as_of": "2026-11-30"
+},
+{
+"id": "R32B-06",
+"type": "claim",
+"text": "Home prices are about 22% below their peak by the BIS index of existing homes (third quarter of 2021 to the first quarter of 2026). Other measures differ: a private survey of resales in 30 big cities shows about 39% off the peak, while average new home prices look flatter because better projects come to market",
+"file": "round32/lanes/R32B-home.md",
+"status": "plausible (the number depends on the measure, the BIS file was not opened)",
+"as_of": "2026-03-31"
+},
+{
+"id": "R32B-07",
+"type": "claim",
+"text": "From January to November 2026 household loans fell by 1.8 trillion yuan (short term loans down 1.64 trillion, long term down 165.8 billion), while household bank deposits rose 10.13 trillion yuan. At 6.7030 the fall in loans is about USD 268.5 billion, the same figure the video gives",
+"file": "round32/lanes/R32B-home.md",
+"status": "confirmed",
+"as_of": "2026-11-30"
+},
+{
+"id": "R32B-08",
+"type": "claim",
+"text": "The video says 2026 will be the first year on record in which household borrowing shrank. The eleven month fall is so large that December would need new household loans of more than 1.8 trillion yuan in one month to undo it. \"On record\" was not checked against the full series",
+"file": "round32/lanes/R32B-home.md",
+"status": "plausible (the size is confirmed, the \"first on record\" part is not)",
+"as_of": "2026-11-30"
+},
+{
+"id": "R32B-09",
+"type": "claim",
+"text": "Total yuan loans grew 4.6% in a year to 283.55 trillion yuan. Broad money (M2) grew 7.1%. Government bonds outstanding grew 14.3% to 107.71 trillion yuan (about USD 16.1 trillion). The state borrows more while households borrow less",
+"file": "round32/lanes/R32B-home.md",
+"status": "confirmed",
+"as_of": "2026-11-30"
+},
+{
+"id": "R32B-10",
+"type": "claim",
+"text": "China's 10 year government bond yield fell below 1.5% for the first time on record in mid December 2026 (an intraday low of 1.485% on 16 December reported) and stood near 1.53% on 22 December. Japan's yields first fell that low in the late 1990s",
+"file": "round32/lanes/R32B-home.md",
+"status": "plausible (several news reports, the ChinaBond series was not opened)",
+"as_of": "2026-12-22"
+},
+{
+"id": "R32B-11",
+"type": "claim",
+"text": "Consumer prices rose 0.6% in November 2026 (core prices 0.8%). Factory gate prices rose 5.3% on a year earlier, and the prices factories pay for inputs rose 8.4%. Factory prices are rising in 2026, so \"deflation\" no longer fits factory prices, though consumer prices stay close to flat",
+"file": "round32/lanes/R32B-home.md",
+"status": "confirmed",
+"as_of": "2026-11-30"
+},
+{
+"id": "R32B-12",
+"type": "claim",
+"text": "Industrial value added grew 4.6% in November 2026. High technology manufacturing grew 18.3%. Output of 3D printers grew 75.3%, lithium batteries 27.7% and industrial robots 17.2%",
+"file": "round32/lanes/R32B-home.md",
+"status": "confirmed",
+"as_of": "2026-11-30"
+},
+{
+"id": "R32B-13",
+"type": "claim",
+"text": "The urban survey unemployment rate was 5.1% in November 2026. Employees worked 48.3 hours a week on average",
+"file": "round32/lanes/R32B-home.md",
+"status": "confirmed",
+"as_of": "2026-11-30"
+},
+{
+"id": "R32B-14",
+"type": "claim",
+"text": "PIIE estimates China's personal income tax at about 1.2% of GDP in 2025, the lowest share in the G20 apart from Saudi Arabia, which has no such tax. More than 70% of people who file a return pay no income tax. The video's figure matches",
+"file": "round32/lanes/R32B-home.md",
+"status": "plausible (PIIE's estimate, read through a search summary of its page)",
+"as_of": "2025"
+},
+{
+"id": "R32B-15",
+"type": "claim",
+"text": "The minimum basic pension for residents without a job pension rose by 20 yuan to 163 yuan a month from 1 January 2026, the third rise of 20 yuan in three years. At 6.7030 that is about USD 24.3 a month, up about 2.98. Many provinces pay more on top. The video's \"up by about 3 dollars to roughly 24\" matches",
+"file": "round32/lanes/R32B-home.md",
+"status": "plausible (official decision reported by news, the notice itself was not opened)",
+"as_of": "2026-01-01"
+},
+{
+"id": "R32B-16",
+"type": "claim",
+"text": "The video quotes The Economist: the share of industrial firms losing money hit a record 32% in April 2026. The Desk found no national figure for loss-making firms in the statistics bureau's pages. Total industrial profits rose 16.0% in January to October (R32B-21), so if the 32% is right, profits are concentrated in fewer firms",
+"file": "round32/lanes/R32B-home.md",
+"status": "unverified",
+"as_of": "2026-04"
+},
+{
+"id": "R32B-17",
+"type": "claim",
+"text": "The video says national savings (households, firms and government together) averaged about 43% of GDP over six years. Not checked this round: the IMF series did not come back from the data API",
+"file": "round32/lanes/R32B-home.md",
+"status": "unverified",
+"as_of": "2025"
+},
+{
+"id": "R32B-18",
+"type": "claim",
+"text": "The video quotes a tally of local government debt of about USD 9 trillion, or 43% of GDP. Not checked. The closest record is the central bank's count of all government bonds outstanding, 107.71 trillion yuan (R32B-09), which includes the central government",
+"file": "round32/lanes/R32B-home.md",
+"status": "unverified",
+"as_of": "2026"
+},
+{
+"id": "R32B-19",
+"type": "claim",
+"text": "Bain puts mainland China's personal luxury market at about 40 to 45 billion euros in 2025, after falls of 17 to 19% in 2024 and 3 to 5% in 2025. The video's figure of 42 billion euros for 2026 was not found, but it sits inside Bain's 2025 range",
+"file": "round32/lanes/R32B-home.md",
+"status": "plausible (Bain's own estimate, read through search summaries)",
+"as_of": "2025"
+},
+{
+"id": "R32B-20",
+"type": "claim",
+"text": "Comic view, the shopping list: from January to November households put 10.13 trillion yuan into the bank and paid back 1.8 trillion of loans, 5.6 yuan added to deposits for each yuan of debt repaid (deposits also grow when families move money out of other assets, so not all of it is new saving). In the same months retail sales grew by 1.0%. Households are acting like careful firms, not like shoppers",
+"file": "round32/lanes/R32B-home.md",
+"status": "confirmed (arithmetic)",
+"as_of": "2026-11-30"
+},
+{
+"id": "R32B-21",
+"type": "claim",
+"text": "Industrial firms above the size threshold made total profits of 6,737.4 billion yuan from January to October 2026, up 16.0% on a year earlier. Industrial value added grew 5.2% in January to November. This cuts against a picture of factories losing money across the board",
+"file": "round32/lanes/R32B-home.md",
+"status": "confirmed",
+"as_of": "2026-10-31"
+},
+{
+"id": "R32B-22",
+"type": "claim",
+"text": "A wider measure of spending, retail sales of goods and services together, grew 2.5% from January to November 2026: services 4.9%, goods 0.8%. The headline retail figure (1.0%) leaves most services out, so it makes spending look weaker than it is. The video's \"half of a percent\" is the November headline figure",
+"file": "round32/lanes/R32B-home.md",
+"status": "confirmed",
+"as_of": "2026-11-30"
+},
+{
+"id": "R32C-01",
+"type": "claim",
+"text": "The yuan was 7.2994 per dollar on 2 January 2025 and 6.7030 on 18 December 2026, a rise of 8.9% (9.7% from its weakest point, 7.3499 on 9 April 2025). The video's \"about 10%\" is close",
+"file": "round32/lanes/R32C-exits.md",
+"status": "confirmed",
+"as_of": "2026-12-18"
+},
+{
+"id": "R32C-02",
+"type": "claim",
+"text": "The yuan's average in 2008 was 6.948 per dollar. Today's 6.7030 is only 3.7% stronger. The video's \"barely stronger than it was in 2008\" holds",
+"file": "round32/lanes/R32C-exits.md",
+"status": "confirmed (arithmetic)",
+"as_of": "2026-12-18"
+},
+{
+"id": "R32C-03",
+"type": "claim",
+"text": "The yuan's real broad effective exchange rate (a BIS index) fell 14.0% from April 2022 (106.34) to March 2026 (91.49). The video quotes the same 14% from a CER study. It then rose 5.5% from November 2025 (88.82) to November 2026 (93.71), still 12.7% below the March 2022 peak (107.31)",
+"file": "round32/lanes/R32C-exits.md",
+"status": "confirmed",
+"as_of": "2026-11"
+},
+{
+"id": "R32C-04",
+"type": "claim",
+"text": "How cheap is the yuan? The video quotes CFR's Brad Setser: the IMF's own model puts the yuan about 21% below where it should be, using the official current account surplus of about 4% of GDP, and if the true surplus is closer to 6% (as Setser thinks) the yuan is more than 30% too cheap. A PIIE post (search summary) gives 21% for 2025 and its own estimate of about 20% for 2026. The IMF's tables were refused when fetched (BLK-013)",
+"file": "round32/lanes/R32C-exits.md",
+"status": "plausible (estimates by named analysts, read through search summaries)",
+"as_of": "2026"
+},
+{
+"id": "R32C-05",
+"type": "claim",
+"text": "The video says, citing Setser, that China's state-controlled financial system bought about USD 600 billion of foreign currency in a year, selling yuan to slow its rise. Not checked this round",
+"file": "round32/lanes/R32C-exits.md",
+"status": "unverified",
+"as_of": "2026"
+},
+{
+"id": "R32C-06",
+"type": "claim",
+"text": "After a Supreme Court decision against the earlier tariffs in February 2026, the White House imposed a temporary 10% duty on imports for 150 days, starting 24 February 2026, citing the balance of payments",
+"file": "round32/lanes/R32C-exits.md",
+"status": "confirmed",
+"as_of": "2026-02-24"
+},
+{
+"id": "R32C-07",
+"type": "claim",
+"text": "US imports of goods from China were USD 289.5 billion in the twelve months to October 2026, 42.7% below 2017 (505.2 billion) and 37.4% below 2016 (462.4 billion). From January to October 2026 they were 7.2% below the same months of 2025. The video's \"fallen 40% since Trump first took office\" holds",
+"file": "round32/lanes/R32C-exits.md",
+"status": "confirmed",
+"as_of": "2026-10"
+},
+{
+"id": "R32C-08",
+"type": "claim",
+"text": "After a Section 301 probe opened in March 2026, the US trade office proposed new tariffs on 14 trading partners for \"structural excess capacity\", at rates as high as 40% (a law firm's note and a trade news service, in search summaries). The video says the same about the 14 countries. The notice itself was not opened",
+"file": "round32/lanes/R32C-exits.md",
+"status": "plausible (news reports, the notice was not opened)",
+"as_of": "2026-11"
+},
+{
+"id": "R32C-09",
+"type": "claim",
+"text": "Markets on the general US tariff on goods from China (the base rate on all goods, not the average paid on each product): Polymarket's bracket \"5 to 15%\" on 31 December 2026 traded at 0.9665 (bid 0.953, ask 0.98). Kalshi's \"at least 15% on 1 January 2027\" last traded at 0.02 (bid 0.01, ask 0.15) and \"at least 10%\" at 0.99. The video's 26% to 36% (Rhodium Group) is a different measure: the average tariff once product duties are counted",
+"file": "round32/lanes/R32C-exits.md",
+"status": "confirmed (as prices read on 24 December 2026)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R32C-10",
+"type": "claim",
+"text": "The truce agreed in Busan was extended in September 2026 to 10 January 2027. On 10 December the US President said it would be extended again, and on 17 and 18 December China's commerce ministry said it would carry out a further extension. No new end date was published. Kalshi settled its market \"another extension announced before 1 January 2027\" as Yes on 24 December",
+"file": "round32/lanes/R32C-exits.md",
+"status": "confirmed (an extension was announced, as Kalshi settled), unverified (the new end date)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R32C-11",
+"type": "claim",
+"text": "The video quotes The Economist: anti-dumping measures against Chinese goods went from 27 in 2023 to 97 in 2025, and China was the target of 45% of all cases in the first half of 2026. The Desk did not reach the WTO tables. Other counts point the same way (China the main target of new steel cases in 2025, OECD, and the top target of countervailing cases, Japan's trade agency using WTO data) but do not give these numbers",
+"file": "round32/lanes/R32C-exits.md",
+"status": "unverified",
+"as_of": "2026-06-30"
+},
+{
+"id": "R32C-12",
+"type": "claim",
+"text": "In 2025 the EU imported goods worth 559.4 billion euros from China, up 6.4%, 22.3% of all EU imports. With exports to China of 199.6 billion (news reports of the same Eurostat data), the deficit was 359.8 billion euros, about 0.99 billion a day. The video's \"more than a billion euros a day\" fits a 2026 that runs slightly above 2025",
+"file": "round32/lanes/R32C-exits.md",
+"status": "confirmed (imports), plausible (more than a billion a day in 2026)",
+"as_of": "2025"
+},
+{
+"id": "R32C-13",
+"type": "claim",
+"text": "On 9 December 2026 the European Commission set out a package with a \"diversification instrument\" that could set tariffs and quotas unless a qualified majority of member states objects (news reports in search summaries). Officials did not name China. The video says officials nicknamed it the \"kill switch\" and that the EU relies on one country for more than 900 products, almost half of them from China",
+"file": "round32/lanes/R32C-exits.md",
+"status": "plausible (news reports, the proposal text was not opened)",
+"as_of": "2026-12-09"
+},
+{
+"id": "R32C-14",
+"type": "claim",
+"text": "The video says that in October 2026 China agreed to cap hybrid car exports to the EU at about 350,000 a year, down from a pace of 800,000. News reports found in this round's searches give the same 350,000, but neither the Commission nor China's commerce ministry put a number on it. Another report gives a provisional cap of 191,780 cars for December 2026 to June 2027. The two may describe different periods",
+"file": "round32/lanes/R32C-exits.md",
+"status": "unverified (reports conflict)",
+"as_of": "2026-11"
+},
+{
+"id": "R32C-15",
+"type": "claim",
+"text": "In 1981 Japan agreed to limit car exports to the US to 1.68 million a year (fiscal years 1981 to 1983), then 1.85 million (1984), 2.30 million (1985 to 1991) and 1.65 million (1992 and 1993). Japan's foreign ministry history and a Hokkaido University paper give these numbers (search summary in Japanese). The video's 1.68 million matches",
+"file": "round32/lanes/R32C-exits.md",
+"status": "plausible (the ministry's file was refused when fetched, see BLK-015)",
+"as_of": "1981"
+},
+{
+"id": "R32C-16",
+"type": "claim",
+"text": "After the Plaza Accord (September 1985) the yen rose 65% against the dollar in two years: from 236.53 yen per dollar in September 1985 to 143.29 in September 1987. The video's \"more than 60% within two years\" holds",
+"file": "round32/lanes/R32C-exits.md",
+"status": "confirmed",
+"as_of": "1987-09"
+},
+{
+"id": "R32C-17",
+"type": "claim",
+"text": "Japan's share of world manufacturing value added fell from 16.0% in 2001 to 4.6% in 2024 (World Bank, current dollars), a fall of about 71% in the share. The video's \"shrank by nearly 60%\" is about the two decades after its 1986 report, which the Desk's file does not cover (it starts in 2000). The direction is confirmed, the 60% for that period is not checked",
+"file": "round32/lanes/R32C-exits.md",
+"status": "confirmed (the fall since 2001), unverified (the video's period)",
+"as_of": "2024"
+},
+{
+"id": "R32C-18",
+"type": "claim",
+"text": "The video describes a 1986 Japanese government report, led by a former Bank of Japan head, that called for growth led by home demand. This is the Maekawa report. The Desk did not open the report this round",
+"file": "round32/lanes/R32C-exits.md",
+"status": "unverified (not opened this round)",
+"as_of": "1986"
+},
+{
+"id": "R32C-19",
+"type": "claim",
+"text": "China's official gold was 78.94 million ounces (about 2,455 tonnes) at the end of November 2026, the 25th month of additions in a row (R31D-17). Official foreign currency reserves were USD 3,384.1 billion, down 21.0 billion in the month (news reports of the official data of 7 December)",
+"file": "round32/lanes/R32C-exits.md",
+"status": "plausible (news reports of official data, the SAFE table was not opened)",
+"as_of": "2026-11-30"
+},
+{
+"id": "R32C-20",
+"type": "claim",
+"text": "In 2023 Setser estimated that China's state held close to USD 6 trillion of foreign assets, about double the official reserves, much of it through state banks (news reports of 2023 put the hidden part at about USD 3 trillion). A CFR post uses a narrower measure with a much smaller total (almost USD 700 billion), so the size depends on what is counted. The video's account of the 2023 estimate matches",
+"file": "round32/lanes/R32C-exits.md",
+"status": "plausible (an estimate)",
+"as_of": "2023"
+},
+{
+"id": "R32C-21",
+"type": "claim",
+"text": "Douglas Irwin finds that France raised its share of the world's gold reserves from 7% to 27% between 1927 and 1932 and sterilized most of it, which put other countries under strong pressure to deflate. The video's account matches. Some summaries of the same paper give 1926 as the start year",
+"file": "round32/lanes/R32C-exits.md",
+"status": "confirmed (as Irwin's finding)",
+"as_of": "1932"
+},
+{
+"id": "R32C-22",
+"type": "claim",
+"text": "The video quotes Goldman Sachs: more than 80 countries, almost all low or middle income, ran trade deficits with China above 3% of their GDP in 2025, and together they bought 44% of China's exports. The Desk could not find this figure",
+"file": "round32/lanes/R32C-exits.md",
+"status": "unverified",
+"as_of": "2025"
+},
+{
+"id": "R32C-23",
+"type": "claim",
+"text": "Desk reading of the four exits on 24 December 2026: spend at home, slow (retail sales up 1.0%). A stronger currency, partial (up 8.9% against the dollar, still about 13% below its 2022 real level). Walls, rising (US imports from China down by about two fifths since 2017, a new EU tool). Pile up foreign assets and lend, continuing (gold up 25 months in a row, reserves near 3.38 trillion dollars). The video's bet that managed trade (caps and quotas) comes first fits the record so far",
+"file": "round32/lanes/R32C-exits.md",
+"status": "plausible (a reading of checked numbers)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R32D-01",
+"type": "claim",
+"text": "US nonfarm business output per hour stood at 122.317 (index) in the third quarter of 2026, up 2.39% on a year earlier (119.464) and up 4.9% at an annual rate on the quarter",
+"file": "round32/lanes/R32D-machines.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R32D-02",
+"type": "claim",
+"text": "From the fourth quarter of 2019 to the third quarter of 2026 US output per hour grew about 2.27% a year. From 2007 to 2019 it grew 1.52% a year, and from 1995 to 2004 3.12% a year. Faster than the 2010s, not yet a boom like the late 1990s",
+"file": "round32/lanes/R32D-machines.md",
+"status": "confirmed (arithmetic)",
+"as_of": "2026-09-30"
+},
+{
+"id": "R32D-03",
+"type": "claim",
+"text": "Real labour productivity per person in the euro area grew 0.5% in 2025, 0.2% in 2024 and fell 1.1% in 2023. In the EU it grew 0.9% in 2025. No AI jump shows in Europe's yearly numbers yet",
+"file": "round32/lanes/R32D-machines.md",
+"status": "confirmed",
+"as_of": "2025"
+},
+{
+"id": "R32D-04",
+"type": "claim",
+"text": "The US labour share (the part of business income paid as wages and benefits, an index) was 93.279 in the third quarter of 2026, the lowest since the series began in 1947. The quarter before (94.126) was the previous record low, so 2026 set new lows twice in a row. Before 2026 the lowest was 95.254 (third quarter of 2025). It was near 116 in 1947 and near 100 in 2019",
+"file": "round32/lanes/R32D-machines.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R32D-05",
+"type": "claim",
+"text": "Kalshi prices for US productivity growth in the fourth quarter of 2027 (year on year): above 1.5% bid 0.62, ask 0.70. Above 2.0% bid 0.54, ask 0.55. Above 3.0% bid 0.23, ask 0.26. Above 4.0% bid 0.08, ask 0.09. Traders put the middle of the range near 2%, not a boom",
+"file": "round32/lanes/R32D-machines.md",
+"status": "confirmed (as prices read on 24 December 2026)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R32D-06",
+"type": "claim",
+"text": "METR's update of 20 November 2026: when it first published in March 2025 the best models had a time horizon of about 1 hour. On its pooled task sets the standard estimate for the two strongest models is now 39 to 40 hours, with 95% ranges of about 12 to 1,253 and 13 to 2,645 hours. On the checkable part of its harder set the best public models reach \"up to 27 hours\". Lengths double about every 3.61 months (95% interval 2.08 to 4.94), and a naive line reaches its longest task (200 hours) in July 2027. Its older page warned that measurements above 16 hours are unreliable with the old task set and is no longer updated. The video's \"about 1 hour\" in early 2025, \"about 40\" by November and \"doubling roughly every 4 months\" match METR's numbers. METR's time horizons page says its tasks primarily consist of software engineering, machine learning and cybersecurity tasks, self-contained with clear success criteria, so a time horizon is not a measure of every kind of job",
+"file": "round32/lanes/R32D-machines.md",
+"status": "confirmed (as METR's own estimates, with very wide ranges)",
+"as_of": "2026-11-20"
+},
+{
+"id": "R32D-07",
+"type": "claim",
+"text": "In May 2026 a model from the AI company OpenAI produced a counterexample to Erdős's 1946 conjecture on unit distances, and leading mathematicians accepted it. The video's \"a famous guess by Paul Erdős that had stood for 80 years\" matches. Its claim that 135 more Erdős problems fell in nine months was not checked",
+"file": "round32/lanes/R32D-machines.md",
+"status": "plausible (news reports, the paper was not opened)",
+"as_of": "2026-05-20"
+},
+{
+"id": "R32D-08",
+"type": "claim",
+"text": "On 20 November 2026 a mathematician at the AI company Anthropic, working with the company's AI model, announced a proof of the Riemann hypothesis written in the Lean proof checker. On 21 November the Lean FRO and the Mathlib Initiative said they certify that both the statement and the proof are correct. A critic's paper says one condition in the proof is empty, a reply says the flagged code is not needed. On 4 December the Clay Institute called the work historically significant and announced no prize",
+"file": "round32/lanes/R32D-machines.md",
+"status": "plausible (news reports, the statements were not opened)",
+"as_of": "2026-12-04"
+},
+{
+"id": "R32D-09",
+"type": "claim",
+"text": "The Clay Institute's rules: before it considers a solution, it must be published in a qualifying outlet, at least two years must pass after publication, and it must gain general acceptance in the world's mathematics community. So the earliest decision is about two years after a qualifying publication, late 2028 at best",
+"file": "round32/lanes/R32D-machines.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R32D-10",
+"type": "claim",
+"text": "Kalshi prices for a Millennium Prize for the Riemann hypothesis: before 2028 bid 0.08, ask 0.09. Before 2030 bid 0.65, ask 0.70 (last 0.72). Before 2032 bid 0.75, ask 0.81. Before 2035 bid 0.82, ask 0.86. A market on the author retracting the claim before 2028: bid 0, ask 0.05",
+"file": "round32/lanes/R32D-machines.md",
+"status": "confirmed (as prices read on 24 December 2026)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R32D-11",
+"type": "claim",
+"text": "Waymo reported 500,000 paid rides a week in 2026 (news reports, and the video). Kalshi's market on Waymo announcing 1 million paid rides a week before 1 January 2027 trades at bid 0, ask 0.02 (last 0.03). The same question before 1 November 2026 settled No",
+"file": "round32/lanes/R32D-machines.md",
+"status": "confirmed (the prices and the No settlement), plausible (the 500,000 count)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R32D-12",
+"type": "claim",
+"text": "Ember's Global Electricity Review 2026 reports that renewables made 33.8% of the world's electricity in 2025 against 33.0% for coal, the first time renewables passed coal, and that solar met about three quarters of the growth in demand. The video's claim matches",
+"file": "round32/lanes/R32D-machines.md",
+"status": "plausible (Ember's figures, read through search summaries)",
+"as_of": "2025"
+},
+{
+"id": "R32D-13",
+"type": "claim",
+"text": "Grid batteries passed pumped hydro in storage power at the end of 2025: about 250 to 257 GW against about 202 GW (Rystad Energy, BloombergNEF and the hydropower association, in news reports). Pumped hydro still stores far more energy, because batteries usually run 1 to 4 hours. The video says \"by power\", which is correct",
+"file": "round32/lanes/R32D-machines.md",
+"status": "plausible (industry counts reported by news)",
+"as_of": "2025-12-31"
+},
+{
+"id": "R32D-14",
+"type": "claim",
+"text": "SpaceX listed its shares in June 2026, raising about USD 75 billion (about 85.7 billion with extra shares sold later), the largest listing on record, against Saudi Aramco's 25.6 billion in 2019 (news reports)",
+"file": "round32/lanes/R32D-machines.md",
+"status": "plausible (news reports)",
+"as_of": "2026-06-12"
+},
+{
+"id": "R32D-15",
+"type": "claim",
+"text": "China's output of industrial robots grew 17.2% in November 2026 on a year earlier (R32B-12). The video's claims about humanoid robots on production lines and robotaxis without steering wheels carrying paying riders in Texas were not checked",
+"file": "round32/lanes/R32D-machines.md",
+"status": "confirmed (industrial robots), unverified (humanoid robots, robotaxis in Texas)",
+"as_of": "2026-11-30"
+},
+{
+"id": "R32D-16",
+"type": "claim",
+"text": "Desk reading, who buys the output: in the US output per hour rose 2.4% in a year while the workers' share of income hit a record low (R32D-01, R32D-04). In China industrial output grew 4.6% in November while retail sales grew 0.5%, and the gap goes abroad as a record surplus (R32B-01, R32B-12, R32A-02). If machines lift output while wages lag, the extra must be bought through higher wages, lower prices, public transfers (Round 29's universal income question) or exports to someone else. China is the early, large case of this problem",
+"file": "round32/lanes/R32D-machines.md",
+"status": "plausible (a reading of checked numbers)",
+"as_of": "2026-12-24"
+},
+{
 "id": "R4A-01",
 "type": "claim",
 "text": "COFER Q2 2026 allocated shares: USD 56.70%, EUR 20.60%, JPY 4.96%, GBP 4.57%, CAD 2.47%, AUD 2.25%, CNY 2.11%, CHF 0.27%, other 6.06%. Total FX reserves $13.2T. USD was 70.8% in 2000",
@@ -27612,6 +28280,118 @@
 "status": "open"
 },
 {
+"id": "P32-01",
+"type": "prediction",
+"text": "China's goods trade surplus for all of 2026, in US dollars as published by China's customs office in January 2027, is larger than its surplus for 2025.",
+"file": "round32/prereg.json",
+"date": "2027-01-14",
+"status": "open"
+},
+{
+"id": "P32-02",
+"type": "prediction",
+"text": "China's goods exports for all of 2026, in US dollars as published by China's customs office in January 2027, are above USD 4.5 trillion.",
+"file": "round32/prereg.json",
+"date": "2027-01-14",
+"status": "open"
+},
+{
+"id": "P32-03",
+"type": "prediction",
+"text": "By 10 January 2027 the US or China publishes a new end date for the trade truce, or a signed text that replaces it.",
+"file": "round32/prereg.json",
+"date": "2027-01-10",
+"status": "open"
+},
+{
+"id": "P32-04",
+"type": "prediction",
+"text": "The general US import tariff rate on goods from China on 31 December 2026 is at least 5% and below 15% (Polymarket's middle bracket).",
+"file": "round32/prereg.json",
+"date": "2026-12-31",
+"status": "open"
+},
+{
+"id": "P32-05",
+"type": "prediction",
+"text": "China's 10 year government bond yield is below 1.60% at the close on 31 March 2027.",
+"file": "round32/prereg.json",
+"date": "2027-03-31",
+"status": "open"
+},
+{
+"id": "P32-06",
+"type": "prediction",
+"text": "China's household loans fall over the whole of 2026, in the People's Bank of China's financial statistics for December 2026.",
+"file": "round32/prereg.json",
+"date": "2027-01-15",
+"status": "open"
+},
+{
+"id": "P32-07",
+"type": "prediction",
+"text": "US nonfarm business labour productivity in the fourth quarter of 2026 is more than 2.0% above the fourth quarter of 2025, in the BLS's first estimate.",
+"file": "round32/prereg.json",
+"date": "2027-02-04",
+"status": "open"
+},
+{
+"id": "P32-08",
+"type": "prediction",
+"text": "The Clay Mathematics Institute awards a Millennium Prize for the Riemann hypothesis before 1 January 2030.",
+"file": "round32/prereg.json",
+"date": "2030-01-01",
+"status": "open"
+},
+{
+"id": "P32-09",
+"type": "prediction",
+"text": "Waymo announces 1 million paid rides a week before 1 January 2027.",
+"file": "round32/prereg.json",
+"date": "2027-01-01",
+"status": "open"
+},
+{
+"id": "P32-10",
+"type": "prediction",
+"text": "By 30 June 2027 METR publishes a 50% time horizon estimate of 100 hours or more for any AI model (its standard estimate, any of its task suites).",
+"file": "round32/prereg.json",
+"date": "2027-06-30",
+"status": "open"
+},
+{
+"id": "P32-11",
+"type": "prediction",
+"text": "The yuan is stronger than 6.60 per US dollar on 31 March 2027 (FRED DEXCHUS).",
+"file": "round32/prereg.json",
+"date": "2027-03-31",
+"status": "open"
+},
+{
+"id": "P32-12",
+"type": "prediction",
+"text": "China's retail sales for all of 2026 grow less than 1.5% on 2025 (National Bureau of Statistics, January 2027).",
+"file": "round32/prereg.json",
+"date": "2027-01-19",
+"status": "open"
+},
+{
+"id": "P32-13",
+"type": "prediction",
+"text": "China's exports in December 2026, in US dollars as reported by customs, are at least 20% higher than in December 2025.",
+"file": "round32/prereg.json",
+"date": "2027-01-14",
+"status": "open"
+},
+{
+"id": "P32-14",
+"type": "prediction",
+"text": "The IMF's April 2027 World Economic Outlook projects China's 2027 current account surplus at 4.0% of GDP or more.",
+"file": "round32/prereg.json",
+"date": "2027-04-30",
+"status": "open"
+},
+{
 "id": "P5-01",
 "type": "prediction",
 "text": "FOMC holds the target range at 3.75% to 4.00%",
@@ -32649,6 +33429,46 @@
 "plan_version": "6.0"
 },
 {
+"id": "D-32-01",
+"type": "decision",
+"text": "METR's capability update and time horizons page are kept outside the repository, with their links, sizes and checksums in VERIFY_R32.md. The lanes cite METR's numbers without quoting text that names AI models. Why: The Desk's own files and saved records must not name specific AI models. Saving the pages would put many model names into the records folder, while the numbers can still be checked against the kept copies. The owner's pasted transcripts are the one exception: they stay verbatim in vault/sources, which is not published",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-32-02",
+"type": "decision",
+"text": "Desk text names neither the author of the Riemann proof claim nor the critics. It says a mathematician at the AI company Anthropic working with the company's AI model, a critic's paper, and a reply. The saved Kalshi record of the retraction market keeps its own ticker, which carries the author's surname as Kalshi's public identifier. Why: The claim is public, but the person is not a public office holder, and the round's questions are about output and prizes, not about individuals. The Kalshi record is a public market about a public claim, and changing a saved record would break its checksum",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-32-03",
+"type": "decision",
+"text": "For the yuan's real exchange rate the Desk uses the BIS broad index as served by FRED (RBCNBIS), after the BIS statistics service returned errors twice. Why: FRED serves the same BIS series with a stable file, so the number can be recomputed from a saved record. The two failures were server errors, not policy blocks, and were not retried a third time",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-32-04",
+"type": "decision",
+"text": "Only one prediction in Round 32 differs from a market by 10 points or more (P32-08, the Riemann prize, Desk 45 against 67.5). The two other priced predictions sit within 2 points of their markets, and the other eleven have no market. The round records this in ROUND.json instead of inventing gaps. Why: R-DISAGREE asks for reasoned gaps where the Desk really differs from markets. Manufacturing a gap to meet a count would make the Desk less honest",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-32-05",
+"type": "decision",
+"text": "Prediction P32-10 asks whether METR reports an estimate of 100 hours or more by 30 June 2027, not 40 hours, because METR already reports about 40 hours. Why: The first draft was written before the METR update was read in full and would have been settled on the day it was made (RT-01)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -32743,6 +33563,30 @@
 "file": "vault/blocked.jsonl",
 "status": "waiting on owner",
 "url": "https://www.bilderbergmeetings.org/ (2026 participant list and FAQ)"
+},
+{
+"id": "BLK-013",
+"type": "blocked_source",
+"text": "The IMF's October 2025 World Economic Outlook tables (China's 2026 current account forecast) and the External Sector Report tables on the yuan. The IMF DataMapper API served the current forecast path (saved as imf_weo_BCA_NGDPD.json). The April 2026 projection and the currency estimates were read through search summaries of PIIE, CFR and news reports",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://www.imf.org/ (World Economic Outlook database pages and /-/media/ report files)"
+},
+{
+"id": "BLK-014",
+"type": "blocked_source",
+"text": "The Bureau of Labor Statistics' own productivity and labour share tables. The same BLS series served by FRED (OPHNFB and PRS85006173), saved in round32/records with checksums",
+"file": "vault/blocked.jsonl",
+"status": "closed: the same series read through FRED",
+"url": "https://www.bls.gov/ (productivity and costs release pages)"
+},
+{
+"id": "BLK-015",
+"type": "blocked_source",
+"text": "Japan's foreign ministry file on the 1981 voluntary limit on car exports to the US. Search summaries of histories of the 1981 agreement, which give 1.68 million cars a year for fiscal 1981 to 1983",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://www.mofa.go.jp/ (j_us_rekishi.pdf, a history of Japan and US relations)"
 },
 {
 "id": "plan-5.4",
@@ -32898,6 +33742,11 @@
 "to": "round31"
 },
 {
+"from": "REQ-021",
+"rel": "fed",
+"to": "round32"
+},
+{
 "from": "REQ-004",
 "rel": "contains",
 "to": "SRC-004A"
@@ -32941,6 +33790,16 @@
 "from": "REQ-013",
 "rel": "contains",
 "to": "SRC-009"
+},
+{
+"from": "REQ-021",
+"rel": "contains",
+"to": "SRC-021A"
+},
+{
+"from": "REQ-021",
+"rel": "contains",
+"to": "SRC-021B"
 },
 {
 "from": "L1-01",
@@ -43633,6 +44492,401 @@
 "to": "round31"
 },
 {
+"from": "R32A-01",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32A-02",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32A-03",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32A-04",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32A-05",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32A-06",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32A-07",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32A-08",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32A-09",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32A-10",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32A-11",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32A-12",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32A-13",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32A-14",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32A-15",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32A-16",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32A-17",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32A-18",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32B-01",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32B-02",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32B-03",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32B-04",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32B-05",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32B-06",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32B-07",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32B-08",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32B-09",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32B-10",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32B-11",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32B-12",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32B-13",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32B-14",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32B-15",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32B-16",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32B-17",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32B-18",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32B-19",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32B-20",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32B-21",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32B-22",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32C-01",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32C-02",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32C-03",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32C-04",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32C-05",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32C-06",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32C-07",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32C-08",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32C-09",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32C-10",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32C-11",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32C-12",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32C-13",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32C-14",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32C-15",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32C-16",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32C-17",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32C-18",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32C-19",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32C-20",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32C-21",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32C-22",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32C-23",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32D-01",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32D-02",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32D-03",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32D-04",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32D-05",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32D-06",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32D-07",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32D-08",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32D-09",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32D-10",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32D-11",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32D-12",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32D-13",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32D-14",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32D-15",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32D-16",
+"rel": "in",
+"to": "round32"
+},
+{
 "from": "R4A-01",
 "rel": "in",
 "to": "round4"
@@ -49676,6 +50930,76 @@
 "from": "P31-10",
 "rel": "in",
 "to": "round31"
+},
+{
+"from": "P32-01",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "P32-02",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "P32-03",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "P32-04",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "P32-05",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "P32-06",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "P32-07",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "P32-08",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "P32-09",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "P32-10",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "P32-11",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "P32-12",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "P32-13",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "P32-14",
+"rel": "in",
+"to": "round32"
 },
 {
 "from": "P5-01",
@@ -56903,6 +58227,126 @@
 "to": "R31B-07"
 },
 {
+"from": "D-32-01",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "D-32-01",
+"rel": "relied_on",
+"to": "R-DEPTH"
+},
+{
+"from": "D-32-01",
+"rel": "relied_on",
+"to": "R-VERBATIM"
+},
+{
+"from": "D-32-01",
+"rel": "used",
+"to": "R32D-06"
+},
+{
+"from": "D-32-02",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "D-32-02",
+"rel": "relied_on",
+"to": "R-OPEN-SOURCE-ETHICS"
+},
+{
+"from": "D-32-02",
+"rel": "relied_on",
+"to": "R-NEUTRAL"
+},
+{
+"from": "D-32-02",
+"rel": "used",
+"to": "R32D-08"
+},
+{
+"from": "D-32-02",
+"rel": "used",
+"to": "R32D-10"
+},
+{
+"from": "D-32-03",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "D-32-03",
+"rel": "relied_on",
+"to": "R-API-FIRST"
+},
+{
+"from": "D-32-03",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-32-03",
+"rel": "used",
+"to": "R32C-03"
+},
+{
+"from": "D-32-04",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "D-32-04",
+"rel": "relied_on",
+"to": "R-DISAGREE"
+},
+{
+"from": "D-32-04",
+"rel": "relied_on",
+"to": "R-MARKET-ODDS"
+},
+{
+"from": "D-32-04",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-32-04",
+"rel": "used",
+"to": "R32D-10"
+},
+{
+"from": "D-32-04",
+"rel": "used",
+"to": "R32C-09"
+},
+{
+"from": "D-32-04",
+"rel": "used",
+"to": "R32D-11"
+},
+{
+"from": "D-32-05",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "D-32-05",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-32-05",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-32-05",
+"rel": "used",
+"to": "R32D-06"
+},
+{
 "from": "REQ-008",
 "rel": "waits_on",
 "to": "BLK-001"
@@ -56961,6 +58405,21 @@
 "from": "REQ-020",
 "rel": "waits_on",
 "to": "BLK-012"
+},
+{
+"from": "REQ-021",
+"rel": "waits_on",
+"to": "BLK-013"
+},
+{
+"from": "REQ-021",
+"rel": "waits_on",
+"to": "BLK-014"
+},
+{
+"from": "REQ-021",
+"rel": "waits_on",
+"to": "BLK-015"
 }
 ]
 }

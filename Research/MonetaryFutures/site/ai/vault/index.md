@@ -9,18 +9,18 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 
 | kind | count |
 |---|---|
-| blocked_source | 12 |
-| claim | 3251 |
-| decision | 96 |
+| blocked_source | 15 |
+| claim | 3330 |
+| decision | 101 |
 | plan_version | 1 |
-| prediction | 168 |
+| prediction | 182 |
 | price | 322 |
-| request | 20 |
+| request | 21 |
 | review | 185 |
-| round | 34 |
+| round | 35 |
 | rule | 43 |
-| source | 9 |
-| links | 4842 |
+| source | 11 |
+| links | 4965 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
@@ -34,6 +34,8 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 - BLK-009 (waiting on owner): China's original customs figures for crude oil from Malaysia (the ASNB part was read on 24 Dec 2026, SRC-009). Ask: After about 20 January 2027, open China customs (english.customs.gov.cn or stats.customs.gov.cn in a browser without an ad blocker) and send crude oil imports from Malaysia for December 2026, in tonnes
 - BLK-011 (waiting on owner): Euroclear's own figures for sanctioned Russian assets in 2026, and Swift's monthly currency shares of payments for late 2026. Ask: If you want the exact 2026 numbers, open euroclear.com (Investors, half year 2026 results) and swift.com (Global Currency Tracker, November 2026) in your browser and send the two tables
 - BLK-012 (waiting on owner): The official 2026 Bilderberg participant list and the meeting's own description of its rules. Ask: Only if you want the count of office holders: open bilderbergmeetings.org, Participants 2026, and send the list. The Desk will count public office holders only
+- BLK-013 (waiting on owner): The IMF's October 2025 World Economic Outlook tables (China's 2026 current account forecast) and the External Sector Report tables on the yuan. Ask: Only if you want the old forecast checked: open the IMF's October 2025 World Economic Outlook, Statistical Appendix, table on current account balances, and send China's row for 2026
+- BLK-015 (waiting on owner): Japan's foreign ministry file on the 1981 voluntary limit on car exports to the US. Ask: Only if you want the primary text: open the ministry's history file and send the page on the 1981 car agreement
 
 ## Rule-change sweep: decisions to re-check
 

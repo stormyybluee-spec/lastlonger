@@ -88,5 +88,25 @@
   "sha256_16": "2fceeb2567ddc09d",
   "chars": 19768,
   "file": "vault/sources/SRC-009.md"
+ },
+ {
+  "id": "SRC-021A",
+  "title": "YouTube video transcript, \"China Makes Everything and Buys Nothing\" (Patrick Boyle)",
+  "request": "REQ-021",
+  "received": "2026-12-24T09:18:41.012Z",
+  "link": "https://www.youtube.com/watch?v=jwArGSpUHZk",
+  "sha256_16": "c5ba1be681b9eb8b",
+  "chars": 49340,
+  "file": "vault/sources/SRC-021A.md"
+ },
+ {
+  "id": "SRC-021B",
+  "title": "YouTube video transcript, \"TOP 100 Breakthroughs of 2026 In Science, Technology And Artificial Intelligence\" (SI COOKING), with the owner's note on productivity output",
+  "request": "REQ-021",
+  "received": "2026-12-24T09:18:41.012Z",
+  "link": "https://www.youtube.com/watch?v=HDsy8vWVGNw",
+  "sha256_16": "4e59f476b2c2dbac",
+  "chars": 64111,
+  "file": "vault/sources/SRC-021B.md"
  }
 ]
