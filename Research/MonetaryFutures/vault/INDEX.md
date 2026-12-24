@@ -8,16 +8,16 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 |---|---|
 | blocked_source | 10 |
 | claim | 3031 |
-| decision | 75 |
+| decision | 79 |
 | plan_version | 1 |
 | prediction | 143 |
-| price | 307 |
-| request | 12 |
+| price | 320 |
+| request | 13 |
 | review | 185 |
 | round | 31 |
 | rule | 25 |
-| source | 8 |
-| links | 4468 |
+| source | 9 |
+| links | 4509 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
@@ -28,14 +28,7 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 
 ## Waiting on the owner: sources a tool could not open (PLAN 8.7)
 
-- BLK-001 (waiting on owner): SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Ask: Open the SWIFT RMB Tracker document centre in your browser, download the September 2026 edition (PDF), and attach it, or paste the page that shows the yuan share
-- BLK-004 (waiting on owner): Gartner's forecast table of world AI spending, 2025 to 2027. Ask: Open the Gartner release of 12 November 2026 on AI spending and paste the table of yearly totals
-- BLK-005 (waiting on owner): Whether CME's compute (GPU-hour) futures began trading, and on what date. Ask: Open CME's press releases and check whether GPU compute futures started trading on 5 October 2026
-- BLK-006 (waiting on owner): Bank Negara's own Q3 2026 balance of payments and external debt tables, reserves, gold, and its tables of 2020 to 2022 EPF withdrawals by age and income. Ask: Open bnm.gov.my, the Q3 2026 Quarterly Bulletin and the two insight articles, and send the tables on reserves, short-term external debt and EPF withdrawals by age. Also: the reserve statements as at 30 November and 15 December 2026 (the printed cover ratio and its footnote), and the Q1 to Q3 2026 bulletin annex tables with the ratio
-- BLK-007 (waiting on owner): Kalshi's market on when the US debt limit is raised or suspended. Ask: Open the Kalshi debt limit market and send a screenshot with the date
-- BLK-008 (waiting on owner): Counts and balances of gig workers' EPF savings, and the Khazanah Research Institute 2024 house price to income ratio by state and buyer age. Ask: Open the two Business Today pages and send the tables or numbers on gig workers' EPF balances and the KRI ratio by state
-- BLK-009 (waiting on owner): ASNB's own list of who may hold each unit trust fund, and China's original customs figures for crude oil from Malaysia. Ask: Open ASNB's fund pages and send who may hold each fund, and if you can, the China customs query for crude from Malaysia, December 2026
-- BLK-010 (waiting on owner): IMF tables of the dollar's share of reserves for 1995 to 1998, and the LBMA gold price page (FRED no longer serves the LBMA series). Ask: Open the IMF Annual Reports 1998 to 2000 and send the table of currency shares of reserves. Before 2028, check the LBMA price page opens
+- BLK-009 (waiting on owner): China's original customs figures for crude oil from Malaysia (the ASNB part was read on 24 Dec 2026, SRC-009). Ask: After about 20 January 2027, open China customs (english.customs.gov.cn or stats.customs.gov.cn in a browser without an ad blocker) and send crude oil imports from Malaysia for December 2026, in tonnes
 
 ## Rule-change sweep: decisions to re-check
 
@@ -90,6 +83,7 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | instrument | value | kind | venue | as of | status | id |
 |---|---|---|---|---|---|---|
 | Asian spot LNG (Northeast Asia) | 27 USD/MMBtu | assessment | Reuters industry survey | 2026-12-04 | conflicting | P24-023 |
+| Bank Negara international reserves | 132.0 USD billion | fix | BNM Open Data, balance sheet dashboard | 2026-12-15 | single | S9-002 |
 | Bank reserve balances at the Fed | 2919.5 USD billion | fix | Federal Reserve H.4.1 | 2026-12-16 | single | P28-016 |
 | Bill share of marketable debt held by the public | 23.4 percent | fix | Treasury Monthly Statement of the Public Debt table 1 | 2026-11-30 | single | P28-035 |
 | Brent crude | 91.98 USD per barrel | close | ICE Futures Europe | 2026-11-20 | confirmed | P20-005 |
@@ -118,6 +112,7 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | Fed gross Treasury bill purchases in 2026 | 372.3 USD billion | fix | New York Fed operation results | 2026-12-21 | single | P28-018 |
 | Fed overnight reverse repo (domestic ON RRP) | 0.262 USD billion | fix | Federal Reserve Bank of New York via FRED RRPONTSYD | 2026-12-22 | confirmed | P28-014 |
 | Fed reverse repo with foreign official accounts | 330.7 USD billion | fix | Federal Reserve H.4.1 | 2026-12-16 | single | P28-015 |
+| Gold LBMA PM price | 3581.75 USD per troy ounce | fix | LBMA | 2026-12-23 | confirmed | S9-011 |
 | Gold futures | 3639.30 USD per troy ounce | intraday | COMEX | 2026-12-21 | single | P26-002 |
 | Gold spot | 3625.57 USD per troy ounce | intraday | OTC spot | 2026-12-21 | single | P26-001 |
 | Henry Hub natural gas spot | 3.29 USD/MMBtu | assessment | EIA spot price via FRED | 2026-12-15 | single | P24-039 |
@@ -130,6 +125,8 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | Kalshi Hormuz 7-day average above 60 before 2027-07-01 | 0.155 probability YES | intraday | Kalshi | 2026-12-23 | single | P26-005 |
 | Kalshi Hormuz 7-day average above 60 before 2028-01-01 | 0.295 probability YES | intraday | Kalshi | 2026-12-23 | single | P26-004 |
 | Kalshi government shutdown in 2027 | 0.57 probability YES | intraday | Kalshi | 2026-12-23 | single | P28-044 |
+| Kalshi: US defaults before 2029 | 11 percent chance | assessment | Kalshi KXDEFAULT | 2026-12-24 | single | S9-007 |
+| Kalshi: debt limit raised by law before 1 July 2027 | 35 percent chance | assessment | Kalshi KXDEBTLIMITINCREASE | 2026-12-24 | single | S9-006 |
 | Malaysia spot power price 2024 | 43 USD per MWh | assessment | Wood Mackenzie assessment | 2024 | single | P25-028 |
 | Malaysia weighted average lifting price (crude and condensate) | 102.70 USD/bbl | assessment | DOSM petroleum statistics | 2026-Q3 | single | P27-009 |
 | Marketable Treasury bills outstanding | 7608.6 USD billion | fix | Treasury Monthly Statement of the Public Debt table 1 | 2026-11-30 | single | P28-034 |
@@ -178,6 +175,7 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | Room under the debt limit | 437.7 USD billion | fix | Treasury Daily Treasury Statement table IIIC | 2026-12-21 | single | P28-003 |
 | SOFR | 4.17 percent | fix | Federal Reserve Bank of New York | 2026-12-22 | confirmed | P28-021 |
 | SOFR minus IORB | 13 basis points | fix | New York Fed and Fed Board | 2026-11-30 | single | P28-026 |
+| SWIFT yuan share of global payments by value, August 2026 | 3.26 percent | monthly_avg | SWIFT Global Currency Tracker, September 2026 edition | 2026-08-31 | single | S9-008 |
 | Standing repo facility rate | 4.25 percent | fix | Federal Reserve FOMC directive | 2026-12-22 | single | P28-025 |
 | Standing repo facility use | 22.354 USD billion | fix | Federal Reserve Bank of New York via FRED RPONTSYD | 2026-12-01 | single | P28-103 |
 | TNB shares | 14.56 MYR per share | close | Bursa Malaysia | 2026-07-21 | single | P27-015 |

@@ -591,7 +591,9 @@
   "market_source": "none",
   "resolution_rule": "Headline yuan share by value in the SWIFT tracker",
   "lane": "R5B",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-24"
  },
  {
   "id": "P5-49",

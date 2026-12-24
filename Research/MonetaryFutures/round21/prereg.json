@@ -65,7 +65,9 @@
   "market_source": "none found (R21B)",
   "resolution_rule": "Use the total distribution per ASB unit (dividend plus any bonus) in PNB's announcement for the financial year ending 31 December 2026. Other ASNB funds do not count. 5.75 counts as YES. If not announced by 2026-12-31, the question stays open for 60 more days. A announcement in that window settles it. After that, void. Known on 2026-12-01: ASB paid 5.75 sen for 2025 (5.20 sen dividend plus 0.55 sen bonus, announced 2025-12-19). This tracks income paid by a public fund. It is not a view on whether anyone should buy units or change their savings. Past payouts do not promise future ones.",
   "lane": "R21B",
-  "status": "open"
+  "status": "scored",
+  "outcome": 1,
+  "scored_on": "2026-12-24"
  },
  {
   "id": "P21-07",

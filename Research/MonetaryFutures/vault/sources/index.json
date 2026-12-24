@@ -78,5 +78,15 @@
   "sha256_16": "9e0b723a0b07dd9a",
   "chars": 19227,
   "file": "vault/sources/SRC-008B.md"
+ },
+ {
+  "id": "SRC-009",
+  "title": "Return note from a browsing Claude chat: Bank Negara, ASNB, Kalshi, SWIFT, Gartner, CME, Business Today, IMF and LBMA pages read in the owner's browser",
+  "request": "REQ-013",
+  "received": "2026-12-24",
+  "link": "none (pasted note)",
+  "sha256_16": "2fceeb2567ddc09d",
+  "chars": 19768,
+  "file": "vault/sources/SRC-009.md"
  }
 ]

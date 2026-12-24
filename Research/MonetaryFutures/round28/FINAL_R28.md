@@ -150,7 +150,7 @@ P28-01. Extraordinary measures start by 31 March 2027
 - Resolution: Treasury letters and press releases on home.treasury.gov. Backup sign: the Daily Treasury Statement (table IIIC) shows debt subject to the limit within 5 billion dollars of the limit on three business days in a row by 31 March 2027. YES if either. NO if a law that raises, suspends or repeals the limit, or lets the Treasury suspend it, comes first and no measures start by that date, or if neither sign appears.
 - Base rate: In every episode with a fixed limit since 2011 (2011, 2013, 2015, 2017, 2019, 2021, 2023 and 2025) the Treasury used extraordinary measures (CRS report R43389 for 2011 to 2021, Treasury letters for 2023 and 2025). Room on 21 December 2026 was about 438 billion dollars, which runs out in early February at the speed of July to November 2026 and in early March at last winter's speed.
 - Desk probability: 75 percent. Reason: contact by 31 March looks likely on the Treasury data and on the forecasts of BPC, NTU and Bank of America. The rest covers an early law and slower borrowing.
-- Market: none found (the Kalshi debt-limit market could not be read, Vault item BLK-007)
+- Market: 35% YES (Kalshi, law raising the limit before 1 July 2027, read 24 December 2026, thin. It counts increases only, so it is a lower bound for this event)
 - Lane: R28A
 
 P28-02. The Treasury's first X-date falls on or before 31 August 2027
@@ -168,7 +168,7 @@ P28-03. A debt-limit law by 30 June 2027
 - Resolution: The public law list on congress.gov, or a change in the limit line of the Daily Treasury Statement. A law only about government funding does not count.
 - Base rate: In 3 of the 8 episodes since 2011 (2011, 2021 and 2023) a law came within about four and a half months after the limit was reached, which is the gap from February to the end of June (Desk count from CRS report R43389 and Treasury letters, to recheck at scoring). The paths table gives 10% for an early law, 15% for a law with the 19 March funding deadline and 20% for May to July.
 - Desk probability: 40 percent. Reason: the paths table adds to about 40% by 30 June once part of the May to July path and part of a rule change are counted.
-- Market: none found (the Kalshi debt-limit market could not be read, Vault item BLK-007)
+- Market: 35% YES (Kalshi, law raising the limit before 1 July 2027, read 24 December 2026, thin. It counts increases only, so it is a lower bound for this event)
 - Lane: R28A
 
 P28-04. A repo squeeze after a 2027 debt-limit law

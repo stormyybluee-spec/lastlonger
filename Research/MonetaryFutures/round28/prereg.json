@@ -4,8 +4,8 @@
   "event": "On or before 31 March 2027, the Treasury Secretary announces, by letter to Congress or press release, that extraordinary measures have started or will start, with a start date on or before 31 March 2027. Extraordinary measures means steps such as a \"debt issuance suspension period\" for the Civil Service Retirement fund or a suspension of new investment of the federal employees' G Fund. A suspension of State and Local Government Series (SLGS) sales alone does not count.",
   "date": "2027-03-31",
   "desk": 75,
-  "market": null,
-  "market_source": null,
+  "market": 35.0,
+  "market_source": "35% YES (Kalshi, law raising the limit before 1 July 2027, read 24 December 2026, thin. It counts increases only, so it is a lower bound for this event)",
   "resolution_rule": "Treasury letters and press releases on home.treasury.gov. Backup sign: the Daily Treasury Statement (table IIIC) shows debt subject to the limit within 5 billion dollars of the limit on three business days in a row by 31 March 2027. YES if either. NO if a law that raises, suspends or repeals the limit, or lets the Treasury suspend it, comes first and no measures start by that date, or if neither sign appears.",
   "lane": "R28A",
   "status": "open"
@@ -26,8 +26,8 @@
   "event": "A law that raises, suspends or repeals the statutory debt limit, or lets the Treasury suspend it, is signed between 1 January and 30 June 2027.",
   "date": "2027-06-30",
   "desk": 40,
-  "market": null,
-  "market_source": null,
+  "market": 35.0,
+  "market_source": "35% YES (Kalshi, law raising the limit before 1 July 2027, read 24 December 2026, thin. It counts increases only, so it is a lower bound for this event)",
   "resolution_rule": "The public law list on congress.gov, or a change in the limit line of the Daily Treasury Statement. A law only about government funding does not count.",
   "lane": "R28A",
   "status": "open"

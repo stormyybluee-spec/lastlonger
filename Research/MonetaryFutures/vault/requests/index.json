@@ -261,5 +261,25 @@
   "landed": "PLAN 4.4a in force (one-sign rule, two-sign test printed beside it), decision D-26-16",
   "left_out": [],
   "status": "done"
+ },
+ {
+  "id": "REQ-013",
+  "date": "2026-12-24",
+  "title": "Apply the browsing chat's return note (eight blocked sources)",
+  "asks": [
+   "Store the note, add the numbers, close blocked items, score what it settles, fix cards it contradicts, rebuild and update the artifact"
+  ],
+  "rounds": [
+   "round24",
+   "round25",
+   "round27",
+   "round28"
+  ],
+  "landed": "SRC-009, 13 price rows, P5-48 and P21-06 scored YES, cards R24 (Gartner), R25-5 (CME), R27-3, R27-5, R27-8 corrected, BLK-001, 004, 005, 008, 010 closed",
+  "left_out": [
+   "China customs (BLK-009, after 20 January 2027)",
+   "SWIFT October edition figures (unverified)"
+  ],
+  "status": "done"
  }
 ]

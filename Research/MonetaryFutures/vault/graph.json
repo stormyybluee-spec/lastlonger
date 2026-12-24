@@ -321,6 +321,18 @@
 "left_out": []
 },
 {
+"id": "REQ-013",
+"type": "request",
+"text": "Apply the browsing chat's return note (eight blocked sources). Asks: Store the note, add the numbers, close blocked items, score what it settles, fix cards it contradicts, rebuild and update the artifact. Left out: China customs (BLK-009, after 20 January 2027) / SWIFT October edition figures (unverified)",
+"file": "vault/requests/REQ-013.md",
+"date": "2026-12-24",
+"status": "done",
+"left_out": [
+"China customs (BLK-009, after 20 January 2027)",
+"SWIFT October edition figures (unverified)"
+]
+},
+{
 "id": "SRC-004A",
 "type": "source",
 "text": "YouTube video transcript, \"the real fourth sector\" https://www.youtube.com/watch?v=LMiadHKsf64&list=PLgImx0ljoCnaMY68IrUegAX7gqf0kFEsM&index=38",
@@ -375,6 +387,13 @@
 "text": "X article \"AI 10X acceleration in 2027\" (So much is happening in AI. Some random musings, many probably wrong), pasted by the owner X article, link not given (pasted text)",
 "file": "vault/sources/SRC-008B.md",
 "date": "2026-12-23"
+},
+{
+"id": "SRC-009",
+"type": "source",
+"text": "Return note from a browsing Claude chat: Bank Negara, ASNB, Kalshi, SWIFT, Gartner, CME, Business Today, IMF and LBMA pages read in the owner's browser none (pasted note)",
+"file": "vault/sources/SRC-009.md",
+"date": "2026-12-24"
 },
 {
 "id": "R-LADDER",
@@ -25030,7 +25049,7 @@
 "text": "PNB declares an Amanah Saham Bumiputera (ASB) distribution of 5.75 sen per unit or more for the financial year ending 31 December 2026",
 "file": "round21/prereg.json",
 "date": "2026-12-31",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P21-07",
@@ -25774,7 +25793,7 @@
 "text": "SWIFT yuan share of payments at or above 3.0% in the September 2026 edition",
 "file": "round5/prereg.json",
 "date": "2026-11-30",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P5-49",
@@ -28425,6 +28444,110 @@
 "status": "single"
 },
 {
+"id": "S9-001",
+"type": "price",
+"text": "Bank Negara international reserves 131.3 USD billion, fix, BNM Open Data, balance sheet dashboard , as of 2026-11-30. Read by eye in the owner's browser on 24 Dec 2026. Foreign currency reserves 115.5, gold 6.3. Source: SRC-009 (owner's browser, 24 Dec 2026)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-11-30",
+"status": "confirmed"
+},
+{
+"id": "S9-002",
+"type": "price",
+"text": "Bank Negara international reserves 132.0 USD billion, fix, BNM Open Data, balance sheet dashboard , as of 2026-12-15. Read by eye on 24 Dec 2026. Gold 6.3. Next update 8 Jan 2027. Source: SRC-009 (owner's browser, 24 Dec 2026)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-15",
+"status": "single"
+},
+{
+"id": "S9-003",
+"type": "price",
+"text": "Bank Negara reserves cover of short-term external debt (last printed) 0.9 times, claim, Bank Negara statement , as of 2026-07-31. Reserves as at 31 July, short-term debt as at 1Q 2026 at 1Q exchange rate. No later statement prints the ratio. Source: SRC-009 (owner's browser, 24 Dec 2026)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-07-31",
+"status": "claim-confirmed"
+},
+{
+"id": "S9-004",
+"type": "price",
+"text": "Malaysia short-term external debt 738.1 MYR billion, claim, Bank Negara Quarterly Bulletin 3Q 2026 annex table 4 , as of 2026-09-30. Read by eye on BNM's own PDF. 668.9 at end June 2026. Total external debt 1,613.8 (74.4% of GDP). Source: SRC-009 (owner's browser, 24 Dec 2026)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-09-30",
+"status": "confirmed"
+},
+{
+"id": "S9-005",
+"type": "price",
+"text": "EPF median withdrawal, members aged 26 to 40 (2020 to 2022 schemes) 16400 MYR, claim, Bank Negara Economic and Monetary Review 2022, box 1 , as of 2022-12-31. Foregone savings RM24,000 to RM94,000 at age 60. Share aged 26 to 30 with basic savings 34% (2020), 24% (2021), 19% (2022). Source: SRC-009 (owner's browser, 24 Dec 2026)",
+"file": "vault/prices/observations.csv",
+"as_of": "2022-12-31",
+"status": "single"
+},
+{
+"id": "S9-006",
+"type": "price",
+"text": "Kalshi: debt limit raised by law before 1 July 2027 35 percent chance, assessment, Kalshi KXDEBTLIMITINCREASE 03:26 to 03:28 UTC, as of 2026-12-24. Yes 41 cents, No 62 cents. Thin, total volume about 5,700 dollars. Counts increases only, a suspension may not count. Before 1 Mar 2027 14%, before 1 Oct 2027 64%, before 1 Jan 2028 85%. Source: SRC-009 (owner's browser, 24 Dec 2026)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-24",
+"status": "single"
+},
+{
+"id": "S9-007",
+"type": "price",
+"text": "Kalshi: US defaults before 2029 11 percent chance, assessment, Kalshi KXDEFAULT 03:28 UTC, as of 2026-12-24. Yes 11 cents. Volume about 4,400 dollars. Before 2028 6%, before 2027 0.1%. Counts a missed payment or a rating agency default call. Source: SRC-009 (owner's browser, 24 Dec 2026)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-24",
+"status": "single"
+},
+{
+"id": "S9-008",
+"type": "price",
+"text": "SWIFT yuan share of global payments by value, August 2026 3.26 percent, monthly_avg, SWIFT Global Currency Tracker, September 2026 edition , as of 2026-08-31. Rank 5. Excluding payments within the euro area: rank 6, 2.38%. Dollar 52.09%, euro 21.37%. Resolves P5-48. Source: SRC-009 (owner's browser, 24 Dec 2026)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-08-31",
+"status": "single"
+},
+{
+"id": "S9-009",
+"type": "price",
+"text": "Gartner worldwide AI spending 2026 2746 USD billion, claim, Gartner forecast , as of 2026-12-31. Read on Gartner's own page on 24 Dec 2026. 2027: 4,050 (up 47.5%). AI infrastructure 1,563 and 2,397. Source: SRC-009 (owner's browser, 24 Dec 2026)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-31",
+"status": "claim-confirmed"
+},
+{
+"id": "S9-010",
+"type": "price",
+"text": "Malaysia house price to income (median multiple) 2024 4.2 times, claim, Khazanah Research Institute via Business Today , as of 2024-12-31. Table 3: Sabah 6.2, Sarawak 5.8, Johor 4.9, Kuala Lumpur 4.0, Selangor 3.5. The article text and table differ for Kelantan and Putrajaya. Source: SRC-009 (owner's browser, 24 Dec 2026)",
+"file": "vault/prices/observations.csv",
+"as_of": "2024-12-31",
+"status": "claim-confirmed"
+},
+{
+"id": "S9-011",
+"type": "price",
+"text": "Gold LBMA PM price 3581.75 USD per troy ounce, fix, LBMA , as of 2026-12-23. Read on LBMA's page on 24 Dec 2026. AM 3,603.10. The page opens, so P26-03 can be scored from it. Source: SRC-009 (owner's browser, 24 Dec 2026)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "confirmed"
+},
+{
+"id": "S9-012",
+"type": "price",
+"text": "Dollar share of identified official FX reserves, 1995 to 1998 (IMF, end of year) 56.8 / 60.1 / 62.1 / 65.7 percent, claim, IMF Annual Report 2000, table I.2 , as of 1998-12-31. 1999: 66.2. Deutsche mark 13.5 / 12.8 / 12.6 / 12.1. The IMF revised these shares in 2003, so later editions may differ. Source: SRC-009 (owner's browser, 24 Dec 2026)",
+"file": "vault/prices/observations.csv",
+"as_of": "1998-12-31",
+"status": "single"
+},
+{
+"id": "S9-013",
+"type": "price",
+"text": "ASB income distribution FY2026 6.00 sen per unit, claim, PNB and ASNB announcement , as of 2026-12-31. Read by the Desk on 24 Dec 2026. About RM11.3bn to about 11.9 million unitholders. Resolves P21-06. ASNB's product page lists it only after the 31 Dec payout date. Source: SRC-009 (owner's browser, 24 Dec 2026)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-31",
+"status": "claim-confirmed"
+},
+{
 "id": "round22",
 "type": "round",
 "text": "Reserved, not yet run: Level 3 chapter, the lever",
@@ -30142,11 +30265,43 @@
 "plan_version": "5.4"
 },
 {
+"id": "D-27-14",
+"type": "decision",
+"text": "Cards R27-3, R27-5 and R27-8 corrected from pages read in the owner's browser (SRC-009). R27-3: the 0.9 cover ratio is Bank Negara's last printed one (7 August 2026, July reserves against March debt), and Bank Negara now posts reserves on its open data site without the ratio. R27-5: Bank Negara's 2023 article added (share of members aged 26 to 30 with basic savings fell from 34% to 19% in 2020 to 2022, median withdrawal at 26 to 40 RM16,400). R27-8: ASNB's own list shows five of 17 funds for Bumiputera investors only (ASB, ASB 2, ASB 3 Didik, Amanah Saham Nasional, ASN Equity 2), the other 12 open to all Malaysians. Why: D-27-05 and D-27-08 held these lines back until the owner could open the pages. The pages are now read by eye",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "5.4"
+},
+{
+"id": "D-25-13",
+"type": "decision",
+"text": "Card R25-5: CME compute futures had not begun trading by 24 December 2026 (CME product page: launch pending regulatory review). Round 24 Putin and Gartner line: graded confirmed, no longer 'as reported', on Gartner's own release (2.746 trillion dollars in 2026, 4.05 trillion in 2027). Why: Read on CME's and Gartner's own pages in the owner's browser (SRC-009). Reports that the CFTC extended its review are secondary and not used",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "5.4"
+},
+{
+"id": "D-28-15",
+"type": "decision",
+"text": "Market line for P28-03 (a debt-limit law signed by 30 June 2027, Desk 40): Kalshi 35% for a law that raises the limit before 1 July 2027 (Yes 41 cents, thin, read 24 December 2026). Kalshi's rule counts increases only, while P28-03 also counts a suspension, repeal or Treasury power, so the market is a lower bound and the Desk keeps 40. Why: Read in the owner's browser (SRC-009). A market that counts fewer outcomes should sit below the Desk",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "5.4"
+},
+{
+"id": "D-26-17",
+"type": "decision",
+"text": "Round 26 history gap filled: IMF Annual Report 2000 gives the dollar's share of identified reserves as 56.8% (1995), 60.1% (1996), 62.1% (1997) and 65.7% (1998), with the Deutsche mark at 12 to 14%. The S1 core (dollar at least 50% and at least twice the next currency) holds in every window from 1995 to 1998, so no window label changes. Why: R26A had marked 1995 to 1998 not verified (BLK-010). Read by eye on the IMF PDF in the owner's browser (SRC-009)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "5.4"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-009), P5-48 scored",
 "url": "https://www.swift.com/our-solutions/compliance-and-shared-services/business-intelligence/renminbi/rmb-tracker/document-centre"
 },
 {
@@ -30170,7 +30325,7 @@
 "type": "blocked_source",
 "text": "Gartner's forecast table of world AI spending, 2025 to 2027. Anadolu Agency reports about 2.75 trillion dollars for 2026 and 4.05 trillion for 2027",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-009)",
 "url": "https://www.gartner.com/en/newsroom (release of 12 November 2026 on worldwide AI spending)"
 },
 {
@@ -30178,7 +30333,7 @@
 "type": "blocked_source",
 "text": "Whether CME's compute (GPU-hour) futures began trading, and on what date. Reports say trading was planned for 5 October 2026",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-009), no launch yet",
 "url": "https://www.cmegroup.com/media-room/press-releases.html (release of 11 August 2026 on compute futures)"
 },
 {
@@ -30186,7 +30341,7 @@
 "type": "blocked_source",
 "text": "Bank Negara's own Q3 2026 balance of payments and external debt tables, reserves, gold, and its tables of 2020 to 2022 EPF withdrawals by age and income. investmalaysia.gov.my copy of the Q3 bulletin, DOSM releases, Finance Ministry statements",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-009). Bank Negara moved reserves to data.bnm.gov.my, which also blocks the machine browser",
 "url": "https://www.bnm.gov.my/ (Quarterly Bulletin Q3 2026, international reserves, and the insight articles rebuilding-retirement-savings-and-financial-safety-nets-in-malaysia and emr2022b1)"
 },
 {
@@ -30194,7 +30349,7 @@
 "type": "blocked_source",
 "text": "Kalshi's market on when the US debt limit is raised or suspended. An undated search summary of about 4% for a rise before 1 January 2027, not used",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser on 24 Dec 2026 (SRC-009). Re-read when the Desk needs a fresh price",
 "url": "https://kalshi.com/markets/kxdebtlimitincrease"
 },
 {
@@ -30202,13 +30357,13 @@
 "type": "blocked_source",
 "text": "Counts and balances of gig workers' EPF savings, and the Khazanah Research Institute 2024 house price to income ratio by state and buyer age. The 4.2 ratio for 2024 as quoted by other outlets",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-009). The gig workers article has no count or balances",
 "url": "https://www.businesstoday.com.my/2026/07/08/gig-workers-retirement-gap-remains-key-concern-as-govt-defends-epf-incentives/ and https://www.businesstoday.com.my/2026/11/01/can-malaysians-really-pay-for-their-housing-khazanah-report/"
 },
 {
 "id": "BLK-009",
 "type": "blocked_source",
-"text": "ASNB's own list of who may hold each unit trust fund, and China's original customs figures for crude oil from Malaysia. News copies of the ASNB rules, and wire reports of China's customs data",
+"text": "China's original customs figures for crude oil from Malaysia (the ASNB part was read on 24 Dec 2026, SRC-009). News copies of the ASNB rules, and wire reports of China's customs data",
 "file": "vault/blocked.jsonl",
 "status": "waiting on owner",
 "url": "https://www.asnb.com.my/ (fund eligibility list) and http://stats.customs.gov.cn/ (China customs query site)"
@@ -30218,7 +30373,7 @@
 "type": "blocked_source",
 "text": "IMF tables of the dollar's share of reserves for 1995 to 1998, and the LBMA gold price page (FRED no longer serves the LBMA series). Later IMF COFER data through the IMF data API, and Reuters gold reports",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-009). IMF 1998 and 1999 reports not needed",
 "url": "https://www.imf.org/ (Annual Reports 1998 to 2000 archive) and https://www.lbma.org.uk/prices-and-data/precious-metal-prices"
 },
 {
@@ -30340,6 +30495,26 @@
 "to": "round26"
 },
 {
+"from": "REQ-013",
+"rel": "fed",
+"to": "round24"
+},
+{
+"from": "REQ-013",
+"rel": "fed",
+"to": "round25"
+},
+{
+"from": "REQ-013",
+"rel": "fed",
+"to": "round27"
+},
+{
+"from": "REQ-013",
+"rel": "fed",
+"to": "round28"
+},
+{
 "from": "REQ-004",
 "rel": "contains",
 "to": "SRC-004A"
@@ -30378,6 +30553,11 @@
 "from": "REQ-009",
 "rel": "contains",
 "to": "SRC-008B"
+},
+{
+"from": "REQ-013",
+"rel": "contains",
+"to": "SRC-009"
 },
 {
 "from": "L1-01",
@@ -47920,6 +48100,91 @@
 "to": "round26"
 },
 {
+"from": "S9-001",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "S9-001",
+"rel": "confirms",
+"to": "P27-206"
+},
+{
+"from": "S9-002",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "S9-003",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "S9-004",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "S9-004",
+"rel": "confirms",
+"to": "P27-204"
+},
+{
+"from": "S9-005",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "S9-006",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "S9-007",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "S9-008",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "S9-009",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "S9-010",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "S9-011",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "S9-011",
+"rel": "confirms",
+"to": "P26-001"
+},
+{
+"from": "S9-012",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "S9-013",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "S9-013",
+"rel": "confirms",
+"to": "P27-209"
+},
+{
 "from": "D-20-01",
 "rel": "in",
 "to": "round20"
@@ -52518,6 +52783,101 @@
 "from": "D-26-16",
 "rel": "used",
 "to": "D-26-01"
+},
+{
+"from": "D-27-14",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-14",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-27-14",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-27-14",
+"rel": "relied_on",
+"to": "R-NEUTRAL"
+},
+{
+"from": "D-27-14",
+"rel": "used",
+"to": "D-27-05"
+},
+{
+"from": "D-27-14",
+"rel": "used",
+"to": "D-27-08"
+},
+{
+"from": "D-25-13",
+"rel": "in",
+"to": "round25"
+},
+{
+"from": "D-25-13",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-25-13",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-25-13",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-25-13",
+"rel": "used",
+"to": "D-25-10"
+},
+{
+"from": "D-28-15",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "D-28-15",
+"rel": "relied_on",
+"to": "R-MARKET-ODDS"
+},
+{
+"from": "D-28-15",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-28-15",
+"rel": "used",
+"to": "D-28-01"
+},
+{
+"from": "D-26-17",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "D-26-17",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-26-17",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-26-17",
+"rel": "used",
+"to": "D-26-16"
 },
 {
 "from": "REQ-008",
