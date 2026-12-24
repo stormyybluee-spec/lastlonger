@@ -1,25 +1,64 @@
-# Handoff: carry this work into a new Claude session (2026-12-23)
+# Handoff: finish the blocked list in a Claude chat with a browser (2026-12-24)
 
-Paste the block below as the first message of the new session (the Claude desktop app with Claude Code, or any session that can open this repository and has a browser).
+Use this when you open the Monetary Futures Desk artifact in a Claude chat that can browse websites on your computer (the Claude desktop app with Claude in Chrome or its built-in browser).
 
----
-
-Continue the Monetary Futures research desk.
-
+Artifact: https://claude.ai/artifact/2QJg4KuARQPAhm6FRbKmLq
 Repository: stormyybluee-spec/lastlonger, branch claude/agent-financial-futures-framework-5s5jlr, folder Research/MonetaryFutures.
 
-Start here, in this order:
-1. Read PLAN.md section 0 (quick start) and section 8.6 (the Vault) and 8.7 (blocked sources).
-2. Run `python3 -I tools/build_vault.py .` and read vault/INDEX.md, especially "Waiting on the owner" and "Open carry-over".
-3. Ask the Vault before new research: `python3 -I tools/ask_vault.py . "<question>"`.
+## How the work flows back
 
-Open work, first things first:
-- BLK-002: read the X post https://x.com/iamgingertrash/status/2134149318164537851 and the article it points to, in the browser on my computer, then say what the Desk should update. Store the text in vault/sources/ first (request REQ-008).
-- BLK-001: open the SWIFT RMB Tracker document centre in the browser, find the September 2026 edition, read the headline yuan share of world payments by value, and score prediction P5-48 with tools/score_prereg.py (yes if 3.0% or more).
-- Waiting on my yes or no: slim the 37 older Desk cards that break the price limit (two prices in the visible part, five in a card), and add a preview picture for the site.
+A Claude chat can browse, but it cannot change the repository. So the chat does the reading and writes one "return note". You then paste that note into a Claude Code session on this repository (this one, or a new one), which stores it in the Vault, scores what is due, rebuilds the site and updates the artifact.
 
-Rules I always want: plain English for 18-year-old readers with English as a second language, no em-dashes and no semicolons, neutral words on every leader and country, every fact dated and sourced, not financial advice. Store my requests word for word in vault/requests/ before summarizing them. Commit and push to the branch above when done. The site is published as the Monetary Futures Desk artifact, and a zip of the site goes to me for Netlify.
+Important: the chat should NOT republish or edit the artifact. The next build from the repository would overwrite its changes.
+
+If you use Claude Code in the desktop app with the repository open, it can browse and write in one go. Then skip the return note and use Block 2 alone.
 
 ---
 
-Where things stand: Plan version 5.4. Last Desk round: Round 24 (the G20 summit in Miami). Rounds 19 and 22 are reserved for Level 3 chapters.
+## Block 1: paste this as the first message of the Claude chat
+
+You are helping the Monetary Futures research desk. Its sites block automated readers, so please open each page below in my browser, read it, and write a return note. Do not edit or republish the Monetary Futures Desk artifact. Plain English, no em-dashes, no semicolons. Every number needs the page address, the date on the page and the date you read it. If a page will not open or the figure is not there, say so plainly. Never guess a number.
+
+Read in this order (the first three have deadlines):
+
+1. BLK-006, Bank Negara (bnm.gov.my). Open the statements of international reserves as at 30 November 2026 and 15 December 2026. Copy the reserves in US dollars and the sentence that gives the cover of short-term external debt (for example "0.9 times"), with its footnote. Then the Quarterly Bulletin Q3 2026 annex tables on short-term external debt, and the insight article "Rebuilding retirement savings and financial safety nets in Malaysia": any table of 2020 to 2022 EPF withdrawals by age or income.
+2. BLK-009, China customs (stats.customs.gov.cn, English or Chinese query). Crude oil imports from Malaysia, December 2026, in tonnes, when published (expected around 20 January 2027). Also ASNB (asnb.com.my): for each fund, who may hold it (all Malaysians or Bumiputera only).
+3. BLK-007, Kalshi (kalshi.com, search "debt limit"). The market on when the US debt limit is raised or suspended, and any US default market. Copy each date bucket with its Yes price, and the time you read it.
+4. BLK-001, SWIFT RMB Tracker document centre (swift.com, search "RMB Tracker"). The September 2026 edition: the yuan's share of world payments by value, and the yuan's rank.
+5. BLK-004, Gartner newsroom (gartner.com/en/newsroom). The release of 12 November 2026 on worldwide AI spending: the table of yearly totals for 2025, 2026 and 2027.
+6. BLK-005, CME Group press releases (cmegroup.com). Did GPU compute futures start trading on 5 October 2026? The launch release and any first volume figures.
+7. BLK-008, Business Today Malaysia (businesstoday.com.my): "Gig workers retirement gap remains key concern" (8 July 2026), the count and EPF balances of gig workers. "Can Malaysians really pay for their housing" (1 November 2026), the Khazanah Research Institute house price to income ratio by state.
+8. BLK-010, IMF Annual Reports 1998, 1999 and 2000 (imf.org): the table of currency shares of official foreign exchange reserves. Also check that lbma.org.uk "precious metal prices" opens and shows the gold PM price.
+
+Return note format, one section per item:
+
+    BLK-0xx  <short name>
+    Opened: yes or no (what happened if no)
+    Page: <address>   Page date: <date>   Read: <date and time, with time zone>
+    Figures: <each number with its unit, copied exactly>
+    Quote: <the sentence the number comes from>
+    Notes: <anything odd, such as a revised figure or a missing table>
+
+At the end, list anything you could not find, then stop. Not financial advice.
+
+---
+
+## Block 2: paste this into Claude Code with the return note
+
+Continue the Monetary Futures research desk. Repository stormyybluee-spec/lastlonger, branch claude/agent-financial-futures-framework-5s5jlr, folder Research/MonetaryFutures. Read HANDOFF.md, PLAN.md sections 0, 8.6 and 8.7, then run `python3 -I tools/build_vault.py .`.
+
+Below is a return note from a browsing chat. Store it word for word in vault/sources/ and as a request in vault/requests/ first. Then for each item: add price rows to vault/prices/observations.csv, close or update its line in vault/blocked.jsonl, score any prediction it settles with tools/score_prereg.py, and fix any Desk card it contradicts through a short court ruling. Then rebuild (build_ledger, build_vault, build_site, build_ai_pack with --dist), commit, push, update the Monetary Futures Desk artifact and send me the Netlify zip.
+
+<paste the return note here>
+
+---
+
+## Where things stand (24 December 2026)
+
+- Plan version 5.4. Last rounds: 26 (the Desk audits itself), 27 (Malaysia), 28 (the 2027 debt limit and stablecoin law). Rounds 19 and 22 are reserved for Level 3 chapters.
+- Scenario odds for end 2028: dollar extension 76, neutral gold layer 8, energy or compute money 1, disorderly reset 15. Rule 4.4a (how the Desk decides which future came true) is in force since 24 December 2026 (D-26-16).
+- Due soon: score P21-06 on 31 December 2026 (ASB paid 6.00 sen, looks YES). P27-01 resolves on 31 January 2027 from China's customs figure. Round 28 rules start counting from 1 January 2027.
+- Still waiting on your yes or no: slim the 37 older Desk cards that break the price limit, and add a preview picture for the site.
+- Next research the Desk suggests: the 1913 to 1970 history pass and a truly blind re-run of the odds (Round 26), and the next Malaysia questions (first jobs, youth unemployment, work in Singapore).
+
+Rules I always want: plain English for 18-year-old readers with English as a second language, no em-dashes and no semicolons, neutral words on every leader, people and faith, every fact dated and sourced, not financial advice. Store my requests word for word before summarizing them.
