@@ -10,17 +10,17 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 | kind | count |
 |---|---|
 | blocked_source | 10 |
-| claim | 3118 |
-| decision | 87 |
+| claim | 3175 |
+| decision | 90 |
 | plan_version | 1 |
-| prediction | 151 |
+| prediction | 158 |
 | price | 322 |
-| request | 18 |
+| request | 19 |
 | review | 185 |
-| round | 32 |
+| round | 33 |
 | rule | 43 |
 | source | 9 |
-| links | 4651 |
+| links | 4733 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 

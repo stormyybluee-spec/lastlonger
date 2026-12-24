@@ -4,7 +4,7 @@ Built 2026-12-24 from the Desk's dated records (the Plan log, the request index 
 
 ## 2027 Q1 (January to March 2027), coming next
 
-Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the quarter and not yet scored: 33.
+Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the quarter and not yet scored: 34.
 
 ### Predictions due
 
@@ -23,6 +23,7 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 | P20-19 | 2027-01-31 | 85 | Bank Negara Malaysia holds the OPR at 2.75% at its first Monetary Policy Committee meeting of 2027 (scheduled for 21 January, as reported) |
 | P21-05 | 2027-01-31 | 50 | The top 1% share of US corporate equities and mutual fund shares held directly by households (outside retirement accounts) is 51.0% or higher in 2026:Q3 |
 | P27-01 | 2027-01-31 | 70 | China's customs record crude oil imports from Malaysia of less than 0.50 million tonnes in December 2026. |
+| P30-02 | 2027-01-31 | 92 | The Senate agrees to a resolution that names Elizabeth Warren chair of the Committee on Banking, Housing, and Urban Affairs on or before 31 January 2027. |
 | P29-02 | 2027-02-16 | 85 | The Labor Department's final rule 'Fiduciary Duties in Selecting Designated Investment Alternatives' (91 FR 81280, 10 December 2026) takes effect on 16 February 2027 without a court order staying it and without a Federal Register notice delaying it. |
 | P21-08 | 2027-02-20 | 55 | Five platform firms' self-filed federal lobbying spending for 2026 is higher than for 2025 (USD 76.94 million as computed on 2026-12-01) |
 | P21-02 | 2027-02-28 | 80 | BLS first estimate of the Q4 2026 nonfarm business labor share, due 2027-02-04, is below 53.5% |
@@ -46,7 +47,7 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 
 ## 2026 Q4 (October to December 2026)
 
-Requests in: 18. Rounds and updates out: 43. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 15.
+Requests in: 19. Rounds and updates out: 44. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 15.
 
 ### Inputs
 
@@ -70,6 +71,7 @@ Requests in: 18. Rounds and updates out: 43. Predictions scored: 70, Brier 0.131
 | 2026-12-24 | REQ-016 | Ten or more untapped questions from the whole stack on the owner's thesis: who pays for a universal income, the world's collateral, Musk on money, and the 2030 plans | done |
 | 2026-12-24 | REQ-017 | Adopt rule R-DISAGREE: the Desk's reasoned disagreements with markets | done |
 | 2026-12-24 | REQ-018 | Effort level and quality: build the round gate | done |
+| 2026-12-24 | REQ-019 | Who made Senator Warren the Banking chair, and can she do what an X post fears | done |
 
 ### Outputs
 
@@ -118,6 +120,7 @@ Requests in: 18. Rounds and updates out: 43. Predictions scored: 70, Brier 0.131
 | 2026-12-24 | Round (Desk) | Round gate: checks that do not depend on the effort level (owner's yes) | The owner asked whether running at high instead of max lowers quality, and how to keep max-level quality at high. |
 | 2026-12-24 | Round (Desk) | Round 26: the Desk audits itself | The Desk audited itself: a written rule for judging the four futures, history from 1971 tested, a blind re-estimate, and the 2028 odds moved to 76/8/1/15. |
 | 2026-12-24 | Round (Desk) | Round 29: who pays for a universal income, fourteen untapped questions | The owner asked for ten or more untapped questions on who pays for a universal high income, the world's collateral, Musk on money and the 2030 plans. |
+| 2026-12-24 | Round (Desk) | Round 30: Warren and the Banking gavel, a post and a chatbot reply checked claim by claim | A crypto account on X said Senator Warren will chair the Senate Banking Committee and can use it against crypto, and an AI chatbot reply (Grok) added details. |
 
 ### Predictions due
 

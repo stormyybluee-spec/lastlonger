@@ -140,6 +140,12 @@
 "file": "round3"
 },
 {
+"id": "round30",
+"type": "round",
+"text": "Round 30 brief: who made Senator Warren the Banking chair, and what can a chair do about crypto",
+"file": "round30"
+},
+{
 "id": "round4",
 "type": "round",
 "text": "Round 4 Court (R4X): cross-examination and final rulings",
@@ -389,6 +395,15 @@
 "type": "request",
 "text": "Effort level and quality: build the round gate. Asks: Does running at a lower effort level lower the quality of the output / How to keep max-level quality while running at high / Build the round gate, add effort and cost lines to the scorecard, and add rules R-CHECKER-SEAT and R-EFFORT-LOG. Left out: ",
 "file": "vault/requests/REQ-018.md",
+"date": "2026-12-24",
+"status": "done",
+"left_out": []
+},
+{
+"id": "REQ-019",
+"type": "request",
+"text": "Who made Senator Warren the Banking chair, and can she do what an X post fears. Asks: Who gave Senator Warren the power to chair the Senate Banking Committee / Can she do what the X post says (identity checks on wallets and miners, pressure on the SEC, control of crypto bills) / Check the X post and the chatbot reply against the record. Left out: ",
+"file": "vault/requests/REQ-019.md",
 "date": "2026-12-24",
 "status": "done",
 "left_out": []
@@ -16841,6 +16856,462 @@
 "as_of": "2026-10-22"
 },
 {
+"id": "R30A-01",
+"type": "claim",
+"text": "The Senate vote of 15 September 2026 on H.R. 3633 (the CLARITY Act) was a cloture vote on the motion to proceed, and it failed 49 to 50 when three fifths were required",
+"file": "round30/lanes/R30A-power.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30A-02",
+"type": "claim",
+"text": "All 49 yes votes were Republican. Four Republicans (Collins, Hawley, Moran, Tillis), 44 Democrats and both independents (King, Sanders) voted no. Coons did not vote. Warren voted no",
+"file": "round30/lanes/R30A-power.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30A-03",
+"type": "claim",
+"text": "Ending debate (cloture) needs three fifths of the senators duly chosen and sworn, which is 60 when all 100 seats are filled. 49 yes votes were 11 short",
+"file": "round30/lanes/R30A-power.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30A-04",
+"type": "claim",
+"text": "The terms of the senators elected in 2020 and of the whole House end at noon on 3 January 2027, when the 120th Congress begins",
+"file": "round30/lanes/R30A-power.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30A-05",
+"type": "claim",
+"text": "A Congress lasts two years. A bill that has not passed both chambers and become law when the Congress ends does not carry over: it must be introduced again in the new Congress and start over. So H.R. 3633 lapses on 3 January 2027",
+"file": "round30/lanes/R30A-power.md",
+"status": "plausible (standard practice. The House guide gives the two year life of a Congress, but the records hold no rule text on lapse)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30A-06",
+"type": "claim",
+"text": "Democrats won 22 of the 35 Senate races of 2026 (33 regular Class II seats plus special elections in Ohio and Florida). Kalshi's settled markets: at least 22 seats YES, at least 23 seats NO",
+"file": "round30/lanes/R30A-power.md",
+"status": "plausible (a settled market that matches AP's count. Official when the Senate seats its members)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30A-07",
+"type": "claim",
+"text": "The Class II seats, whose terms end in January 2027, were held by 13 Democrats and 20 Republicans",
+"file": "round30/lanes/R30A-power.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30A-08",
+"type": "claim",
+"text": "The new Senate is 56 to 44. Democrats and the two independents who vote with them held 47 seats, 13 of theirs were up and they won 22: 47 minus 13 plus 22 is 56. Republicans held 53, 22 of theirs were up (20 Class II plus the Ohio and Florida specials) and they won 13: 53 minus 22 plus 13 is 44",
+"file": "round30/lanes/R30A-power.md",
+"status": "plausible (arithmetic on the Senate's list and a settled market, matching AP. Assumes no other independent won, as AP's 56 to 44 implies)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30A-09",
+"type": "claim",
+"text": "AP reported on 18 November 2026 that Democrats flipped 9 Senate seats, the most in almost 70 years, and that the Alaska result gives them a 56 to 44 majority when the new Congress begins. Earlier election night reports of 51 to 49 were partial counts",
+"file": "round30/lanes/R30A-power.md",
+"status": "plausible (news report, matches R30A-08)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30A-10",
+"type": "claim",
+"text": "Senate Democrats chose their committee chairs for the 120th Congress in caucus elections, and the Leader announced the list on 16 December 2026, naming Warren chair of Banking, Housing, and Urban Affairs",
+"file": "round30/lanes/R30A-power.md",
+"status": "plausible (the caucus choice is on record. It becomes formal when the Senate adopts the resolution, R30A-12)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30A-11",
+"type": "claim",
+"text": "The same list names Sherrod Brown chair of Agriculture, Nutrition, and Forestry. By long practice bills on the CFTC and commodity markets go to Agriculture (Rule XXV lists agricultural commodities, not the CFTC by name), so the crypto bill's CFTC side will sit with Brown",
+"file": "round30/lanes/R30A-power.md",
+"status": "plausible",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30A-12",
+"type": "claim",
+"text": "Formally the full Senate appoints committee chairs by resolution, and any senator can demand a separate vote on a chair",
+"file": "round30/lanes/R30A-power.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30A-13",
+"type": "claim",
+"text": "Warren has been the top Democrat (ranking member) on Banking since January 2025. Warren's statement of 13 November 2024 said Warren would take that seat in the next Congress, and the committee's own pages call Warren Ranking Member through November 2026",
+"file": "round30/lanes/R30A-power.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30A-14",
+"type": "claim",
+"text": "Brown chaired Banking until losing the Ohio seat in November 2024. Brown won Ohio's special election on 3 November 2026 over Jon Husted, about 50.2% to 44.9%, for a seat whose term ends in January 2029",
+"file": "round30/lanes/R30A-power.md",
+"status": "plausible (news and reference counts. Ohio's certified result was not pulled)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30A-15",
+"type": "claim",
+"text": "No record shows Brown sat behind Warren for Banking under caucus rules. Reports say Brown sought Agriculture from November and won it on 16 December in an open caucus vote over Michael Bennet, who had more seniority on that committee. Returning senators usually start low in seniority, so the ranking may be true on paper, but the records show it decided nothing",
+"file": "round30/lanes/R30A-power.md",
+"status": "unverified (the caucus rules are not public in the records. Reports only)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30A-16",
+"type": "claim",
+"text": "Warren will also chair the Democratic Steering Committee, which recommends committee seats, and was elected the No. 3 Senate Democrat in early December 2026",
+"file": "round30/lanes/R30A-power.md",
+"status": "plausible (two reports, no caucus record pulled)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30A-17",
+"type": "claim",
+"text": "Under the Banking Committee's rules as published in February 2021, the chair can issue a subpoena only with the ranking member's agreement, or after a majority vote of the committee",
+"file": "round30/lanes/R30A-power.md",
+"status": "confirmed (for the 2021 text. The 2025 text was not pulled)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30A-18",
+"type": "claim",
+"text": "Under the same rules an investigation needs the Senate, the full committee, or the chair and the ranking member together",
+"file": "round30/lanes/R30A-power.md",
+"status": "confirmed (2021 text)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30A-19",
+"type": "claim",
+"text": "The chair runs the calendar. The monthly business meeting can be cancelled at the chair's discretion if the committee met earlier that month, and by custom the chair decides which bills come up for a markup",
+"file": "round30/lanes/R30A-power.md",
+"status": "confirmed (the meeting rule) and plausible (the markup custom)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30A-20",
+"type": "claim",
+"text": "Each committee adopts its own rules and must publish them in the Congressional Record by 1 March of the first year of each Congress, so the new Democratic majority on Banking can rewrite them, the subpoena rule included",
+"file": "round30/lanes/R30A-power.md",
+"status": "confirmed (the publication rule) and plausible (that the rules can change)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30A-21",
+"type": "claim",
+"text": "Banking's subjects under Rule XXV include banks, deposit insurance, the Federal Reserve, and money and credit. Bills on these subjects go to Banking first, and by practice so do the President's nominees to the bank and market regulators",
+"file": "round30/lanes/R30A-power.md",
+"status": "confirmed (the subjects) and plausible (nominees by practice)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30B-01",
+"type": "claim",
+"text": "H.R. 3633, the Digital Asset Market Clarity Act of 2025, passed the House 294 to 134 on 17 July 2025",
+"file": "round30/lanes/R30B-cryptolaw.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30B-02",
+"type": "claim",
+"text": "In the Senate the bill went to Banking on 18 September 2025. Banking ordered it reported with a substitute text on 14 May 2026, and Senator Scott of South Carolina, the Banking chair, reported it on 1 June 2026",
+"file": "round30/lanes/R30B-cryptolaw.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30B-03",
+"type": "claim",
+"text": "On 15 September 2026 cloture on the motion to proceed failed 49 to 50. Senator Tillis then entered a motion to reconsider, which keeps a second try open only until this Congress ends",
+"file": "round30/lanes/R30B-cryptolaw.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30B-04",
+"type": "claim",
+"text": "Warren's floor remarks of 15 September 2026 opposed this bill but stated a belief that both parties can agree on crypto legislation",
+"file": "round30/lanes/R30B-cryptolaw.md",
+"status": "plausible (Warren's stated position)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30B-05",
+"type": "claim",
+"text": "Warren's stated condition is a rule against self-dealing by officials. On 13 July 2026 Warren wrote to both Senate leaders that any crypto bill should stop the President, the Vice President, senior officials, members of Congress and their families from profiting from the industry",
+"file": "round30/lanes/R30B-cryptolaw.md",
+"status": "plausible",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30B-06",
+"type": "claim",
+"text": "Warren's July 2025 framework for a market structure bill had five priorities: securities law for non-crypto assets, investor protection, financial stability, anti money laundering and sanctions rules, and stopping public officials from profiting from crypto tokens",
+"file": "round30/lanes/R30B-cryptolaw.md",
+"status": "plausible",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30B-07",
+"type": "claim",
+"text": "Warren's letter of 13 July 2026 says the President's financial disclosure for 2025 shows about 1.4 billion dollars from crypto ventures that year",
+"file": "round30/lanes/R30B-cryptolaw.md",
+"status": "plausible (Warren's reading of the Office of Government Ethics report. The report itself was not pulled)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30B-08",
+"type": "claim",
+"text": "Warren's identity check bill is the Digital Asset Anti-Money Laundering Act. Warren introduced it on 15 December 2022 (S. 5267, one cosponsor, Roger Marshall, a Kansas Republican) and on 27 July 2023 (S. 2669, 19 cosponsors: 16 Democrats, Republicans Marshall and Lindsey Graham, and independent Angus King). The 2023 bill got a hearing on 1 February 2024 and went no further",
+"file": "round30/lanes/R30B-cryptolaw.md",
+"status": "confirmed (bill records. Neither bill became law)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30B-09",
+"type": "claim",
+"text": "The 2023 bill would add wallet providers, miners and validators to the Bank Secrecy Act's list of financial institutions, which carry customer identity and reporting duties",
+"file": "round30/lanes/R30B-cryptolaw.md",
+"status": "confirmed (the text) and plausible (the identity check effect is a reading of the Bank Secrecy Act)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30B-10",
+"type": "claim",
+"text": "No version of that bill was found in the 119th Congress (2025 and 2026). The govinfo search returned none, but its control query was rate limited, and a web search found only the 2022 and 2023 versions",
+"file": "round30/lanes/R30B-cryptolaw.md",
+"status": "unverified (an absence is hard to prove)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30B-11",
+"type": "claim",
+"text": "Warren and Van Hollen wrote to SEC Chair Atkins on 25 November 2026 asking the SEC to withdraw a proposed rule for crypto assets and an order on tokenized securities",
+"file": "round30/lanes/R30B-cryptolaw.md",
+"status": "plausible",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30B-12",
+"type": "claim",
+"text": "Earlier in 2026 Warren questioned the SEC chair at a hearing on dropped enforcement cases (12 February) and criticised the SEC's dropped case against Justin Sun (5 March)",
+"file": "round30/lanes/R30B-cryptolaw.md",
+"status": "plausible (page titles from a search. The pages were not pulled)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30B-13",
+"type": "claim",
+"text": "The GENIUS Act on stablecoins passed the Senate 68 to 30 on 17 June 2025 and the House 308 to 122 on 17 July 2025, and became Public Law 119-27",
+"file": "round30/lanes/R30B-cryptolaw.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30B-14",
+"type": "claim",
+"text": "The President signed the GENIUS Act and issued executive orders backing digital assets, among them EO 14178 (23 January 2025) and EO 14233 (6 March 2025, the Strategic Bitcoin Reserve)",
+"file": "round30/lanes/R30B-cryptolaw.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30B-15",
+"type": "claim",
+"text": "A bill becomes law with the President's signature, or over a veto if two thirds of each chamber vote for it again",
+"file": "round30/lanes/R30B-cryptolaw.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30B-16",
+"type": "claim",
+"text": "Democrats also won the House majority in November 2026, so both chambers' agendas pass to Democratic leaders in January 2027",
+"file": "round30/lanes/R30B-cryptolaw.md",
+"status": "plausible (reports. No certified count was pulled)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30B-17",
+"type": "claim",
+"text": "Kalshi, read 24 December 2026: a crypto market structure law before 1 January 2028 last traded at 18 cents (bid 18, ask 19) on about 190,672 contracts. Before 1 April 2027: 4. Before 1 July 2027: 9. Before 1 October 2027: 16 last, with bid 14 and ask 15 (mid 14.5)",
+"file": "round30/lanes/R30B-cryptolaw.md",
+"status": "plausible",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30B-18",
+"type": "claim",
+"text": "Polymarket, read 24 December 2026: the CLARITY Act signed into law in 2026 at 0.25% on about 27.2 million dollars of volume. Its market on 60 or more Senate yes votes for the bill is near 1%",
+"file": "round30/lanes/R30B-cryptolaw.md",
+"status": "plausible",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30B-19",
+"type": "claim",
+"text": "The head of a blockchain industry group told Bloomberg Government in December 2026 that the odds are long for a crypto bill in the new Congress",
+"file": "round30/lanes/R30B-cryptolaw.md",
+"status": "speculative",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30B-20",
+"type": "claim",
+"text": "A committee chair cannot stop every route to the floor. Under Rule XIV a bill can be placed on the calendar without going to a committee, but the Majority Leader decides what comes up, and from January that is a Democrat. So a bill Warren opposes needs the Leader's help and 60 votes",
+"file": "round30/lanes/R30B-cryptolaw.md",
+"status": "confirmed (the rule) and plausible (how the Leader will use it)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30C-01",
+"type": "claim",
+"text": "On 14 August 2026 the OCC gave World Liberty Trust Company, N.A. of Bay Harbor Islands, Florida, preliminary conditional approval for a national trust bank charter (Corporate Decision #1385)",
+"file": "round30/lanes/R30C-charter-markets.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30C-02",
+"type": "claim",
+"text": "It is not a final approval. The bank may open only after it meets all preopening requirements and gets final approval. Until then the OCC can change, suspend or cancel the approval, and the approval expires if capital is not raised within 12 months or the bank is not open within 18 months, which is by 14 February 2028",
+"file": "round30/lanes/R30C-charter-markets.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30C-03",
+"type": "claim",
+"text": "The proposed activities include issuing and redeeming a dollar stablecoin with its reserves, and holding digital assets for customers as a fiduciary",
+"file": "round30/lanes/R30C-charter-markets.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30C-04",
+"type": "claim",
+"text": "World Liberty Financial applied on 7 January 2026, according to Warren's letter to the OCC of 13 January 2026, which describes the firm as cofounded by the President and two of the President's sons",
+"file": "round30/lanes/R30C-charter-markets.md",
+"status": "plausible",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30C-05",
+"type": "claim",
+"text": "Warren's letter of 26 February 2026 asked the OCC for its records on the application after reports that a company affiliated with Sheikh Tahnoon bin Zayed Al Nahyan, the UAE's National Security Advisor, bought a 49% stake in World Liberty Financial",
+"file": "round30/lanes/R30C-charter-markets.md",
+"status": "plausible (the letter is on record. The stake is as reported, not checked against a filing)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30C-06",
+"type": "claim",
+"text": "At a Banking hearing on 26 February 2026, almost six months (169 days) before the approval, Comptroller Gould declined to discuss the application when Warren asked about its disclosures",
+"file": "round30/lanes/R30C-charter-markets.md",
+"status": "plausible",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30C-07",
+"type": "claim",
+"text": "No final approval, denial or withdrawal was found by 24 December 2026. A search for final approval, denial, delay or withdrawal found none",
+"file": "round30/lanes/R30C-charter-markets.md",
+"status": "unverified (an absence is hard to prove)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30C-08",
+"type": "claim",
+"text": "A Senate chair has no power to grant or cancel an OCC charter. That decision belongs to the OCC. What a chair can do is hold hearings, send letters, and with the ranking member's agreement or a committee vote, issue subpoenas (R30A-17)",
+"file": "round30/lanes/R30C-charter-markets.md",
+"status": "plausible",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30C-09",
+"type": "claim",
+"text": "Bitcoin on Coinbase, daily closes in UTC: 77,336.75 dollars on 3 November 2026 (election day), 80,428.31 on 4 November, 62,981.71 on 18 November, 43,982.33 on 16 December and 47,002.85 on 23 December. The lowest trade in the window was 40,787.96 on 5 December",
+"file": "round30/lanes/R30C-charter-markets.md",
+"status": "confirmed (exchange trade data)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30C-10",
+"type": "claim",
+"text": "From the 4 November close to the 16 December close bitcoin fell 45.3%, which matches the post's figure. From election day's close it fell 43.1%. Most of the fall came before the chair list: by 18 November it was already down 18.6%, and the low came on 5 December. From the 4 November close to the lowest trade on 5 December the fall was 49.3%. On 16 December itself it moved 0.6%, and by 23 December it was 6.9% higher",
+"file": "round30/lanes/R30C-charter-markets.md",
+"status": "confirmed (arithmetic on R30C-09)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30C-11",
+"type": "claim",
+"text": "The Fed raised its target range by a quarter point on 17 September 2026 (to 3.75% to 4.00%) and on 10 December 2026 (to 4.00% to 4.25%), six days before the chair list. Bitcoin's close fell 7.0% that day",
+"file": "round30/lanes/R30C-charter-markets.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30C-12",
+"type": "claim",
+"text": "Reports give other reasons for the fall: money leaving bitcoin funds, the Fed's rate rises, and a four year cycle that bitcoin's price has often followed. These are views, not records",
+"file": "round30/lanes/R30C-charter-markets.md",
+"status": "speculative",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30C-13",
+"type": "claim",
+"text": "The timing fits the election as one possible cause, not the chair list. The slide began the day after Democrats won the Senate, when a Warren chair became likely, since Warren was already the top Democrat on Banking. The 16 December list was expected and moved the price less than 1%. Bitcoin was already 38.0% below its record before the election (R30C-16), and the Fed raised rates twice in the autumn (R30C-11). The record shows timing, not cause, and the Desk cannot measure the election's share",
+"file": "round30/lanes/R30C-charter-markets.md",
+"status": "plausible",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30C-14",
+"type": "claim",
+"text": "On 21 December 2026 the Senate Democrats' newsroom already named Warren \"Incoming Senate Banking Committee Chair\" on a joint letter to the Justice Department about a technology acquisition",
+"file": "round30/lanes/R30C-charter-markets.md",
+"status": "plausible",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30C-15",
+"type": "claim",
+"text": "Reports in November and December 2026 list Warren's likely early priorities as private equity, prediction markets and consumer protection at crypto firms. Warren has not published a list of targets",
+"file": "round30/lanes/R30C-charter-markets.md",
+"status": "speculative",
+"as_of": "2026-12-24"
+},
+{
+"id": "R30C-16",
+"type": "claim",
+"text": "Bitcoin's record close on Coinbase was 124,720.09 dollars on 6 October 2025. It fell to 59,961.45 by 1 July 2026, rose to 84,848.73 by 1 October 2026, and closed election day 38.0% below the record. On 16 December it was 64.7% below the record",
+"file": "round30/lanes/R30C-charter-markets.md",
+"status": "confirmed (exchange trade data)",
+"as_of": "2026-12-24"
+},
+{
 "id": "R4A-01",
 "type": "claim",
 "text": "COFER Q2 2026 allocated shares: USD 56.70%, EUR 20.60%, JPY 4.96%, GBP 4.57%, CAD 2.47%, AUD 2.25%, CNY 2.11%, CHF 0.27%, other 6.06%. Total FX reserves $13.2T. USD was 70.8% in 2000",
@@ -26377,6 +26848,62 @@
 "status": "open"
 },
 {
+"id": "P30-01",
+"type": "prediction",
+"text": "A crypto market structure bill becomes US law before 1 January 2028 (signed by the President, or passed over a veto).",
+"file": "round30/prereg.json",
+"date": "2027-12-31",
+"status": "open"
+},
+{
+"id": "P30-02",
+"type": "prediction",
+"text": "The Senate agrees to a resolution that names Elizabeth Warren chair of the Committee on Banking, Housing, and Urban Affairs on or before 31 January 2027.",
+"file": "round30/prereg.json",
+"date": "2027-01-31",
+"status": "open"
+},
+{
+"id": "P30-03",
+"type": "prediction",
+"text": "The full Senate Banking Committee holds at least one hearing between 3 January and 30 June 2027 whose title contains crypto, digital asset, stablecoin, tokenized or World Liberty.",
+"file": "round30/prereg.json",
+"date": "2027-06-30",
+"status": "open"
+},
+{
+"id": "P30-04",
+"type": "prediction",
+"text": "The Senate Banking Committee issues a subpoena about crypto or World Liberty Financial between 3 January and 30 June 2027.",
+"file": "round30/prereg.json",
+"date": "2027-06-30",
+"status": "open"
+},
+{
+"id": "P30-05",
+"type": "prediction",
+"text": "World Liberty Trust Company, N.A. receives the OCC's final approval and opens for business on or before 14 February 2028, the date its preliminary approval would expire.",
+"file": "round30/prereg.json",
+"date": "2028-02-14",
+"status": "open"
+},
+{
+"id": "P30-06",
+"type": "prediction",
+"text": "A bill with 'Digital Asset Anti-Money Laundering' in its title is introduced in the 120th Congress on or before 30 June 2027.",
+"file": "round30/prereg.json",
+"date": "2027-06-30",
+"status": "open"
+},
+{
+"id": "P30-07",
+"type": "prediction",
+"text": "The Senate Banking Committee votes to report a crypto market structure bill (Kalshi's definition in P30-01) on or before 31 December 2027.",
+"file": "round30/prereg.json",
+"date": "2027-12-31",
+"status": "open"
+},
+{
 "id": "P5-01",
 "type": "prediction",
 "text": "FOMC holds the target range at 3.75% to 4.00%",
@@ -31342,6 +31869,30 @@
 "plan_version": "6.0"
 },
 {
+"id": "D-30-01",
+"type": "decision",
+"text": "Answer REQ-019 from the Senate's own records. Who gave Warren the gavel: voters gave Democrats the Senate (56 to 44 with two independents), Democratic senators elected Warren chair (list of 16 December 2026), and the Senate makes it formal by resolution under Rule XXIV. Grades for the 13 beliefs: 8 true (B4 with a caveat, B2 for 2022 and 2023 only), 4 partly true (B1, B7, B9, B12), 1 unverified (B13, the price fall). Why: Each belief was checked against a record of depth D2 or D3 where one was reachable: roll call vote 234, the Class II list, the Standing Rules, the Banking rules of 2021, the 16 December chair list, the bill status files, the OCC's Corporate Decision #1385, the Fed's rate table and daily prices. News filled only the election counts and the caucus reports, each marked D1",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-30-02",
+"type": "decision",
+"text": "Seven predictions registered (P30-01 to P30-07). P30-01, a crypto market structure law before 1 January 2028, is the round's one reasoned gap: Desk 8 against the Kalshi mid of 18.5, with why_differ written. disagree_none_found is set because no market was found for the other six and the 2026 law markets agree with the Desk. Why: Base rates written first (R-STATUS-QUO). The Banking chair voted against starting debate on the 2026 bill and set an ethics condition the President is unlikely to sign, a new Congress starts the bill over, and a veto override needs two thirds of each chamber",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-30-03",
+"type": "decision",
+"text": "Two first-draft readings were corrected before the cards: (1) the bitcoin timing claim (R30C-13) now says the slide fits the election as one possible cause, because a Warren chair was likely from 4 November, while the 16 December list itself was not news (RT-04). (2) The claim that both incoming chairs opposed the 2026 bill was removed: Brown was not in the Senate in 2026 and Brown's view is not on record (RT-16). Why: The red team, run by the same agent, found that markets price what they expect, not what is announced, and that one statement about Brown had no record behind it. Both fixes narrow the claims to what the record shows",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -31563,6 +32114,11 @@
 "from": "REQ-016",
 "rel": "fed",
 "to": "round29"
+},
+{
+"from": "REQ-019",
+"rel": "fed",
+"to": "round30"
 },
 {
 "from": "REQ-004",
@@ -41635,6 +42191,291 @@
 "to": "round3"
 },
 {
+"from": "R30A-01",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30A-02",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30A-03",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30A-04",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30A-05",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30A-06",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30A-07",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30A-08",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30A-09",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30A-10",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30A-11",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30A-12",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30A-13",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30A-14",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30A-15",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30A-16",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30A-17",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30A-18",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30A-19",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30A-20",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30A-21",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30B-01",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30B-02",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30B-03",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30B-04",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30B-05",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30B-06",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30B-07",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30B-08",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30B-09",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30B-10",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30B-11",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30B-12",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30B-13",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30B-14",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30B-15",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30B-16",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30B-17",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30B-18",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30B-19",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30B-20",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30C-01",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30C-02",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30C-03",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30C-04",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30C-05",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30C-06",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30C-07",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30C-08",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30C-09",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30C-10",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30C-11",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30C-12",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30C-13",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30C-14",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30C-15",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "R30C-16",
+"rel": "in",
+"to": "round30"
+},
+{
 "from": "R4A-01",
 "rel": "in",
 "to": "round4"
@@ -47593,6 +48434,41 @@
 "from": "P29-08",
 "rel": "in",
 "to": "round29"
+},
+{
+"from": "P30-01",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "P30-02",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "P30-03",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "P30-04",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "P30-05",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "P30-06",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "P30-07",
+"rel": "in",
+"to": "round30"
 },
 {
 "from": "P5-01",
@@ -54633,6 +55509,91 @@
 "from": "D-29-08",
 "rel": "relied_on",
 "to": "R-DEPTH"
+},
+{
+"from": "D-30-01",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "D-30-01",
+"rel": "relied_on",
+"to": "R-DEPTH"
+},
+{
+"from": "D-30-01",
+"rel": "relied_on",
+"to": "R-CIRCULAR"
+},
+{
+"from": "D-30-01",
+"rel": "relied_on",
+"to": "R-SOURCE-GRADE"
+},
+{
+"from": "D-30-01",
+"rel": "relied_on",
+"to": "R-CHECKER-SEAT"
+},
+{
+"from": "D-30-01",
+"rel": "relied_on",
+"to": "R-ROUND-GATE"
+},
+{
+"from": "D-30-02",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "D-30-02",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-30-02",
+"rel": "relied_on",
+"to": "R-STATUS-QUO"
+},
+{
+"from": "D-30-02",
+"rel": "relied_on",
+"to": "R-CALENDAR"
+},
+{
+"from": "D-30-02",
+"rel": "relied_on",
+"to": "R-DISAGREE"
+},
+{
+"from": "D-30-02",
+"rel": "relied_on",
+"to": "R-MARKET-ODDS"
+},
+{
+"from": "D-30-02",
+"rel": "used",
+"to": "D-30-01"
+},
+{
+"from": "D-30-03",
+"rel": "in",
+"to": "round30"
+},
+{
+"from": "D-30-03",
+"rel": "relied_on",
+"to": "R-CHECKER-SEAT"
+},
+{
+"from": "D-30-03",
+"rel": "relied_on",
+"to": "R-DEPTH"
+},
+{
+"from": "D-30-03",
+"rel": "used",
+"to": "D-30-01"
 },
 {
 "from": "REQ-008",
