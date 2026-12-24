@@ -656,7 +656,7 @@ Version 6.0 keeps every stage of 5.0. It adds three roles and upgrades seven (se
 |---|---|---|
 | Lanes searched without a list of records to find | 20 to 55 searches per lane, 4.2% with any operator | Collection manager and the search protocol (8.8.3) |
 | English only | 1.4% of searches in another language, while many actors publish in Malay, Chinese, French or Russian | Language lane |
-| Pages before records | 32% of page fetches reached a primary record, against 77% of API downloads | Reach map and API first (8.8.4), the Data desk |
+| Pages before records | 36% of page fetches reached a primary record, against 81% of API downloads | Reach map and API first (8.8.4), the Data desk |
 | Overstated first drafts | 43% to 56% of checked items not a clean match | Quote the record, depth ladder (8.8.1) |
 | One origin counted twice | 4.8% of claims cite two different sites | Circular-reporting check in the verifier |
 | Settled predictions left open | P5-61 stayed open 23 days after the answer was on file | Early-score sweep (`tools/early_yes.py`) |
@@ -1096,7 +1096,7 @@ Nothing from version 5.4 is removed. A "kept" row runs as before. An "upgraded" 
 |---|---|---|---|---|---|
 | 1 | Questions for each lane | The brief lists questions and answer specs (6.6 step 3) | The Collection manager turns each question into requirements: what must be known, the marks it would leave, the exact record that would show it, where that record lives on the reach map, and the language | Upgraded | Military collection planning. Lanes searched 20 to 55 times without a list of records to find |
 | 2 | Search queries | Free keyword searches | The search protocol (8.8.3): per requirement a record query, a local-language query when an actor does not publish in English, and a disconfirming query | Upgraded | 4.2% of 837 searches used any operator, 1.4% were not in English, 1.7% looked for disconfirming evidence |
-| 3 | Where data comes from | Pages first, an API when someone knew one | API first: read `vault/reach.json`, then the data API or the record, then the official page, then news | Upgraded | Downloads reached a primary record 77% of the time, page fetches 32% |
+| 3 | Where data comes from | Pages first, an API when someone knew one | API first: read `vault/reach.json`, then the data API or the record, then the official page, then news | Upgraded | Downloads reached a primary record 81% of the time, page fetches 36% |
 | 4 | Tool status notes | Section 8 table (FRED CSV marked bot-blocked) | Reach map: `tools/reach_test.py` over 42 primary sources, re-run each quarter. 32 open directly | Upgraded | FRED: 85 reads and 5 refusals in the record |
 | 5 | Grade of a claim | Evidence ladder T0 to T5 (4.1) | Same | Kept | It works |
 | 6 | Grade of a source | Source cards (engine/SOURCES.md) | Same, plus two marks in the claims table: reliability A (completely reliable) to F (cannot be judged) and credibility 1 (confirmed by other independent sources) to 6 (cannot be judged) | Upgraded | NATO AJP-2.1, ICD 203 sourcing standard |
