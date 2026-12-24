@@ -1,6 +1,6 @@
 # The method (from the Plan, version 5.4)
 
-Stack: Fundamentals. How the desk turns a raw question into an answer. Built 2026-12-23. The full plan, with the origin cases and the agent architecture, is at https://neetmonetary.netlify.app/PLAN.md
+Stack: Fundamentals. How the desk turns a raw question into an answer. Built 2026-12-24. The full plan, with the origin cases and the agent architecture, is at https://neetmonetary.netlify.app/PLAN.md
 
 
 ### 4.1 Evidence ladder

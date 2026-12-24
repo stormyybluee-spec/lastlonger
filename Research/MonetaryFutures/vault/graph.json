@@ -308,7 +308,7 @@
 "text": "Run all three: self-audit, Malaysia round, 2027 debt-limit watch. Asks: Round 26: Desk self-audit (scoring rule for S1 to S4 tested on 1971 to 2025, blind re-estimate, fork ledger) / Round 27: Malaysia round (curiosity questions 5 to 8 and the Malaysia set) / Round 28: 2027 debt-limit and stablecoin-law watch, predictions before 18 January 2027. Left out: ",
 "file": "vault/requests/REQ-011.md",
 "date": "2026-12-23",
-"status": "in progress",
+"status": "done",
 "left_out": []
 },
 {
@@ -25256,6 +25256,38 @@
 "status": "open"
 },
 {
+"id": "P26-01",
+"type": "prediction",
+"text": "Under the Desk's scenario rule as written by the Round 26 court (round26/DEBATE_R26.md section 6), the label for the window 1 January 2027 to 31 December 2028 is S1, dollar extension.",
+"file": "round26/prereg.json",
+"date": "2029-02-15",
+"status": "open"
+},
+{
+"id": "P26-02",
+"type": "prediction",
+"text": "At least one item on the Desk's episode list fires between 1 January 2027 and 31 December 2028: a Fed yield cap or Treasury and Fed accord, core CPI at 5.0% or more for 12 straight months or 4.0% or more for 24, real policy rate at minus 3.0 or below for 12 months or mandatory wage, price or credit controls, a late or missed Treasury payment or an auction not fully sold or a 10-year or 30-year auction tail of 6.0 basis points (or two of 5.0 within three months) or Fed purchases of 500 billion dollars of Treasuries in four weeks, a 20% fall in the Fed broad dollar index or net foreign official sales of 10% of holdings in 12 months (TIC), or Fed swap lines at 400 billion dollars or more.",
+"file": "round26/prereg.json",
+"date": "2029-01-31",
+"status": "open"
+},
+{
+"id": "P26-03",
+"type": "prediction",
+"text": "The LBMA Gold Price PM on the last London business day of 2028 is 5,300 US dollars an ounce or more.",
+"file": "round26/prereg.json",
+"date": "2028-12-29",
+"status": "open"
+},
+{
+"id": "P26-04",
+"type": "prediction",
+"text": "The US dollar's share of allocated foreign exchange reserves in IMF COFER for 2028 Q3 is at least 3.0 percentage points below its share for 2026 Q4.",
+"file": "round26/prereg.json",
+"date": "2029-01-31",
+"status": "open"
+},
+{
 "id": "P27-01",
 "type": "prediction",
 "text": "China's customs record crude oil imports from Malaysia of less than 0.50 million tonnes in December 2026.",
@@ -28264,6 +28296,126 @@
 "status": "claim-unverified"
 },
 {
+"id": "P26-001",
+"type": "price",
+"text": "Gold spot 3625.57 USD per troy ounce, intraday, OTC spot 21 Dec 2026 London afternoon, as of 2026-12-21. Court read. Down 0.9% on the day. Session low 3612.89 lowest since 2 Dec. About 35% below the January 2026 record near 5595 (Reuters) or 5608 (Desk ledger DCA-36). Gives M3 about 22.8% on the COFER basis",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-21",
+"status": "single"
+},
+{
+"id": "P26-002",
+"type": "price",
+"text": "Gold futures 3639.30 USD per troy ounce, intraday, COMEX 21 Dec 2026, as of 2026-12-21. Court read. Down 1.1%",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-21",
+"status": "single"
+},
+{
+"id": "P26-003",
+"type": "price",
+"text": "US 10-year Treasury yield 5.0 percent (above), claim, US Treasury market 21 Dec 2026, as of 2026-12-21. Court read. Reported as a near two-week high above 5%. Exact level not given. CME FedWatch 85% for a January hike as reported",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-21",
+"status": "single"
+},
+{
+"id": "P26-004",
+"type": "price",
+"text": "Kalshi Hormuz 7-day average above 60 before 2028-01-01 0.295 probability YES, intraday, Kalshi 24h, as of 2026-12-23. Lane R26B read. Bid 0.29 ask 0.30 last 0.29. Was 0.48 to 0.49 on 22 Oct 2026 (R3E-10). Basis of the 1.5 point booking",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P26-005",
+"type": "price",
+"text": "Kalshi Hormuz 7-day average above 60 before 2027-07-01 0.155 probability YES, intraday, Kalshi 24h, as of 2026-12-23. Lane R26B read. Bid 0.15 ask 0.16. About 1.76 million contracts traded. p for rule N1",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P26-006",
+"type": "price",
+"text": "Polymarket Hormuz traffic returns to normal by 2027-12-31 0.285 probability YES, intraday, Polymarket 24h, as of 2026-12-23. Lane R26B read. About 81000 USD traded over the life of the lines",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P26-007",
+"type": "price",
+"text": "Polymarket Hormuz traffic returns to normal by 2027-06-30 0.155 probability YES, intraday, Polymarket 24h, as of 2026-12-23. Lane R26B read",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P26-008",
+"type": "price",
+"text": "Polymarket Lisa Cook out as Fed governor by 2027-06-30 0.165 probability YES, intraday, Polymarket 24h, as of 2026-12-23. Lane R26B read. About 300 USD traded. Too thin to count as evidence (D-26-07). The 31 Dec 2026 line was 0.0025",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P26-009",
+"type": "price",
+"text": "Polymarket Warsh out as Fed chair by 2027-06-30 0.065 probability YES, intraday, Polymarket 24h, as of 2026-12-23. Lane R26B read. Was 0.095 on 22 Oct 2026",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P26-010",
+"type": "price",
+"text": "Polymarket US recession by end of 2027 0.305 probability YES, intraday, Polymarket 24h, as of 2026-12-23. Lane R26B read. About 77000 USD traded. Kalshi series returned no markets",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P26-011",
+"type": "price",
+"text": "Polymarket China invades Taiwan by 2027-06-30 0.043 probability YES, intraday, Polymarket 24h, as of 2026-12-23. Lane R26B read. A lower bound for rule N5. Clash before 2027 line 0.0065",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P26-012",
+"type": "price",
+"text": "USD/JPY 161.90 JPY per USD, close, Yahoo Finance 23 Dec 2026, as of 2026-12-23. Lane R26B read. High close 162.14 on 17 Dec. First close above 160 on 2 Dec",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P26-013",
+"type": "price",
+"text": "ICE BofA MOVE index 84.3 index points, close, Yahoo Finance 23 Dec 2026, as of 2026-12-23. Lane R26B read. Highest close in three months 113.6. The 120 tripwire not hit",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "P26-014",
+"type": "price",
+"text": "Gold spot 3648 USD per troy ounce, claim, OTC spot 21 Dec 2026, as of 2026-12-21. Not read by the court. Within 1% of the court's read",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-21",
+"status": "single"
+},
+{
+"id": "P26-015",
+"type": "price",
+"text": "Prediction threshold P26-03 gold 5300 USD per troy ounce, claim, LBMA last London business day of 2028, as of 2028-12-29. A threshold for a prediction. Not an observation. Near the 30% reserve line at today's reserves",
+"file": "vault/prices/observations.csv",
+"as_of": "2028-12-29",
+"status": "single"
+},
+{
 "id": "round22",
 "type": "round",
 "text": "Reserved, not yet run: Level 3 chapter, the lever",
@@ -29853,6 +30005,126 @@
 "plan_version": "5.4"
 },
 {
+"id": "D-26-01",
+"type": "decision",
+"text": "RV-10 ruling: the Desk's H0 S4 of 22 priced its own one-sign event from Db-09 (a crisis or overt repression first, then a new arrangement), not R26A's two-sign test. The S4 regime test is one arrangement item (N1 to N6) plus one stress sign (A to E with B2) in the last 24 months, one event filling both only for A and N5. The two-sign test and a stress regime line are printed beside it. The 'S4 episode occurs' line is read against a narrow list: any of A to E, or Fed swap lines at 400 billion dollars or more. Why: Db-09 names one crisis sign and then a new arrangement, and its H0 reason calls a bond accident not a tail but a reset to a new system a tail. Scoring the 22 against a stricter event would compare two different things. On the right reading history gives 6 of 28 windows and 1 of 22 since 1983. Also read: RV-10, RV-11, RV-12, RV-18, Db-09 (round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "5.4"
+},
+{
+"id": "D-26-02",
+"type": "decision",
+"text": "Treat the three blind estimates as one estimate with a persona range, averaged with the R26A history into one outside view, not stacked as independent support. Scale their S4 by 1.5 to the one-sign reading. Use an H0 blind S2 of 4.3 because EST-1 used a stale gold level. Next blind run: rule section 1 only, raw window data without labels or era splits, a fact pack that keeps the Desk's risk reasons with the odds removed, logged web queries, the Desk's own domains blocked, and one estimator from a different model family or a human. Why: The pack copied R26A's base rate and verdict and dropped the Desk's risk reasons. All three started from that base rate and their H0 S4 spread is 3 points. They are similar models reading the same pack and web pages. Also read: RV-06, RV-29, RV-30, RV-31, EST-1, EST-2, EST-3 (round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "5.4"
+},
+{
+"id": "D-26-03",
+"type": "decision",
+"text": "H0 (end 2028) odds move from S1 62, S2 15, S3 1, S4 22 to S1 76, S2 8, S3 1, S4 15. Inside view 61.9/14/1/23.1 (sized rules 0.40 to S1, Hormuz 1.5 to S4, Cook 0, Round 27 note 1 from S2 to S1). Outside view 85.9/4.3/0.5/9.3. Weights 0.4 and 0.6. Floor of 12 on H0 S4 while the debt limit and the Fed's legal status are open. Why: On the Desk's own reading history since 1983 gives about 8% a window, the long record about 9%, and the blind estimate scaled to that reading about 7.5. The Desk's own rules moved S4 up a little. Strict S2 needs gold up about 46% with buying and a 3-point fall in the dollar share, a single-digit joint chance. The overcorrection guard and three dated tails inside the window hold the move to about half the gap. Also read: RV-06, RV-13, RV-26, RV-27, RV-32 (round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "5.4"
+},
+{
+"id": "D-26-04",
+"type": "decision",
+"text": "H0 'S4 episode occurs' moves from 30 to 33 on the narrow list. The regime to episode ratio falls from 73% to 45%. H1 (45) and H2 (55) episode lines are not ruled and are flagged, because the modern narrow rate implies about 66 and 90. Why: History on the narrow list: 6 of 22 since 1983 (29% smoothed) and 12 of 28 since 1971. Blind on the narrow list about 36. Combined at 0.4 inside and 0.6 outside gives 32.8. Also read: RV-18, RV-19, RV-20, EST-1, EST-2, EST-3 (round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "5.4"
+},
+{
+"id": "D-26-05",
+"type": "decision",
+"text": "H1 (end 2035) odds move from S1 44, S2 23, S3 3, S4 30 to S1 54, S2 19, S3 3, S4 24, one third of the way to the outside view (S4 13.3, S2 11.3, S3 1.5). Why: Over nine years the pre-1983 record and tails the modern record cannot see (Fed turnover, the trust fund date, debt repricing) weigh more, so the move is a third, not a half. Also read: RV-32 (round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "5.4"
+},
+{
+"id": "D-26-06",
+"type": "decision",
+"text": "H2 (end 2050) odds move from S1 31, S2 28, S3 10, S4 31 to S1 40, S2 26, S3 8, S4 26, one third of the way to the outside view. S3 is printed as S3a energy 5 and S3b compute 3. Why: Same method as H1. S3 passes 3, so it is split as the rule says. Energy leads because a kWh is a fixed unit with meters and a compute unit needs an index rule. Also read: RV-34, EST-1, EST-2 (round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "5.4"
+},
+{
+"id": "D-26-07",
+"type": "decision",
+"text": "Fork ledger bookings to 23 December 2026: sized rules 0.40 from S4 to S1 in H0, Hormuz booked continuously at 1.5 from S1 to S4, Cook at 0, F8 on reading B (0.01) and F10 (0.03) in H1. The scorekeeper keeps one decimal. A no-break leg is booked automatically only when p comes from a market with at least 100,000 dollars traded or is set by the court, and H0 automatic moves are capped at 6 points a quarter. Why: The written rules alone justified a zero only because the one fork that broke had no size. The fair Hormuz size is 1 to 2 points (market move times the closed-minus-open gap). The Cook forward line rose, so a pass is no evidence. Thin markets can drift odds on noise. Also read: RV-08, RV-26, RV-27, RV-33 (round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "5.4"
+},
+{
+"id": "D-26-08",
+"type": "decision",
+"text": "Register the conditional rules in section 7 (e): N1 Hormuz, DL-1 debt-limit payment and DL-2 bill kink (generic, Round 28 finalises), N3 AI lending, N4 Fed bills while raising, N5 Taiwan, N6a and N6b Fed independence, N7 Malaysia licences, N8 China truce cliff, N9 S3 test, N10 gold layer test. Each has a break leg and a no-break leg with a size and a p. Why: Since October the Desk had no rules for the risks that grew most (the Iran blockade, the debt limit, AI credit, Fed bill buying, Taiwan, middle powers). Two-sided rules make the odds move on schedule whether or not anything happens. Sizes follow the one-sign rule. Also read: RV-22, RV-23, RV-24, RV-25, RV-33 (round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "5.4"
+},
+{
+"id": "D-26-09",
+"type": "decision",
+"text": "Propose PLAN 4.4a, the scenario resolution rule, for the owner's approval (section 6). Not in force. The court uses it to say what its odds mean but scores nothing under it until approved. Why: A forecast that cannot be scored cannot teach the Desk. The rule is a Level 1 Rulebook change, which needs the owner. Also read: RV-05, RV-09, RV-11, RV-12, RV-15, RV-16, RV-17, RV-19, RV-20, RV-21, RV-24, RV-25, RV-34 (round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "5.4"
+},
+{
+"id": "D-26-10",
+"type": "decision",
+"text": "Scorecard corrections: the near-certain Brier is 0.014 (27 items), not 0.051, which came from reading P5-19's 1 as 100%. Uncertain 0.220 (31), all 0.124 (58). Against markets the Desk leads only because of one thin French market. The scoring tool should flag Desk values of 0 or 1, and any per-period probability under 2 is written with one decimal. Why: Verifier recount of all prereg files matches R26B and tools/score_prereg.py. Also read: RV-01, RV-08 (round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "5.4"
+},
+{
+"id": "D-26-11",
+"type": "decision",
+"text": "No fifth scenario. Club dollar is a tag on S1 (C2 means a new freeze in the window, C2b a freeze still in force, outside the count), H0 tag at end 2028 80. S1-open and S1-club for H1 and H2 adopted in principle, numbers deferred to a lane on curiosity question 9. S3 is two labels, S3a energy and S3b compute, one odds line while 3 or less. Why: A club dollar looks like S1 on every headline measure and already holds today. The difference matters most for states with no Fed swap line, such as Malaysia, so the tag is printed beside every S1 reading. Also read: RV-16, EST-1, EST-2, EST-3 (round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "5.4"
+},
+{
+"id": "D-26-12",
+"type": "decision",
+"text": "Register four predictions: P26-01 H0 label S1 under the proposed rule (Desk 76), P26-02 at least one S4 episode on the narrow list in 2027 to 2028 (Desk 33), P26-03 LBMA gold PM at or above 5,300 dollars on the last London business day of 2028 (Desk 20), P26-04 COFER dollar share in 2028 Q3 at least 3.0 points below 2026 Q4, first prints (Desk 15). Why: None of the Desk's 127 predictions tested the scenario label, gold, or anything after 2028. These score the move itself and two legs of the S2 test. Also read: RV-32 (round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "5.4"
+},
+{
+"id": "D-26-13",
+"type": "decision",
+"text": "The scorekeeper owns the Unseen reveal calendar. H3-02 L4 (I2, yen carry trade not unwound) is recorded as provisionally right. The collapse-call base-rate table is kept out of blind packs until a matched sample of mainstream stress and calm calls is graded the same way, and it carries no weight in the odds. Sources from the collapse genre have their dated calls scored before they get weight. Why: About 12 of 20 Unseen links passed a reveal date unchecked. The call table measures one genre, not how often stress comes. Also read: RV-28 (round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "5.4"
+},
+{
+"id": "D-26-14",
+"type": "decision",
+"text": "Plain words and price diet for Round 26: six cards, no card over two money figures in the visible part or five in all, no plan or round ids in card text, glosses for Brier score, base rate, stress sign, new arrangement and swap line, neutral words on every official and every named forecaster. Why: Readers are 18-year-olds with English as a second language. Also read: RV-28 (round files, not Vault nodes)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "5.4"
+},
+{
+"id": "D-26-15",
+"type": "decision",
+"text": "Round 26's generic debt-limit rules DL-1 and DL-2 are superseded by Round 28's final rules C-R28-1a, C-R28-1b, C-R28-2 and C-R28-6, which were written after the Round 26 court and reconcile R26B's N2a and N2b. Only the Round 28 rules are booked, so nothing is counted twice. Why: The Round 26 court wrote DL-1 and DL-2 as placeholders because round28/DEBATE_R28.md did not exist yet, and said Round 28's rules would replace them",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "5.4"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -29923,6 +30195,14 @@
 "file": "vault/blocked.jsonl",
 "status": "waiting on owner",
 "url": "https://www.asnb.com.my/ (fund eligibility list) and http://stats.customs.gov.cn/ (China customs query site)"
+},
+{
+"id": "BLK-010",
+"type": "blocked_source",
+"text": "IMF tables of the dollar's share of reserves for 1995 to 1998, and the LBMA gold price page (FRED no longer serves the LBMA series). Later IMF COFER data through the IMF data API, and Reuters gold reports",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://www.imf.org/ (Annual Reports 1998 to 2000 archive) and https://www.lbma.org.uk/prices-and-data/precious-metal-prices"
 },
 {
 "id": "plan-5.4",
@@ -45508,6 +45788,26 @@
 "to": "round25"
 },
 {
+"from": "P26-01",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "P26-02",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "P26-03",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "P26-04",
+"rel": "in",
+"to": "round26"
+},
+{
 "from": "P27-01",
 "rel": "in",
 "to": "round27"
@@ -47501,6 +47801,101 @@
 "from": "P28-113",
 "rel": "in",
 "to": "round28"
+},
+{
+"from": "P26-001",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "P26-002",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "P26-002",
+"rel": "confirms",
+"to": "P26-001"
+},
+{
+"from": "P26-003",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "P26-004",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "P26-005",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "P26-006",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "P26-006",
+"rel": "confirms",
+"to": "P26-004"
+},
+{
+"from": "P26-007",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "P26-007",
+"rel": "confirms",
+"to": "P26-005"
+},
+{
+"from": "P26-008",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "P26-009",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "P26-010",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "P26-011",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "P26-012",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "P26-013",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "P26-014",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "P26-014",
+"rel": "confirms",
+"to": "P26-001"
+},
+{
+"from": "P26-015",
+"rel": "in",
+"to": "round26"
 },
 {
 "from": "D-20-01",
@@ -51623,6 +52018,471 @@
 "to": "R-DECISION-STAMP"
 },
 {
+"from": "D-26-01",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "D-26-01",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-26-01",
+"rel": "relied_on",
+"to": "R-7MOVES"
+},
+{
+"from": "D-26-01",
+"rel": "relied_on",
+"to": "R-DECISION-STAMP"
+},
+{
+"from": "D-26-01",
+"rel": "used",
+"to": "R26A-27"
+},
+{
+"from": "D-26-01",
+"rel": "used",
+"to": "R26A-28"
+},
+{
+"from": "D-26-02",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "D-26-02",
+"rel": "relied_on",
+"to": "R-INDEPENDENCE"
+},
+{
+"from": "D-26-02",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-26-03",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "D-26-03",
+"rel": "relied_on",
+"to": "R-7MOVES"
+},
+{
+"from": "D-26-03",
+"rel": "relied_on",
+"to": "R-INDEPENDENCE"
+},
+{
+"from": "D-26-03",
+"rel": "relied_on",
+"to": "R-MARKET-ODDS"
+},
+{
+"from": "D-26-03",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-26-03",
+"rel": "used",
+"to": "D-26-01"
+},
+{
+"from": "D-26-03",
+"rel": "used",
+"to": "D-26-02"
+},
+{
+"from": "D-26-03",
+"rel": "used",
+"to": "D-26-07"
+},
+{
+"from": "D-26-03",
+"rel": "used",
+"to": "D-27-12"
+},
+{
+"from": "D-26-03",
+"rel": "used",
+"to": "R26B-17"
+},
+{
+"from": "D-26-03",
+"rel": "used",
+"to": "R26B-18"
+},
+{
+"from": "D-26-03",
+"rel": "used",
+"to": "P26-001"
+},
+{
+"from": "D-26-04",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "D-26-04",
+"rel": "relied_on",
+"to": "R-7MOVES"
+},
+{
+"from": "D-26-04",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-26-04",
+"rel": "used",
+"to": "D-26-01"
+},
+{
+"from": "D-26-05",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "D-26-05",
+"rel": "relied_on",
+"to": "R-7MOVES"
+},
+{
+"from": "D-26-05",
+"rel": "relied_on",
+"to": "R-INDEPENDENCE"
+},
+{
+"from": "D-26-05",
+"rel": "used",
+"to": "D-26-01"
+},
+{
+"from": "D-26-05",
+"rel": "used",
+"to": "D-26-02"
+},
+{
+"from": "D-26-05",
+"rel": "used",
+"to": "R26B-19"
+},
+{
+"from": "D-26-06",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "D-26-06",
+"rel": "relied_on",
+"to": "R-7MOVES"
+},
+{
+"from": "D-26-06",
+"rel": "relied_on",
+"to": "R-INDEPENDENCE"
+},
+{
+"from": "D-26-06",
+"rel": "used",
+"to": "D-26-01"
+},
+{
+"from": "D-26-06",
+"rel": "used",
+"to": "D-26-02"
+},
+{
+"from": "D-26-07",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "D-26-07",
+"rel": "relied_on",
+"to": "R-MARKET-ODDS"
+},
+{
+"from": "D-26-07",
+"rel": "relied_on",
+"to": "R-LENS-PRICE-VENUE"
+},
+{
+"from": "D-26-07",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-26-07",
+"rel": "used",
+"to": "R26B-1"
+},
+{
+"from": "D-26-07",
+"rel": "used",
+"to": "R26B-4"
+},
+{
+"from": "D-26-07",
+"rel": "used",
+"to": "R26B-5"
+},
+{
+"from": "D-26-07",
+"rel": "used",
+"to": "R26B-17"
+},
+{
+"from": "D-26-07",
+"rel": "used",
+"to": "R26B-18"
+},
+{
+"from": "D-26-07",
+"rel": "used",
+"to": "R26B-19"
+},
+{
+"from": "D-26-08",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "D-26-08",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-26-08",
+"rel": "relied_on",
+"to": "R-MARKET-ODDS"
+},
+{
+"from": "D-26-08",
+"rel": "relied_on",
+"to": "R-7MOVES"
+},
+{
+"from": "D-26-08",
+"rel": "used",
+"to": "R26B-2"
+},
+{
+"from": "D-26-08",
+"rel": "used",
+"to": "R26B-8"
+},
+{
+"from": "D-26-08",
+"rel": "used",
+"to": "R26B-10"
+},
+{
+"from": "D-26-08",
+"rel": "used",
+"to": "R26B-14"
+},
+{
+"from": "D-26-08",
+"rel": "used",
+"to": "R26B-29"
+},
+{
+"from": "D-26-09",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "D-26-09",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-26-09",
+"rel": "relied_on",
+"to": "R-DECISION-STAMP"
+},
+{
+"from": "D-26-09",
+"rel": "relied_on",
+"to": "R-RULE-SWEEP"
+},
+{
+"from": "D-26-09",
+"rel": "used",
+"to": "R26A-27"
+},
+{
+"from": "D-26-10",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "D-26-10",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-26-10",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-26-10",
+"rel": "used",
+"to": "R26B-20"
+},
+{
+"from": "D-26-10",
+"rel": "used",
+"to": "R26B-21"
+},
+{
+"from": "D-26-10",
+"rel": "used",
+"to": "R26B-22"
+},
+{
+"from": "D-26-10",
+"rel": "used",
+"to": "R26B-23"
+},
+{
+"from": "D-26-10",
+"rel": "used",
+"to": "R26B-24"
+},
+{
+"from": "D-26-11",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "D-26-11",
+"rel": "relied_on",
+"to": "R-LENS-SEAT"
+},
+{
+"from": "D-26-11",
+"rel": "relied_on",
+"to": "R-LENS-ACTOR"
+},
+{
+"from": "D-26-11",
+"rel": "relied_on",
+"to": "R-NEUTRAL"
+},
+{
+"from": "D-26-11",
+"rel": "used",
+"to": "R26A-33"
+},
+{
+"from": "D-26-12",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "D-26-12",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-26-12",
+"rel": "relied_on",
+"to": "R-MARKET-ODDS"
+},
+{
+"from": "D-26-12",
+"rel": "used",
+"to": "R26B-27"
+},
+{
+"from": "D-26-12",
+"rel": "used",
+"to": "D-26-03"
+},
+{
+"from": "D-26-12",
+"rel": "used",
+"to": "D-26-04"
+},
+{
+"from": "D-26-13",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "D-26-13",
+"rel": "relied_on",
+"to": "R-UNSEEN"
+},
+{
+"from": "D-26-13",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-26-13",
+"rel": "relied_on",
+"to": "R-SRC-AISUMMARY"
+},
+{
+"from": "D-26-13",
+"rel": "used",
+"to": "R26B-25"
+},
+{
+"from": "D-26-13",
+"rel": "used",
+"to": "R26B-26"
+},
+{
+"from": "D-26-13",
+"rel": "used",
+"to": "R26A-29"
+},
+{
+"from": "D-26-13",
+"rel": "used",
+"to": "R26A-30"
+},
+{
+"from": "D-26-14",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "D-26-14",
+"rel": "relied_on",
+"to": "R-PLAIN"
+},
+{
+"from": "D-26-14",
+"rel": "relied_on",
+"to": "R-PRICE-DIET"
+},
+{
+"from": "D-26-14",
+"rel": "relied_on",
+"to": "R-NEUTRAL"
+},
+{
+"from": "D-26-15",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "D-26-15",
+"rel": "relied_on",
+"to": "R-INDEPENDENCE"
+},
+{
 "from": "REQ-008",
 "rel": "waits_on",
 "to": "BLK-001"
@@ -51666,6 +52526,11 @@
 "from": "REQ-011",
 "rel": "waits_on",
 "to": "BLK-009"
+},
+{
+"from": "REQ-011",
+"rel": "waits_on",
+"to": "BLK-010"
 }
 ]
 }

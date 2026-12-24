@@ -1,0 +1,46 @@
+[
+ {
+  "id": "P26-01",
+  "event": "Under the Desk's scenario rule as written by the Round 26 court (round26/DEBATE_R26.md section 6), the label for the window 1 January 2027 to 31 December 2028 is S1, dollar extension.",
+  "date": "2029-02-15",
+  "desk": 76,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "Two judges apply the rule to public data read on 31 January 2029, or 15 February 2029 if the World Gold Council full-year report is late. Tests in order: S3, then S4 (at least one new-arrangement item N1 to N6 and at least one stress sign A to E or B2), then S2 (four-quarter average gold share of reserves 30% or more, central bank buying 500 tonnes a year or more, and a 3-point fall in the dollar's reserve share or an official Bitcoin holding or settlement). If none passes and the dollar's share is at least 50% and twice the next, S1. An item the judges disagree on does not count. If the owner adopts a different version of the rule before 31 December 2027, that version is used. The Desk's full odds are S1 76, S2 8, S3 1, S4 15, scored with the multi-class Brier score in the round's records.",
+  "lane": "R26A",
+  "status": "open"
+ },
+ {
+  "id": "P26-02",
+  "event": "At least one item on the Desk's episode list fires between 1 January 2027 and 31 December 2028: a Fed yield cap or Treasury and Fed accord, core CPI at 5.0% or more for 12 straight months or 4.0% or more for 24, real policy rate at minus 3.0 or below for 12 months or mandatory wage, price or credit controls, a late or missed Treasury payment or an auction not fully sold or a 10-year or 30-year auction tail of 6.0 basis points (or two of 5.0 within three months) or Fed purchases of 500 billion dollars of Treasuries in four weeks, a 20% fall in the Fed broad dollar index or net foreign official sales of 10% of holdings in 12 months (TIC), or Fed swap lines at 400 billion dollars or more.",
+  "date": "2029-01-31",
+  "desk": 33,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "BLS (CPILFESL), FRED (FEDFUNDS, DTWEXBGS, SWPT, TREAST), Treasury TIC and auction results, Fed and Treasury statements, as first published. Any one item resolves YES. The rule's definitions in round26/DEBATE_R26.md section 6 govern.",
+  "lane": "R26A",
+  "status": "open"
+ },
+ {
+  "id": "P26-03",
+  "event": "The LBMA Gold Price PM on the last London business day of 2028 is 5,300 US dollars an ounce or more.",
+  "date": "2028-12-29",
+  "desk": 20,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "The LBMA Gold Price PM as published by LBMA (or its named administrator) for 29 December 2028, or the last London business day of 2028 if that date is not one. If no PM price is published that day, the AM price. At about 33,000 tonnes held by countries and today's reserves, 5,300 dollars puts gold near 30% of world reserves.",
+  "lane": "R26A",
+  "status": "open"
+ },
+ {
+  "id": "P26-04",
+  "event": "The US dollar's share of allocated foreign exchange reserves in IMF COFER for 2028 Q3 is at least 3.0 percentage points below its share for 2026 Q4.",
+  "date": "2029-01-31",
+  "desk": 15,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "IMF COFER on data.imf.org, the first published value for 2026 Q4 (expected about March 2027) and the first published value for 2028 Q3 (expected about December 2028), each rounded to two decimals. Later revisions are ignored. If the 2028 Q3 value is not published by 31 January 2029, hold open to 31 March 2029, then void.",
+  "lane": "R26A",
+  "status": "open"
+ }
+]

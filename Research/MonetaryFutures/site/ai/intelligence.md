@@ -1,6 +1,6 @@
 # Intelligence: will energy replace money? (the Desk)
 
-Stack: Intelligence. These are graded, dated findings, not settled facts. Check each as-of date and fetch current data before relying on a number. Web page: https://neetmonetary.netlify.app/#desk . Text built 2026-12-23.
+Stack: Intelligence. These are graded, dated findings, not settled facts. Check each as-of date and fetch current data before relying on a number. Web page: https://neetmonetary.netlify.app/#desk . Text built 2026-12-24.
 
 ## Scenario odds by horizon
 
@@ -8,9 +8,9 @@ S1 dollar extension, S2 neutral reserve layer, S3 energy or compute standard, S4
 
 | Horizon | S1 | S2 | S3 | S4 |
 |---|---|---|---|---|
-| H0 (now to 2028) | 62 | 15 | 1 | 22 |
-| H1 (2028 to 2035) | 44 | 23 | 3 | 30 |
-| H2 (2035 to 2050) | 31 | 28 | 10 | 31 |
+| H0 (now to 2028) | 76 | 8 | 1 | 15 |
+| H1 (2028 to 2035) | 54 | 19 | 3 | 24 |
+| H2 (2035 to 2050) | 40 | 26 | 8 | 26 |
 
 ## Thesis cards
 
@@ -78,11 +78,11 @@ They are managing who must buy it, not shrinking it. Captive demand is the chose
 ### Scenario probabilities (regime at end of horizon)
 | Horizon | S1 Dollar extension | S2 Neutral layer | S3 Energy/compute | S4 Disorderly reset |
 |---|---|---|---|---|
-| H0 now to 2028 | 62 | 15 | 1 | 22 |
-| H1 2028 to 2035 | 44 | 23 | 3 | 30 |
-| H2 2035 to 2050 | 31 | 28 | 10 | 31 |
+| H0 now to 2028 | 76 | 8 | 1 | 15 |
+| H1 2028 to 2035 | 54 | 19 | 3 | 24 |
+| H2 2035 to 2050 | 40 | 26 | 8 | 26 |
 
-Round 3 values from round3/scen.json (Round 2 had H1 45/22/3/30 and H2 32/28/10/30). H0 is unchanged at 62/15/1/22. The likeliest H0 S4 path is now an oil-shock inflation and term-premium episode with the euro periphery as the weak link, met by a Fed that hikes. The repression episode (S4-lite) sits mostly in H1. Conditional: if China's Announcement 70 lapses with no replacement on 10 Nov 2026, move 2 points from S1 to S4 in H0.
+Round 26 values (24 December 2026) from round3/scen.json, after the Desk audited itself: before, H0 was 62/15/1/22, H1 44/23/3/30 and H2 31/28/10/31. The scoring rule behind the move is a proposal waiting for the owner. Older note: Round 3 values (Round 2 had H1 45/22/3/30 and H2 32/28/10/30). H0 is unchanged at 62/15/1/22. The likeliest H0 S4 path is now an oil-shock inflation and term-premium episode with the euro periphery as the weak link, met by a Fed that hikes. The repression episode (S4-lite) sits mostly in H1. Conditional: if China's Announcement 70 lapses with no replacement on 10 Nov 2026, move 2 points from S1 to S4 in H0.
 
 ### Calibration result
 Given only the raw X post, the engine rebuilt the expert's anomaly (euros sold, not dollars) and went further: Treasury's own fund statement shows the US leg was $500M against Japan's ~$97B, and the France-Germany spread only blew out six weeks later. Verdict: the literal "Bessent sold France" is Refuted, the narrow version (cost routed onto the euro) is Plausible.
@@ -142,6 +142,15 @@ The owner shared four White House transcripts of the G20 summit at Doral, Miami,
 
 ### Round 25 in one paragraph (2026-12-23, an X post on AI chips and an AI article, with salt)
 The owner shared posts by a founder of the small chip company Deepshard ("Nvidia slowly dies, and completely custom inference silicon and compilers are coming") and investor Elad Gil's article "AI 10X acceleration in 2027". The Desk graded 28 claims. Nvidia is not dying on today's numbers, but chips that big firms design for themselves grow faster. Most dated facts in the article hold, its cyber claim is overstated, and its biggest claims are forecasts by someone who invests in the outcome. For the central question: compute is priced, borrowed against and traded in dollars, and the US now decides who may use top AI chips, even in Malaysia. That is evidence for the dollar system stretching (S1), not for compute becoming money (S3). Four new predictions: Nvidia and Broadcom results, Malaysia's data-centre law, and a new data-centre power charge.
+
+### Round 27 in one paragraph (2026-12-23, Malaysia)
+The Desk tested the Malaysia questions from its curiosity sweep. China's customs line for crude oil "from Malaysia" fell from about 12% of China's crude imports to under 1% in November 2026, in step with the US blockade of Iran and the earlier cut in Venezuelan oil. The figures are consistent with relabelled oil from both, but do not prove it. Malaysia's AI export boom is real, yet net income owed to foreign owners and lenders took about seven of every ten ringgit of the goods surplus in early 2026, part of it profit kept here to expand. Bank Negara bought gold again in 2026. About 8.2 million members withdrew from EPF in 2020 to 2022, and young workers have small balances and real pay below 2019. EPF is the government's largest single lender. Six predictions are registered, from China's December customs figure to the ringgit in 2027. No community or faith is blamed. General education, not advice.
+
+### Round 28 in one paragraph (2026-12-23, the 2027 plumbing watch)
+Three dates shape the US money pipes in early 2027: a new Congress on 3 January, the stablecoin law on 18 January, and the borrowing cap, likely reached in February or March. After that the Treasury uses special accounting steps until Congress acts, and the day it could no longer pay every bill on time is most likely late in 2027. The spare cash that softened past refills of the Treasury's account is almost gone, so the refill after a deal will draw on bank reserves. The Desk checked history: in 1979 some Treasury checks were paid late, mainly through office problems, but no fight has ended in a lasting default. Stablecoins are shrinking, so the Desk now rates them a weaker buyer of US debt than the Fed and regulated funds. Six predictions and seven "if this, then move the odds" rules were written down before 18 January. Neutral words on every party. General education, not advice.
+
+### Round 26 in one paragraph (2026-12-24, the Desk audits itself)
+The Desk checked its own record and its biggest numbers. Its near-certain forecasts have been well judged, and its middle-range ones about as good as a coin. It wrote down, for the first time, a test for deciding which of the four futures came true, and ran that test on every two-year window from 1971 to 2025: a crisis followed by a new money arrangement happened often in the 1970s but only once since 1983. Three outside forecasters, who never saw the Desk's numbers, all put the chance of a disorderly reset by 2028 far below the Desk's 22%. Because they read the same history, the court counted them as one voice and moved the Desk part of the way: the dollar road to 2028 is now 76%, the neutral gold layer 8%, energy or compute money 1% and a disorderly reset 15%. The test itself waits for the owner's approval. Famous dated calls of a dollar collapse have all missed so far. General education, not advice.
 
 ### Where everything lives
 | File | What |

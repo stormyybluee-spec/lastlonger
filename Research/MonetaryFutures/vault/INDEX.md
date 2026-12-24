@@ -6,18 +6,18 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 
 | kind | count |
 |---|---|
-| blocked_source | 9 |
+| blocked_source | 10 |
 | claim | 3031 |
-| decision | 59 |
+| decision | 74 |
 | plan_version | 1 |
-| prediction | 139 |
-| price | 292 |
+| prediction | 143 |
+| price | 307 |
 | request | 11 |
 | review | 185 |
 | round | 31 |
 | rule | 25 |
 | source | 8 |
-| links | 4347 |
+| links | 4464 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
@@ -35,6 +35,7 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 - BLK-007 (waiting on owner): Kalshi's market on when the US debt limit is raised or suspended. Ask: Open the Kalshi debt limit market and send a screenshot with the date
 - BLK-008 (waiting on owner): Counts and balances of gig workers' EPF savings, and the Khazanah Research Institute 2024 house price to income ratio by state and buyer age. Ask: Open the two Business Today pages and send the tables or numbers on gig workers' EPF balances and the KRI ratio by state
 - BLK-009 (waiting on owner): ASNB's own list of who may hold each unit trust fund, and China's original customs figures for crude oil from Malaysia. Ask: Open ASNB's fund pages and send who may hold each fund, and if you can, the China customs query for crude from Malaysia, December 2026
+- BLK-010 (waiting on owner): IMF tables of the dollar's share of reserves for 1995 to 1998, and the LBMA gold price page (FRED no longer serves the LBMA series). Ask: Open the IMF Annual Reports 1998 to 2000 and send the table of currency shares of reserves. Before 2028, check the LBMA price page opens
 
 ## Rule-change sweep: decisions to re-check
 
@@ -117,12 +118,17 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | Fed gross Treasury bill purchases in 2026 | 372.3 USD billion | fix | New York Fed operation results | 2026-12-21 | single | P28-018 |
 | Fed overnight reverse repo (domestic ON RRP) | 0.262 USD billion | fix | Federal Reserve Bank of New York via FRED RRPONTSYD | 2026-12-22 | confirmed | P28-014 |
 | Fed reverse repo with foreign official accounts | 330.7 USD billion | fix | Federal Reserve H.4.1 | 2026-12-16 | single | P28-015 |
+| Gold futures | 3639.30 USD per troy ounce | intraday | COMEX | 2026-12-21 | single | P26-002 |
+| Gold spot | 3625.57 USD per troy ounce | intraday | OTC spot | 2026-12-21 | single | P26-001 |
 | Henry Hub natural gas spot | 3.29 USD/MMBtu | assessment | EIA spot price via FRED | 2026-12-15 | single | P24-039 |
+| ICE BofA MOVE index | 84.3 index points | close | Yahoo Finance | 2026-12-23 | single | P26-013 |
 | Interest on reserve balances (IORB) | 4.15 percent | fix | Federal Reserve Board | 2026-12-22 | confirmed | P28-022 |
 | JKM LNG | 20.7 to 20.9 USD/MMBtu | assessment | JOGMEC summary of JKM | 2026-12-18 | single | P24-046 |
 | Kalshi Fed hikes 25bp at the January 2027 meeting | 0.87 probability YES | intraday | Kalshi | 2026-12-23 | single | P24-082 |
 | Kalshi Fed hikes more than 25bp at the January 2027 meeting | 0.02 probability YES | intraday | Kalshi | 2026-12-23 | single | P24-083 |
 | Kalshi Fed maintains rate at the January 2027 meeting | 0.13 probability YES | intraday | Kalshi | 2026-12-23 | single | P24-086 |
+| Kalshi Hormuz 7-day average above 60 before 2027-07-01 | 0.155 probability YES | intraday | Kalshi | 2026-12-23 | single | P26-005 |
+| Kalshi Hormuz 7-day average above 60 before 2028-01-01 | 0.295 probability YES | intraday | Kalshi | 2026-12-23 | single | P26-004 |
 | Kalshi government shutdown in 2027 | 0.57 probability YES | intraday | Kalshi | 2026-12-23 | single | P28-044 |
 | Malaysia spot power price 2024 | 43 USD per MWh | assessment | Wood Mackenzie assessment | 2024 | single | P25-028 |
 | Malaysia weighted average lifting price (crude and condensate) | 102.70 USD/bbl | assessment | DOSM petroleum statistics | 2026-Q3 | single | P27-009 |
@@ -133,12 +139,16 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | Median monthly salary and wage age all ages | 2793 MYR per month | monthly_avg | DOSM Salaries and Wages Survey | 2024 | single | P27-157 |
 | Median monthly salary and wage all ages | 2940 MYR per month | monthly_avg | DOSM Salaries and Wages Survey | 2025 | confirmed | P27-129 |
 | ON RRP offering rate | 4.00 percent | fix | Federal Reserve FOMC directive | 2026-12-22 | confirmed | P28-024 |
+| Polymarket China invades Taiwan by 2027-06-30 | 0.043 probability YES | intraday | Polymarket | 2026-12-23 | single | P26-011 |
 | Polymarket CoreWeave default before 2028 | 0.195 probability YES | intraday | Polymarket | 2026-12-23 | single | P25-011 |
 | Polymarket Fed decision in January 2027 25bp increase | 0.875 probability YES | intraday | Polymarket | 2026-12-23 | confirmed | P24-084 |
 | Polymarket Fed decision in January 2027 50bp or more increase | 0.0095 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-085 |
 | Polymarket Fed decision in January 2027 no change | 0.115 probability YES | intraday | Polymarket | 2026-12-23 | confirmed | P24-087 |
 | Polymarket Hormuz traffic returns to normal by 2027-03-31 | 0.07 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-079 |
+| Polymarket Hormuz traffic returns to normal by 2027-06-30 | 0.155 probability YES | intraday | Polymarket | 2026-12-23 | single | P26-007 |
+| Polymarket Hormuz traffic returns to normal by 2027-12-31 | 0.285 probability YES | intraday | Polymarket | 2026-12-23 | single | P26-006 |
 | Polymarket Lambda default before 2028 | 0.195 probability YES | intraday | Polymarket | 2026-12-23 | single | P25-012 |
+| Polymarket Lisa Cook out as Fed governor by 2027-06-30 | 0.165 probability YES | intraday | Polymarket | 2026-12-23 | single | P26-008 |
 | Polymarket NVIDIA Q4 FY2027 Data Center revenue above 119B | 0.956 probability YES | intraday | Polymarket | 2026-12-23 | single | P25-004 |
 | Polymarket NVIDIA Q4 FY2027 Data Center revenue above 121B | 0.865 probability YES | intraday | Polymarket | 2026-12-23 | single | P25-002 |
 | Polymarket NVIDIA Q4 FY2027 Data Center revenue above 123B | 0.755 probability YES | intraday | Polymarket | 2026-12-23 | confirmed | P25-033 |
@@ -153,7 +163,9 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | Polymarket Turkey rejoins F-35 program by 2027-06-30 | 0.36 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-080 |
 | Polymarket US announces end of Iranian blockade by 2026-12-31 | 0.017 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-078 |
 | Polymarket US lifts CAATSA sanctions on Turkey by 2026-12-31 | 0.055 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-081 |
+| Polymarket US recession by end of 2027 | 0.305 probability YES | intraday | Polymarket | 2026-12-23 | single | P26-010 |
 | Polymarket US-China-Russia nuclear deal by 2027-06-30 | 0.1065 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-077 |
+| Polymarket Warsh out as Fed chair by 2027-06-30 | 0.065 probability YES | intraday | Polymarket | 2026-12-23 | single | P26-009 |
 | Polymarket government shutdown by 20 Mar 2027 | 0.315 probability YES | intraday | Polymarket | 2026-12-23 | single | P28-046 |
 | Polymarket government shutdown by 31 Dec 2027 | 0.535 probability YES | intraday | Polymarket | 2026-12-23 | confirmed | P28-045 |
 | Polymarket open-source model ranked first on Arena by 30 Jun 2027 | 0.07 probability YES | intraday | Polymarket | 2026-12-23 | single | P25-006 |
@@ -188,6 +200,7 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | US regular gasoline retail | 3.324 USD/gal | retail_avg | EIA Gasoline and Diesel Fuel Update | 2026-12-21 | single | P24-063 |
 | US statutory debt limit | 41103996 USD million | fix | Treasury Daily Treasury Statement table IIIC | 2026-12-21 | confirmed | P28-001 |
 | USD/BRL | 5.7925 BRL per USD | fix | Federal Reserve H.10 via FRED | 2026-12-15 | single | P24-074 |
+| USD/JPY | 161.90 JPY per USD | close | Yahoo Finance | 2026-12-23 | single | P26-012 |
 | USD/MYR | 4.1845 MYR per USD | close | Bernama interbank quote | 2026-12-21 | confirmed | P24-073 |
 | USDC supply | 69.0 USD billion | fix | DefiLlama stablecoins | 2026-12-23 | single | P28-038 |
 | USDT lowest daily price in 90 days | 0.99819 USD | close | CoinGecko aggregate | 2026-10-30 | single | P28-040 |

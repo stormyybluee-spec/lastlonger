@@ -52,6 +52,15 @@ def main():
     have = {json.loads(l)["id"] for l in dpath.read_text().splitlines() if l.strip()}
     new_d = [json.loads(l) for l in section_block(debate, "a")]
     add_d = [d for d in new_d if d["id"] not in have]
+    # Inputs that are not Vault nodes (review ids, lane sections) move into the "why" text.
+    gpath = root / "vault/graph.json"
+    if gpath.exists():
+        ids = {x["id"] for x in json.loads(gpath.read_text())["nodes"]} | have | {d["id"] for d in new_d}
+        for d in add_d:
+            bad_in = [x for x in d.get("inputs", []) if x not in ids]
+            if bad_in:
+                d["inputs"] = [x for x in d["inputs"] if x in ids]
+                d["why"] = d["why"].rstrip(".") + ". Also read: " + ", ".join(bad_in) + " (round files, not Vault nodes)"
 
     # rechecks
     rpath = root / "vault/rechecks.jsonl"
