@@ -27,6 +27,17 @@ root = pathlib.Path(args[0])
 BASE = opt("--base", "https://neetmonetary.netlify.app").rstrip("/")
 DATE = opt("--date", datetime.date.today().isoformat())
 DIST = opt("--dist", None)
+
+# ---- round gate (PLAN 8.8.9, rule R-ROUND-GATE): the newest round marked "required" must pass before the site is built
+import subprocess
+gated = [json.loads(p.read_text(encoding="utf-8")) for p in root.glob("round*/ROUND.json")]
+gated = sorted(int(m["round"]) for m in gated if m.get("gate") == "required")
+if gated:
+    g = subprocess.run([sys.executable, "-I", str(root / "tools" / "round_gate.py"), str(root), "--round", str(gated[-1])], capture_output=True, text=True)
+    if g.returncode != 0:
+        print(g.stdout)
+        sys.exit(f"round gate: Round {gated[-1]} has a failed check. Fix it, or write a waiver with its reason in round{gated[-1]}/ROUND.json, then build again.")
+    print("round gate:", (g.stdout.strip().splitlines() or ["no output"])[-1])
 site = root / "site"
 out = site / "ai"
 for d in (out, out / "rulebook", out / "landscape"):

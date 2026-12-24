@@ -270,5 +270,13 @@
   "origin": "Treasury Monthly Treasury Statement table 4 (fiscaldata API), customs rows only",
   "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_4",
   "read": "2026-12-24"
+ },
+ {
+  "file": "mof_kenyataan_prabelanjawan_2027.html",
+  "bytes": 172422,
+  "sha256": "07207cdeb9ab6270c32e5b167bbcab2e77f2e7ae26c2a2f544cbe65388a3df6b",
+  "origin": "Ministry of Finance Malaysia, pre-Budget 2027 statement (Malay)",
+  "url": "https://mof.gov.my/portal/ms/berita/siaran-media/kenyataan-prabelanjawan-2027",
+  "read": "2026-12-24"
  }
 ]

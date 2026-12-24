@@ -217,6 +217,13 @@
      "title": "Adopt rule R-DISAGREE: the Desk's reasoned disagreements with markets",
      "status": "done",
      "landed": "Rule R-DISAGREE in vault/rules.json and PLAN 8.8.6, a target in 8.8.8, a disagreement line in tools/score_prereg.py, decision D-29-07, card R29-9 updated"
+    },
+    {
+     "date": "2026-12-24",
+     "id": "REQ-018",
+     "title": "Effort level and quality: build the round gate",
+     "status": "done",
+     "landed": "tools/round_gate.py (21 checks, PLAN 8.8.9), effort and cost lines in tools/agent_scorecard.py, rules R-ROUND-GATE, R-CHECKER-SEAT and R-EFFORT-LOG, decision D-29-08, round29/ROUND.json in report mode, four Round 29 claim labels fixed"
     }
    ],
    "outputs": [
@@ -617,6 +624,16 @@
      "area": "Desk",
      "title": "Rule adopted: R-DISAGREE, the Desk's reasoned disagreements with markets",
      "summary": "The owner said yes to the rule proposed in Round 29.",
+     "round": null,
+     "link": "#desk"
+    },
+    {
+     "date": "2026-12-24",
+     "end": "2026-12-24",
+     "kind": "Round",
+     "area": "Desk",
+     "title": "Round gate: checks that do not depend on the effort level (owner's yes)",
+     "summary": "The owner asked whether running at high instead of max lowers quality, and how to keep max-level quality at high.",
      "round": null,
      "link": "#desk"
     },

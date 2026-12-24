@@ -3,11 +3,11 @@
  "count": 3118,
  "by_status": {
   "confirmed": 1767,
-  "plausible": 813,
+  "plausible": 814,
   "speculative": 87,
   "refuted": 25,
-  "unverified": 75,
-  "other": 351
+  "unverified": 76,
+  "other": 349
  },
  "claims": [
   {
@@ -20133,7 +20133,7 @@
    "id": "R29B-29",
    "claim": "The claim that top forecasters were \"about 30 percent better\" than intelligence analysts with classified data rests on one 2013 newspaper column. The data are not public, and fewer than 20% of the 139 questions of that year had closed when it was written",
    "tier": "T3",
-   "status": "single",
+   "status": "plausible (single source. Status word corrected by the round gate on 24 December 2026, was \"single\")",
    "source": "https://forum.effectivealtruism.org/posts/JQaeuuWiFfXCGDKNp/comparing-superforecasting-and-the-intelligence-community",
    "source_date": "n/a",
    "as_of": "2013-11",
@@ -20198,7 +20198,7 @@
   {
    "id": "R29C-06",
    "claim": "EU Regulation 2024/1183 requires each member state to offer at least one certified digital identity wallet by the end of 2026. In September 2026, 24 of 27 were expected to miss it",
-   "tier": "T1 via T3",
+   "tier": "T3 (set by the round gate on 24 December 2026, was \"T1 via T3\": the regulation text was not read, the source read is a news report, R-DEPTH)",
    "status": "confirmed (secondary)",
    "source": "https://www.euronews.com/2026/09/16/eu-digital-wallet-24-of-27-members-will-miss-the-deadline",
    "source_date": "2026-09-16",
@@ -20364,7 +20364,7 @@
    "id": "R29C-21",
    "claim": "Malaysia's Finance Ministry pre-Budget 2027 statement says 22 million people received SARA of 100 ringgit",
    "tier": "T1",
-   "status": "confirmed (search summary of the ministry page, exact words not read)",
+   "status": "confirmed (the ministry page was read on 24 December 2026 after the round gate flagged it, copy in records/mof_kenyataan_prabelanjawan_2027.html)",
    "source": "https://mof.gov.my/portal/ms/berita/siaran-media/kenyataan-prabelanjawan-2027",
    "source_date": "2026",
    "as_of": "2026",
@@ -20386,7 +20386,7 @@
    "id": "R29C-23",
    "claim": "One report (The Edge) put Budget 2027's Brent assumption at 78 dollars, against 85 dollars in other reports (R24B-40)",
    "tier": "T3",
-   "status": "unresolved (conflict)",
+   "status": "unverified (two reports conflict, 78 against 85 dollars. Status word corrected by the round gate on 24 December 2026, was \"unresolved (conflict)\")",
    "source": "https://theedgemalaysia.com/node/820285",
    "source_date": "2026-10-13",
    "as_of": "2026-10",

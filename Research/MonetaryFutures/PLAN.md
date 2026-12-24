@@ -16,6 +16,7 @@ This file is the backend. It is written so that any future AI (or human) can pic
 2c. If the question is about hidden intent, a secret deal, who owns or controls something, or "who is really behind X", switch on Unseen mode (section 4.7). Read Case 3 (section 2C) first. An inferred claim is never written as a fact.
 2d. If the question involves a price shock, a supply change, sanctions or "who knew first", run the five lenses in section 4.8 (whose seat, what kind of actor, two markets, where and when the price is set, who knows first). Read Case 4 (section 2D) first. Fiction and unfetched AI search answers are hypotheses, never facts.
 2e. Before any search, read section 8.8 (deep collection, version 6.0): the reach map (`vault/reach.json`), the search protocol (8.8.3) and the proof checks (8.8.5). When a round has market-priced events, apply R-DISAGREE (8.8.6).
+2f. Open each round with `round<N>/ROUND.json` and close it with the round gate (8.8.9): `python3 -I tools/round_gate.py . --round N --record`. Fix every FAIL or waive it in writing, and copy the printed Effort line into the log entry. Helpers that check work run on the main loop's model at high effort or above (R-CHECKER-SEAT).
 3. Pick a tier (Quick, Standard or Full) and run the process in section 6, using the role prompts in `engine/ROLES.md`. Write lane files, debate files, a reloop file, rebuild the ledger, update the site, update section 10 (round log) of this file.
 4. Rules that never change:
    - Owner style rule: never use em-dashes or semicolons in prose written for the owner.
@@ -1198,6 +1199,9 @@ Two lessons. Reachable is not the same as fresh: the DBnomics copy of the IMF re
 | R-SCORECARD | An agent scorecard every round, for the round's time window | round |
 | R-OPEN-SOURCE-ETHICS | Legal open sources only. No hacking, pretexting, block workarounds, tracking of private persons, or material non-public information | source, search |
 | R-DISAGREE | Added on 24 December 2026 by the owner's yes (REQ-017). Each round with market-priced events looks for at least two predictions where the Desk has a written reason to differ from the market by 10 points or more, with the evidence that would prove it wrong (field `why_differ`), or says none was found. No disagreement without a reason | new-prediction |
+| R-ROUND-GATE | Added on 24 December 2026 by the owner's yes (REQ-018). A round closes only when `tools/round_gate.py` passes (8.8.9). A check that cannot pass needs a written waiver with its reason in the round's ROUND.json. From Round 30 the site build stops while the newest required round fails | round-close |
+| R-CHECKER-SEAT | Added on 24 December 2026 (REQ-018). Helpers that check work (verifiers, red teams, cold readers, blind estimators, the court) run on the same model as the main loop at high effort or above, or the main loop does the check itself. Smaller models only for mechanical jobs such as downloads | helper-model |
+| R-EFFORT-LOG | Added on 24 December 2026 (REQ-018). Each round records its effort levels, helpers and token cost from `tools/agent_scorecard.py`, in ROUND.json and as an Effort line in its log entry, so quality can be compared across effort levels. Model names are not stored | round-close |
 Process rules carry forward-only scopes (search, scoring, new-prediction), so the rule-change sweep (8.6) does not flag rulings they cannot change. A pre-registered prediction is never rewritten. The ten older decisions the new rules do touch were re-checked on 24 December 2026 (`vault/rechecks.jsonl`). All hold, and D-27-04 gains support from the new mass balance check.
 
 ### 8.8.7 Ethics boundary (all in one place)
@@ -1222,9 +1226,46 @@ Process rules carry forward-only scopes (search, scoring, new-prediction), so th
 | Agents over their search budget | 14 of 68 | None | Agent scorecard |
 | Settled predictions left open after a round | 5 on 24 December | 0 | `tools/early_yes.py` |
 | Reasoned disagreements with the market (R-DISAGREE, from 24 December 2026) | 1 of 19 scored market-priced items differed by 10 points or more | At least two per round with market-priced events, or "none found" | `tools/score_prereg.py` (disagreement line) |
+| Rounds closed with the round gate passing (R-ROUND-GATE, from Round 30) | Round 29, checked after the round: 16 of 21 passed, 3 failed (search targets), 2 not applicable | Every round, or each failure waived in writing | `tools/round_gate.py` |
+| Checking helpers on another model or below high effort (R-CHECKER-SEAT) | 23 of 67 helpers ran on a smaller model at medium effort, 15 November to 23 December 2026, including the verifiers of Rounds 18, 20, 21, 23, 24, 25, 27 and 28 | 0 | `tools/round_gate.py` (helpers.checker-seats) |
+| Rounds with effort and token cost logged (R-EFFORT-LOG) | Round 29 only, added after the round | Every round | `tools/agent_scorecard.py` (Effort line) |
 First reading, 24 December 2026 (the resolution pass, 15 searches, a small sample): operators 26.7%, other languages 33.3%, disconfirming 6.7%, primary records 8 of 9 downloads, 9 of the 24 predictions due on 31 December found already settled (`engine/scorecards/RESOLUTION_2026-12-24.md`).
 Round 29 reading (24 December 2026, tools/agent_scorecard.py for the round's window, one orchestrator, 48 searches): operators 0% (missed), other languages 14.6% (7 searches, Chinese, Japanese, Korean and Malay), disconfirming 2.1% (missed), downloads that reached a primary record 15 of 21 (71%, met), claims at depth D2 or D3 66% (met), T0 claims with no URL 0 after two fixes (met), checked numbers not a clean match 0 of 40 (met, but checked by the same agent), search budget about 45, used 48 (missed by 3), settled predictions left open 1 (P21-05, a NO held to its window end by R-EARLY-SCORE).
 
+
+### 8.8.9 The round gate: checks that do not depend on the effort level (24 December 2026, REQ-018)
+Why: the owner picks an effort level for each session (low, medium, high, xhigh or max). The session log of 15 November to 24 December 2026 shows what the level changes: thinking per step was 1.9 seconds at medium, 1.6 at high and 9.3 at max, and about twice as many tokens were written per step at max as at high. It does not show that a higher level keeps the rules better. Round 29 ran at max and still missed three search targets, and its red team found 17 problems. A check done in the agent's head can be thinned or skipped at a lower level. A check done by a tool cannot.
+
+How it runs:
+1. When a round starts, write `round<N>/ROUND.json`: round, request, started (UTC), gate "required", search_budget, local_languages (languages of actors who do not publish in English).
+2. When it closes, set ended, write resolution_pass (one line on the early-yes leads), then run `python3 -I tools/round_gate.py . --round N --record`.
+3. Fix every FAIL. A check that cannot pass gets a waiver with its reason in ROUND.json. The waiver is printed next to the check, never hidden.
+4. Copy the printed Effort line into the round's log entry (R-EFFORT-LOG).
+5. `tools/build_ai_pack.py` runs the gate for the newest round marked "required" and stops the site build while a check fails.
+
+| Check | What it reads | Passes when |
+|---|---|---|
+| manifest | ROUND.json | Every field present, times in UTC |
+| request | vault/requests | The request is stored and linked to the round |
+| records | records/INDEX.json | Every record copy is there and its checksum matches |
+| verify | VERIFY_R<N>.md | 10 or more numbers rechecked, under 30% not a clean match (8.8.8) |
+| redteam | REDTEAM_R<N>.md | Nine or more voices (section 4), every finding answered |
+| claims | lanes/*.md | Every claim has a status word, T0 claims have a URL, T0 and T1 claims are at depth D2 or D3 (R-DEPTH), half or more of all claims at D2 or D3 |
+| predictions | prereg.json | Every field present, ids start with P<N>-, chances from 0 to 100 |
+| disagree | prereg.json | R-DISAGREE: two reasoned gaps of 10 points or more, or a written "none found" |
+| resolution | `tools/early_yes.py`, ROUND.json | The leads were checked and the pass is written down |
+| cards | r<N>_data.json | Price diet (8.6), no em dash, en dash or semicolon |
+| wiring | build_site, index.html, build_quarters | The cards show on the Desk page and the quarter page links them |
+| plan-log | PLAN.md section 10 | A dated entry with a Summary line |
+| effort-log | PLAN.md, the session log | An Effort line (R-EFFORT-LOG) |
+| vault | `tools/build_vault.py` | 0 re-check flags and 0 warnings |
+| privacy | the published files | None of the owner's sentences from the round's requests appear on the site or in the AI pack |
+| searches (five checks) | the session log through `tools/agent_scorecard.py` | Operators 25% or more, disconfirming 10% or more, at least one search in each declared language, 65% or more of fetches and downloads reach a primary record, searches within the budget |
+| helpers.checker-seats | the session log | R-CHECKER-SEAT: no checking helper on another model or below high effort |
+
+Owner's option, not a rule: run rounds at high, and switch to max once, between phases, for choosing the questions and for the red team. Each switch makes one step slower and costlier, because the conversation is read into the cache again. The level xhigh sits between high and max.
+
+First reading (Round 29, report mode, run after the round on 24 December 2026): 16 passed, 3 failed, 2 not applicable. The failures were search operators (0 of 48), disconfirming searches (1 of 48) and the search budget (48 against 45), all three already recorded as missed in 8.8.8. On its first run the gate also failed the claims check: four claim labels in Round 29 broke the claim rules. They were fixed the same day (section 10, "Round gate").
 ---
 
 ## 9. Continuous mode
@@ -1586,6 +1627,7 @@ Proposed (owner's yes or no): rule R-DISAGREE, at least two reasoned Desk calls 
 Version 6.0 cost check (section 8.8): for this round's window the whole round used about 231k output tokens and 552k fresh input tokens (27.4M cached reads), inline. The added 6.0 work was not separated from the rest, so the estimate of 60k to 200k more tokens per round is neither confirmed nor refuted. Targets in 8.8.8: four met, three missed (operators, disconfirming searches, the search budget).
 Lessons: (1) A figure between survey years is an estimate. Say so, and re-check it at the next vintage before calling anything a record. (2) Search results lag official records by weeks. For any rule or law, read the register first. (3) Searches with operators and disconfirming searches were planned but not run. The search protocol needs a per-question checklist that is ticked, not only a plan.
 Open: Mongolia's payments, the full text of the 401(k) rule, the Malaysian names on the Entity List of 22 December, Budget 2027's Brent figure, and how much foreign demand lowers the rate on all US debt. The next questions N1 to N8 are in QUESTIONS_R29.md.
+Effort: main loop max on 143 steps (thinking 7.1 s a step, 44% of 0.25M written tokens were thinking), no helpers. Token cost about 17 dollars at the main model's list rate: writing 30%, re-reading the conversation 42%, cache writes 28%. Added after the round by the round gate (REQ-018).
 
 ### Rule adopted (2026-12-24): R-DISAGREE, the Desk's reasoned disagreements with markets
 Summary: The owner said yes to the rule proposed in Round 29. From now on, each round with market-priced events looks for at least two predictions where the Desk has a written reason to differ from the market by 10 points or more, or says none was found. It is the fastest honest way to learn whether the Desk has real skill.
@@ -1593,3 +1635,12 @@ Request: REQ-017 (kept whole in vault/requests/REQ-017.md), a reply to the Round
 What changed: rule R-DISAGREE in vault/rules.json and section 8.8.6, with scope new-prediction, so no earlier ruling is re-opened. A target row in 8.8.8 and a pointer in quick-start step 2e. tools/score_prereg.py now prints a separate Brier score for scored items where the Desk and the market differ by 10 points or more, and lists the open ones. Predictions written under the rule carry a why_differ field: the reason and the evidence that would prove the Desk wrong. Card R29-9 and its table now say the rule is in force.
 First reading: of 19 scored items with a market price, 1 differed by 10 points or more (P5-72, Desk 70, market 90.5, outcome NO: Desk 0.490 against market 0.819). 3 open items do (P24-10, P28-01, P5-46). Round 29 had no market-priced items, so the rule first applies in the next round that has them.
 Guard: no disagreement without a reason (red team RT-11). Old predictions are never rewritten.
+
+### Round gate (2026-12-24): checks that do not depend on the effort level (owner's yes)
+Summary: The owner asked whether running at high instead of max lowers quality, and how to keep max-level quality at high. The session log answered part of it: max thinks about four to six times longer per step, but the weaker stretches came more from helpers on a smaller model in checking seats. The owner said yes to a round gate, a tool that fails a round when a check was skipped, whatever the effort level.
+Request: REQ-018 (kept in vault/requests/REQ-018.md, with model names removed). Decision D-29-08.
+What the log showed (15 November to 24 December 2026): thinking per step 1.9 seconds at medium, 1.6 at high, 9.3 at max. Tokens written per step about 1,450, 865 and 1,850. Part of the medium stretch ran on a different main model, so medium against high is not a clean comparison. 23 of 67 helpers ran on a smaller model at medium effort, including the verifiers of eight rounds. In the high month the helpers were about two thirds of the token cost (about 181 of 264 dollars at list prices), and re-reading the long conversation was the largest part of each step's cost. Round 29 ran at max with no helpers, and its red team still found 17 problems.
+What changed: `tools/round_gate.py` (21 checks, 8.8.9). Effort and cost lines in `tools/agent_scorecard.py`, with models labelled A, B and C. Rules R-ROUND-GATE, R-CHECKER-SEAT and R-EFFORT-LOG (8.8.6), three target rows (8.8.8) and quick-start step 2f. `tools/build_ai_pack.py` stops the site build while the newest required round fails. `round29/ROUND.json` was written after the round, in report mode.
+First reading: Round 29 passed 16 checks, failed 3 (search operators 0 of 48, disconfirming searches 1 of 48, 48 searches against a budget of 45, all already recorded as missed) and 2 did not apply. The gate also found four claim labels in Round 29 that broke the claim rules. Fixed the same day: R29C-21 now quotes the Finance Ministry page, which was read and copied (D3), R29C-06 was set to T3 because the regulation text was not read, and two status words were corrected (R29B-29, R29C-23).
+Owner's option, not a rule: run at high, and switch to max once, between phases, for choosing the questions and for the red team.
+Guard: a waiver is allowed, but it is printed next to the check with its reason and recorded in ROUND.json. Model names are not stored in the repository.

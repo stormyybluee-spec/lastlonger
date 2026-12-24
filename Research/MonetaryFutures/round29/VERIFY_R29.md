@@ -67,7 +67,7 @@ All 40 recomputed numbers match the records. Three wording problems were fixed b
 
 | check | result |
 |---|---|
-| SARA reaching 22 million people | From a search summary of the Finance Ministry page. The exact words were not read, so the claim was set to D1 with no quote |
+| SARA reaching 22 million people | match. First from a search summary of the Finance Ministry page, so the claim was set to D1 with no quote. The round gate flagged it on 24 December 2026, the page was then read: "22 juta rakyat menerima SARA RM100" (records/mof_kenyataan_prabelanjawan_2027.html). Now D3 |
 | Petronas dividend of 32 billion ringgit for 2027 | Matches the budget claim on file (R24B-40). The report used is secondary |
 | Brent assumption 85 or 78 dollars | Unresolved conflict. Left open |
 | EU wallets 24 of 27 expected to miss | One news report (Euronews). Not checked against a Commission list |

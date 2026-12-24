@@ -348,5 +348,19 @@
   "landed": "Rule R-DISAGREE in vault/rules.json and PLAN 8.8.6, a target in 8.8.8, a disagreement line in tools/score_prereg.py, decision D-29-07, card R29-9 updated",
   "left_out": [],
   "status": "done"
+ },
+ {
+  "id": "REQ-018",
+  "date": "2026-12-24",
+  "title": "Effort level and quality: build the round gate",
+  "asks": [
+   "Does running at a lower effort level lower the quality of the output",
+   "How to keep max-level quality while running at high",
+   "Build the round gate, add effort and cost lines to the scorecard, and add rules R-CHECKER-SEAT and R-EFFORT-LOG"
+  ],
+  "rounds": [],
+  "landed": "tools/round_gate.py (21 checks, PLAN 8.8.9), effort and cost lines in tools/agent_scorecard.py, rules R-ROUND-GATE, R-CHECKER-SEAT and R-EFFORT-LOG, decision D-29-08, round29/ROUND.json in report mode, four Round 29 claim labels fixed",
+  "left_out": [],
+  "status": "done"
  }
 ]

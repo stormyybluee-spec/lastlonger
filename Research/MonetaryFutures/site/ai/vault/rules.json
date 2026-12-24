@@ -571,5 +571,47 @@
   ],
   "changes": [],
   "status": "in force"
+ },
+ {
+  "id": "R-ROUND-GATE",
+  "name": "A round closes only when tools/round_gate.py passes. A check that cannot pass needs a written waiver with its reason in the round's ROUND.json. From Round 30 the site build stops while the newest required round fails",
+  "where": "PLAN 8.8.9",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "round-close"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-CHECKER-SEAT",
+  "name": "Helpers that check work (verifiers, red teams, cold readers, blind estimators, the court) run on the same model as the main loop at high effort or above, or the main loop does the check itself. Smaller models only for mechanical jobs such as downloads",
+  "where": "PLAN 8.8.6",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "helper-model"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-EFFORT-LOG",
+  "name": "Each round records its effort levels, helpers and token cost from tools/agent_scorecard.py, in ROUND.json and as an Effort line in its log entry, so quality can be compared across effort levels. Model names are not stored",
+  "where": "PLAN 8.8.6",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "round-close"
+  ],
+  "changes": [],
+  "status": "in force"
  }
 ]

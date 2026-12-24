@@ -385,6 +385,15 @@
 "left_out": []
 },
 {
+"id": "REQ-018",
+"type": "request",
+"text": "Effort level and quality: build the round gate. Asks: Does running at a lower effort level lower the quality of the output / How to keep max-level quality while running at high / Build the round gate, add effort and cost lines to the scorecard, and add rules R-CHECKER-SEAT and R-EFFORT-LOG. Left out: ",
+"file": "vault/requests/REQ-018.md",
+"date": "2026-12-24",
+"status": "done",
+"left_out": []
+},
+{
 "id": "SRC-004A",
 "type": "source",
 "text": "YouTube video transcript, \"the real fourth sector\" https://www.youtube.com/watch?v=LMiadHKsf64&list=PLgImx0ljoCnaMY68IrUegAX7gqf0kFEsM&index=38",
@@ -763,6 +772,30 @@
 "id": "R-DISAGREE",
 "type": "rule",
 "text": "Each round with market-priced events looks for at least two predictions where the Desk has a written reason to differ from the market by 10 points or more, with the evidence that would prove it wrong (field why_differ), or says none was found. No disagreement without a reason",
+"file": "PLAN 8.8.6",
+"since": "2026-12-24",
+"version": "6.0"
+},
+{
+"id": "R-ROUND-GATE",
+"type": "rule",
+"text": "A round closes only when tools/round_gate.py passes. A check that cannot pass needs a written waiver with its reason in the round's ROUND.json. From Round 30 the site build stops while the newest required round fails",
+"file": "PLAN 8.8.9",
+"since": "2026-12-24",
+"version": "6.0"
+},
+{
+"id": "R-CHECKER-SEAT",
+"type": "rule",
+"text": "Helpers that check work (verifiers, red teams, cold readers, blind estimators, the court) run on the same model as the main loop at high effort or above, or the main loop does the check itself. Smaller models only for mechanical jobs such as downloads",
+"file": "PLAN 8.8.6",
+"since": "2026-12-24",
+"version": "6.0"
+},
+{
+"id": "R-EFFORT-LOG",
+"type": "rule",
+"text": "Each round records its effort levels, helpers and token cost from tools/agent_scorecard.py, in ROUND.json and as an Effort line in its log entry, so quality can be compared across effort levels. Model names are not stored",
 "file": "PLAN 8.8.6",
 "since": "2026-12-24",
 "version": "6.0"
@@ -15404,7 +15437,7 @@
 "type": "claim",
 "text": "The claim that top forecasters were \"about 30 percent better\" than intelligence analysts with classified data rests on one 2013 newspaper column. The data are not public, and fewer than 20% of the 139 questions of that year had closed when it was written",
 "file": "round29/lanes/R29B-owners.md",
-"status": "single",
+"status": "plausible (single source. Status word corrected by the round gate on 24 December 2026, was \"single\")",
 "as_of": "2013-11"
 },
 {
@@ -15572,7 +15605,7 @@
 "type": "claim",
 "text": "Malaysia's Finance Ministry pre-Budget 2027 statement says 22 million people received SARA of 100 ringgit",
 "file": "round29/lanes/R29C-plans.md",
-"status": "confirmed (search summary of the ministry page, exact words not read)",
+"status": "confirmed (the ministry page was read on 24 December 2026 after the round gate flagged it, copy in records/mof_kenyataan_prabelanjawan_2027.html)",
 "as_of": "2026"
 },
 {
@@ -15588,7 +15621,7 @@
 "type": "claim",
 "text": "One report (The Edge) put Budget 2027's Brent assumption at 78 dollars, against 85 dollars in other reports (R24B-40)",
 "file": "round29/lanes/R29C-plans.md",
-"status": "unresolved (conflict)",
+"status": "unverified (two reports conflict, 78 against 85 dollars. Status word corrected by the round gate on 24 December 2026, was \"unresolved (conflict)\")",
 "as_of": "2026-10"
 },
 {
@@ -31296,6 +31329,14 @@
 "id": "D-29-07",
 "type": "decision",
 "text": "Rule R-DISAGREE is adopted on the owner's yes (REQ-017) and is in force for new predictions: each round with market-priced events looks for at least two predictions where the Desk has a written reason to differ from the market by 10 points or more, records the reason and the evidence that would prove it wrong in a why_differ field, or says none was found. Why: Proof of signal: on 19 scored market-priced items the Desk's lead is inside chance, and only 1 of them (P5-72) differed by 10 points or more. Near-copies of market odds would need about 615 items to show skill. The red team's guard (RT-11) stays: no disagreement without a reason",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-29-08",
+"type": "decision",
+"text": "Build the round gate (tools/round_gate.py, 21 checks) and adopt rules R-ROUND-GATE, R-CHECKER-SEAT and R-EFFORT-LOG on the owner's yes (REQ-018). The gate is required from Round 30. Round 29, checked after the fact in report mode, passed 16 checks, failed 3 (search operators, disconfirming searches, search budget, all already recorded as missed) and 2 did not apply. The first run also found four Round 29 claim labels that broke the claim rules, fixed the same day. Why: The session log of 15 November to 24 December 2026 shows that the effort level changes thinking per step (1.6 seconds at high, 9.3 at max) but not the rules a round must meet. A check done in the agent's head can be thinned or skipped at a lower level, a check done by a tool cannot. 23 of 67 helpers ran on a smaller model at medium effort, including the verifiers of eight rounds, and helpers were about two thirds of the token cost in the high month",
 "file": "vault/decisions.jsonl",
 "date": "2026-12-24",
 "plan_version": "6.0"
@@ -54567,6 +54608,31 @@
 "from": "D-29-07",
 "rel": "used",
 "to": "D-29-04"
+},
+{
+"from": "D-29-08",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "D-29-08",
+"rel": "relied_on",
+"to": "R-ROUND-GATE"
+},
+{
+"from": "D-29-08",
+"rel": "relied_on",
+"to": "R-CHECKER-SEAT"
+},
+{
+"from": "D-29-08",
+"rel": "relied_on",
+"to": "R-EFFORT-LOG"
+},
+{
+"from": "D-29-08",
+"rel": "relied_on",
+"to": "R-DEPTH"
 },
 {
 "from": "REQ-008",

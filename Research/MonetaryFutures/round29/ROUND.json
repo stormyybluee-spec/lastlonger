@@ -1,0 +1,84 @@
+{
+ "round": 29,
+ "request": "REQ-016",
+ "started": "2026-12-24T05:37:45Z",
+ "ended": "2026-12-24T06:21:15Z",
+ "gate": "report",
+ "note": "Written after the round closed, when the gate was built (REQ-018). Report mode shows what the gate would have caught. It never blocks a build.",
+ "search_budget": 45,
+ "local_languages": [
+  "Chinese",
+  "Japanese",
+  "Korean",
+  "Malay"
+ ],
+ "resolution_pass": "24 December 2026: tools/early_yes.py read 81 open predictions. One is settled (P21-05, NO) and held to its window end on 31 January 2027 by R-EARLY-SCORE (PLAN 8.8.8, Round 29 reading)",
+ "waivers": [],
+ "measured": {
+  "at": "2026-12-24T06:58:41Z",
+  "window": [
+   "2026-12-24T05:37:45Z",
+   "2026-12-24T06:21:15Z"
+  ],
+  "searches": 48,
+  "operators": 0,
+  "disconfirming": 1,
+  "non_english": 7,
+  "primary": 21,
+  "reached": 24,
+  "helpers": [],
+  "effort": [
+   {
+    "main": {
+     "steps": 143,
+     "out": 253875,
+     "thinking": 112591,
+     "in": 290,
+     "read": 35278657,
+     "w1h": 592046,
+     "w5m": 0,
+     "think_ms": 1019858,
+     "units": 843538,
+     "by_effort": {
+      "max": 143
+     },
+     "model": "A"
+    },
+    "helpers": {
+     "units": 0,
+     "agents": 0,
+     "by_effort": {}
+    },
+    "usd": {
+     "main": 16.9,
+     "helpers_upper_bound": 0.0
+    },
+    "shares_pct": {
+     "writing": 30,
+     "re_reading": 42,
+     "cache_writes_1h": 28,
+     "cache_writes_5m": 0,
+     "fresh_input": 0
+    }
+   }
+  ],
+  "effort_lines": [
+   "Effort: main loop max on 143 steps (thinking 7.1 s a step, 44% of 0.25M written tokens were thinking), no helpers. Token cost about 17 dollars at the main model's list rate: writing 30%, re-reading the conversation 42%, cache writes 28%."
+  ]
+ },
+ "gate_result": {
+  "at": "2026-12-24T06:58:41Z",
+  "mode": "report",
+  "passed": 16,
+  "failed": [
+   "searches.operators",
+   "searches.disconfirming",
+   "searches.budget"
+  ],
+  "waived": [],
+  "not_applicable": [
+   "disagree",
+   "helpers.checker-seats"
+  ]
+ }
+}
