@@ -141,7 +141,7 @@
    "bytes": 224,
    "seconds": 0.4,
    "result": "limited",
-   "note": "Answered REQUEST_NOT_PROCESSED: the no-key daily cap. A free BLS key would lift it (ask the owner first)",
+   "note": "Answered REQUEST_NOT_PROCESSED: the no-key daily cap, shared by everyone on this machine's network. A BLS key cannot be saved as a network secret here (BLS reads it from the request address or body, not a header). Read BLS series through FRED instead (PLAN 8.8.4).",
    "tested": "2026-12-24"
   },
   "cftc-cot": {
@@ -189,7 +189,7 @@
    "bytes": 58,
    "seconds": 0.2,
    "result": "blocked",
-   "note": "Needs a free account token (ask the owner before adding keys)",
+   "note": "Needs a free account token. Asked on 24 December 2026: the owner chose not to add one. Do not ask again unless the owner raises it (PLAN 8.8.4).",
    "tested": "2026-12-24"
   },
   "kalshi": {
