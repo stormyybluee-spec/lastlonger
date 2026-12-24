@@ -313,5 +313,28 @@
    "P20-20 (the IEA's Q1 2027 balance) needs the owner's browser"
   ],
   "status": "done"
+ },
+ {
+  "id": "REQ-016",
+  "date": "2026-12-24",
+  "title": "Ten or more untapped questions from the whole stack on the owner's thesis: who pays for a universal income, the world's collateral, Musk on money, and the 2030 plans",
+  "asks": [
+   "Read the whole stack again (evidence, Landscape, Rulebook)",
+   "Ask ten or more questions the stack has not tapped, on universal high income, collateral, Musk's view that money will matter less, the credit market and the 2030 plans",
+   "Find expert-level data for each and connect dots the stack has not connected",
+   "Keep going until curiosity is satisfied"
+  ],
+  "rounds": [
+   "round29"
+  ],
+  "landed": "Round 29: round29/QUESTIONS_R29.md (14 questions, belief checks B1 to B4, next questions), three lane files with 87 claims, VERIFY_R29.md, REDTEAM_R29.md, 34 records with checksums, 14 Desk cards and 8 tables, predictions P29-01 to P29-08, decisions D-29-01 to D-29-06, the Fed wealth correction to Rounds 2 and 21",
+  "left_out": [
+   "Helper agents were not started (the orchestrator ran the round alone)",
+   "Mongolia's mining-backed payments of 2010 to 2012 were not found",
+   "The full text of the 401(k) rule and the Malaysian names on the Entity List of 22 December were not read",
+   "How much foreign demand lowers the interest rate on all US debt was not measured",
+   "Searches with operators and separate disconfirming searches were mostly not run (scorecard: 0% and 2.1%)"
+  ],
+  "status": "done"
  }
 ]

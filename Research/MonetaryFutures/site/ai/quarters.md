@@ -4,7 +4,7 @@ Built 2026-12-24 from the Desk's dated records (the Plan log, the request index 
 
 ## 2027 Q1 (January to March 2027), coming next
 
-Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the quarter and not yet scored: 30.
+Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the quarter and not yet scored: 33.
 
 ### Predictions due
 
@@ -23,6 +23,7 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 | P20-19 | 2027-01-31 | 85 | Bank Negara Malaysia holds the OPR at 2.75% at its first Monetary Policy Committee meeting of 2027 (scheduled for 21 January, as reported) |
 | P21-05 | 2027-01-31 | 50 | The top 1% share of US corporate equities and mutual fund shares held directly by households (outside retirement accounts) is 51.0% or higher in 2026:Q3 |
 | P27-01 | 2027-01-31 | 70 | China's customs record crude oil imports from Malaysia of less than 0.50 million tonnes in December 2026. |
+| P29-02 | 2027-02-16 | 85 | The Labor Department's final rule 'Fiduciary Duties in Selecting Designated Investment Alternatives' (91 FR 81280, 10 December 2026) takes effect on 16 February 2027 without a court order staying it and without a Federal Register notice delaying it. |
 | P21-08 | 2027-02-20 | 55 | Five platform firms' self-filed federal lobbying spending for 2026 is higher than for 2025 (USD 76.94 million as computed on 2026-12-01) |
 | P21-02 | 2027-02-28 | 80 | BLS first estimate of the Q4 2026 nonfarm business labor share, due 2027-02-04, is below 53.5% |
 | P27-02 | 2027-02-28 | 70 | DOSM's first published full-year figure for Malaysia's 2026 primary income account shows a deficit of RM115.0 billion or more. |
@@ -39,11 +40,13 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 | P25-04 | 2027-03-31 | 35 | Between 24 December 2026 and 31 March 2027, the Energy Commission (Suruhanjaya Tenaga), the ministry in charge of energy, or TNB first publishes an official tariff schedule, order or decision that gives a number and a start date for either the raised connected load charge on booked power, or a separate electricity rate or surcharge for data centres or for the ultra high voltage category. |
 | P27-05 | 2027-03-31 | 75 | EPF's net contributions (contributions minus withdrawals) for calendar year 2026 are RM60 billion or more. |
 | P28-01 | 2027-03-31 | 75 | On or before 31 March 2027, the Treasury Secretary announces, by letter to Congress or press release, that extraordinary measures have started or will start, with a start date on or before 31 March 2027. Extraordinary measures means steps such as a "debt issuance suspension period" for the Civil Service Retirement fund or a suspension of new investment of the federal employees' G Fund. A suspension of State and Local Government Series (SLGS) sales alone does not count. |
+| P29-01 | 2027-03-31 | 85 | BEA's first published estimate for 2026 Q4 shows the US balance on primary income below zero (seasonally adjusted, the quarter alone). |
+| P29-04 | 2027-03-31 | 90 | In the Fed's Distributional Financial Accounts for 2026 Q4, the top 1% share of US household net worth is 29.5% or less. |
 | P5-58 | 2027-03-31 | 70 | INSEE's first estimate of the 2026 deficit is at or above 5.3% of GDP |
 
 ## 2026 Q4 (October to December 2026)
 
-Requests in: 15. Rounds and updates out: 40. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 15.
+Requests in: 16. Rounds and updates out: 41. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 15.
 
 ### Inputs
 
@@ -64,6 +67,7 @@ Requests in: 15. Rounds and updates out: 40. Predictions scored: 70, Brier 0.131
 | 2026-12-24 | REQ-013 | Apply the browsing chat's return note (eight blocked sources) | done |
 | 2026-12-24 | REQ-014 | A quarter menu beside Desk and Landscape, to track inputs and outputs by quarter | done |
 | 2026-12-24 | REQ-015 | Study how expert information hunters work, review the Desk's agents, and upgrade the stack with old and new listed side by side | done |
+| 2026-12-24 | REQ-016 | Ten or more untapped questions from the whole stack on the owner's thesis: who pays for a universal income, the world's collateral, Musk on money, and the 2030 plans | done |
 
 ### Outputs
 
@@ -109,6 +113,7 @@ Requests in: 15. Rounds and updates out: 40. Predictions scored: 70, Brier 0.131
 | 2026-12-24 | Rule change (Plan) | Plan upgrade to version 6.0: deep collection, the agent review, old and new stack side by side | The Desk studied how expert information hunters work and reviewed its own 68 agents (837 searches, 3,031 claims, 70 scored predictions). |
 | 2026-12-24 | Update (Desk) | Scoring pass: nine of the 31 December predictions were already settled | Using the version 6.0 method, the Desk checked the 24 predictions due on 31 December a week early and scored the 9 that official records already settle: the ECB rate rise, the Trump and Xi meeting in Miami, three IMF reserve-share items, France's 49.3 and... |
 | 2026-12-24 | Round (Desk) | Round 26: the Desk audits itself | The Desk audited itself: a written rule for judging the four futures, history from 1971 tested, a blind re-estimate, and the 2028 odds moved to 76/8/1/15. |
+| 2026-12-24 | Round (Desk) | Round 29: who pays for a universal income, fourteen untapped questions | The owner asked for ten or more untapped questions on who pays for a universal high income, the world's collateral, Musk on money and the 2030 plans. |
 
 ### Predictions due
 

@@ -203,6 +203,13 @@
      "title": "Study how expert information hunters work, review the Desk's agents, and upgrade the stack with old and new listed side by side",
      "status": "done",
      "landed": "Plan version 6.0 (section 8.8, 6.1c, 6.2, 6.6, 4.6, 8), engine/ROLES.md version 6.0 cards, 14 rules in vault/rules.json, tools/reach_test.py, tools/agent_scorecard.py, tools/early_yes.py, engine/scorecards/ (agent review and resolution pass), 9 predictions scored"
+    },
+    {
+     "date": "2026-12-24",
+     "id": "REQ-016",
+     "title": "Ten or more untapped questions from the whole stack on the owner's thesis: who pays for a universal income, the world's collateral, Musk on money, and the 2030 plans",
+     "status": "done",
+     "landed": "Round 29: round29/QUESTIONS_R29.md (14 questions, belief checks B1 to B4, next questions), three lane files with 87 claims, VERIFY_R29.md, REDTEAM_R29.md, 34 records with checksums, 14 Desk cards and 8 tables, predictions P29-01 to P29-08, decisions D-29-01 to D-29-06, the Fed wealth correction to Rounds 2 and 21"
     }
    ],
    "outputs": [
@@ -605,6 +612,16 @@
      "summary": "The Desk audited itself: a written rule for judging the four futures, history from 1971 tested, a blind re-estimate, and the 2028 odds moved to 76/8/1/15.",
      "round": 26,
      "link": "#r26host"
+    },
+    {
+     "date": "2026-12-24",
+     "end": "2026-12-24",
+     "kind": "Round",
+     "area": "Desk",
+     "title": "Round 29: who pays for a universal income, fourteen untapped questions",
+     "summary": "The owner asked for ten or more untapped questions on who pays for a universal high income, the world's collateral, Musk on money and the 2030 plans.",
+     "round": 29,
+     "link": "#r29host"
     }
    ],
    "rounds": [
@@ -634,7 +651,8 @@
     25,
     26,
     27,
-    28
+    28,
+    29
    ],
    "scored": {
     "n": 70,
@@ -733,7 +751,7 @@
      "event": "Freddie Mac 30-year fixed rate above 7.00% on the last survey of 2026"
     }
    ],
-   "due_next": 30
+   "due_next": 33
   },
   {
    "key": "2027-Q1",
@@ -826,6 +844,12 @@
      "date": "2027-01-31",
      "desk": 70,
      "event": "China's customs record crude oil imports from Malaysia of less than 0.50 million tonnes in December 2026."
+    },
+    {
+     "id": "P29-02",
+     "date": "2027-02-16",
+     "desk": 85,
+     "event": "The Labor Department's final rule 'Fiduciary Duties in Selecting Designated Investment Alternatives' (91 FR 81280, 10 December 2026) takes effect on 16 February 2027 without a court order staying it and without a Federal Register notice delaying it."
     },
     {
      "id": "P21-08",
@@ -924,13 +948,25 @@
      "event": "On or before 31 March 2027, the Treasury Secretary announces, by letter to Congress or press release, that extraordinary measures have started or will start, with a start date on or before 31 March 2027. Extraordinary measures means steps such as a \"debt issuance suspension period\" for the Civil Service Retirement fund or a suspension of new investment of the federal employees' G Fund. A suspension of State and Local Government Series (SLGS) sales alone does not count."
     },
     {
+     "id": "P29-01",
+     "date": "2027-03-31",
+     "desk": 85,
+     "event": "BEA's first published estimate for 2026 Q4 shows the US balance on primary income below zero (seasonally adjusted, the quarter alone)."
+    },
+    {
+     "id": "P29-04",
+     "date": "2027-03-31",
+     "desk": 90,
+     "event": "In the Fed's Distributional Financial Accounts for 2026 Q4, the top 1% share of US household net worth is 29.5% or less."
+    },
+    {
      "id": "P5-58",
      "date": "2027-03-31",
      "desk": 70,
      "event": "INSEE's first estimate of the 2026 deficit is at or above 5.3% of GDP"
     }
    ],
-   "due_next": 13
+   "due_next": 14
   }
  ]
 }

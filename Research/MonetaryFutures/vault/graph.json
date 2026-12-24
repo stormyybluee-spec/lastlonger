@@ -128,6 +128,12 @@
 "file": "round28"
 },
 {
+"id": "round29",
+"type": "round",
+"text": "Round 29 brief: untapped questions on who pays for a universal income, the world's collateral, Musk on money, and \"2030\"",
+"file": "round29"
+},
+{
 "id": "round3",
 "type": "round",
 "text": "Round 3 Debate Court: cross-examination and final rulings",
@@ -352,6 +358,21 @@
 "Helper agents were not started for the study (the orchestrator ran it alone)",
 "The Wayback capture index and GDELT do not connect from this machine, so the Archivist's first run waits for the owner's browser",
 "P20-20 (the IEA's Q1 2027 balance) needs the owner's browser"
+]
+},
+{
+"id": "REQ-016",
+"type": "request",
+"text": "Ten or more untapped questions from the whole stack on the owner's thesis: who pays for a universal income, the world's collateral, Musk on money, and the 2030 plans. Asks: Read the whole stack again (evidence, Landscape, Rulebook) / Ask ten or more questions the stack has not tapped, on universal high income, collateral, Musk's view that money will matter less, the credit market and the 2030 plans / Find expert-level data for each and connect dots the stack has not connected / Keep going until curiosity is satisfied. Left out: Helper agents were not started (the orchestrator ran the round alone) / Mongolia's mining-backed payments of 2010 to 2012 were not found / The full text of the 401(k) rule and the Malaysian names on the Entity List of 22 December were not read / How much foreign demand lowers the interest rate on all US debt was not measured / Searches with operators and separate disconfirming searches were mostly not run (scorecard: 0% and 2.1%)",
+"file": "vault/requests/REQ-016.md",
+"date": "2026-12-24",
+"status": "done",
+"left_out": [
+"Helper agents were not started (the orchestrator ran the round alone)",
+"Mongolia's mining-backed payments of 2010 to 2012 were not found",
+"The full text of the 401(k) rule and the Malaysian names on the Entity List of 22 December were not read",
+"How much foreign demand lowers the interest rate on all US debt was not measured",
+"Searches with operators and separate disconfirming searches were mostly not run (scorecard: 0% and 2.1%)"
 ]
 },
 {
@@ -1798,7 +1819,7 @@
 "type": "claim",
 "text": "Top 1% held a record 32.5% of US net worth in Q2 2026",
 "file": "round1/lanes/L4-labor-ai-uhi.md",
-"status": "Plausible (verify DFA)",
+"status": "Refuted by revision in Round 29 (the Fed rebuilt the data on 18 December 2026, see R29B-01 and D-29-01. Was: Plausible (verify DFA))",
 "as_of": "2026-10-22"
 },
 {
@@ -3062,7 +3083,7 @@
 "type": "claim",
 "text": "Top 1% share of US net worth was 31.7% in Q3 2025, a record since 1989, and 32.5% in Q2 2026",
 "file": "round11/lanes/R11B-arguments.md",
-"status": "Plausible (press reports of DFA, verify vintage)",
+"status": "Refuted by revision in Round 29 (the Fed rebuilt the data on 18 December 2026, see R29B-01 and D-29-01. Was: Plausible (press reports of DFA, verify vintage))",
 "as_of": "2026-Q2"
 },
 {
@@ -9598,7 +9619,7 @@
 "type": "claim",
 "text": "From 2019 Q4 to 2026 Q2 US household net worth rose $78.1T. Top 10% took 67.5%, top 1% 35.4%, bottom 50% 3.1%",
 "file": "round2/lanes/R2E-rivals-intime.md",
-"status": "Confirmed",
+"status": "Refuted by revision in Round 29 (the Fed rebuilt the data on 18 December 2026, see R29B-01 and D-29-01. Was: Confirmed)",
 "as_of": "2026-06-30"
 },
 {
@@ -9606,7 +9627,7 @@
 "type": "claim",
 "text": "Top 0.1% wealth share rose from 12.4% (2019 Q4) to 15.0% (2026 Q2). Bottom 50% from 1.7% to 2.3%",
 "file": "round2/lanes/R2E-rivals-intime.md",
-"status": "Confirmed",
+"status": "Refuted by revision in Round 29 (the Fed rebuilt the data on 18 December 2026, see R29B-01 and D-29-01. Was: Confirmed)",
 "as_of": "2026-06-30"
 },
 {
@@ -10798,7 +10819,7 @@
 "type": "claim",
 "text": "Fed DFA Q2 2026: top 1% hold 32.5% of net worth and 50.9% of equities and mutual funds, bottom 50% hold 2.3% and 0.6%",
 "file": "round21/lanes/R21A-claims.md",
-"status": "confirmed",
+"status": "Refuted by revision in Round 29 (the Fed rebuilt the data on 18 December 2026, see R29B-01 and D-29-01. Was: confirmed)",
 "as_of": "2026-06-30"
 },
 {
@@ -10942,7 +10963,7 @@
 "type": "claim",
 "text": "Fed DFA 2026:Q2: top 1% hold 50.9% of corporate equities and mutual fund shares, bottom 50% hold 0.6%",
 "file": "round21/lanes/R21B-panel.md",
-"status": "confirmed",
+"status": "Refuted by revision in Round 29 (the Fed rebuilt the data on 18 December 2026, see R29B-01 and D-29-01. Was: confirmed)",
 "as_of": "2026 Q2"
 },
 {
@@ -10950,7 +10971,7 @@
 "type": "claim",
 "text": "Fed DFA 2026:Q2: top 1% hold 32.5% of net worth, bottom 50% hold 2.3%",
 "file": "round21/lanes/R21B-panel.md",
-"status": "confirmed",
+"status": "Refuted by revision in Round 29 (the Fed rebuilt the data on 18 December 2026, see R29B-01 and D-29-01. Was: confirmed)",
 "as_of": "2026 Q2"
 },
 {
@@ -14856,6 +14877,702 @@
 "file": "round28/lanes/R28A-plumbing.md",
 "status": "claim-unverified",
 "as_of": "not known"
+},
+{
+"id": "R29A-01",
+"type": "claim",
+"text": "Foreigners held 1,106.5 billion dollars of US currency at the end of Q3 2026 (Fed Z.1, rest of the world)",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R29A-02",
+"type": "claim",
+"text": "The 3-month Treasury bill rate averaged 4.12% in November 2026",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed",
+"as_of": "2026-11"
+},
+{
+"id": "R29A-03",
+"type": "claim",
+"text": "Paying no interest on paper dollars held abroad saves the US about 46 billion dollars a year at the November 2026 bill rate (1,106.5B x 4.12%)",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed (arithmetic)",
+"as_of": "2026-11"
+},
+{
+"id": "R29A-04",
+"type": "claim",
+"text": "Net US customs receipts were 77.0 billion dollars in fiscal 2024, 194.87 billion in fiscal 2025 and 173.22 billion in fiscal 2026",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R29A-05",
+"type": "claim",
+"text": "Net customs receipts were negative in May (-0.04B), June (-25.56B) and July 2026 (-8.55B), the months of refunds after the IEEPA ruling of 20 February 2026 (R23B-12)",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed",
+"as_of": "2026-07-31"
+},
+{
+"id": "R29A-06",
+"type": "claim",
+"text": "Net customs receipts were 39.12 billion dollars in October and November 2026, against 62.11 billion a year earlier",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed",
+"as_of": "2026-11-30"
+},
+{
+"id": "R29A-07",
+"type": "claim",
+"text": "An NBER study estimates 94% pass-through of the 2025 tariffs to US buyers",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed (as estimate)",
+"as_of": "2025"
+},
+{
+"id": "R29A-08",
+"type": "claim",
+"text": "Caroline Freund's study finds foreign sellers absorbed 47% of the 2025 tariff burden and US importers 53%",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed (as estimate)",
+"as_of": "2025"
+},
+{
+"id": "R29A-09",
+"type": "claim",
+"text": "The Kiel Institute finds foreign firms absorbed about 4% of the 2025 tariffs and 96% passed through",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed (secondary)",
+"as_of": "2025"
+},
+{
+"id": "R29A-10",
+"type": "claim",
+"text": "A BIS Bulletin of December 2026 says estimates place about two thirds to three quarters of stablecoin holdings outside the US",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed",
+"as_of": "2026"
+},
+{
+"id": "R29A-11",
+"type": "claim",
+"text": "Euroclear has paid about 8 billion euros in five windfall contributions since July 2024, the latest 1.4 billion in August 2026",
+"file": "round29/lanes/R29A-fence.md",
+"status": "plausible (sources differ, 6.6B by mid-2026 in another)",
+"as_of": "2026-08"
+},
+{
+"id": "R29A-12",
+"type": "claim",
+"text": "The EU agreed in December 2025 a 90 billion euro loan to Ukraine for 2026 to 2027 funded by EU borrowing, instead of the reparations loan from Russian assets",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed (secondary)",
+"as_of": "2025-12-19"
+},
+{
+"id": "R29A-13",
+"type": "claim",
+"text": "The US-Ukraine Reconstruction Investment Fund has 150 million dollars of seed money (75M from DFC, matched by Ukraine) and approved its first investment on 25 March 2026",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed",
+"as_of": "2026-03-25"
+},
+{
+"id": "R29A-14",
+"type": "claim",
+"text": "US net primary income was +257.9 billion dollars in 2017, -68.7 billion in 2024, -47.6 billion in 2025 and -60.4 billion in Q1 to Q3 2026",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R29A-15",
+"type": "claim",
+"text": "US net primary income was negative in 11 of the 12 quarters from 2023 Q4 to 2026 Q3. Before that the only negative quarter since 1999 (where the FRED copy starts) was 2001 Q3",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R29A-16",
+"type": "claim",
+"text": "The US current account deficit was 1,198.6 billion dollars in 2024 (4.1% of GDP), 1,177.1 billion in 2025 (3.8%) and 834.0 billion in Q1 to Q3 2026 (about 3.4% of GDP)",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R29A-17",
+"type": "claim",
+"text": "The US net international investment position was -23.18 trillion dollars at the end of Q3 2026, from -22.43 trillion at the end of Q2",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R29A-18",
+"type": "claim",
+"text": "Japan's 550 billion dollar pledge splits cash 50/50 until Japan recovers principal and interest (with guarantee fees), then 90% to the US and 10% to Japan",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed",
+"as_of": "2025-09"
+},
+{
+"id": "R29A-19",
+"type": "claim",
+"text": "Japan's first pledge projects (17 February 2026) were an Ohio gas plant (33B dollars), a Texas oil export site (2.1B) and a Georgia synthetic diamond plant (0.6B), about 36B in all",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed (secondary)",
+"as_of": "2026-02-17"
+},
+{
+"id": "R29A-20",
+"type": "claim",
+"text": "Mitsubishi UFJ Research (November 2026): Japan's pledge is about 20% advanced by project size but about 2% by signed co-financing",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed",
+"as_of": "2026-11"
+},
+{
+"id": "R29A-21",
+"type": "claim",
+"text": "Korea's 350 billion dollar pledge is 200 billion in cash, paid by capital calls of at most 20 billion a year, plus 150 billion in shipbuilding cooperation. Korea may ask to change timing or size if its currency market is under stress",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed",
+"as_of": "2025-11-14"
+},
+{
+"id": "R29A-22",
+"type": "claim",
+"text": "Korea's pledge splits profit 50/50 until Korea recovers principal and interest, then 90% to the US. The first projects (October 2026) are Texas power (about 22.3B dollars) and eight large reactors (120B)",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed (secondary)",
+"as_of": "2026-10"
+},
+{
+"id": "R29A-23",
+"type": "claim",
+"text": "Aristotle's Athenian Constitution (24) says the tribute, taxes and allies' contributions maintained more than 20,000 people, including 6,000 jurymen",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed",
+"as_of": "5th century BC"
+},
+{
+"id": "R29A-24",
+"type": "claim",
+"text": "Thucydides gives Athenian tribute of 600 talents in 431 BC. The tribute quota lists suggest about 400",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed (scholarly dispute)",
+"as_of": "431 BC"
+},
+{
+"id": "R29A-25",
+"type": "claim",
+"text": "Augustus's Res Gestae (15) counts \"a little more than two hundred thousand\" plebs receiving public grain in his thirteenth consulship (2 BC)",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed",
+"as_of": "2 BC"
+},
+{
+"id": "R29A-26",
+"type": "claim",
+"text": "Rome's grain dole was supplied mainly from Egypt, Sicily and North Africa. The Vandals took Carthage on 19 October 439, cutting the African supply",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed (secondary)",
+"as_of": "439"
+},
+{
+"id": "R29A-27",
+"type": "claim",
+"text": "Macau's gaming tax was 34.87 billion patacas of 41.27 billion of public revenue in January to April 2026 (84%), and close to 86% in the first half",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed (secondary, Finance Services Bureau data)",
+"as_of": "2026-04-30"
+},
+{
+"id": "R29A-28",
+"type": "claim",
+"text": "Macau pays 10,000 patacas a year to each eligible permanent resident and 6,000 to each non-permanent resident (2026), every year since 2008",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed (secondary)",
+"as_of": "2026"
+},
+{
+"id": "R29A-29",
+"type": "claim",
+"text": "Macau had 40,069,360 visitor arrivals in 2025, 72.4% from mainland China, and gross gaming revenue of 247.4 billion patacas (+9.1%)",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed (secondary, DSEC data)",
+"as_of": "2025"
+},
+{
+"id": "R29A-30",
+"type": "claim",
+"text": "The Marshall Islands pays about 200 dollars per citizen each quarter (about 800 a year) from the Compact Trust Fund, filled mainly by US payments under the Compact of Free Association",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed",
+"as_of": "2026"
+},
+{
+"id": "R29A-31",
+"type": "claim",
+"text": "Iran's 2010 reform paid about 45 dollars per person a month from money saved by raising energy and bread prices 2 to 9 times. Inflation cut its real value to about a third by 2015",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed (secondary)",
+"as_of": "2010 to 2015"
+},
+{
+"id": "R29A-32",
+"type": "claim",
+"text": "Norway's budget expects about 27% of central government spending in 2026 to be financed from the oil fund. Fund spending was set at 579.4 billion kroner (13.1% of mainland trend GDP)",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed",
+"as_of": "2026"
+},
+{
+"id": "R29A-33",
+"type": "claim",
+"text": "No country pays a full permanent universal income funded only by taxing citizens' work (disconfirming search, 24 December 2026)",
+"file": "round29/lanes/R29A-fence.md",
+"status": "plausible (absence)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R29A-34",
+"type": "claim",
+"text": "In this sample of eight cases, every lasting income paid to all citizens was paid from a rent outside citizens' wages (payments to groups, such as pensions and child benefits, are paid from citizens' own taxes) (tribute, provincial grain, visitors' gaming, a great power's payments, oil saved abroad, removed subsidies), and each shrank or ended when its rent did",
+"file": "round29/lanes/R29A-fence.md",
+"status": "plausible (pattern, 8 cases)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R29A-35",
+"type": "claim",
+"text": "Free inflows to the US (no interest on cash held abroad about 46B, foreign share of tariffs about 10B to 25B) total about 55B to 70B dollars a year, under 1% of a 7.86 trillion universal high income. The large inflow is borrowing (1,177B in 2025)",
+"file": "round29/lanes/R29A-fence.md",
+"status": "confirmed (arithmetic on T0)",
+"as_of": "2026"
+},
+{
+"id": "R29B-01",
+"type": "claim",
+"text": "The Fed's DFA release of 18 December 2026 incorporates the 2025 Survey of Consumer Finances (public 19 October 2026). Before it, every DFA quarter after 2022 Q3 was extrapolated",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed",
+"as_of": "2026-12-18"
+},
+{
+"id": "R29B-02",
+"type": "claim",
+"text": "In the DFA release of 18 December 2026 the top 1% held 29.1% of US net worth in Q2 2026 and 29.0% in Q3 2026. The series peak is 30.7% in 2016 Q3",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R29B-03",
+"type": "claim",
+"text": "The DFA vintage of 1 December 2026 showed the top 1% at 32.5% in Q2 2026, the series record. The record sat in extrapolated quarters (supersedes L4-28 and R11B-14)",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed",
+"as_of": "2026-06-30"
+},
+{
+"id": "R29B-04",
+"type": "claim",
+"text": "The top 0.1% share of US net worth is 12.9% in Q2 and Q3 2026 in the new release (15.0% in the old one). The new peak is 13.2% in 2021 Q4 (supersedes R2E-20)",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R29B-05",
+"type": "claim",
+"text": "The poorer half's share of US net worth is 2.4% in Q2 2026 and 2.5% in Q3 2026 in the new release (2.3% in the old one), against 3.5% in 1989 Q3",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R29B-06",
+"type": "claim",
+"text": "The top 1% share of corporate equities and mutual fund shares held directly is 46.8% in Q2 and Q3 2026 in the new release (50.9% in the old one). The new peak is 52.7% in 2018 Q4 (supersedes the Round 21 figure)",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R29B-07",
+"type": "claim",
+"text": "The top 0.1% share of directly held stocks and funds is 21.9% (25.0% in the old release), and the poorer half's 0.4% (0.6% in the old release), Q2 2026",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed",
+"as_of": "2026-06-30"
+},
+{
+"id": "R29B-08",
+"type": "claim",
+"text": "Counting defined contribution retirement accounts, the top 1% hold 40.4% of stocks, funds and those accounts, and the poorer half 1.1% (Q3 2026). Adding defined benefit pensions: 33.3% and 1.4% (replaces Round 21's \"about 43%\" and \"1.5%\")",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed (arithmetic)",
+"as_of": "2026-09-30"
+},
+{
+"id": "R29B-09",
+"type": "claim",
+"text": "From 2019 Q4 to 2026 Q2 US household net worth rose 79.6 trillion dollars (107.7T to 187.3T). The top 1% got 27.6% of the rise, the top 10% 65.4%, the poorer half 3.4% (supersedes R2E-19's 35.4%, 67.5%, 3.1%)",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed (arithmetic)",
+"as_of": "2026-06-30"
+},
+{
+"id": "R29B-10",
+"type": "claim",
+"text": "Defined contribution retirement accounts total 14.32 trillion dollars (Q3 2026). The 90th to 99th percentile hold 48.3%, the 50th to 90th 36.3%, the top 1% 11.2%, the poorer half 4.3%",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed (arithmetic)",
+"as_of": "2026-09-30"
+},
+{
+"id": "R29B-11",
+"type": "claim",
+"text": "More than 6 million children signed up for Trump Accounts by July 2026, and 1,000-dollar seeds went into more than 500,000 accounts on 4 July 2026",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed (secondary)",
+"as_of": "2026-07"
+},
+{
+"id": "R29B-12",
+"type": "claim",
+"text": "The Dells pledged 6.25 billion dollars to fund deposits for 25 million children, and the deposits arrived by 9 October 2026",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed (secondary)",
+"as_of": "2026-10-09"
+},
+{
+"id": "R29B-13",
+"type": "claim",
+"text": "SpaceX listed on Nasdaq on 12 June 2026 at 135 dollars, raised about 75 billion dollars (the largest listing on record) and closed its first day at 160.95, about 2.1 trillion in market value (answers L6-25)",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed (secondary)",
+"as_of": "2026-06-12"
+},
+{
+"id": "R29B-14",
+"type": "claim",
+"text": "The US government made 39 equity and quasi-equity deals in 38 companies, 27.7 billion dollars, from January 2025 to 1 September 2026. There is no single public ledger of them",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed",
+"as_of": "2026-09-01"
+},
+{
+"id": "R29B-15",
+"type": "claim",
+"text": "Keynes (1930) forecast living standards \"between four and eight times as high\" in a hundred years and suggested \"a fifteen-hour week\"",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed",
+"as_of": "1930"
+},
+{
+"id": "R29B-16",
+"type": "claim",
+"text": "US real GDP per person rose from 8,847 dollars (1930) to 70,021 (2025), in chained 2017 dollars, about 7.9 times",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed (arithmetic)",
+"as_of": "2025"
+},
+{
+"id": "R29B-17",
+"type": "claim",
+"text": "US manufacturing weekly hours averaged about 43.6 to 43.9 in 1930. All private employees averaged 34.4 in November 2026, and production and nonsupervisory workers 33.8 (38.2 in January 1964)",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed",
+"as_of": "2026-11"
+},
+{
+"id": "R29B-18",
+"type": "claim",
+"text": "From January 2000 to November 2026, US CPI durable goods fell 1.3% (125.3 to 123.631), services rose 127.9% (192.0 to 437.646) and electricity 145.3% (126.9 to 311.324)",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed",
+"as_of": "2026-11"
+},
+{
+"id": "R29B-19",
+"type": "claim",
+"text": "Fred Hirsch's \"positional economy\" covers goods, services and social relations that are scarce in an absolute or socially imposed sense, or crowded by wider use",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed (secondary)",
+"as_of": "1976"
+},
+{
+"id": "R29B-20",
+"type": "claim",
+"text": "Scheidel (2017) finds large falls in inequality came from mass war, revolution, state collapse or plague, and peaceful cases are rare and slow",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed (secondary)",
+"as_of": "2017"
+},
+{
+"id": "R29B-21",
+"type": "claim",
+"text": "The Gini index fell in 16 of 17 Latin American countries in the 2000s, the regional average from 0.548 to 0.488, mainly from more equal pay and government transfers",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed",
+"as_of": "late 2000s"
+},
+{
+"id": "R29B-22",
+"type": "claim",
+"text": "Inequality in Finland fell from 1850 to 1900 through inclusive growth, without a violent shock (Bengtsson and co-authors)",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed (secondary)",
+"as_of": "1850 to 1900"
+},
+{
+"id": "R29B-23",
+"type": "claim",
+"text": "Romanos I's laws (922, 934) gave peasants first rights to buy land and let those who sold land in the famine of 927 to 928 buy it back at the sale price. Enforcement was weak, and the laws were repeated for about 60 years",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed (secondary)",
+"as_of": "922 to 934"
+},
+{
+"id": "R29B-24",
+"type": "claim",
+"text": "The Kansei-era debt edict of 1789 cancelled debts owed by shogunal retainers to rice brokers. Lenders then held back, and the shogunate set up a lending office for the brokers. The amount was not confirmed",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed (secondary, Japanese)",
+"as_of": "1789"
+},
+{
+"id": "R29B-25",
+"type": "claim",
+"text": "Turchin's \"wealth pump\": when pay grows more slowly than output per worker, the extra wealth flows to economic elites",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed (secondary)",
+"as_of": "2023"
+},
+{
+"id": "R29B-26",
+"type": "claim",
+"text": "On 19 market-priced predictions the Desk's Brier score is 0.084 against the market's 0.093. The gap per item is -0.0092 with a standard error of 0.0187 (t = -0.49). About 615 predictions would be needed to show such a gap with 80% power",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed (arithmetic)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R29B-27",
+"type": "claim",
+"text": "Without P5-72 the Desk would trail the market by 0.0086 per item on the other 18. Only 6 of 19 differed from the market by 5 points or more, and the Desk won 2 of those 6",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed (arithmetic)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R29B-28",
+"type": "claim",
+"text": "The Good Judgment Project won both seasons of IARPA's ACE tournament and was 35% to 72% more accurate than other research teams",
+"file": "round29/lanes/R29B-owners.md",
+"status": "confirmed (secondary)",
+"as_of": "2011 to 2015"
+},
+{
+"id": "R29B-29",
+"type": "claim",
+"text": "The claim that top forecasters were \"about 30 percent better\" than intelligence analysts with classified data rests on one 2013 newspaper column. The data are not public, and fewer than 20% of the 139 questions of that year had closed when it was written",
+"file": "round29/lanes/R29B-owners.md",
+"status": "single",
+"as_of": "2013-11"
+},
+{
+"id": "R29C-01",
+"type": "claim",
+"text": "UN resolution A/RES/70/1, the 2030 Agenda, was adopted on 25 September 2015 without a vote at the 4th plenary meeting",
+"file": "round29/lanes/R29C-plans.md",
+"status": "confirmed",
+"as_of": "2015-09-25"
+},
+{
+"id": "R29C-02",
+"type": "claim",
+"text": "The UN and the World Economic Forum signed a Strategic Partnership Framework on 13 June 2019. The framework says it is not intended to be legally binding",
+"file": "round29/lanes/R29C-plans.md",
+"status": "confirmed",
+"as_of": "2019-06-13"
+},
+{
+"id": "R29C-03",
+"type": "claim",
+"text": "More than 400 civil society organisations and 40 international networks objected to the UN and World Economic Forum agreement",
+"file": "round29/lanes/R29C-plans.md",
+"status": "confirmed (secondary)",
+"as_of": "2019"
+},
+{
+"id": "R29C-04",
+"type": "claim",
+"text": "The UN SDG Report 2026: of 139 targets with trend data, 36% are on track or making moderate progress, 49% too slowly, and 15% have regressed below 2015 baselines",
+"file": "round29/lanes/R29C-plans.md",
+"status": "confirmed",
+"as_of": "2026"
+},
+{
+"id": "R29C-05",
+"type": "claim",
+"text": "The SDSN Sustainable Development Report 2026 finds no SDG on track for 2030 and 16% of targets on course",
+"file": "round29/lanes/R29C-plans.md",
+"status": "confirmed (secondary)",
+"as_of": "2026"
+},
+{
+"id": "R29C-06",
+"type": "claim",
+"text": "EU Regulation 2024/1183 requires each member state to offer at least one certified digital identity wallet by the end of 2026. In September 2026, 24 of 27 were expected to miss it",
+"file": "round29/lanes/R29C-plans.md",
+"status": "confirmed (secondary)",
+"as_of": "2026-09"
+},
+{
+"id": "R29C-07",
+"type": "claim",
+"text": "The FSB's 2026 progress report says the G20's end-2027 cross-border payment targets are unlikely to be met. Retail payments arriving within a business day fell to 59.8% in 2026 from 67.3% in 2025 and 74% in 2023",
+"file": "round29/lanes/R29C-plans.md",
+"status": "confirmed (figures secondary)",
+"as_of": "2026"
+},
+{
+"id": "R29C-08",
+"type": "claim",
+"text": "PJM's capacity auction for 2028/2029 (14 July 2026) cleared at the 325 dollar per megawatt-day cap, the third in a row at the cap, buying 138,318 MW, 6,831 MW short of the reliability requirement. The uncapped simulation gives 554.72",
+"file": "round29/lanes/R29C-plans.md",
+"status": "confirmed",
+"as_of": "2026-07-14"
+},
+{
+"id": "R29C-09",
+"type": "claim",
+"text": "PJM's market monitor attributed 63% of the 2025/2026 capacity price increase (9.3 billion dollars) to data centres, and in November 2026 warned of 5 to 10 billion dollars more data-centre costs on bills without reforms",
+"file": "round29/lanes/R29C-plans.md",
+"status": "confirmed (secondary)",
+"as_of": "2026-11"
+},
+{
+"id": "R29C-10",
+"type": "claim",
+"text": "US household electricity prices (CPI) rose 10.9% from November 2024 to November 2026 and 3.7% from November 2025 to November 2026",
+"file": "round29/lanes/R29C-plans.md",
+"status": "confirmed",
+"as_of": "2026-11"
+},
+{
+"id": "R29C-11",
+"type": "claim",
+"text": "The executive order \"Democratizing Access to Alternative Assets for 401(k) Investors\" was published on 12 August 2025 (90 FR 38921)",
+"file": "round29/lanes/R29C-plans.md",
+"status": "confirmed",
+"as_of": "2025-08-12"
+},
+{
+"id": "R29C-12",
+"type": "claim",
+"text": "The Labor Department's final rule \"Fiduciary Duties in Selecting Designated Investment Alternatives\" was published on 10 December 2026 (91 FR 81280) and takes effect on 16 February 2027. It gives a safe harbour for choosing plan options, including asset allocation funds that hold alternative assets",
+"file": "round29/lanes/R29C-plans.md",
+"status": "confirmed",
+"as_of": "2026-12-10"
+},
+{
+"id": "R29C-13",
+"type": "claim",
+"text": "A news search on 24 December 2026 reported no final 401(k) alternatives rule, while the Federal Register had published it on 10 December (a search against record gap)",
+"file": "round29/lanes/R29C-plans.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R29C-14",
+"type": "claim",
+"text": "The interim final rule of 19 November 2026 (91 FR 74970) requires a licence for advanced chips to Indonesia, Malaysia, Singapore, Thailand and Brazil, except for companies headquartered in the US that meet reporting rules, and restricts overseas data centres serving companies headquartered in Country Group D:5 or Macau",
+"file": "round29/lanes/R29C-plans.md",
+"status": "confirmed",
+"as_of": "2026-11-19"
+},
+{
+"id": "R29C-15",
+"type": "claim",
+"text": "On 22 December 2026 (effective 18 December) Commerce added 47 entities to the Entity List under 12 destinations including Malaysia, and modified two existing Malaysian entries",
+"file": "round29/lanes/R29C-plans.md",
+"status": "confirmed",
+"as_of": "2026-12-18"
+},
+{
+"id": "R29C-16",
+"type": "claim",
+"text": "In November 2025 Commerce cleared G42 (UAE) and Humain (Saudi Arabia) to buy up to the equivalent of 35,000 Nvidia GB300 chips each, conditional on security and reporting requirements",
+"file": "round29/lanes/R29C-plans.md",
+"status": "confirmed",
+"as_of": "2025-11"
+},
+{
+"id": "R29C-17",
+"type": "claim",
+"text": "About 500,000 top chips are needed for one gigawatt of computing (Middle East Institute)",
+"file": "round29/lanes/R29C-plans.md",
+"status": "plausible (estimate)",
+"as_of": "2026"
+},
+{
+"id": "R29C-18",
+"type": "claim",
+"text": "The Pax Silica declaration of 12 December 2025 was signed by the US, Australia, Japan, Korea, the UK, Singapore and Israel. It had 26 signatories by November 2026. Malaysia has not signed",
+"file": "round29/lanes/R29C-plans.md",
+"status": "confirmed",
+"as_of": "2026-11"
+},
+{
+"id": "R29C-19",
+"type": "claim",
+"text": "Since 14 July 2025 Malaysia requires a permit under the Strategic Trade Act 2010 to export, re-export, tranship or transit high-performance US AI chips. Imports need no permit",
+"file": "round29/lanes/R29C-plans.md",
+"status": "confirmed",
+"as_of": "2025-07-14"
+},
+{
+"id": "R29C-20",
+"type": "claim",
+"text": "No MITI statement answering the US rule of 19 November 2026 was found in a Malay-language search on 24 December 2026",
+"file": "round29/lanes/R29C-plans.md",
+"status": "plausible (absence)",
+"as_of": "2026-12-24"
+},
+{
+"id": "R29C-21",
+"type": "claim",
+"text": "Malaysia's Finance Ministry pre-Budget 2027 statement says 22 million people received SARA of 100 ringgit",
+"file": "round29/lanes/R29C-plans.md",
+"status": "confirmed (search summary of the ministry page, exact words not read)",
+"as_of": "2026"
+},
+{
+"id": "R29C-22",
+"type": "claim",
+"text": "Petronas's dividend to the government is expected to rise about 19% to 32 billion ringgit (about 7.8 billion dollars) for 2027, from about 27 billion expected for 2026, against 20 billion in Budget 2026",
+"file": "round29/lanes/R29C-plans.md",
+"status": "confirmed (secondary)",
+"as_of": "2026-10"
+},
+{
+"id": "R29C-23",
+"type": "claim",
+"text": "One report (The Edge) put Budget 2027's Brent assumption at 78 dollars, against 85 dollars in other reports (R24B-40)",
+"file": "round29/lanes/R29C-plans.md",
+"status": "unresolved (conflict)",
+"as_of": "2026-10"
 },
 {
 "id": "R3A-01",
@@ -21814,7 +22531,7 @@
 "type": "claim",
 "text": "Top 1% of US households hold 32.5% of net worth in 2026 Q2, the highest in the DFA series (top 0.1%: 15.0%)",
 "file": "round1/RELOOP.md",
-"status": "Confirmed",
+"status": "Refuted by revision in Round 29 (the Fed rebuilt the data on 18 December 2026, see R29B-01 and D-29-01. Was: Confirmed)",
 "as_of": ""
 },
 {
@@ -25543,6 +26260,70 @@
 "text": "The total supply of dollar stablecoins on 30 June 2027 is above 302.4 billion dollars, its level on 31 December 2025.",
 "file": "round28/prereg.json",
 "date": "2027-07-01",
+"status": "open"
+},
+{
+"id": "P29-01",
+"type": "prediction",
+"text": "BEA's first published estimate for 2026 Q4 shows the US balance on primary income below zero (seasonally adjusted, the quarter alone).",
+"file": "round29/prereg.json",
+"date": "2027-03-31",
+"status": "open"
+},
+{
+"id": "P29-02",
+"type": "prediction",
+"text": "The Labor Department's final rule 'Fiduciary Duties in Selecting Designated Investment Alternatives' (91 FR 81280, 10 December 2026) takes effect on 16 February 2027 without a court order staying it and without a Federal Register notice delaying it.",
+"file": "round29/prereg.json",
+"date": "2027-02-16",
+"status": "open"
+},
+{
+"id": "P29-03",
+"type": "prediction",
+"text": "A US law is signed that pays households a direct payment funded by tariff revenue (a 'tariff dividend' or 'tariff rebate'), on or before 31 December 2027.",
+"file": "round29/prereg.json",
+"date": "2027-12-31",
+"status": "open"
+},
+{
+"id": "P29-04",
+"type": "prediction",
+"text": "In the Fed's Distributional Financial Accounts for 2026 Q4, the top 1% share of US household net worth is 29.5% or less.",
+"file": "round29/prereg.json",
+"date": "2027-03-31",
+"status": "open"
+},
+{
+"id": "P29-05",
+"type": "prediction",
+"text": "By 30 June 2027, at least 14 of the 27 EU member states have a European Digital Identity Wallet available to the public.",
+"file": "round29/prereg.json",
+"date": "2027-06-30",
+"status": "open"
+},
+{
+"id": "P29-06",
+"type": "prediction",
+"text": "The UN's Sustainable Development Goals Report 2027 puts the share of measurable SDG targets that are on track or making moderate progress at 36% or less.",
+"file": "round29/prereg.json",
+"date": "2027-07-31",
+"status": "open"
+},
+{
+"id": "P29-07",
+"type": "prediction",
+"text": "Alaska's 2027 Permanent Fund Dividend, including any energy relief payment, is 1,000 dollars or more per person.",
+"file": "round29/prereg.json",
+"date": "2027-10-31",
+"status": "open"
+},
+{
+"id": "P29-08",
+"type": "prediction",
+"text": "Petronas pays, or the Malaysian government reports, a Petronas dividend to the government of at least 32 billion ringgit for 2027.",
+"file": "round29/prereg.json",
+"date": "2027-12-31",
 "status": "open"
 },
 {
@@ -30447,6 +31228,54 @@
 "plan_version": "5.4"
 },
 {
+"id": "D-29-01",
+"type": "decision",
+"text": "The Fed's Distributional Financial Accounts release of 18 December 2026 replaces the older vintage for all Desk figures. Top 1% share of net worth: 29.1% for Q2 2026 (was 32.5%, called a record) and 29.0% for Q3 2026, peak 30.7% in Q3 2016. Claims L4-28, R11B-14, R2E-19, R2E-20, R21A-36, R21B-07, R21B-08 and R-11 are marked refuted by revision, and the Round 2 and Round 21 cards are corrected with the old numbers kept in a note. Why: The Fed benchmarked the data to the 2025 Survey of Consumer Finances. Quarters after Q3 2022 had been extrapolated. The falsifiers written for L4-28 and R11B-14 (a newer vintage shows a lower figure) fired. Checked against ALFRED vintage of 1 December 2026 and the new FRED series (R29B-01 to R29B-09)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-29-02",
+"type": "decision",
+"text": "The Labor Department's final rule on alternatives in 401(k) plans is on file as published on 10 December 2026 (91 FR 81280) and effective on 16 February 2027. A news search that said no final rule existed is set aside. Why: The Federal Register API (depth D3) outranks a news search (R-API-FIRST). Prediction P29-02 tests the effective date",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-29-03",
+"type": "decision",
+"text": "Belief B3 (governments and billionaires capture the world's collateral to pay citizens a universal income) is graded not supported as an earmarked payment and supported in a looser sense as a loan: US residents spend about 1.2 trillion dollars a year more than they produce, and the world lends it. Of four readings, a mix of market flows and political promises fits best, with a strategic contest for the state-led parts. Why: No foreign money is earmarked for households. Free inflows are about 55 to 70 billion dollars a year, under 1% of a 7.86 trillion dollar universal income. Net primary income turned negative in 2024 (R29A-01 to R29A-17). Unseen mode with four readings (QUESTIONS_R29.md)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-29-04",
+"type": "decision",
+"text": "Rule R-DISAGREE is proposed and not adopted: each round with market-priced events looks for at least two predictions where the Desk has a written reason to differ from the market by 10 points or more, or says none was found. It waits for the owner's yes or no. Why: On 19 market-priced predictions the Desk's lead (0.084 against 0.093) is far inside chance (t about minus 0.49), and about 615 comparable predictions would be needed. Only 6 of 19 differed by 5 points or more (R29B-26 to R29B-29). The red team removed forced disagreement (RT-11)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-29-05",
+"type": "decision",
+"text": "P21-05 (top 1% share of directly held stocks at least 51.0% in Q3 2026, Desk 50) is settled NO by the first file that contains Q3 2026 (18 December 2026): 46.8. It is scored on or after 31 January 2027, when its window ends. Why: Its rule reads the first file that contains Q3 2026, whatever later files say. R-EARLY-SCORE forbids scoring a NO before the window ends, so the score waits even though the value is fixed",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-29-06",
+"type": "decision",
+"text": "Eight predictions registered (P29-01 to P29-08), none with a market price. P29-02 was raised from 80 to 85 before registration on the red team's advice. Why: Base rates written first (R-STATUS-QUO). Dates from the issuers' own calendars where found: Fed Z.1 on 11 March 2027. BEA had not posted its 2027 date (R-CALENDAR)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -30663,6 +31492,11 @@
 "from": "REQ-013",
 "rel": "fed",
 "to": "round28"
+},
+{
+"from": "REQ-016",
+"rel": "fed",
+"to": "round29"
 },
 {
 "from": "REQ-004",
@@ -39540,6 +40374,441 @@
 "to": "round28"
 },
 {
+"from": "R29A-01",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-02",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-03",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-04",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-05",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-06",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-07",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-08",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-09",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-10",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-11",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-12",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-13",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-14",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-15",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-16",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-17",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-18",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-19",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-20",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-21",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-22",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-23",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-24",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-25",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-26",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-27",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-28",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-29",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-30",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-31",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-32",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-33",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-34",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29A-35",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-01",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-02",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-03",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-04",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-05",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-06",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-07",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-08",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-09",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-10",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-11",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-12",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-13",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-14",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-15",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-16",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-17",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-18",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-19",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-20",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-21",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-22",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-23",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-24",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-25",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-26",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-27",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-28",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29B-29",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29C-01",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29C-02",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29C-03",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29C-04",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29C-05",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29C-06",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29C-07",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29C-08",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29C-09",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29C-10",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29C-11",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29C-12",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29C-13",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29C-14",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29C-15",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29C-16",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29C-17",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29C-18",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29C-19",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29C-20",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29C-21",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29C-22",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "R29C-23",
+"rel": "in",
+"to": "round29"
+},
+{
 "from": "R3A-01",
 "rel": "in",
 "to": "round3"
@@ -46218,6 +47487,46 @@
 "from": "P28-06",
 "rel": "in",
 "to": "round28"
+},
+{
+"from": "P29-01",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "P29-02",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "P29-03",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "P29-04",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "P29-05",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "P29-06",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "P29-07",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "P29-08",
+"rel": "in",
+"to": "round29"
 },
 {
 "from": "P5-01",
@@ -53038,6 +54347,176 @@
 "from": "D-26-17",
 "rel": "used",
 "to": "D-26-16"
+},
+{
+"from": "D-29-01",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "D-29-01",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-29-01",
+"rel": "relied_on",
+"to": "R-API-FIRST"
+},
+{
+"from": "D-29-01",
+"rel": "relied_on",
+"to": "R-DEPTH"
+},
+{
+"from": "D-29-01",
+"rel": "used",
+"to": "R29B-01"
+},
+{
+"from": "D-29-01",
+"rel": "used",
+"to": "R29B-02"
+},
+{
+"from": "D-29-02",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "D-29-02",
+"rel": "relied_on",
+"to": "R-API-FIRST"
+},
+{
+"from": "D-29-02",
+"rel": "relied_on",
+"to": "R-DEPTH"
+},
+{
+"from": "D-29-02",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-29-02",
+"rel": "used",
+"to": "R29C-12"
+},
+{
+"from": "D-29-02",
+"rel": "used",
+"to": "R29C-13"
+},
+{
+"from": "D-29-03",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "D-29-03",
+"rel": "relied_on",
+"to": "R-UNSEEN"
+},
+{
+"from": "D-29-03",
+"rel": "relied_on",
+"to": "R-NEUTRAL"
+},
+{
+"from": "D-29-03",
+"rel": "relied_on",
+"to": "R-IDENTITY-CHECK"
+},
+{
+"from": "D-29-03",
+"rel": "used",
+"to": "R29A-14"
+},
+{
+"from": "D-29-03",
+"rel": "used",
+"to": "R29A-35"
+},
+{
+"from": "D-29-04",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "D-29-04",
+"rel": "relied_on",
+"to": "R-CALIBRATION"
+},
+{
+"from": "D-29-04",
+"rel": "relied_on",
+"to": "R-MARKET-ODDS"
+},
+{
+"from": "D-29-04",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-29-04",
+"rel": "used",
+"to": "R29B-26"
+},
+{
+"from": "D-29-05",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "D-29-05",
+"rel": "relied_on",
+"to": "R-EARLY-SCORE"
+},
+{
+"from": "D-29-05",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-29-05",
+"rel": "used",
+"to": "D-29-01"
+},
+{
+"from": "D-29-06",
+"rel": "in",
+"to": "round29"
+},
+{
+"from": "D-29-06",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-29-06",
+"rel": "relied_on",
+"to": "R-STATUS-QUO"
+},
+{
+"from": "D-29-06",
+"rel": "relied_on",
+"to": "R-CALENDAR"
+},
+{
+"from": "D-29-06",
+"rel": "relied_on",
+"to": "R-CALIBRATION"
+},
+{
+"from": "D-29-06",
+"rel": "used",
+"to": "D-29-01"
+},
+{
+"from": "D-29-06",
+"rel": "used",
+"to": "D-29-02"
 },
 {
 "from": "REQ-008",

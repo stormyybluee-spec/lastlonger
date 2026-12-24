@@ -3,7 +3,7 @@
   "title": "Who gets paid when machines do more of the work",
   "paras": [
    "The owner shared a talk called \"the real fourth sector\". Its story is simple. Economists split the economy into three sectors: taking from nature, making things, and serving people. The talk says a fourth sector is now growing, in which machines create value with almost no human work. If that is right, a person's place in the economy depends less on the work they do and more on what they own. The desk tested the talk's 14 claims against primary sources. Four hold, six hold in part, one is wrong, and three cannot be tested yet.",
-   "The main correction is about measurement. The three sectors sort what is produced: wheat, cars, haircuts. Automation describes how it is produced. Wheat cut by a robot is still farm output. So an automated sector cannot be counted as a fourth slice of output. What can be counted is how income is split between pay for work and returns to owners, and who the owners are. On those measures the talk's direction mostly fits the US data. In July to September 2026 (Q3), the US labor share was 53.0%, the lowest since the series began in 1947. Profits of US companies, counting what they earn abroad, were 14.9% of GDP, the highest since 1947. The richest 1% of households held 50.9% of the stocks and funds that households own directly, outside retirement accounts. Counting retirement accounts too, they held about 43%. These records depend on how they are measured. Real average hourly earnings fell slightly in the year to September 2026, and pay grew more slowly than productivity. The panel below gives the details.",
+   "The main correction is about measurement. The three sectors sort what is produced: wheat, cars, haircuts. Automation describes how it is produced. Wheat cut by a robot is still farm output. So an automated sector cannot be counted as a fourth slice of output. What can be counted is how income is split between pay for work and returns to owners, and who the owners are. On those measures the talk's direction mostly fits the US data. In July to September 2026 (Q3), the US labor share was 53.0%, the lowest since the series began in 1947. Profits of US companies, counting what they earn abroad, were 14.9% of GDP, the highest since 1947. The richest 1% of households held 46.8% of the stocks and funds that households own directly, outside retirement accounts (Q3 2026). Counting retirement accounts too, they held 40.4%. (Corrected in Round 29: this line first said 50.9% and about 43%, from Fed data that the Fed rebuilt on 18 December 2026.) These records depend on how they are measured. Real average hourly earnings fell slightly in the year to September 2026, and pay grew more slowly than productivity. The panel below gives the details.",
    "The talk agrees with the desk's own earlier finding that the real split is between owning and not owning. That is exactly when the desk must be most careful. The labor share has fallen for several reasons, and machines are only one of them. This round sets out the case against the desk's reading next to the case for it. It also measures the owner's three \"complexes\" (military, tech and finance) by size, profit, concentration and lobbying. It sets out the strongest case that they are more than size, and says plainly what the numbers cannot show. This page is general education, not financial advice."
   ]
  },
@@ -140,13 +140,13 @@
      "q": "How much household income comes from owning things, and who owns?",
      "a": [
       "In October 2026, rent, interest and dividends were 21.4% of US personal income. That is about the same as in the late 1980s, when interest rates were high, and up from 18.7% in January 2000. Compared with pay and government transfers together, income from owning rose from 0.19 in 1970 to 0.27. This is a rough version of the talk's first proposed measure. It is not exact: \"interest\" includes interest earned inside pension funds, business owners' income mixes pay with returns on capital, and capital gains, the main return for the richest households, are left out. (These shares are the desk's own sums from BEA data.)",
-      "Ownership is very concentrated. In Q2 2026 the richest 1% of households by wealth held 50.9% of the stocks and investment funds that households own directly, outside retirement accounts. The richest 0.1% held 25.0%, and the poorer half held 0.6% (Federal Reserve Distributional Financial Accounts). Adding retirement accounts such as 401(k) plans, which also hold some bonds, the top 1% held about 43% and the poorer half about 1.5% (a sum from the same Fed data). The top 1% share of directly held stocks was 42.8% in 1989 and peaked at 52.3% in 2019. It moves with stock prices. For total wealth, the top 1% held 32.5% and the poorer half 2.3%.",
+      "Ownership is very concentrated. In Q3 2026 the richest 1% of households by wealth held 46.8% of the stocks and investment funds that households own directly, outside retirement accounts. The richest 0.1% held 21.9%, and the poorer half held 0.4% (Federal Reserve Distributional Financial Accounts). Adding retirement accounts such as 401(k) plans, which also hold some bonds, the top 1% held 40.4% and the poorer half 1.1% (a sum from the same Fed data). The top 1% share of directly held stocks was 42.8% in 1989 and peaked at 52.7% at the end of 2018. It moves with stock prices. For total wealth, the top 1% held 29.0% and the poorer half 2.5%. Corrected in Round 29: the Fed rebuilt these figures on 18 December 2026 with its 2025 survey. This paragraph first gave Q2 2026 figures of 50.9%, 25.0%, 0.6%, about 43%, about 1.5%, 32.5% and 2.3%, and a 2019 peak of 52.3%.",
       "The case against reading this as a closed club is real. The middle 40% of households by wealth hold 39.7% of the money in retirement accounts such as 401(k) plans. Government social benefits were 18.6% of personal income in October 2026. But real wages do not help this case right now. Real average hourly earnings fell about 0.5% in the year to September 2026, with prices up 3.7%. Real hourly compensation rose 1.0% over four quarters, while productivity rose 2.1% (BLS). Real median weekly earnings are about 11% above 2000."
      ],
      "v": {
       "g": "Income from owning things is often taxed at lower rates than wages. As its share grows, so does the question of how it is taxed.",
       "b": "Gains from record profits reach the richest households most directly. Others share in them through pensions and funds.",
-      "p": "The richest 1% of households hold about half of the stocks and funds that households own directly. Counting retirement accounts, they hold about 43 in every 100 dollars."
+      "p": "The richest 1% of households hold almost half of the stocks and funds that households own directly. Counting retirement accounts, they hold about 40 in every 100 dollars (corrected in Round 29 from about 43)."
      }
     },
     {
@@ -506,17 +506,17 @@
     ],
     [
      "US stocks and funds held directly (outside retirement accounts) by the top 1% and by the poorer half",
-     "50.9% and 0.6% (top 1%: 42.8% in 1989, peak 52.3% in 2019). With retirement accounts, about 43% and 1.5%",
-     "Q2 2026",
+     "46.8% and 0.4% (top 1%: 42.8% in 1989, peak 52.7% at the end of 2018). With retirement accounts, 40.4% and 1.1%",
+     "Q3 2026",
      "Federal Reserve DFA",
-     "Q3 2026 update, late December 2026"
+     "Updated in Round 29 after the Fed rebuilt its data on 18 December 2026. First printed as 50.9% and 0.6%, peak 52.3% in 2019, with retirement accounts about 43% and 1.5% (Q2 2026)"
     ],
     [
      "US net worth held by the top 1% and by the poorer half",
-     "32.5% and 2.3%",
-     "Q2 2026",
+     "29.0% and 2.5%",
+     "Q3 2026",
      "Federal Reserve DFA",
-     "Same update"
+     "Updated in Round 29. First printed as 32.5% and 2.3% (Q2 2026)"
     ],
     [
      "Industrial robots per 10,000 factory workers",
