@@ -11,13 +11,13 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 | decision | 79 |
 | plan_version | 1 |
 | prediction | 143 |
-| price | 320 |
+| price | 321 |
 | request | 13 |
 | review | 185 |
 | round | 31 |
 | rule | 25 |
 | source | 9 |
-| links | 4509 |
+| links | 4510 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
@@ -91,6 +91,7 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | Brent monthly average in ringgit | 390.0 MYR/bbl | monthly_avg | DOSM (source series not named) | 2026-11 | single | P24-022 |
 | Brent spot (Europe Brent FOB) | 83.33 USD/bbl | assessment | EIA spot price via FRED | 2026-12-15 | single | P24-038 |
 | Brent spot monthly average | 95.66 USD/bbl | monthly_avg | EIA spot price via FRED | 2026-11 | single | P24-021 |
+| China customs imports of crude oil (HS 2709) from Malaysia (partner code 122), November 2026, value | 255617191 USD | monthly_avg | China General Administration of Customs, statistics query platform | 2026-11-30 | single | S9-014 |
 | Data-centre power tariff Indonesia | 60 USD per MWh | assessment | Wood Mackenzie assessment | 2025 | single | P25-024 |
 | Data-centre power tariff Malaysia | 133 USD per MWh | assessment | Wood Mackenzie assessment | 2025 | single | P25-022 |
 | Data-centre power tariff Philippines | 154 USD per MWh | assessment | Wood Mackenzie assessment | 2025 | single | P25-027 |

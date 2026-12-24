@@ -28548,6 +28548,14 @@
 "status": "claim-confirmed"
 },
 {
+"id": "S9-014",
+"type": "price",
+"text": "China customs imports of crude oil (HS 2709) from Malaysia (partner code 122), November 2026, value 255617191 USD, monthly_avg, China General Administration of Customs, statistics query platform , as of 2026-11-30. Read in the owner's browser on 24 Dec 2026 (screenshot, query 2026-11 to 2026-11, US dollars). Value only: the 4-digit code shows no tonnes. At November prices this is roughly 0.35 to 0.40 Mt, in line with the reported 0.30 Mt (lane R27A). Tonnes to follow from code 27090000",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-11-30",
+"status": "single"
+},
+{
 "id": "round22",
 "type": "round",
 "text": "Reserved, not yet run: Level 3 chapter, the lever",
@@ -48183,6 +48191,11 @@
 "from": "S9-013",
 "rel": "confirms",
 "to": "P27-209"
+},
+{
+"from": "S9-014",
+"rel": "in",
+"to": "round27"
 },
 {
 "from": "D-20-01",
