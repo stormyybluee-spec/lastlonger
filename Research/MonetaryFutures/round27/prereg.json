@@ -1,0 +1,68 @@
+[
+ {
+  "id": "P27-01",
+  "event": "China's customs record crude oil imports from Malaysia of less than 0.50 million tonnes in December 2026.",
+  "date": "2027-01-31",
+  "desk": 70,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "The first published figure for December 2026 from China's General Administration of Customs by country of origin (crude oil, HS 2709), from GACC itself or as reported by Reuters or another wire. Later revisions are ignored. If no figure is published by 31 January 2027, hold open to 31 March 2027, then void.",
+  "lane": "R27A",
+  "status": "open"
+ },
+ {
+  "id": "P27-02",
+  "event": "DOSM's first published full-year figure for Malaysia's 2026 primary income account shows a deficit of RM115.0 billion or more.",
+  "date": "2027-02-28",
+  "desk": 70,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "DOSM's balance of payments release for Q4 2026 (expected mid-February 2027), the full-year 2026 primary income balance as first published, including any revisions to Q1 to Q3 made in that release. If it is not published by 28 February 2027, hold open to 30 June 2027, then void.",
+  "lane": "R27A",
+  "status": "open"
+ },
+ {
+  "id": "P27-03",
+  "event": "DOSM's first published figure for compensation of employees as a share of GDP at current prices for 2026 is below 34.0%.",
+  "date": "2027-08-31",
+  "desk": 60,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "DOSM's annual GDP by income approach for 2026 (the release or the open data file gdp_annual_nominal_income): compensation of employees divided by GDP, first published values, rounded to one decimal. 34.0% or higher resolves NO. If not published by 31 August 2027, hold open to 31 December 2027, then void.",
+  "lane": "R27A",
+  "status": "open"
+ },
+ {
+  "id": "P27-04",
+  "event": "The US Federal Reserve's noon buying rate in New York for the ringgit (H.10, FRED series DEXMAUS) is above 4.4000 ringgit per US dollar on at least one day from 1 January to 31 December 2027.",
+  "date": "2027-12-31",
+  "desk": 25,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "FRED DEXMAUS daily values as first published. Any day above 4.4000 resolves YES. Kuala Lumpur closing rates and other venues do not count. If the FRED series stops, use the Fed's own H.10 release.",
+  "lane": "R27A",
+  "status": "open"
+ },
+ {
+  "id": "P27-05",
+  "event": "EPF's net contributions (contributions minus withdrawals) for calendar year 2026 are RM60 billion or more.",
+  "date": "2027-03-31",
+  "desk": 75,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "The net contribution figure EPF states for 2026 in its results announcement (expected February to March 2027) or its 2026 annual report. If EPF states none, take total contributions minus total withdrawals from the same release, using the wider total contributions measure (the one that gave RM130.2 billion for 2025 in The Edge of 9 March 2026, against withdrawals of RM63.8 billion). The narrower measure (RM121.5 billion for 2025 in The Star) does not score. If nothing is published by 31 March 2027, hold open to 30 June 2027, then void.",
+  "lane": "R27B",
+  "status": "open"
+ },
+ {
+  "id": "P27-06",
+  "event": "DOSM's Salaries and Wages Survey for 2026 shows a median monthly salary and wage of RM2,400 or more for employees aged 25 to 29 (both sexes).",
+  "date": "2027-09-30",
+  "desk": 55,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "DOSM Salaries and Wages Survey Report 2026, table by age. If the report and the open data file wages_age differ, the report governs. Employees only. If not released by 30 September 2027, hold open to 31 December 2027, then void.",
+  "lane": "R27B",
+  "status": "open"
+ }
+]

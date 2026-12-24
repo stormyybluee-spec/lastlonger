@@ -1,4 +1,4 @@
-# The Vault: index (built 2026-12-23)
+# The Vault: index (built 2026-12-24)
 
 Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 -I tools/ask_vault.py . "your question"`.
 
@@ -6,18 +6,18 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 
 | kind | count |
 |---|---|
-| blocked_source | 8 |
-| claim | 2826 |
-| decision | 32 |
+| blocked_source | 9 |
+| claim | 3031 |
+| decision | 45 |
 | plan_version | 1 |
-| prediction | 127 |
-| price | 130 |
+| prediction | 133 |
+| price | 232 |
 | request | 11 |
-| review | 103 |
+| review | 185 |
 | round | 31 |
 | rule | 25 |
 | source | 8 |
-| links | 3575 |
+| links | 4209 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
@@ -31,9 +31,10 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 - BLK-001 (waiting on owner): SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Ask: Open the SWIFT RMB Tracker document centre in your browser, download the September 2026 edition (PDF), and attach it, or paste the page that shows the yuan share
 - BLK-004 (waiting on owner): Gartner's forecast table of world AI spending, 2025 to 2027. Ask: Open the Gartner release of 12 November 2026 on AI spending and paste the table of yearly totals
 - BLK-005 (waiting on owner): Whether CME's compute (GPU-hour) futures began trading, and on what date. Ask: Open CME's press releases and check whether GPU compute futures started trading on 5 October 2026
-- BLK-006 (waiting on owner): Bank Negara's own Q3 2026 balance of payments and external debt tables, reserves, gold, and its tables of 2020 to 2022 EPF withdrawals by age and income. Ask: Open bnm.gov.my, the Q3 2026 Quarterly Bulletin and the two insight articles, and send the tables on reserves, short-term external debt and EPF withdrawals by age
+- BLK-006 (waiting on owner): Bank Negara's own Q3 2026 balance of payments and external debt tables, reserves, gold, and its tables of 2020 to 2022 EPF withdrawals by age and income. Ask: Open bnm.gov.my, the Q3 2026 Quarterly Bulletin and the two insight articles, and send the tables on reserves, short-term external debt and EPF withdrawals by age. Also: the reserve statements as at 30 November and 15 December 2026 (the printed cover ratio and its footnote), and the Q1 to Q3 2026 bulletin annex tables with the ratio
 - BLK-007 (waiting on owner): Kalshi's market on when the US debt limit is raised or suspended. Ask: Open the Kalshi debt limit market and send a screenshot with the date
 - BLK-008 (waiting on owner): Counts and balances of gig workers' EPF savings, and the Khazanah Research Institute 2024 house price to income ratio by state and buyer age. Ask: Open the two Business Today pages and send the tables or numbers on gig workers' EPF balances and the KRI ratio by state
+- BLK-009 (waiting on owner): ASNB's own list of who may hold each unit trust fund, and China's original customs figures for crude oil from Malaysia. Ask: Open ASNB's fund pages and send who may hold each fund, and if you can, the China customs query for crude from Malaysia, December 2026
 
 ## Rule-change sweep: decisions to re-check
 
@@ -99,13 +100,25 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | Data-centre power tariff Singapore | 178 USD per MWh | assessment | Wood Mackenzie assessment | 2025 | single | P25-023 |
 | Data-centre power tariff Thailand | 108 USD per MWh | assessment | Wood Mackenzie assessment | 2025 | single | P25-025 |
 | Data-centre power tariff Vietnam | 74 USD per MWh | assessment | Wood Mackenzie assessment | 2025 | single | P25-026 |
+| Diesel market price (average) | 4.88 MYR per litre | retail_avg | Fuel retail Malaysia | 2026-11 | single | P27-171 |
+| Diesel subsidised price (BUDI Diesel) | 2.10 MYR per litre | retail_avg | Fuel retail Malaysia | 2026-11 | confirmed | P27-170 |
 | Dubai crude | 83.87 USD/bbl | assessment | OilMonster index (assessment source not named) | 2026-12-18 | single | P24-045 |
+| EPF average savings age 25 to 29 | 16505 MYR | monthly_avg | EPF member data | 2023-12-31 | single | P27-158 |
+| EPF median savings age 25 to 29 | 9642 MYR | monthly_avg | EPF member data | 2023-12-31 | single | P27-121 |
+| EPF median savings age 30 to 34 | 15572 MYR | monthly_avg | EPF member data | 2023-12-31 | single | P27-123 |
+| EPF median savings age under 25 | 3372 MYR | monthly_avg | EPF member data | 2023-12-31 | single | P27-122 |
 | Henry Hub natural gas spot | 3.29 USD/MMBtu | assessment | EIA spot price via FRED | 2026-12-15 | single | P24-039 |
 | JKM LNG | 20.7 to 20.9 USD/MMBtu | assessment | JOGMEC summary of JKM | 2026-12-18 | single | P24-046 |
 | Kalshi Fed hikes 25bp at the January 2027 meeting | 0.87 probability YES | intraday | Kalshi | 2026-12-23 | single | P24-082 |
 | Kalshi Fed hikes more than 25bp at the January 2027 meeting | 0.02 probability YES | intraday | Kalshi | 2026-12-23 | single | P24-083 |
 | Kalshi Fed maintains rate at the January 2027 meeting | 0.13 probability YES | intraday | Kalshi | 2026-12-23 | single | P24-086 |
 | Malaysia spot power price 2024 | 43 USD per MWh | assessment | Wood Mackenzie assessment | 2024 | single | P25-028 |
+| Malaysia weighted average lifting price (crude and condensate) | 102.70 USD/bbl | assessment | DOSM petroleum statistics | 2026-Q3 | single | P27-009 |
+| Median monthly salary and wage age 20 to 24 | 1931 MYR per month | monthly_avg | DOSM Salaries and Wages Survey | 2025 | single | P27-128 |
+| Median monthly salary and wage age 25 to 29 | 2285 MYR per month | monthly_avg | DOSM Salaries and Wages Survey | 2025 | single | P27-126 |
+| Median monthly salary and wage age 30 to 34 | 2884 MYR per month | monthly_avg | DOSM Salaries and Wages Survey | 2025 | single | P27-154 |
+| Median monthly salary and wage age all ages | 2793 MYR per month | monthly_avg | DOSM Salaries and Wages Survey | 2024 | single | P27-157 |
+| Median monthly salary and wage all ages | 2940 MYR per month | monthly_avg | DOSM Salaries and Wages Survey | 2025 | confirmed | P27-129 |
 | Polymarket CoreWeave default before 2028 | 0.195 probability YES | intraday | Polymarket | 2026-12-23 | single | P25-011 |
 | Polymarket Fed decision in January 2027 25bp increase | 0.875 probability YES | intraday | Polymarket | 2026-12-23 | confirmed | P24-084 |
 | Polymarket Fed decision in January 2027 50bp or more increase | 0.0095 probability YES | intraday | Polymarket | 2026-12-23 | single | P24-085 |
@@ -131,6 +144,11 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | Polymarket open-source model ranked first on Arena by 31 Dec 2027 | 0.185 probability YES | intraday | Polymarket | 2026-12-23 | single | P25-007 |
 | Polymarket open-source model ranked first on Arena by 31 Mar 2027 | 0.05 probability YES | intraday | Polymarket | 2026-12-23 | single | P25-008 |
 | RBOB gasoline futures | 2.5033 USD/gal | settle | NYMEX (CME Group) | 2026-12-22 | single | P24-053 |
+| RON95 market price (unsubsidised average) | 3.94 MYR per litre | retail_avg | Fuel retail Malaysia | 2026-11 | single | P27-169 |
+| RON95 subsidised pump price (BUDI95) | 1.99 MYR per litre | retail_avg | Fuel retail Malaysia | 2026-11 | confirmed | P27-168 |
+| Regulated gas price for power (Tier 1) | 34.14 MYR/MMBtu | assessment | Energy Commission (Suruhanjaya Tenaga) tariff adjustment | 2025-H1 | single | P27-012 |
+| TNB shares | 14.56 MYR per share | close | Bursa Malaysia | 2026-07-21 | single | P27-015 |
+| TNB shares (off-market) | 12.46 MYR per share | close | Bursa Malaysia off-market (Bloomberg data) | 2025-12-04 | single | P27-016 |
 | TTF natural gas | 22.5 USD/MMBtu | assessment | JOGMEC summary of TTF | 2026-12-18 | single | P24-047 |
 | US on-highway diesel retail | 4.786 USD/gal | retail_avg | EIA Gasoline and Diesel Fuel Update | 2026-12-21 | single | P24-064 |
 | US regular gasoline retail | 3.324 USD/gal | retail_avg | EIA Gasoline and Diesel Fuel Update | 2026-12-21 | single | P24-063 |

@@ -1,5 +1,5 @@
 {
-"built": "2026-12-23",
+"built": "2026-12-24",
 "nodes": [
 {
 "id": "round0",
@@ -13056,6 +13056,1646 @@
 "as_of": "2026-12-23"
 },
 {
+"id": "R26A-1",
+"type": "claim",
+"text": "COFER (revised series): dollar share of allocated reserves 56.33% in 2026 Q3, 56.82% in Q2, euro 20.60%, yuan 2.06%, total about $13.06 trillion",
+"file": "round26/lanes/R26A-rule.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R26A-2",
+"type": "claim",
+"text": "COFER revised Q4 dollar shares: 71.01 (1999), 69.74 (2000), 64.94 (2002), 62.60 (2007), 62.87 (2008), 62.19 (2009), 61.94 (2010), 64.15 (2015), 61.32 (2019), 59.53 (2020), 59.40 (2021), 58.95 (2022), 58.41 (2024), 56.53 (2025)",
+"file": "round26/lanes/R26A-rule.md",
+"status": "confirmed",
+"as_of": "2025-12-31"
+},
+{
+"id": "R26A-3",
+"type": "claim",
+"text": "The Q2 2026 dollar share is now 56.82%, not the 56.70% in R14B-29, after revision",
+"file": "round26/lanes/R26A-rule.md",
+"status": "confirmed",
+"as_of": "2026-06-30"
+},
+{
+"id": "R26A-4",
+"type": "claim",
+"text": "IMF tables: dollar share of identified reserves 76.1 (1973), 79.7 (1976), 79.4 (1977), 76.9 (1978), 73.7 (1979), 68.7 (1980), 71.1 (1981), 71.4 (1982)",
+"file": "round26/lanes/R26A-rule.md",
+"status": "confirmed",
+"as_of": "1982-12-31"
+},
+{
+"id": "R26A-5",
+"type": "claim",
+"text": "IMF table with ECUs separate: dollar share 55.3 (1985), 56.4 (1986), 55.1 (1987), 54.5 (1988), 51.1 (1989), 49.1 (1990), 50.7 (1991), 55.1 (1992), 56.7 (1993), 57.1 (1994)",
+"file": "round26/lanes/R26A-rule.md",
+"status": "confirmed",
+"as_of": "1994-12-31"
+},
+{
+"id": "R26A-6",
+"type": "claim",
+"text": "With ECUs not separated, the IMF 1990 report shows the dollar at 70.1 (1984), 67.1 (1986), 60.2 (1989)",
+"file": "round26/lanes/R26A-rule.md",
+"status": "confirmed",
+"as_of": "1989-12-31"
+},
+{
+"id": "R26A-7",
+"type": "claim",
+"text": "Gold share of world reserves at market value (World Bank, summed over countries): 35.8% (1972), 52.2% (1974), 58.0% (1980), 44.4% (1986), 29.3% (1990), 11.7% (2000), 9.1% (2008), 12.9% (2020), 18.0% (2024), 24.9% (2025)",
+"file": "round26/lanes/R26A-rule.md",
+"status": "computed",
+"as_of": "2025-12-31"
+},
+{
+"id": "R26A-8",
+"type": "claim",
+"text": "Core CPI was at or above 5% for 12 consecutive months or more in 1973 to 1974, 1975 to 1976, 1977 to 1978, 1979 to 1980, 1981 to 1982 and 2021 to 2022, and in no other two-year window 1971 to 2025",
+"file": "round26/lanes/R26A-rule.md",
+"status": "computed",
+"as_of": "2026-11-30"
+},
+{
+"id": "R26A-9",
+"type": "claim",
+"text": "Fed funds minus core CPI was at or below minus 3 for 12 months or more only in 2021 to 2022 (18 months), in the 1971 to 2025 windows",
+"file": "round26/lanes/R26A-rule.md",
+"status": "computed",
+"as_of": "2025-12-31"
+},
+{
+"id": "R26A-10",
+"type": "claim",
+"text": "The Fed major-currency dollar index fell 26.7% inside 1985 to 1986 and 18.9% inside 2003 to 2004, and 37% from Feb 2002 to Mar 2008",
+"file": "round26/lanes/R26A-rule.md",
+"status": "computed",
+"as_of": "2008-03-31"
+},
+{
+"id": "R26A-11",
+"type": "claim",
+"text": "Fed swap lines peaked at $583 billion (17 Dec 2008), $538 billion (7 Jan 2009) and $449 billion (27 May 2020), and were near zero in 2026",
+"file": "round26/lanes/R26A-rule.md",
+"status": "confirmed",
+"as_of": "2026-12-16"
+},
+{
+"id": "R26A-12",
+"type": "claim",
+"text": "Fed Treasury holdings rose $1,148 billion in the 4 weeks from 18 Mar to 15 Apr 2020",
+"file": "round26/lanes/R26A-rule.md",
+"status": "computed",
+"as_of": "2020-04-15"
+},
+{
+"id": "R26A-13",
+"type": "claim",
+"text": "Treasury paid some bills late in April and May 1979, blamed on a debt-limit delay and an equipment failure",
+"file": "round26/lanes/R26A-rule.md",
+"status": "confirmed",
+"as_of": "1979-05-10"
+},
+{
+"id": "R26A-14",
+"type": "claim",
+"text": "The 30-year bond auction of 9 Nov 2023 cleared at 4.769%, about 5.3 bp above when-issued, bid-to-cover 2.24",
+"file": "round26/lanes/R26A-rule.md",
+"status": "confirmed",
+"as_of": "2023-11-09"
+},
+{
+"id": "R26A-15",
+"type": "claim",
+"text": "A 30-year auction in Nov 2021 tailed by 5.2 bp",
+"file": "round26/lanes/R26A-rule.md",
+"status": "single",
+"as_of": "2021-11-10"
+},
+{
+"id": "R26A-16",
+"type": "claim",
+"text": "Fed custody holdings of marketable Treasuries for foreign official accounts fell 10.2% in the 52 weeks to 8 Jul 2026",
+"file": "round26/lanes/R26A-rule.md",
+"status": "computed",
+"as_of": "2026-07-08"
+},
+{
+"id": "R26A-17",
+"type": "claim",
+"text": "Foreign holdings of Treasuries rose from $2.80 trillion (Q3 2008) to $4.44 trillion (Q4 2010) and from $6.95 trillion (Q1 2020) to $7.74 trillion (Q4 2021)",
+"file": "round26/lanes/R26A-rule.md",
+"status": "confirmed",
+"as_of": "2021-12-31"
+},
+{
+"id": "R26A-18",
+"type": "claim",
+"text": "The broad dollar index rose 23% from 15 Jul 2008 to 3 Mar 2009 and 9% from 4 Feb to 23 Mar 2020",
+"file": "round26/lanes/R26A-rule.md",
+"status": "computed",
+"as_of": "2020-03-23"
+},
+{
+"id": "R26A-19",
+"type": "claim",
+"text": "Central banks bought 863.3 t of gold in 2025 and 1,092.4 t in 2024 (WGC estimate with unreported buying), against 328 t and 345 t reported",
+"file": "round26/lanes/R26A-rule.md",
+"status": "confirmed",
+"as_of": "2025-12-31"
+},
+{
+"id": "R26A-20",
+"type": "claim",
+"text": "BIS Triennial 2025: dollar on one side of 89.2% of FX trades, up from 88.4% in 2022",
+"file": "round26/lanes/R26A-rule.md",
+"status": "confirmed",
+"as_of": "2025-04-30"
+},
+{
+"id": "R26A-21",
+"type": "claim",
+"text": "Nixon closed the gold window and froze wages and prices on 15 Aug 1971",
+"file": "round26/lanes/R26A-rule.md",
+"status": "confirmed",
+"as_of": "1971-08-15"
+},
+{
+"id": "R26A-22",
+"type": "claim",
+"text": "The Smithsonian Agreement of Dec 1971 set new rates around a devalued dollar",
+"file": "round26/lanes/R26A-rule.md",
+"status": "confirmed",
+"as_of": "1971-12-18"
+},
+{
+"id": "R26A-23",
+"type": "claim",
+"text": "The Nov 1978 dollar rescue included foreign-currency Treasury borrowing and was reviewed by the Joint Economic Committee in Dec 1978",
+"file": "round26/lanes/R26A-rule.md",
+"status": "confirmed",
+"as_of": "1978-11-01"
+},
+{
+"id": "R26A-24",
+"type": "claim",
+"text": "The Fed switched to reserve targeting on 6 Oct 1979",
+"file": "round26/lanes/R26A-rule.md",
+"status": "confirmed",
+"as_of": "1979-10-06"
+},
+{
+"id": "R26A-25",
+"type": "claim",
+"text": "Mandatory credit controls ran from Mar to Jul 1980 under the Credit Control Act",
+"file": "round26/lanes/R26A-rule.md",
+"status": "confirmed",
+"as_of": "1980-07-03"
+},
+{
+"id": "R26A-26",
+"type": "claim",
+"text": "The G5 Plaza statement of 22 Sep 1985 and the Louvre accord of 22 Feb 1987 set dollar exchange-rate aims",
+"file": "round26/lanes/R26A-rule.md",
+"status": "confirmed",
+"as_of": "1987-02-22"
+},
+{
+"id": "R26A-27",
+"type": "claim",
+"text": "Applying the rule, 1971 to 2025 gives strict S1 24, S4 4, S2 0, S3 0 of 28 windows, and loose S1 16, S4 12",
+"file": "round26/lanes/R26A-rule.md",
+"status": "computed",
+"as_of": "2025-12-31"
+},
+{
+"id": "R26A-28",
+"type": "claim",
+"text": "All strict S4 windows fall in 1971 to 1980. Since 1983, 0 of 22 strict and 6 of 22 loose",
+"file": "round26/lanes/R26A-rule.md",
+"status": "computed",
+"as_of": "2025-12-31"
+},
+{
+"id": "R26A-29",
+"type": "claim",
+"text": "Of 13 dated public calls of dollar collapse, US hyperinflation, depression or a return to gold found for 1979 to 2024, none came true on time",
+"file": "round26/lanes/R26A-rule.md",
+"status": "computed",
+"as_of": "2026-12-23"
+},
+{
+"id": "R26A-30",
+"type": "claim",
+"text": "Of 19 dated Bitcoin price targets found, 4 were met on time, 1 late and 14 missed, and all 13 missed bullish targets overshot",
+"file": "round26/lanes/R26A-rule.md",
+"status": "computed",
+"as_of": "2025-12-31"
+},
+{
+"id": "R26A-31",
+"type": "claim",
+"text": "Chinn and Frankel (2008) wrote the euro may pass the dollar as leading reserve currency around 2015",
+"file": "round26/lanes/R26A-rule.md",
+"status": "confirmed",
+"as_of": "2015-12-31"
+},
+{
+"id": "R26A-32",
+"type": "claim",
+"text": "Goldman Sachs forecast gold at $3,000 by end 2025 (Nov 2024), and gold passed $3,000 in Mar 2025",
+"file": "round26/lanes/R26A-rule.md",
+"status": "confirmed",
+"as_of": "2025-03-14"
+},
+{
+"id": "R26A-33",
+"type": "claim",
+"text": "The US Treasury's $20 billion swap line with Argentina (Oct 2025) and the five-line limit on Fed standing swaps meet the club tag's C1 and C3",
+"file": "round26/lanes/R26A-rule.md",
+"status": "inference",
+"as_of": "2026-12-23"
+},
+{
+"id": "R26A-34",
+"type": "claim",
+"text": "Year-end 2025 gold price about $4,370, derived from US gold value ($1,142 billion) over 261.5 million ounces",
+"file": "round26/lanes/R26A-rule.md",
+"status": "computed",
+"as_of": "2025-12-31"
+},
+{
+"id": "R26B-1",
+"type": "claim",
+"text": "Kalshi \"Hormuz 7-day average above 60 before 1 Jan 2028\": bid 0.29, ask 0.30, last 0.29, against 48 to 49 on 22 Oct 2026 (R3E-10)",
+"file": "round26/lanes/R26B-forks.md",
+"status": "confirmed",
+"as_of": "2026-12-23"
+},
+{
+"id": "R26B-2",
+"type": "claim",
+"text": "Kalshi \"before 1 Jul 2027\" line: bid 0.15, ask 0.16, about 1.76 million contracts traded",
+"file": "round26/lanes/R26B-forks.md",
+"status": "confirmed",
+"as_of": "2026-12-23"
+},
+{
+"id": "R26B-3",
+"type": "claim",
+"text": "Polymarket Hormuz normal by 31 Jan 2027 0.0205, 31 Mar 0.07, 30 Jun 0.155, 31 Dec 2027 0.285",
+"file": "round26/lanes/R26B-forks.md",
+"status": "confirmed",
+"as_of": "2026-12-23"
+},
+{
+"id": "R26B-4",
+"type": "claim",
+"text": "The Hormuz tripwire (below 30% for normal before 2028) is broken, narrowly, on both venues",
+"file": "round26/lanes/R26B-forks.md",
+"status": "derived",
+"as_of": "2026-12-23"
+},
+{
+"id": "R26B-5",
+"type": "claim",
+"text": "Polymarket Cook out by 31 Dec 2026 0.0025, by 30 Jun 2027 0.165 (about $300 traded)",
+"file": "round26/lanes/R26B-forks.md",
+"status": "confirmed",
+"as_of": "2026-12-23"
+},
+{
+"id": "R26B-6",
+"type": "claim",
+"text": "Polymarket Warsh out as Fed chair by 30 Jun 2027 0.065 (9.5 on 22 Oct)",
+"file": "round26/lanes/R26B-forks.md",
+"status": "confirmed",
+"as_of": "2026-12-23"
+},
+{
+"id": "R26B-7",
+"type": "claim",
+"text": "Polymarket US recession by end 2027 0.305, about $77,000 traded",
+"file": "round26/lanes/R26B-forks.md",
+"status": "single",
+"as_of": "2026-12-23"
+},
+{
+"id": "R26B-8",
+"type": "claim",
+"text": "Polymarket China invades Taiwan by 30 Jun 2027 0.043, China and Taiwan clash before 2027 0.0065",
+"file": "round26/lanes/R26B-forks.md",
+"status": "confirmed",
+"as_of": "2026-12-23"
+},
+{
+"id": "R26B-9",
+"type": "claim",
+"text": "Polymarket US announces end of the Iran blockade by 31 Dec 2026 0.013",
+"file": "round26/lanes/R26B-forks.md",
+"status": "confirmed",
+"as_of": "2026-12-23"
+},
+{
+"id": "R26B-10",
+"type": "claim",
+"text": "Debt subject to the limit $40,666.3B against a statutory limit of $41,104.0B on 21 Dec 2026, headroom $437.7B (public debt plus intragovernmental, less unamortized discount, FFB and other debt)",
+"file": "round26/lanes/R26B-forks.md",
+"status": "derived",
+"as_of": "2026-12-21"
+},
+{
+"id": "R26B-11",
+"type": "claim",
+"text": "Total public debt outstanding $40,866.8B on 21 Dec 2026",
+"file": "round26/lanes/R26B-forks.md",
+"status": "confirmed",
+"as_of": "2026-12-21"
+},
+{
+"id": "R26B-12",
+"type": "claim",
+"text": "Treasury General Account closed at $916.2B on 21 Dec 2026",
+"file": "round26/lanes/R26B-forks.md",
+"status": "confirmed",
+"as_of": "2026-12-21"
+},
+{
+"id": "R26B-13",
+"type": "claim",
+"text": "Fed custody of Treasuries for foreign official accounts $2,551.2B on 16 Dec, low $2,522.4B on 9 Dec, so the $2.5T tripwire was not hit",
+"file": "round26/lanes/R26B-forks.md",
+"status": "confirmed",
+"as_of": "2026-12-16"
+},
+{
+"id": "R26B-14",
+"type": "claim",
+"text": "Fed bills held outright $598.9B on 16 Dec against $571.5B on 28 Oct (up $27.4B)",
+"file": "round26/lanes/R26B-forks.md",
+"status": "confirmed",
+"as_of": "2026-12-16"
+},
+{
+"id": "R26B-15",
+"type": "claim",
+"text": "MOVE closed 84.3 on 23 Dec, highest close in three months 113.6, so the 120 line was not hit",
+"file": "round26/lanes/R26B-forks.md",
+"status": "confirmed",
+"as_of": "2026-12-23"
+},
+{
+"id": "R26B-16",
+"type": "claim",
+"text": "Dollar to yen first closed above 160 on 2 Dec 2026, high close 162.14 on 17 Dec, 161.90 on 23 Dec",
+"file": "round26/lanes/R26B-forks.md",
+"status": "confirmed",
+"as_of": "2026-12-23"
+},
+{
+"id": "R26B-17",
+"type": "claim",
+"text": "Booking the four passed H0 windows of sized rules (F1, F2, F11, F13) by conservation of expected evidence gives 0.40 points from S4 to S1",
+"file": "round26/lanes/R26B-forks.md",
+"status": "derived",
+"as_of": "2026-12-23"
+},
+{
+"id": "R26B-18",
+"type": "claim",
+"text": "Adding Hormuz at an imputed 2 points and Cook at 1 point gives a net 1.51 points from S1 to S4 in H0",
+"file": "round26/lanes/R26B-forks.md",
+"status": "derived",
+"as_of": "2026-12-23"
+},
+{
+"id": "R26B-19",
+"type": "claim",
+"text": "The Desk's 2% a meeting for yield-level text (P5-06) implies 30.5% over 18 meetings to end 2028, against its own 3% by end 2028",
+"file": "round26/lanes/R26B-forks.md",
+"status": "derived",
+"as_of": "2026-12-23"
+},
+{
+"id": "R26B-20",
+"type": "claim",
+"text": "Brier on 58 scored predictions: 0.124. Under 20: 0.009 (14). 20 to 39: 0.151 (6). 40 to 59: 0.253 (9). 60 to 79: 0.227 (16). 80+: 0.019 (13)",
+"file": "round26/lanes/R26B-forks.md",
+"status": "derived",
+"as_of": "2026-12-23"
+},
+{
+"id": "R26B-21",
+"type": "claim",
+"text": "Near-certain Brier 0.014 (27 items) reproduces reader E. The 0.051 in CURIOSITY.md and FRAME_R26.md is not reproduced",
+"file": "round26/lanes/R26B-forks.md",
+"status": "derived",
+"as_of": "2026-12-23"
+},
+{
+"id": "R26B-22",
+"type": "claim",
+"text": "Uncertain Brier 0.220 (31 items), 0.246 with P5-14 and P5-18 scored against the Desk",
+"file": "round26/lanes/R26B-forks.md",
+"status": "derived",
+"as_of": "2026-12-23"
+},
+{
+"id": "R26B-23",
+"type": "claim",
+"text": "Desk against market on 16 items: 0.081 to 0.099. Without P5-72: 0.054 to 0.051 (market ahead)",
+"file": "round26/lanes/R26B-forks.md",
+"status": "derived",
+"as_of": "2026-12-23"
+},
+{
+"id": "R26B-24",
+"type": "claim",
+"text": "Murphy split of the 58: reliability 0.011, resolution 0.135, uncertainty 0.250",
+"file": "round26/lanes/R26B-forks.md",
+"status": "derived",
+"as_of": "2026-12-23"
+},
+{
+"id": "R26B-25",
+"type": "claim",
+"text": "Round 10 has 20 inferred links (I1 2, I2 14, I3 0, I4 4) and none is scored in any file",
+"file": "round26/lanes/R26B-forks.md",
+"status": "confirmed",
+"as_of": "2026-12-23"
+},
+{
+"id": "R26B-26",
+"type": "claim",
+"text": "H3-02 L4 (I2, yen carry trade not unwound) is provisionally right: the yen stayed at 161 to 162 per dollar after the BoJ rise of 18 Dec",
+"file": "round26/lanes/R26B-forks.md",
+"status": "provisional",
+"as_of": "2026-12-23"
+},
+{
+"id": "R26B-27",
+"type": "claim",
+"text": "Of 127 predictions, 84 resolve in 2026, 41 in 2027, 2 in 2028, none later, and none tests the S1 to S4 label",
+"file": "round26/lanes/R26B-forks.md",
+"status": "confirmed",
+"as_of": "2026-12-23"
+},
+{
+"id": "R26B-28",
+"type": "claim",
+"text": "99 of 127 predictions resolve within 90 days of the round that wrote them",
+"file": "round26/lanes/R26B-forks.md",
+"status": "derived",
+"as_of": "2026-12-23"
+},
+{
+"id": "R26B-29",
+"type": "claim",
+"text": "Of the Desk's six sized H0 rules, five move S1 to S4 on a break and one (C9) moves S4 to S1",
+"file": "round26/lanes/R26B-forks.md",
+"status": "derived",
+"as_of": "2026-12-23"
+},
+{
+"id": "R27A-1",
+"type": "claim",
+"text": "China's customs recorded 0.30 million tonnes of crude from Malaysia in November 2026, down 93% on a year, and Malaysia's year-to-date total down about 50%",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2026-11-30"
+},
+{
+"id": "R27A-2",
+"type": "claim",
+"text": "China's crude imports from Malaysia were 0.78 million tonnes in October 2026 (down 84%) and 26.19 million tonnes in January to October (down 53.2%)",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2026-10-31"
+},
+{
+"id": "R27A-3",
+"type": "claim",
+"text": "China's crude imports from Malaysia were 1.16 million tonnes in September 2026, down 70% on a year and 56% on August",
+"file": "round27/lanes/R27A-money.md",
+"status": "single",
+"as_of": "2026-09-30"
+},
+{
+"id": "R27A-4",
+"type": "claim",
+"text": "China's crude imports from Malaysia were 2.6 million tonnes in August 2026, down 45% on a year and up 74% on July",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2026-08-31"
+},
+{
+"id": "R27A-5",
+"type": "claim",
+"text": "China's crude imports from Malaysia were 1.56 million tonnes in May 2026 (down 69%) and 1.34 million in June (down 81%)",
+"file": "round27/lanes/R27A-money.md",
+"status": "single",
+"as_of": "2026-06-30"
+},
+{
+"id": "R27A-6",
+"type": "claim",
+"text": "China's crude imports from Malaysia were 17.49 million tonnes in January to April 2026 (down 33%) and from Indonesia 14.10 million (from 114,770 tonnes a year before)",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2026-04-30"
+},
+{
+"id": "R27A-7",
+"type": "claim",
+"text": "China's crude imports from Malaysia were 5.14 million tonnes in March 2026 (down 41%), and Malaysia plus Indonesia 10.72 million (about 2.5 million barrels a day)",
+"file": "round27/lanes/R27A-money.md",
+"status": "single",
+"as_of": "2026-03-31"
+},
+{
+"id": "R27A-8",
+"type": "claim",
+"text": "China's crude imports from Malaysia averaged about 3.8 million tonnes a month in January to May 2026 and about 1.2 million in August to November, about 32% of the earlier level",
+"file": "round27/lanes/R27A-money.md",
+"status": "arithmetic",
+"as_of": "2026-11-30"
+},
+{
+"id": "R27A-9",
+"type": "claim",
+"text": "The US blockade of Iranian ports ran 13 April to 18 June 2026 and resumed 14 July",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2026-07-30"
+},
+{
+"id": "R27A-10",
+"type": "claim",
+"text": "Kpler: Iranian oil stored at sea fell from about 135 million barrels in February 2026 to under 1 million by 5 October. Vortexa saw about 6 million barrels off Singapore on 9 October",
+"file": "round27/lanes/R27A-money.md",
+"status": "plausible",
+"as_of": "2026-10-09"
+},
+{
+"id": "R27A-11",
+"type": "claim",
+"text": "China's customs recorded about 1.3 million barrels a day of Malaysian crude in 2025 (1.41 million in 2024), more than double Malaysia's output, and Kpler estimated Iranian crude to China at about 1.38 million barrels a day in 2025",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2025-12-31"
+},
+{
+"id": "R27A-12",
+"type": "claim",
+"text": "Malaysia produced 183.6 million barrels of crude and condensate in 2025 (crude 124.6, condensate 59.0)",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2025-12-31"
+},
+{
+"id": "R27A-13",
+"type": "claim",
+"text": "Malaysia exported 9.49 million tonnes of crude and condensate in 2024, and China took 2.9% by value (Thailand 31.3%, Australia 20.4%, Japan 16.6%)",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2024-12-31"
+},
+{
+"id": "R27A-14",
+"type": "claim",
+"text": "Malaysia's Q3 2026 crude and condensate output was 39.7 million barrels, down 12% on a year, and crude and condensate exports were RM4.7 billion against RM6.0 billion in Q2",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R27A-15",
+"type": "claim",
+"text": "Malaysia amended its EEZ Act in June 2026 to require approval for anchoring, bunkering and ship-to-ship transfers, and 18 Iranian-flagged tankers arrived in the Eastern Outer Port Limits in the month before late July",
+"file": "round27/lanes/R27A-money.md",
+"status": "single",
+"as_of": "2026-07-30"
+},
+{
+"id": "R27A-16",
+"type": "claim",
+"text": "China's crude imports from Russia were 97.61 million tonnes in January to October 2026, up 17.4%, and 10.03 million in October",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2026-10-31"
+},
+{
+"id": "R27A-17",
+"type": "claim",
+"text": "In November 2026 China imported 12.04 million tonnes from Saudi Arabia (up 60%), 9.76 million from Russia (up 18%) and 6.70 million from Iraq (up 51%)",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2026-11-30"
+},
+{
+"id": "R27A-18",
+"type": "claim",
+"text": "China imported 399.9 million tonnes of crude in January to October 2026, down 15.1%",
+"file": "round27/lanes/R27A-money.md",
+"status": "single",
+"as_of": "2026-10-31"
+},
+{
+"id": "R27A-19",
+"type": "claim",
+"text": "Kpler: Iranian crude to China was about 1.71 million barrels a day in March 2026",
+"file": "round27/lanes/R27A-money.md",
+"status": "single",
+"as_of": "2026-03-31"
+},
+{
+"id": "R27A-20",
+"type": "claim",
+"text": "Yuan-paid sanctioned-origin crude into China (Russia plus Iran) was about flat in 2026 for the year and down about a quarter or more in October and November",
+"file": "round27/lanes/R27A-money.md",
+"status": "plausible",
+"as_of": "2026-11-30"
+},
+{
+"id": "R27A-21",
+"type": "claim",
+"text": "The Bank of Kunlun kept settling Iran- and Russia-linked oil deals through CIPS, and China invoked its blocking rule for the first time for five refiners",
+"file": "round27/lanes/R27A-money.md",
+"status": "single",
+"as_of": "2026-05"
+},
+{
+"id": "R27A-22",
+"type": "claim",
+"text": "Malaysia's Q3 2026 goods surplus was RM56.2 billion and primary income deficit RM41.8 billion, with foreign firms in Malaysia earning RM64.3 billion and Malaysian investments abroad RM25.1 billion",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R27A-23",
+"type": "claim",
+"text": "DOSM says Q3 2026 FDI inflows rose to RM14.3 billion mainly because foreign-owned firms retained more profits for expansion",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R27A-24",
+"type": "claim",
+"text": "Malaysia's primary income deficit (latest vintage): 2025 quarters 15.4, 9.5, 19.3, 23.1 (year 67.3), 2026 quarters 20.9, 27.2, 41.8, RM billion",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R27A-25",
+"type": "claim",
+"text": "In January to September 2026 the primary income deficit took about 69% of the goods surplus, against about 54% a year before, and doubled while the goods surplus rose about 61%",
+"file": "round27/lanes/R27A-money.md",
+"status": "arithmetic",
+"as_of": "2026-09-30"
+},
+{
+"id": "R27A-26",
+"type": "claim",
+"text": "Net errors and omissions were minus RM26.2 billion in Q1 2026 and minus RM20.3 billion in Q3 2026",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R27A-27",
+"type": "claim",
+"text": "Malaysian firms brought home on average about 46% of the income from their investments abroad from 2015 to mid-2026, and QRI inflows exceeded USD2.5 billion by mid-2026",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2026-06-30"
+},
+{
+"id": "R27A-28",
+"type": "claim",
+"text": "Compensation of employees was 33.9% of GDP in 2025, 33.6% in 2024 and 35.9% in 2019",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2025-12-31"
+},
+{
+"id": "R27A-29",
+"type": "claim",
+"text": "GDP exceeded GNI by about 3.4% in 2024 and 2025",
+"file": "round27/lanes/R27A-money.md",
+"status": "arithmetic",
+"as_of": "2025-12-31"
+},
+{
+"id": "R27A-30",
+"type": "claim",
+"text": "In Q3 2026 private wages grew 4.2% (real 2.3%), manufacturing wages 3.4%, exports of goods and services 25.2% and GDP 5.5%",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R27A-31",
+"type": "claim",
+"text": "BNM said in January 2026 it observed stable conversion of exporters' foreign currency proceeds",
+"file": "round27/lanes/R27A-money.md",
+"status": "single",
+"as_of": "2026-01-30"
+},
+{
+"id": "R27A-32",
+"type": "claim",
+"text": "On 24 June 2026 BNM pledged to intensify measures to boost repatriation and conversion of overseas earnings, after the ringgit fell 4.3% in June",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2026-06-24"
+},
+{
+"id": "R27A-33",
+"type": "claim",
+"text": "Malaysia's foreign-currency deposits fell 8.6% to RM308 billion in August 2026, the sharpest monthly fall since 2010",
+"file": "round27/lanes/R27A-money.md",
+"status": "single",
+"as_of": "2026-08-31"
+},
+{
+"id": "R27A-34",
+"type": "claim",
+"text": "The ringgit was 4.056 per dollar at end-2025, strongest at 3.886 on 26 Feb 2026, weakest at 4.186 on 4 Dec, and 4.182 on 18 Dec (H.10)",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2026-12-18"
+},
+{
+"id": "R27A-35",
+"type": "claim",
+"text": "BNM bought 3 tonnes of gold in January 2026, its first increase since 2018, lifting holdings to 42 tonnes, about 5% of reserves",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2026-01-30"
+},
+{
+"id": "R27A-36",
+"type": "claim",
+"text": "BNM added about 2 tonnes of gold in February and about 1 tonne in July 2026",
+"file": "round27/lanes/R27A-money.md",
+"status": "single",
+"as_of": "2026-07-31"
+},
+{
+"id": "R27A-37",
+"type": "claim",
+"text": "BNM's reserves were USD131.3 billion on 30 November 2026, including USD6.3 billion of gold",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2026-11-30"
+},
+{
+"id": "R27A-38",
+"type": "claim",
+"text": "BNM printed reserves at 0.9 times short-term external debt through mid-2026, using debt data one quarter older than the reserves",
+"file": "round27/lanes/R27A-money.md",
+"status": "single",
+"as_of": "2026-06-30"
+},
+{
+"id": "R27A-39",
+"type": "claim",
+"text": "Short-term external debt was RM595.3 billion (end-September 2025), RM668.9 billion (end-June 2026) and RM738.1 billion (end-September 2026)",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R27A-40",
+"type": "claim",
+"text": "Reserves covered about 0.73 times short-term external debt at end-September 2026 (RM537.6 billion over RM738.1 billion)",
+"file": "round27/lanes/R27A-money.md",
+"status": "arithmetic",
+"as_of": "2026-09-30"
+},
+{
+"id": "R27A-41",
+"type": "claim",
+"text": "Malaysia's net international investment position turned from a net asset of RM68.3 billion (end-June) to a net liability of RM36.0 billion (end-September 2026)",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R27A-42",
+"type": "claim",
+"text": "The IMF put end-2025 reserves at USD125.5 billion, 107% of its adequacy metric, with short FX swap positions of USD21.0 billion in November 2025",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2025-12-31"
+},
+{
+"id": "R27A-43",
+"type": "claim",
+"text": "In December 2025 EPF held 21.25% of TNB, Khazanah 15.82% direct and 2.23% indirect, KWAP 6.82% plus 0.77%, ASB 5.76%",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2025-12-09"
+},
+{
+"id": "R27A-44",
+"type": "claim",
+"text": "Khazanah sold 100 million TNB shares at RM13.91 on 21 July 2026 and kept 16.3%, per the Finance Ministry",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2026-12"
+},
+{
+"id": "R27A-45",
+"type": "claim",
+"text": "Data centres used 7.3 TWh, 6.8% of TNB's 108.2 TWh units sold in January to September 2026 (3.1 TWh a year before), with load of 1,493 MW in September 2026",
+"file": "round27/lanes/R27A-money.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R27A-46",
+"type": "claim",
+"text": "Gas for power plants remains regulated in two tiers, with Tier 1 at RM34.14 per MMBtu for January to June 2025",
+"file": "round27/lanes/R27A-money.md",
+"status": "single",
+"as_of": "2025-06-30"
+},
+{
+"id": "R27A-47",
+"type": "claim",
+"text": "Round 26 guess C-06 (BNM's gold did not rise in 2026) is wrong",
+"file": "round27/lanes/R27A-money.md",
+"status": "contradicted",
+"as_of": "2026-07-31"
+},
+{
+"id": "R27B-1",
+"type": "claim",
+"text": "EPF members took out RM145 billion through i-Lestari, i-Sinar, i-Citra and the 2022 special withdrawal, about 8.2 million contributors",
+"file": "round27/lanes/R27B-people.md",
+"status": "confirmed",
+"as_of": "2022-12-31"
+},
+{
+"id": "R27B-2",
+"type": "claim",
+"text": "The first three schemes paid RM101 billion to more than 7.4 million members by 31 Oct 2021 and left 6.1 million members with less than RM10,000",
+"file": "round27/lanes/R27B-people.md",
+"status": "confirmed",
+"as_of": "2021-10-31"
+},
+{
+"id": "R27B-3",
+"type": "claim",
+"text": "The 2022 special withdrawal paid out RM44.6 billion",
+"file": "round27/lanes/R27B-people.md",
+"status": "single",
+"as_of": "2022-12-31"
+},
+{
+"id": "R27B-4",
+"type": "claim",
+"text": "6.3 million EPF members under 55 (48%) had less than RM10,000 in September 2023",
+"file": "round27/lanes/R27B-people.md",
+"status": "confirmed",
+"as_of": "2023-09"
+},
+{
+"id": "R27B-5",
+"type": "claim",
+"text": "EPF said about 3.1 million members who withdrew had not rebuilt their savings, about 4.6 million had started to",
+"file": "round27/lanes/R27B-people.md",
+"status": "single",
+"as_of": "2023-05"
+},
+{
+"id": "R27B-6",
+"type": "claim",
+"text": "Share of EPF members with basic savings for their age: 25.9% in 2022, 40.7% in September 2026 (Finance Ministry count)",
+"file": "round27/lanes/R27B-people.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R27B-7",
+"type": "claim",
+"text": "Bank Negara wrote that pandemic withdrawals were made particularly by people aged 26 to 40",
+"file": "round27/lanes/R27B-people.md",
+"status": "single",
+"as_of": "2021"
+},
+{
+"id": "R27B-8",
+"type": "claim",
+"text": "EPF had a negative net contribution of RM58.2 billion in 2021, the first in 20 years",
+"file": "round27/lanes/R27B-people.md",
+"status": "single",
+"as_of": "2021-12-31"
+},
+{
+"id": "R27B-9",
+"type": "claim",
+"text": "EPF had a small net outflow of about RM3.2 billion in 2022",
+"file": "round27/lanes/R27B-people.md",
+"status": "single",
+"as_of": "2022-12-31"
+},
+{
+"id": "R27B-10",
+"type": "claim",
+"text": "EPF net contributions were RM49.7 billion in 2024 and RM66.5 billion in 2025, withdrawals RM63.8 billion in 2025",
+"file": "round27/lanes/R27B-people.md",
+"status": "single",
+"as_of": "2025-12-31"
+},
+{
+"id": "R27B-11",
+"type": "claim",
+"text": "EPF gross contributions for 2025 are reported as RM130.2 billion (The Edge) and RM121.5 billion (The Star)",
+"file": "round27/lanes/R27B-people.md",
+"status": "conflicting",
+"as_of": "2025-12-31"
+},
+{
+"id": "R27B-12",
+"type": "claim",
+"text": "Akaun Fleksibel: RM19.87 billion withdrawn by 31 May 2026, RM14.36 billion left, 37% of members under 55 have withdrawn, about 4.7 million non-withdrawers held under RM50",
+"file": "round27/lanes/R27B-people.md",
+"status": "confirmed",
+"as_of": "2026-05-31"
+},
+{
+"id": "R27B-13",
+"type": "claim",
+"text": "In EPF's survey of 14,204 Akaun Fleksibel withdrawers, 93% used the money for daily necessities",
+"file": "round27/lanes/R27B-people.md",
+"status": "single",
+"as_of": "2025-06-30"
+},
+{
+"id": "R27B-14",
+"type": "claim",
+"text": "No published split of Akaun Fleksibel withdrawals by age was found",
+"file": "round27/lanes/R27B-people.md",
+"status": "not found",
+"as_of": "2026-12-23"
+},
+{
+"id": "R27B-15",
+"type": "claim",
+"text": "EPF held 30.5% of federal government debt at 30 June 2026",
+"file": "round27/lanes/R27B-people.md",
+"status": "confirmed",
+"as_of": "2026-06-30"
+},
+{
+"id": "R27B-16",
+"type": "claim",
+"text": "People aged 65 and over were 8.0% of the population in 2025, Malaysia projected to become an aged nation around 2048",
+"file": "round27/lanes/R27B-people.md",
+"status": "single",
+"as_of": "2025"
+},
+{
+"id": "R27B-17",
+"type": "claim",
+"text": "Total fertility rate 1.5 in 2025, 396,175 live births",
+"file": "round27/lanes/R27B-people.md",
+"status": "confirmed",
+"as_of": "2025"
+},
+{
+"id": "R27B-18",
+"type": "claim",
+"text": "Total fertility rate 1.6 in 2024, down from 1.7 in 2023",
+"file": "round27/lanes/R27B-people.md",
+"status": "confirmed",
+"as_of": "2024"
+},
+{
+"id": "R27B-19",
+"type": "claim",
+"text": "Median monthly pay age 25 to 29 was RM2,285 in 2025 and RM2,206 in 2019, about 6% lower in real terms (my computation with DOSM CPI)",
+"file": "round27/lanes/R27B-people.md",
+"status": "confirmed",
+"as_of": "2025"
+},
+{
+"id": "R27B-20",
+"type": "claim",
+"text": "Median monthly pay age 20 to 24 was RM1,931 in 2025, about 10% higher than 2019 in real terms (my computation)",
+"file": "round27/lanes/R27B-people.md",
+"status": "confirmed",
+"as_of": "2025"
+},
+{
+"id": "R27B-21",
+"type": "claim",
+"text": "EPF median savings at end 2023: RM3,372 under 25, RM9,642 at 25 to 29, RM15,572 at 30 to 34",
+"file": "round27/lanes/R27B-people.md",
+"status": "single",
+"as_of": "2023-12-31"
+},
+{
+"id": "R27B-22",
+"type": "claim",
+"text": "KRI: more than 90% of EPF members under 30 are short of basic savings, only the top income tenth is on track",
+"file": "round27/lanes/R27B-people.md",
+"status": "single",
+"as_of": "2022"
+},
+{
+"id": "R27B-23",
+"type": "claim",
+"text": "PTPTN arrears were RM10.7 billion owed by 1.16 million borrowers at 31 Aug 2026",
+"file": "round27/lanes/R27B-people.md",
+"status": "confirmed",
+"as_of": "2026-08-31"
+},
+{
+"id": "R27B-24",
+"type": "claim",
+"text": "People aged 30 and under made 37.9% of BNPL transactions (RM5.4 billion) in 1H 2026 and owed RM2.4 billion, 4.0% overdue",
+"file": "round27/lanes/R27B-people.md",
+"status": "single",
+"as_of": "2026-06-30"
+},
+{
+"id": "R27B-25",
+"type": "claim",
+"text": "29,439 bankruptcies from Jan 2022 to Oct 2026, ages 25 to 34 were 14.18%, personal loans the main cause",
+"file": "round27/lanes/R27B-people.md",
+"status": "confirmed",
+"as_of": "2026-10-31"
+},
+{
+"id": "R27B-26",
+"type": "claim",
+"text": "Bankruptcies of people under 35 were 877 in 2024 and 727 in 2023",
+"file": "round27/lanes/R27B-people.md",
+"status": "confirmed",
+"as_of": "2024"
+},
+{
+"id": "R27B-27",
+"type": "claim",
+"text": "About 53,000 AKPK clients aged 30 and under owed nearly RM1.9 billion",
+"file": "round27/lanes/R27B-people.md",
+"status": "confirmed",
+"as_of": "2024"
+},
+{
+"id": "R27B-28",
+"type": "claim",
+"text": "Home ownership 78.0% of households in 2024, 76.5% in 2022",
+"file": "round27/lanes/R27B-people.md",
+"status": "confirmed",
+"as_of": "2024"
+},
+{
+"id": "R27B-29",
+"type": "claim",
+"text": "KRI: median multiple 4.2 in 2024, median house price RM354,780 against median household income RM84,204 a year",
+"file": "round27/lanes/R27B-people.md",
+"status": "confirmed",
+"as_of": "2024"
+},
+{
+"id": "R27B-30",
+"type": "claim",
+"text": "No official home ownership rate by age group or year of birth was found",
+"file": "round27/lanes/R27B-people.md",
+"status": "not found",
+"as_of": "2020"
+},
+{
+"id": "R27B-31",
+"type": "claim",
+"text": "Gig Workers Act 2025 (Act 872) in force 31 Mar 2026, compulsory PERKESO injury cover at 1.25% per job, no compulsory retirement saving",
+"file": "round27/lanes/R27B-people.md",
+"status": "confirmed",
+"as_of": "2026-03-31"
+},
+{
+"id": "R27B-32",
+"type": "claim",
+"text": "About 1.16 million gig workers, 26% contributing to the self-employed injury scheme in March 2025",
+"file": "round27/lanes/R27B-people.md",
+"status": "single",
+"as_of": "2025-03"
+},
+{
+"id": "R27B-33",
+"type": "claim",
+"text": "i-Saraan has had 1.3 million contributors since 2010",
+"file": "round27/lanes/R27B-people.md",
+"status": "single",
+"as_of": "2025"
+},
+{
+"id": "R27B-34",
+"type": "claim",
+"text": "Informal employment 3.28 million of 16.58 million in 2025, own-account informal workers 1.42 million",
+"file": "round27/lanes/R27B-people.md",
+"status": "confirmed",
+"as_of": "2025"
+},
+{
+"id": "R27B-35",
+"type": "claim",
+"text": "In September 2017, 61.4% of ASNB holdings held 0.8% of units, and the 4.5% of holdings above 100,000 units held 63.6%",
+"file": "round27/lanes/R27B-people.md",
+"status": "confirmed",
+"as_of": "2017-09-30"
+},
+{
+"id": "R27B-36",
+"type": "claim",
+"text": "ASB declared 6.00 sen a unit for FY2026, about RM11.3 billion to about 11.9 million unitholders",
+"file": "round27/lanes/R27B-people.md",
+"status": "confirmed",
+"as_of": "2026-12-31"
+},
+{
+"id": "R27B-37",
+"type": "claim",
+"text": "ASB, ASB 2 and ASB 3 Didik are for Bumiputera investors, ASM and ASN funds are open to all Malaysian citizens",
+"file": "round27/lanes/R27B-people.md",
+"status": "single",
+"as_of": "2026"
+},
+{
+"id": "R27B-38",
+"type": "claim",
+"text": "No official total of ASB financing (loans to buy units) was found",
+"file": "round27/lanes/R27B-people.md",
+"status": "not found",
+"as_of": "2026-12-23"
+},
+{
+"id": "R27B-39",
+"type": "claim",
+"text": "DOSM CPI for households below RM3,000 rose 10.3% from Dec 2019 to Dec 2025, against 10.8% for all households (my computation)",
+"file": "round27/lanes/R27B-people.md",
+"status": "confirmed",
+"as_of": "2025-12"
+},
+{
+"id": "R27B-40",
+"type": "claim",
+"text": "November 2026: CPI 1.9%, rent 1.8%, electricity gas and fuel 6.9%, public transport 7.0%, RON95 RM1.99 subsidised against RM3.94 market",
+"file": "round27/lanes/R27B-people.md",
+"status": "confirmed",
+"as_of": "2026-11"
+},
+{
+"id": "R27B-41",
+"type": "claim",
+"text": "BUDI95 RON95 at RM1.99 for citizens from 30 Sep 2025 within a monthly quota, BUDI Diesel RM2.10 for eligible owners from 1 Jul 2026",
+"file": "round27/lanes/R27B-people.md",
+"status": "confirmed",
+"as_of": "2026-07-01"
+},
+{
+"id": "R27B-42",
+"type": "claim",
+"text": "From 1 Jul 2025 households using 600 kWh or less a month are exempt from the retail charge and fuel adjustment, the government says 85% of Peninsular users are unaffected",
+"file": "round27/lanes/R27B-people.md",
+"status": "single",
+"as_of": "2025-07-01"
+},
+{
+"id": "R27B-43",
+"type": "claim",
+"text": "RON95 and diesel subsidies were estimated at up to RM4 billion a month in March 2026",
+"file": "round27/lanes/R27B-people.md",
+"status": "single",
+"as_of": "2026-03"
+},
+{
+"id": "R27B-44",
+"type": "claim",
+"text": "Finance Ministry estimates RM90 billion of frozen estate assets at banks, other institutions and land offices",
+"file": "round27/lanes/R27B-people.md",
+"status": "confirmed",
+"as_of": "2026-03"
+},
+{
+"id": "R27B-45",
+"type": "claim",
+"text": "Estate duty was repealed for deaths on or after 1 November 1991",
+"file": "round27/lanes/R27B-people.md",
+"status": "plausible",
+"as_of": "1991-11-01"
+},
+{
+"id": "R27B-46",
+"type": "claim",
+"text": "1.5 million foreign employees were added as EPF contributors in 2025",
+"file": "round27/lanes/R27B-people.md",
+"status": "single",
+"as_of": "2025-12-31"
+},
+{
+"id": "R27B-47",
+"type": "claim",
+"text": "PNB's 6.00 sen ASB declaration meets the threshold of open prediction P21-06 (5.75 sen or more for FY2026)",
+"file": "round27/lanes/R27B-people.md",
+"status": "confirmed",
+"as_of": "2026-12-31"
+},
+{
+"id": "R28A-1",
+"type": "claim",
+"text": "The statutory debt limit is 41,103,996 million dollars",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-12-21"
+},
+{
+"id": "R28A-2",
+"type": "claim",
+"text": "Debt subject to limit was 40,666,251 million dollars on 21 Dec 2026, leaving about 438 billion of room",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-12-21"
+},
+{
+"id": "R28A-3",
+"type": "claim",
+"text": "Room was 448.5 billion on 18 Dec 2026",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-12-18"
+},
+{
+"id": "R28A-4",
+"type": "claim",
+"text": "The room shrank by about 340 billion dollars in November 2026 (797.7 on 2 Nov to 457.3 on 1 Dec)",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-12-01"
+},
+{
+"id": "R28A-5",
+"type": "claim",
+"text": "Round 20's \"could bind around the turn of the year\" was too early",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "contradicted",
+"as_of": "2026-12-21"
+},
+{
+"id": "R28A-6",
+"type": "claim",
+"text": "At last winter's pace the limit is reached in early March 2027, at the Jul to Nov 2026 pace in early February",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "single",
+"as_of": "2026-12-21"
+},
+{
+"id": "R28A-7",
+"type": "claim",
+"text": "BPC: the limit will most likely be reached in February or March 2027, and cash plus extraordinary measures last roughly six to nine months after",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "single",
+"as_of": "2026-11"
+},
+{
+"id": "R28A-8",
+"type": "claim",
+"text": "No Treasury letter to Congress on extraordinary measures was found for 2026",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "not found",
+"as_of": "2026-12-23"
+},
+{
+"id": "R28A-9",
+"type": "claim",
+"text": "No Treasury or CBO X-date for 2027 has been published",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "not found",
+"as_of": "2026-12-21"
+},
+{
+"id": "R28A-10",
+"type": "claim",
+"text": "The 120th Congress has Democratic majorities, Senate 56 to 44 and House 260 to 175",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "single",
+"as_of": "2026-12-17"
+},
+{
+"id": "R28A-11",
+"type": "claim",
+"text": "The lame-duck Congress adjourned without changing the debt limit",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-12-21"
+},
+{
+"id": "R28A-12",
+"type": "claim",
+"text": "Government funding runs to 19 March 2027 under a stopgap signed 12 Dec 2026",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "single",
+"as_of": "2026-12-12"
+},
+{
+"id": "R28A-13",
+"type": "claim",
+"text": "Treasury cash account (TGA) was 916.2 billion dollars on 21 Dec 2026",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-12-21"
+},
+{
+"id": "R28A-14",
+"type": "claim",
+"text": "Treasury assumes about 850 billion at end Dec 2026 and a peak of 1.025 trillion plus or minus 50 billion in late January",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-11-04"
+},
+{
+"id": "R28A-15",
+"type": "claim",
+"text": "Domestic ON RRP was 0.262 billion dollars on 22 Dec 2026",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-12-22"
+},
+{
+"id": "R28A-16",
+"type": "claim",
+"text": "R9B-32's \"reverse repo 335 billion on 4 Nov 2026\" is the foreign official pool (338.2 billion), not ON RRP (0.225 billion)",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-11-04"
+},
+{
+"id": "R28A-17",
+"type": "claim",
+"text": "Bank reserves were 2,919.5 billion dollars (Wednesday) and 2,995.7 billion (week average) to 16 Dec 2026",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-12-16"
+},
+{
+"id": "R28A-18",
+"type": "claim",
+"text": "Fed bills held outright were 598.9 billion on 16 Dec 2026, up 394.4 billion on the year",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-12-16"
+},
+{
+"id": "R28A-19",
+"type": "claim",
+"text": "RMPs: about 40 billion a month from 12 Dec 2025 to 13 Apr 2026, 25 to 13 May, 10 a month to 13 Aug, none from 14 Aug to 11 Dec, about 10 from 14 Dec 2026 to 14 Jan 2027",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-12-14"
+},
+{
+"id": "R28A-20",
+"type": "claim",
+"text": "Round 24's \"restarted bill buying on 11 Dec\" is right for RMPs, but reinvestment bill buying never stopped",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "partly confirmed",
+"as_of": "2026-12-21"
+},
+{
+"id": "R28A-21",
+"type": "claim",
+"text": "The Fed bought 372.3 billion dollars of bills in 2026 to 21 Dec (RMPs plus reinvestment)",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "single",
+"as_of": "2026-12-21"
+},
+{
+"id": "R28A-22",
+"type": "claim",
+"text": "FOMC directive of 9 Dec 2026: range 4 to 4.25, standing repo 4.25, ON RRP 4.0, bill purchases \"when appropriate\" to keep reserves ample, mortgage principal reinvested into bills",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-12-10"
+},
+{
+"id": "R28A-23",
+"type": "claim",
+"text": "SOFR 4.17 against IORB 4.15 on 22 Dec 2026. Ordinary-day gap in December after the rise is minus 2 to plus 5 basis points",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-12-22"
+},
+{
+"id": "R28A-24",
+"type": "claim",
+"text": "SOFR was 13 basis points above IORB at the 30 Nov 2026 month end",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-11-30"
+},
+{
+"id": "R28A-25",
+"type": "claim",
+"text": "After the 2025 refill SOFR passed IORB by 10 or more on 16 ordinary days (15 Sep to 29 Dec 2025), high 16 on 28 Oct, and reserves fell about 500 billion (23 Jul to 5 Nov 2025)",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "confirmed",
+"as_of": "2025-12-29"
+},
+{
+"id": "R28A-26",
+"type": "claim",
+"text": "In 2023 the ON RRP pool fell about 508 billion while the TGA rose about 495 billion, and reserves barely moved",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "confirmed",
+"as_of": "2023-08-31"
+},
+{
+"id": "R28A-27",
+"type": "claim",
+"text": "SOFR was 5.25 against IOER 2.10 on 17 Sep 2019",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "confirmed",
+"as_of": "2019-09-17"
+},
+{
+"id": "R28A-28",
+"type": "claim",
+"text": "The refill after a deal mostly takes back reserves added while the TGA ran down, so the squeeze risk depends on overshoot and on the Fed's purchase timing",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "single",
+"as_of": "2026-12-23"
+},
+{
+"id": "R28A-29",
+"type": "claim",
+"text": "GENIUS takes effect on 18 Jan 2027 (the earlier of 18 months after 18 Jul 2025, or 120 days after final rules, which the 21 Oct 2026 OCC rule puts at 18 Feb 2027)",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-12-23"
+},
+{
+"id": "R28A-30",
+"type": "claim",
+"text": "The OCC final rule is effective 18 Jan 2027",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-10-21"
+},
+{
+"id": "R28A-31",
+"type": "claim",
+"text": "GENIUS reserves include overnight reverse repo collateralized by Treasury notes, bills or bonds, so L2-01 and DCA-22 are incomplete",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "confirmed",
+"as_of": "2025-07-18"
+},
+{
+"id": "R28A-32",
+"type": "claim",
+"text": "The OCC final rule keeps a 5% on-demand deposit floor and a 40% single counterparty cap, drops the 30% weekly liquidity minimum, and does not keep the presumption on affiliate or third-party yield",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "single",
+"as_of": "2026-10-21"
+},
+{
+"id": "R28A-33",
+"type": "claim",
+"text": "The GENIUS interest ban applies to issuers, \"solely in connection with the holding, use, or retention\"",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "confirmed",
+"as_of": "2025-07-18"
+},
+{
+"id": "R28A-34",
+"type": "claim",
+"text": "The Senate CLARITY bill failed cloture 49 to 50 on 15 Sep 2026 and lapses on 3 Jan 2027",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "single",
+"as_of": "2026-11-11"
+},
+{
+"id": "R28A-35",
+"type": "claim",
+"text": "Non-permitted stablecoins may not be offered in the US by service providers from 18 Jul 2028",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "confirmed",
+"as_of": "2025-07-18"
+},
+{
+"id": "R28A-36",
+"type": "claim",
+"text": "Dollar stablecoin supply was 278.5 billion on 23 Dec 2026, against 302.4 billion on 31 Dec 2025",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "single",
+"as_of": "2026-12-23"
+},
+{
+"id": "R28A-37",
+"type": "claim",
+"text": "USDT supply was 169.7 billion and USDC 69.0 billion on 23 Dec 2026",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "single",
+"as_of": "2026-12-23"
+},
+{
+"id": "R28A-38",
+"type": "claim",
+"text": "Tether reported 132.4 billion of US Treasury bills, directly and indirectly, and 183.47 billion of tokens on 30 Sep 2026",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "single",
+"as_of": "2026-09-30"
+},
+{
+"id": "R28A-39",
+"type": "claim",
+"text": "Tether's bills are about 1.7% of bills outstanding",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "single",
+"as_of": "2026-11-30"
+},
+{
+"id": "R28A-40",
+"type": "claim",
+"text": "Tokenized Treasury funds held 15.31 billion dollars, about 5.5% of stablecoin supply",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "single",
+"as_of": "2026-12-23"
+},
+{
+"id": "R28A-41",
+"type": "claim",
+"text": "USDT's lowest daily price in 90 days was 0.99819 on 30 Oct 2026",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "single",
+"as_of": "2026-12-23"
+},
+{
+"id": "R28A-42",
+"type": "claim",
+"text": "Bills were 7,608.6 billion dollars and 23.4% of marketable debt held by the public on 30 Nov 2026, against 22.3% a year earlier",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "single",
+"as_of": "2026-11-30"
+},
+{
+"id": "R28A-43",
+"type": "claim",
+"text": "Treasury anticipates keeping coupon and FRN sizes \"for the next several quarters\". Next refunding announcement 3 Feb 2027",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-11-04"
+},
+{
+"id": "R28A-44",
+"type": "claim",
+"text": "TBAC: coupon increases \"will be warranted later in FY27\", and it asks Congress to raise or suspend the limit",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-11-04"
+},
+{
+"id": "R28A-45",
+"type": "claim",
+"text": "The 1-month minus 3-month par yield gap reached 20 basis points or more in 3 of 7 debt-limit years since 2011 (2013, 2017, 2023)",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "single",
+"as_of": "2026-12-23"
+},
+{
+"id": "R28A-46",
+"type": "claim",
+"text": "Kalshi prices a 2027 shutdown at 0.55 bid, 0.57 ask",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-12-23"
+},
+{
+"id": "R28A-47",
+"type": "claim",
+"text": "Polymarket prices a shutdown by 20 Mar 2027 at about 0.315 and by 31 Dec 2027 at about 0.535",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "single",
+"as_of": "2026-12-23"
+},
+{
+"id": "R28A-48",
+"type": "claim",
+"text": "Kalshi prices a debt limit increase before 1 Jan 2027 at about 4%",
+"file": "round28/lanes/R28A-plumbing.md",
+"status": "claim-unverified",
+"as_of": "not known"
+},
+{
 "id": "R3A-01",
 "type": "claim",
 "text": "Stablecoin supply was flat for a year: $304.9B (2025-10-21) to $303.8B (2026-10-22). Peak $315.5B (2026-05-17). USDT $182.1B to $182.7B, USDC $75.8B to $72.6B. CoinGecko category $298.2B",
@@ -23616,6 +25256,54 @@
 "status": "open"
 },
 {
+"id": "P27-01",
+"type": "prediction",
+"text": "China's customs record crude oil imports from Malaysia of less than 0.50 million tonnes in December 2026.",
+"file": "round27/prereg.json",
+"date": "2027-01-31",
+"status": "open"
+},
+{
+"id": "P27-02",
+"type": "prediction",
+"text": "DOSM's first published full-year figure for Malaysia's 2026 primary income account shows a deficit of RM115.0 billion or more.",
+"file": "round27/prereg.json",
+"date": "2027-02-28",
+"status": "open"
+},
+{
+"id": "P27-03",
+"type": "prediction",
+"text": "DOSM's first published figure for compensation of employees as a share of GDP at current prices for 2026 is below 34.0%.",
+"file": "round27/prereg.json",
+"date": "2027-08-31",
+"status": "open"
+},
+{
+"id": "P27-04",
+"type": "prediction",
+"text": "The US Federal Reserve's noon buying rate in New York for the ringgit (H.10, FRED series DEXMAUS) is above 4.4000 ringgit per US dollar on at least one day from 1 January to 31 December 2027.",
+"file": "round27/prereg.json",
+"date": "2027-12-31",
+"status": "open"
+},
+{
+"id": "P27-05",
+"type": "prediction",
+"text": "EPF's net contributions (contributions minus withdrawals) for calendar year 2026 are RM60 billion or more.",
+"file": "round27/prereg.json",
+"date": "2027-03-31",
+"status": "open"
+},
+{
+"id": "P27-06",
+"type": "prediction",
+"text": "DOSM's Salaries and Wages Survey for 2026 shows a median monthly salary and wage of RM2,400 or more for employees aged 25 to 29 (both sexes).",
+"file": "round27/prereg.json",
+"date": "2027-09-30",
+"status": "open"
+},
+{
 "id": "P5-01",
 "type": "prediction",
 "text": "FOMC holds the target range at 3.75% to 4.00%",
@@ -25232,6 +26920,822 @@
 "status": "single"
 },
 {
+"id": "P27-001",
+"type": "price",
+"text": "USD/MYR 4.0560 MYR per USD, fix, Federal Reserve H.10 via FRED noon buying rate in New York, as of 2025-12-31. End-2025 base for the 2026 ringgit path",
+"file": "vault/prices/observations.csv",
+"as_of": "2025-12-31",
+"status": "single"
+},
+{
+"id": "P27-002",
+"type": "price",
+"text": "USD/MYR 3.8864 MYR per USD, fix, Federal Reserve H.10 via FRED noon buying rate in New York, as of 2026-02-26. Strongest ringgit of 2026 on this series",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-02-26",
+"status": "single"
+},
+{
+"id": "P27-003",
+"type": "price",
+"text": "USD/MYR 4.1455 MYR per USD, fix, Federal Reserve H.10 via FRED noon buying rate in New York, as of 2026-06-22. June peak. Ringgit was Asia's worst performer in June (Bloomberg via The Star)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-06-22",
+"status": "single"
+},
+{
+"id": "P27-004",
+"type": "price",
+"text": "USD/MYR 4.1420 MYR per USD, intraday, Kuala Lumpur interbank as reported by Bloomberg afternoon Kuala Lumpur after the BNM statement, as of 2026-06-24. Within 0.01 of the H.10 rate two days earlier (4.1455 on 22 Jun and 4.1350 on 24 Jun)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-06-24",
+"status": "confirmed"
+},
+{
+"id": "P27-005",
+"type": "price",
+"text": "USD/MYR 4.08 MYR per USD, intraday, not stated (BNP Paribas note via Bloomberg) not stated, as of 2026-10-15. H.10 gives 4.0799 the same day",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-10-15",
+"status": "single"
+},
+{
+"id": "P27-006",
+"type": "price",
+"text": "USD/MYR 4.1860 MYR per USD, fix, Federal Reserve H.10 via FRED noon buying rate in New York, as of 2026-12-04. Weakest ringgit of 2026 on this series to 18 Dec",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-04",
+"status": "single"
+},
+{
+"id": "P27-007",
+"type": "price",
+"text": "USD/MYR 4.1820 MYR per USD, fix, Federal Reserve H.10 via FRED noon buying rate in New York, as of 2026-12-18. About 3.1% weaker than end-2025 (lane arithmetic)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-18",
+"status": "confirmed"
+},
+{
+"id": "P27-008",
+"type": "price",
+"text": "USD/MYR forecast 3.90 MYR per USD, claim, BNP Paribas forecast not a market price, as of 2027-06-30. A bank forecast. Cannot be checked before June 2027",
+"file": "vault/prices/observations.csv",
+"as_of": "2027-06-30",
+"status": "claim-unverified"
+},
+{
+"id": "P27-009",
+"type": "price",
+"text": "Malaysia weighted average lifting price (crude and condensate) 102.70 USD/bbl, assessment, DOSM petroleum statistics Q3 2026, as of 2026-Q3. Press report of the DOSM release. DOSM file not opened",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-Q3",
+"status": "single"
+},
+{
+"id": "P27-010",
+"type": "price",
+"text": "Malaysia weighted average lifting price (crude and condensate) 114.50 USD/bbl, assessment, DOSM petroleum statistics Q2 2026, as of 2026-Q2. Press report of the DOSM release",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-Q2",
+"status": "single"
+},
+{
+"id": "P27-011",
+"type": "price",
+"text": "Malaysia weighted average lifting price (crude and condensate) 66.1 USD/bbl, assessment, DOSM petroleum statistics Q4 2025, as of 2025-Q4. Read from a search summary of the Xinhua report",
+"file": "vault/prices/observations.csv",
+"as_of": "2025-Q4",
+"status": "single"
+},
+{
+"id": "P27-012",
+"type": "price",
+"text": "Regulated gas price for power (Tier 1) 34.14 MYR/MMBtu, assessment, Energy Commission (Suruhanjaya Tenaga) tariff adjustment regulated price, as of 2025-H1. Read from a search summary. Tier 2 RM44.76 and average RM39.45 in the same period. 2026 value not found",
+"file": "vault/prices/observations.csv",
+"as_of": "2025-H1",
+"status": "single"
+},
+{
+"id": "P27-013",
+"type": "price",
+"text": "TNB shares (block trade) 13.91 MYR per share, claim, Bursa Malaysia off-market block trade placement priced 21 Jul 2026, as of 2026-07-21. Khazanah sold 100 million shares. The Star (24 Jul) reported the same price",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-07-21",
+"status": "claim-confirmed"
+},
+{
+"id": "P27-014",
+"type": "price",
+"text": "TNB shares 14.30 MYR per share, close, Bursa Malaysia close, as of 2026-07-20. Close the day before the block trade per MOF. Bursa data not opened",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-07-20",
+"status": "claim-unverified"
+},
+{
+"id": "P27-015",
+"type": "price",
+"text": "TNB shares 14.56 MYR per share, close, Bursa Malaysia close, as of 2026-07-21. MOF says this close came after the placement price was set",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-07-21",
+"status": "single"
+},
+{
+"id": "P27-016",
+"type": "price",
+"text": "TNB shares (off-market) 12.46 MYR per share, close, Bursa Malaysia off-market (Bloomberg data) 4 Dec 2025 disposal, as of 2025-12-04. Khazanah sold 135.65 million shares. Close that day 12.50",
+"file": "vault/prices/observations.csv",
+"as_of": "2025-12-04",
+"status": "single"
+},
+{
+"id": "P27-017",
+"type": "price",
+"text": "Iranian crude exports prevented by the blockade (speaker number) 25 USD billion over 100 days, claim, not a market price not applicable, as of 2026-10. US estimate reported by Iran International. Not checked against volumes and prices",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-10",
+"status": "claim-unverified"
+},
+{
+"id": "P27-101",
+"type": "price",
+"text": "EPF crisis withdrawals total (i-Lestari i-Sinar i-Citra and 2022 special withdrawal) 145 MYR billion, claim, Finance Ministry reply in Dewan Negara , as of 2022-12-31. 8.2 million contributors. Matches RM101bn for the first three schemes plus RM44.6bn special withdrawal in 2022",
+"file": "vault/prices/observations.csv",
+"as_of": "2022-12-31",
+"status": "claim-confirmed"
+},
+{
+"id": "P27-102",
+"type": "price",
+"text": "EPF first three crisis withdrawal schemes total 101 MYR billion, claim, EPF statement cited in Dewan Rakyat , as of 2021-10-31. Disbursed to more than 7.4 million members. PDF read in full",
+"file": "vault/prices/observations.csv",
+"as_of": "2021-10-31",
+"status": "claim-confirmed"
+},
+{
+"id": "P27-103",
+"type": "price",
+"text": "EPF special withdrawal 2022 44.6 MYR billion, claim, EPF statement , as of 2022-12-31. Read in a search summary only",
+"file": "vault/prices/observations.csv",
+"as_of": "2022-12-31",
+"status": "single"
+},
+{
+"id": "P27-104",
+"type": "price",
+"text": "EPF balance threshold for low savings count 10000 MYR, claim, Finance Ministry in Dewan Rakyat , as of 2021-10-31. 6.1 million members under 55 below this level after the first three schemes",
+"file": "vault/prices/observations.csv",
+"as_of": "2021-10-31",
+"status": "claim-confirmed"
+},
+{
+"id": "P27-105",
+"type": "price",
+"text": "EPF net contribution 2021 (contributions minus withdrawals) -58.2 MYR billion, claim, EPF 2021 results briefing , as of 2021-12-31. First negative net contribution in 20 years",
+"file": "vault/prices/observations.csv",
+"as_of": "2021-12-31",
+"status": "single"
+},
+{
+"id": "P27-106",
+"type": "price",
+"text": "EPF net contribution 2022 (contributions minus withdrawals) -3.2 MYR billion, claim, The Edge analysis of EPF results , as of 2022-12-31. Read in a search summary only. The URL is the likeliest result and was not opened. Not checked against the EPF annual report",
+"file": "vault/prices/observations.csv",
+"as_of": "2022-12-31",
+"status": "claim-unverified"
+},
+{
+"id": "P27-107",
+"type": "price",
+"text": "EPF net contribution 2024 49.7 MYR billion, claim, EPF 2025 results , as of 2024-12-31. Stated as the base for the 2025 rise of 33.8 percent",
+"file": "vault/prices/observations.csv",
+"as_of": "2024-12-31",
+"status": "single"
+},
+{
+"id": "P27-108",
+"type": "price",
+"text": "EPF net contribution 2025 66.5 MYR billion, claim, EPF 2025 results , as of 2025-12-31. Gross contributions RM130.2bn minus withdrawals RM63.8bn in the same article",
+"file": "vault/prices/observations.csv",
+"as_of": "2025-12-31",
+"status": "single"
+},
+{
+"id": "P27-109",
+"type": "price",
+"text": "EPF gross contributions 2025 (version 1) 130.2 MYR billion, claim, EPF 2025 results , as of 2025-12-31. The Star gives RM121.5bn for overall contributions. Definitions may differ",
+"file": "vault/prices/observations.csv",
+"as_of": "2025-12-31",
+"status": "conflicting"
+},
+{
+"id": "P27-110",
+"type": "price",
+"text": "EPF gross contributions 2025 (version 2) 121.5 MYR billion, claim, EPF 2025 results , as of 2025-12-31. Conflicts with RM130.2bn in The Edge",
+"file": "vault/prices/observations.csv",
+"as_of": "2025-12-31",
+"status": "conflicting"
+},
+{
+"id": "P27-111",
+"type": "price",
+"text": "EPF withdrawals 2025 63.8 MYR billion, claim, EPF 2025 results , as of 2025-12-31. Down 6.6 percent on 2024",
+"file": "vault/prices/observations.csv",
+"as_of": "2025-12-31",
+"status": "single"
+},
+{
+"id": "P27-112",
+"type": "price",
+"text": "EPF voluntary contributions 2025 19.2 MYR billion, claim, EPF 2025 results , as of 2025-12-31. 16 percent of gross contributions",
+"file": "vault/prices/observations.csv",
+"as_of": "2025-12-31",
+"status": "single"
+},
+{
+"id": "P27-113",
+"type": "price",
+"text": "EPF investment assets 1409 MYR billion, claim, EPF 2025 results , as of 2025-12-31. Also in round21 panel row M3",
+"file": "vault/prices/observations.csv",
+"as_of": "2025-12-31",
+"status": "single"
+},
+{
+"id": "P27-114",
+"type": "price",
+"text": "EPF holdings of federal government debt 420.785 MYR billion, claim, Finance Ministry debt data , as of 2026-06-30. 30.5 percent of RM1.378 trillion. The share matches R7B-24 but the ringgit amount was read only in a political statement",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-06-30",
+"status": "claim-unverified"
+},
+{
+"id": "P27-115",
+"type": "price",
+"text": "Federal government debt 1378 MYR billion, claim, Finance Ministry debt data , as of 2026-06-30. Read in a search summary of a political statement",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-06-30",
+"status": "claim-unverified"
+},
+{
+"id": "P27-116",
+"type": "price",
+"text": "EPF Akaun Fleksibel cumulative withdrawals 19.87 MYR billion, claim, Finance Ministry written reply , as of 2026-05-31. NST reports the same figure",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-05-31",
+"status": "claim-confirmed"
+},
+{
+"id": "P27-117",
+"type": "price",
+"text": "EPF Akaun Fleksibel cumulative withdrawals 16.6 MYR billion, claim, EPF report Enduring Today Shaping Tomorrow , as of 2025-10-31. Nearly five million members under 55 had withdrawn at least once",
+"file": "vault/prices/observations.csv",
+"as_of": "2025-10-31",
+"status": "claim-confirmed"
+},
+{
+"id": "P27-118",
+"type": "price",
+"text": "EPF Akaun Fleksibel combined balance 14.36 MYR billion, claim, Finance Ministry written reply , as of 2026-05-31. All members combined",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-05-31",
+"status": "single"
+},
+{
+"id": "P27-119",
+"type": "price",
+"text": "EPF Akaun Fleksibel minimum withdrawal 50 MYR, claim, EPF rule , as of 2025-10-31. About 4.7 million non-withdrawers held less than this",
+"file": "vault/prices/observations.csv",
+"as_of": "2025-10-31",
+"status": "single"
+},
+{
+"id": "P27-120",
+"type": "price",
+"text": "EPF Akaun Fleksibel average monthly withdrawals 2025 0.44 MYR billion per month, claim, Finance Ministry written reply , as of 2025-12-31. January to December 2025",
+"file": "vault/prices/observations.csv",
+"as_of": "2025-12-31",
+"status": "single"
+},
+{
+"id": "P27-121",
+"type": "price",
+"text": "EPF median savings age 25 to 29 9642 MYR, monthly_avg, EPF member data , as of 2023-12-31. Median not average. Average RM16505. Not found in an EPF document. Kind set to monthly_avg only because the Vault has no kind for a median balance",
+"file": "vault/prices/observations.csv",
+"as_of": "2023-12-31",
+"status": "single"
+},
+{
+"id": "P27-122",
+"type": "price",
+"text": "EPF median savings age under 25 3372 MYR, monthly_avg, EPF member data , as of 2023-12-31. Median. Average RM5674. Same caveat as the row above",
+"file": "vault/prices/observations.csv",
+"as_of": "2023-12-31",
+"status": "single"
+},
+{
+"id": "P27-123",
+"type": "price",
+"text": "EPF median savings age 30 to 34 15572 MYR, monthly_avg, EPF member data , as of 2023-12-31. Median. Average RM35390. Same caveat as above",
+"file": "vault/prices/observations.csv",
+"as_of": "2023-12-31",
+"status": "single"
+},
+{
+"id": "P27-124",
+"type": "price",
+"text": "EPF basic savings level at age 30 (2026 table) 26300 MYR, claim, EPF Retirement Income Adequacy framework , as of 2026-01-01. Read in a search summary. Not opened in an EPF document",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-01-01",
+"status": "claim-unverified"
+},
+{
+"id": "P27-125",
+"type": "price",
+"text": "EPF basic savings level at age 60 in 2030 390000 MYR, claim, EPF Retirement Income Adequacy framework , as of 2030-12-31. Rises from RM270000 in 2026 by RM30000 a year per a secondary summary",
+"file": "vault/prices/observations.csv",
+"as_of": "2030-12-31",
+"status": "claim-confirmed"
+},
+{
+"id": "P27-126",
+"type": "price",
+"text": "Median monthly salary and wage age 25 to 29 2285 MYR per month, monthly_avg, DOSM Salaries and Wages Survey , as of 2025. Median of employees both sexes. 2019 value RM2206. Kind monthly_avg is the nearest Vault kind for a monthly median",
+"file": "vault/prices/observations.csv",
+"as_of": "2025",
+"status": "single"
+},
+{
+"id": "P27-127",
+"type": "price",
+"text": "Median monthly salary and wage age 25 to 29 2206 MYR per month, monthly_avg, DOSM Salaries and Wages Survey , as of 2019. Base for the real wage computation",
+"file": "vault/prices/observations.csv",
+"as_of": "2019",
+"status": "single"
+},
+{
+"id": "P27-128",
+"type": "price",
+"text": "Median monthly salary and wage age 20 to 24 1931 MYR per month, monthly_avg, DOSM Salaries and Wages Survey , as of 2025. 2019 value RM1577",
+"file": "vault/prices/observations.csv",
+"as_of": "2025",
+"status": "single"
+},
+{
+"id": "P27-129",
+"type": "price",
+"text": "Median monthly salary and wage all ages 2940 MYR per month, monthly_avg, DOSM Salaries and Wages Survey , as of 2025. NST reports the same median",
+"file": "vault/prices/observations.csv",
+"as_of": "2025",
+"status": "confirmed"
+},
+{
+"id": "P27-130",
+"type": "price",
+"text": "PTPTN repayment arrears 10.7 MYR billion, claim, Higher Education Ministry written reply , as of 2026-08-31. 1.16 million borrowers. Arrears not the whole loan book",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-08-31",
+"status": "claim-confirmed"
+},
+{
+"id": "P27-131",
+"type": "price",
+"text": "PTPTN repayment arrears 11.18 MYR billion, claim, PTPTN , as of 2025-08-31. Also ledger claim R12B-20. Earlier figure: round12 ledger row R12B-20 (RM11.18bn, 31 Aug 2025)",
+"file": "vault/prices/observations.csv",
+"as_of": "2025-08-31",
+"status": "single"
+},
+{
+"id": "P27-132",
+"type": "price",
+"text": "BNPL outstanding owed by people aged 30 and under 2.4 MYR billion, claim, Finance Ministry in Parliament , as of 2026-06-30. Read in a search summary. 4.0 percent overdue",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-06-30",
+"status": "claim-unverified"
+},
+{
+"id": "P27-133",
+"type": "price",
+"text": "BNPL transactions by people aged 30 and under first half 2026 5.4 MYR billion, claim, Finance Ministry in Parliament , as of 2026-06-30. 37.9 percent of all BNPL transactions. Read in a search summary",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-06-30",
+"status": "claim-unverified"
+},
+{
+"id": "P27-134",
+"type": "price",
+"text": "AKPK debt of clients aged 30 and under 1.9 MYR billion, claim, AKPK via Finance Ministry , as of 2024. About 53000 people. Also ledger claim R19B-38",
+"file": "vault/prices/observations.csv",
+"as_of": "2024",
+"status": "claim-confirmed"
+},
+{
+"id": "P27-135",
+"type": "price",
+"text": "Median house price Malaysia 354780 MYR, claim, KRI commentary Mampukah Rakyat Malaysia Memiliki Rumah , as of 2024. Median multiple 4.2 against median household income RM84204 a year",
+"file": "vault/prices/observations.csv",
+"as_of": "2024",
+"status": "single"
+},
+{
+"id": "P27-136",
+"type": "price",
+"text": "Median household income Malaysia (annual) 84204 MYR per year, claim, DOSM Household Income Survey 2024 via KRI , as of 2024. Equals 12 times the DOSM monthly median of RM7017 in round21 panel row M2",
+"file": "vault/prices/observations.csv",
+"as_of": "2024",
+"status": "claim-confirmed"
+},
+{
+"id": "P27-137",
+"type": "price",
+"text": "ASB income distribution FY2026 6.00 sen per unit, claim, PNB , as of 2026-12-31. FMT and Business Today report the same. Resolves P21-06 YES on its face",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-31",
+"status": "claim-confirmed"
+},
+{
+"id": "P27-138",
+"type": "price",
+"text": "ASB total payout FY2026 (estimate) 11.3 MYR billion, claim, PNB , as of 2026-12-31. About 11.9 million unitholders. Several outlets agree",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-31",
+"status": "claim-confirmed"
+},
+{
+"id": "P27-139",
+"type": "price",
+"text": "ASNB units in holdings of 1000 units or fewer 1685.27 MYR million (units), claim, Finance Ministry written reply , as of 2017-09-30. 8.08 million holdings or 61.4 percent held 0.8 percent of units. Units shown in millions",
+"file": "vault/prices/observations.csv",
+"as_of": "2017-09-30",
+"status": "claim-confirmed"
+},
+{
+"id": "P27-140",
+"type": "price",
+"text": "ASNB units in holdings of 1001 to 5000 units 4141.83 MYR million (units), claim, Finance Ministry written reply , as of 2017-09-30. 1.80 million holdings or 13.7 percent held 1.9 percent of units",
+"file": "vault/prices/observations.csv",
+"as_of": "2017-09-30",
+"status": "claim-confirmed"
+},
+{
+"id": "P27-141",
+"type": "price",
+"text": "ASNB units in holdings of 5001 to 50000 units 39473.17 MYR million (units), claim, Finance Ministry written reply , as of 2017-09-30. 2.17 million holdings or 16.5 percent held 18.2 percent",
+"file": "vault/prices/observations.csv",
+"as_of": "2017-09-30",
+"status": "claim-confirmed"
+},
+{
+"id": "P27-142",
+"type": "price",
+"text": "ASNB units in holdings of 50001 to 100000 units 33569.65 MYR million (units), claim, Finance Ministry written reply , as of 2017-09-30. 0.52 million holdings or 3.9 percent held 15.5 percent",
+"file": "vault/prices/observations.csv",
+"as_of": "2017-09-30",
+"status": "claim-confirmed"
+},
+{
+"id": "P27-143",
+"type": "price",
+"text": "ASNB units in holdings of 100001 to 500000 units 103098.63 MYR million (units), claim, Finance Ministry written reply , as of 2017-09-30. 0.55 million holdings or 4.2 percent held 47.6 percent",
+"file": "vault/prices/observations.csv",
+"as_of": "2017-09-30",
+"status": "claim-confirmed"
+},
+{
+"id": "P27-144",
+"type": "price",
+"text": "ASNB units in holdings of 500001 and above units 34840.57 MYR million (units), claim, Finance Ministry written reply , as of 2017-09-30. 0.04 million holdings or 0.3 percent held 16.0 percent",
+"file": "vault/prices/observations.csv",
+"as_of": "2017-09-30",
+"status": "claim-confirmed"
+},
+{
+"id": "P27-145",
+"type": "price",
+"text": "ASNB total units all funds 216809.13 MYR million (units), claim, Finance Ministry written reply , as of 2017-09-30. Funds valued at RM207.398 billion in the same reply. 13.15 million holdings",
+"file": "vault/prices/observations.csv",
+"as_of": "2017-09-30",
+"status": "claim-confirmed"
+},
+{
+"id": "P27-146",
+"type": "price",
+"text": "Median monthly salary and wage age 20 to 24 1577 MYR per month, monthly_avg, DOSM Salaries and Wages Survey , as of 2019. Median of employees both sexes. Table in section 1.1",
+"file": "vault/prices/observations.csv",
+"as_of": "2019",
+"status": "single"
+},
+{
+"id": "P27-147",
+"type": "price",
+"text": "Median monthly salary and wage age 20 to 24 1491 MYR per month, monthly_avg, DOSM Salaries and Wages Survey , as of 2022. Median of employees both sexes. Table in section 1.1",
+"file": "vault/prices/observations.csv",
+"as_of": "2022",
+"status": "single"
+},
+{
+"id": "P27-148",
+"type": "price",
+"text": "Median monthly salary and wage age 20 to 24 1699 MYR per month, monthly_avg, DOSM Salaries and Wages Survey , as of 2024. Median of employees both sexes. Table in section 1.1",
+"file": "vault/prices/observations.csv",
+"as_of": "2024",
+"status": "single"
+},
+{
+"id": "P27-149",
+"type": "price",
+"text": "Median monthly salary and wage age 25 to 29 1909 MYR per month, monthly_avg, DOSM Salaries and Wages Survey , as of 2022. Median of employees both sexes. Table in section 1.1",
+"file": "vault/prices/observations.csv",
+"as_of": "2022",
+"status": "single"
+},
+{
+"id": "P27-150",
+"type": "price",
+"text": "Median monthly salary and wage age 25 to 29 2095 MYR per month, monthly_avg, DOSM Salaries and Wages Survey , as of 2024. Median of employees both sexes. Table in section 1.1",
+"file": "vault/prices/observations.csv",
+"as_of": "2024",
+"status": "single"
+},
+{
+"id": "P27-151",
+"type": "price",
+"text": "Median monthly salary and wage age 30 to 34 2672 MYR per month, monthly_avg, DOSM Salaries and Wages Survey , as of 2019. Median of employees both sexes. Table in section 1.1",
+"file": "vault/prices/observations.csv",
+"as_of": "2019",
+"status": "single"
+},
+{
+"id": "P27-152",
+"type": "price",
+"text": "Median monthly salary and wage age 30 to 34 2564 MYR per month, monthly_avg, DOSM Salaries and Wages Survey , as of 2022. Median of employees both sexes. Table in section 1.1",
+"file": "vault/prices/observations.csv",
+"as_of": "2022",
+"status": "single"
+},
+{
+"id": "P27-153",
+"type": "price",
+"text": "Median monthly salary and wage age 30 to 34 2850 MYR per month, monthly_avg, DOSM Salaries and Wages Survey , as of 2024. Median of employees both sexes. Table in section 1.1",
+"file": "vault/prices/observations.csv",
+"as_of": "2024",
+"status": "single"
+},
+{
+"id": "P27-154",
+"type": "price",
+"text": "Median monthly salary and wage age 30 to 34 2884 MYR per month, monthly_avg, DOSM Salaries and Wages Survey , as of 2025. Median of employees both sexes. Table in section 1.1",
+"file": "vault/prices/observations.csv",
+"as_of": "2025",
+"status": "single"
+},
+{
+"id": "P27-155",
+"type": "price",
+"text": "Median monthly salary and wage age all ages 2442 MYR per month, monthly_avg, DOSM Salaries and Wages Survey , as of 2019. Median of employees both sexes. Table in section 1.1",
+"file": "vault/prices/observations.csv",
+"as_of": "2019",
+"status": "single"
+},
+{
+"id": "P27-156",
+"type": "price",
+"text": "Median monthly salary and wage age all ages 2429 MYR per month, monthly_avg, DOSM Salaries and Wages Survey , as of 2022. Median of employees both sexes. Table in section 1.1",
+"file": "vault/prices/observations.csv",
+"as_of": "2022",
+"status": "single"
+},
+{
+"id": "P27-157",
+"type": "price",
+"text": "Median monthly salary and wage age all ages 2793 MYR per month, monthly_avg, DOSM Salaries and Wages Survey , as of 2024. Median of employees both sexes. Table in section 1.1",
+"file": "vault/prices/observations.csv",
+"as_of": "2024",
+"status": "single"
+},
+{
+"id": "P27-158",
+"type": "price",
+"text": "EPF average savings age 25 to 29 16505 MYR, monthly_avg, EPF member data , as of 2023-12-31. Average not median. Same caveat as the median rows",
+"file": "vault/prices/observations.csv",
+"as_of": "2023-12-31",
+"status": "single"
+},
+{
+"id": "P27-159",
+"type": "price",
+"text": "Household income line for DOSM low-income CPI 3000 MYR per month, claim, DOSM CPI , as of 2026-11. Index for households earning below this line. Data file cpi_2d_lowincome",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-11",
+"status": "single"
+},
+{
+"id": "P27-160",
+"type": "price",
+"text": "Expected yearly saving from BUDI95 targeting (low end) 2.5 MYR billion per year, claim, Finance Ministry statement , as of 2026. Read in a search summary. Range tied to crude at 60 to 80 dollars",
+"file": "vault/prices/observations.csv",
+"as_of": "2026",
+"status": "claim-unverified"
+},
+{
+"id": "P27-161",
+"type": "price",
+"text": "Expected yearly saving from BUDI95 targeting (high end) 4 MYR billion per year, claim, Finance Ministry statement , as of 2026. Read in a search summary",
+"file": "vault/prices/observations.csv",
+"as_of": "2026",
+"status": "claim-unverified"
+},
+{
+"id": "P27-162",
+"type": "price",
+"text": "Unclaimed cash and property (AmanahRaya count) 65 MYR billion, claim, AmanahRaya , as of 2025-02. Read in a search summary. Different scope from the RM90bn frozen estates estimate",
+"file": "vault/prices/observations.csv",
+"as_of": "2025-02",
+"status": "claim-unverified"
+},
+{
+"id": "P27-163",
+"type": "price",
+"text": "ASB income distribution FY2025 5.75 sen per unit, claim, PNB , as of 2025-12-31. Also round21 panel row M4",
+"file": "vault/prices/observations.csv",
+"as_of": "2025-12-31",
+"status": "claim-confirmed"
+},
+{
+"id": "P27-164",
+"type": "price",
+"text": "ASB total payout FY2025 10.4 MYR billion, claim, PNB , as of 2025-12-31. 11.4 million unitholders. A December 2026 report gives RM10.2bn for the same year",
+"file": "vault/prices/observations.csv",
+"as_of": "2025-12-31",
+"status": "conflicting"
+},
+{
+"id": "P27-165",
+"type": "price",
+"text": "ASB average payout per unitholder FY2025 (my computation) 912 MYR, claim, PNB figures , as of 2025-12-31. RM10.4bn divided by 11.4 million. C-D said about RM900",
+"file": "vault/prices/observations.csv",
+"as_of": "2025-12-31",
+"status": "single"
+},
+{
+"id": "P27-166",
+"type": "price",
+"text": "Prediction threshold P27B-1 EPF net contributions 2026 60 MYR billion, claim, Lane R27B , as of 2026-12-31. A threshold set by this lane for a prediction. Not an observation",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-31",
+"status": "single"
+},
+{
+"id": "P27-167",
+"type": "price",
+"text": "Prediction threshold P27B-2 median pay age 25 to 29 in 2026 2400 MYR per month, claim, Lane R27B , as of 2026. A threshold set by this lane for a prediction. Not an observation",
+"file": "vault/prices/observations.csv",
+"as_of": "2026",
+"status": "single"
+},
+{
+"id": "P27-168",
+"type": "price",
+"text": "RON95 subsidised pump price (BUDI95) 1.99 MYR per litre, retail_avg, Fuel retail Malaysia , as of 2026-11. Fixed since 30 Sep 2025 for citizens within a monthly quota",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-11",
+"status": "confirmed"
+},
+{
+"id": "P27-169",
+"type": "price",
+"text": "RON95 market price (unsubsidised average) 3.94 MYR per litre, retail_avg, Fuel retail Malaysia , as of 2026-11. October 2026 average RM4.52. DOSM computation",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-11",
+"status": "single"
+},
+{
+"id": "P27-170",
+"type": "price",
+"text": "Diesel subsidised price (BUDI Diesel) 2.10 MYR per litre, retail_avg, Fuel retail Malaysia , as of 2026-11. For eligible owners from 1 Jul 2026 per Finance Ministry",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-11",
+"status": "confirmed"
+},
+{
+"id": "P27-171",
+"type": "price",
+"text": "Diesel market price (average) 4.88 MYR per litre, retail_avg, Fuel retail Malaysia , as of 2026-11. October 2026 average RM5.20",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-11",
+"status": "single"
+},
+{
+"id": "P27-172",
+"type": "price",
+"text": "Monthly cost of RON95 and diesel subsidies (estimate) 4 MYR billion per month, claim, Finance Ministry statement , as of 2026-03-26. Estimate with crude above 100 dollars. About RM3bn a month at 90 dollars. January 2026 cost about RM0.7bn",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-03-26",
+"status": "claim-unverified"
+},
+{
+"id": "P27-173",
+"type": "price",
+"text": "Frozen estate assets (estimate) 90 MYR billion, claim, Finance Ministry written reply , as of 2026-03-03. Held at banks other institutions and land offices. Method not published. About 5 percent of 2024 GDP",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-03-03",
+"status": "claim-confirmed"
+},
+{
+"id": "P27-201",
+"type": "price",
+"text": "EPF balance threshold for low savings count 10000 MYR, claim, Finance Ministry in Dewan Rakyat , as of 2021-10-31. Court read of the PDF text. 6.1 million members below this level after the first three schemes. The source does not say under 55. Replaces the note of P27-104",
+"file": "vault/prices/observations.csv",
+"as_of": "2021-10-31",
+"status": "claim-confirmed"
+},
+{
+"id": "P27-202",
+"type": "price",
+"text": "Malaysia FDI reinvested earnings Q3 2026 15.5 MYR billion, claim, DOSM balance of payments , as of 2026-09-30. Court read. About 37% of the Q3 primary income deficit of RM41.8bn. FDI inflows RM14.3bn",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-09-30",
+"status": "single"
+},
+{
+"id": "P27-203",
+"type": "price",
+"text": "Malaysia external debt in ringgit 486.3 MYR billion, claim, Bank Negara Quarterly Bulletin 3Q 2026 annex table 4 , as of 2026-09-30. Court extraction of the government copy. 30.1% of total external debt of RM1613.8bn. Foreign currency RM1127.5bn",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-09-30",
+"status": "single"
+},
+{
+"id": "P27-204",
+"type": "price",
+"text": "Malaysia short-term external debt 738.1 MYR billion, claim, Bank Negara Quarterly Bulletin 3Q 2026 annex table 4 , as of 2026-09-30. Court extraction matches lane row R27A-39. The table does not split short-term debt by instrument or currency",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-09-30",
+"status": "confirmed"
+},
+{
+"id": "P27-205",
+"type": "price",
+"text": "Bank Negara international reserves 537.6 MYR billion, claim, DOSM balance of payments release 3Q 2026 , as of 2026-09-30. Used for the Desk's own cover sum of about 0.73. Not a ratio printed by Bank Negara",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-09-30",
+"status": "single"
+},
+{
+"id": "P27-206",
+"type": "price",
+"text": "Bank Negara international reserves 132.6 USD billion, claim, Bank Negara Quarterly Bulletin 3Q 2026 , as of 2026-10-30. Court extraction. As of 30 October 2026. USD131.3bn on 30 November per lane row R27A-37",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-10-30",
+"status": "single"
+},
+{
+"id": "P27-207",
+"type": "price",
+"text": "ASB and ASB 2 investment limit per person (before Budget 2023) 200000 MYR, claim, PNB rule via Budget 2023 , as of 2022-10-07. Court read. Raised to RM300000 in Budget 2023. No start date in the article",
+"file": "vault/prices/observations.csv",
+"as_of": "2022-10-07",
+"status": "single"
+},
+{
+"id": "P27-208",
+"type": "price",
+"text": "Bankruptcy threshold (minimum debt) 100000 MYR, claim, Insolvency law , as of 2026-10-27. Court read. Government plans RM150000 (Budget 2027). Start date of the RM100000 line not checked",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-10-27",
+"status": "single"
+},
+{
+"id": "P27-209",
+"type": "price",
+"text": "ASB payout example (Desk arithmetic) 60 MYR per year on RM1000 of units, claim, PNB rate of 6.00 sen a unit , as of 2026-12-31. Fixed price fund at RM1 a unit. Illustration for card R27-8 not an observation",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-31",
+"status": "single"
+},
+{
+"id": "P27-210",
+"type": "price",
+"text": "Prediction threshold P27-02 Malaysia primary income deficit 2026 115.0 MYR billion, claim, Court , as of 2026-12-31. A threshold for a prediction. Not an observation. Q1 to Q3 2026 RM89.9bn",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-31",
+"status": "single"
+},
+{
+"id": "P27-211",
+"type": "price",
+"text": "Prediction threshold P27-04 USD/MYR 4.4000 MYR per USD, claim, Federal Reserve H.10 via FRED noon buying rate in New York, as of 2027-12-31. A threshold for a prediction. Not an observation. 4.1820 on 18 Dec 2026 (P27-007)",
+"file": "vault/prices/observations.csv",
+"as_of": "2027-12-31",
+"status": "single"
+},
+{
+"id": "P27-212",
+"type": "price",
+"text": "Bond paid to release two sanctioned tankers off Penang 76000 USD, claim, Malaysian Maritime Enforcement Agency , as of 2026-01-30. Court read. The article says it equals the top penalty for an unauthorised ship-to-ship transfer. Not printed on the Desk",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-01-30",
+"status": "single"
+},
+{
 "id": "round22",
 "type": "round",
 "text": "Reserved, not yet run: Level 3 chapter, the lever",
@@ -26113,6 +28617,602 @@
 "plan_version": "5.4"
 },
 {
+"id": "D-27-01",
+"type": "decision",
+"text": "Card R27-1 (the 'Malaysian' crude line in China's customs data): confirmed for the fall and its timing, cause stated as 'consistent with relabelled sanctioned oil, Iranian and Venezuelan, not proof'. Print the share of China's crude imports (about 11.9% in January to October 2025, about 6.5% in January to October 2026, about 0.6% in November 2026, court sum), the customs lag between loading and declaration, Venezuela's flow cut from December 2025, the court's timing reading (Malaysia plus Indonesia labels rose in early 2026, then collapsed after the Iran blockade began in April), the other readings (tank-farm blending, bonded storage, first prints, the Indonesia label) and the documented Penang case of 30 January 2026. Confidence 75. Why: The lane read the label as Iranian only. Reuters reported most Venezuelan oil to China was declared Malaysian, and Venezuela's flow was cut before the Iran blockade, so the test is confounded. The court's sums show the fall is not just China's import dip and that the post-April collapse lines up with Iran. Customs records a declared origin, not a producer",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "round27/VF-01",
+"type": "review",
+"text": " R27-1 v.g, v.p, s, a1 | \"The customs label followed Iranian supply, not Malaysian output.\" \"The oil China called Malaysian was mostly not Malaysian.\" Card is marked confirmed, 80. | The fall and its timing are supported. The cause rests on tracker estimates and researchers' reading. Lane section 1.1 says the Desk should say \"consistent with\", not \"proven\". The card says more than that. \"Enforceme",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/VF-02",
+"type": "review",
+"text": " R27-1 a2 | \"It fell when the first blockade began on 13 April\" | No April figure is in the lane or was found. January to April is 17.49 Mt and March 5.14 Mt. The first fall shown is May (1.56). | fix | \"It was much lower in May and June, after the first blockade began on 13 April, rose in August after a pause of about four weeks, and fell again after the blockade resumed on 14 July.\" |",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/VF-03",
+"type": "review",
+"text": " R27-1 a4 | \"Indonesia ... 14.1 million tonnes in January to April 2026, then fell 85% by November\" | 85% is November 2026 against November 2025 (to 0.39 Mt), not a fall from the early 2026 level. | fix | \"... 14.1 million tonnes in January to April 2026. In November it was 0.39 million tonnes, down 85% on a year before.\" |",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/VF-04",
+"type": "review",
+"text": " R27-1 a4, v.b | \"began requiring approval for such transfers.\" \"Traders and banks that used Malaysian papers face more checks. Firms serving ships ... lose business.\" | Al Jazeera says the June amendment cracks down on transfers made without approval. The same article shows activity off Johor continuing in July. The v.b effects have no source. | fix | a4: \"In June 2026 Malaysia tightened its law ",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/RT-01",
+"type": "review",
+"text": " 3 energy trader, 6 historian | R27-1 paras 3 and 4, v.g and v.p, lane A section 0 items 1 and 2, Lens 3 in 2.1 | The card treats the \"Malaysian\" line as Iranian crude only. Reuters reported that most of China's Venezuelan crude was declared as Malaysian crude or bitumen blend, and Venezuela sent China about 642,000 barrels a day in 2025. That flow was cut from December 2025, months before the Ira",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-02",
+"type": "review",
+"text": " 3 energy trader | R27-1 para 2, lane A 0 item 1 | The Iran war from 28 February closed much of Hormuz and cut China's total crude imports for months. A fall in tonnes \"from Malaysia\" partly tracks China's whole import dip. The test should normalise | fix | Add a short table (Vault, not card): month, China's total crude imports, the \"Malaysia\" line, its share of the total, Iranian loadings (tracke",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-03",
+"type": "review",
+"text": " 3 energy trader, 9 reader | R27-1 para 2, lane A 0 item 1 | The order reads backwards: \"rose in August after a four-week pause, and fell again after the blockade resumed on 14 July\". A reader sees a July event followed by an August rise. The cause is the lag between loading and Chinese customs, plus cargoes that wait in bonded storage before they are declared | fix | \"The blockade was lifted from",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-04",
+"type": "review",
+"text": " 3 energy trader, 5 accountant | R27-1, lane A 2.1 Lens 3, the \"Words\" note | Other readings get no space: blending in Malaysian tank farms (the bitumen blend precedent), transfers in the Eastern Outer Port Limits outside the 12-mile line, declared origin certificates, bonded storage timing, GACC revisions after first print, and the Indonesia label. The mirror test also mixes years: DOSM 2024 expo",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-05",
+"type": "review",
+"text": " 9 reader, 6 historian | Lane A 2.3 \"closed in Malaysia's favour\", Lens 1 row \"Malaysia's name and waters gains on reputation\", R27-1 v.g \"Enforcement at sea did what paperwork rules did not\" | These take Malaysia's seat and add editorial verdicts with no measure. Neutral words cover states too | fix | 2.3: \"The numbers show that the label did not reflect Malaysian output.\" Lens 1 row: \"Malaysia (",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-06",
+"type": "review",
+"text": " 6 historian (trade lawyer), 9 reader | R27-1 para 4 \"No court case was found\", lane A frame \"Only documented cases are named\" | The card names no case though documented ones exist. On 30 January 2026 Malaysia's maritime agency held two sanctioned tankers after a transfer off Penang and released them on a bond equal to the top penalty (Maritime Executive). AP (May 2026) reports two vessels seized ",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-07",
+"type": "review",
+"text": " 5 accountant | R27-1 paras 1 and 3, lane A 0 items 1 and 2 | Tonnes a month and barrels a day are mixed with no factor stated. Heavy Venezuelan grades run about 6.7 barrels a tonne, lighter Iranian grades about 7.3, so the factor changes the \"more than twice output\" sum | nit | Use barrels a day on the card. Put the factor and the tonnes in the Vault. Name \"Columbia University\" fully (the centre ",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "D-27-02",
+"type": "decision",
+"text": "Card R27-2 (who keeps the chip money): the primary income deficit is 'net income owed to foreign owners and lenders', about 69% of the goods surplus in January to September 2026, not money that 'went back out'. Print RM15.5 billion of reinvested earnings in Q3 2026 (more than a third of that quarter's deficit), the current account as the broader measure, real wages (2.3%) against export volume (25.2%) with 'employees only', the wage share for 2015, 2020, 2022 and 2025, a ringgit paragraph (about 3% weaker against the dollar, trading-partner measure down 0.5%, no official conversion series), and EPF's about 19% of Inari Amertron. Why: A net accrual includes profit kept and reinvested here (The Sun citing DOSM, court check). The draft compared money wages with real exports and said EPF owns no chip firms, which is false (Bursa filing as reported). The curiosity question asked about the ringgit and conversion, which the draft did not answer",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "round27/VF-05",
+"type": "review",
+"text": " R27-2 q | \"Malaysia sells record AI chips\" | DOSM says exports were driven by electrical and electronic products, particularly those tied to AI. It does not say AI chips are a record. | fix | \"Malaysia's electronics exports for AI are booming. How much of the money stays in Malaysia?\" |",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/VF-06",
+"type": "review",
+"text": " R27-2 a3 | \"private wages grew 4.2% while exports of goods and services grew 25.2% (Bank Negara)\" | 4.2% is a money wage growth rate. 25.2% is growth at constant 2015 prices (table 1). Unlike for like. | fix | \"In Q3 2026 private wages grew 2.3% after prices while the volume of exports grew 25.2% (Bank Negara).\" |",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/VF-07",
+"type": "review",
+"text": " R27-2 a4 | \"So EPF members own a small slice of the power profits, not of the chip plants.\" | False as stated. EPF holds about 19% of Inari Amertron, a Malaysian chip assembly and test firm (Business Today, 11 October 2026). | block | \"So EPF members own a small slice of the power profits. The big foreign-owned chip and server plants are mostly not theirs, though EPF does hold shares in some loca",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/VF-08",
+"type": "review",
+"text": " R27-2 v.p | \"So far the chip boom shows up more in company profits than in pay.\" | No 2026 profit or wage share data exist yet. The card itself says they come in 2027. | fix | \"So far pay has grown much more slowly than exports. Whether profits took the rest will show in 2027 data.\" |",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/VF-37",
+"type": "review",
+"text": " R27-2 v.g | \"GDP ran about 3.4% above national income in 2025\" | DOSM 2025: GDP RM2,023bn, GNI RM1,954bn. GNI is 3.4% below GDP, so GDP is 3.6% above GNI. | nit | \"National income was about 3.4% below GDP in 2025.\" |",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/RT-08",
+"type": "review",
+"text": " 5 accountant, 7 MMT critic | Lane A 2.2 \"About seven of every ten ringgit of the 2026 goods surplus went back out\", R27-2 para 1 \"the income Malaysia paid out\", section 0 item 4 | A primary income deficit is a net accrual, not cash leaving. It nets Malaysia's own receipts, and it includes profit foreign firms keep and reinvest here (RM15.5 billion in Q3 2026, about a third of that quarter's RM41.",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-09",
+"type": "review",
+"text": " 7 MMT critic, 5 accountant | R27-2 para 4 and v.p, lane A 2.2 last bullet | \"EPF members own a small slice of the power profits, not of the chip plants\" is false. EPF raised its stake in Inari Amertron, a chip testing and packaging firm, to about 19% in October 2026 (Business Today). EPF's overseas equities likely include global chip makers too | block | \"EPF members own a small slice of both: EP",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-12",
+"type": "review",
+"text": " 5 accountant, 9 reader | R27-2 para 3, lane A 0 item 5, 2.2 | \"Private wages grew 4.2% while exports grew 25.2%\" compares a pay rate with gross export value, much of which is imported chips passing through. The wage share 2019 against 2025 uses two endpoints around COVID, and compensation of employees leaves out the self-employed | fix | Compare pay with value added in electrical and electronics,",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-13",
+"type": "review",
+"text": " 9 reader, 4 bank treasurer | Lane A section 0 item 6, R27-2, CURIOSITY Q6 | The curiosity question asked why the ringgit weakened (about 4.04 to 4.18) while exports to the US doubled, and the frame asked about exporters' conversion. The draft gives ringgit levels but no link, and no card answers it | fix | Add a paragraph to R27-2: what moved the ringgit in 2026 (income owed abroad, portfolio flo",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "D-27-03",
+"type": "decision",
+"text": "Card R27-3 (gold and the reserve cushion): grade plausible 65. Bank Negara bought about 7 tonnes of gold in 2026 to October (about 46 tonnes). Malaysia can use the Fed's FIMA repo facility, so its small gold buying is weak support for the Desk's swap-line finding. The Desk's own cover sum (0.73 on end-September data, 0.81 on end-June data) is printed beside the Bank's printed 0.9 as a different method, not as a like-for-like fall. Print 30.1% of external debt in ringgit and 20.9% in foreign-currency loans between related companies (Q3 2026 bulletin), say the short-term part is not split by type and that no history of the ratio was found. Why: WGC's 3 December page (court read) shows October buying. The lane's end-June sum does not reproduce the printed 0.9, so the methods differ. The Q3 bulletin (court extraction) splits total debt, not short-term debt, by instrument",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "round27/VF-09",
+"type": "review",
+"text": " R27-3 a1 | Bought in January, February and July, \"from about 39 to about 45 tonnes\" | Out of date. The World Gold Council (3 December 2026) shows Bank Negara bought 1 t in October, 7 t so far in 2026. https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october | block | \"Bank Negara bought gold in January 2026 for the first time since 2018, and has added about 7 tonne",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/VF-10",
+"type": "review",
+"text": " R27-3 a2 | \"thinner than the 0.9 times ... printed in mid-2026 ... about 0.73 times (lane arithmetic)\" | 537.6 / 738.1 = 0.728, correct. But Bank Negara still printed 0.9 as at 28 August 2026 (data.gov.my), when end-June debt (RM668.9bn, out since August) would give about 0.8 by the lane's method. The lane method may not match the official one. | fix | \"Bank Negara printed 0.9 times as recently a",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/VF-11",
+"type": "review",
+"text": " R27-3 a3 | \"Much of the new short-term debt is trade credit and loans between related companies\" | Table 4 splits total external debt by instrument, not short-term debt. The rises in \"others\" (69.4) and intercompany loans (65.3) may include long-term debt. | fix | \"Much of the rise in total external debt is trade credit and loans between related companies. These usually follow trade. No split of ",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/VF-12",
+"type": "review",
+"text": " R27-3 v.p | \"still adequate by the IMF's test, but thinner than a year ago\" | The IMF test was on end-2025 data. It says nothing about September 2026. | fix | \"The IMF judged reserves adequate at the end of 2025. On the Desk's sum the cushion has thinned since.\" |",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/RT-10",
+"type": "review",
+"text": " 4 bank treasurer, 1 NY Fed desk, 5 accountant | R27-3 para 2, lane A 0 item 8, 2.3 | The 0.73 is set against Bank Negara's 0.9 as if one method made both. The lane's own end-June sum gives 0.81 where Bank Negara's statements printed 0.9, so the methods differ. A search summary of Bank Negara's Q1 2026 Quarterly Bulletin annex shows 0.8 for end-March while the statements still said 0.9. Short-term",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-14",
+"type": "review",
+"text": " 1 NY Fed desk | R27-3 para 1 \"Malaysia has no standing dollar swap line with the Fed, so it fits the Desk's finding that such countries buy gold\" | Malaysia has no Fed swap line but can borrow dollars against Treasuries it holds at the New York Fed through the standing FIMA repo facility. Six tonnes in a year is small. \"So it fits\" turns a weak sign into support | fix | \"Malaysia has no Fed swap ",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-15",
+"type": "review",
+"text": " 8 hard-money critic | Lane A 0 item 6, R27-3 | The ringgit is measured only against the dollar. Against gold it fell much further in 2026, and the gold share of reserves moves with the gold price, not only with tonnes | nit | Add to the Vault the ringgit price of gold at end-2025 and on 18 December 2026, and say \"the 5% share rises and falls with the gold price\" |",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-16",
+"type": "review",
+"text": " 6 historian | R27-3, lane A 2.3 | No history for the cover ratio. A reader cannot tell if 0.73 (or 0.8) is new ground. The 1997 to 1998 crisis and the 2015 ringgit fall are the natural comparisons | fix | One sentence with Bank Negara's ratio at end-1997 and end-2015 from the same series, or \"not found\" |",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "D-27-04",
+"type": "decision",
+"text": "Card R27-4 (oil China buys from sellers shut out of the dollar): on the court's rough three-seller sum (Russia, Iran, Venezuela) about 4.0 million barrels a day in 2025 against roughly 3.4 to 3.5 million in January to November 2026, a fall of about an eighth, low precision. Curiosity guess C-02 (65% lower) is 'leaning yes'. Payment currency is not published: 'yuan or roubles, partly through CIPS'. Why: The lane's 'about flat' left out Venezuela and mixed Iranian stock with deliveries. The Desk has no measure of the currency mix, so it sizes barrels, not money",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "round27/VF-13",
+"type": "review",
+"text": " R27-4 a1 | \"For the whole year about flat\" | 2026 is not over, November and December Iran data are missing, and this is the lane's rough estimate (Iran 0.9 to 1.0 million barrels a day). | fix | \"By the Desk's rough sum, about flat to slightly down over January to November, and clearly down by October and November.\" |",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/VF-14",
+"type": "review",
+"text": " R27-4 a1 | Iranian crude to China \"to near zero by October\" | The Kpler data via Iran International say deliveries were less than half from June to September, and by mid-October no oil was left afloat outside the blockade line. That is stock, not October deliveries. | fix | \"... fell from about 1.4 million barrels a day in 2025 to less than half the early 2026 pace by June to September, and by mi",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/VF-15",
+"type": "review",
+"text": " R27-4 a3, v.g, v.p | Russian and Iranian oil equals \"oil China buys outside the dollar\", mostly yuan. \"enforcement pulled some back onto [the dollar]\" | The Desk's own R23B-29 says Russia has been moving from yuan to roubles. The opened Asia Times page supports only Bank of Kunlun and CIPS, not \"most\". Payment currency of the replacing barrels was not measured. | fix | a3: \"Much of this oil is re",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/RT-17",
+"type": "review",
+"text": " 3 energy trader | R27-4 para 1 \"For the whole year about flat\" | Not shown and probably wrong. Russia up about 17% on about 2.2 million barrels a day is roughly 0.35 million more. Iran fell from about 1.4 million to near zero by October, and Venezuela from about 0.64 million to about 0.17 million from February (Reuters estimate). On rough numbers, oil from sellers outside the dollar fell for the ",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-18",
+"type": "review",
+"text": " 7 MMT critic, 6 historian | R27-4 v.p \"In 2026 enforcement pulled some back onto it\", lane A 2.1 | Barrels from a seller that prices in dollars are not proof of dollar payment, and no currency data exist (the card says so). The Saudi rise in November also reflects Gulf routes reopening, not a currency choice | fix | v.p: \"In 2026 China bought fewer barrels from sellers locked out of the dollar an",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "D-27-05",
+"type": "decision",
+"text": "Card R27-5 (EPF crisis withdrawals): 'the fund recovered, whether the members who withdrew recovered is unknown'. 6.1 million members (not 'under 55') under RM10,000 after three schemes. Remove the Bank Negara age sentence until the owner sends the page. Account 3 figures dated May 2024 to October 2025, and 'less than RM50 in Account 3'. The business line speaks only of Account 3 users. The governance line states the source of relief, not a motive. Why: Court read of the Finance Ministry PDF. The Bank Negara text was seen only in a search summary of a blocked page. Fund flows say nothing about members. The verifier and red team found the dates and the Account 3 balance were misread",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "round27/VF-16",
+"type": "review",
+"text": " R27-5 a1 | \"6.1 million members under 55 had less than RM10,000\" (Finance Ministry, November 2021) | The source PDF says \"6.1 million members with less than RM10,000\". It does not say under 55. The under-55 figure is 6.3 million in September 2023. | fix | Delete \"under 55\". Same in the Vault row P27-104 note. |",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/VF-17",
+"type": "review",
+"text": " R27-5 v.b | \"Most withdrawals went to food, bills and debt payments, so shops and lenders gained\" | No data on how the 2020 to 2022 money was used. The 93% survey is of Account 3 users, May 2024 to June 2025. | block | \"In EPF's survey of Account 3 users, most spent the money on daily needs, and many also paid debts. No such count was found for the 2020 to 2022 withdrawals.\" |",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/VF-18",
+"type": "review",
+"text": " R27-5 a4 | \"A Bank Negara article says mostly people aged 26 to 40\" | Read only in a search summary of a blocked page. PLAN says such a summary is not the file. The verifier did not reopen it. | fix | Remove the sentence until the owner supplies the page. Start a4: \"No published table shows who withdrew by age.\" |",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/VF-19",
+"type": "review",
+"text": " R27-5 a5 | \"37% ... have withdrawn. Of those who have not, more than half held less than RM50\" placed after \"By the end of May 2026\" | Both figures are from May 2024 to October 2025 (The Star, 10 July 2026). RM19.87bn is to 31 May 2026. | fix | \"From May 2024 to October 2025, 37% of members under 55 withdrew at least once. Of those who did not, 56% held less than RM50.\" |",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/VF-20",
+"type": "review",
+"text": " R27-5 v.g | \"the state let people pay for their own relief ... which saved budget money\" | A judgement on officials, and the government also paid direct aid from the budget. The saving was not measured. | fix | \"Part of the crisis relief came from members' own retirement savings rather than the budget. A door opened for the crisis now has a lasting smaller form in Account 3.\" |",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/RT-21",
+"type": "review",
+"text": " 9 reader, 5 accountant | R27-5 para 5 \"Of those who have not, more than half held less than RM50\", lane B 2.2 \"their clock was already near zero\" | The RM50 is the Account 3 balance, not total EPF savings. Account 3 only fills from new contributions since May 2024 unless the member chose the one-off transfer, so inactive or new members show near zero there while holding savings in other accounts.",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-22",
+"type": "review",
+"text": " 9 reader, 7 MMT critic | Lane B 2.2 \"In Time\" passage, R27-5 v.g \"which saved budget money\" | A film metaphor laid on 8.2 million real members, and a motive (\"the state chose that route partly because it cost the budget nothing up front\") stated without a source | fix | Cut the film lines from any Desk text, or keep them only in the owner's \"In Time\" section, labelled \"the Desk's analogy\". v.g: \"",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-23",
+"type": "review",
+"text": " 5 accountant, 6 historian | Lane B 0 item 2 \"On average the fund did\", R27-5 para 3 | Fund-level inflows say nothing about members. The basic savings share (25.9% to 40.7%) changed target in 2026 and averages over everyone, so it hides withdrawers. Other countries ran the same experiment and published member data (Australia's 2020 early release of super, Chile's 2020 to 2021 pension withdrawals) ",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "D-27-06",
+"type": "decision",
+"text": "Card R27-6 (what a young Malaysian owns and owes): little saved, total owed not published. Median and average EPF balance at 25 to 29 together as a news copy of EPF data. Real median pay at 25 to 29 down about 6.5% from 2019 to 2025, employees only. AKPK under-30 clients added, car and home loans by age not found. Bankruptcy needs debts of RM100,000 or more. Home ownership 78% counts households only. Gig workers about 1.16 to 1.64 million. Informal work is a wider group. i-Saraan counted as people who paid in at least once since 2010. Why: The draft said 'not much on either side' with no debt totals, used one EPF figure without its average, and set bankruptcy and household ownership against a closing door without their limits. Court checks of the bankruptcy threshold and the gig worker count",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "round27/VF-21",
+"type": "review",
+"text": " R27-6 a1 | \"Not much on either side, by the published numbers.\" | Not supported for \"owe\". Car and home loans by age were not found, and no median debt exists. | block | \"The published numbers show little saved. What the typical young person owes in total is not published.\" |",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/VF-22",
+"type": "review",
+"text": " R27-6 v.b | \"Young customers mostly carry small, short debts ... BNPL firms now report to credit bureaus under the Consumer Credit Act.\" | \"Mostly\" has no data (car and home loans unknown, study and personal loans are not short). The credit bureau claim has no ledger row. Business Today (7 December 2026) and The Star (15 October 2026) describe a duty to assess borrowers, not to report to bureaus.",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/VF-23",
+"type": "review",
+"text": " R27-6 v.p | \"EPF balance is often the biggest thing a person owns ... common debt traps are small loans with high fees\" | No asset or fee data. 92.3% of households own a car (DOSM 2024). Bankruptcy is led by personal loans, not \"small loans with high fees\". | fix | \"Check two things early: your EPF balance and your study loan. Missed payments add up, and personal loans lead the bankruptcy causes.",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/VF-24",
+"type": "review",
+"text": " R27-6 a6 | \"About 1.16 million people work through apps\" | 1.16 million is the March 2025 figure. Bernama gave about 1.64 million gig workers when the Act started on 31 March 2026, and not all gig work is through apps. | fix | \"Estimates of gig workers run from about 1.2 million to 1.64 million (2025 and 2026).\" |",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/VF-25",
+"type": "review",
+"text": " R27-6 a6, a2 | \"paid as 1.25% of each job's earnings.\" \"At 18, most people own nothing yet and owe nothing yet.\" | The 1.25% is deducted from the worker's earnings. Platforms got up to six months to set up. The age 18 sentence has no source. Informal work sits under \"Gig workers\" without saying it is wider. | fix | \"... 1.25% taken from each job's earnings.\" Delete the age 18 sentence. Add \"Infor",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/VF-26",
+"type": "review",
+"text": " R27-6 a3, a4 | \"rose about 4% ... prices about 11% ... fell by about 6%\". \"PTPTN ... says\" | Recomputed: wage +3.6% (2,206 to 2,285), CPI +10.8%, real -6.5%. The PTPTN figures come from the Higher Education Minister's written reply. | nit | \"fell by about 6.5%\". \"The Higher Education Minister told Parliament that ...\" Also say the KRI under-30 finding uses 2022 data if confirmed in the report. |",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/RT-24",
+"type": "review",
+"text": " 9 reader, 5 accountant | R27-6 para 1, median EPF balance about RM9,600 | Thin and dated. It is a news copy (median RM9,642, average RM16,505 at end-2023), it counts inactive members and those who withdrew, and it sits beside 2025 pay. The gap between the median and the average is itself the story | fix | Either drop it from the visible part and lead with KRI's finding, or write: \"About RM9,600 f",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-25",
+"type": "review",
+"text": " 4 bank treasurer, 9 reader | R27-6 \"What the young owe\", v.b \"Young customers mostly carry small, short debts\" | No car loans and no AKPK, though the frame (job 1) lists both and CURIOSITY Q8 names car loans. For many young workers a hire purchase car loan, often nine years, is the largest debt. \"Mostly small, short\" is not shown without it | fix | Add car loans by age (Bank Negara Financial Stab",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-26",
+"type": "review",
+"text": " 9 reader, demographer | R27-6 \"Owning a home\", lane B 2.3 \"Against a locked door: home ownership rose to 78%\" | 78% is of households. Young adults who still live with their parents are not household heads, so the rate cannot speak for them. Using it against the \"locked door\" reading over-reads | fix | \"78% of households owned their home in 2024 (DOSM). That counts households, so young adults stil",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-27",
+"type": "review",
+"text": " 6 historian, 5 accountant | Lane B 2.3 \"People aged 25 to 34 are a small share of bankruptcies (about 14%)\", R27-6 para 4 | Since 1 September 2021 a creditor needs a debt of RM100,000 to make someone bankrupt, and Budget 2027 proposes RM150,000. Young people with small debts are excluded by the rule, so a low share is expected and says little about strain. No base share of adults aged 25 to 34 is",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-28",
+"type": "review",
+"text": " 5 accountant | R27-6 paras 4 and 6 | \"1.16 million\" appears for PTPTN borrowers behind on payments and for gig workers in the same card. One may be a copy slip | nit | Re-check both against their sources and the Vault rows |",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-41",
+"type": "review",
+"text": " 9 reader | P27B-2, R27-6 paras 1 and 3 | The Salaries and Wages Survey covers employees only. Gig and own-account workers (about one worker in five is informal) are outside it | nit | Add \"employees only\" wherever median pay appears |",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-46",
+"type": "review",
+"text": " 5 accountant | R27-6 para 6 \"i-Saraan has had 1.3 million contributors since 2010\" | A count since 2010 is not active savers. It reads as current coverage | nit | Give contributors in the latest year, or write \"1.3 million people have paid in at least once since 2010\" |",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "D-27-07",
+"type": "decision",
+"text": "Card R27-7 (EPF as the government's lender): EPF is the largest single holder of federal debt (30.5%, June 2026). The flow broke in 2021 and, by a press analysis, a little in 2022. EPF buys bonds from contributions, investment income and maturing bonds, so a slowdown works gradually. Withdrawals at 55 rise long before Malaysia counts as aged (reasoning). The borrowing-cost effect is not measured. Why: The draft contradicted card R27-5 on 2022, left out EPF's other sources of cash, used 65 rather than 55 as the age that matters for EPF, and stated a causal claim on borrowing costs without a test",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "round27/VF-27",
+"type": "review",
+"text": " R27-7 a2 against R27-5 a2 | \"It broke once. In 2021 ...\" | Contradicts R27-5, which says it happened again in 2022 (The Edge, about RM3.2bn net out, seen by the verifier only in a search summary). | block | \"It has broken before. In 2021 more left than came in, by RM58.2 billion, and a press analysis says again, by a little, in 2022.\" |",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/VF-28",
+"type": "review",
+"text": " R27-7 v.g | \"The government borrows cheaply partly because workers must save in EPF.\" | No borrowing cost evidence. The card's own last paragraph labels this as reasoning. | fix | \"Reasoning: a large saver that must invest probably helps the government borrow. A new withdrawal scheme would weaken that.\" |",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/VF-29",
+"type": "review",
+"text": " R27-7 a4 | \"voluntary top ups were 16% of contributions\" | 16% is of the RM121.5bn definition (The Star). The card's RM66.5bn uses the RM130.2bn basis. \"The government says it does not plan\" is from September 2025. | nit | \"voluntary payments were RM19.2 billion.\" \"In September 2025 the government said it did not plan new special withdrawals.\" |",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/RT-29",
+"type": "review",
+"text": " 2 Treasury debt manager | R27-7 para 5 and v.b | \"If EPF's yearly surplus shrinks, it buys fewer new government bonds\" leaves out EPF's investment income, which stays in the fund, and maturing bonds that it rolls over. EPF can keep buying even with zero net contributions. \"More than any other holder\" depends on whether banks count as one holder | fix | Para 5: \"EPF's bond buying comes from new co",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-30",
+"type": "review",
+"text": " Demographer (seat 2) | R27-7 para 3 \"Ageing works slowly\" | For EPF the relevant age is 55, when members can take out their savings, not 65. The large birth cohorts of the 1970s and 1980s reach 55 from the late 2020s, well before 2048 | fix | Add: \"Members can take out their savings at 55. The large groups born in the 1970s and 1980s reach 55 from about 2025 to 2040, so withdrawals at 55 will ris",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-31",
+"type": "review",
+"text": " 7 MMT critic | R27-7 v.g \"The government borrows cheaply partly because workers must save in EPF\" | A causal claim with no test. Malaysia borrows in its own currency, and its bond yields also follow the policy rate and foreign demand | fix | \"Workers' compulsory saving gives the government a large, steady buyer for its bonds. How much that lowers its borrowing cost is not measured here.\" |",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "D-27-08",
+"type": "decision",
+"text": "Card R27-8 (state-backed unit trusts): plausible 60, question on who held most units in 2017. Use 'state-backed unit trust' and 'income distribution'. State eligibility only where all sources agree: ASB, ASB 2 and ASB 3 Didik are for Bumiputera investors, the ASM funds and some ASN funds are open to all Malaysian citizens, the guides disagree on several ASN funds. Print the RM200,000 ASB limit before Budget 2023. The Round 2 line on a payout in ownership units 'stands for a scheme paid to everyone, and Malaysia is the nearest working precedent', not 'does not hold'. Why: The 2017 table is by holding, covers all ASNB funds and is nine years old. The draft's eligibility line was wrong or unsupported for some ASN funds (sources conflict, ASNB's list not opened). Round 2 line 280 describes units paid as income, which ASB is not (court read)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "round27/VF-30",
+"type": "review",
+"text": " R27-8 a4 | \"The ASM funds and the variable price ASN funds are open to all Malaysian citizens.\" | Wrong for some ASN funds. The lane's own source (StashAway, 15 October 2026) lists ASN, ASN Equity 2 and ASN Sara 1 as Bumiputera. The 2017 reply to Parliament shows ASN and ASN 2 holders 100% Bumiputera. StashAway's second table conflicts with its first. | block | \"ASB, ASB 2, ASB 3 Didik and some A",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/VF-31",
+"type": "review",
+"text": " R27-8 a5 | \"the Desk's Round 2 line that nobody at national scale pays an ownership dividend people can borrow against does not hold\" | Round 2 (DEBATE_R2.md line 280) was about a universal payment made partly in ownership units that could be borrowed against. ASB is bought with savings or loans and has eligibility rules. It is a partial precedent, not that. | fix | \"ASB shows that fund units can",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/VF-32",
+"type": "review",
+"text": " R27-8 a1 | \"A few holders\" | 4.5% of 13.15 million holdings is about 590,000 holdings. | nit | \"A small share of holdings, by the last public count.\" |",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/RT-32",
+"type": "review",
+"text": " 6 historian, 9 reader | R27-8 para 5 \"So the Desk's Round 2 line ... does not hold for Malaysia\" | The Round 2 line (round2/DEBATE_R2.md line 280) is about UHI paid partly in ownership units, units people receive and can pledge, offered at national scale. ASB units are bought with the holder's money or a loan, not paid as income. The ASB funds that carry the loan market are open to Bumiputera inv",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-33",
+"type": "review",
+"text": " 4 bank treasurer | R27-8 para 5 \"with the yearly payout used to repay\", para 2 | ASB financing is repaid by monthly instalments. The yearly distribution is credited to the account and is often reinvested or used to cut the loan. Also, in 2017 ASB had a cap of RM200,000 per person, so the \"more than 100,000 units\" group is mid-size holders, many of them loan-financed, not the very rich. The card's",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-34",
+"type": "review",
+"text": " 5 accountant | R27-8 status and question | [confirmed, 75] rests on a 2017 table of all ASNB funds, counted by holding not person. The question asks about ASB (\"a national ownership fund\") but the table covers ASNB funds open to all as well | fix | Lower to [plausible, 60]. Question: \"Malaysia's state-backed unit trusts pay a yearly payout to millions. In 2017, who held most of the units?\" |",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-35",
+"type": "review",
+"text": " 9 reader (neutral words) | R27-8 question \"a national ownership fund that pays a yearly dividend\" | \"National\" for ASB, whose rules admit Bumiputera investors only, reads as if all citizens can hold it. PNB calls the payout an \"income distribution\", and it states a net rate after zakat for Muslim unitholders | nit | Use \"state-backed unit trust\" and \"yearly payout (income distribution)\". Keep the",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-36",
+"type": "review",
+"text": " 9 reader | R27-8 v.p, lane B 2.2 | An 18-year-old cannot picture \"6.00 sen a unit\". Room remains in the price diet (2 of 5) | nit | v.p: \"At 6.00 sen a unit, RM1,000 in ASB earns RM60 for the year.\" |",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "D-27-09",
+"type": "decision",
+"text": "Round 27 prediction set (six): P27-01 China's customs crude from Malaysia below 0.50 million tonnes in December 2026, first print (Desk 70). P27-02 Malaysia's 2026 primary income deficit RM115.0 billion or more, first full-year print (Desk 70). P27-03 2026 compensation of employees below 34.0% of GDP, first print (Desk 60). P27-04 USD/MYR above 4.40 on the Fed H.10 noon rate on any day in 2027 (Desk 25). P27-05 EPF net contributions for 2026 RM60 billion or more, wider contributions measure fixed now (Desk 75). P27-06 median pay of employees aged 25 to 29 RM2,400 or more in the 2026 wages survey, report governs (Desk 55). Dropped: P27A-2 (reserve cover, outcome may already be public in statements the Desk cannot read) and P27B-3 (fertility, Q3 2026 births down 7.8% already published). Note for the Scorekeeper: P21-06 looks met (ASB 6.00 sen), score it on 31 December 2026 from PNB's own release. Why: The red team found two predictions too easy, one possibly decided and one mistitled. The curiosity first guesses on the wage share and the ringgit were testable and unregistered. No public options quote for the ringgit was found",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "round27/VF-34",
+"type": "review",
+"text": " P27A-2 | Cover ratio 0.8 or lower, first statement from 24 December | May already be settled. Statements for 30 November and 15 December are out (about 7 and 22 December) and follow the 18 November debt release. Neither the lane nor the verifier has seen their ratio. Also see VF-10 on the method, so 75% is not well grounded. | block | Before registering, the owner opens both statements and record",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/VF-35",
+"type": "review",
+"text": " P27A-1, P27B-2, P27B-3 | Resolution rules | P27A-1 has no end date and does not say first or revised figure. P27B-2 names two sources with no tie break. P27B-3 has no late release clause. | nit | P27A-1: \"first published figure. Void if none by 31 March 2027.\" P27B-2: \"the report governs if the two differ.\" P27B-3: \"if not released by 31 October 2027, hold to 31 December 2027, then void.\" |",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/RT-11",
+"type": "review",
+"text": " 1 NY Fed desk, 6 forecaster | P27A-2 | The resolution source is ambiguous (reserve statements or the Quarterly Bulletin annex, which already printed 0.8 for Q1). The 8 and 23 December statements may already carry the Q3-based ratio, and the lane could not read them (bnm.gov.my blocked). The outcome may already be public. The 75% rests on lane arithmetic that does not reproduce the printed ratio |",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-37",
+"type": "review",
+"text": " 6 forecaster | P27A-1 (85%) | In the easy band (80% and above), where the Desk already scores 0.014. October was already 0.78, under the line. It also restates the Round 26 first guess. It adds little information | fix | Raise the bar to make it a real test: \"below 0.50 million tonnes in December 2026\" (Desk about 60%), or \"Malaysia's share of China's crude imports below 1.5%\". Add \"first GACC pr",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-38",
+"type": "review",
+"text": " 5 accountant | P27A-3 | The title says \"sets a record\" but the event is RM115.0 billion, and no past record is given. The 75% leans on Q3 (RM41.8 billion), which was lifted by reinvested earnings that can fall back. Q1 was about RM20.9 billion and Q2 RM27.2 billion (by subtraction from the lane total and DOSM), and Q4 2025 was RM23.1 billion. The Q4 needed (RM25.1 billion) sits inside that range ",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-39",
+"type": "review",
+"text": " Demographer, 6 forecaster | P27B-3 (85%) | Easy band again. DOSM's quarterly births for Q1 to Q3 2026 are likely already out, so much of the answer is known. The title \"Births keep falling\" does not match a TFR event | fix | Read the 2026 quarterly births first. Then set a harder line, for example \"TFR 1.4 or lower\" or \"live births below 380,000 in 2026\". Name the release by data year (\"the DOSM ",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-40",
+"type": "review",
+"text": " 5 accountant | P27B-1 resolution | \"If two definitions of contributions are published (as in 2025), use the one EPF pairs with withdrawals\" leaves a choice for later | nit | Name the two 2025 definitions now and fix which one scores |",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-42",
+"type": "review",
+"text": " 6 forecaster | Section 4 of both lanes | Curiosity first guesses that are testable were not registered: Q6 (workers' share stays below 36%, 80%), the ringgit weaker than 4.40 on any day in 2027 (30%), and the EPF overseas share. No market comparison is given though ringgit forwards and options exist (PLAN 4.1c) | fix | Register at least: \"DOSM's first 2026 compensation of employees share of GDP i",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "D-27-10",
+"type": "decision",
+"text": "Lens 1 seat table for Round 27 covers the chip boom, EPF and the oil shock, each actor with a type: foreign-owned plants, workers, TNB, EPF members, ASB unitholders, Bank Negara, the Malaysian government budget, Petronas, Malaysian consumers, firms investing abroad, young workers with thin EPF balances, Iran's and Venezuela's state oil firms, China's independent refiners, Russian exporters, Saudi Aramco, Malaysia as a state (not measured), and holders of Brent (see Round 24). No Desk text says Malaysia gained or lost standing. Why: PLAN 4.8 requires importing states (always Malaysia), consumers through inflation and central banks for an oil shock. The lane's table lacked the budget, Petronas and consumers, and took Malaysia's seat in words",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "round27/RT-20",
+"type": "review",
+"text": " 1 NY Fed desk (Lens 1 pass test) | Lane A 2.2 Lens 1 table | For an oil shock PLAN 4.8 needs importing states (always Malaysia), consumers through inflation, central banks, and holders long and short. Missing: Malaysia's fuel subsidy bill (RON95 at RM1.99 against a market RM3.94 in lane B row M10), Petronas and its dividend to the state, Malaysian consumers, Bank Negara through inflation | fix | ",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "D-27-11",
+"type": "decision",
+"text": "Plain words and price diet for Round 27: no plan, prediction or round ids in card text, glosses for condensate, short-term external debt, primary income, net international investment position and CIPS, R27-1 slimmed. Money figures per card, counting sen: R27-1 none, R27-2 none visible and two in all, R27-3 none and two, R27-4 none, R27-5 two and four, R27-6 none and four, R27-7 one and three, R27-8 one and five. Why: Readers are 18-year-old Malaysians. The verifier and red team listed internal labels and dense technical terms",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "round27/VF-33",
+"type": "review",
+"text": " All cards | Plain English for 18-year-olds | Internal labels: \"mirror-data test in PLAN 5.8\", \"S1\", \"S2b\", \"multipolar split\", \"prediction P27A-2\", \"Round 2\", \"Round 7\", \"lane arithmetic\", \"CIPS\". | nit | Use \"the Desk's main scenario\", \"China's own payment network\", \"the Desk's own sum\". Drop plan and prediction ids from card text. |",
+"file": "round27/VERIFY_R27.md"
+},
+{
+"id": "round27/RT-44",
+"type": "review",
+"text": " 9 reader | R27-1, R27-2, R27-3 | Dense and technical for the stated reader: about 11 numbers in R27-1, and terms such as \"condensate\", \"floating storage\", \"transfer area\", \"primary income\", \"net international investment position\", \"trade-weighted\" with no gloss | nit | Gloss each once in plain words (\"income owed to foreign owners and lenders\", \"what Malaysia owns abroad minus what it owes abroad",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "round27/RT-45",
+"type": "review",
+"text": " 6 historian | Lane A 2.1 \"S2b\", lane B 2.4 \"S2 neutral layer (gold, Bitcoin, many currencies)\" | The two lanes name S2 differently. PLAN splits S2a (gold and Bitcoin) and S2b (multipolar fiat) | nit | Use S2a and S2b in both lanes |",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "D-27-12",
+"type": "decision",
+"text": "Scenario odds: no change to the headline 2028 odds (S1 62, S2 15, S3 1, S4 22) in this round. The court records that Round 27's evidence (the biggest oil trade outside the dollar shrank by enforcement, Gulf oil priced in dollars took back share in China) points slightly toward S1 over S2b for H0, about one point, and adds the Iran blockade to the fork list as a fork that passed toward S1. Use S2a (gold and Bitcoin) and S2b (multipolar fiat) as named in PLAN. Why: Round 26 is re-estimating the odds blind under a new written scenario rule. Moving them here would break that test. The red team asked that the implied move be stated, not left at zero by silence",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "round27/RT-19",
+"type": "review",
+"text": " 6 forecaster | Lane A 2.1 (\"supports S1 over S2b\", confidence 65), lane B 2.4 (\"odds unchanged\") | CURIOSITY Part 1 finding 1 says the odds never move. The round says the evidence supports S1 and then moves nothing, which is the pattern the audit flagged | fix | State the implied move (for example S1 plus 1, S2b minus 1 for H0) or say in one line why it is zero, and add the blockade fork to the f",
+"file": "round27/REDTEAM_R27.md"
+},
+{
+"id": "D-27-13",
+"type": "decision",
+"text": "Questions for the next Malaysia round, not answered here: first jobs and youth unemployment, graduate underemployment, local jobs in chip plants and data centres, work in Singapore, car loans by borrower age, EPF's overseas share and its 2026 dividend, rent and first-home schemes, gig workers' EPF balances against salaried peers, EPF yearly withdrawals at 55, home ownership and EPF balances by age and year of birth (a request to DOSM and EPF), matched data on 2020 to 2022 withdrawers, and Account 3 withdrawals by age. Why: The red team listed what an 18-year-old reader most wants and the round did not gather. The court will not build a card from its own searches alone",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-23",
+"plan_version": "5.4"
+},
+{
+"id": "round27/RT-43",
+"type": "review",
+"text": " 9 reader | Whole round | What an 18-year-old Malaysian most wants is missing: (a) jobs, first pay and youth unemployment, how many local jobs the chip and data-centre boom made, and graduate underemployment, (b) working in Singapore across the Causeway, (c) car loans (RT-25), (d) where my EPF money goes (the overseas share, a curiosity question left open) and the 2026 EPF dividend (P21-07 pending",
+"file": "round27/REDTEAM_R27.md"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -26175,6 +29275,14 @@
 "file": "vault/blocked.jsonl",
 "status": "waiting on owner",
 "url": "https://www.businesstoday.com.my/2026/07/08/gig-workers-retirement-gap-remains-key-concern-as-govt-defends-epf-incentives/ and https://www.businesstoday.com.my/2026/11/01/can-malaysians-really-pay-for-their-housing-khazanah-report/"
+},
+{
+"id": "BLK-009",
+"type": "blocked_source",
+"text": "ASNB's own list of who may hold each unit trust fund, and China's original customs figures for crude oil from Malaysia. News copies of the ASNB rules, and wire reports of China's customs data",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://www.asnb.com.my/ (fund eligibility list) and http://stats.customs.gov.cn/ (China customs query site)"
 },
 {
 "id": "plan-5.4",
@@ -34135,6 +37243,1031 @@
 "to": "round25"
 },
 {
+"from": "R26A-1",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-2",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-3",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-4",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-5",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-6",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-7",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-8",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-9",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-10",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-11",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-12",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-13",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-14",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-15",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-16",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-17",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-18",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-19",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-20",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-21",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-22",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-23",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-24",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-25",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-26",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-27",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-28",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-29",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-30",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-31",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-32",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-33",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26A-34",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-1",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-2",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-3",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-4",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-5",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-6",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-7",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-8",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-9",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-10",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-11",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-12",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-13",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-14",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-15",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-16",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-17",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-18",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-19",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-20",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-21",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-22",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-23",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-24",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-25",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-26",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-27",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-28",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R26B-29",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "R27A-1",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-2",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-3",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-4",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-5",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-6",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-7",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-8",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-9",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-10",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-11",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-12",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-13",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-14",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-15",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-16",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-17",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-18",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-19",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-20",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-21",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-22",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-23",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-24",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-25",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-26",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-27",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-28",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-29",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-30",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-31",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-32",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-33",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-34",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-35",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-36",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-37",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-38",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-39",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-40",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-41",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-42",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-43",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-44",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-45",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-46",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27A-47",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-1",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-2",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-3",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-4",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-5",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-6",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-7",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-8",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-9",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-10",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-11",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-12",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-13",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-14",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-15",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-16",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-17",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-18",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-19",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-20",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-21",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-22",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-23",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-24",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-25",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-26",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-27",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-28",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-29",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-30",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-31",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-32",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-33",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-34",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-35",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-36",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-37",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-38",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-39",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-40",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-41",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-42",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-43",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-44",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-45",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-46",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R27B-47",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "R28A-1",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-2",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-3",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-4",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-5",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-6",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-7",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-8",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-9",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-10",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-11",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-12",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-13",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-14",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-15",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-16",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-17",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-18",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-19",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-20",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-21",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-22",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-23",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-24",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-25",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-26",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-27",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-28",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-29",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-30",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-31",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-32",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-33",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-34",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-35",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-36",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-37",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-38",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-39",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-40",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-41",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-42",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-43",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-44",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-45",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-46",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-47",
+"rel": "in",
+"to": "round28"
+},
+{
+"from": "R28A-48",
+"rel": "in",
+"to": "round28"
+},
+{
 "from": "R3A-01",
 "rel": "in",
 "to": "round3"
@@ -40735,6 +44868,36 @@
 "to": "round25"
 },
 {
+"from": "P27-01",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-02",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-03",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-04",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-05",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-06",
+"rel": "in",
+"to": "round27"
+},
+{
 "from": "P5-01",
 "rel": "in",
 "to": "round5"
@@ -41813,6 +45976,536 @@
 "from": "P25-036",
 "rel": "in",
 "to": "round25"
+},
+{
+"from": "P27-001",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-002",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-003",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-004",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-004",
+"rel": "confirms",
+"to": "P27-003"
+},
+{
+"from": "P27-005",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-006",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-007",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-007",
+"rel": "confirms",
+"to": "P24-072"
+},
+{
+"from": "P27-008",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-009",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-010",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-011",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-012",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-013",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-014",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-015",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-016",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-017",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-101",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-102",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-103",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-104",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-105",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-106",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-107",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-108",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-109",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-110",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-111",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-112",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-113",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-114",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-115",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-116",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-117",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-118",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-119",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-120",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-121",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-122",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-123",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-124",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-125",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-126",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-127",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-128",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-129",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-130",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-131",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-132",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-133",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-134",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-135",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-136",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-137",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-138",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-139",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-140",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-141",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-142",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-143",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-144",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-145",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-146",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-147",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-148",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-149",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-150",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-151",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-152",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-153",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-154",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-155",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-156",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-157",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-158",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-159",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-160",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-161",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-162",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-163",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-164",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-165",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-166",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-167",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-168",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-169",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-170",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-171",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-172",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-173",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-201",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-201",
+"rel": "confirms",
+"to": "P27-104"
+},
+{
+"from": "P27-202",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-203",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-204",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-205",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-206",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-207",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-208",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-209",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-209",
+"rel": "confirms",
+"to": "P27-137"
+},
+{
+"from": "P27-210",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-211",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "P27-212",
+"rel": "in",
+"to": "round27"
 },
 {
 "from": "D-20-01",
@@ -44020,6 +48713,1586 @@
 "to": "SRC-008B"
 },
 {
+"from": "D-27-01",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-01",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-27-01",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-27-01",
+"rel": "relied_on",
+"to": "R-NEUTRAL"
+},
+{
+"from": "D-27-01",
+"rel": "relied_on",
+"to": "R-LENS-TWO-MARKETS"
+},
+{
+"from": "D-27-01",
+"rel": "relied_on",
+"to": "R-LENS-ACTOR"
+},
+{
+"from": "D-27-01",
+"rel": "relied_on",
+"to": "R-SRC-AISUMMARY"
+},
+{
+"from": "D-27-01",
+"rel": "used",
+"to": "R27A-1"
+},
+{
+"from": "D-27-01",
+"rel": "used",
+"to": "R27A-2"
+},
+{
+"from": "D-27-01",
+"rel": "used",
+"to": "R27A-6"
+},
+{
+"from": "D-27-01",
+"rel": "used",
+"to": "R27A-8"
+},
+{
+"from": "D-27-01",
+"rel": "used",
+"to": "R27A-9"
+},
+{
+"from": "D-27-01",
+"rel": "used",
+"to": "R27A-11"
+},
+{
+"from": "D-27-01",
+"rel": "used",
+"to": "R27A-15"
+},
+{
+"from": "D-27-01",
+"rel": "used",
+"to": "R27A-18"
+},
+{
+"from": "round27/VF-01",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-01",
+"rel": "used",
+"to": "round27/VF-01"
+},
+{
+"from": "round27/VF-02",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-01",
+"rel": "used",
+"to": "round27/VF-02"
+},
+{
+"from": "round27/VF-03",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-01",
+"rel": "used",
+"to": "round27/VF-03"
+},
+{
+"from": "round27/VF-04",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-01",
+"rel": "used",
+"to": "round27/VF-04"
+},
+{
+"from": "round27/RT-01",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-01",
+"rel": "used",
+"to": "round27/RT-01"
+},
+{
+"from": "round27/RT-02",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-01",
+"rel": "used",
+"to": "round27/RT-02"
+},
+{
+"from": "round27/RT-03",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-01",
+"rel": "used",
+"to": "round27/RT-03"
+},
+{
+"from": "round27/RT-04",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-01",
+"rel": "used",
+"to": "round27/RT-04"
+},
+{
+"from": "round27/RT-05",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-01",
+"rel": "used",
+"to": "round27/RT-05"
+},
+{
+"from": "round27/RT-06",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-01",
+"rel": "used",
+"to": "round27/RT-06"
+},
+{
+"from": "round27/RT-07",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-01",
+"rel": "used",
+"to": "round27/RT-07"
+},
+{
+"from": "D-27-02",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-02",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-27-02",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-27-02",
+"rel": "relied_on",
+"to": "R-LENS-SEAT"
+},
+{
+"from": "D-27-02",
+"rel": "relied_on",
+"to": "R-PLAIN"
+},
+{
+"from": "D-27-02",
+"rel": "relied_on",
+"to": "R-PRICE-DIET"
+},
+{
+"from": "D-27-02",
+"rel": "used",
+"to": "R27A-22"
+},
+{
+"from": "D-27-02",
+"rel": "used",
+"to": "R27A-23"
+},
+{
+"from": "D-27-02",
+"rel": "used",
+"to": "R27A-24"
+},
+{
+"from": "D-27-02",
+"rel": "used",
+"to": "R27A-25"
+},
+{
+"from": "D-27-02",
+"rel": "used",
+"to": "R27A-28"
+},
+{
+"from": "D-27-02",
+"rel": "used",
+"to": "R27A-29"
+},
+{
+"from": "D-27-02",
+"rel": "used",
+"to": "R27A-30"
+},
+{
+"from": "D-27-02",
+"rel": "used",
+"to": "R27A-32"
+},
+{
+"from": "D-27-02",
+"rel": "used",
+"to": "R27A-33"
+},
+{
+"from": "D-27-02",
+"rel": "used",
+"to": "R27A-34"
+},
+{
+"from": "D-27-02",
+"rel": "used",
+"to": "R27A-43"
+},
+{
+"from": "D-27-02",
+"rel": "used",
+"to": "R27A-45"
+},
+{
+"from": "round27/VF-05",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-02",
+"rel": "used",
+"to": "round27/VF-05"
+},
+{
+"from": "round27/VF-06",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-02",
+"rel": "used",
+"to": "round27/VF-06"
+},
+{
+"from": "round27/VF-07",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-02",
+"rel": "used",
+"to": "round27/VF-07"
+},
+{
+"from": "round27/VF-08",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-02",
+"rel": "used",
+"to": "round27/VF-08"
+},
+{
+"from": "round27/VF-37",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-02",
+"rel": "used",
+"to": "round27/VF-37"
+},
+{
+"from": "round27/RT-08",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-02",
+"rel": "used",
+"to": "round27/RT-08"
+},
+{
+"from": "round27/RT-09",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-02",
+"rel": "used",
+"to": "round27/RT-09"
+},
+{
+"from": "round27/RT-12",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-02",
+"rel": "used",
+"to": "round27/RT-12"
+},
+{
+"from": "round27/RT-13",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-02",
+"rel": "used",
+"to": "round27/RT-13"
+},
+{
+"from": "D-27-03",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-03",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-27-03",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-27-03",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-27-03",
+"rel": "relied_on",
+"to": "R-SRC-AISUMMARY"
+},
+{
+"from": "D-27-03",
+"rel": "used",
+"to": "R27A-35"
+},
+{
+"from": "D-27-03",
+"rel": "used",
+"to": "R27A-36"
+},
+{
+"from": "D-27-03",
+"rel": "used",
+"to": "R27A-37"
+},
+{
+"from": "D-27-03",
+"rel": "used",
+"to": "R27A-38"
+},
+{
+"from": "D-27-03",
+"rel": "used",
+"to": "R27A-39"
+},
+{
+"from": "D-27-03",
+"rel": "used",
+"to": "R27A-40"
+},
+{
+"from": "D-27-03",
+"rel": "used",
+"to": "R27A-41"
+},
+{
+"from": "D-27-03",
+"rel": "used",
+"to": "R27A-42"
+},
+{
+"from": "D-27-03",
+"rel": "used",
+"to": "R27A-47"
+},
+{
+"from": "round27/VF-09",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-03",
+"rel": "used",
+"to": "round27/VF-09"
+},
+{
+"from": "round27/VF-10",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-03",
+"rel": "used",
+"to": "round27/VF-10"
+},
+{
+"from": "round27/VF-11",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-03",
+"rel": "used",
+"to": "round27/VF-11"
+},
+{
+"from": "round27/VF-12",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-03",
+"rel": "used",
+"to": "round27/VF-12"
+},
+{
+"from": "round27/RT-10",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-03",
+"rel": "used",
+"to": "round27/RT-10"
+},
+{
+"from": "round27/RT-14",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-03",
+"rel": "used",
+"to": "round27/RT-14"
+},
+{
+"from": "round27/RT-15",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-03",
+"rel": "used",
+"to": "round27/RT-15"
+},
+{
+"from": "round27/RT-16",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-03",
+"rel": "used",
+"to": "round27/RT-16"
+},
+{
+"from": "D-27-03",
+"rel": "used",
+"to": "BLK-006"
+},
+{
+"from": "D-27-04",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-04",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-27-04",
+"rel": "relied_on",
+"to": "R-LENS-TWO-MARKETS"
+},
+{
+"from": "D-27-04",
+"rel": "relied_on",
+"to": "R-LENS-SEAT"
+},
+{
+"from": "D-27-04",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-27-04",
+"rel": "used",
+"to": "R27A-10"
+},
+{
+"from": "D-27-04",
+"rel": "used",
+"to": "R27A-16"
+},
+{
+"from": "D-27-04",
+"rel": "used",
+"to": "R27A-17"
+},
+{
+"from": "D-27-04",
+"rel": "used",
+"to": "R27A-19"
+},
+{
+"from": "D-27-04",
+"rel": "used",
+"to": "R27A-20"
+},
+{
+"from": "D-27-04",
+"rel": "used",
+"to": "R27A-21"
+},
+{
+"from": "round27/VF-13",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-04",
+"rel": "used",
+"to": "round27/VF-13"
+},
+{
+"from": "round27/VF-14",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-04",
+"rel": "used",
+"to": "round27/VF-14"
+},
+{
+"from": "round27/VF-15",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-04",
+"rel": "used",
+"to": "round27/VF-15"
+},
+{
+"from": "round27/RT-17",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-04",
+"rel": "used",
+"to": "round27/RT-17"
+},
+{
+"from": "round27/RT-18",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-04",
+"rel": "used",
+"to": "round27/RT-18"
+},
+{
+"from": "D-27-05",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-05",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-27-05",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-27-05",
+"rel": "relied_on",
+"to": "R-NEUTRAL"
+},
+{
+"from": "D-27-05",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-27-05",
+"rel": "relied_on",
+"to": "R-SRC-AISUMMARY"
+},
+{
+"from": "D-27-05",
+"rel": "used",
+"to": "R27B-1"
+},
+{
+"from": "D-27-05",
+"rel": "used",
+"to": "R27B-2"
+},
+{
+"from": "D-27-05",
+"rel": "used",
+"to": "R27B-5"
+},
+{
+"from": "D-27-05",
+"rel": "used",
+"to": "R27B-6"
+},
+{
+"from": "D-27-05",
+"rel": "used",
+"to": "R27B-7"
+},
+{
+"from": "D-27-05",
+"rel": "used",
+"to": "R27B-8"
+},
+{
+"from": "D-27-05",
+"rel": "used",
+"to": "R27B-9"
+},
+{
+"from": "D-27-05",
+"rel": "used",
+"to": "R27B-12"
+},
+{
+"from": "D-27-05",
+"rel": "used",
+"to": "R27B-13"
+},
+{
+"from": "round27/VF-16",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-05",
+"rel": "used",
+"to": "round27/VF-16"
+},
+{
+"from": "round27/VF-17",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-05",
+"rel": "used",
+"to": "round27/VF-17"
+},
+{
+"from": "round27/VF-18",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-05",
+"rel": "used",
+"to": "round27/VF-18"
+},
+{
+"from": "round27/VF-19",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-05",
+"rel": "used",
+"to": "round27/VF-19"
+},
+{
+"from": "round27/VF-20",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-05",
+"rel": "used",
+"to": "round27/VF-20"
+},
+{
+"from": "round27/RT-21",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-05",
+"rel": "used",
+"to": "round27/RT-21"
+},
+{
+"from": "round27/RT-22",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-05",
+"rel": "used",
+"to": "round27/RT-22"
+},
+{
+"from": "round27/RT-23",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-05",
+"rel": "used",
+"to": "round27/RT-23"
+},
+{
+"from": "D-27-05",
+"rel": "used",
+"to": "BLK-006"
+},
+{
+"from": "D-27-06",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-06",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-27-06",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-27-06",
+"rel": "relied_on",
+"to": "R-PLAIN"
+},
+{
+"from": "D-27-06",
+"rel": "relied_on",
+"to": "R-PRICE-DIET"
+},
+{
+"from": "D-27-06",
+"rel": "used",
+"to": "R27B-19"
+},
+{
+"from": "D-27-06",
+"rel": "used",
+"to": "R27B-21"
+},
+{
+"from": "D-27-06",
+"rel": "used",
+"to": "R27B-22"
+},
+{
+"from": "D-27-06",
+"rel": "used",
+"to": "R27B-23"
+},
+{
+"from": "D-27-06",
+"rel": "used",
+"to": "R27B-24"
+},
+{
+"from": "D-27-06",
+"rel": "used",
+"to": "R27B-25"
+},
+{
+"from": "D-27-06",
+"rel": "used",
+"to": "R27B-27"
+},
+{
+"from": "D-27-06",
+"rel": "used",
+"to": "R27B-28"
+},
+{
+"from": "D-27-06",
+"rel": "used",
+"to": "R27B-29"
+},
+{
+"from": "D-27-06",
+"rel": "used",
+"to": "R27B-30"
+},
+{
+"from": "D-27-06",
+"rel": "used",
+"to": "R27B-31"
+},
+{
+"from": "D-27-06",
+"rel": "used",
+"to": "R27B-32"
+},
+{
+"from": "D-27-06",
+"rel": "used",
+"to": "R27B-33"
+},
+{
+"from": "D-27-06",
+"rel": "used",
+"to": "R27B-34"
+},
+{
+"from": "round27/VF-21",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-06",
+"rel": "used",
+"to": "round27/VF-21"
+},
+{
+"from": "round27/VF-22",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-06",
+"rel": "used",
+"to": "round27/VF-22"
+},
+{
+"from": "round27/VF-23",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-06",
+"rel": "used",
+"to": "round27/VF-23"
+},
+{
+"from": "round27/VF-24",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-06",
+"rel": "used",
+"to": "round27/VF-24"
+},
+{
+"from": "round27/VF-25",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-06",
+"rel": "used",
+"to": "round27/VF-25"
+},
+{
+"from": "round27/VF-26",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-06",
+"rel": "used",
+"to": "round27/VF-26"
+},
+{
+"from": "round27/RT-24",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-06",
+"rel": "used",
+"to": "round27/RT-24"
+},
+{
+"from": "round27/RT-25",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-06",
+"rel": "used",
+"to": "round27/RT-25"
+},
+{
+"from": "round27/RT-26",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-06",
+"rel": "used",
+"to": "round27/RT-26"
+},
+{
+"from": "round27/RT-27",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-06",
+"rel": "used",
+"to": "round27/RT-27"
+},
+{
+"from": "round27/RT-28",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-06",
+"rel": "used",
+"to": "round27/RT-28"
+},
+{
+"from": "round27/RT-41",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-06",
+"rel": "used",
+"to": "round27/RT-41"
+},
+{
+"from": "round27/RT-46",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-06",
+"rel": "used",
+"to": "round27/RT-46"
+},
+{
+"from": "D-27-07",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-07",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-27-07",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-27-07",
+"rel": "relied_on",
+"to": "R-UNSEEN"
+},
+{
+"from": "D-27-07",
+"rel": "used",
+"to": "R27B-8"
+},
+{
+"from": "D-27-07",
+"rel": "used",
+"to": "R27B-9"
+},
+{
+"from": "D-27-07",
+"rel": "used",
+"to": "R27B-10"
+},
+{
+"from": "D-27-07",
+"rel": "used",
+"to": "R27B-15"
+},
+{
+"from": "D-27-07",
+"rel": "used",
+"to": "R27B-16"
+},
+{
+"from": "D-27-07",
+"rel": "used",
+"to": "R27B-17"
+},
+{
+"from": "D-27-07",
+"rel": "used",
+"to": "R27B-46"
+},
+{
+"from": "round27/VF-27",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-07",
+"rel": "used",
+"to": "round27/VF-27"
+},
+{
+"from": "round27/VF-28",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-07",
+"rel": "used",
+"to": "round27/VF-28"
+},
+{
+"from": "round27/VF-29",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-07",
+"rel": "used",
+"to": "round27/VF-29"
+},
+{
+"from": "round27/RT-29",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-07",
+"rel": "used",
+"to": "round27/RT-29"
+},
+{
+"from": "round27/RT-30",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-07",
+"rel": "used",
+"to": "round27/RT-30"
+},
+{
+"from": "round27/RT-31",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-07",
+"rel": "used",
+"to": "round27/RT-31"
+},
+{
+"from": "D-27-08",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-08",
+"rel": "relied_on",
+"to": "R-NEUTRAL"
+},
+{
+"from": "D-27-08",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-27-08",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-27-08",
+"rel": "relied_on",
+"to": "R-LENS-ACTOR"
+},
+{
+"from": "D-27-08",
+"rel": "used",
+"to": "R27B-35"
+},
+{
+"from": "D-27-08",
+"rel": "used",
+"to": "R27B-36"
+},
+{
+"from": "D-27-08",
+"rel": "used",
+"to": "R27B-37"
+},
+{
+"from": "D-27-08",
+"rel": "used",
+"to": "R27B-38"
+},
+{
+"from": "round27/VF-30",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-08",
+"rel": "used",
+"to": "round27/VF-30"
+},
+{
+"from": "round27/VF-31",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-08",
+"rel": "used",
+"to": "round27/VF-31"
+},
+{
+"from": "round27/VF-32",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-08",
+"rel": "used",
+"to": "round27/VF-32"
+},
+{
+"from": "round27/RT-32",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-08",
+"rel": "used",
+"to": "round27/RT-32"
+},
+{
+"from": "round27/RT-33",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-08",
+"rel": "used",
+"to": "round27/RT-33"
+},
+{
+"from": "round27/RT-34",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-08",
+"rel": "used",
+"to": "round27/RT-34"
+},
+{
+"from": "round27/RT-35",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-08",
+"rel": "used",
+"to": "round27/RT-35"
+},
+{
+"from": "round27/RT-36",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-08",
+"rel": "used",
+"to": "round27/RT-36"
+},
+{
+"from": "D-27-09",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-09",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-27-09",
+"rel": "relied_on",
+"to": "R-MARKET-ODDS"
+},
+{
+"from": "D-27-09",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-27-09",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-27-09",
+"rel": "relied_on",
+"to": "R-LENS-PRICE-VENUE"
+},
+{
+"from": "round27/VF-34",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-09",
+"rel": "used",
+"to": "round27/VF-34"
+},
+{
+"from": "round27/VF-35",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-09",
+"rel": "used",
+"to": "round27/VF-35"
+},
+{
+"from": "round27/RT-11",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-09",
+"rel": "used",
+"to": "round27/RT-11"
+},
+{
+"from": "round27/RT-37",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-09",
+"rel": "used",
+"to": "round27/RT-37"
+},
+{
+"from": "round27/RT-38",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-09",
+"rel": "used",
+"to": "round27/RT-38"
+},
+{
+"from": "round27/RT-39",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-09",
+"rel": "used",
+"to": "round27/RT-39"
+},
+{
+"from": "round27/RT-40",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-09",
+"rel": "used",
+"to": "round27/RT-40"
+},
+{
+"from": "D-27-09",
+"rel": "used",
+"to": "round27/RT-41"
+},
+{
+"from": "round27/RT-42",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-09",
+"rel": "used",
+"to": "round27/RT-42"
+},
+{
+"from": "D-27-09",
+"rel": "used",
+"to": "R27B-47"
+},
+{
+"from": "D-27-09",
+"rel": "used",
+"to": "P27-210"
+},
+{
+"from": "D-27-09",
+"rel": "used",
+"to": "P27-211"
+},
+{
+"from": "D-27-09",
+"rel": "used",
+"to": "P27-166"
+},
+{
+"from": "D-27-09",
+"rel": "used",
+"to": "P27-167"
+},
+{
+"from": "D-27-10",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-10",
+"rel": "relied_on",
+"to": "R-LENS-SEAT"
+},
+{
+"from": "D-27-10",
+"rel": "relied_on",
+"to": "R-LENS-ACTOR"
+},
+{
+"from": "D-27-10",
+"rel": "relied_on",
+"to": "R-NEUTRAL"
+},
+{
+"from": "D-27-10",
+"rel": "used",
+"to": "round27/RT-05"
+},
+{
+"from": "round27/RT-20",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-10",
+"rel": "used",
+"to": "round27/RT-20"
+},
+{
+"from": "D-27-10",
+"rel": "used",
+"to": "R27B-40"
+},
+{
+"from": "D-27-10",
+"rel": "used",
+"to": "R27A-45"
+},
+{
+"from": "D-27-11",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-11",
+"rel": "relied_on",
+"to": "R-PLAIN"
+},
+{
+"from": "D-27-11",
+"rel": "relied_on",
+"to": "R-PRICE-DIET"
+},
+{
+"from": "D-27-11",
+"rel": "relied_on",
+"to": "R-NEUTRAL"
+},
+{
+"from": "round27/VF-33",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-11",
+"rel": "used",
+"to": "round27/VF-33"
+},
+{
+"from": "round27/RT-44",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-11",
+"rel": "used",
+"to": "round27/RT-44"
+},
+{
+"from": "round27/RT-45",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-11",
+"rel": "used",
+"to": "round27/RT-45"
+},
+{
+"from": "D-27-12",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-12",
+"rel": "relied_on",
+"to": "R-7MOVES"
+},
+{
+"from": "D-27-12",
+"rel": "relied_on",
+"to": "R-INDEPENDENCE"
+},
+{
+"from": "D-27-12",
+"rel": "relied_on",
+"to": "R-UNSEEN"
+},
+{
+"from": "round27/RT-19",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-12",
+"rel": "used",
+"to": "round27/RT-19"
+},
+{
+"from": "D-27-12",
+"rel": "used",
+"to": "round27/RT-45"
+},
+{
+"from": "D-27-12",
+"rel": "used",
+"to": "D-27-04"
+},
+{
+"from": "D-27-13",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-13",
+"rel": "relied_on",
+"to": "R-VAULT-FIRST"
+},
+{
+"from": "D-27-13",
+"rel": "relied_on",
+"to": "R-PLAIN"
+},
+{
+"from": "D-27-13",
+"rel": "relied_on",
+"to": "R-WORLD-LANE"
+},
+{
+"from": "round27/RT-43",
+"rel": "in",
+"to": "round27"
+},
+{
+"from": "D-27-13",
+"rel": "used",
+"to": "round27/RT-43"
+},
+{
+"from": "D-27-13",
+"rel": "used",
+"to": "round27/RT-23"
+},
+{
+"from": "D-27-13",
+"rel": "used",
+"to": "round27/RT-25"
+},
+{
+"from": "D-27-13",
+"rel": "used",
+"to": "round27/RT-30"
+},
+{
+"from": "D-27-13",
+"rel": "used",
+"to": "R27B-14"
+},
+{
+"from": "D-27-13",
+"rel": "used",
+"to": "R27B-30"
+},
+{
 "from": "REQ-008",
 "rel": "waits_on",
 "to": "BLK-001"
@@ -44058,6 +50331,11 @@
 "from": "REQ-011",
 "rel": "waits_on",
 "to": "BLK-008"
+},
+{
+"from": "REQ-011",
+"rel": "waits_on",
+"to": "BLK-009"
 }
 ]
 }
