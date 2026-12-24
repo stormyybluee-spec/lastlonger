@@ -1,0 +1,32 @@
+{
+ "R26-2": {
+  "likely": 65,
+  "headline": "About 2 in 3: the rule written now can label 2028 without hindsight, if the judges apply it as written.",
+  "up": [
+   "The tests use public data that will still exist in January 2029",
+   "The rule stays unchanged until then",
+   "A dry run on past years gives clear labels"
+  ],
+  "down": [
+   "Key data series stop or change definition before 2029",
+   "The rule is changed after the results are known",
+   "The two judges disagree on many items"
+  ],
+  "watch": "31 January 2029, when the rule is applied (P26-01)"
+ },
+ "R26-5": {
+  "likely": 60,
+  "headline": "About 6 in 10: the Desk's odds now favour dollar extension at 76, with a disorderly reset at 15, and twelve written rules move them on dated events.",
+  "up": [
+   "The 2027 debt limit episode ends without a market break",
+   "The dollar stays above half of world reserves (P26-04)",
+   "No stress episode fires in 2027 (P26-02, Desk 33 that one fires by the end of 2028)"
+  ],
+  "down": [
+   "A stress episode fires, such as a Fed cap on a yield or a late Treasury payment",
+   "Core inflation stays at 4% or more for 24 months",
+   "Hormuz stays mostly closed through 2027"
+  ],
+  "watch": "The 2027 debt limit dates (P28-01, P28-02) and the episode list (P26-02)"
+ }
+}

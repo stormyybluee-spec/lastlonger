@@ -146,6 +146,12 @@
 "file": "round30"
 },
 {
+"id": "round31",
+"type": "round",
+"text": "Round 31 brief: the money clubs and their size. G7 printers, China and Russia, wealth, leaks and inner circles",
+"file": "round31"
+},
+{
 "id": "round4",
 "type": "round",
 "text": "Round 4 Court (R4X): cross-examination and final rulings",
@@ -406,6 +412,15 @@
 "file": "vault/requests/REQ-019.md",
 "date": "2026-12-24",
 "status": "done",
+"left_out": []
+},
+{
+"id": "REQ-020",
+"type": "request",
+"text": "Show the odds on every card that needs it, then a round on the money clubs and their size. Asks: Check which Desk cards lack the Show the odds button and add it where it is needed / Ask 10 to 20 deeper questions, some of them light-hearted, on global institutions against inner circles, and the hidden links and leaks between them / Focus on the economies that move the most: the G7 money printers, China and Russia, not Malaysia / Count millionaires by country in US dollars: the US, UK, Australia, Japan, China, Russia, Singapore and others. Left out: ",
+"file": "vault/requests/REQ-020.md",
+"date": "2026-12-24",
+"status": "in progress",
 "left_out": []
 },
 {
@@ -31893,6 +31908,22 @@
 "plan_version": "6.0"
 },
 {
+"id": "D-31-01",
+"type": "decision",
+"text": "Add Show the odds panels to the 50 plausible cards in Rounds 20 to 30 (site/r20_odds.json to site/r30_odds.json), merge every site/*_odds.json in the site build, and make the round gate's cards check fail a plausible card that has no odds panel. Each panel uses the card's own confidence, lists what would raise or lower the odds, and names a dated thing to watch, mostly a prediction already on file. Why: The owner noticed that newer cards had no Show the odds button (REQ-020). The button needs both a plausible grade and an odds entry, and entries were written by hand only for Rounds 2 to 5. The step was never part of closing a round, so it was skipped from Round 20 on. A tool check makes it part of every close",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-31-02",
+"type": "decision",
+"text": "From Round 31 new questions are not framed around Malaysia unless the owner asks. Rounds focus on the economies whose moves matter most: the G7, China and Russia. Plain English for readers whose first language is not English stays, and the red team's Malaysia reader voice becomes an ESL reader voice. Why: The owner asked to stop the Malaysia-forward framing and to look at effects by size (REQ-020)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -32119,6 +32150,11 @@
 "from": "REQ-019",
 "rel": "fed",
 "to": "round30"
+},
+{
+"from": "REQ-020",
+"rel": "fed",
+"to": "round31"
 },
 {
 "from": "REQ-004",
@@ -55594,6 +55630,26 @@
 "from": "D-30-03",
 "rel": "used",
 "to": "D-30-01"
+},
+{
+"from": "D-31-01",
+"rel": "in",
+"to": "round31"
+},
+{
+"from": "D-31-01",
+"rel": "relied_on",
+"to": "R-ROUND-GATE"
+},
+{
+"from": "D-31-01",
+"rel": "used",
+"to": "D-29-08"
+},
+{
+"from": "D-31-02",
+"rel": "in",
+"to": "round31"
 },
 {
 "from": "REQ-008",

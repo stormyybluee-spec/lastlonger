@@ -47,7 +47,7 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 
 ## 2026 Q4 (October to December 2026)
 
-Requests in: 19. Rounds and updates out: 44. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 15.
+Requests in: 20. Rounds and updates out: 45. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 15.
 
 ### Inputs
 
@@ -72,6 +72,7 @@ Requests in: 19. Rounds and updates out: 44. Predictions scored: 70, Brier 0.131
 | 2026-12-24 | REQ-017 | Adopt rule R-DISAGREE: the Desk's reasoned disagreements with markets | done |
 | 2026-12-24 | REQ-018 | Effort level and quality: build the round gate | done |
 | 2026-12-24 | REQ-019 | Who made Senator Warren the Banking chair, and can she do what an X post fears | done |
+| 2026-12-24 | REQ-020 | Show the odds on every card that needs it, then a round on the money clubs and their size | in progress |
 
 ### Outputs
 
@@ -118,6 +119,7 @@ Requests in: 19. Rounds and updates out: 44. Predictions scored: 70, Brier 0.131
 | 2026-12-24 | Update (Desk) | Scoring pass: nine of the 31 December predictions were already settled | Using the version 6.0 method, the Desk checked the 24 predictions due on 31 December a week early and scored the 9 that official records already settle: the ECB rate rise, the Trump and Xi meeting in Miami, three IMF reserve-share items, France's 49.3 and... |
 | 2026-12-24 | Update (Desk) | Rule adopted: R-DISAGREE, the Desk's reasoned disagreements with markets | The owner said yes to the rule proposed in Round 29. |
 | 2026-12-24 | Round (Desk) | Round gate: checks that do not depend on the effort level (owner's yes) | The owner asked whether running at high instead of max lowers quality, and how to keep max-level quality at high. |
+| 2026-12-24 | Update (Desk) | Odds audit: Show the odds on every plausible card | The owner noticed that newer Desk cards had no Show the odds button. |
 | 2026-12-24 | Round (Desk) | Round 26: the Desk audits itself | The Desk audited itself: a written rule for judging the four futures, history from 1971 tested, a blind re-estimate, and the 2028 odds moved to 76/8/1/15. |
 | 2026-12-24 | Round (Desk) | Round 29: who pays for a universal income, fourteen untapped questions | The owner asked for ten or more untapped questions on who pays for a universal high income, the world's collateral, Musk on money and the 2030 plans. |
 | 2026-12-24 | Round (Desk) | Round 30: Warren and the Banking gavel, a post and a chatbot reply checked claim by claim | A crypto account on X said Senator Warren will chair the Senate Banking Committee and can use it against crypto, and an AI chatbot reply (Grok) added details. |

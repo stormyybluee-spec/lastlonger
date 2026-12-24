@@ -1254,7 +1254,7 @@ How it runs:
 | predictions | prereg.json | Every field present, ids start with P<N>-, chances from 0 to 100 |
 | disagree | prereg.json | R-DISAGREE: two reasoned gaps of 10 points or more, or a written "none found" |
 | resolution | `tools/early_yes.py`, ROUND.json | The leads were checked and the pass is written down |
-| cards | r<N>_data.json | Price diet (8.6), no em dash, en dash or semicolon |
+| cards | r<N>_data.json | Price diet (8.6), no em dash, en dash or semicolon. Every plausible card has a Show the odds panel (an entry in site/r<N>_odds.json, added 24 December 2026, REQ-020) |
 | wiring | build_site, index.html, build_quarters | The cards show on the Desk page and the quarter page links them |
 | plan-log | PLAN.md section 10 | A dated entry with a Summary line |
 | effort-log | PLAN.md, the session log | An Effort line (R-EFFORT-LOG) |
@@ -1655,3 +1655,9 @@ Gate: 19 of 21 checks passed and none failed. The other two did not apply: no ac
 Lessons: (1) Markets price what they expect. When a post blames an announcement for a price move, check when the outcome became likely, not only when it was announced. (2) A chatbot's confident detail can be a fair guess with no record behind it. Grade it unverified, not refuted, when the record is silent. (3) A sentence about two people needs a record for each.
 Open: Ohio's certified result, the Banking rules for 2025 and 2026, the OCC's public file on the application, and the Democrats' caucus rules. The next questions are in QUESTIONS_R30.md.
 Effort: main loop max on 124 steps (thinking 12.3 s a step, 60% of 0.29M written tokens were thinking), no helpers. Token cost about 17 dollars at the main model's list rate: writing 34%, re-reading the conversation 36%, cache writes 29%.
+
+### Odds audit (2026-12-24): Show the odds on every plausible card (Intelligence tab, Desk)
+Summary: The owner noticed that newer Desk cards had no Show the odds button. The button appears only on cards graded plausible that also have an odds entry, and entries had been written only for Rounds 2 to 5. So 50 plausible cards in Rounds 20 to 30 had none. Each now has a panel: how likely the answer is right (the card's own confidence), what would raise or lower the odds, and a dated thing to watch, mostly a prediction already on file. The page now shows 106 buttons, up from 56.
+Request: REQ-020, first ask (kept whole in vault/requests/REQ-020.md). Decision D-31-01.
+What changed: site/r20_odds.json to site/r30_odds.json (50 entries). tools/build_site.py now merges every site/*_odds.json, so a new round only adds its own file. The round gate's cards check (8.8.9) now fails a plausible card with no odds panel, so the step cannot be skipped again.
+Not changed: cards graded confirmed, refuted or another grade have no button, by design. A panel on a question settled since it was written keeps its number and says what happened (R23-17, the Miami summit).

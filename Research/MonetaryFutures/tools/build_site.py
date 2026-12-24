@@ -40,7 +40,8 @@ blocks = [
     ("ROUND29_DATA", "R29", load("round29/r29_data.json")),
     ("ROUND30_DATA", "R30", load("round30/r30_data.json")),
     ("LEARN_DATA", "LEARN", merged(["site/learn101.json", "site/r3_learn.json", "site/dc_learn.json", "site/r4_learn.json", "site/r5_learn.json"])),
-    ("ODDS_DATA", "ODDS", merged(["site/r2_odds.json", "site/r3_odds.json", "site/dc_odds.json", "site/wif_odds.json", "site/r4_odds.json", "site/r5_odds.json"])),
+    # every site/*_odds.json is merged, so a new round only adds its own file (the round gate checks plausible cards have one)
+    ("ODDS_DATA", "ODDS", merged(sorted(str(p.relative_to(root)) for p in (root / "site").glob("*_odds.json")))),
     ("RULEBOOK_DATA", "RULEBOOK", load("site/rulebook.json")),
     ("LANDSCAPE_DATA", "LANDSCAPE", load("site/landscape.json")),
     ("QUARTERS_DATA", "QUARTERS", load("quarters.json")),

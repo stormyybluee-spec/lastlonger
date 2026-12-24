@@ -378,5 +378,22 @@
   "landed": "round30: QUESTIONS_R30.md (the answer in one page and 13 beliefs graded), lanes R30A, R30B and R30C (57 claims), VERIFY_R30.md, REDTEAM_R30.md (16 findings), records/ (38 files with checksums), prereg.json (P30-01 to P30-07), r30_data.json (12 cards and the claim table), decisions D-30-01 to D-30-03",
   "left_out": [],
   "status": "done"
+ },
+ {
+  "id": "REQ-020",
+  "date": "2026-12-24",
+  "title": "Show the odds on every card that needs it, then a round on the money clubs and their size",
+  "asks": [
+   "Check which Desk cards lack the Show the odds button and add it where it is needed",
+   "Ask 10 to 20 deeper questions, some of them light-hearted, on global institutions against inner circles, and the hidden links and leaks between them",
+   "Focus on the economies that move the most: the G7 money printers, China and Russia, not Malaysia",
+   "Count millionaires by country in US dollars: the US, UK, Australia, Japan, China, Russia, Singapore and others"
+  ],
+  "rounds": [
+   "round31"
+  ],
+  "landed": "",
+  "left_out": [],
+  "status": "in progress"
  }
 ]

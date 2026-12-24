@@ -231,6 +231,13 @@
      "title": "Who made Senator Warren the Banking chair, and can she do what an X post fears",
      "status": "done",
      "landed": "round30: QUESTIONS_R30.md (the answer in one page and 13 beliefs graded), lanes R30A, R30B and R30C (57 claims), VERIFY_R30.md, REDTEAM_R30.md (16 findings), records/ (38 files with checksums), prereg.json (P30-01 to P30-07), r30_data.json (12 cards and the claim table), decisions D-30-01 to D-30-03"
+    },
+    {
+     "date": "2026-12-24",
+     "id": "REQ-020",
+     "title": "Show the odds on every card that needs it, then a round on the money clubs and their size",
+     "status": "in progress",
+     "landed": ""
     }
    ],
    "outputs": [
@@ -641,6 +648,16 @@
      "area": "Desk",
      "title": "Round gate: checks that do not depend on the effort level (owner's yes)",
      "summary": "The owner asked whether running at high instead of max lowers quality, and how to keep max-level quality at high.",
+     "round": null,
+     "link": "#desk"
+    },
+    {
+     "date": "2026-12-24",
+     "end": "2026-12-24",
+     "kind": "Update",
+     "area": "Desk",
+     "title": "Odds audit: Show the odds on every plausible card",
+     "summary": "The owner noticed that newer Desk cards had no Show the odds button.",
      "round": null,
      "link": "#desk"
     },

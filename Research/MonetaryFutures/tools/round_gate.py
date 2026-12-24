@@ -257,9 +257,21 @@ else:
             yield o
 
     styled = [s[:50] for s in strings(D) if re.search("[\u2014\u2013;]", s)]
-    res("cards", bool(items) and not diet and not styled,
+    # every plausible card needs a Show the odds panel: an entry in any site/*_odds.json (REQ-020)
+    odds = {}
+    for f in sorted((root / "site").glob("*_odds.json")):
+        try:
+            odds.update(json.loads(f.read_text(encoding="utf-8")))
+        except ValueError:
+            pass
+    of = root / "site" / f"r{N}_odds.json"
+    if of.exists():
+        styled += [s[:50] for s in strings(json.loads(of.read_text(encoding="utf-8"))) if re.search("[\u2014\u2013;]", s)]
+    no_odds = [it.get("id", "?") for it in items if it.get("s") == "plausible" and it.get("id") not in odds]
+    res("cards", bool(items) and not diet and not styled and not no_odds,
         f"{len(items)} cards. Over the price diet: {', '.join(diet) or 'none'}. Text with an em dash, en dash or semicolon: "
-        + (f"{len(styled)} (first: {styled[0]!r})" if styled else "none"))
+        + (f"{len(styled)} (first: {styled[0]!r})" if styled else "none")
+        + f". Plausible cards with no Show the odds panel: {', '.join(no_odds) or 'none'}")
 bs = (root / "tools/build_site.py").read_text(encoding="utf-8")
 ih = (root / "site/index.html").read_text(encoding="utf-8")
 hm = re.search(r"HOSTS\s*=\s*\{([^}]*)\}", (root / "tools/build_quarters.py").read_text(encoding="utf-8"))
