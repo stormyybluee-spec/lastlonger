@@ -281,5 +281,18 @@
    "SWIFT October edition figures (unverified)"
   ],
   "status": "done"
+ },
+ {
+  "id": "REQ-014",
+  "date": "2026-12-24",
+  "title": "A quarter menu beside Desk and Landscape, to track inputs and outputs by quarter",
+  "asks": [
+   "A dropdown beside Desk and Landscape to pick a quarter",
+   "From 2027, file every request (input) and every update (output) under its quarter"
+  ],
+  "rounds": [],
+  "landed": "Quarter page and menu on the Intelligence tab (tools/build_quarters.py, quarters.json)",
+  "left_out": [],
+  "status": "done"
  }
 ]

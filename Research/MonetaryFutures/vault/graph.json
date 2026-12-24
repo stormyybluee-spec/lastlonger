@@ -333,6 +333,15 @@
 ]
 },
 {
+"id": "REQ-014",
+"type": "request",
+"text": "A quarter menu beside Desk and Landscape, to track inputs and outputs by quarter. Asks: A dropdown beside Desk and Landscape to pick a quarter / From 2027, file every request (input) and every update (output) under its quarter. Left out: ",
+"file": "vault/requests/REQ-014.md",
+"date": "2026-12-24",
+"status": "done",
+"left_out": []
+},
+{
 "id": "SRC-004A",
 "type": "source",
 "text": "YouTube video transcript, \"the real fourth sector\" https://www.youtube.com/watch?v=LMiadHKsf64&list=PLgImx0ljoCnaMY68IrUegAX7gqf0kFEsM&index=38",

@@ -57,7 +57,8 @@ Below is a return note from a browsing chat. Store it word for word in vault/sou
 
 - Plan version 5.4. Last rounds: 26 (the Desk audits itself), 27 (Malaysia), 28 (the 2027 debt limit and stablecoin law). Rounds 19 and 22 are reserved for Level 3 chapters.
 - Scenario odds for end 2028: dollar extension 76, neutral gold layer 8, energy or compute money 1, disorderly reset 15. Rule 4.4a (how the Desk decides which future came true) is in force since 24 December 2026 (D-26-16).
-- Due soon: score P21-06 on 31 December 2026 (ASB paid 6.00 sen, looks YES). P27-01 resolves on 31 January 2027 from China's customs figure. Round 28 rules start counting from 1 January 2027.
+- Due soon: 24 predictions fall due on 31 December 2026 (the Quarter page lists them). P21-06 is already scored YES. P27-01 resolves on 31 January 2027 from China's customs figure: November was 0.3044 Mt (read in the owner's browser), December appears on stats.customs.gov.cn around 20 January (code 27090000, partner Malaysia 122). Round 28 rules start counting from 1 January 2027.
+- Quarter log (REQ-014): the Quarter page beside Landscape files every request and update under its quarter. It rebuilds itself on every site build. Every new PLAN log entry needs a dated heading and a "Summary:" line in plain words, and every request goes into vault/requests/index.json.
 - Still waiting on your yes or no: slim the 37 older Desk cards that break the price limit, and add a preview picture for the site.
 - Next research the Desk suggests: the 1913 to 1970 history pass and a truly blind re-run of the odds (Round 26), and the next Malaysia questions (first jobs, youth unemployment, work in Singapore).
 

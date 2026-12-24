@@ -4,9 +4,11 @@ Usage: python3 -I tools/build_site.py <research_root>
 Each block is optional: a missing file leaves the block as null or {}.
 LEARN and ODDS merge every matching file so new rounds only add files.
 """
-import json, sys, pathlib
+import json, sys, pathlib, subprocess
 
 root = pathlib.Path(sys.argv[1])
+# the quarter log is rebuilt on every site build, so new work lands in its quarter by itself
+subprocess.run([sys.executable, "-I", str(root / "tools" / "build_quarters.py"), str(root)], check=True)
 page = root / "site" / "index.html"
 s = page.read_text()
 
@@ -39,6 +41,7 @@ blocks = [
     ("ODDS_DATA", "ODDS", merged(["site/r2_odds.json", "site/r3_odds.json", "site/dc_odds.json", "site/wif_odds.json", "site/r4_odds.json", "site/r5_odds.json"])),
     ("RULEBOOK_DATA", "RULEBOOK", load("site/rulebook.json")),
     ("LANDSCAPE_DATA", "LANDSCAPE", load("site/landscape.json")),
+    ("QUARTERS_DATA", "QUARTERS", load("quarters.json")),
 ]
 for marker, name, data in blocks:
     a, b = f"/* {marker}_START */", f"/* {marker}_END */"

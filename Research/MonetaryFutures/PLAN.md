@@ -1359,3 +1359,9 @@ Card fixes: R27-3 (0.9 is Bank Negara's last printed cover, August 2026), R27-5 
 Closed: BLK-001, 004, 005, 006, 007, 008, 010. Open: BLK-009 (China customs, December data due about 20 January 2027).
 Lessons: (1) A fund's product page lists a payout only after its pay date, so check the declaration, not the product page, before scoring. (2) Bank Negara moved its reserves data to data.bnm.gov.my in late November 2026, which also blocks the machine browser. (3) The browsing-chat return note works: a source read by eye, with page date and read time, is the quality the Desk needs.
 
+
+### Quarter log (2026-12-24): a quarter menu beside Desk and Landscape (Intelligence tab)
+Summary: A new Quarter page with a menu beside Landscape. Pick a quarter to see every request that came in, every round or update that went out, and every prediction scored or due in it.
+Request: REQ-014. Built by tools/build_quarters.py, which tools/build_site.py runs on every build. It reads only dated records: this Plan log (headings "### Title (YYYY-MM-DD)"), vault/requests/index.json (titles only, never the owner's verbatim words), round*/prereg.json (scores and due dates) and round3/scen.json. Output: quarters.json, injected into the site as QUARTERS, and ai/quarters.md in the AI pack.
+Rule for every later log entry: give it a dated heading and a "Summary:" line in plain words, and add the request to vault/requests/index.json. Then it lands in the right quarter on the next build with no other step. Older entries without a Summary line use vault/quarter_notes.json. The menu always shows the next quarter too, listing the predictions that fall due in it. A prediction scored early counts in the quarter it was scored.
+First view: 2026 Q4 has 14 requests in, 38 rounds and updates out, 61 predictions scored (Brier 0.127) and 24 due on 31 December still to score. 2027 Q1 has 30 predictions due.

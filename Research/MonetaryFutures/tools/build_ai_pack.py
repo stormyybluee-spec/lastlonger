@@ -156,6 +156,25 @@ write("ai/rulebook/glossary.md", "# Glossary (Fundamentals)\n\n" + "\n".join(f"-
 for c in land["chapters"]:
     write(f"ai/landscape/{c['id']}.md", chapter_md(c, "landscape"))
 
+# ---- quarter log (built by tools/build_quarters.py)
+qf = root / "quarters.json"
+if qf.exists():
+    QD = json.load(open(qf, encoding="utf-8"))
+    qmd = ["# Quarter log: what came in and what went out, by quarter",
+           f"Built {DATE} from the Desk's dated records (the Plan log, the request index and the scored predictions). Web page: {BASE}/#quarter . Owner requests are listed by title only."]
+    for q in reversed(QD["quarters"]):
+        sc = q["scored"]
+        qmd.append(f"## {q['label']} ({q['span']}){', coming next' if q['coming'] else ''}\n\n"
+                   f"Requests in: {len(q['inputs'])}. Rounds and updates out: {len(q['outputs'])}. Predictions scored: {sc['n']}"
+                   + (f", Brier {sc['brier']}" if sc['brier'] is not None else "") + f". Due in the quarter and not yet scored: {len(q['open_in_quarter'])}.")
+        if q["inputs"]:
+            qmd.append("### Inputs\n\n" + table(["Date", "Id", "Request", "Status"], [[r["date"], r["id"], r["title"], r["status"]] for r in q["inputs"]]))
+        if q["outputs"]:
+            qmd.append("### Outputs\n\n" + table(["Date", "Kind", "Title", "Summary"], [[o["date"], o["kind"] + (" (" + o["area"] + ")" if o["area"] else ""), o["title"], o["summary"]] for o in q["outputs"]]))
+        if q["open_in_quarter"]:
+            qmd.append("### Predictions due\n\n" + table(["Id", "Due", "Desk %", "Event"], [[x["id"], x["date"][:10], x["desk"], x["event"]] for x in q["open_in_quarter"]]))
+    write("ai/quarters.md", "\n\n".join(qmd) + "\n")
+
 # ---- intelligence
 cards = re.findall(r'\["([A-Z][a-z]-\d+N?)","(\w+)","([^"]+)","(\w+)",(\d+),"(H\d)"\]', page)
 clusters = dict(re.findall(r'(\w+): "([^"]+)"', re.search(r"const CLUSTERS = \{(.*?)\};", page, re.S).group(1)))
@@ -210,7 +229,7 @@ for lv in sorted(levels):
     ll.append(f"## Fundamentals: Rulebook Level {lv}, {levels[lv]['name']}\n\n" + (chapter_list(chs, "rulebook") or "- Empty for now."))
 ll.append("## Fundamentals: reference\n\n" + "\n".join(index_lines[2:5]))
 ll.append("## Intelligence: the Landscape (findings as one story)\n\n" + chapter_list(land["chapters"], "landscape"))
-ll.append("## Optional\n\n" + "\n".join(index_lines[6:]))
+ll.append("## Optional\n\n" + "\n".join(index_lines[6:] + ([f"- [Quarter log]({BASE}/ai/quarters.md): what came in and what went out, quarter by quarter"] if qf.exists() else [])))
 write("llms.txt", "\n\n".join(ll) + "\n")
 
 # ---- llms-full.txt
