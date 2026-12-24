@@ -4,13 +4,16 @@ Built 2026-12-24 from the Desk's dated records (the Plan log, the request index 
 
 ## 2027 Q1 (January to March 2027), coming next
 
-Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the quarter and not yet scored: 56.
+Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the quarter and not yet scored: 59.
 
 ### Predictions due
 
 | Id | Due | Desk % | Event |
 |---|---|---|---|
 | P32-09 | 2027-01-01 | 2 | Waymo announces 1 million paid rides a week before 1 January 2027. |
+| P34-01 | 2027-01-01 | 70 | Bitcoin ends 2026 below USD 50,000: the CF Benchmarks Bitcoin Real-Time Index, averaged over the 60 seconds before midnight New York time on 1 January 2027, is below 50,000 (Kalshi's year-end rule). |
+| P34-03 | 2027-01-01 | 1 | Any wallet that Arkham's Intel Explorer labels as belonging to Bitcoin's creator shows an outflow or swap before 1 January 2027, 00:00 New York time (Kalshi's rule). |
+| P34-04 | 2027-01-01 | 5 | Bitcoin trades below USD 40,000 on the CF Benchmarks Bitcoin Real-Time Index at any moment before 1 January 2027, 00:00 New York time (Kalshi's rule for KXBTCMINY-27JAN01-40000). |
 | P20-15 | 2027-01-10 | 70 | China keeps all six suspended export-control measures suspended beyond 10 January 2027, or revokes them |
 | P23-07 | 2027-01-10 | 80 | The US and China roll their truce again before 2027-01-11 |
 | P31-02 | 2027-01-10 | 88 | China's official gold reserves at the end of December 2026 are higher than the 78.94 million ounces reported for the end of November 2026. |
@@ -69,7 +72,7 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 
 ## 2026 Q4 (October to December 2026)
 
-Requests in: 22. Rounds and updates out: 48. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
+Requests in: 22. Rounds and updates out: 49. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
 
 ### Inputs
 
@@ -96,7 +99,7 @@ Requests in: 22. Rounds and updates out: 48. Predictions scored: 70, Brier 0.131
 | 2026-12-24 | REQ-019 | Who made Senator Warren the Banking chair, and can she do what an X post fears | done |
 | 2026-12-24 | REQ-020 | Show the odds on every card that needs it, then a round on the money clubs and their size | done |
 | 2026-12-24 | REQ-021 | Two video transcripts: China makes everything and buys nothing, and the top 100 breakthroughs of 2026 (productivity) | done |
-| 2026-12-24 | REQ-022 | Go deeper on the money clubs and their size, then check an interview with a co-inventor of the time-stamped chain of records (blockchain) | open |
+| 2026-12-24 | REQ-022 | Go deeper on the money clubs and their size, then check an interview with a co-inventor of the time-stamped chain of records (blockchain) | done |
 
 ### Outputs
 
@@ -150,6 +153,7 @@ Requests in: 22. Rounds and updates out: 48. Predictions scored: 70, Brier 0.131
 | 2026-12-24 | Round (Desk) | Round 31: The money clubs and their size: printers, millionaires, hidden money and who holds the votes | The owner asked for 10 to 20 deeper questions, some of them light-hearted, on global institutions against inner circles and the hidden links between them, with a focus on the size of the G7 money printers, China and Russia, and millionaire counts by... |
 | 2026-12-24 | Round (Desk) | Round 32: China makes everything and buys nothing, and the machines that make more: who buys the output? | The owner sent two video transcripts to take in: one on China's trade surplus, its weak home spending and the ways out of a surplus this big, and one listing the year's science and technology breakthroughs, as extra light on productivity and output. |
 | 2026-12-24 | Round (Desk) | Round 33: The money clubs, deeper: who owns the printers, who hides in the debt, and what gold says | The owner asked the Desk to go deeper on global institutions against inner circles, with some light-hearted questions, to keep the focus on the G7 money printers, China and Russia, and to add more on millionaires by country in US dollars. |
+| 2026-12-24 | Round (Desk) | Round 34: The time-stamping pioneer, checked: chains of records, Bitcoin as money, energy money, jobs and deepfakes | The owner sent a long video interview with Scott Stornetta, co-author with Stuart Haber of the 1991 time-stamping paper that Bitcoin's white paper cites, and asked the Desk to find related records and check the claims. |
 
 ### Predictions due
 

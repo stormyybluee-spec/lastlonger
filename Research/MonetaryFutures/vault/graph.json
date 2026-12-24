@@ -164,6 +164,12 @@
 "file": "round33"
 },
 {
+"id": "round34",
+"type": "round",
+"text": "Round 34 brief: the record keepers. Blockchain's first builders, money made of energy, and jobs in the age of AI",
+"file": "round34"
+},
+{
 "id": "round4",
 "type": "round",
 "text": "Round 4 Court (R4X): cross-examination and final rulings",
@@ -459,11 +465,21 @@
 {
 "id": "REQ-022",
 "type": "request",
-"text": "Go deeper on the money clubs and their size, then check an interview with a co-inventor of the time-stamped chain of records (blockchain). Asks: Ask 10 to 20 new and deeper questions, some light-hearted, on global institutions against inner circles and the hidden links between them, and answer them / Keep the focus on the big economies that move the most: the G7 money printers, China and Russia, not Malaysia / Go further on millionaires by country in US dollars: the US, UK, Australia, Japan, China, Russia, Singapore and others / Find related records for an interview with Scott Stornetta, co-author of the time-stamping papers cited in the Bitcoin white paper, and check its claims. Left out: ",
+"text": "Go deeper on the money clubs and their size, then check an interview with a co-inventor of the time-stamped chain of records (blockchain). Asks: Ask 10 to 20 new and deeper questions, some light-hearted, on global institutions against inner circles and the hidden links between them, and answer them / Keep the focus on the big economies that move the most: the G7 money printers, China and Russia, not Malaysia / Go further on millionaires by country in US dollars: the US, UK, Australia, Japan, China, Russia, Singapore and others / Find related records for an interview with Scott Stornetta, co-author of the time-stamping papers cited in the Bitcoin white paper, and check its claims. Left out: whether Russia counts the frozen money in its reserves (BLK-017) / Euroclear's own figures (BLK-011) and the London gold price (BLK-010) / the IMF's tables (BLK-013) and the World Economic Forum's own pages (BLK-016) / wider measures of China's local government company debt / the 1991, 1993 and 1997 time-stamping papers (behind paywalls) / an official text of the digital euro deal (BLK-029) and the Bank of Russia's digital ruble page (BLK-024) / the IMF's El Salvador releases (BLK-025), the 1921 newspaper page (BLK-026) and the St. Louis Fed note (BLK-028) / a primary source for the quote credited to Nvidia's chief executive / Bitcoin as a unit of account, and the speaker's product claims (not tested)",
 "file": "vault/requests/REQ-022.md",
 "date": "2026-12-24",
-"status": "open",
-"left_out": []
+"status": "done",
+"left_out": [
+"whether Russia counts the frozen money in its reserves (BLK-017)",
+"Euroclear's own figures (BLK-011) and the London gold price (BLK-010)",
+"the IMF's tables (BLK-013) and the World Economic Forum's own pages (BLK-016)",
+"wider measures of China's local government company debt",
+"the 1991, 1993 and 1997 time-stamping papers (behind paywalls)",
+"an official text of the digital euro deal (BLK-029) and the Bank of Russia's digital ruble page (BLK-024)",
+"the IMF's El Salvador releases (BLK-025), the 1921 newspaper page (BLK-026) and the St. Louis Fed note (BLK-028)",
+"a primary source for the quote credited to Nvidia's chief executive",
+"Bitcoin as a unit of account, and the speaker's product claims (not tested)"
+]
 },
 {
 "id": "SRC-004A",
@@ -19310,6 +19326,462 @@
 "as_of": "2026-12-24"
 },
 {
+"id": "R34A-01",
+"type": "claim",
+"text": "The white paper lists 8 references. Three are Haber and Stornetta papers: [3] 1991 (\"How to time-stamp a digital document\"), [4] 1993 with Bayer (\"Improving the efficiency and reliability of digital time-stamping\") and [5] 1997 (\"Secure names for bit-strings\"). [2] is the 1999 design by Massias, Avila and Quisquater for a time-stamping service. The speaker's \"a series of papers that we wrote as well as an implementation that one of our colleagues did\" fits 3 papers plus 1 design: 4 of 8 references are about time-stamping",
+"file": "round34/lanes/R34A-recordkeepers.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34A-02",
+"type": "claim",
+"text": "The white paper builds on the time-stamp server idea and says the earlier services worked by \"widely publishing the hash, such as in a newspaper or Usenet post\", citing [2] to [5]. Bitcoin replaced the newspaper with proof of work",
+"file": "round34/lanes/R34A-recordkeepers.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34A-03",
+"type": "claim",
+"text": "US Patent 5,136,647 (Haber and Stornetta, assigned to Bell Communications Research, filed 2 August 1990, granted 4 August 1992) links each receipt \"to other contemporary receipts\" to fix a document's place in time, and in another version picks the witnessing agencies \"by means of random selection based upon a unique seed\" taken from the document's hash. This backs the speaker's account of linking records and of having many witnesses",
+"file": "round34/lanes/R34A-recordkeepers.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34A-04",
+"type": "claim",
+"text": "Grouping events into blocks with Merkle trees came before Bitcoin: the white paper cites [7] Merkle (1980), [2] Massias and others and [5] Haber and Stornetta for \"Transactions Hashed in a Merkle Tree\"",
+"file": "round34/lanes/R34A-recordkeepers.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34A-05",
+"type": "claim",
+"text": "The 21 million cap is the creator's own design, announced on 8 January 2009 with the release of version 0.1: \"Total circulation will be 21,000,000 coins\", handed out to nodes that make blocks, \"cut in half every 4 years\"",
+"file": "round34/lanes/R34A-recordkeepers.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34A-06",
+"type": "claim",
+"text": "The speaker says the creator \"wanted an inflation resistant currency\" because governments are tempted to print money. The creator's post of 11 February 2009 says the same: \"The central bank must be trusted not to debase the currency, but the history of fiat currencies is full of breaches of that trust.\"",
+"file": "round34/lanes/R34A-recordkeepers.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34A-07",
+"type": "claim",
+"text": "At the newest block, 981,431 (2026-12-24 12:31 UTC), the issue schedule gives 20,129,475 coins, so 870,525 are left to mine (4.1% of 21 million). The schedule passed 20 million coins with block 939,999, mined on 2026-03-09 13:22 UTC. The first block's note reads \"The Times 03/Jan/2009 Chancellor on brink of second bailout for banks\"",
+"file": "round34/lanes/R34A-recordkeepers.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34A-08",
+"type": "claim",
+"text": "Blocks came every 597.8 seconds on average from block 840,000 (2024-04-20) to block 981,431. At that pace the next halving (block 1,050,000, 68,569 blocks away) falls near 11 April 2028, and near 13 April 2028 at exactly 10 minutes",
+"file": "round34/lanes/R34A-recordkeepers.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34A-09",
+"type": "claim",
+"text": "Executive Order 14233 says \"The Bitcoin protocol permanently caps the total supply of bitcoin (BTC) at 21 million coins\". The cap is a consensus rule in the software. Commentary from the industry agrees it could be changed in theory but only with near-universal agreement of node operators, which makes \"permanently\" a strong word rather than a law of nature",
+"file": "round34/lanes/R34A-recordkeepers.md",
+"status": "plausible",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34A-10",
+"type": "claim",
+"text": "The video's YouTube title (in Chinese) is about a quantum threat crashing Bitcoin, on the channel of the show's co-host. The transcript the owner sent never mentions quantum computing. The title promises more than the interview covers",
+"file": "round34/lanes/R34A-recordkeepers.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34A-11",
+"type": "claim",
+"text": "The speaker leads SureMark Digital (CEO in most profiles, chairman in one), which issues cryptographic identity credentials against deepfakes and launched a product for wealth managers in September 2025 (search results, company and event pages not opened)",
+"file": "round34/lanes/R34A-recordkeepers.md",
+"status": "plausible",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34A-12",
+"type": "claim",
+"text": "NIST's draft plan for the move to quantum-safe methods marks ECDSA at 112 bits \"Deprecated after 2030\" and every ECDSA strength \"Disallowed after 2035\" for US federal systems. Bitcoin signs with ECDSA and Schnorr on the secp256k1 curve, which a large quantum computer could break",
+"file": "round34/lanes/R34A-recordkeepers.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34A-13",
+"type": "claim",
+"text": "BIP-360, a proposal for quantum-safe Bitcoin outputs, was merged into the proposals list in February 2026 as a draft. A co-author estimated a full move would take about seven years. A companion draft deals with coins in old addresses that a quantum computer could take (search results)",
+"file": "round34/lanes/R34A-recordkeepers.md",
+"status": "plausible",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34A-14",
+"type": "claim",
+"text": "Kalshi on 24 December 2026: \"Will Satoshi move any Bitcoin by 2027?\" bid 0.01, ask 0.03, last 0.03 (volume about 4.6 million contracts). \"Will Satoshi move any Bitcoin before 2028?\" bid 0.31, ask 0.41, last 0.31 (volume about 28,000, a thin market). The rule counts any outflow from wallets that Arkham labels as the creator's",
+"file": "round34/lanes/R34A-recordkeepers.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34A-15",
+"type": "claim",
+"text": "The speaker says a proof of stake system \"could have been initiated from the start\". This is an opinion. The 1990 patent shows the random choice of witnesses already existed, but stake systems also decide who may write the next block by how many coins a holder locks up, which the 1990 design did not do",
+"file": "round34/lanes/R34A-recordkeepers.md",
+"status": "plausible",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34A-16",
+"type": "claim",
+"text": "Ethereum's move to proof of stake on 15 September 2022 cut its energy use by an estimated 99.95% (the project's own estimate, search results)",
+"file": "round34/lanes/R34A-recordkeepers.md",
+"status": "plausible",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34B-01",
+"type": "claim",
+"text": "Bitcoin's daily close on Coinbase: 87,497.94 on 31 December 2025, highest 2026 close 96,955.16 on 14 January, lowest 43,021.46 on 5 December, and 47,002.85 on 23 December 2026 (prices in USD). Change in 2026: minus 46.3%. High close to low close: minus 55.6%",
+"file": "round34/lanes/R34B-money.md",
+"status": "confirmed",
+"as_of": "2026-12-23"
+},
+{
+"id": "R34B-02",
+"type": "claim",
+"text": "Typical daily move in 2026 (standard deviation of daily log changes): Bitcoin 2.64% over 357 days, gold in USD 1.82% over 241 trading days (Bank of Russia prices from Round 33). Bitcoin trades every day and gold only on working days, so per year the swings are about 50.4% for Bitcoin and 28.8% for gold. Bitcoin moved 5% or more on 23 days. Gold also fell, from 4,337.0 to 3,619.1 (minus 16.6%), so neither was a stable store this year, but Bitcoin swung far more",
+"file": "round34/lanes/R34B-money.md",
+"status": "confirmed",
+"as_of": "2026-12-23"
+},
+{
+"id": "R34B-03",
+"type": "claim",
+"text": "Kalshi's buckets for Bitcoin at 1 January 2027 (CF Benchmarks index, 60-second average before midnight New York time): the most likely bucket is 45,000 to 49,999.99 (bid 0.414, ask 0.416). Summing bucket mid prices below 50,000 gives about 0.59, and all buckets sum to 0.98. Kalshi's 2026 high markets price USD 100,000 or more at bid 0.00, ask 0.01",
+"file": "round34/lanes/R34B-money.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34B-04",
+"type": "claim",
+"text": "Executive Order 14233 (6 March 2025) set up a Strategic Bitcoin Reserve from coins the government forfeited. Coins placed in it \"shall not be sold\" and are kept as reserve assets",
+"file": "round34/lanes/R34B-money.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34B-05",
+"type": "claim",
+"text": "El Salvador changed its Bitcoin law in January 2025 under an IMF loan deal: accepting Bitcoin became voluntary and taxes are paid in US dollars only. The IMF later urged an end to its legal tender status (search results of IMF press releases 24/485 and 25/043, imf.org refused the download)",
+"file": "round34/lanes/R34B-money.md",
+"status": "plausible",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34B-06",
+"type": "claim",
+"text": "Chainalysis (a blockchain tracing firm) says illicit crypto addresses received \"at least $154 billion in 2025\", 162% more than in 2024, driven by sanctioned entities. The illicit share of traced volume \"remains below 1%\". Stablecoins carry 84% of illicit volume",
+"file": "round34/lanes/R34B-money.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34B-07",
+"type": "claim",
+"text": "The US Treasury's 2024 National Money Laundering Risk Assessment: \"the use of virtual assets for money laundering remains far below that of fiat currency\"",
+"file": "round34/lanes/R34B-money.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34B-08",
+"type": "claim",
+"text": "The Treasury sanctioned the Grinex exchange and the issuer of \"the A7A5 token, a ruble-backed digital asset\" on 14 August 2025, saying Grinex had moved \"billions of dollars\" in crypto after its predecessor Garantex was shut. DefiLlama still lists 578.8 million roubles of A7A5 in circulation on 24 December 2026",
+"file": "round34/lanes/R34B-money.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34B-09",
+"type": "claim",
+"text": "Verdict on the speaker's \"a very small percentage\": supported as a share of all crypto use (R34B-06, R34B-07), but incomplete. The amount reached a record in 2025, sanctions evasion grew fastest, and the main vehicle was dollar and rouble stablecoins rather than Bitcoin",
+"file": "round34/lanes/R34B-money.md",
+"status": "plausible",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34B-10",
+"type": "claim",
+"text": "Stablecoins pegged to the US dollar: 280.20 billion in 369 coins (sum of coins, DefiLlama, 24 December 2026). Tether 169.49 billion and USD Coin 68.65 billion, 85% together. The chart total was 201.88 billion on 1 January 2025, 302.40 on 31 December 2025, peaked at 312.26 on 17 May 2026 and was 278.19 on 24 December 2026: minus 8.0% in 2026",
+"file": "round34/lanes/R34B-money.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34B-11",
+"type": "claim",
+"text": "US M2 money was USD 23,623.4 billion in November 2026 (seasonally adjusted, H.6 released 22 December 2026). Dollar stablecoins (278.19 billion) equal about 1.2% of it",
+"file": "round34/lanes/R34B-money.md",
+"status": "confirmed",
+"as_of": "2026-11-30"
+},
+{
+"id": "R34B-12",
+"type": "claim",
+"text": "The BIS says stablecoins \"fall short of requirements to be the mainstay of the monetary system\" when tested for singleness (one coin is always worth one unit), elasticity (supply can grow when the economy needs it) and integrity (keeping crime out), and that they \"have been the go-to choice for illicit use\". Set against the speaker's \"third inning, maybe fourth inning\", stablecoins are far from replacing bank money",
+"file": "round34/lanes/R34B-money.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34B-13",
+"type": "claim",
+"text": "The GENIUS Act (Public Law 119-27, approved 18 July 2025) requires stablecoin issuers to hold reserves at least one to one in cash, deposits and short Treasury bills (\"93 days or less\"), and bars them from paying holders \"any form of interest or yield\"",
+"file": "round34/lanes/R34B-money.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34B-14",
+"type": "claim",
+"text": "Executive Order 14178 (signed 23 January 2025, published 31 January 2025): \"agencies are hereby prohibited from undertaking any action to establish, issue, or promote CBDCs\" in the US or abroad",
+"file": "round34/lanes/R34B-money.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34B-15",
+"type": "claim",
+"text": "BIS survey of 2024: \"Of the 93 central banks surveyed, 91% (85) were exploring either a retail CBDC, a wholesale CBDC or both\", and more than one in three had sped up the work because of stablecoins",
+"file": "round34/lanes/R34B-money.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34B-16",
+"type": "claim",
+"text": "China: a new e-CNY framework started on 1 January 2026, moving it \"from the digital cash era\" to the era of digital deposit money. Bank wallet balances earn interest under the deposit rate rules and count toward reserve requirements. To the end of November 2025 the e-CNY handled 3.48 billion transactions worth 16.7 trillion yuan, with 230 million personal wallets. On the mBridge platform, 4,047 payments worth 387.2 billion yuan were made, about 95.3% of them in e-CNY",
+"file": "round34/lanes/R34B-money.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34B-17",
+"type": "claim",
+"text": "Russia: the digital ruble began mass use on 1 September 2026 at the 12 largest banks and large retailers, with smaller banks and shops to follow in 2027 and 2028 (Russian-language search results, cbr.ru refused the download)",
+"file": "round34/lanes/R34B-money.md",
+"status": "plausible",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34B-18",
+"type": "claim",
+"text": "The ECB (30 October 2025): if EU law is in place during 2026, \"a pilot exercise could start in 2027\" and the Eurosystem should be ready for a first issue of the digital euro during 2029. It put costs at about EUR 1.3 billion up to issue and about EUR 320 million a year after",
+"file": "round34/lanes/R34B-money.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34B-19",
+"type": "claim",
+"text": "EU lawmakers reached a provisional deal on the digital euro law on 10 December 2026, after a Parliament committee vote of 43 to 14 in June 2026. Formal adoption is still pending (search results, eur-lex refused the download, BLK-029)",
+"file": "round34/lanes/R34B-money.md",
+"status": "unverified",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34C-01",
+"type": "claim",
+"text": "Household electricity in euros per kWh (Eurostat nrg_pc_204, homes using 2,500 to 4,999 kWh a year, all taxes): EU 0.2832 in the first half of 2026, after 0.2896 in the second half of 2025. Germany 0.3618, France 0.2485, Denmark 0.2375 (Denmark's peak was 0.5871 in the second half of 2022). Data updated 19 October 2026",
+"file": "round34/lanes/R34C-energy.md",
+"status": "confirmed",
+"as_of": "2026-06-30"
+},
+{
+"id": "R34C-02",
+"type": "claim",
+"text": "EU consumer price index, annual average, 2015 = 100 (Eurostat prc_hicp_aind): all items 87.41 in 2007 and 132.86 in 2025 (plus 52.0%). Electricity 73.64 in 2007 and 157.40 in 2025 (plus 113.7%). So electricity rose about 41% faster than prices in general. From 2020 to 2022 alone, electricity rose 44.3% while all items rose 12.3%. Germany: electricity plus 101.2%, all items plus 48.2% (2007 to 2025)",
+"file": "round34/lanes/R34C-energy.md",
+"status": "confirmed",
+"as_of": "2025-12-31"
+},
+{
+"id": "R34C-03",
+"type": "claim",
+"text": "Verdict on \"a very nice gradually deflationary currency\". If it means energy gets cheaper over time, EU households saw the reverse (R34C-02). If it means a kilowatt hour buys gradually more goods, the long run fits (goods priced in household kWh fell about 29% from 2007 to 2025), but the path was a jump, not a glide. Under either reading the word \"gradually\" fails on this record",
+"file": "round34/lanes/R34C-energy.md",
+"status": "refuted (the gradual part, under either reading)",
+"as_of": "2025-12-31"
+},
+{
+"id": "R34C-04",
+"type": "claim",
+"text": "German day-ahead power prices (SMARD, bidding zone Germany and Luxembourg, EUR per MWh), 8,615 hours from 1 January to 25 December 2026 (UTC): 462 hours below zero (5.4%) and 504 at or below zero. Lowest minus 499.00 on 1 May at 11:00 UTC (a public holiday, when demand is low), highest 936.87 on 3 December at 15:00 UTC. Mean 131.54, median 126.19. Most negative hours fell in April (123), May (77) and July (79)",
+"file": "round34/lanes/R34C-energy.md",
+"status": "confirmed",
+"as_of": "2026-12-25"
+},
+{
+"id": "R34C-05",
+"type": "claim",
+"text": "A kilowatt hour has no single value: the same German megawatt hour spanned 1,435.87 euros in one year (R34C-04), and the energy is worth much more where and when it is scarce. The speaker's plan (\"energy to be delivered at a given location at a given time\") would need many kinds of kilowatt hour, more like many currencies than one",
+"file": "round34/lanes/R34C-energy.md",
+"status": "plausible",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34C-06",
+"type": "claim",
+"text": "Henry Ford proposed an \"energy currency\" in December 1921 to replace gold, tied to power from the Muscle Shoals dam (reported in the New-York Tribune of 4 December 1921). Thomas Edison backed paying for the dam with currency instead of bonds. Ford withdrew his Muscle Shoals offer in 1924 and the currency was never issued (search results, the Library of Congress pages showed a challenge page)",
+"file": "round34/lanes/R34C-energy.md",
+"status": "plausible",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34C-07",
+"type": "claim",
+"text": "The Technocracy movement (from 1932 and 1933) proposed \"energy certificates\" that would measure money in units of energy used. They were never adopted, and the movement faded after 1933 (search results, including a scanned pamphlet on archive.org)",
+"file": "round34/lanes/R34C-energy.md",
+"status": "plausible",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34C-08",
+"type": "claim",
+"text": "The speaker says Iran \"decided to just burn the oil and use it to mine Bitcoin\". Persian-language news in search results reports that Iran's share of world mining was about 4 to 8% at its peak and under 1.5% by 2025, run mostly on cheap subsidised electricity from gas, with a large unlicensed part blamed for blackouts. Licensed miners had to sell coins to the central bank, which used them to pay for imports under sanctions. The point (energy that cannot be exported turned into money) holds, the detail (\"burn the oil\") is loose",
+"file": "round34/lanes/R34C-energy.md",
+"status": "plausible",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34C-09",
+"type": "claim",
+"text": "The host credits Nvidia's chief executive with saying that Bitcoin \"converts surplus energy into a transferable economic asset\". The Desk found this line only on crypto news sites and exchange news feeds, with no video, transcript or company page. It may be a paraphrase of a longer answer",
+"file": "round34/lanes/R34C-energy.md",
+"status": "unverified",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34C-10",
+"type": "claim",
+"text": "The Cambridge Centre for Alternative Finance (April 2025) put Bitcoin's electricity use at about 138 TWh a year, about 0.5% of world electricity, with 52.4% from sustainable sources (renewables and nuclear). A later news item put it near 190 TWh a year by late 2025 (unverified)",
+"file": "round34/lanes/R34C-energy.md",
+"status": "plausible",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34D-01",
+"type": "claim",
+"text": "US gainful workers aged 10 and over (Census 1943, Part II, Table 8): 29,073,233 in 1900, 37,370,794 in 1910, 42,433,535 in 1920, 48,829,920 in 1930. Farmers (owners and tenants) 6,132,380 in 1910, 6,387,360 in 1920 and 6,012,012 in 1930. Farm labourers 4,969,086 in 1920 and 4,392,764 in 1930",
+"file": "round34/lanes/R34D-jobs.md",
+"status": "confirmed",
+"as_of": "1930"
+},
+{
+"id": "R34D-02",
+"type": "claim",
+"text": "Telephone operators in the US (Women's Bureau Bulletin 218, 1947): 19,158 in 1900, 97,893 in 1910, 190,160 in 1920, 248,884 in 1930 and 208,319 in 1940. Women were 178,379 of the 1920 total (94%)",
+"file": "round34/lanes/R34D-jobs.md",
+"status": "confirmed",
+"as_of": "1940"
+},
+{
+"id": "R34D-03",
+"type": "claim",
+"text": "Verdict on \"there were more people employed as switchboard operators in the 1920s than any other position\": refuted. In 1920 operators were 0.45% of workers (190,160 of 42,433,535), and farmers alone were 33.6 times as many. Even in 1930, at their peak, operators were 0.51% of workers. The host's guess, farming, was right",
+"file": "round34/lanes/R34D-jobs.md",
+"status": "refuted",
+"as_of": "1930"
+},
+{
+"id": "R34D-04",
+"type": "claim",
+"text": "Today: O*NET lists 35,400 switchboard operators (including answering service, 2025, median pay 18.57 US dollars an hour, 3,100 openings expected 2025 to 2035) and 3,500 telephone operators (200 openings), both marked \"Decline\". The total of 38,900 is about 84% below the 1930 peak: small, not zero",
+"file": "round34/lanes/R34D-jobs.md",
+"status": "confirmed",
+"as_of": "2025"
+},
+{
+"id": "R34D-05",
+"type": "claim",
+"text": "Stanford Digital Economy Lab (revised August 2026, payroll data to June 2026): \"We find no evidence of widespread, economy-wide job displacement.\" But employment of workers in their early twenties in the jobs most exposed to AI is 19% below its earlier trend, mostly through fewer hires",
+"file": "round34/lanes/R34D-jobs.md",
+"status": "confirmed",
+"as_of": "2026-06-30"
+},
+{
+"id": "R34D-06",
+"type": "claim",
+"text": "New York Fed survey of firms in its region (September 2026): more than 60% of service firms and about half of manufacturers use AI, up from 40% and 26% a year earlier. \"Only 4 percent of service firms reported laying off workers in response to AI over the past six months\" (1% a year earlier) and no manufacturers did. About 15% of service firms hired fewer people because of AI. Firms were far more likely to retrain workers than to replace them",
+"file": "round34/lanes/R34D-jobs.md",
+"status": "confirmed",
+"as_of": "2026-09"
+},
+{
+"id": "R34D-07",
+"type": "claim",
+"text": "ILO Working Paper 140 (20 May 2025): \"Globally, one in four workers are in an occupation with some GenAI exposure\", and 3.3% of world jobs fall in the highest exposure group (more for women than for men)",
+"file": "round34/lanes/R34D-jobs.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34D-08",
+"type": "claim",
+"text": "St. Louis Fed economists (August 2025) found that occupations more exposed to AI saw larger rises in unemployment from 2022 to 2025, with a correlation of about 0.47 (search results, the site failed to load)",
+"file": "round34/lanes/R34D-jobs.md",
+"status": "plausible",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34D-09",
+"type": "claim",
+"text": "Maddison Project Database 2023, world: GDP per person (in the database's fixed international dollars) 1,127.7 in 1820 and 16,676.7 in 2022 (times 14.8). Population 1,042,017 thousand and 7,802,034 thousand (times 7.49). Total output therefore grew about 110.7 times. The speaker's \"100 times the goods and services\" over \"a couple of hundred years\" fits the total but not the amount per person",
+"file": "round34/lanes/R34D-jobs.md",
+"status": "confirmed",
+"as_of": "2022"
+},
+{
+"id": "R34D-10",
+"type": "claim",
+"text": "Adam Smith, The Wealth of Nations (1776), Book I, chapter XI: the desire of food is limited by \"the narrow capacity of the human stomach\", but the desire for comforts of building, dress and furniture \"seems to have no limit or certain boundary\". 1776 is 250 years before 2026, as the speaker says",
+"file": "round34/lanes/R34D-jobs.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R34D-11",
+"type": "claim",
+"text": "Hong Kong government reply to a legislator (26 June 2024): in January 2024 a fraudster impersonated the chief financial officer of a firm's UK head office in a pre-recorded video conference made with deepfake tools. The employee paid into five local bank accounts and lost about HK$200 million (about 25.6 million US dollars at the HK$7.8 peg). Police counted three deepfake fraud cases up to 31 May 2024",
+"file": "round34/lanes/R34D-jobs.md",
+"status": "confirmed",
+"as_of": "2024-05-31"
+},
+{
+"id": "R34D-12",
+"type": "claim",
+"text": "The speaker's answer to deepfakes is a cryptographic credential from the speaker's own company (SureMark). The idea (sign the real thing at the source, so fakes lack a valid signature) follows from the time-stamping work in R34A, but the Desk tested no product claim",
+"file": "round34/lanes/R34D-jobs.md",
+"status": "plausible",
+"as_of": "2026-12-24"
+},
+{
 "id": "R4A-01",
 "type": "claim",
 "text": "COFER Q2 2026 allocated shares: USD 56.70%, EUR 20.60%, JPY 4.96%, GBP 4.57%, CAD 2.47%, AUD 2.25%, CNY 2.11%, CHF 0.27%, other 6.06%. Total FX reserves $13.2T. USD was 70.8% in 2000",
@@ -29206,6 +29678,110 @@
 "status": "open"
 },
 {
+"id": "P34-01",
+"type": "prediction",
+"text": "Bitcoin ends 2026 below USD 50,000: the CF Benchmarks Bitcoin Real-Time Index, averaged over the 60 seconds before midnight New York time on 1 January 2027, is below 50,000 (Kalshi's year-end rule).",
+"file": "round34/prereg.json",
+"date": "2027-01-01",
+"status": "open"
+},
+{
+"id": "P34-02",
+"type": "prediction",
+"text": "Any wallet that Arkham's Intel Explorer labels as belonging to Bitcoin's creator shows an outflow or swap before 1 January 2028, 00:00 New York time (Kalshi's rule).",
+"file": "round34/prereg.json",
+"date": "2028-01-01",
+"status": "open"
+},
+{
+"id": "P34-03",
+"type": "prediction",
+"text": "Any wallet that Arkham's Intel Explorer labels as belonging to Bitcoin's creator shows an outflow or swap before 1 January 2027, 00:00 New York time (Kalshi's rule).",
+"file": "round34/prereg.json",
+"date": "2027-01-01",
+"status": "open"
+},
+{
+"id": "P34-04",
+"type": "prediction",
+"text": "Bitcoin trades below USD 40,000 on the CF Benchmarks Bitcoin Real-Time Index at any moment before 1 January 2027, 00:00 New York time (Kalshi's rule for KXBTCMINY-27JAN01-40000).",
+"file": "round34/prereg.json",
+"date": "2027-01-01",
+"status": "open"
+},
+{
+"id": "P34-05",
+"type": "prediction",
+"text": "Tether (USDT) still holds more than half of all dollar stablecoins on 30 June 2027 (DefiLlama).",
+"file": "round34/prereg.json",
+"date": "2027-07-01",
+"status": "open"
+},
+{
+"id": "P34-06",
+"type": "prediction",
+"text": "The EU regulation on the digital euro is published in the Official Journal of the European Union by 31 December 2027.",
+"file": "round34/prereg.json",
+"date": "2027-12-31",
+"status": "open"
+},
+{
+"id": "P34-07",
+"type": "prediction",
+"text": "Germany's day-ahead power price (SMARD, bidding zone Germany and Luxembourg, hourly series 4169) is below zero in at least 400 hours of calendar year 2027 (UTC).",
+"file": "round34/prereg.json",
+"date": "2028-01-01",
+"status": "open"
+},
+{
+"id": "P34-08",
+"type": "prediction",
+"text": "Eurostat's EU household electricity price for the second half of 2026 (nrg_pc_204, 2,500 to 4,999 kWh, all taxes) is below 0.2896 euros per kWh, the value for the second half of 2025.",
+"file": "round34/prereg.json",
+"date": "2027-05-31",
+"status": "open"
+},
+{
+"id": "P34-09",
+"type": "prediction",
+"text": "A quantum-safe output type (BIP-360 or any other) is active on Bitcoin's main network by 31 December 2027.",
+"file": "round34/prereg.json",
+"date": "2027-12-31",
+"status": "open"
+},
+{
+"id": "P34-10",
+"type": "prediction",
+"text": "The next O*NET employment figure for switchboard operators (43-2011.00) is below 35,400.",
+"file": "round34/prereg.json",
+"date": "2027-12-31",
+"status": "open"
+},
+{
+"id": "P34-11",
+"type": "prediction",
+"text": "In the New York Fed's 2027 regional business survey on AI (Liberty Street Economics), at least 8% of service firms say they laid off workers because of AI.",
+"file": "round34/prereg.json",
+"date": "2027-10-31",
+"status": "open"
+},
+{
+"id": "P34-12",
+"type": "prediction",
+"text": "The US government announces that it bought Bitcoin (not seized or forfeited) for the Strategic Bitcoin Reserve by 31 December 2027.",
+"file": "round34/prereg.json",
+"date": "2027-12-31",
+"status": "open"
+},
+{
+"id": "P34-13",
+"type": "prediction",
+"text": "Bitcoin block 1,050,000 (the next halving) is mined before 1 May 2028, 00:00 UTC (block timestamp).",
+"file": "round34/prereg.json",
+"date": "2028-05-01",
+"status": "open"
+},
+{
 "id": "P5-01",
 "type": "prediction",
 "text": "FOMC holds the target range at 3.75% to 4.00%",
@@ -34323,6 +34899,78 @@
 "plan_version": "6.0"
 },
 {
+"id": "D-34-01",
+"type": "decision",
+"text": "The Desk reads scanned records (the 1943 census table, the 1947 Women's Bureau bulletin, the 1990 patent) from page images, and checks every table reading against the table's own totals before using it. Why: A first reading at low resolution gave 4,969,088 farm labourers for 1920. Farmers, farm managers and farm labourers did not add up to the printed Agriculture line. A 400 dots per inch image showed 4,969,086, and the rows then added up exactly for 1910, 1920 and 1930. A sum check catches a misread digit that a second look can miss",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-34-02",
+"type": "decision",
+"text": "When a site refuses or fails, the Desk reads the same record from another official publisher (govinfo.gov for the Federal Register, SMARD for Energy-Charts, Blockstream's block data for a block explorer's count) and does not retry the refusing site. Why: Twelve sites refused or failed this round (BLK-018 to BLK-029). Four had an official twin with the same record. A second publisher of the same official text is not a trick around a block (PLAN 8.7). The others rest on search results and are marked",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-34-03",
+"type": "decision",
+"text": "Kalshi is read through its public data service one series at a time, with a pause after a 429 reply. A series that returns no markets is dropped, not saved as a record. Why: One call got 429 (too many requests). After a 12 second pause the same call answered, with no markets. Three series (El Salvador, countries buying Bitcoin, stablecoin yield) returned no open markets. Empty files would add checksums without evidence",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-34-04",
+"type": "decision",
+"text": "The Hong Kong deepfake case names the victim only as the official record does (a firm's UK head office), and a firm name written from memory was removed from the brief and the plan. Why: The government's reply to a legislator does not name the firm. A name that no saved record carries should not appear in the Desk's files",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-34-05",
+"type": "decision",
+"text": "The speaker's business interest (identity credentials, and a call for partners in a kilowatt hour currency) is stated once, neutrally, and no product claim is graded. Why: The speaker's answers on deepfakes and energy money point to the speaker's own projects. Readers should know this, but the facts were checked the same way either way, and a product test is outside this round",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-34-06",
+"type": "decision",
+"text": "A quote credited to a public figure that appears only on crypto news sites and exchange news feeds, with no video, transcript or company page, is marked unverified and is not graded as said. Why: The line credited to Nvidia's chief executive about surplus energy appears in the same words on several feeds that copy each other. Copies are one source, not several",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-34-07",
+"type": "decision",
+"text": "Question 17 (the quantum threat) was added during collection, because the video's Chinese title is about it and the interview never mentions it. Why: Readers who found the video by its title would expect an answer. The Desk answered it from NIST's draft plan, the Bitcoin proposals list (search results) and Kalshi",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-34-08",
+"type": "decision",
+"text": "P34-05 tracks Tether's share of dollar stablecoins rather than the stablecoin total, because P28-06 already tracks the total. Why: Two predictions on the same event would count one call twice in the scorecard",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
+"id": "D-34-09",
+"type": "decision",
+"text": "The round keeps its large PDFs (the white paper, the 1943 census part, the 1947 bulletin, NIST's draft plan, the Treasury's review and the patent) in round34/records, about 41 MB in all. Why: Checksums in INDEX.json need the original files, and page images were read from them. Round 31 kept 38 MB the same way",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "6.0"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -34457,6 +35105,102 @@
 "file": "vault/blocked.jsonl",
 "status": "waiting on owner",
 "url": "https://cbr.ru/faq/w_fin_sector and https://cbr.ru/StaticHtml/File/105133/mra_m.pdf"
+},
+{
+"id": "BLK-018",
+"type": "blocked_source",
+"text": "The YouTube page of the interview (description, upload date, channel details). The oEmbed reply and the transcript the owner sent",
+"file": "vault/blocked.jsonl",
+"status": "closed: the oEmbed reply gave the title and channel",
+"url": "https://www.youtube.com/watch?v=RYs_mEQ5ZX4"
+},
+{
+"id": "BLK-019",
+"type": "blocked_source",
+"text": "The Federal Register's plain text of Executive Order 14178. The same order from govinfo.gov, the Government Publishing Office's official copy",
+"file": "vault/blocked.jsonl",
+"status": "closed: the same text read from govinfo.gov",
+"url": "https://www.federalregister.gov/documents/full_text/text/2025/01/31/2025-02123.txt"
+},
+{
+"id": "BLK-020",
+"type": "blocked_source",
+"text": "US average retail electricity prices by state (Electric Power Monthly, table 5.3). None used. The card uses Eurostat's EU prices",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://www.eia.gov/electricity/monthly/xls/table_5_03.xlsx"
+},
+{
+"id": "BLK-021",
+"type": "blocked_source",
+"text": "A block explorer's count of Bitcoin in circulation. The issue schedule computed from Blockstream's block data (block 981,431)",
+"file": "vault/blocked.jsonl",
+"status": "closed: the schedule from Blockstream's block data",
+"url": "https://blockchain.info/q/totalbc"
+},
+{
+"id": "BLK-022",
+"type": "blocked_source",
+"text": "Fraunhofer's Energy-Charts service for German day-ahead prices. SMARD, the German regulator's data site, with the same day-ahead series",
+"file": "vault/blocked.jsonl",
+"status": "closed: the same series read from SMARD",
+"url": "https://api.energy-charts.info/price?bzn=DE-LU&start=2026-01-01&end=2026-12-23"
+},
+{
+"id": "BLK-023",
+"type": "blocked_source",
+"text": "FRED's series for the US average price of electricity per kWh. None used. The card uses Eurostat's EU prices",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=APU000072610"
+},
+{
+"id": "BLK-024",
+"type": "blocked_source",
+"text": "The Bank of Russia's own news on the digital ruble's mass launch. Russian-language search results",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://cbr.ru/press/event?id=32802"
+},
+{
+"id": "BLK-025",
+"type": "blocked_source",
+"text": "The IMF's press release on El Salvador's loan and its Bitcoin terms. Search results of the IMF's press releases 24/485 and 25/043",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://www.imf.org/en/news/articles/2025/02/26/pr25043-el-salvador-imf-approves-new-40-month-us1-bn-eff-arr"
+},
+{
+"id": "BLK-026",
+"type": "blocked_source",
+"text": "The Library of Congress scan of the New-York Tribune of 4 December 1921 (Ford's energy currency). Search results and later retellings",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://chroniclingamerica.loc.gov/lccn/sn83030214/1921-12-04/ed-1/seq-1/ocr.txt"
+},
+{
+"id": "BLK-027",
+"type": "blocked_source",
+"text": "The IEA's report on energy and AI. None used. The card uses the Cambridge estimate from search results",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://www.iea.org/reports/energy-and-ai/executive-summary"
+},
+{
+"id": "BLK-028",
+"type": "blocked_source",
+"text": "A St. Louis Fed note on young workers, and the bank's notes on AI exposure and unemployment. Search results of the August 2025 note",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://www.stlouisfed.org/on-the-economy/2026/jun/how-shifts-labor-supply-demand-shape-outcomes-young-workers"
+},
+{
+"id": "BLK-029",
+"type": "blocked_source",
+"text": "EUR-Lex, the EU's law site (the crypto-asset regulation and the digital euro file). News reports in search results",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114"
 },
 {
 "id": "plan-5.4",
@@ -34620,6 +35364,11 @@
 "from": "REQ-022",
 "rel": "fed",
 "to": "round33"
+},
+{
+"from": "REQ-022",
+"rel": "fed",
+"to": "round34"
 },
 {
 "from": "REQ-004",
@@ -46192,6 +46941,291 @@
 "to": "round33"
 },
 {
+"from": "R34A-01",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34A-02",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34A-03",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34A-04",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34A-05",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34A-06",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34A-07",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34A-08",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34A-09",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34A-10",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34A-11",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34A-12",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34A-13",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34A-14",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34A-15",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34A-16",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34B-01",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34B-02",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34B-03",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34B-04",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34B-05",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34B-06",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34B-07",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34B-08",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34B-09",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34B-10",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34B-11",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34B-12",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34B-13",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34B-14",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34B-15",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34B-16",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34B-17",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34B-18",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34B-19",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34C-01",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34C-02",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34C-03",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34C-04",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34C-05",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34C-06",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34C-07",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34C-08",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34C-09",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34C-10",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34D-01",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34D-02",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34D-03",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34D-04",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34D-05",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34D-06",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34D-07",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34D-08",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34D-09",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34D-10",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34D-11",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34D-12",
+"rel": "in",
+"to": "round34"
+},
+{
 "from": "R4A-01",
 "rel": "in",
 "to": "round4"
@@ -52375,6 +53409,71 @@
 "from": "P33-14",
 "rel": "in",
 "to": "round33"
+},
+{
+"from": "P34-01",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "P34-02",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "P34-03",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "P34-04",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "P34-05",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "P34-06",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "P34-07",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "P34-08",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "P34-09",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "P34-10",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "P34-11",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "P34-12",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "P34-13",
+"rel": "in",
+"to": "round34"
 },
 {
 "from": "P5-01",
@@ -59842,6 +60941,241 @@
 "to": "R-ROUND-GATE"
 },
 {
+"from": "D-34-01",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "D-34-01",
+"rel": "relied_on",
+"to": "R-DEPTH"
+},
+{
+"from": "D-34-01",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-34-01",
+"rel": "used",
+"to": "R34D-01"
+},
+{
+"from": "D-34-01",
+"rel": "used",
+"to": "R34D-02"
+},
+{
+"from": "D-34-01",
+"rel": "used",
+"to": "R34A-03"
+},
+{
+"from": "D-34-02",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "D-34-02",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-34-02",
+"rel": "relied_on",
+"to": "R-OPEN-SOURCE-ETHICS"
+},
+{
+"from": "D-34-02",
+"rel": "used",
+"to": "BLK-018"
+},
+{
+"from": "D-34-02",
+"rel": "used",
+"to": "BLK-019"
+},
+{
+"from": "D-34-02",
+"rel": "used",
+"to": "BLK-021"
+},
+{
+"from": "D-34-02",
+"rel": "used",
+"to": "BLK-022"
+},
+{
+"from": "D-34-03",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "D-34-03",
+"rel": "relied_on",
+"to": "R-MARKET-ODDS"
+},
+{
+"from": "D-34-03",
+"rel": "relied_on",
+"to": "R-API-FIRST"
+},
+{
+"from": "D-34-03",
+"rel": "used",
+"to": "P34-01"
+},
+{
+"from": "D-34-03",
+"rel": "used",
+"to": "P34-02"
+},
+{
+"from": "D-34-03",
+"rel": "used",
+"to": "P34-03"
+},
+{
+"from": "D-34-03",
+"rel": "used",
+"to": "P34-04"
+},
+{
+"from": "D-34-04",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "D-34-04",
+"rel": "relied_on",
+"to": "R-NEUTRAL"
+},
+{
+"from": "D-34-04",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-34-04",
+"rel": "used",
+"to": "R34D-11"
+},
+{
+"from": "D-34-05",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "D-34-05",
+"rel": "relied_on",
+"to": "R-NEUTRAL"
+},
+{
+"from": "D-34-05",
+"rel": "relied_on",
+"to": "R-SPEECH-CLAIM"
+},
+{
+"from": "D-34-05",
+"rel": "used",
+"to": "R34A-11"
+},
+{
+"from": "D-34-05",
+"rel": "used",
+"to": "R34D-12"
+},
+{
+"from": "D-34-06",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "D-34-06",
+"rel": "relied_on",
+"to": "R-SPEECH-CLAIM"
+},
+{
+"from": "D-34-06",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-34-06",
+"rel": "used",
+"to": "R34C-09"
+},
+{
+"from": "D-34-07",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "D-34-07",
+"rel": "relied_on",
+"to": "R-SPEECH-CLAIM"
+},
+{
+"from": "D-34-07",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-34-07",
+"rel": "used",
+"to": "R34A-10"
+},
+{
+"from": "D-34-07",
+"rel": "used",
+"to": "R34A-12"
+},
+{
+"from": "D-34-07",
+"rel": "used",
+"to": "R34A-13"
+},
+{
+"from": "D-34-07",
+"rel": "used",
+"to": "R34A-14"
+},
+{
+"from": "D-34-08",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "D-34-08",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-34-08",
+"rel": "used",
+"to": "P34-05"
+},
+{
+"from": "D-34-08",
+"rel": "used",
+"to": "P28-06"
+},
+{
+"from": "D-34-09",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "D-34-09",
+"rel": "relied_on",
+"to": "R-VAULT-FIRST"
+},
+{
+"from": "D-34-09",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
 "from": "REQ-008",
 "rel": "waits_on",
 "to": "BLK-001"
@@ -59925,6 +61259,66 @@
 "from": "REQ-022",
 "rel": "waits_on",
 "to": "BLK-017"
+},
+{
+"from": "REQ-022",
+"rel": "waits_on",
+"to": "BLK-018"
+},
+{
+"from": "REQ-022",
+"rel": "waits_on",
+"to": "BLK-019"
+},
+{
+"from": "REQ-022",
+"rel": "waits_on",
+"to": "BLK-020"
+},
+{
+"from": "REQ-022",
+"rel": "waits_on",
+"to": "BLK-021"
+},
+{
+"from": "REQ-022",
+"rel": "waits_on",
+"to": "BLK-022"
+},
+{
+"from": "REQ-022",
+"rel": "waits_on",
+"to": "BLK-023"
+},
+{
+"from": "REQ-022",
+"rel": "waits_on",
+"to": "BLK-024"
+},
+{
+"from": "REQ-022",
+"rel": "waits_on",
+"to": "BLK-025"
+},
+{
+"from": "REQ-022",
+"rel": "waits_on",
+"to": "BLK-026"
+},
+{
+"from": "REQ-022",
+"rel": "waits_on",
+"to": "BLK-027"
+},
+{
+"from": "REQ-022",
+"rel": "waits_on",
+"to": "BLK-028"
+},
+{
+"from": "REQ-022",
+"rel": "waits_on",
+"to": "BLK-029"
 }
 ]
 }

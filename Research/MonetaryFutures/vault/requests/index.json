@@ -434,10 +434,21 @@
    "Find related records for an interview with Scott Stornetta, co-author of the time-stamping papers cited in the Bitcoin white paper, and check its claims"
   ],
   "rounds": [
-   "round33"
+   "round33",
+   "round34"
   ],
-  "landed": "",
-  "left_out": [],
-  "status": "open"
+  "landed": "Round 33: 16 Desk cards in four groups (wealth and gold, the printers, the hidden holders, owners and forums) with 4 tables, 8 Show the odds panels and 14 predictions: who owns the money printers and where their profits go, the largest hidden holders of US debt, Russia's wealth fund and China's hidden local debt, every currency against gold since 2000 and 2007, millionaires and wealth per adult in US dollars, and what the forums can and cannot do. Round 34: 15 Desk cards in four groups (the record keepers, Bitcoin as money, energy money, jobs and trust) with 4 tables, 12 Show the odds panels and 13 predictions: the Stornetta interview checked claim by claim, from the white paper's references and the 1990 patent to the 21 million cap, Bitcoin and gold in 2026, crypto crime, stablecoins, central bank digital money, kilowatt hour money and German negative power prices, the telephone operators of the 1920s, AI and jobs, 200 years of growth and the Hong Kong deepfake call",
+  "left_out": [
+   "whether Russia counts the frozen money in its reserves (BLK-017)",
+   "Euroclear's own figures (BLK-011) and the London gold price (BLK-010)",
+   "the IMF's tables (BLK-013) and the World Economic Forum's own pages (BLK-016)",
+   "wider measures of China's local government company debt",
+   "the 1991, 1993 and 1997 time-stamping papers (behind paywalls)",
+   "an official text of the digital euro deal (BLK-029) and the Bank of Russia's digital ruble page (BLK-024)",
+   "the IMF's El Salvador releases (BLK-025), the 1921 newspaper page (BLK-026) and the St. Louis Fed note (BLK-028)",
+   "a primary source for the quote credited to Nvidia's chief executive",
+   "Bitcoin as a unit of account, and the speaker's product claims (not tested)"
+  ],
+  "status": "done"
  }
 ]

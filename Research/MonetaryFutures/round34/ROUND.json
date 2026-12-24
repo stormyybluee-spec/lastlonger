@@ -1,0 +1,77 @@
+{
+ "round": 34,
+ "request": "REQ-022",
+ "started": "2026-12-24T13:11:25Z",
+ "gate": "required",
+ "search_budget": 50,
+ "local_languages": [
+  "fa",
+  "ru",
+  "zh"
+ ],
+ "resolution_pass": "24 December 2026: tools/early_yes.py read 139 open predictions (including this round's 13), 63 with keyword leads, 12 with leads in this round's files. Each of those 12 leads was read: all are word matches, none settles a prediction before its date. P28-06 (dollar stablecoins above 302.4 billion on 30 June 2027) stays open: the total was 278.19 billion on 24 December 2026 (R34B-10). P5-47 (stablecoins reach USD 500 billion before 2027) heads to NO and P5-46 (USDT reaches 200 billion) needs USDT's own history, which was not read. Both are scored on their date. The items due 31 December are scored on 1 January 2027 (P20-20 still needs the IEA row read in the owner's browser).",
+ "waivers": [],
+ "ended": "2026-12-24T16:13:08Z",
+ "measured": {
+  "at": "2026-12-24T16:13:08Z",
+  "window": [
+   "2026-12-24T13:11:25Z",
+   "2026-12-24T16:13:08Z"
+  ],
+  "searches": 25,
+  "operators": 17,
+  "disconfirming": 4,
+  "non_english": 3,
+  "primary": 50,
+  "reached": 74,
+  "helpers": [],
+  "effort": [
+   {
+    "main": {
+     "steps": 263,
+     "out": 348087,
+     "thinking": 167042,
+     "in": 530,
+     "read": 69923127,
+     "w1h": 1097040,
+     "w5m": 0,
+     "think_ms": 1504889,
+     "units": 1486240,
+     "by_effort": {
+      "max": 263
+     },
+     "model": "A"
+    },
+    "helpers": {
+     "units": 0,
+     "agents": 0,
+     "by_effort": {}
+    },
+    "usd": {
+     "main": 29.7,
+     "helpers_upper_bound": 0.0
+    },
+    "shares_pct": {
+     "writing": 23,
+     "re_reading": 47,
+     "cache_writes_1h": 30,
+     "cache_writes_5m": 0,
+     "fresh_input": 0
+    }
+   }
+  ],
+  "effort_lines": [
+   "Effort: main loop max on 263 steps (thinking 5.7 s a step, 48% of 0.35M written tokens were thinking), no helpers. Token cost about 30 dollars at the main model's list rate: writing 23%, re-reading the conversation 47%, cache writes 30%."
+  ]
+ },
+ "gate_result": {
+  "at": "2026-12-24T16:13:08Z",
+  "mode": "required",
+  "passed": 20,
+  "failed": [],
+  "waived": [],
+  "not_applicable": [
+   "helpers.checker-seats"
+  ]
+ }
+}

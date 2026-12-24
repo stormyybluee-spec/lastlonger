@@ -1,0 +1,402 @@
+[
+ {
+  "file": "bis_aer2025_ch3.htm",
+  "bytes": 309639,
+  "sha256": "4ce2492553383c90bf6724f42242798f258ccec68bf430c96e7fdb90b294cc69",
+  "origin": "Bank for International Settlements, Annual Economic Report 2025, chapter III (stablecoins, three tests)",
+  "url": "https://www.bis.org/publ/arpdf/ar2025e3.htm",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "bis_bispap159_cbdc_survey.htm",
+  "bytes": 126546,
+  "sha256": "336232ff26254e070d62f01d5f982d5b378a7d0cbe645a2cfe4a3f1bf111f3b4",
+  "origin": "Bank for International Settlements, BIS Papers 159, 2024 survey on central bank digital currencies and crypto",
+  "url": "https://www.bis.org/publ/bppdf/bispap159.htm",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "bitcoin_whitepaper.pdf",
+  "bytes": 184292,
+  "sha256": "b1674191a88ec5cdd733e4240a81803105dc412d6c6708d53ab94fc248f4f553",
+  "origin": "Bitcoin white paper (2008), copy hosted on bitcoin.org",
+  "url": "https://bitcoin.org/bitcoin.pdf",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "btc_840000_block.json",
+  "bytes": 439,
+  "sha256": "c41e11b9a5e4833765f8eb31f555e8e4ac0a2f31f7bf9f1f92ce29bdfd95efc1",
+  "origin": "Blockstream block explorer API, block 840,000 (2024 halving)",
+  "url": "https://blockstream.info/api/block/0000000000000000000320283a032748cef8227873ff4872689bf23f1cda83a5",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "btc_840000_hash.txt",
+  "bytes": 64,
+  "sha256": "7e5798ee96644cd190c8f1148f09721be9a9cbfad3945fb25712210420d51446",
+  "origin": "Blockstream block explorer API, hash of block 840,000",
+  "url": "https://blockstream.info/api/block-height/840000",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "btc_939999_block.json",
+  "bytes": 440,
+  "sha256": "19fe45b682f14fbb3a28d57b85f720a61b7fb13cd7d9cc621574d0ec799366d9",
+  "origin": "Blockstream block explorer API, block 939,999 (last block before the 20 millionth coin by schedule)",
+  "url": "https://blockstream.info/api/block/000000000000000000007e95c9885d9eb2d67a3b7027d678376bb487323004ca",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "btc_939999_hash.txt",
+  "bytes": 64,
+  "sha256": "3a2d2da7914ab5aa631a53b7825fb1493858259540d60af326c982308e6ea3cc",
+  "origin": "Blockstream block explorer API, hash of block 939,999",
+  "url": "https://blockstream.info/api/block-height/939999",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "btc_genesis_txs.json",
+  "bytes": 1214,
+  "sha256": "a860fa291e02790fd604a92f952ead8d57bbfcdfb5c9bcb1bfb79920cfc473aa",
+  "origin": "Blockstream block explorer API, genesis block transactions (coinbase text)",
+  "url": "https://blockstream.info/api/block/000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f/txs",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "btc_tip_block.json",
+  "bytes": 440,
+  "sha256": "e9a6618c396d448caa46771bd31fa9a5ac8df3f89f36572b0999a505840f2d94",
+  "origin": "Blockstream block explorer API, newest block at collection time",
+  "url": "https://blockstream.info/api/block/0000000000000000000133f0c4bb5e854d1f21abe614e894e958d52575f87efe",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "btc_tip_hash.txt",
+  "bytes": 64,
+  "sha256": "7ad8d4343606f14ef9ecab6f29d291c1fe5ffc4072f6e122c32bfd929364edd2",
+  "origin": "Blockstream block explorer API, hash of the newest block",
+  "url": "https://blockstream.info/api/block-height/981431",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "btc_tip_height.txt",
+  "bytes": 6,
+  "sha256": "82271eb0b8d518879a145753dd43e733525428a106840351ca6291c780883bc0",
+  "origin": "Blockstream block explorer API, newest block height",
+  "url": "https://blockstream.info/api/blocks/tip/height",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "census_1943_occ-1870-1930-ch2.pdf",
+  "bytes": 18061643,
+  "sha256": "61f2051cf638405007d52ade9b693ddbe047399f2d230e890cc4d9b9360e59c7",
+  "origin": "US Census Bureau (1943), Comparative Occupation Statistics 1870 to 1940, Part II (scanned tables, Table 8)",
+  "url": "https://www.census.gov/content/dam/Census/library/publications/1943/demo/occ-1870-1930-ch2.pdf",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "chainalysis_2026_crypto_crime_intro.htm",
+  "bytes": 539599,
+  "sha256": "75391cbc6f406cca7a4ab4ab5ea5babc579b8348b1bbedcfb9fabc3b2880c839",
+  "origin": "Chainalysis, 2026 Crypto Crime Report introduction (blockchain analysis firm)",
+  "url": "https://www.chainalysis.com/blog/2026-crypto-crime-report-introduction/",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "coinbase_btcusd_2026a.json",
+  "bytes": 11214,
+  "sha256": "05a7f8a986f74ab9045d6865f07fcfe8082f2e9884aab0c995d6ac1fd661de35",
+  "origin": "Coinbase Exchange API, BTC-USD daily candles, first half of 2026",
+  "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2025-12-31T00:00:00Z&end=2026-07-01T00:00:00Z",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "coinbase_btcusd_2026b.json",
+  "bytes": 10889,
+  "sha256": "93f5e335292f06d032840aaa023b07eee871fef6a4f73d7ab6f0e1045e8de288",
+  "origin": "Coinbase Exchange API, BTC-USD daily candles, second half of 2026",
+  "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2026-07-01T00:00:00Z&end=2026-12-24T00:00:00Z",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "defillama_stablecoincharts_total.json",
+  "bytes": 1417624,
+  "sha256": "d9d65a1ea1c83751de03e85790e7be4a6f03decfa2021909701397e0a4ce7302",
+  "origin": "DefiLlama stablecoins API, total stablecoin supply by day (aggregator)",
+  "url": "https://stablecoins.llama.fi/stablecoincharts/all",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "defillama_stablecoins.json",
+  "bytes": 615724,
+  "sha256": "fe880d548762d7fdbda97ea3c45475728a3b7f0dd0975d3f0c2095a6f23a907f",
+  "origin": "DefiLlama stablecoins API, supply by coin (aggregator)",
+  "url": "https://stablecoins.llama.fi/stablecoins?includePrices=true",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "ecb_pr251030_digital_euro_next_phase.htm",
+  "bytes": 112257,
+  "sha256": "62670727da0481966caa45029ad54d1ac40e98e6fccbfa1bb85fccb14d7a44cf",
+  "origin": "European Central Bank press release, 30 October 2025, digital euro next phase",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.pr251030~8c5b5beef0.en.html",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "eurostat_nrg_pc_204.json",
+  "bytes": 13950,
+  "sha256": "d9b19840003ab04c7667e8a304683fb69ac2fae5f8ce4fa01e27329e2799f5e3",
+  "origin": "Eurostat nrg_pc_204, household electricity prices incl. taxes, EUR per kWh, half-yearly",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_204?format=JSON&lang=EN&nrg_cons=KWH2500-4999&unit=KWH&tax=I_TAX&currency=EUR&geo=EU27_2020&geo=DE&geo=FR&geo=IT&geo=ES&geo=NL&geo=HU&geo=BG&geo=DK&geo=IE&geo=PL&geo=SE&geo=FI&geo=MT",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "eurostat_prc_hicp_aind_eu.json",
+  "bytes": 7484,
+  "sha256": "f027cdfac7c616900e24be2ae8b1301905ed7874646a23dcae202bb181f1fd70",
+  "origin": "Eurostat prc_hicp_aind, consumer price index (all items and electricity), annual average",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_aind?format=JSON&lang=EN&unit=INX_A_AVG&coicop=CP00&coicop=CP0451&geo=EU27_2020&geo=DE&geo=FR&geo=IT",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "fed_h6_current.htm",
+  "bytes": 121700,
+  "sha256": "8ddbfcb1d60fbcc4b77d8bc3d5b6c8f7aadb89dacbfeb4474e85d819c767c6aa",
+  "origin": "Federal Reserve H.6 release, money stock measures (M1, M2)",
+  "url": "https://www.federalreserve.gov/releases/h6/current/default.htm",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "fr_eo14178.json",
+  "bytes": 605,
+  "sha256": "3d97198fd00fcef07d9baa454aacdf963864658ea36c93c336c079a8a78aaa7e",
+  "origin": "Federal Register API, document record for Executive Order 14178",
+  "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22Executive+Order+14178%22&conditions%5Btype%5D%5B%5D=PRESDOCU&fields%5B%5D=title&fields%5B%5D=document_number&fields%5B%5D=signing_date&fields%5B%5D=publication_date&fields%5B%5D=html_url&fields%5B%5D=raw_text_url&fields%5B%5D=citation&fields%5B%5D=executive_order_number",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "fraser_womens_occupations_1947_b0218.pdf",
+  "bytes": 7684944,
+  "sha256": "ed95b6a83626014277644f6a48beedb534b7d7b38bdca3654855abe560ecf114",
+  "origin": "US Department of Labor, Women's Bureau Bulletin 218 (1947), Women's Occupations Through Seven Decades, via FRASER (St. Louis Fed)",
+  "url": "https://fraser.stlouisfed.org/files/docs/publications/women/b0218_dolwb_1947.pdf",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "govcn_content_7053034_ecny.htm",
+  "bytes": 23581,
+  "sha256": "bc398adeb19283778c0f7f34410abb386cf3217f7f3714cc51a5efcc98268c47",
+  "origin": "Government of China portal (gov.cn), 29 December 2025, new e-CNY framework from 1 January 2026 (Xinhua report of the PBoC plan)",
+  "url": "https://www.gov.cn/lianbo/202512/content_7053034.htm",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "govinfo_FR-2025-01-31_2025-02123.htm",
+  "bytes": 11694,
+  "sha256": "928c686b232664992235a4f80a007ed1d1e79d5a8eb0e4be3942ef2982072d74",
+  "origin": "Federal Register via govinfo, Executive Order 14178 (23 January 2025), digital financial technology, ban on CBDC work",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-31/html/2025-02123.htm",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "govinfo_FR-2025-03-11_2025-03992_eo14233.htm",
+  "bytes": 10068,
+  "sha256": "35a098715939e009d0c33db7d716523c71baaa5fd2262aebe9f8bb6b5e426381",
+  "origin": "Federal Register via govinfo, Executive Order 14233 (6 March 2025), Strategic Bitcoin Reserve",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2025-03-11/html/2025-03992.htm",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "govinfo_PLAW-119publ27.htm",
+  "bytes": 185846,
+  "sha256": "ebe440e8fec4c1159b5ef0162708f63f5999b5be8f27914836c9116af944192a",
+  "origin": "Public Law 119-27 (GENIUS Act, 18 July 2025) via govinfo",
+  "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ27/html/PLAW-119publ27.htm",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "gutenberg_3300_wealth_of_nations.txt",
+  "bytes": 2468951,
+  "sha256": "e91d52dca43fd0fd69baf7776b00a5d8e74b69675b6b608ca8a0378aaf3ae58d",
+  "origin": "Adam Smith (1776), The Wealth of Nations, Project Gutenberg eBook 3300",
+  "url": "https://www.gutenberg.org/cache/epub/3300/pg3300.txt",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "ilo_wp140_genai_exposure.htm",
+  "bytes": 64202,
+  "sha256": "9f37ee4cbe5e0c6ea71778281ff8d5eb9d5e4e95c03cab6587ecfa8403934278",
+  "origin": "International Labour Organization, Working Paper 140 (20 May 2025), generative AI exposure index",
+  "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "infogovhk_P2024062600192_legco_deepfake.htm",
+  "bytes": 24512,
+  "sha256": "ea6a1896be454d9c4d462b1467125ab26405f751b8c899d1982345af9808d013",
+  "origin": "Hong Kong SAR Government, LegCo question 9 written reply, 26 June 2024, deepfake frauds",
+  "url": "https://www.info.gov.hk/gia/general/202406/26/P2024062600192.htm",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "kalshi_KXBTCMAXY_open.json",
+  "bytes": 15658,
+  "sha256": "c1ac92c2f47b2fade5833bfbcb1ae95c78857078c935f7a9d82887c747410144",
+  "origin": "Kalshi API, open markets on bitcoin's 2026 high",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXBTCMAXY&status=open&limit=200",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "kalshi_KXBTCMINY_open.json",
+  "bytes": 15936,
+  "sha256": "6f2fa0a25711fbfd776659f12c3a0c8a6d6b00485e0b2ec4d25f0e5ae7443b57",
+  "origin": "Kalshi API, open markets on how low Bitcoin falls before 1 January 2027",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXBTCMINY&status=open&limit=200",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "kalshi_KXBTCY_open.json",
+  "bytes": 49714,
+  "sha256": "2ac7f56dbe1c6883c0124d2433f03dae7f07e7725f8510c09f0c52e52c3317d7",
+  "origin": "Kalshi API, open markets on bitcoin's price range at 1 January 2027",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXBTCY&status=open&limit=200",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "kalshi_KXSATOSHIBTCYEAR.json",
+  "bytes": 3088,
+  "sha256": "6ca97174a2b0fea6e8f40de990c823348dbc06e195abe3ef79811230b9f49146",
+  "origin": "Kalshi API, markets on coins of the Bitcoin creator moving by 2027 and before 2028",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXSATOSHIBTCYEAR&limit=200",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "kalshi_series_crypto.json",
+  "bytes": 303309,
+  "sha256": "ea5a3af1ad5317da443a957c760ee56908308f4737805f6275efdc38316dd45f",
+  "origin": "Kalshi API, list of crypto market series",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/series?category=Crypto",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "maddison_mpd2023.xlsx",
+  "bytes": 4903804,
+  "sha256": "ecc5916ca12789b983fc4be437f8a354bbf4291323605324ac3e0aea4c57cbb6",
+  "origin": "Maddison Project Database 2023 (University of Groningen), via DataverseNL",
+  "url": "https://dataverse.nl/api/access/datafile/421302",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "nist_ir8547_ipd.htm",
+  "bytes": 45524,
+  "sha256": "863ad3e70a6c44389cc29ff5bd28cb1bdb12c79e6fe3574e20eaae55c056cd17",
+  "origin": "NIST IR 8547 initial public draft (12 November 2024), transition to post-quantum cryptography, landing page",
+  "url": "https://csrc.nist.gov/pubs/ir/8547/ipd",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "nist_ir8547_ipd.pdf",
+  "bytes": 887717,
+  "sha256": "bed27fff9520b6e02e0919d43bbe0942eb567644dd933100fda0b07f6a18a2dc",
+  "origin": "NIST IR 8547 initial public draft, full text (Table 2 dates for ECDSA)",
+  "url": "https://nvlpubs.nist.gov/nistpubs/ir/2024/NIST.IR.8547.ipd.pdf",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "nyfed_lse_2026sep_ai_transform_not_cut.htm",
+  "bytes": 187326,
+  "sha256": "6bef726a067552523e66d8056e514234f8bea6eb83e247eeb595a0f3f978b953",
+  "origin": "Federal Reserve Bank of New York, Liberty Street Economics, September 2026, AI and regional businesses",
+  "url": "https://libertystreeteconomics.newyorkfed.org/2026/09/businesses-are-using-ai-to-transform-work-not-cut-jobs/",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "onet_43-2011_summary.htm",
+  "bytes": 156509,
+  "sha256": "61c6ac75f53b6258eaa4b863d64452d40224e43423c3c05d1e36cac01c145b71",
+  "origin": "O*NET OnLine (US Department of Labor), Switchboard Operators, Including Answering Service",
+  "url": "https://www.onetonline.org/link/summary/43-2011.00",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "onet_43-2021_summary.htm",
+  "bytes": 153266,
+  "sha256": "9cb8867a2e205f995b0e8a9d7d878e9ea7e611ce05ce777a155a4bc1cd1706ff",
+  "origin": "O*NET OnLine (US Department of Labor), Telephone Operators",
+  "url": "https://www.onetonline.org/link/summary/43-2021.00",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "smard_4169_DE_hour_2026.json",
+  "bytes": 204050,
+  "sha256": "02fbafc40dced045b37d28e5cb6e9b3d0b9b6120ef457fbc8e06e3e326f4805a",
+  "origin": "SMARD (Bundesnetzagentur), day-ahead price DE-LU, hourly, EUR per MWh, combined weekly files",
+  "url": "https://www.smard.de/app/chart_data/4169/DE/4169_DE_hour_{week}.json (52 weekly files, 2025-12-29 to 2026-12-21, combined by the Desk)",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "smard_4169_index_hour.json",
+  "bytes": 6036,
+  "sha256": "e3fee7ac045af8ae888592f886581143c7d016391d1067da5902819f6358ad0d",
+  "origin": "SMARD (Bundesnetzagentur), index of weekly files for series 4169",
+  "url": "https://www.smard.de/app/chart_data/4169/DE/index_hour.json",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "sni_cryptography_v01_release.htm",
+  "bytes": 64217,
+  "sha256": "fd3e46992a47a90d46c3d1ad24639e4fbf98990988a88058b788a66d73624016",
+  "origin": "Satoshi Nakamoto Institute archive, Bitcoin v0.1 release email, 8 January 2009",
+  "url": "https://satoshi.nakamotoinstitute.org/emails/cryptography/16/",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "sni_p2pfoundation_post1.htm",
+  "bytes": 64539,
+  "sha256": "271f89851fe6fe020438641ea8fab5006c67c985447f4b164e274d54bdbba357",
+  "origin": "Satoshi Nakamoto Institute archive, P2P Foundation post, 11 February 2009",
+  "url": "https://satoshi.nakamotoinstitute.org/posts/p2pfoundation/1/",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "stanford_del_canaries.htm",
+  "bytes": 121039,
+  "sha256": "cb1301b61a58ef7d3f5404bf625481f6a0b12e4eed133baf668b6e1050137815",
+  "origin": "Stanford Digital Economy Lab, Canaries in the Coal Mine (revised August 2026)",
+  "url": "https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "treasury_2024_nmlra.pdf",
+  "bytes": 1108978,
+  "sha256": "64b0db9c590d43c1da2c1ca3937ccd65b7f37340773ba4b8ef40d556749f601f",
+  "origin": "US Treasury, 2024 National Money Laundering Risk Assessment (February 2024)",
+  "url": "https://home.treasury.gov/system/files/136/2024-National-Money-Laundering-Risk-Assessment.pdf",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "treasury_sb0225_garantex_grinex_a7a5.htm",
+  "bytes": 78380,
+  "sha256": "0796333b7edbbe6b630c5f04d594753ccbf7b7a74600d8b5af8ce21112d7b635",
+  "origin": "US Treasury press release sb0225 (14 August 2025), Garantex, Grinex and the A7A5 token",
+  "url": "https://home.treasury.gov/news/press-releases/sb0225",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "uspto_US5136647.pdf",
+  "bytes": 660696,
+  "sha256": "15a6b055f15e1a43c686f59cb2023a4482e66670b918a20acd13d9c499f84d05",
+  "origin": "USPTO, US Patent 5,136,647 (Haber and Stornetta, filed 2 August 1990, granted 4 August 1992), scanned",
+  "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5136647",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "yt_oembed_RYs_mEQ5ZX4.json",
+  "bytes": 1331,
+  "sha256": "f49564222327158d4c8f0a6efffa69556393d0aef8ad544e8543d8434657cacb",
+  "origin": "YouTube oEmbed record for the interview video (title and channel)",
+  "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=RYs_mEQ5ZX4&format=json",
+  "read": "2026-12-24"
+ }
+]

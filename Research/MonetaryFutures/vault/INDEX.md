@@ -6,18 +6,18 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 
 | kind | count |
 |---|---|
-| blocked_source | 17 |
-| claim | 3415 |
-| decision | 106 |
+| blocked_source | 29 |
+| claim | 3472 |
+| decision | 115 |
 | plan_version | 1 |
-| prediction | 196 |
+| prediction | 209 |
 | price | 322 |
 | request | 22 |
 | review | 185 |
-| round | 36 |
+| round | 37 |
 | rule | 43 |
 | source | 12 |
-| links | 5092 |
+| links | 5222 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
@@ -35,6 +35,14 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 - BLK-015 (waiting on owner): Japan's foreign ministry file on the 1981 voluntary limit on car exports to the US. Ask: Only if you want the primary text: open the ministry's history file and send the page on the 1981 car agreement
 - BLK-016 (waiting on owner): The World Economic Forum's own statement naming its co-chairs and its leadership and governance page. Ask: Only if you want the primary text: open the forum's August 2025 statement and send it
 - BLK-017 (waiting on owner): The Bank of Russia's answers on frozen reserves and its method note for reserve statistics. Ask: Only if you want the answer: open the Bank of Russia's method note for international reserves and send the part on blocked assets
+- BLK-020 (waiting on owner): US average retail electricity prices by state (Electric Power Monthly, table 5.3). Ask: Only if you want a US view: open the table and send it
+- BLK-023 (waiting on owner): FRED's series for the US average price of electricity per kWh. Ask: Only if you want a US view. FRED worked in earlier rounds, so a later round may simply try again
+- BLK-024 (waiting on owner): The Bank of Russia's own news on the digital ruble's mass launch. Ask: Only if you want the primary text: open the bank's digital ruble page and send it
+- BLK-025 (waiting on owner): The IMF's press release on El Salvador's loan and its Bitcoin terms. Ask: Only if you want the primary text: open the press release and send it
+- BLK-026 (waiting on owner): The Library of Congress scan of the New-York Tribune of 4 December 1921 (Ford's energy currency). Ask: Only if you want the 1921 text: open the page in your browser and send the article
+- BLK-027 (waiting on owner): The IEA's report on energy and AI. Ask: Only if you want the comparison: open the summary and send it
+- BLK-028 (waiting on owner): A St. Louis Fed note on young workers, and the bank's notes on AI exposure and unemployment. Ask: Only if you want the primary text: open the note and send it
+- BLK-029 (waiting on owner): EUR-Lex, the EU's law site (the crypto-asset regulation and the digital euro file). Ask: Only if you want it confirmed: open the Council's or the Parliament's press release on the digital euro deal and send it
 
 ## Rule-change sweep: decisions to re-check
 

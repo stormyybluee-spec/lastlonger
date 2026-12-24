@@ -250,8 +250,8 @@
      "date": "2026-12-24",
      "id": "REQ-022",
      "title": "Go deeper on the money clubs and their size, then check an interview with a co-inventor of the time-stamped chain of records (blockchain)",
-     "status": "open",
-     "landed": ""
+     "status": "done",
+     "landed": "Round 33: 16 Desk cards in four groups (wealth and gold, the printers, the hidden holders, owners and forums) with 4 tables, 8 Show the odds panels and 14 predictions: who owns the money printers and where their profits go, the largest hidden holders of US debt, Russia's wealth fund and China's hidden local debt, every currency against gold since 2000 and 2007, millionaires and wealth per adult in US dollars, and what the forums can and cannot do. Round 34: 15 Desk cards in four groups (the record keepers, Bitcoin as money, energy money, jobs and trust) with 4 tables, 12 Show the odds panels and 13 predictions: the Stornetta interview checked claim by claim, from the white paper's references and the 1990 patent to the 21 million cap, Bitcoin and gold in 2026, crypto crime, stablecoins, central bank digital money, kilowatt hour money and German negative power prices, the telephone operators of the 1920s, AI and jobs, 200 years of growth and the Hong Kong deepfake call"
     }
    ],
    "outputs": [
@@ -734,6 +734,16 @@
      "summary": "The owner asked the Desk to go deeper on global institutions against inner circles, with some light-hearted questions, to keep the focus on the G7 money printers, China and Russia, and to add more on millionaires by country in US dollars.",
      "round": 33,
      "link": "#r33host"
+    },
+    {
+     "date": "2026-12-24",
+     "end": "2026-12-24",
+     "kind": "Round",
+     "area": "Desk",
+     "title": "Round 34: The time-stamping pioneer, checked: chains of records, Bitcoin as money, energy money, jobs and deepfakes",
+     "summary": "The owner sent a long video interview with Scott Stornetta, co-author with Stuart Haber of the 1991 time-stamping paper that Bitcoin's white paper cites, and asked the Desk to find related records and check the claims.",
+     "round": 34,
+     "link": "#r34host"
     }
    ],
    "rounds": [
@@ -768,7 +778,8 @@
     30,
     31,
     32,
-    33
+    33,
+    34
    ],
    "scored": {
     "n": 70,
@@ -891,7 +902,7 @@
      "event": "Freddie Mac 30-year fixed rate above 7.00% on the last survey of 2026"
     }
    ],
-   "due_next": 56
+   "due_next": 59
   },
   {
    "key": "2027-Q1",
@@ -912,6 +923,24 @@
      "date": "2027-01-01",
      "desk": 2,
      "event": "Waymo announces 1 million paid rides a week before 1 January 2027."
+    },
+    {
+     "id": "P34-01",
+     "date": "2027-01-01",
+     "desk": 70,
+     "event": "Bitcoin ends 2026 below USD 50,000: the CF Benchmarks Bitcoin Real-Time Index, averaged over the 60 seconds before midnight New York time on 1 January 2027, is below 50,000 (Kalshi's year-end rule)."
+    },
+    {
+     "id": "P34-03",
+     "date": "2027-01-01",
+     "desk": 1,
+     "event": "Any wallet that Arkham's Intel Explorer labels as belonging to Bitcoin's creator shows an outflow or swap before 1 January 2027, 00:00 New York time (Kalshi's rule)."
+    },
+    {
+     "id": "P34-04",
+     "date": "2027-01-01",
+     "desk": 5,
+     "event": "Bitcoin trades below USD 40,000 on the CF Benchmarks Bitcoin Real-Time Index at any moment before 1 January 2027, 00:00 New York time (Kalshi's rule for KXBTCMINY-27JAN01-40000)."
     },
     {
      "id": "P20-15",
@@ -1244,7 +1273,7 @@
      "event": "INSEE's first estimate of the 2026 deficit is at or above 5.3% of GDP"
     }
    ],
-   "due_next": 22
+   "due_next": 23
   }
  ]
 }
