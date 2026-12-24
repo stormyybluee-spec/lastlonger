@@ -312,6 +312,15 @@
 "left_out": []
 },
 {
+"id": "REQ-012",
+"type": "request",
+"text": "Owner delegates the choice of the scenario scoring rule to the Desk. Asks: Decide between the one-sign rule (Round 26 court) and the stricter two-sign rule. Left out: ",
+"file": "vault/requests/REQ-012.md",
+"date": "2026-12-24",
+"status": "done",
+"left_out": []
+},
+{
 "id": "SRC-004A",
 "type": "source",
 "text": "YouTube video transcript, \"the real fourth sector\" https://www.youtube.com/watch?v=LMiadHKsf64&list=PLgImx0ljoCnaMY68IrUegAX7gqf0kFEsM&index=38",
@@ -30125,6 +30134,14 @@
 "plan_version": "5.4"
 },
 {
+"id": "D-26-16",
+"type": "decision",
+"text": "PLAN 4.4a, the rule for deciding which scenario came true, is in force as the Round 26 court wrote it: an S4 regime needs one stress sign (A to E) plus one new-arrangement item (N1 to N6). The stricter two-sign test and the stress-regime line are printed beside it at every resolution. Scenario odds stay at H0 76/8/1/15, H1 54/19/3/24, H2 40/26/8/26. Why: The owner delegated the choice (REQ-012). The one-sign test is what the Desk meant when it priced S4, so it scores the Desk on its own words. The two-sign test fired in no window since 1983 even when four stress signs were live (2021 to 2022), so as the main test it would make S4 almost unscorable and tilt the record toward S1. Keeping it as a printed side column keeps the stricter reading visible",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-24",
+"plan_version": "5.4"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -30316,6 +30333,11 @@
 "from": "REQ-011",
 "rel": "fed",
 "to": "round28"
+},
+{
+"from": "REQ-012",
+"rel": "fed",
+"to": "round26"
 },
 {
 "from": "REQ-004",
@@ -52481,6 +52503,21 @@
 "from": "D-26-15",
 "rel": "relied_on",
 "to": "R-INDEPENDENCE"
+},
+{
+"from": "D-26-16",
+"rel": "in",
+"to": "round26"
+},
+{
+"from": "D-26-16",
+"rel": "relied_on",
+"to": "R-INDEPENDENCE"
+},
+{
+"from": "D-26-16",
+"rel": "used",
+"to": "D-26-01"
 },
 {
 "from": "REQ-008",

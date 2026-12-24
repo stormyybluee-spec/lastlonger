@@ -247,5 +247,19 @@
   "landed": "Rounds 26, 27 and 28 on the Desk (24 December 2026)",
   "left_out": [],
   "status": "done"
+ },
+ {
+  "id": "REQ-012",
+  "date": "2026-12-24",
+  "title": "Owner delegates the choice of the scenario scoring rule to the Desk",
+  "asks": [
+   "Decide between the one-sign rule (Round 26 court) and the stricter two-sign rule"
+  ],
+  "rounds": [
+   "round26"
+  ],
+  "landed": "PLAN 4.4a in force (one-sign rule, two-sign test printed beside it), decision D-26-16",
+  "left_out": [],
+  "status": "done"
  }
 ]
