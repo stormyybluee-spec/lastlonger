@@ -236,8 +236,8 @@
      "date": "2026-12-24",
      "id": "REQ-020",
      "title": "Show the odds on every card that needs it, then a round on the money clubs and their size",
-     "status": "in progress",
-     "landed": ""
+     "status": "done",
+     "landed": "Part 1: 50 plausible cards in Rounds 20 to 30 got Show the odds panels, and the round gate now fails a plausible card without one. Part 2: Round 31 on the money clubs and their size, 16 Desk cards with 11 checked comic views, millionaires by country in US dollars (UBS, with Canada missing from its table), central bank balance sheets and broad money in US dollars, who holds US debt, hidden offshore money, Russia's frozen reserves, the clubs' members and votes, and 10 predictions"
     }
    ],
    "outputs": [
@@ -690,6 +690,16 @@
      "summary": "A crypto account on X said Senator Warren will chair the Senate Banking Committee and can use it against crypto, and an AI chatbot reply (Grok) added details.",
      "round": 30,
      "link": "#r30host"
+    },
+    {
+     "date": "2026-12-24",
+     "end": "2026-12-24",
+     "kind": "Round",
+     "area": "Desk",
+     "title": "Round 31: The money clubs and their size: printers, millionaires, hidden money and who holds the votes",
+     "summary": "The owner asked for 10 to 20 deeper questions, some of them light-hearted, on global institutions against inner circles and the hidden links between them, with a focus on the size of the G7 money printers, China and Russia, and millionaire counts by...",
+     "round": 31,
+     "link": "#r31host"
     }
    ],
    "rounds": [
@@ -721,7 +731,8 @@
     27,
     28,
     29,
-    30
+    30,
+    31
    ],
    "scored": {
     "n": 70,
@@ -820,7 +831,7 @@
      "event": "Freddie Mac 30-year fixed rate above 7.00% on the last survey of 2026"
     }
    ],
-   "due_next": 34
+   "due_next": 37
   },
   {
    "key": "2027-Q1",
@@ -847,6 +858,12 @@
      "date": "2027-01-10",
      "desk": 80,
      "event": "The US and China roll their truce again before 2027-01-11"
+    },
+    {
+     "id": "P31-02",
+     "date": "2027-01-10",
+     "desk": 88,
+     "event": "China's official gold reserves at the end of December 2026 are higher than the 78.94 million ounces reported for the end of November 2026."
     },
     {
      "id": "P24-08",
@@ -921,6 +938,12 @@
      "event": "The Senate agrees to a resolution that names Elizabeth Warren chair of the Committee on Banking, Housing, and Urban Affairs on or before 31 January 2027."
     },
     {
+     "id": "P31-03",
+     "date": "2027-02-15",
+     "desk": 70,
+     "event": "The World Gold Council's full year 2026 Gold Demand Trends shows central bank net purchases for 2026 at or above its figure for 2025 in the same report."
+    },
+    {
      "id": "P29-02",
      "date": "2027-02-16",
      "desk": 85,
@@ -943,6 +966,12 @@
      "date": "2027-02-28",
      "desk": 70,
      "event": "DOSM's first published full-year figure for Malaysia's 2026 primary income account shows a deficit of RM115.0 billion or more."
+    },
+    {
+     "id": "P31-07",
+     "date": "2027-02-28",
+     "desk": 55,
+     "event": "The Bank of Russia's first estimate of the 2026 balance of payments shows the financial account excluding reserve assets above USD 30 billion for the year."
     },
     {
      "id": "P5-57",
@@ -1041,7 +1070,7 @@
      "event": "INSEE's first estimate of the 2026 deficit is at or above 5.3% of GDP"
     }
    ],
-   "due_next": 17
+   "due_next": 19
   }
  ]
 }

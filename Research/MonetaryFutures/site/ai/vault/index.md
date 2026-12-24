@@ -9,18 +9,18 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 
 | kind | count |
 |---|---|
-| blocked_source | 10 |
-| claim | 3175 |
-| decision | 92 |
+| blocked_source | 12 |
+| claim | 3251 |
+| decision | 96 |
 | plan_version | 1 |
-| prediction | 158 |
+| prediction | 168 |
 | price | 322 |
 | request | 20 |
 | review | 185 |
 | round | 34 |
 | rule | 43 |
 | source | 9 |
-| links | 4738 |
+| links | 4842 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
@@ -32,6 +32,8 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 ## Waiting on the owner: sources a tool could not open (PLAN 8.7)
 
 - BLK-009 (waiting on owner): China's original customs figures for crude oil from Malaysia (the ASNB part was read on 24 Dec 2026, SRC-009). Ask: After about 20 January 2027, open China customs (english.customs.gov.cn or stats.customs.gov.cn in a browser without an ad blocker) and send crude oil imports from Malaysia for December 2026, in tonnes
+- BLK-011 (waiting on owner): Euroclear's own figures for sanctioned Russian assets in 2026, and Swift's monthly currency shares of payments for late 2026. Ask: If you want the exact 2026 numbers, open euroclear.com (Investors, half year 2026 results) and swift.com (Global Currency Tracker, November 2026) in your browser and send the two tables
+- BLK-012 (waiting on owner): The official 2026 Bilderberg participant list and the meeting's own description of its rules. Ask: Only if you want the count of office holders: open bilderbergmeetings.org, Participants 2026, and send the list. The Desk will count public office holders only
 
 ## Rule-change sweep: decisions to re-check
 

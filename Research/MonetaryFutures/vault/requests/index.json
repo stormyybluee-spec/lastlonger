@@ -392,8 +392,13 @@
   "rounds": [
    "round31"
   ],
-  "landed": "",
-  "left_out": [],
-  "status": "in progress"
+  "landed": "Part 1: 50 plausible cards in Rounds 20 to 30 got Show the odds panels, and the round gate now fails a plausible card without one. Part 2: Round 31 on the money clubs and their size, 16 Desk cards with 11 checked comic views, millionaires by country in US dollars (UBS, with Canada missing from its table), central bank balance sheets and broad money in US dollars, who holds US debt, hidden offshore money, Russia's frozen reserves, the clubs' members and votes, and 10 predictions",
+  "left_out": [
+   "Swift's own 2026 currency tables and Euroclear's 2026 report (blocked, BLK-011)",
+   "the Bilderberg 2026 list from its own site (blocked, BLK-012)",
+   "IMF votes country by country",
+   "an official 2026 PBoC balance sheet"
+  ],
+  "status": "done"
  }
 ]

@@ -43,7 +43,7 @@ def first_sentence(t, n=260):
 
 notes_f = root / "vault/quarter_notes.json"
 notes = json.loads(notes_f.read_text(encoding="utf-8")) if notes_f.exists() else {}
-HOSTS = {2, 3, 4, 5, 20, 21, 23, 24, 25, 26, 27, 28, 29, 30}  # rounds with a block on the Desk page (r<N>host)
+HOSTS = {2, 3, 4, 5, 20, 21, 23, 24, 25, 26, 27, 28, 29, 30, 31}  # rounds with a block on the Desk page (r<N>host)
 
 # ---------- outputs from the PLAN log
 plan = (root / "PLAN.md").read_text(encoding="utf-8")

@@ -4,7 +4,7 @@ Built 2026-12-24 from the Desk's dated records (the Plan log, the request index 
 
 ## 2027 Q1 (January to March 2027), coming next
 
-Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the quarter and not yet scored: 34.
+Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the quarter and not yet scored: 37.
 
 ### Predictions due
 
@@ -12,6 +12,7 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 |---|---|---|---|
 | P20-15 | 2027-01-10 | 70 | China keeps all six suspended export-control measures suspended beyond 10 January 2027, or revokes them |
 | P23-07 | 2027-01-10 | 80 | The US and China roll their truce again before 2027-01-11 |
+| P31-02 | 2027-01-10 | 88 | China's official gold reserves at the end of December 2026 are higher than the 78.94 million ounces reported for the end of November 2026. |
 | P24-08 | 2027-01-11 | 45 | The EIA weekly US regular gasoline average for 11 January 2027 is below 3.300 dollars a gallon |
 | P24-09 | 2027-01-11 | 50 | A US and China truce extension with an end date on or after 10 March 2027 is published by 11 January 2027 |
 | P24-07 | 2027-01-15 | 65 | ICE Brent front month (the March 2027 contract) settles at 85.00 dollars or more on 15 January 2027 |
@@ -24,10 +25,12 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 | P21-05 | 2027-01-31 | 50 | The top 1% share of US corporate equities and mutual fund shares held directly by households (outside retirement accounts) is 51.0% or higher in 2026:Q3 |
 | P27-01 | 2027-01-31 | 70 | China's customs record crude oil imports from Malaysia of less than 0.50 million tonnes in December 2026. |
 | P30-02 | 2027-01-31 | 92 | The Senate agrees to a resolution that names Elizabeth Warren chair of the Committee on Banking, Housing, and Urban Affairs on or before 31 January 2027. |
+| P31-03 | 2027-02-15 | 70 | The World Gold Council's full year 2026 Gold Demand Trends shows central bank net purchases for 2026 at or above its figure for 2025 in the same report. |
 | P29-02 | 2027-02-16 | 85 | The Labor Department's final rule 'Fiduciary Duties in Selecting Designated Investment Alternatives' (91 FR 81280, 10 December 2026) takes effect on 16 February 2027 without a court order staying it and without a Federal Register notice delaying it. |
 | P21-08 | 2027-02-20 | 55 | Five platform firms' self-filed federal lobbying spending for 2026 is higher than for 2025 (USD 76.94 million as computed on 2026-12-01) |
 | P21-02 | 2027-02-28 | 80 | BLS first estimate of the Q4 2026 nonfarm business labor share, due 2027-02-04, is below 53.5% |
 | P27-02 | 2027-02-28 | 70 | DOSM's first published full-year figure for Malaysia's 2026 primary income account shows a deficit of RM115.0 billion or more. |
+| P31-07 | 2027-02-28 | 55 | The Bank of Russia's first estimate of the 2026 balance of payments shows the financial account excluding reserve assets above USD 30 billion for the year. |
 | P5-57 | 2027-02-28 | 65 | France's 2027 deficit target stays at or below 5.0% of GDP |
 | P21-03 | 2027-03-31 | 60 | US corporate profits (BEA's standard measure, including profits earned abroad) are 14.5% of GDP or more in Q4 2026 |
 | P21-04 | 2027-03-31 | 70 | Financial companies earn less than 24.0% of US domestic corporate profits in Q4 2026 |
@@ -47,7 +50,7 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 
 ## 2026 Q4 (October to December 2026)
 
-Requests in: 20. Rounds and updates out: 45. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 15.
+Requests in: 20. Rounds and updates out: 46. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 15.
 
 ### Inputs
 
@@ -72,7 +75,7 @@ Requests in: 20. Rounds and updates out: 45. Predictions scored: 70, Brier 0.131
 | 2026-12-24 | REQ-017 | Adopt rule R-DISAGREE: the Desk's reasoned disagreements with markets | done |
 | 2026-12-24 | REQ-018 | Effort level and quality: build the round gate | done |
 | 2026-12-24 | REQ-019 | Who made Senator Warren the Banking chair, and can she do what an X post fears | done |
-| 2026-12-24 | REQ-020 | Show the odds on every card that needs it, then a round on the money clubs and their size | in progress |
+| 2026-12-24 | REQ-020 | Show the odds on every card that needs it, then a round on the money clubs and their size | done |
 
 ### Outputs
 
@@ -123,6 +126,7 @@ Requests in: 20. Rounds and updates out: 45. Predictions scored: 70, Brier 0.131
 | 2026-12-24 | Round (Desk) | Round 26: the Desk audits itself | The Desk audited itself: a written rule for judging the four futures, history from 1971 tested, a blind re-estimate, and the 2028 odds moved to 76/8/1/15. |
 | 2026-12-24 | Round (Desk) | Round 29: who pays for a universal income, fourteen untapped questions | The owner asked for ten or more untapped questions on who pays for a universal high income, the world's collateral, Musk on money and the 2030 plans. |
 | 2026-12-24 | Round (Desk) | Round 30: Warren and the Banking gavel, a post and a chatbot reply checked claim by claim | A crypto account on X said Senator Warren will chair the Senate Banking Committee and can use it against crypto, and an AI chatbot reply (Grok) added details. |
+| 2026-12-24 | Round (Desk) | Round 31: The money clubs and their size: printers, millionaires, hidden money and who holds the votes | The owner asked for 10 to 20 deeper questions, some of them light-hearted, on global institutions against inner circles and the hidden links between them, with a focus on the size of the G7 money printers, China and Russia, and millionaire counts by... |
 
 ### Predictions due
 

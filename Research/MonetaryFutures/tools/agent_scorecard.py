@@ -59,6 +59,7 @@ PRIMARY_DOMAINS = {
     "courtlistener.com", "supremecourt.gov", "uscourts.gov", "legislation.gov.uk", "eur-lex.europa.eu", "elysee.fr",
     "assemblee-nationale.fr", "senat.fr", "legifrance.gouv.fr", "insee.fr", "banque-france.fr", "mof.go.jp", "stat.go.jp",
     "ec.europa.eu", "consilium.europa.eu", "g20.org", "statista.com_x",
+    "cbr.ru", "bankofcanada.ca",  # Bank of Russia and Bank of Canada (added in Round 31)
 }
 NEWS = {"reuters.com", "bloomberg.com", "ft.com", "wsj.com", "cnbc.com", "apnews.com", "nytimes.com", "washingtonpost.com",
         "theguardian.com", "bbc.com", "bbc.co.uk", "economist.com", "axios.com", "politico.com", "thehill.com", "cnn.com",
