@@ -35,8 +35,8 @@
    }
   }
  },
- "words": 76240,
- "traced": 2799,
+ "words": 76345,
+ "traced": 2800,
  "complete": true,
  "missing": [],
  "themes": [
@@ -107,7 +107,7 @@
    "name": "Government",
    "short": "states, central banks and treasuries",
    "about": "The quarter from the seat of a state: a treasury that must borrow every week, a central bank that must keep money trusted, and the officials who decide who may use the dollar, the best chips and the rules of trade.",
-   "words": 26086,
+   "words": 26184,
    "ready": true,
    "intro": {
     "id": "ls3-gov-00",
@@ -489,7 +489,7 @@
       },
       {
        "type": "p",
-       "text": "Some people expect the Fed and the Treasury to agree on a cap for long term interest rates, as they did during the Second World War. The Desk found little sign of it. The Fed's October minutes kept reserve management purchases at zero and contained no long bond buying and no language on yield levels. A Fed that shrinks its balance sheet while hiking is the opposite of yield control. {R20-4}"
+       "text": "Some people expect the Fed and the Treasury to agree on a cap for long term interest rates, as they did during the Second World War. The Desk found little sign of it. The Fed's October minutes kept reserve management purchases at zero and contained no long bond buying and no language on yield levels. In October and November its balance sheet drifted down while it raised rates, the opposite of yield control. {R20-4} On 11 December the New York Fed restarted small bill purchases, about USD 10 billion over a month, to keep bank reserves ample. The Desk reads that as plumbing, not a cap on yields. {R24-11} {R28-4}"
       },
       {
        "type": "p",
@@ -1128,11 +1128,11 @@
       },
       {
        "type": "p",
-       "text": "A retail central bank digital currency, or CBDC, is a direct claim on the central bank held by the public, like China's e-CNY or the planned digital euro. A wholesale CBDC is central bank money on a ledger used only between banks. A regulated stablecoin is a private company's debt that must hold Treasury bills. A tokenized deposit is a bank deposit on a blockchain, backed by the bank's loans. A fast payment system like FedNow is only a quicker pipe between existing bank accounts. And cash is the only bearer money with no ledger at all. {DQ4}"
+       "text": "A retail central bank digital currency, or CBDC, is a direct claim on the central bank held by the public, like China's e-CNY or the planned digital euro. A wholesale CBDC is central bank money on a ledger used only between banks. A regulated stablecoin is a private company's debt that must be backed one to one by cash, bank deposits, short Treasury bills or similar safe assets. A tokenized deposit is a bank deposit on a blockchain, backed by the bank's loans. A fast payment system like FedNow is only a quicker pipe between existing bank accounts. And cash is the only bearer money with no ledger at all. {DQ4}"
       },
       {
        "type": "p",
-       "text": "Each option moves money onto a different balance sheet. A retail CBDC pulls deposits out of banks and onto the central bank, which competes with bank lending, so it gets capped and pays no interest. A stablecoin pulls money into Treasury bills, because the issuer must buy them, which is why the US Treasury prefers it. A tokenized deposit leaves money in the bank, so lending is unchanged. In every case, control and data sit with whoever keeps the ledger and whoever can be ordered to freeze it. {DQ4}"
+       "text": "Each option moves money onto a different balance sheet. A retail CBDC pulls deposits out of banks and onto the central bank, which competes with bank lending, so it gets capped and pays no interest. A stablecoin pulls money into safe short assets, mostly Treasury bills, because the issuer must hold them one to one, which is why the US Treasury prefers it. The law also allows cash, deposits, overnight repo and government money funds, so buying bills is a choice, not a duty. {R28-3} A tokenized deposit leaves money in the bank, so lending is unchanged. In every case, control and data sit with whoever keeps the ledger and whoever can be ordered to freeze it. {DQ4}"
       },
       {
        "type": "h",
@@ -1165,7 +1165,7 @@
       },
       {
        "type": "p",
-       "text": "The panel put the difference in one sentence. The US keeps seigniorage and Treasury demand by licensing private issuers that must buy bills, and keeps control by making them freeze on order. Europe buys payment sovereignty with a capped public option. China keeps money and data public. {DQ4}"
+       "text": "The panel put the difference in one sentence. The US keeps seigniorage and Treasury demand by licensing private issuers that must hold bills or other safe short assets, and keeps control by making them freeze on order. Europe buys payment sovereignty with a capped public option. China keeps money and data public. {DQ4}"
       },
       {
        "type": "h",
@@ -1257,7 +1257,7 @@
       },
       {
        "type": "p",
-       "text": "Markets reacted, but the record shows timing, not cause. Bitcoin fell 45.3% from its close on 4 November, the day after the election, to its close on 16 December, the day the chair list was announced. It was already falling before, and the Fed raised rates twice in the same span. {R30-11}"
+       "text": "Markets reacted, but the record shows timing, not cause. Bitcoin fell 45.3% from its close on 4 November, the day after the election, to its close on 16 December, the day the chair list was announced. It was already falling before, and the Fed raised rates once in the same span, on 9 December, its second rise of 2026 after September. {R30-11} {R24-11}"
       },
       {
        "type": "dates",
@@ -2558,7 +2558,7 @@
       },
       {
        "type": "p",
-       "text": "The new rails get licensed, not banned. The US gets \"control without liability\": private issuers that must buy Treasury bills and must freeze on order. Europe builds a capped public option, and China keeps money and data public. {DQ4}"
+       "text": "The new rails get licensed, not banned. The US gets \"control without liability\": private issuers that must hold Treasury bills or other safe short assets and must freeze on order. Europe builds a capped public option, and China keeps money and data public. {DQ4}"
       },
       {
        "type": "p",
@@ -2860,7 +2860,7 @@
       },
       {
        "type": "p",
-       "text": "The business reading follows from that. The part of the story that can be valued is real: power, storage and compute are scarce, and they are sold for dollars. So the Desk reads the Musk companies on gigawatts delivered and compute sold, not on the currency talk. US law also closes the door on a power-backed coin. A token backed by kilowatt hours cannot qualify as a payment stablecoin, which must hold dollars and short Treasury bills, and wages must be paid in cash. {DQ2}"
+       "text": "The business reading follows from that. The part of the story that can be valued is real: power, storage and compute are scarce, and they are sold for dollars. So the Desk reads the Musk companies on gigawatts delivered and compute sold, not on the currency talk. US law also closes the door on a power-backed coin. A token backed by kilowatt hours cannot qualify as a payment stablecoin, which must hold dollars or short Treasury bills, and wages must be paid in cash. {DQ2}"
       },
       {
        "type": "h",
@@ -5500,7 +5500,7 @@
    "name": "Retail",
    "short": "households, savers and workers",
    "about": "The quarter from the seat of a household: a worker paid in ordinary money, a saver who keeps cash somewhere, and a family that pays for power, food, rent and school.",
-   "words": 22958,
+   "words": 22965,
    "ready": true,
    "intro": {
     "id": "ls3-ret-00",
@@ -5558,7 +5558,7 @@
       },
       {
        "type": "p",
-       "text": "The law also closes the door. A token backed by kilowatt hours cannot qualify as a US payment stablecoin, which must hold dollars and short Treasury bills, and wages must be paid in cash. The panel puts under 5 in 100 on Musk or Musk's companies issuing an energy- or compute-redeemable money used outside their own customers by 2035. The card's line for ordinary people says it plainly: nobody will pay you in kilowatt hours. What is being built for you is a dollar account with a card. {DQ2}"
+       "text": "The law also closes the door. A token backed by kilowatt hours cannot qualify as a US payment stablecoin, which must hold dollars or short Treasury bills, and wages must be paid in cash. The panel puts under 5 in 100 on Musk or Musk's companies issuing an energy- or compute-redeemable money used outside their own customers by 2035. The card's line for ordinary people says it plainly: nobody will pay you in kilowatt hours. What is being built for you is a dollar account with a card. {DQ2}"
       },
       {
        "type": "h",
@@ -6422,7 +6422,7 @@
        "label": "Who owes you the money",
        "items": [
         "A central bank digital currency for the public is a direct claim on the central bank, like China's digital yuan or the planned digital euro. {DQ4}",
-        "A regulated stablecoin is a private company's debt, and the company must hold Treasury bills against it. {DQ4}",
+        "A regulated stablecoin is a private company's debt, and the company must hold cash, bank deposits or short Treasury bills against it. {DQ4} {R28-3}",
         "A tokenized deposit is an ordinary bank deposit on a blockchain, backed by the bank's loans. {DQ4}",
         "A fast payment system such as the Fed's FedNow is only a faster pipe between existing bank accounts. {DQ4}",
         "Cash is the only money a person can hold with no ledger at all. {DQ4}",
@@ -6611,7 +6611,7 @@
       },
       {
        "type": "p",
-       "text": "The card's line for ordinary people: savers who may need the money within a year carry the most risk. {R34-4} Some blamed politics for the fall. Bitcoin fell 45.3% from the day after the US election to the day the new Senate committee chairs were announced. But it was already 38% below its October 2025 record before the election, and the Fed raised rates twice in the autumn. The record shows timing, not cause. {R30-11}"
+       "text": "The card's line for ordinary people: savers who may need the money within a year carry the most risk. {R34-4} Some blamed politics for the fall. Bitcoin fell 45.3% from the day after the US election to the day the new Senate committee chairs were announced. But it was already 38% below its October 2025 record before the election, and the Fed raised rates in September and again in December. The record shows timing, not cause. {R30-11}"
       },
       {
        "type": "p",

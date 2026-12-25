@@ -485,5 +485,25 @@
    "Version 2 is kept as a source file, not as a page. Its links open the same theme in the views (D-LS3-03)"
   ],
   "status": "done"
+ },
+ {
+  "id": "REQ-025",
+  "date": "2026-12-25",
+  "title": "Raise forecast accuracy as far as sound methods allow, study world-class and unorthodox experts, and add a creative seat to the intelligence stack",
+  "asks": [
+   "Push the accuracy of the Desk's predictions and scores as high as any sound method or route allows, accepting that no forecast can be perfect",
+   "Self-study world-class experts across many fields, unorthodox ones included, and add what the intelligence stack lacks, under the Plan's rules",
+   "Add a creative, out-of-the-box seat beside the expert seats. It asks questions and offers other points of view and other solutions that officials and industry insiders may miss, gives the sourcing seat new leads, and may test the Desk's reasoning with the sources' own logic",
+   "Study the best creative thinkers and methods, from this field or any other, to build that seat. The owner's own example showed the gap: in an everyday product problem, the fix came from reusing a part the system already had, and the owner found it, not an AI assistant"
+  ],
+  "rounds": [],
+  "landed": "Plan version 6.1 on 25 December 2026, a trial (PLAN section 8.9): an odds protocol with a blind number first, distributions for thresholds on a number, a belief record with small dated updates and failure paths near the edges, and a Creative seat with two passes (C1 questions and leads before collection, C2 tests of the sources' own logic before the court), an operator deck of 14 and a lens deck of 5. Study: engine/STUDY_2026-12-25.md (30 texts). Diagnosis: engine/scorecards/FORECAST_2026-12-25.md and tools/forecast_diag.py. Checkers: tools/check_creative.py and tools/check_beliefs.py. Cards: engine/ROLES.md (Version 6.1). Pilot 1 (engine/pilots/2026-12-25/): 38 creative items, 11 tested, 9 found or upheld, three errors in the Landscape fixed in ten lines, 20 blind numbers, 9 trial updates in vault/beliefs.json. Six rules proposed in vault/rules.json. Decisions D-V61-01 to D-V61-03",
+  "left_out": [
+   "The six proposed rules wait for the owner's yes, so they are not in force",
+   "27 creative leads are left open for later rounds",
+   "Card R30-11 and the odds on card R4-12 wait for the next Desk round",
+   "P21-03 and P32-13 keep their numbers until the Desk reads the records the blind file cites"
+  ],
+  "status": "done"
  }
 ]

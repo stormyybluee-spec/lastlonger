@@ -112,6 +112,9 @@ The Landscape was rewritten as one long story from the whole 2026 Q4 evidence st
 ## Landscape version 3 in one paragraph (2026-12-25, three views of the 2026 Q4 evidence)
 The Landscape now reads the same 2026 Q4 evidence from three seats, chosen with one toggle at the top: the Government view (states, central banks and treasuries), the Business view (companies, banks and investors) and the Retail view (households, savers and workers). Each view has an intro and twelve sections on the same twelve themes in the same order, so a reader who switches views stays on the same theme. In all the views hold about 76,200 words, against about 10,400 in version 2, and all 2,799 of their numbers were traced to the Desk cards or rounds they cite before the page was built. The views add no new facts. The Retail view reports what the evidence shows for a household and never tells anyone what to buy or sell. Version 2 is kept as a source file, and its links open the same theme in the chosen view.
 
+## Plan version 6.1 in one paragraph (2026-12-25, sharper odds and a creative seat, a trial)
+The Desk diagnosed its own record: on 70 scored predictions its odds are honest but separate too little, it is a little timid near the edges, and six of its ten costliest misses were thresholds on a number. After studying 30 texts on forecasting, creative methods and unorthodox money thinking, it wrote version 6.1 as a trial (PLAN section 8.9): a blind number before any market price, a distribution for every threshold on a number, a belief record with small dated updates (vault/beliefs.json, registered numbers never edited), failure paths for calls near the edges, and a Creative seat that asks questions before collection and tests sources by their own logic before the court. A same-day pilot found three errors in the published Landscape (fixed in ten lines), one stale prediction (France's 2027 budget law, adopted on 18 December, moved from 40 to 90 in the trial record) and a distribution that moves "US debt reaches 41 trillion by 31 December" from 55 to 27. Six rules are proposed and wait for the owner's yes. Information, not instruction.
+
 ## Where everything lives
 | File | What |
 |---|---|
@@ -122,6 +125,7 @@ The Landscape now reads the same 2026 Q4 evidence from three seats, chosen with 
 | round1/debates/Da, Db, Dc, Dd | Debate court rulings and thesis cards |
 | round1/RELOOP.md | Gap-filling round |
 | claims.json | 1,181 claims ledger, rebuilt by tools/build_ledger.py |
+| engine/pilots/, vault/beliefs.json, tools/forecast_diag.py | Version 6.1 trial: pilot briefs and results, blind numbers and trial updates, and the forecast diagnosis (PLAN section 8.9) |
 | site/index.html | Source of the live site (Desk, Landscape, Rulebook and Plan views) |
 | landscape/STORY_2026Q4_GOV.md, STORY_2026Q4_BIZ.md, STORY_2026Q4_RET.md | The Landscape (version 3): three views on the same twelve themes, built into site/landscape.json by tools/build_landscape.py, which traces every number to the Desk card or round it cites. Version 2 is kept in landscape/archive/ |
 | site/landscape.css, site/landscape_engine.js, site/landscape_v1.json | The Landscape's look (pixel desktop and pond) and the October Landscape kept as an archive |

@@ -12,7 +12,7 @@ The project began with one question: will energy replace money? From a household
 
 The loudest voice for energy money this quarter was Elon Musk, who said in October 2026 that currency "will be measured in fundamental physics metrics like power, like wattage and tonnage, mass and energy". The Desk's panel judged that a sincere belief. But what Musk has actually built for ordinary users runs on dollars. X Money, opened to all US Premium subscribers on 27 July 2026, is a dollar wallet at a partner bank with a Visa card and up to 6% interest. Musk's own plan for a universal high income is federal dollar checks. [Desk: DQ2]
 
-The law also closes the door. A token backed by kilowatt hours cannot qualify as a US payment stablecoin, which must hold dollars and short Treasury bills, and wages must be paid in cash. The panel puts under 5 in 100 on Musk or Musk's companies issuing an energy- or compute-redeemable money used outside their own customers by 2035. The card's line for ordinary people says it plainly: nobody will pay you in kilowatt hours. What is being built for you is a dollar account with a card. [Desk: DQ2]
+The law also closes the door. A token backed by kilowatt hours cannot qualify as a US payment stablecoin, which must hold dollars or short Treasury bills, and wages must be paid in cash. The panel puts under 5 in 100 on Musk or Musk's companies issuing an energy- or compute-redeemable money used outside their own customers by 2035. The card's line for ordinary people says it plainly: nobody will pay you in kilowatt hours. What is being built for you is a dollar account with a card. [Desk: DQ2]
 
 ### Which kilowatt hour?
 

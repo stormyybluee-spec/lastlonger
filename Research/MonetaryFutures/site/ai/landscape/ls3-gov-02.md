@@ -51,7 +51,7 @@ Japan pushed the same way. Its central bank raised its rate to around 1.5% on 18
 
 ### Managing the debt without a cap
 
-Some people expect the Fed and the Treasury to agree on a cap for long term interest rates, as they did during the Second World War. The Desk found little sign of it. The Fed's October minutes kept reserve management purchases at zero and contained no long bond buying and no language on yield levels. A Fed that shrinks its balance sheet while hiking is the opposite of yield control. [Desk: R20-4]
+Some people expect the Fed and the Treasury to agree on a cap for long term interest rates, as they did during the Second World War. The Desk found little sign of it. The Fed's October minutes kept reserve management purchases at zero and contained no long bond buying and no language on yield levels. In October and November its balance sheet drifted down while it raised rates, the opposite of yield control. [Desk: R20-4] On 11 December the New York Fed restarted small bill purchases, about USD 10 billion over a month, to keep bank reserves ample. The Desk reads that as plumbing, not a cap on yields. [Desk: R24-11] [Desk: R28-4]
 
 The Desk's odds for an explicit cap on Treasury yields are 3 in 100 by the end of 2028 and 15 by 2035. A milder accord on the Fed's balance sheet, the kind Fed Chair Kevin Warsh has floated, gets 25 by the end of 2028. History cuts against a cap without a crisis: the wartime peg ended in 1951 after consumer prices rose 17.6% in a year. [Desk: R5-3]
 

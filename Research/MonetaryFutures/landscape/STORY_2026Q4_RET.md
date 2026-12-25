@@ -48,7 +48,7 @@ The project began with one question: will energy replace money? From a household
 
 The loudest voice for energy money this quarter was Elon Musk, who said in October 2026 that currency "will be measured in fundamental physics metrics like power, like wattage and tonnage, mass and energy". The Desk's panel judged that a sincere belief. But what Musk has actually built for ordinary users runs on dollars. X Money, opened to all US Premium subscribers on 27 July 2026, is a dollar wallet at a partner bank with a Visa card and up to 6% interest. Musk's own plan for a universal high income is federal dollar checks. {DQ2}
 
-The law also closes the door. A token backed by kilowatt hours cannot qualify as a US payment stablecoin, which must hold dollars and short Treasury bills, and wages must be paid in cash. The panel puts under 5 in 100 on Musk or Musk's companies issuing an energy- or compute-redeemable money used outside their own customers by 2035. The card's line for ordinary people says it plainly: nobody will pay you in kilowatt hours. What is being built for you is a dollar account with a card. {DQ2}
+The law also closes the door. A token backed by kilowatt hours cannot qualify as a US payment stablecoin, which must hold dollars or short Treasury bills, and wages must be paid in cash. The panel puts under 5 in 100 on Musk or Musk's companies issuing an energy- or compute-redeemable money used outside their own customers by 2035. The card's line for ordinary people says it plainly: nobody will pay you in kilowatt hours. What is being built for you is a dollar account with a card. {DQ2}
 
 ### Which kilowatt hour?
 
@@ -397,7 +397,7 @@ People hear about many new kinds of money: stablecoins, central bank digital cur
 
 !list Who owes you the money
 - A central bank digital currency for the public is a direct claim on the central bank, like China's digital yuan or the planned digital euro. {DQ4}
-- A regulated stablecoin is a private company's debt, and the company must hold Treasury bills against it. {DQ4}
+- A regulated stablecoin is a private company's debt, and the company must hold cash, bank deposits or short Treasury bills against it. {DQ4} {R28-3}
 - A tokenized deposit is an ordinary bank deposit on a blockchain, backed by the bank's loans. {DQ4}
 - A fast payment system such as the Fed's FedNow is only a faster pipe between existing bank accounts. {DQ4}
 - Cash is the only money a person can hold with no ledger at all. {DQ4}
@@ -464,7 +464,7 @@ Bitcoin was not a stable store of value in 2026. Its daily close was USD 87,497.
 - Bitcoin, typical swing | 50.4
 - Gold, typical swing | 28.8
 
-The card's line for ordinary people: savers who may need the money within a year carry the most risk. {R34-4} Some blamed politics for the fall. Bitcoin fell 45.3% from the day after the US election to the day the new Senate committee chairs were announced. But it was already 38% below its October 2025 record before the election, and the Fed raised rates twice in the autumn. The record shows timing, not cause. {R30-11}
+The card's line for ordinary people: savers who may need the money within a year carry the most risk. {R34-4} Some blamed politics for the fall. Bitcoin fell 45.3% from the day after the US election to the day the new Senate committee chairs were announced. But it was already 38% below its October 2025 record before the election, and the Fed raised rates in September and again in December. The record shows timing, not cause. {R30-11}
 
 Bitcoin is used as money in very few places. El Salvador made accepting it voluntary in January 2025 under an IMF loan deal, and taxes there are paid in US dollars only. The US holds coins it has seized in a reserve, where they "shall not be sold". {R34-5} The Desk's reading is that people hold gold, and more and more bitcoin, as insurance against the whole system rather than as everyday money, while their spending money is a dollar token. {Q3}
 

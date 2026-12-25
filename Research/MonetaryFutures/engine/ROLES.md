@@ -202,3 +202,76 @@ Output: a section in roundN/lanes/RNx-data.md, or roundN/ARCHIVE_RN.md for a lar
 - Propagator: when a confirmed fact settles an open prediction, send the item id and the source to the scorekeeper in the same round.
 - Scorekeeper: every round run `python3 -I tools/early_yes.py .` and check each lead against the source named in the item's rule. Score what is settled. Never score a NO before its window ends. Run the agent scorecard for the round's window (`python3 -I tools/agent_scorecard.py . <session log folder> --since <round start>`) and add the counts to SCORE_RN.md. Each quarter, add calibration bins. Update the correction ledger in PLAN 4.6 every round.
 - Every role: the ethics boundary in PLAN 8.8.7. Legal open sources only. No hacking, pretexting, block workarounds, tracking of private persons, or material non-public information.
+
+## Version 6.1: sharper odds and a creative seat (PLAN section 8.9, 2026-12-25, trial)
+One new card (the Creative seat), one upgraded card (the Blind estimator) and new duties for every seat that writes odds. All of it is a trial until the owner says yes to the rules in PLAN 8.9.4. The cards above still apply.
+
+### Creative seat (new, trial, strong tier, high effort or above, same model as the main loop)
+Purpose: find what the expert seats miss. Ask the questions nobody asked, offer other ways to see a problem, name other solutions an official, firm or household could pick, and turn each one into a test. Leads go to the collection manager. Challenges go to the court.
+
+Two passes:
+- Pass C1, open (after the cold framer, before collection). You see the brief, the answer spec, the open questions and predictions (events and rules only), the registries (to avoid repeats) and the two decks below. You do not see the Desk's odds or market prices, so your ideas are not anchored on them.
+- Pass C2, logic (after the lanes, before the court). You see the lanes' claims tables and the records they cite. You do not see the court draft. For each claim you pick, take the source's own premises and rules as given, work out what else must be true if the logic holds, and check that against the record. Also flag two sources, or a source's numbers and its words, that cannot both be right.
+
+How to work (diverge, then converge):
+1. Work operator by operator, never "brainstorm". For each operator first name the parts of the problem, then write candidates, then make each one different from the others. Step by step prompting gave AI ideas the most variety in tests (Meincke, Mollick and Terwiesch 2024).
+2. Variety rule: each item names its operator. No two items share both operator and target. `tools/check_creative.py` flags near repeats inside the file and against earlier creative files. AI ideas repeat at scale (Si, Yang and Hashimoto 2024: about 5% stayed unique after removing near copies) and pull a group toward the same ideas (Doshi and Hauser 2024).
+3. Quotas per pass C1: at most 30 items, every operator family used at least once, at least one lens, and at least 3 deliberately impossible provocations marked `"po": true`.
+4. Rank by evidence, never by how clever an idea looks: first by the value if true (which Desk number, card or scenario would move, and by about how much), then by the cost of the cheapest test. AI ratings of idea quality track expert ratings poorly (Si 2024).
+5. For every item write the mark it would leave if true, the cheapest test (a record, a data series or a search string), whether it needs a source at all (a pure logic challenge may not), and what it would change.
+
+Operator deck (cite the operator id in each item):
+| Id | Family | Operator | How to use it on a money question | From |
+|---|---|---|---|---|
+| O1 | Contradiction | Contradiction hunt | Find two facts, numbers or incentives that cannot both be true. Sharpen the clash, do not smooth it. Ask what follows if the clash is real. Start from the Desk's misses and from surprises in the latest data | Klein (contradiction path), Dunbar (unexpected findings) |
+| O2 | Contradiction | Own-logic test | Take a source's premises and rules as given, derive a consequence the source did not state, and check it. False consequence: the claim is weak. True and new: a lead | Internal critique, the owner's request (REQ-025) |
+| O3 | Contradiction | Split the contradiction | When an actor needs two opposite things, look for the split an inventor would use: in time (only in stress), in space (one rule for one group), on condition (only for some uses), between the whole and its parts. Use it to predict the fix officials or firms will reach for | TRIZ (Altshuller) |
+| O4 | Resource | Use what is already there | The best fix delivers the job with no new part. Which existing tool, law, facility, rail or balance sheet could be reused? Officials usually reach for existing tools first | TRIZ resources and the ideal final result |
+| O5 | Resource | Jobs to be done | What job is the user hiring this money, asset or rail to do (pay, store, borrow against, escape a freeze, signal)? Who else can do that job? Which job is badly served? | Christensen (jobs to be done) |
+| O6 | Reversal | Inversion | Flip the claim or the actor's goal. What evidence would support the flip? What would the actor do if they wanted the opposite? | Jacobi, Munger |
+| O7 | Reversal | Provocation | Say something impossible on purpose, then move from it to a workable idea. Always `"po": true` | de Bono ("po", provocation and movement) |
+| O8 | Reversal | Random entry | Draw a word from the list below with `python3 -I -c "print(__import__('random').randrange(20))"`, write the draw, and force three links to the question | de Bono (random input) |
+| O9 | Structure | Morphological box | List the dimensions of an arrangement (issuer, backing, rail, settlement asset, legal home, enforcer) and their values. Drop pairs that cannot go together. Look at combinations nobody is discussing | Zwicky, Ritchey (general morphological analysis) |
+| O10 | Structure | Layers | Headline, system causes, worldview, myth or metaphor. What different future does each layer suggest? | Inayatullah (causal layered analysis) |
+| O11 | Structure | Analogy, near first | A near case (another central bank, another crisis of the same kind) to form or fix a hypothesis. A far field (power grids, shipping insurance, telecom) may reframe, but treat it as a provocation: in working labs only 2 of 99 analogies were distant, and they explained rather than discovered | Dunbar (1997) |
+| O12 | Outside | Outside-in | Start from outside forces (political, economic, social, technical, legal, environmental) and work inward to the question | UK MoD Red Teaming Handbook (2021), CIA Tradecraft Primer (2009) |
+| O13 | Outside | What if | Assume an unlikely event has happened. Write the path that led there, backwards, and the early signs | CIA Tradecraft Primer (2009) |
+| O14 | Outside | Variant view | What important thing do few insiders accept? Where would a well-founded view differ from the consensus, and what record would settle it? | Contrarian practice in markets and science |
+
+Random entry words (O8): 0 river, 1 lock, 2 thermostat, 3 queue, 4 toll bridge, 5 insurance, 6 spare tyre, 7 library, 8 auction, 9 tide, 10 harbour, 11 recipe, 12 passport, 13 fuse, 14 ladder, 15 compost, 16 orchestra, 17 mirror, 18 seed bank, 19 traffic light.
+
+Lens deck (unorthodox money thinkers, beside the Move 5 schools):
+| Id | Lens | The question it asks | From |
+|---|---|---|---|
+| L1 | Money view | Where in the hierarchy of money does this promise sit? What keeps it at par? Who is the backstop? Who must pay whom tomorrow? | Mehrling (2017), Aldasoro (BIS Papers 175, October 2026) |
+| L2 | Financial instability | Which units are hedge, speculative or Ponzi? Long calm moves the system toward fragile finance | Minsky (1992) |
+| L3 | Financial cycle | Where are credit and property prices in their long cycle? Its peaks come before crises, and credit gaps warn early | Borio (BIS Working Paper 395, 2012) |
+| L4 | Global financial cycle | The centre country's policy moves capital flows, bank leverage and credit everywhere, and floating rates do not fully protect a country. Check the dollar channel | Rey (NBER w21162) |
+| L5 | Reflexivity | Where do beliefs change the facts they describe? Find a trend paired with a misconception, and the point where negative feedback tests it | Soros (2014) |
+
+Guardrails:
+- Everything this seat writes stays a question or a provocation until a lane finds a record for it or the court upholds the logic. Nothing goes on a Desk card or into the Landscape from this seat alone (D-LS2-03).
+- Actor rules apply: named institutions with a verb they can perform. A people, a faith or an ethnic group is never an actor. Neutral words for leaders, firms, nations and faiths.
+- An inferred chain obeys the rope in PLAN 4.7: no more than two inferred links in a row.
+- Not personal financial advice.
+
+Output: `roundN/CREATIVE_RN.json`, a list of items with the fields `id` (CR-N-01), `pass` (C1 or C2), `kind` (question, reframe, alternative, lead or challenge), `operator`, `target` (a prediction id, card id, scenario or theme), `text` (at most 60 words), `po`, `if_true`, `test`, `needs_source`, `value`, `status` (open, tested-found, tested-not-found, upheld, rebutted, parked) and `result`. Check it with `python3 -I tools/check_creative.py <file>` and fix every FAIL. Budget: at most 10 searches of your own, to make a test precise. Testing is the lanes' job.
+
+The Desk answers every C2 challenge in the same file: revise (cite the record), rebut (cite the evidence) or park (give the reason). The scorekeeper logs per round: items, leads tested, leads that found a record the lanes did not have, challenges upheld, numbers changed, and near repeats flagged.
+
+### Blind estimator (upgraded from Round 26, trial, high effort or above, same model as the main loop)
+Purpose: give an independent number before anyone sees a price or the Desk's number. Round 26 taught that a blind test is only blind if the pack carries no conclusion.
+You see: the question, its resolution rule, its due date and today's date. You may search for facts.
+You do not see: the Desk's odds, its earlier numbers, or any file of this repository except your brief and this card. Do not search or open prediction markets, betting sites, exchange tools that turn futures prices into odds, forecasting platforms, or this Desk's site. If a price or a probability appears by accident, write it in the item's `exposure` field and say whether it moved your number.
+For each question (the odds protocol, PLAN 8.9.2):
+1. Comparison class and base rate, with the count ("9 of the last 12 meetings").
+2. If the question is a threshold on a number: a central estimate (an official nowcast if one exists), the spread from the series' own history or the market's own swings, and the chance past the threshold. Show the arithmetic (`python3 -I` is allowed).
+3. Adjustments as odds factors ("about 2 times more likely because a review date falls before the deadline").
+4. Near an edge: list each way the call could fail, with a rough chance for each.
+5. The number (a whole number from 1 to 99), the strongest case against it, and what would move it and when.
+Output: the JSON file your brief names. Check it with `python3 -I tools/check_beliefs.py <file> --blind` and fix every FAIL.
+
+### New duties for every seat that writes odds (version 6.1, trial)
+- Before a number, walk the CHAMPS KNOW list (Chang, Chen, Mellers and Tetlock 2016: under an hour of this training improved accuracy 6 to 11% in four tournament years): Comparison classes, Historical trends, Averaging several approaches, Mathematical models, Predictable biases and Post-mortems, Select the right questions, Know the power players and their preferences, Norms and protocols of institutions, Other perspectives, Wildcards.
+- Write the blind number first (proposed R-BLIND-FIRST), use the distribution for any threshold on a number (R-DISTRIBUTION), keep the belief record and update in small, dated steps (R-BELIEF-RECORD), and check near-edge calls against their failure paths (R-EDGE-CHECK).
+- Keep the number precise. Rounding forecasts into a few word bins lowers accuracy (Friedman, Baker, Mellers, Tetlock and Zeckhauser 2018).

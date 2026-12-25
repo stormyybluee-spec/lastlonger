@@ -14,7 +14,7 @@ The loudest voice for energy money this quarter was Elon Musk, who said in Octob
 
 The Desk's panel found a pattern that investors should know about. Eight of the nine "energy money" statements it logged for 2025 and 2026 fell within about a month of a Musk capital event, such as a pay vote, a merger or a share listing. Musk has a capital event most months, so this is suggestive, not proof. The gap between words and capacity is also wide: Musk spoke of 200 gigawatts a year of US solar production while Tesla's Buffalo line makes about 0.3 gigawatts a year. The panel's verdict is that the idea is both a sincere long run belief and a story that supports share prices, at 65 in 100 for both. [Desk: DQ2]
 
-The business reading follows from that. The part of the story that can be valued is real: power, storage and compute are scarce, and they are sold for dollars. So the Desk reads the Musk companies on gigawatts delivered and compute sold, not on the currency talk. US law also closes the door on a power-backed coin. A token backed by kilowatt hours cannot qualify as a payment stablecoin, which must hold dollars and short Treasury bills, and wages must be paid in cash. [Desk: DQ2]
+The business reading follows from that. The part of the story that can be valued is real: power, storage and compute are scarce, and they are sold for dollars. So the Desk reads the Musk companies on gigawatts delivered and compute sold, not on the currency talk. US law also closes the door on a power-backed coin. A token backed by kilowatt hours cannot qualify as a payment stablecoin, which must hold dollars or short Treasury bills, and wages must be paid in cash. [Desk: DQ2]
 
 ### A cost that jumps
 

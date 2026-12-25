@@ -613,5 +613,91 @@
   ],
   "changes": [],
   "status": "in force"
+ },
+ {
+  "id": "R-BLIND-FIRST",
+  "name": "Proposed on 25 December 2026 (REQ-025), a trial, not in force until the owner says yes. Before the Desk sees a market price or its own earlier number, a blind estimator writes a number with its comparison class, adjustments as odds factors and the strongest case against (PLAN 8.9.2). The blind number, the market price and the Desk's final number are all kept and scored. After 30 scored items carry both a blind number and a market price, the way of combining them that scores best is proposed to the owner. Until then the final number is the Desk's own judgment",
+  "where": "PLAN.md section 8.9, engine/ROLES.md (Version 6.1), engine/STUDY_2026-12-25.md",
+  "introduced": {
+   "version": "6.1",
+   "date": "2026-12-25"
+  },
+  "scope": [
+   "new-prediction",
+   "scoring"
+  ],
+  "changes": [],
+  "status": "proposed (trial)"
+ },
+ {
+  "id": "R-DISTRIBUTION",
+  "name": "Proposed on 25 December 2026 (REQ-025), a trial, not in force until the owner says yes. A prediction on a threshold for a number (a data release, a market level, a count) writes a central estimate (the official nowcast where one exists), a spread from the series' own history or volatility, and the chance past the threshold, with the arithmetic. A story moves that chance only through a written odds factor",
+  "where": "PLAN.md section 8.9, engine/ROLES.md (Version 6.1), engine/STUDY_2026-12-25.md",
+  "introduced": {
+   "version": "6.1",
+   "date": "2026-12-25"
+  },
+  "scope": [
+   "new-prediction"
+  ],
+  "changes": [],
+  "status": "proposed (trial)"
+ },
+ {
+  "id": "R-BELIEF-RECORD",
+  "name": "Proposed on 25 December 2026 (REQ-025), a trial, not in force until the owner says yes. Each open prediction due within 120 days has a belief record in vault/beliefs.json: what supports it, what is against it, what is still open, the next review date, and dated updates, each with a new number and the odds factor behind it. It is reviewed at each named trigger, in each round that touches its theme, and at least every 30 days. The registered number is never rewritten. The scorekeeper scores the first, latest and time-averaged numbers",
+  "where": "PLAN.md section 8.9, engine/ROLES.md (Version 6.1), engine/STUDY_2026-12-25.md",
+  "introduced": {
+   "version": "6.1",
+   "date": "2026-12-25"
+  },
+  "scope": [
+   "new-prediction",
+   "scoring"
+  ],
+  "changes": [],
+  "status": "proposed (trial)"
+ },
+ {
+  "id": "R-EDGE-CHECK",
+  "name": "Proposed on 25 December 2026 (REQ-025), a trial, not in force until the owner says yes. A call at 75 or above, or 25 or below, lists the ways it could turn out wrong, with a chance for each, and the number follows from them",
+  "where": "PLAN.md section 8.9, engine/ROLES.md (Version 6.1), engine/STUDY_2026-12-25.md",
+  "introduced": {
+   "version": "6.1",
+   "date": "2026-12-25"
+  },
+  "scope": [
+   "new-prediction"
+  ],
+  "changes": [],
+  "status": "proposed (trial)"
+ },
+ {
+  "id": "R-CREATIVE-SEAT",
+  "name": "Proposed on 25 December 2026 (REQ-025), a trial, not in force until the owner says yes. Standard and Full rounds run the Creative seat (PLAN 8.9.3): pass C1 after the brief and before collection, pass C2 beside the verifier and red team. Everything it writes is a provocation until a lane finds the record or the court upholds the logic, and nothing it writes goes on a card directly. The court answers each challenge (revise, rebut or park). The round logs items, unique items, leads tested and found, challenges upheld, and numbers or cards changed",
+  "where": "PLAN.md section 8.9, engine/ROLES.md (Version 6.1), engine/STUDY_2026-12-25.md",
+  "introduced": {
+   "version": "6.1",
+   "date": "2026-12-25"
+  },
+  "scope": [
+   "round"
+  ],
+  "changes": [],
+  "status": "proposed (trial)"
+ },
+ {
+  "id": "R-SHADOW-RECAL",
+  "name": "Proposed on 25 December 2026 (REQ-025), a trial, not in force until the owner says yes. Every forecast diagnosis (tools/forecast_diag.py) reports a held-out shadow recalibration of the Desk's odds. At 150 scored items a recalibration is proposed to the owner only if it beats the Desk's own numbers by more than 0.005 on held-out items. Extends R-CALIBRATION, which stays in force",
+  "where": "PLAN.md section 8.9, engine/ROLES.md (Version 6.1), engine/STUDY_2026-12-25.md",
+  "introduced": {
+   "version": "6.1",
+   "date": "2026-12-25"
+  },
+  "scope": [
+   "scoring"
+  ],
+  "changes": [],
+  "status": "proposed (trial)"
  }
 ]

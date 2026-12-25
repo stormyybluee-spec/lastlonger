@@ -189,7 +189,7 @@ Japan pushed the same way. Its central bank raised its rate to around 1.5% on 18
 
 ### Managing the debt without a cap
 
-Some people expect the Fed and the Treasury to agree on a cap for long term interest rates, as they did during the Second World War. The Desk found little sign of it. The Fed's October minutes kept reserve management purchases at zero and contained no long bond buying and no language on yield levels. A Fed that shrinks its balance sheet while hiking is the opposite of yield control. {R20-4}
+Some people expect the Fed and the Treasury to agree on a cap for long term interest rates, as they did during the Second World War. The Desk found little sign of it. The Fed's October minutes kept reserve management purchases at zero and contained no long bond buying and no language on yield levels. In October and November its balance sheet drifted down while it raised rates, the opposite of yield control. {R20-4} On 11 December the New York Fed restarted small bill purchases, about USD 10 billion over a month, to keep bank reserves ample. The Desk reads that as plumbing, not a cap on yields. {R24-11} {R28-4}
 
 The Desk's odds for an explicit cap on Treasury yields are 3 in 100 by the end of 2028 and 15 by 2035. A milder accord on the Fed's balance sheet, the kind Fed Chair Kevin Warsh has floated, gets 25 by the end of 2028. History cuts against a cap without a crisis: the wartime peg ended in 1951 after consumer prices rose 17.6% in a year. {R5-3}
 
@@ -457,9 +457,9 @@ From the state's seat, "digital money" is not one thing. The Desk counts about s
 
 ### Seven kinds of digital money
 
-A retail central bank digital currency, or CBDC, is a direct claim on the central bank held by the public, like China's e-CNY or the planned digital euro. A wholesale CBDC is central bank money on a ledger used only between banks. A regulated stablecoin is a private company's debt that must hold Treasury bills. A tokenized deposit is a bank deposit on a blockchain, backed by the bank's loans. A fast payment system like FedNow is only a quicker pipe between existing bank accounts. And cash is the only bearer money with no ledger at all. {DQ4}
+A retail central bank digital currency, or CBDC, is a direct claim on the central bank held by the public, like China's e-CNY or the planned digital euro. A wholesale CBDC is central bank money on a ledger used only between banks. A regulated stablecoin is a private company's debt that must be backed one to one by cash, bank deposits, short Treasury bills or similar safe assets. A tokenized deposit is a bank deposit on a blockchain, backed by the bank's loans. A fast payment system like FedNow is only a quicker pipe between existing bank accounts. And cash is the only bearer money with no ledger at all. {DQ4}
 
-Each option moves money onto a different balance sheet. A retail CBDC pulls deposits out of banks and onto the central bank, which competes with bank lending, so it gets capped and pays no interest. A stablecoin pulls money into Treasury bills, because the issuer must buy them, which is why the US Treasury prefers it. A tokenized deposit leaves money in the bank, so lending is unchanged. In every case, control and data sit with whoever keeps the ledger and whoever can be ordered to freeze it. {DQ4}
+Each option moves money onto a different balance sheet. A retail CBDC pulls deposits out of banks and onto the central bank, which competes with bank lending, so it gets capped and pays no interest. A stablecoin pulls money into safe short assets, mostly Treasury bills, because the issuer must hold them one to one, which is why the US Treasury prefers it. The law also allows cash, deposits, overnight repo and government money funds, so buying bills is a choice, not a duty. {R28-3} A tokenized deposit leaves money in the bank, so lending is unchanged. In every case, control and data sit with whoever keeps the ledger and whoever can be ordered to freeze it. {DQ4}
 
 ### Three blocs, three choices
 
@@ -476,7 +476,7 @@ The rest of the world is mostly looking. In a 2024 survey by the Bank for Intern
 - Europe: a capped public digital euro, with a pilot from 2027 and first issue no sooner than 2029. {DQ4}
 - China: a public e-CNY that now pays interest, with money and data both held by the state. {DQ4, R34-8}
 
-The panel put the difference in one sentence. The US keeps seigniorage and Treasury demand by licensing private issuers that must buy bills, and keeps control by making them freeze on order. Europe buys payment sovereignty with a capped public option. China keeps money and data public. {DQ4}
+The panel put the difference in one sentence. The US keeps seigniorage and Treasury demand by licensing private issuers that must hold bills or other safe short assets, and keeps control by making them freeze on order. Europe buys payment sovereignty with a capped public option. China keeps money and data public. {DQ4}
 
 ### Control without liability
 
@@ -522,7 +522,7 @@ So the Desk puts the chance of a crypto market law before 2028 at 8 in 100, belo
 
 One charter decision sits with an agency, not the Senate. On 14 August 2026 the national bank regulator gave World Liberty Trust Company, linked to the President's family crypto firm, preliminary conditional approval for a national trust bank that would issue a dollar stablecoin. It is not final, and it expires if the bank is not open by 14 February 2028. The Desk puts 55 in 100 on final approval and opening by then. {R30-9}
 
-Markets reacted, but the record shows timing, not cause. Bitcoin fell 45.3% from its close on 4 November, the day after the election, to its close on 16 December, the day the chair list was announced. It was already falling before, and the Fed raised rates twice in the same span. {R30-11}
+Markets reacted, but the record shows timing, not cause. Bitcoin fell 45.3% from its close on 4 November, the day after the election, to its close on 16 December, the day the chair list was announced. It was already falling before, and the Fed raised rates once in the same span, on 9 December, its second rise of 2026 after September. {R30-11} {R24-11}
 
 !dates The rail dates for governments
 - 18 January 2027 | The US stablecoin law takes effect, with reserve, payout and freeze duties for licensed issuers. {R28-3}
@@ -1080,7 +1080,7 @@ Energy and compute become leverage and collateral, not money. Grid rules decide 
 
 Gold becomes the self-insurance of states that fear the freeze button. It inherits a role, not the crown. {R4-12}
 
-The new rails get licensed, not banned. The US gets "control without liability": private issuers that must buy Treasury bills and must freeze on order. Europe builds a capped public option, and China keeps money and data public. {DQ4}
+The new rails get licensed, not banned. The US gets "control without liability": private issuers that must hold Treasury bills or other safe short assets and must freeze on order. Europe builds a capped public option, and China keeps money and data public. {DQ4}
 
 China's factories make more than their buyers take, and other governments answer with walls, quotas and truces that roll every few weeks. Who buys the extra output of China and of the machines is the question that links the surplus, the AI boom and the debate on a universal income. {R32-17}
 

@@ -520,6 +520,20 @@
 ]
 },
 {
+"id": "REQ-025",
+"type": "request",
+"text": "Raise forecast accuracy as far as sound methods allow, study world-class and unorthodox experts, and add a creative seat to the intelligence stack. Asks: Push the accuracy of the Desk's predictions and scores as high as any sound method or route allows, accepting that no forecast can be perfect / Self-study world-class experts across many fields, unorthodox ones included, and add what the intelligence stack lacks, under the Plan's rules / Add a creative, out-of-the-box seat beside the expert seats. It asks questions and offers other points of view and other solutions that officials and industry insiders may miss, gives the sourcing seat new leads, and may test the Desk's reasoning with the sources' own logic / Study the best creative thinkers and methods, from this field or any other, to build that seat. The owner's own example showed the gap: in an everyday product problem, the fix came from reusing a part the system already had, and the owner found it, not an AI assistant. Left out: The six proposed rules wait for the owner's yes, so they are not in force / 27 creative leads are left open for later rounds / Card R30-11 and the odds on card R4-12 wait for the next Desk round / P21-03 and P32-13 keep their numbers until the Desk reads the records the blind file cites",
+"file": "vault/requests/REQ-025.md",
+"date": "2026-12-25",
+"status": "done",
+"left_out": [
+"The six proposed rules wait for the owner's yes, so they are not in force",
+"27 creative leads are left open for later rounds",
+"Card R30-11 and the odds on card R4-12 wait for the next Desk round",
+"P21-03 and P32-13 keep their numbers until the Desk reads the records the blind file cites"
+]
+},
+{
 "id": "SRC-004A",
 "type": "source",
 "text": "YouTube video transcript, \"the real fourth sector\" https://www.youtube.com/watch?v=LMiadHKsf64&list=PLgImx0ljoCnaMY68IrUegAX7gqf0kFEsM&index=38",
@@ -609,7 +623,8 @@
 "text": "Evidence ladder: tiers and statuses for every claim",
 "file": "PLAN 4.1",
 "since": "2026-10-22",
-"version": "1.0"
+"version": "1.0",
+"status": "in force"
 },
 {
 "id": "R-DATED",
@@ -617,7 +632,8 @@
 "text": "Every figure carries a source, a source date and an as-of date",
 "file": "PLAN 4.1 and engine/SOURCES.md",
 "since": "2026-10-22",
-"version": "1.0"
+"version": "1.0",
+"status": "in force"
 },
 {
 "id": "R-MARKET-ODDS",
@@ -625,7 +641,8 @@
 "text": "Compare desk odds with a market price where one exists",
 "file": "PLAN 4.1c",
 "since": "2026-10-22",
-"version": "3.0"
+"version": "3.0",
+"status": "in force"
 },
 {
 "id": "R-PREREG",
@@ -633,7 +650,8 @@
 "text": "Predictions are written before the event with an exact resolution rule and scored after",
 "file": "PLAN round log Round 5, tools/score_prereg.py",
 "since": "2026-10-23",
-"version": "3.5"
+"version": "3.5",
+"status": "in force"
 },
 {
 "id": "R-7MOVES",
@@ -641,7 +659,8 @@
 "text": "The intel flow: seven moves with sourcing steps and pass tests",
 "file": "PLAN 4.5",
 "since": "2026-10-24",
-"version": "4.0"
+"version": "4.0",
+"status": "in force"
 },
 {
 "id": "R-INDEPENDENCE",
@@ -649,7 +668,8 @@
 "text": "Verifier and red team work blind and in parallel, the court decides",
 "file": "PLAN 6.3",
 "since": "2026-10-24",
-"version": "4.1"
+"version": "4.1",
+"status": "in force"
 },
 {
 "id": "R-UNSEEN",
@@ -657,7 +677,8 @@
 "text": "Unseen mode: graded guesses past where documents stop, never shown as findings",
 "file": "PLAN 4.7",
 "since": "2026-11-11",
-"version": "5.0"
+"version": "5.0",
+"status": "in force"
 },
 {
 "id": "R-TWO-STACKS",
@@ -665,7 +686,8 @@
 "text": "Fundamentals stack and Intelligence stack are kept apart",
 "file": "PLAN 1.1",
 "since": "2026-11-11",
-"version": "5.1"
+"version": "5.1",
+"status": "in force"
 },
 {
 "id": "R-PLAIN",
@@ -673,7 +695,8 @@
 "text": "Plain English for an 18-year-old reader with English as a second language",
 "file": "PLAN 8.1",
 "since": "2026-10-22",
-"version": "1.0"
+"version": "1.0",
+"status": "in force"
 },
 {
 "id": "R-NEUTRAL",
@@ -681,7 +704,8 @@
 "text": "No blame on any people, nation or faith, neutral words on leaders",
 "file": "PLAN 8.1",
 "since": "2026-10-22",
-"version": "1.0"
+"version": "1.0",
+"status": "in force"
 },
 {
 "id": "R-LENS-SEAT",
@@ -689,7 +713,8 @@
 "text": "Lens 1, whose seat: winners and losers table, Malaysia always a row",
 "file": "PLAN 4.8",
 "since": "2026-12-11",
-"version": "5.2"
+"version": "5.2",
+"status": "in force"
 },
 {
 "id": "R-LENS-ACTOR",
@@ -697,7 +722,8 @@
 "text": "Lens 2, what kind of actor, not only which nation",
 "file": "PLAN 4.8",
 "since": "2026-12-11",
-"version": "5.2"
+"version": "5.2",
+"status": "in force"
 },
 {
 "id": "R-LENS-TWO-MARKETS",
@@ -705,7 +731,8 @@
 "text": "Lens 3, track the official and the shadow market side by side",
 "file": "PLAN 4.8",
 "since": "2026-12-11",
-"version": "5.2"
+"version": "5.2",
+"status": "in force"
 },
 {
 "id": "R-LENS-PRICE-VENUE",
@@ -713,7 +740,8 @@
 "text": "Lens 4, every price records venue, session and kind, a move counts as lasting only after a second dated reading. Changed: 5.3 2026-12-23: The venue record moves to the Vault price table (vault/prices/observations.csv). The Desk prints only the one or two prices that carry an argument, each with its Vault id.",
 "file": "PLAN 4.8",
 "since": "2026-12-11",
-"version": "5.2"
+"version": "5.2",
+"status": "in force"
 },
 {
 "id": "R-LENS-WHO-KNOWS",
@@ -721,7 +749,8 @@
 "text": "Lens 5, who knows first, and the footprints each channel leaves",
 "file": "PLAN 4.8",
 "since": "2026-12-11",
-"version": "5.2"
+"version": "5.2",
+"status": "in force"
 },
 {
 "id": "R-WORLD-LANE",
@@ -729,7 +758,8 @@
 "text": "Standing world-events lane in every Desk round",
 "file": "PLAN 6.5, engine/ROLES.md",
 "since": "2026-12-11",
-"version": "5.2"
+"version": "5.2",
+"status": "in force"
 },
 {
 "id": "R-SRC-FICTION",
@@ -737,7 +767,8 @@
 "text": "Fiction is class F, a source of hypotheses only",
 "file": "engine/SOURCES.md",
 "since": "2026-12-11",
-"version": "5.2"
+"version": "5.2",
+"status": "in force"
 },
 {
 "id": "R-SRC-AISUMMARY",
@@ -745,7 +776,8 @@
 "text": "An AI search summary is T5 until each claim is checked against the page it cites",
 "file": "engine/SOURCES.md",
 "since": "2026-12-11",
-"version": "5.2"
+"version": "5.2",
+"status": "in force"
 },
 {
 "id": "R-SPEECH-CLAIM",
@@ -753,7 +785,8 @@
 "text": "A number said in a speech or video is a claim by the speaker, graded confirmed, partly confirmed, contradicted, not found or opinion",
 "file": "PLAN 8.6",
 "since": "2026-12-23",
-"version": "5.3"
+"version": "5.3",
+"status": "in force"
 },
 {
 "id": "R-VAULT-FIRST",
@@ -761,7 +794,8 @@
 "text": "Before new research, ask the Vault (tools/ask_vault.py) and reuse what is there",
 "file": "PLAN 8.6",
 "since": "2026-12-23",
-"version": "5.3"
+"version": "5.3",
+"status": "in force"
 },
 {
 "id": "R-VERBATIM",
@@ -769,7 +803,8 @@
 "text": "Every owner request and every pasted source is stored whole in the Vault before any summary",
 "file": "PLAN 8.6",
 "since": "2026-12-23",
-"version": "5.3"
+"version": "5.3",
+"status": "in force"
 },
 {
 "id": "R-DECISION-STAMP",
@@ -777,7 +812,8 @@
 "text": "Every court decision is written to vault/decisions.jsonl with the rules and plan version it relied on",
 "file": "PLAN 8.6",
 "since": "2026-12-23",
-"version": "5.3"
+"version": "5.3",
+"status": "in force"
 },
 {
 "id": "R-RULE-SWEEP",
@@ -785,7 +821,8 @@
 "text": "When a rule is added or changed, tools/build_vault.py lists every earlier decision that relied on it or falls in its scope, for re-checking",
 "file": "PLAN 8.6",
 "since": "2026-12-23",
-"version": "5.3"
+"version": "5.3",
+"status": "in force"
 },
 {
 "id": "R-PRICE-DIET",
@@ -793,7 +830,8 @@
 "text": "Price diet: the visible part of a Desk card (headline, question, first paragraph) carries at most two prices or money figures, the whole card at most five, every other reading lives in the Vault",
 "file": "PLAN 8.6",
 "since": "2026-12-23",
-"version": "5.3"
+"version": "5.3",
+"status": "in force"
 },
 {
 "id": "R-BLOCKED-SOURCE",
@@ -801,7 +839,8 @@
 "text": "Blocked sources: when a site or PDF refuses an AI tool, try a real browser, then a browser on the owner's computer, then ask the owner for the file. Never guess the content, never treat a summary of a blocked file as the file, and never use tricks to get around a site's block. Log it in vault/blocked.jsonl",
 "file": "PLAN.md section 8.7, engine/ROLES.md, engine/SOURCES.md",
 "since": "2026-12-23",
-"version": "5.4"
+"version": "5.4",
+"status": "active"
 },
 {
 "id": "R-COLLECTION-PLAN",
@@ -809,7 +848,8 @@
 "text": "Every Standard or Full round writes its requirements and the record for each before Wave 1 (REQS_RN.md, the Collection manager)",
 "file": "PLAN 8.8",
 "since": "2026-12-24",
-"version": "6.0"
+"version": "6.0",
+"status": "in force"
 },
 {
 "id": "R-SEARCH-PROTOCOL",
@@ -817,7 +857,8 @@
 "text": "Each requirement gets a record query, a local-language query when an actor does not publish in English, and a disconfirming query",
 "file": "PLAN 8.8",
 "since": "2026-12-24",
-"version": "6.0"
+"version": "6.0",
+"status": "in force"
 },
 {
 "id": "R-API-FIRST",
@@ -825,7 +866,8 @@
 "text": "Read vault/reach.json and use the data API or the record itself before any news page",
 "file": "PLAN 8.8",
 "since": "2026-12-24",
-"version": "6.0"
+"version": "6.0",
+"status": "in force"
 },
 {
 "id": "R-DEPTH",
@@ -833,7 +875,8 @@
 "text": "Claims carry a depth: D3 the record, D2 an official page about it, D1 news quoting it, D0 no traceable origin. T0 and T1 claims need D2 or D3",
 "file": "PLAN 8.8",
 "since": "2026-12-24",
-"version": "6.0"
+"version": "6.0",
+"status": "in force"
 },
 {
 "id": "R-QUOTE-RECORD",
@@ -841,7 +884,8 @@
 "text": "Every T0 to T2 claim carries the exact words or cell value it rests on, copied at lane time",
 "file": "PLAN 8.8",
 "since": "2026-12-24",
-"version": "6.0"
+"version": "6.0",
+"status": "in force"
 },
 {
 "id": "R-SOURCE-GRADE",
@@ -849,7 +893,8 @@
 "text": "Each source carries reliability A to F and credibility 1 to 6 (NATO scale) next to the evidence tier",
 "file": "PLAN 8.8",
 "since": "2026-12-24",
-"version": "6.0"
+"version": "6.0",
+"status": "in force"
 },
 {
 "id": "R-CIRCULAR",
@@ -857,7 +902,8 @@
 "text": "Reports that trace to one origin (one wire story, press release or dataset) count as one source",
 "file": "PLAN 8.8",
 "since": "2026-12-24",
-"version": "6.0"
+"version": "6.0",
+"status": "in force"
 },
 {
 "id": "R-IDENTITY-CHECK",
@@ -865,7 +911,8 @@
 "text": "A number with an accounting partner is checked against it: mass balance, mirror trade, unit price, the Treasury cash identity, sectoral balances",
 "file": "PLAN 8.8",
 "since": "2026-12-24",
-"version": "6.0"
+"version": "6.0",
+"status": "in force"
 },
 {
 "id": "R-EARLY-SCORE",
@@ -873,7 +920,8 @@
 "text": "Every round runs tools/early_yes.py and scores the predictions that the source named in their rule has already settled. A NO is never scored before its window ends",
 "file": "PLAN 8.8",
 "since": "2026-12-24",
-"version": "6.0"
+"version": "6.0",
+"status": "in force"
 },
 {
 "id": "R-CALENDAR",
@@ -881,7 +929,8 @@
 "text": "Scheduled dates come from the issuer's own published calendar. A search that finds no date is not proof that there is none",
 "file": "PLAN 8.8",
 "since": "2026-12-24",
-"version": "6.0"
+"version": "6.0",
+"status": "in force"
 },
 {
 "id": "R-STATUS-QUO",
@@ -889,7 +938,8 @@
 "text": "A prediction of change inside a short window writes the base rate of nothing happening first",
 "file": "PLAN 8.8",
 "since": "2026-12-24",
-"version": "6.0"
+"version": "6.0",
+"status": "in force"
 },
 {
 "id": "R-CALIBRATION",
@@ -897,7 +947,8 @@
 "text": "Calibration bins each quarter. No extremizing of the Desk's odds before 150 scored predictions",
 "file": "PLAN 8.8",
 "since": "2026-12-24",
-"version": "6.0"
+"version": "6.0",
+"status": "in force"
 },
 {
 "id": "R-SCORECARD",
@@ -905,7 +956,8 @@
 "text": "An agent scorecard every round for the round's time window (tools/agent_scorecard.py)",
 "file": "PLAN 8.8",
 "since": "2026-12-24",
-"version": "6.0"
+"version": "6.0",
+"status": "in force"
 },
 {
 "id": "R-OPEN-SOURCE-ETHICS",
@@ -913,7 +965,8 @@
 "text": "Legal open sources only. No hacking, pretexting, paywall or bot-block workarounds, tracking of private persons, or material non-public information",
 "file": "PLAN 8.8",
 "since": "2026-12-24",
-"version": "6.0"
+"version": "6.0",
+"status": "in force"
 },
 {
 "id": "R-DISAGREE",
@@ -921,7 +974,8 @@
 "text": "Each round with market-priced events looks for at least two predictions where the Desk has a written reason to differ from the market by 10 points or more, with the evidence that would prove it wrong (field why_differ), or says none was found. No disagreement without a reason",
 "file": "PLAN 8.8.6",
 "since": "2026-12-24",
-"version": "6.0"
+"version": "6.0",
+"status": "in force"
 },
 {
 "id": "R-ROUND-GATE",
@@ -929,7 +983,8 @@
 "text": "A round closes only when tools/round_gate.py passes. A check that cannot pass needs a written waiver with its reason in the round's ROUND.json. From Round 30 the site build stops while the newest required round fails",
 "file": "PLAN 8.8.9",
 "since": "2026-12-24",
-"version": "6.0"
+"version": "6.0",
+"status": "in force"
 },
 {
 "id": "R-CHECKER-SEAT",
@@ -937,7 +992,8 @@
 "text": "Helpers that check work (verifiers, red teams, cold readers, blind estimators, the court) run on the same model as the main loop at high effort or above, or the main loop does the check itself. Smaller models only for mechanical jobs such as downloads",
 "file": "PLAN 8.8.6",
 "since": "2026-12-24",
-"version": "6.0"
+"version": "6.0",
+"status": "in force"
 },
 {
 "id": "R-EFFORT-LOG",
@@ -945,7 +1001,62 @@
 "text": "Each round records its effort levels, helpers and token cost from tools/agent_scorecard.py, in ROUND.json and as an Effort line in its log entry, so quality can be compared across effort levels. Model names are not stored",
 "file": "PLAN 8.8.6",
 "since": "2026-12-24",
-"version": "6.0"
+"version": "6.0",
+"status": "in force"
+},
+{
+"id": "R-BLIND-FIRST",
+"type": "rule",
+"text": "Proposed on 25 December 2026 (REQ-025), a trial, not in force until the owner says yes. Before the Desk sees a market price or its own earlier number, a blind estimator writes a number with its comparison class, adjustments as odds factors and the strongest case against (PLAN 8.9.2). The blind number, the market price and the Desk's final number are all kept and scored. After 30 scored items carry both a blind number and a market price, the way of combining them that scores best is proposed to the owner. Until then the final number is the Desk's own judgment",
+"file": "PLAN.md section 8.9, engine/ROLES.md (Version 6.1), engine/STUDY_2026-12-25.md",
+"since": "2026-12-25",
+"version": "6.1",
+"status": "proposed (trial)"
+},
+{
+"id": "R-DISTRIBUTION",
+"type": "rule",
+"text": "Proposed on 25 December 2026 (REQ-025), a trial, not in force until the owner says yes. A prediction on a threshold for a number (a data release, a market level, a count) writes a central estimate (the official nowcast where one exists), a spread from the series' own history or volatility, and the chance past the threshold, with the arithmetic. A story moves that chance only through a written odds factor",
+"file": "PLAN.md section 8.9, engine/ROLES.md (Version 6.1), engine/STUDY_2026-12-25.md",
+"since": "2026-12-25",
+"version": "6.1",
+"status": "proposed (trial)"
+},
+{
+"id": "R-BELIEF-RECORD",
+"type": "rule",
+"text": "Proposed on 25 December 2026 (REQ-025), a trial, not in force until the owner says yes. Each open prediction due within 120 days has a belief record in vault/beliefs.json: what supports it, what is against it, what is still open, the next review date, and dated updates, each with a new number and the odds factor behind it. It is reviewed at each named trigger, in each round that touches its theme, and at least every 30 days. The registered number is never rewritten. The scorekeeper scores the first, latest and time-averaged numbers",
+"file": "PLAN.md section 8.9, engine/ROLES.md (Version 6.1), engine/STUDY_2026-12-25.md",
+"since": "2026-12-25",
+"version": "6.1",
+"status": "proposed (trial)"
+},
+{
+"id": "R-EDGE-CHECK",
+"type": "rule",
+"text": "Proposed on 25 December 2026 (REQ-025), a trial, not in force until the owner says yes. A call at 75 or above, or 25 or below, lists the ways it could turn out wrong, with a chance for each, and the number follows from them",
+"file": "PLAN.md section 8.9, engine/ROLES.md (Version 6.1), engine/STUDY_2026-12-25.md",
+"since": "2026-12-25",
+"version": "6.1",
+"status": "proposed (trial)"
+},
+{
+"id": "R-CREATIVE-SEAT",
+"type": "rule",
+"text": "Proposed on 25 December 2026 (REQ-025), a trial, not in force until the owner says yes. Standard and Full rounds run the Creative seat (PLAN 8.9.3): pass C1 after the brief and before collection, pass C2 beside the verifier and red team. Everything it writes is a provocation until a lane finds the record or the court upholds the logic, and nothing it writes goes on a card directly. The court answers each challenge (revise, rebut or park). The round logs items, unique items, leads tested and found, challenges upheld, and numbers or cards changed",
+"file": "PLAN.md section 8.9, engine/ROLES.md (Version 6.1), engine/STUDY_2026-12-25.md",
+"since": "2026-12-25",
+"version": "6.1",
+"status": "proposed (trial)"
+},
+{
+"id": "R-SHADOW-RECAL",
+"type": "rule",
+"text": "Proposed on 25 December 2026 (REQ-025), a trial, not in force until the owner says yes. Every forecast diagnosis (tools/forecast_diag.py) reports a held-out shadow recalibration of the Desk's odds. At 150 scored items a recalibration is proposed to the owner only if it beats the Desk's own numbers by more than 0.005 on held-out items. Extends R-CALIBRATION, which stays in force",
+"file": "PLAN.md section 8.9, engine/ROLES.md (Version 6.1), engine/STUDY_2026-12-25.md",
+"since": "2026-12-25",
+"version": "6.1",
+"status": "proposed (trial)"
 },
 {
 "id": "L1-01",
@@ -35089,6 +35200,36 @@
 "plan_version": "6.0"
 },
 {
+"id": "D-V61-01",
+"type": "decision",
+"text": "The six version 6.1 rules (R-BLIND-FIRST, R-DISTRIBUTION, R-BELIEF-RECORD, R-EDGE-CHECK, R-CREATIVE-SEAT, R-SHADOW-RECAL) are registered as proposed trials and are not in force until the owner says yes. The Vault's rule-change sweep skips a rule while it is proposed. Why: New Desk rules go to the owner before adoption, as with R-DISAGREE. A rule that is not in force cannot change an earlier ruling",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-25",
+"plan_version": "6.1"
+},
+{
+"id": "plan-6.1",
+"type": "plan_version",
+"text": "Plan upgrade to version 6.1 (PLAN.md round log)",
+"file": "PLAN.md"
+},
+{
+"id": "D-V61-02",
+"type": "decision",
+"text": "Blind numbers and the Desk's trial updates live in vault/beliefs.json. Registered predictions in round*/prereg.json stay unchanged, and the scorekeeper scores both the registered and the latest numbers. Pilot 1 recorded 20 blind numbers and 9 trial updates. Why: A registered prediction is never rewritten. Scoring the first and the latest numbers side by side is the only fair test of whether updating helps",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-25",
+"plan_version": "6.1"
+},
+{
+"id": "D-V61-03",
+"type": "decision",
+"text": "Ten Landscape lines in the three views were corrected after creative challenges CR-P1-32, CR-P1-33 and CR-P1-38, each to facts the Desk's cards already hold (R24-11, R28-3, R28-4, R30-11). A correction to card R30-11 (rise dates are the dates they took effect) and a review of card R4-12's gold-share odds wait for the next Desk round. Why: D-LS2-03 lets the Landscape carry only facts a card holds. These corrections use card facts, so no round is needed for the page. Card changes go through a round",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-25",
+"plan_version": "6.1"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -61497,6 +61638,61 @@
 "from": "D-LS3-05",
 "rel": "used",
 "to": "REQ-024"
+},
+{
+"from": "D-V61-01",
+"rel": "in",
+"to": "plan-6.1"
+},
+{
+"from": "D-V61-01",
+"rel": "relied_on",
+"to": "R-ROUND-GATE"
+},
+{
+"from": "D-V61-01",
+"rel": "used",
+"to": "REQ-025"
+},
+{
+"from": "D-V61-02",
+"rel": "in",
+"to": "plan-6.1"
+},
+{
+"from": "D-V61-02",
+"rel": "relied_on",
+"to": "R-CALIBRATION"
+},
+{
+"from": "D-V61-02",
+"rel": "relied_on",
+"to": "R-EARLY-SCORE"
+},
+{
+"from": "D-V61-02",
+"rel": "used",
+"to": "REQ-025"
+},
+{
+"from": "D-V61-03",
+"rel": "in",
+"to": "plan-6.1"
+},
+{
+"from": "D-V61-03",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-V61-03",
+"rel": "relied_on",
+"to": "R-PLAIN"
+},
+{
+"from": "D-V61-03",
+"rel": "used",
+"to": "REQ-025"
 },
 {
 "from": "REQ-008",

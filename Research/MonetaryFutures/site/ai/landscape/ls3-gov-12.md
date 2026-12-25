@@ -18,7 +18,7 @@ Energy and compute become leverage and collateral, not money. Grid rules decide 
 
 Gold becomes the self-insurance of states that fear the freeze button. It inherits a role, not the crown. [Desk: R4-12]
 
-The new rails get licensed, not banned. The US gets "control without liability": private issuers that must buy Treasury bills and must freeze on order. Europe builds a capped public option, and China keeps money and data public. [Desk: DQ4]
+The new rails get licensed, not banned. The US gets "control without liability": private issuers that must hold Treasury bills or other safe short assets and must freeze on order. Europe builds a capped public option, and China keeps money and data public. [Desk: DQ4]
 
 China's factories make more than their buyers take, and other governments answer with walls, quotas and truces that roll every few weeks. Who buys the extra output of China and of the machines is the question that links the surplus, the AI boom and the debate on a universal income. [Desk: R32-17]
 

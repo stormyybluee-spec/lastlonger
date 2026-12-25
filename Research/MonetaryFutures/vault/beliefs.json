@@ -1,0 +1,505 @@
+{
+ "version": 1,
+ "about": "Belief registry, version 6.1 trial (PLAN 8.9.2, proposed R-BLIND-FIRST and R-BELIEF-RECORD). Registered numbers stay in round*/prereg.json and are never edited. Blind rows are numbers written without seeing the Desk or any market. Updates are the Desk's dated trial numbers after seeing both.",
+ "items": {
+  "P20-15": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 87,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [
+    {
+     "date": "2026-12-25",
+     "p": 85,
+     "factor": 2.4,
+     "why": "The US extension of 23 December and the commerce ministry's December statement that it would carry out a further extension point to a new numbered announcement before 10 January. The last two end dates were met by one announcement covering all six items, 1 to 3 days before expiry (blind file).",
+     "sources": [
+      "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848"
+     ]
+    }
+   ],
+   "state": {
+    "for": [],
+    "against": [
+     "A narrower package in answer to the US chip bill"
+    ],
+    "open": [],
+    "next_review": "2027-01-10"
+   }
+  },
+  "P32-03": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 93,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [
+    {
+     "date": "2026-12-25",
+     "p": 90,
+     "factor": 3.9,
+     "why": "On 23 December 2026 the US Treasury Secretary and the US Trade Representative said in a joint statement that the truce runs to 10 July 2027. That is one day before the window, so YES needs the follow-up texts (an executive order, a Federal Register notice or a commerce ministry announcement) between 24 December and 10 January. Both earlier extensions had dated legal texts before the old end date.",
+     "sources": [
+      "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848",
+      "https://www.ctvnews.ca/world/trumps-tariffs/article/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/"
+     ]
+    }
+   ],
+   "state": {
+    "for": [],
+    "against": [
+     "A strict reading if no new text appears inside the window"
+    ],
+    "open": [],
+    "next_review": "2027-01-10"
+   }
+  },
+  "P24-08": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 40,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Blind number only, within 15 points of the Desk. Review at the next round that touches this theme."
+    ],
+    "next_review": "2027-01-11"
+   }
+  },
+  "P32-13": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 90,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Kept at 70 until the Desk reads the customs table itself. On the blind's arithmetic (December 2025 at 357.8 billion dollars, November 2026 at 429.7) it would be about 85."
+    ],
+    "next_review": "2027-01-14"
+   }
+  },
+  "P24-07": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 63,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Blind number only, within 15 points of the Desk. Review at the next round that touches this theme."
+    ],
+    "next_review": "2027-01-15"
+   }
+  },
+  "P33-06": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 55,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [
+    {
+     "date": "2026-12-25",
+     "p": 30,
+     "factor": 1.3,
+     "why": "Bank of Russia rates cut the fund's ready money by about 15 billion roubles from the 1 December valuation to 25 December (yuan 12.327 to 12.259 roubles, gold 9,466.7 to 9,448.1 roubles a gram, on 181.1 billion yuan and about 132 tonnes). YES needs about 67 billion more from sales or prices by the 1 January valuation. The blind's 55 assumes deficit draws of about 55 billion a month, but the Desk's card found that November's fall came mostly from price (creative item CR-P1-37).",
+     "sources": [
+      "https://www.cbr.ru/scripts/xml_metall.asp",
+      "https://www.cbr.ru/scripts/XML_dynamic.asp"
+     ]
+    }
+   ],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "The ministry's December operations and the rates set on 31 December"
+    ],
+    "next_review": "2027-01-05"
+   }
+  },
+  "P33-09": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 74,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Blind number only, within 15 points of the Desk. Review at the next round that touches this theme."
+    ],
+    "next_review": "2027-01-20"
+   }
+  },
+  "P33-11": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 60,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Blind number only, within 15 points of the Desk. Review at the next round that touches this theme."
+    ],
+    "next_review": "2027-01-20"
+   }
+  },
+  "P24-10": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 20,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Kept at 75. The blind's 20 rests on no back-to-back rises in this cycle and a soft November CPI, which the Desk already weighed. The market at 88 prices the December press conference. A log-odds blend that weights the market four times gives 79. Trigger: the December CPI on 13 January."
+    ],
+    "next_review": "2027-01-13"
+   }
+  },
+  "P31-03": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 78,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Blind number only, within 15 points of the Desk. Review at the next round that touches this theme."
+    ],
+    "next_review": "2027-01-25"
+   }
+  },
+  "P33-07": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 27,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [
+    {
+     "date": "2026-12-25",
+     "p": 45,
+     "factor": 0.55,
+     "why": "The Desk's 60 leaned on the ECB's February outlook of a return to profit in 2026 or the year after. Rates then rose three times in 2026, from 2.00% to 2.75% (ECB Data Portal). Higher rates raise what the ECB pays on its euro liabilities faster than its fixed-rate bonds earn, as in its 2023 to 2025 losses. Gold and dollar gains go to revaluation accounts, not to profit (creative item CR-P1-08). The blind estimate is 27.",
+     "sources": [
+      "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV"
+     ]
+    }
+   ],
+   "state": {
+    "for": [
+     "Income on banknotes and dollar reserves also rises with rates"
+    ],
+    "against": [],
+    "open": [],
+    "next_review": "2027-01-25"
+   }
+  },
+  "P31-07": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 25,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [
+    {
+     "date": "2026-12-25",
+     "p": 45,
+     "factor": 0.67,
+     "why": "The blind file reads the Bank of Russia's monthly data: January to October gives 22.7 billion dollars, so November and December need 7.3 billion, against a July to October average near 0.6 billion a month. The Desk's 55 rested on the quarterly figures to September. The Desk has not yet read the monthly table itself, so this is a partial move.",
+     "sources": [
+      "https://www.cbr.ru/eng/statistics/macro_itm/svs/"
+     ]
+    }
+   ],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Read the Bank of Russia monthly table for November when it is published"
+    ],
+    "next_review": "2027-01-20"
+   }
+  },
+  "P5-57": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 92,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [
+    {
+     "date": "2026-12-25",
+     "p": 88,
+     "factor": 3.9,
+     "why": "The adopted 2027 finance law states a 2027 deficit target of 5.0% of GDP (blind file, consistent with the 18 December adoption reports). No needs a new stated target above 5.0% by 28 February.",
+     "sources": [
+      "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-les-deux-textes-definitivement-adoptes-apres-le-rejet-d"
+     ]
+    }
+   ],
+   "state": {
+    "for": [],
+    "against": [
+     "A new government could restate the target"
+    ],
+    "open": [],
+    "next_review": "2027-01-25"
+   }
+  },
+  "P21-03": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 83,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Kept at 60 until the Desk reads BEA's third-quarter table itself. On the blind's figure of 14.85% of GDP in the third quarter it would be about 80."
+    ],
+    "next_review": "2027-01-20"
+   }
+  },
+  "P23-10": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 57,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Blind number only, within 15 points of the Desk. Review at the next round that touches this theme."
+    ],
+    "next_review": "2027-01-25"
+   }
+  },
+  "P24-12": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 52,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [
+    {
+     "date": "2026-12-25",
+     "p": 42,
+     "factor": 1.3,
+     "why": "The Desk's 35 implies about 20% yearly volatility for Brent on a barrier at 100 dollars. The blind's barrier arithmetic at 40% to 55% volatility gives 56 to 63 before a factor for backwardation. The Desk has not measured Brent's recent volatility itself, so this is a partial move.",
+     "sources": [
+      "https://www.eia.gov/dnav/pet/hist/RBRTED.htm"
+     ]
+    }
+   ],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Measure Brent's realised volatility since September at the next oil round"
+    ],
+    "next_review": "2027-01-25"
+   }
+  },
+  "P28-01": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 85,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Kept at 75. The blind's 85 used about 274 billion dollars of room, which is total debt against the limit. The debt that counts was 40,632.9 billion on 23 December, 471.1 billion below the limit of 41,104.0 billion (Daily Treasury Statement table III-C)."
+    ],
+    "next_review": "2027-01-20"
+   }
+  },
+  "P32-05": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 72,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Blind number only, within 15 points of the Desk. Review at the next round that touches this theme."
+    ],
+    "next_review": "2027-01-25"
+   }
+  },
+  "P32-11": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 24,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Blind number only, within 15 points of the Desk. Review at the next round that touches this theme."
+    ],
+    "next_review": "2027-01-25"
+   }
+  },
+  "P5-58": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 62,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Blind number only, within 15 points of the Desk. Review at the next round that touches this theme."
+    ],
+    "next_review": "2027-01-25"
+   }
+  },
+  "P33-01": {
+   "blind": [],
+   "updates": [
+    {
+     "date": "2026-12-25",
+     "p": 27,
+     "factor": 0.3,
+     "why": "Distribution trial (R-DISTRIBUTION). Debt was 40,833.9 billion dollars on 23 December, so 41 trillion needs 166.1 billion more by 31 December, a rise of 0.41%. In the nine half-year ends since 2018 with no binding debt limit, debt rose 0.24% to 0.48% over the same days, 0.35% on average with a spread of about 0.08%, which gives about 26 in 100. The two latest, closest in structure, rose 138.7 and 141.8 billion.",
+     "sources": [
+      "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny"
+     ]
+    }
+   ],
+   "state": {
+    "for": [
+     "Year-end trust fund interest and month-end note settlement add about 140 billion on the last day"
+    ],
+    "against": [
+     "The 23 December level fell 31 billion, so the base is lower than in the Desk's 22 December estimate"
+    ],
+    "open": [],
+    "next_review": "2026-12-31"
+   }
+  },
+  "P5-52": {
+   "blind": [],
+   "updates": [
+    {
+     "date": "2026-12-25",
+     "p": 90,
+     "factor": 13.5,
+     "why": "The 2027 finance law was finally adopted on 18 December 2026 under Article 49.3 and sent to the Constitutional Council, which must rule by 31 December so the law can be published before 1 January. Year-end budgets in December 2022 and December 2023 were published on 30 and 29 December. No needs a ruling or publication after 31 December, or a full censure. The Desk's scoring file of 24 December had noted the adoption and five referrals, but the registered number had no way to move. Tested through creative lead CR-P1-04.",
+     "sources": [
+      "https://lcp.fr/actualites/budget-et-maintenant-la-balle-revient-au-conseil-constitutionnel-447217",
+      "https://www.touteleurope.eu/vie-politique-des-etats-membres/les-budgets-2027-de-l-etat-et-de-la-securite-sociale-definitivement-adoptes/"
+     ]
+    }
+   ],
+   "state": {
+    "for": [],
+    "against": [
+     "A late ruling or a censure of the whole law"
+    ],
+    "open": [],
+    "next_review": "2026-12-31"
+   }
+  }
+ }
+}

@@ -266,6 +266,13 @@
      "title": "The Landscape in three tiers: the government view, the business view and the retail view, with longer sections",
      "status": "done",
      "landed": "Landscape version 3 on 25 December 2026. One toggle at the top switches between the Government, Business and Retail views, in that order. Each view has an intro and twelve sections on the same twelve themes, about 76,200 words in all (Government about 26,100, Business about 27,200, Retail about 23,000 by the builder's count), and all 2,799 numbers were traced to the Desk card or round they cite by tools/build_landscape.py. Files: landscape/STORY_2026Q4_GOV.md, STORY_2026Q4_BIZ.md and STORY_2026Q4_RET.md, with version 2 kept in landscape/archive. AI pack: ai/landscape/ls3-gov, ls3-biz and ls3-ret files. Plan log entry and decisions D-LS3-01 to D-LS3-05"
+    },
+    {
+     "date": "2026-12-25",
+     "id": "REQ-025",
+     "title": "Raise forecast accuracy as far as sound methods allow, study world-class and unorthodox experts, and add a creative seat to the intelligence stack",
+     "status": "done",
+     "landed": "Plan version 6.1 on 25 December 2026, a trial (PLAN section 8.9): an odds protocol with a blind number first, distributions for thresholds on a number, a belief record with small dated updates and failure paths near the edges, and a Creative seat with two passes (C1 questions and leads before collection, C2 tests of the sources' own logic before the court), an operator deck of 14 and a lens deck of 5. Study: engine/STUDY_2026-12-25.md (30 texts). Diagnosis: engine/scorecards/FORECAST_2026-12-25.md and tools/forecast_diag.py. Checkers: tools/check_creative.py and tools/check_beliefs.py. Cards: engine/ROLES.md (Version 6.1). Pilot 1 (engine/pilots/2026-12-25/): 38 creative items, 11 tested, 9 found or upheld, three errors in the Landscape fixed in ten lines, 20 blind numbers, 9 trial updates in vault/beliefs.json. Six rules proposed in vault/rules.json. Decisions D-V61-01 to D-V61-03"
     }
    ],
    "outputs": [
@@ -778,6 +785,16 @@
      "summary": "The owner asked to organize the Landscape in three tiers, read from the top as the government view, the business view and the retail view, and to make the summarized story longer, in 12 sections.",
      "round": null,
      "link": "#landscape"
+    },
+    {
+     "date": "2026-12-25",
+     "end": "2026-12-25",
+     "kind": "Rule change",
+     "area": "Plan",
+     "title": "Plan upgrade to version 6.1: sharper odds and a creative seat, a trial with a live pilot (REQ-025)",
+     "summary": "The Desk diagnosed its 70 scored predictions (honest odds, but too little separation, too timid near the edges, weakest on data releases, no number ever updated), studied 30 texts on forecasting, creativity and unorthodox money thinking, and wrote version...",
+     "round": null,
+     "link": "#plan"
     }
    ],
    "rounds": [

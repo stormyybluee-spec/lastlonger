@@ -1,6 +1,6 @@
 # Landscape: Where money is heading
 
-The 2026 Q4 evidence in three views. Facts as of 2026-12-24. Every Desk round from 22 October to 24 December 2026: Rounds 2 to 5, the decoded intent panel, Round 10 and Rounds 20 to 34. Three views read the same evidence from three seats, on the same twelve themes, so part 05 of one view and part 05 of another cover the same theme. About 76240 words written so far. Every number was traced to a Desk card before the page was built. Built 2026-12-25.
+The 2026 Q4 evidence in three views. Facts as of 2026-12-24. Every Desk round from 22 October to 24 December 2026: Rounds 2 to 5, the decoded intent panel, Round 10 and Rounds 20 to 34. Three views read the same evidence from three seats, on the same twelve themes, so part 05 of one view and part 05 of another cover the same theme. About 76345 words written so far. Every number was traced to a Desk card before the page was built. Built 2026-12-25.
 
 ## Government view (states, central banks and treasuries)
 

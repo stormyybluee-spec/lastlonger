@@ -10,9 +10,9 @@ From the state's seat, "digital money" is not one thing. The Desk counts about s
 
 ### Seven kinds of digital money
 
-A retail central bank digital currency, or CBDC, is a direct claim on the central bank held by the public, like China's e-CNY or the planned digital euro. A wholesale CBDC is central bank money on a ledger used only between banks. A regulated stablecoin is a private company's debt that must hold Treasury bills. A tokenized deposit is a bank deposit on a blockchain, backed by the bank's loans. A fast payment system like FedNow is only a quicker pipe between existing bank accounts. And cash is the only bearer money with no ledger at all. [Desk: DQ4]
+A retail central bank digital currency, or CBDC, is a direct claim on the central bank held by the public, like China's e-CNY or the planned digital euro. A wholesale CBDC is central bank money on a ledger used only between banks. A regulated stablecoin is a private company's debt that must be backed one to one by cash, bank deposits, short Treasury bills or similar safe assets. A tokenized deposit is a bank deposit on a blockchain, backed by the bank's loans. A fast payment system like FedNow is only a quicker pipe between existing bank accounts. And cash is the only bearer money with no ledger at all. [Desk: DQ4]
 
-Each option moves money onto a different balance sheet. A retail CBDC pulls deposits out of banks and onto the central bank, which competes with bank lending, so it gets capped and pays no interest. A stablecoin pulls money into Treasury bills, because the issuer must buy them, which is why the US Treasury prefers it. A tokenized deposit leaves money in the bank, so lending is unchanged. In every case, control and data sit with whoever keeps the ledger and whoever can be ordered to freeze it. [Desk: DQ4]
+Each option moves money onto a different balance sheet. A retail CBDC pulls deposits out of banks and onto the central bank, which competes with bank lending, so it gets capped and pays no interest. A stablecoin pulls money into safe short assets, mostly Treasury bills, because the issuer must hold them one to one, which is why the US Treasury prefers it. The law also allows cash, deposits, overnight repo and government money funds, so buying bills is a choice, not a duty. [Desk: R28-3] A tokenized deposit leaves money in the bank, so lending is unchanged. In every case, control and data sit with whoever keeps the ledger and whoever can be ordered to freeze it. [Desk: DQ4]
 
 ### Three blocs, three choices
 
@@ -29,7 +29,7 @@ The rest of the world is mostly looking. In a 2024 survey by the Bank for Intern
 - Europe: a capped public digital euro, with a pilot from 2027 and first issue no sooner than 2029. [Desk: DQ4]
 - China: a public e-CNY that now pays interest, with money and data both held by the state. [Desk: DQ4, R34-8]
 
-The panel put the difference in one sentence. The US keeps seigniorage and Treasury demand by licensing private issuers that must buy bills, and keeps control by making them freeze on order. Europe buys payment sovereignty with a capped public option. China keeps money and data public. [Desk: DQ4]
+The panel put the difference in one sentence. The US keeps seigniorage and Treasury demand by licensing private issuers that must hold bills or other safe short assets, and keeps control by making them freeze on order. Europe buys payment sovereignty with a capped public option. China keeps money and data public. [Desk: DQ4]
 
 ### Control without liability
 
@@ -75,7 +75,7 @@ So the Desk puts the chance of a crypto market law before 2028 at 8 in 100, belo
 
 One charter decision sits with an agency, not the Senate. On 14 August 2026 the national bank regulator gave World Liberty Trust Company, linked to the President's family crypto firm, preliminary conditional approval for a national trust bank that would issue a dollar stablecoin. It is not final, and it expires if the bank is not open by 14 February 2028. The Desk puts 55 in 100 on final approval and opening by then. [Desk: R30-9]
 
-Markets reacted, but the record shows timing, not cause. Bitcoin fell 45.3% from its close on 4 November, the day after the election, to its close on 16 December, the day the chair list was announced. It was already falling before, and the Fed raised rates twice in the same span. [Desk: R30-11]
+Markets reacted, but the record shows timing, not cause. Bitcoin fell 45.3% from its close on 4 November, the day after the election, to its close on 16 December, the day the chair list was announced. It was already falling before, and the Fed raised rates once in the same span, on 9 December, its second rise of 2026 after September. [Desk: R30-11] [Desk: R24-11]
 
 **The rail dates for governments.** 
 - **18 January 2027**: The US stablecoin law takes effect, with reserve, payout and freeze duties for licensed issuers. [Desk: R28-3]

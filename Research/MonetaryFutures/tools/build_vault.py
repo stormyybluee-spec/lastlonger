@@ -86,7 +86,7 @@ rules = {r["id"]: r for r in json.loads((V / "rules.json").read_text(encoding="u
 for r in rules.values():
     hist = " / ".join(f"{c['version']} {c['date']}: {c['what']}" for c in r["changes"])
     node(r["id"], "rule", r["name"] + (". Changed: " + hist if hist else ""), r["where"],
-         since=r["introduced"]["date"], version=r["introduced"]["version"])
+         since=r["introduced"]["date"], version=r["introduced"]["version"], status=r["status"])
 
 # claims and predictions
 claims = json.loads((root / "claims.json").read_text(encoding="utf-8"))["claims"]
@@ -191,6 +191,8 @@ if rc.exists():
 flags = []
 for d in decisions:
     for rid, r in rules.items():
+        if r["status"].startswith("proposed"):  # not in force until the owner says yes, so it cannot change a ruling
+            continue
         relied = rid in d["rules"]
         if relied:
             for c in r["changes"]:

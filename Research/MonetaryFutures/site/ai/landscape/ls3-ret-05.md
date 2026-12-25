@@ -12,7 +12,7 @@ People hear about many new kinds of money: stablecoins, central bank digital cur
 
 **Who owes you the money.** 
 - A central bank digital currency for the public is a direct claim on the central bank, like China's digital yuan or the planned digital euro. [Desk: DQ4]
-- A regulated stablecoin is a private company's debt, and the company must hold Treasury bills against it. [Desk: DQ4]
+- A regulated stablecoin is a private company's debt, and the company must hold cash, bank deposits or short Treasury bills against it. [Desk: DQ4] [Desk: R28-3]
 - A tokenized deposit is an ordinary bank deposit on a blockchain, backed by the bank's loans. [Desk: DQ4]
 - A fast payment system such as the Fed's FedNow is only a faster pipe between existing bank accounts. [Desk: DQ4]
 - Cash is the only money a person can hold with no ledger at all. [Desk: DQ4]
@@ -88,7 +88,7 @@ Bitcoin was not a stable store of value in 2026. Its daily close was USD 87,497.
 | Gold, typical swing | 28.8 |
 Percent. Daily closes to 23 December 2026. The typical swing is the size of a normal yearly move. [Desk: R34-4]
 
-The card's line for ordinary people: savers who may need the money within a year carry the most risk. [Desk: R34-4] Some blamed politics for the fall. Bitcoin fell 45.3% from the day after the US election to the day the new Senate committee chairs were announced. But it was already 38% below its October 2025 record before the election, and the Fed raised rates twice in the autumn. The record shows timing, not cause. [Desk: R30-11]
+The card's line for ordinary people: savers who may need the money within a year carry the most risk. [Desk: R34-4] Some blamed politics for the fall. Bitcoin fell 45.3% from the day after the US election to the day the new Senate committee chairs were announced. But it was already 38% below its October 2025 record before the election, and the Fed raised rates in September and again in December. The record shows timing, not cause. [Desk: R30-11]
 
 Bitcoin is used as money in very few places. El Salvador made accepting it voluntary in January 2025 under an IMF loan deal, and taxes there are paid in US dollars only. The US holds coins it has seized in a reserve, where they "shall not be sold". [Desk: R34-5] The Desk's reading is that people hold gold, and more and more bitcoin, as insurance against the whole system rather than as everyday money, while their spending money is a dollar token. [Desk: Q3]
 
