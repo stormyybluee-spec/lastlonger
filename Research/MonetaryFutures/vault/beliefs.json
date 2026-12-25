@@ -534,6 +534,83 @@
     "open": [],
     "next_review": "2026-12-31"
    }
+  },
+  "P20-20": {
+   "updates": [
+    {
+     "date": "2026-12-25",
+     "p": 78,
+     "factor": 1.5,
+     "why": "The December report's public text says the market looks set to be in surplus for both 4Q26 and 2027, and its own 2027 figures give supply 2.5 million barrels a day above demand (SRC-030A). Against: supply is forecast to recover through 2027, and a news report has stocks rebuilding only from about mid-2027. The item is void if the 1Q27 figure is not found by 31 January 2027 (D-20-03).",
+     "sources": [
+      "https://www.iea.org/reports/oil-market-report-december-2026"
+     ]
+    }
+   ],
+   "state": {
+    "for": [
+     "Surplus for 4Q26 and 2027 in the IEA's own words",
+     "2027 supply 106.9 against demand 104.4 million barrels a day"
+    ],
+    "against": [
+     "Supply recovers through 2027, so early 2027 could be tighter",
+     "Stocks rebuilding only from about mid-2027 (a news report)"
+    ],
+    "open": [
+     "The IEA's 1Q27 figure, which sits in the subscriber table"
+    ],
+    "next_review": "2027-01-31"
+   }
+  },
+  "P23-11": {
+   "updates": [
+    {
+     "date": "2026-12-25",
+     "p": 16,
+     "factor": 0.75,
+     "why": "Swift's own tracker (read in the owner's browser, SRC-030A) puts the yuan at 2.95% of world payments in October 2026, down from 3.26% in August (S9-008). Reaching 3.5% by June 2027 needs a rise of more than half a point.",
+     "sources": [
+      "https://www.swift.com/sites/default/files/files/global_currency_tracker_november_2026.pdf"
+     ]
+    }
+   ],
+   "state": {
+    "for": [
+     "The yuan reached about 4.7% in mid 2024, so a spike is possible"
+    ],
+    "against": [
+     "2.95% in October 2026, lower than in August"
+    ],
+    "open": [],
+    "next_review": "2027-01-31"
+   }
+  },
+  "P34-06": {
+   "updates": [
+    {
+     "date": "2026-12-25",
+     "p": 74,
+     "factor": 1.2,
+     "why": "The Council's own release (read in the owner's browser, SRC-030A) confirms the provisional agreement of 10 December 2026, which the registered number took from news reports. The texts still need legal finishing and formal votes, and the release expects a pilot in 2027.",
+     "sources": [
+      "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/"
+     ]
+    }
+   ],
+   "state": {
+    "for": [
+     "Provisional agreement confirmed by the Council (10 December 2026)",
+     "A pilot expected in 2027"
+    ],
+    "against": [
+     "Legal review and two formal votes still to come",
+     "The holding limit needs a later Council decision"
+    ],
+    "open": [
+     "The date of the Parliament's plenary vote"
+    ],
+    "next_review": "2027-03-31"
+   }
   }
  }
 }

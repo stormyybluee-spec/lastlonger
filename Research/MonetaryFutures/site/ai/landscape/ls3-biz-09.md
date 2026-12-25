@@ -14,7 +14,7 @@ Start with the most famous plan of all. All UN members adopted the 2030 Agenda o
 
 The binding parts of "2030" are separate laws, and they differ by place. EU law requires every member state to offer a digital identity wallet by the end of 2026, and most will miss the date. US law bans the Fed from issuing a digital dollar to the public until 2030. The G20's targets for faster, cheaper payments between countries by 2027 will be missed, by the Financial Stability Board's own account. The Desk's business line: rules that bind business come from national and EU law, not from the UN Agenda. [Desk: R29-10]
 
-The binding money rules come from public clubs: the IMF, the BIS and its Basel Committee, and the Financial Stability Board. Their members and votes are public, and China sits in them. Private forums are different. The Group of Thirty lists 29 current members, and seven hold national public office. The 2026 Bilderberg meeting had 128 participants from 23 countries and, by the organisers' own account, no votes and no policy statements. The Desk's business line: business leaders join these forums to hear officials early, which is an advantage but not control. [Desk: R31-15]
+The binding money rules come from public clubs: the IMF, the BIS and its Basel Committee, and the Financial Stability Board. Their members and votes are public, and China sits in them. Private forums are different. The Group of Thirty lists 29 current members, and seven hold national public office. The 2026 Bilderberg meeting had 128 participants by its official list, 122 from 22 countries and 6 from international bodies, and by the organisers' account in the press no votes and no policy statements. The Desk's business line: business leaders join these forums to hear officials early, which is an advantage but not control. [Desk: R31-15]
 
 **CLUB.DAT.** 
 - **85%**: of IMF votes needed for big decisions. The US holds 16.49%, so it can block them alone [Desk: R31-14]
@@ -34,9 +34,10 @@ The money club is changing, but slowly at the core. The dollar still holds 56.70
 | Item | Value |
 |---|---|
 | Dollar, share of central bank reserves | 56.70 |
-| Yuan, share of Swift payments | 2.42 |
+| Dollar, share of Swift payments | 60.64 |
+| Yuan, share of Swift payments | 2.08 |
 | Yuan, share of central bank reserves | 2.11 |
-Percent. Swift payments here leave out those inside the euro area and are for January 2026. [Desk: R31-16]
+Percent. Swift payments here leave out those inside the euro area and are for October 2026. [Desk: R31-16]
 
 Size explains part of the pull. The G7 makes 43.3% of the world's output with 9.8% of its people. The ten BRICS members make 27.1% with 48.5% of the people, and China alone 16.8%. Will China's economy pass the US by 2030? The IMF's own projection has China at 70% of the US in 2030, and the Desk says about 3 in 100. [Desk: R31-16]
 

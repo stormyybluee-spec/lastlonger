@@ -555,5 +555,39 @@
    "The Bank of Russia's first estimate of the 2026 balance of payments (P31-07, late January 2027) is not on the list. The next round tries the machine first"
   ],
   "status": "done"
+ },
+ {
+  "id": "REQ-029",
+  "date": "2026-12-25",
+  "title": "Show the handoff inside the browse list Sheet",
+  "asks": [
+   "Make the handoff visible inside the Sheet, where the owner was looking for it"
+  ],
+  "rounds": [],
+  "landed": "25 December 2026. The Sheet's first tab is now Handoff: the links, how the work flows back, Block 1 for the browsing chat and Block 2 for Claude Code (Sheet revision 6). HANDOFF.md in the repository stays the master copy",
+  "left_out": [],
+  "status": "done"
+ },
+ {
+  "id": "REQ-030",
+  "date": "2026-12-25",
+  "title": "Read back the filled browse list and apply it",
+  "asks": [
+   "Check the browse list the browsing chat filled in",
+   "Apply what it found to the Desk, as Block 2 of the handoff describes"
+  ],
+  "rounds": [
+   "round20",
+   "round31",
+   "round32",
+   "round33",
+   "round34"
+  ],
+  "landed": "25 December 2026. The chat's 15 rows are stored word for word (SRC-030A). 12 pages were read and applied: 11 lane rows rewritten, 3 edited and 6 new, 13 cards updated through 7 court rulings, 13 price rows and 3 belief records. Corrected: Bilderberg's 22 countries and international bodies (not 23 countries), and the yuan's Swift share outside the euro area, 2.08% for October 2026. Pass 2 (4 rows) is on the Sheet with Block 3",
+  "left_out": [
+   "P20-20 is not scored: the IEA's first quarter figure is in a subscriber table. It is void if no source shows it by 31 January 2027 (D-20-03)",
+   "BLK-026 could not be read because loc.gov was down, and BLK-009 is not out until about 20 January 2027"
+  ],
+  "status": "done"
  }
 ]

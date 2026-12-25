@@ -6,18 +6,18 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 
 | kind | count |
 |---|---|
-| blocked_source | 30 |
-| claim | 3472 |
-| decision | 134 |
+| blocked_source | 31 |
+| claim | 3478 |
+| decision | 141 |
 | plan_version | 3 |
 | prediction | 209 |
-| price | 322 |
-| request | 28 |
+| price | 335 |
+| request | 30 |
 | review | 185 |
 | round | 41 |
 | rule | 50 |
-| source | 12 |
-| links | 5303 |
+| source | 13 |
+| links | 5365 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
@@ -29,20 +29,9 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 ## Waiting on the owner: sources a tool could not open (PLAN 8.7)
 
 - BLK-009 (waiting on owner): China's original customs figures for crude oil from Malaysia (the ASNB part was read on 24 Dec 2026, SRC-009). Ask: After about 20 January 2027, open China customs (english.customs.gov.cn or stats.customs.gov.cn in a browser without an ad blocker) and send crude oil imports from Malaysia for December 2026, in tonnes
-- BLK-011 (waiting on owner): Euroclear's own figures for sanctioned Russian assets in 2026, and Swift's monthly currency shares of payments for late 2026. Ask: If you want the exact 2026 numbers, open euroclear.com (Investors, half year 2026 results) and swift.com (Global Currency Tracker, November 2026) in your browser and send the two tables
-- BLK-012 (waiting on owner): The official 2026 Bilderberg participant list and the meeting's own description of its rules. Ask: Only if you want the count of office holders: open bilderbergmeetings.org, Participants 2026, and send the list. The Desk will count public office holders only
-- BLK-013 (waiting on owner): The IMF's October 2025 World Economic Outlook tables (China's 2026 current account forecast) and the External Sector Report tables on the yuan. Ask: Only if you want the old forecast checked: open the IMF's October 2025 World Economic Outlook, Statistical Appendix, table on current account balances, and send China's row for 2026
-- BLK-015 (waiting on owner): Japan's foreign ministry file on the 1981 voluntary limit on car exports to the US. Ask: Only if you want the primary text: open the ministry's history file and send the page on the 1981 car agreement
-- BLK-016 (waiting on owner): The World Economic Forum's own statement naming its co-chairs and its leadership and governance page. Ask: Only if you want the primary text: open the forum's August 2025 statement and send it
-- BLK-017 (waiting on owner): The Bank of Russia's answers on frozen reserves and its method note for reserve statistics. Ask: Only if you want the answer: open the Bank of Russia's method note for international reserves and send the part on blocked assets
-- BLK-020 (waiting on owner): US average retail electricity prices by state (Electric Power Monthly, table 5.3). Ask: Only if you want a US view: open the table and send it
-- BLK-024 (waiting on owner): The Bank of Russia's own news on the digital ruble's mass launch. Ask: Only if you want the primary text: open the bank's digital ruble page and send it
-- BLK-025 (waiting on owner): The IMF's press release on El Salvador's loan and its Bitcoin terms. Ask: Only if you want the primary text: open the press release and send it
 - BLK-026 (waiting on owner): The Library of Congress scan of the New-York Tribune of 4 December 1921 (Ford's energy currency). Ask: Only if you want the 1921 text: open the page in your browser and send the article
-- BLK-027 (waiting on owner): The IEA's report on energy and AI. Ask: Only if you want the comparison: open the summary and send it
-- BLK-028 (waiting on owner): A St. Louis Fed note on young workers, and the bank's notes on AI exposure and unemployment. Ask: Only if you want the primary text: open the note and send it
-- BLK-029 (waiting on owner): EUR-Lex, the EU's law site (the crypto-asset regulation and the digital euro file). Ask: Only if you want it confirmed: open the Council's or the Parliament's press release on the digital euro deal and send it
-- BLK-030 (waiting on owner): The IEA Oil Market Report of December 2026: the world supply and demand balance for the first quarter of 2027. Ask: Open the December 2026 Oil Market Report on iea.org and send the world balance for 1Q27 (supply, demand and the balance), or the public sentences on early 2027 if the table is for subscribers only
+- BLK-030 (waiting on owner): The IEA Oil Market Report of December 2026: the world supply and demand balance for the first quarter of 2027. Ask: If any news report or free IEA page quotes the December 2026 report's world balance for the first quarter of 2027, send that sentence. The table itself is for subscribers, so do not try to get around it. P20-20 is void if no source shows the figure by 31 January 2027 (D-20-03)
+- BLK-031 (waiting on owner): The IMF External Sector Report 2026 (July 2026), China: the current account gap and the real exchange rate gap for 2025, with their ranges. Ask: Only if you want the IMF's newest number: open the External Sector Report 2026 and send China's table
 
 ## Rule-change sweep: decisions to re-check
 
@@ -131,6 +120,7 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | Gold LBMA PM price | 3581.75 USD per troy ounce | fix | LBMA | 2026-12-23 | confirmed | S9-011 |
 | Gold futures | 3639.30 USD per troy ounce | intraday | COMEX | 2026-12-21 | single | P26-002 |
 | Gold spot | 3625.57 USD per troy ounce | intraday | OTC spot | 2026-12-21 | single | P26-001 |
+| Hawaii average residential electricity price, October 2026 (preliminary) | 49.68 US cents per kWh | retail_avg | EIA Electric Power Monthly, Table 5.6.A | 2026-10-31 | single | S30-006 |
 | Henry Hub natural gas spot | 3.29 USD/MMBtu | assessment | EIA spot price via FRED | 2026-12-15 | single | P24-039 |
 | ICE BofA MOVE index | 84.3 index points | close | Yahoo Finance | 2026-12-23 | single | P26-013 |
 | Interest on reserve balances (IORB) | 4.15 percent | fix | Federal Reserve Board | 2026-12-22 | confirmed | P28-022 |
@@ -194,6 +184,10 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | SWIFT yuan share of global payments by value, August 2026 | 3.26 percent | monthly_avg | SWIFT Global Currency Tracker, September 2026 edition | 2026-08-31 | single | S9-008 |
 | Standing repo facility rate | 4.25 percent | fix | Federal Reserve FOMC directive | 2026-12-22 | single | P28-025 |
 | Standing repo facility use | 22.354 USD billion | fix | Federal Reserve Bank of New York via FRED RPONTSYD | 2026-12-01 | single | P28-103 |
+| Swift share of payments outside the euro area, Chinese yuan, October 2026 | 2.08 percent | monthly_avg | Swift Global Currency Tracker (November 2026 edition) | 2026-10-31 | single | S30-004 |
+| Swift share of payments outside the euro area, US dollar, October 2026 | 60.64 percent | monthly_avg | Swift Global Currency Tracker (November 2026 edition) | 2026-10-31 | single | S30-003 |
+| Swift share of world payments by value, Chinese yuan, October 2026 | 2.95 percent | monthly_avg | Swift Global Currency Tracker (November 2026 edition) | 2026-10-31 | single | S30-002 |
+| Swift share of world payments by value, US dollar, October 2026 | 51.30 percent | monthly_avg | Swift Global Currency Tracker (November 2026 edition) | 2026-10-31 | single | S30-001 |
 | TNB shares | 14.56 MYR per share | close | Bursa Malaysia | 2026-07-21 | single | P27-015 |
 | TNB shares (off-market) | 12.46 MYR per share | close | Bursa Malaysia off-market (Bloomberg data) | 2025-12-04 | single | P27-016 |
 | TTF natural gas | 22.5 USD/MMBtu | assessment | JOGMEC summary of TTF | 2026-12-18 | single | P24-047 |
@@ -209,6 +203,7 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | Treasury par yield 10 years | 5.02 percent | close | US Treasury daily par yield curve | 2026-12-22 | single | P28-032 |
 | Treasury par yield 3 months | 4.45 percent | close | US Treasury daily par yield curve | 2026-12-22 | single | P28-030 |
 | Treasury par yield 6 months | 4.65 percent | close | US Treasury daily par yield curve | 2026-12-22 | single | P28-031 |
+| US average residential electricity price, October 2026 (preliminary) | 18.64 US cents per kWh | retail_avg | EIA Electric Power Monthly, Table 5.6.A | 2026-10-31 | single | S30-005 |
 | US debt subject to limit | 40666251 USD million | fix | Treasury Daily Treasury Statement table IIIC | 2026-12-21 | single | P28-002 |
 | US on-highway diesel retail | 4.786 USD/gal | retail_avg | EIA Gasoline and Diesel Fuel Update | 2026-12-21 | single | P24-064 |
 | US regular gasoline retail | 3.324 USD/gal | retail_avg | EIA Gasoline and Diesel Fuel Update | 2026-12-21 | single | P24-063 |
@@ -220,6 +215,7 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | USDT lowest daily price in 90 days | 0.99819 USD | close | CoinGecko aggregate | 2026-10-30 | single | P28-040 |
 | USDT price | 0.99897 USD | close | CoinGecko aggregate | 2026-12-23 | single | P28-039 |
 | USDT supply | 169.7 USD billion | fix | DefiLlama stablecoins | 2026-12-23 | single | P28-037 |
+| Utah average residential electricity price, October 2026 (preliminary) | 12.78 US cents per kWh | retail_avg | EIA Electric Power Monthly, Table 5.6.A | 2026-10-31 | single | S30-007 |
 | WTI crude | 83.21 USD per barrel | close | NYMEX | 2026-11-20 | confirmed | P20-006 |
 | WTI futures | 81.48 USD/bbl | intraday | NYMEX (CME Group) | 2026-12-23 | single | P24-055 |
 | WTI spot (Cushing) | 79.19 USD/bbl | assessment | EIA spot price via FRED | 2026-12-14 | single | P24-034 |

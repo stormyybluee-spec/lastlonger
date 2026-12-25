@@ -460,7 +460,7 @@ The Desk puts a crypto market law before 2028 at 8%. Traders on one prediction m
 
 ### Other blocs, other rails
 
-Firms that work across borders face a split world. In a 2024 survey, 85 of 93 central banks, or 91%, were exploring a digital currency. The US banned a digital dollar. China pays interest on its digital yuan in bank wallets from 1 January 2026, and the e-CNY handled 3.48 billion payments worth 16.7 trillion yuan to the end of November 2025. Russia's digital ruble began mass use on 1 September 2026 at the largest banks. The European Central Bank says a digital euro pilot could start in 2027 and a first issue could come during 2029, if the law passes. {R34-8}
+Firms that work across borders face a split world. In a 2024 survey, 85 of 93 central banks, or 91%, were exploring a digital currency. The US banned a digital dollar. China pays interest on its digital yuan in bank wallets from 1 January 2026, and the e-CNY handled 3.48 billion payments worth 16.7 trillion yuan to the end of November 2025. Russia's digital ruble began mass use on 1 September 2026 at the largest banks. The European Central Bank says a digital euro pilot could start in 2027 and a first issue could come during 2029, if the law passes. EU governments and the European Parliament agreed that law on 10 December 2026, and it still needs formal approval. {R34-8}
 
 Europe also has a rail for banks that is already live. Its wholesale bridge between blockchains and central bank money has run since 21 September 2026, and a holding cap on the digital euro of about EUR 3,000 per person is under negotiation. The Desk's business reading for Europe: tokenised securities can use the wholesale bridge now, and shops should expect to accept a digital euro from about 2029. {DQ4}
 
@@ -765,7 +765,7 @@ Start with the most famous plan of all. All UN members adopted the 2030 Agenda o
 
 The binding parts of "2030" are separate laws, and they differ by place. EU law requires every member state to offer a digital identity wallet by the end of 2026, and most will miss the date. US law bans the Fed from issuing a digital dollar to the public until 2030. The G20's targets for faster, cheaper payments between countries by 2027 will be missed, by the Financial Stability Board's own account. The Desk's business line: rules that bind business come from national and EU law, not from the UN Agenda. {R29-10}
 
-The binding money rules come from public clubs: the IMF, the BIS and its Basel Committee, and the Financial Stability Board. Their members and votes are public, and China sits in them. Private forums are different. The Group of Thirty lists 29 current members, and seven hold national public office. The 2026 Bilderberg meeting had 128 participants from 23 countries and, by the organisers' own account, no votes and no policy statements. The Desk's business line: business leaders join these forums to hear officials early, which is an advantage but not control. {R31-15}
+The binding money rules come from public clubs: the IMF, the BIS and its Basel Committee, and the Financial Stability Board. Their members and votes are public, and China sits in them. Private forums are different. The Group of Thirty lists 29 current members, and seven hold national public office. The 2026 Bilderberg meeting had 128 participants by its official list, 122 from 22 countries and 6 from international bodies, and by the organisers' account in the press no votes and no policy statements. The Desk's business line: business leaders join these forums to hear officials early, which is an advantage but not control. {R31-15}
 
 !facts CLUB.DAT
 - 85% | of IMF votes needed for big decisions. The US holds 16.49%, so it can block them alone {R31-14}
@@ -781,9 +781,10 @@ The IMF is the clearest referee. The US holds 16.49% of its votes, and big decis
 
 The money club is changing, but slowly at the core. The dollar still holds 56.70% of the world's central bank reserves and the yuan 2.11%. About 35% of China's own trade is now settled in yuan, but there is little sign of the yuan settling trade between other countries. The change is faster at the edges: central banks bought 675 tonnes of gold in the first nine months of 2026, 6% more than a year before. The business line: a shift away from the dollar would show first in reserves and trade settlement, and so far it shows in gold, not in the yuan. {R31-16}
 
-!fig payshare | The dollar and the yuan in the world's plumbing | Percent. Swift payments here leave out those inside the euro area and are for January 2026. {R31-16}
+!fig payshare | The dollar and the yuan in the world's plumbing | Percent. Swift payments here leave out those inside the euro area and are for October 2026. {R31-16}
 - Dollar, share of central bank reserves | 56.70
-- Yuan, share of Swift payments | 2.42
+- Dollar, share of Swift payments | 60.64
+- Yuan, share of Swift payments | 2.08
 - Yuan, share of central bank reserves | 2.11
 
 Size explains part of the pull. The G7 makes 43.3% of the world's output with 9.8% of its people. The ten BRICS members make 27.1% with 48.5% of the people, and China alone 16.8%. Will China's economy pass the US by 2030? The IMF's own projection has China at 70% of the US in 2030, and the Desk says about 3 in 100. {R31-16}

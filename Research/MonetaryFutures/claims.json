@@ -1,12 +1,12 @@
 {
  "built": "2026-12-25",
- "count": 3472,
+ "count": 3478,
  "by_status": {
-  "confirmed": 1949,
-  "plausible": 956,
+  "confirmed": 1958,
+  "plausible": 955,
   "speculative": 92,
   "refuted": 29,
-  "unverified": 97,
+  "unverified": 95,
   "other": 349
  },
  "claims": [
@@ -23222,11 +23222,11 @@
   },
   {
    "id": "R31C-10",
-   "claim": "Euroclear's half year 2026 results put 202 billion euros of its balance sheet in relation to sanctioned Russian assets (search summary, Euroclear's page refused the download)",
-   "tier": "T3",
-   "status": "plausible (search summary of the company's release)",
-   "source": "https://www.euroclear.com/ (blocked, BLK-011)",
-   "source_date": "2026-07",
+   "claim": "Euroclear's half year 2026 results: Euroclear Bank's balance sheet was EUR 241 billion at the end of June 2026, of which EUR 202 billion relate to sanctioned Russian assets. Interest earned on them was EUR 2.3 billion in the half year, 13% less than a year before (read in the owner's browser on 25 December 2026, SRC-030A)",
+   "tier": "T2",
+   "status": "confirmed",
+   "source": "https://www.euroclear.com/newsandinsights/en/press/2026/mr-20-euroclear-h1-2026-results.html",
+   "source_date": "2026-07-17",
    "as_of": "2026-06-30",
    "falsifier": "The release itself shows another figure",
    "file": "round31/lanes/R31C-leaks.md"
@@ -23244,7 +23244,7 @@
   },
   {
    "id": "R31C-12",
-   "claim": "The Desk could not find whether the Bank of Russia still counts the frozen part inside its 687.1 billion. If it does, the money Russia can actually use is much smaller than the headline. This stays open",
+   "claim": "The Desk could not find whether the Bank of Russia still counts the frozen part inside its 687.1 billion. If it does, the money Russia can actually use is much smaller than the headline. The bank's own method note, read in the owner's browser on 25 December 2026, does not say either (R33C-17, SRC-030A). This stays open",
    "tier": "T4",
    "status": "unverified (no record either way)",
    "source": "https://www.cbr.ru/eng/hd_base/mrrf/mrrf_m/",
@@ -23409,11 +23409,11 @@
   },
   {
    "id": "R31D-12",
-   "claim": "The 2026 Bilderberg meeting was held from 9 to 12 April 2026 in Washington DC with 128 participants from 23 countries (news and encyclopedia summaries, the official site refused the download). By the organisers' own account, quoted in the press, the meeting is for informal discussion: no votes are taken and no policy statements are issued",
-   "tier": "T3",
-   "status": "plausible (secondary sources only)",
-   "source": "https://en.wikipedia.org/wiki/2026_Bilderberg_Conference (and https://fortune.com/2016/06/09/what-to-know-about-the-bilderberg-groups-secret-annual-meeting/)",
-   "source_date": "2026-04",
+   "claim": "The 2026 Bilderberg meeting was held from 9 to 12 April 2026 in Washington DC. Its official list, read in the owner's browser on 25 December 2026 (SRC-030A), names 128 participants: 122 from 22 countries (Greenland listed apart from Denmark) and 6 from international bodies. News reports said 23 countries, which fits if the international group is counted as one. The organisers' own pages say the meetings are held under the Chatham House Rule and that participants agree not to quote each other. The line that no votes are taken and no policy statements are issued is still from press quotes of the organisers",
+   "tier": "T2",
+   "status": "confirmed (the list and the rules), plausible (no votes, from press quotes)",
+   "source": "https://www.bilderbergmeetings.org/meetings/meeting-2026/participants-2026",
+   "source_date": "2026-04-09",
    "as_of": "2026-04-12",
    "falsifier": "The official list or rules show otherwise",
    "file": "round31/lanes/R31D-clubs.md"
@@ -23526,6 +23526,28 @@
    "source_date": "2026-12-24",
    "as_of": "2026-12-24",
    "falsifier": "The renminbi's reserve share passes 5% or the dollar's falls below 50%",
+   "file": "round31/lanes/R31D-clubs.md"
+  },
+  {
+   "id": "R31D-23",
+   "claim": "Public office holders on the 2026 Bilderberg list. The browsing chat copied the name and post of each current office holder from the official list (SRC-030A), and the Desk checked each post: 29 hold a current public post (a head of state, a prime minister, ministers, members of parliament, a central bank governor, heads of public and international bodies and senior officers). 34 if a monarch, two advisers, the head of Norway's state fund manager and a staff chief are counted. That is 23% to 27% of 128, close to the organisers' own \"approximately a quarter from politics and government\". Private persons are not named or counted here (D-31-04)",
+   "tier": "T2",
+   "status": "confirmed (the list), plausible (the count rests on one reading)",
+   "source": "https://www.bilderbergmeetings.org/meetings/meeting-2026/participants-2026",
+   "source_date": "2026-04-09",
+   "as_of": "2026-04-12",
+   "falsifier": "A recount of the full list gives a number outside 29 to 34",
+   "file": "round31/lanes/R31D-clubs.md"
+  },
+  {
+   "id": "R31D-24",
+   "claim": "Swift Global Currency Tracker, November 2026 edition (data for October 2026), read in the owner's browser on 25 December 2026 (SRC-030A). Shares of payments by value, all payments: dollar 51.30%, euro 20.82%, pound 7.02%, yen 3.76%, yuan 2.95% (fifth). Payments outside the euro area: dollar 60.64%, euro 12.73%, yen 5.36%, pound 5.21%, Canadian dollar 2.54%, yuan 2.08% (sixth). The dollar's 60.64% sits above the 59.0% line of Kalshi's December market (R31D-19)",
+   "tier": "T0",
+   "status": "confirmed",
+   "source": "https://www.swift.com/sites/default/files/files/global_currency_tracker_november_2026.pdf",
+   "source_date": "2026-11-26",
+   "as_of": "2026-10-31",
+   "falsifier": "Swift's next edition revises October",
    "file": "round31/lanes/R31D-clubs.md"
   },
   {
@@ -23706,18 +23728,18 @@
   },
   {
    "id": "R32A-17",
-   "claim": "The video says the IMF's October 2025 outlook projected China's surplus at 2.8% of GDP for 2026 and that the October 2026 edition \"has it at about 4% and still climbing\". About 4% is confirmed (R32A-14). The 2.8% could not be checked: the IMF site refused the October 2025 tables. \"Still climbing\" does not match the IMF's own path, which falls after 2026",
-   "tier": "T5",
-   "status": "confirmed (about 4%), unverified (2.8%), refuted (a still climbing IMF path)",
-   "source": "https://www.imf.org/external/datamapper/api/v1/BCA_NGDPD/CHN/JPN/DEU/USA",
-   "source_date": "2026-10",
-   "as_of": "2026-12-24",
+   "claim": "The video says the IMF's October 2025 outlook projected China's surplus at 2.8% of GDP for 2026 and that the October 2026 edition \"has it at about 4% and still climbing\". Both numbers are right. The October 2025 Statistical Appendix, Table A12, read in the owner's browser on 25 December 2026 (SRC-030A), projects 3.3% for 2025 and 2.8% for 2026, and the current path is about 4% (R32A-14). \"Still climbing\" does not match the IMF's own path, which falls after 2026",
+   "tier": "T2",
+   "status": "confirmed (2.8% and about 4%), refuted (a still climbing IMF path)",
+   "source": "https://www.imf.org/-/media/files/publications/weo/2025/october/english/tablea.pdf",
+   "source_date": "2025-10-14",
+   "as_of": "2026-12-25",
    "falsifier": "The October 2025 tables show a number far from 2.8%",
    "file": "round32/lanes/R32A-surplus.md"
   },
   {
    "id": "R32A-18",
-   "claim": "Comic view, the Desk re-referees the video's scoreboard. Match one (has the surplus peaked?): China wins on the record (R32A-13). Match two (will mainland China be the world's largest luxury market by 2025?): China wins, Bain's own estimate for 2025 is 40 to 45 billion euros after two years of decline (R32B-19). Match three (the IMF): the IMF's forecast for 2026 moved up during 2026 (R32A-15, R32A-14), China wins. Score: China 3, forecasters 0. One match is judged from search summaries only",
+   "claim": "Comic view, the Desk re-referees the video's scoreboard. Match one (has the surplus peaked?): China wins on the record (R32A-13). Match two (will mainland China be the world's largest luxury market by 2025?): China wins, Bain's own estimate for 2025 is 40 to 45 billion euros after two years of decline (R32B-19). Match three (the IMF): the IMF's forecast for 2026 moved up during 2026 (R32A-15, R32A-14), China wins. Score: China 3, forecasters 0. One match (luxury goods) is judged from search summaries only. The IMF match also rests on the IMF's own October 2025 table since 25 December 2026: 2.8% expected for 2026, about 4% now (R32A-17)",
    "tier": "T4",
    "status": "plausible (a reading of checked numbers)",
    "source": "https://www.imf.org/external/datamapper/api/v1/BCA_NGDPD/CHN/JPN/DEU/USA",
@@ -24003,7 +24025,7 @@
   },
   {
    "id": "R32C-04",
-   "claim": "How cheap is the yuan? The video quotes CFR's Brad Setser: the IMF's own model puts the yuan about 21% below where it should be, using the official current account surplus of about 4% of GDP, and if the true surplus is closer to 6% (as Setser thinks) the yuan is more than 30% too cheap. A PIIE post (search summary) gives 21% for 2025 and its own estimate of about 20% for 2026. The IMF's tables were refused when fetched (BLK-013)",
+   "claim": "How cheap is the yuan? The video quotes CFR's Brad Setser: the IMF's own model puts the yuan about 21% below where it should be, using the official current account surplus of about 4% of GDP, and if the true surplus is closer to 6% (as Setser thinks) the yuan is more than 30% too cheap. A PIIE post (search summary) gives 21% for 2025 and its own estimate of about 20% for 2026. The IMF's own last estimate, for 2024, is in R32C-24",
    "tier": "T4",
    "status": "plausible (estimates by named analysts, read through search summaries)",
    "source": "https://www.piie.com/blogs/realtime-economics/2026/chinas-undervalued-currency-driving-its-trade-surplus-higher (search result) and https://www.cfr.org/articles/the-renminbi-appears-to-be-undervalued-by-30-percent (search result)",
@@ -24124,11 +24146,11 @@
   },
   {
    "id": "R32C-15",
-   "claim": "In 1981 Japan agreed to limit car exports to the US to 1.68 million a year (fiscal years 1981 to 1983), then 1.85 million (1984), 2.30 million (1985 to 1991) and 1.65 million (1992 and 1993). Japan's foreign ministry history and a Hokkaido University paper give these numbers (search summary in Japanese). The video's 1.68 million matches",
-   "tier": "T4",
-   "status": "plausible (the ministry's file was refused when fetched, see BLK-015)",
-   "source": "https://www.mofa.go.jp/mofaj/gaiko/tpp/pdfs/j_us_rekishi.pdf (search result, refused when fetched)",
-   "source_date": "2026",
+   "claim": "In 1981 Japan agreed to limit car exports to the US to 1.68 million a year (fiscal years 1981 to 1983), then 1.85 million (1984), 2.30 million (1985 to 1991) and 1.65 million (1992 and 1993). Japan's foreign ministry history file (March 2012), read in the owner's browser on 25 December 2026 (SRC-030A), gives these numbers. The video's 1.68 million matches",
+   "tier": "T2",
+   "status": "confirmed",
+   "source": "https://www.mofa.go.jp/mofaj/gaiko/tpp/pdfs/j_us_rekishi.pdf",
+   "source_date": "2012-03",
    "as_of": "1981",
    "falsifier": "The ministry's text gives another limit",
    "file": "round32/lanes/R32C-exits.md"
@@ -24219,6 +24241,17 @@
    "source_date": "2026-12-24",
    "as_of": "2026-12-24",
    "falsifier": "A large rise in household spending in 2027",
+   "file": "round32/lanes/R32C-exits.md"
+  },
+  {
+   "id": "R32C-24",
+   "claim": "The IMF's own estimate of how cheap the yuan was in 2024 (External Sector Report, July 2025, read in the owner's browser on 25 December 2026, SRC-030A): the real exchange rate gap is -8.5% at the midpoint, in a range of -3.8% to -13.1%, so the yuan was about 8.5% cheaper than the IMF's estimate of its fair value. The current account gap is 1.2% of GDP (range 0.5 to 1.8). The analysts' 21% (R32C-04) is for 2025 and 2026, when the surplus was larger. The IMF's 2026 report, on 2025, is not yet read (BLK-031)",
+   "tier": "T2",
+   "status": "confirmed",
+   "source": "https://www.imf.org/-/media/files/publications/esr/2025/english/ch3.pdf",
+   "source_date": "2025-07",
+   "as_of": "2024",
+   "falsifier": "The IMF's 2026 report revises the 2024 gap",
    "file": "round32/lanes/R32C-exits.md"
   },
   {
@@ -25026,10 +25059,10 @@
   },
   {
    "id": "R33C-16",
-   "claim": "Most of the frozen money sits at Euroclear in Belgium. Search summaries of its results give EUR 202 billion of sanctioned Russian assets at the end of June 2026 (balance sheet EUR 241 billion) and EUR 204 billion at the end of September. Euroclear's own page refused the download",
-   "tier": "T5",
-   "status": "unverified (search summaries only, BLK-011)",
-   "source": "https://www.euroclear.com/newsandinsights/en/press/2026/mr-20-euroclear-h1-2026-results.html (blocked)",
+   "claim": "Most of the frozen money sits at Euroclear in Belgium. Euroclear's own half year release, read in the owner's browser on 25 December 2026 (SRC-030A), gives EUR 202 billion of sanctioned Russian assets at the end of June 2026 (balance sheet EUR 241 billion). Search summaries give EUR 204 billion at the end of September",
+   "tier": "T2",
+   "status": "confirmed (June), plausible (September, search summaries)",
+   "source": "https://www.euroclear.com/newsandinsights/en/press/2026/mr-20-euroclear-h1-2026-results.html",
    "source_date": "2026-07-17",
    "as_of": "2026-09-30",
    "falsifier": "Euroclear's release shows a different total",
@@ -25037,12 +25070,12 @@
   },
   {
    "id": "R33C-17",
-   "claim": "Does Russia still count the frozen money in its official reserves? A data site says yes. The Bank of Russia's own method note refused the download, so the Desk cannot confirm it. Round 31 left this open and it stays open",
-   "tier": "T5",
-   "status": "unverified (BLK-017)",
-   "source": "https://cbr.ru/StaticHtml/File/105133/mra_m.pdf (blocked)",
-   "source_date": "2026-12-24",
-   "as_of": "2026-12-24",
+   "claim": "Does Russia still count the frozen money in its official reserves? A data site says yes. The Bank of Russia's own method note and its answers page, read in the owner's browser on 25 December 2026 (SRC-030A), do not say. The note defines international reserves as external assets \"freely available\" to the Bank of Russia and the government. The answers page (March 2022) calls the frozen money part of Russian reserves, which is not a statement on how the statistics count it. Round 31 left this open and it stays open",
+   "tier": "T2",
+   "status": "unverified (the bank's own pages do not say)",
+   "source": "https://cbr.ru/StaticHtml/File/105133/mra_m.pdf",
+   "source_date": "2026-12-25",
+   "as_of": "2026-12-25",
    "falsifier": "The bank's method note says blocked assets are excluded",
    "file": "round33/lanes/R33C-hidden.md"
   },
@@ -25246,12 +25279,12 @@
   },
   {
    "id": "R33D-10",
-   "claim": "The World Economic Forum's board chose Larry Fink (head of BlackRock) and André Hoffmann (vice chair of Roche) as interim co-chairs on 15 August 2025, after the interim chair Peter Brabeck-Letmathe stepped down. The board said it had finished an investigation of claims made by anonymous whistleblowers. Its 2025 to 2026 annual report lists the two as co-chairs",
+   "claim": "The World Economic Forum's board chose Larry Fink (head of BlackRock) and André Hoffmann (vice chair of Roche) as interim co-chairs on 15 August 2025, after the interim chair Peter Brabeck-Letmathe stepped down. The board said it had finished an investigation of claims made by anonymous whistleblowers. The forum's own pages, read in the owner's browser on 25 December 2026 (SRC-030A), confirm this. Its leadership page now calls the two co-chairs, no longer interim, and names Alois Zwinggi president and chief executive. A February 2026 statement had named him interim president and chief executive",
    "tier": "T2",
-   "status": "plausible (the forum's own statements, seen only in search summaries, BLK-016)",
-   "source": "https://www.weforum.org/press/2025/08/statement-from-interim-co-chairs-of-the-world-economic-forum/ (blocked)",
+   "status": "confirmed",
+   "source": "https://www.weforum.org/about/leadership-and-governance",
    "source_date": "2025-08-15",
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-25",
    "falsifier": "A forum page naming other chairs",
    "file": "round33/lanes/R33D-owners.md"
   },
@@ -25554,12 +25587,12 @@
   },
   {
    "id": "R34B-05",
-   "claim": "El Salvador changed its Bitcoin law in January 2025 under an IMF loan deal: accepting Bitcoin became voluntary and taxes are paid in US dollars only. The IMF later urged an end to its legal tender status (search results of IMF press releases 24/485 and 25/043, imf.org refused the download)",
-   "tier": "T5",
-   "status": "plausible",
-   "source": "https://www.imf.org/en/news/articles/2025/02/26/pr25043-el-salvador-imf-approves-new-40-month-us1-bn-eff-arr (search result)",
+   "claim": "El Salvador changed its Bitcoin law in January 2025 under an IMF loan deal: accepting Bitcoin became voluntary and taxes are paid in US dollars only. The IMF's press release 25/43 of 26 February 2025, read in the owner's browser on 25 December 2026 (SRC-030A), confirms this. The 40 month loan of about USD 1.4 billion also confines the government's Bitcoin dealings and purchases, and the government plans to unwind its part in the public crypto wallet. The later IMF call to end its legal tender status rests on search results",
+   "tier": "T2",
+   "status": "confirmed (the release), plausible (the later call)",
+   "source": "https://www.imf.org/en/news/articles/2025/02/26/pr25043-el-salvador-imf-approves-new-40-month-us1-bn-eff-arr",
    "source_date": "2025-02-26",
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-25",
    "falsifier": "The IMF's own text, when it can be opened",
    "file": "round34/lanes/R34B-money.md"
   },
@@ -25686,12 +25719,12 @@
   },
   {
    "id": "R34B-17",
-   "claim": "Russia: the digital ruble began mass use on 1 September 2026 at the 12 largest banks and large retailers, with smaller banks and shops to follow in 2027 and 2028 (Russian-language search results, cbr.ru refused the download)",
-   "tier": "T5",
-   "status": "plausible",
-   "source": "https://www.tks.ru/reviews/2026/10/01/0003/tsifrovoj-rubl-stal-realnostyu-dlya-bankov-i-krupnyih-prodavtsov/print/ (search result, BLK-024)",
-   "source_date": "2026-09",
-   "as_of": "2026-12-24",
+   "claim": "Russia: the digital ruble began mass use on 1 September 2026. The Bank of Russia's own note of 31 August 2026, read in the owner's browser on 25 December 2026 (SRC-030A), says the largest banks and retail companies open their systems to it from that day, a person may top up a digital ruble account by up to 300 thousand roubles a month, and it is free for citizens. The 12 largest banks and the later dates for smaller banks and shops (2027 and 2028) come from Russian-language news and are not in the bank's note",
+   "tier": "T2",
+   "status": "confirmed (the date and the limit), plausible (12 banks, later dates)",
+   "source": "https://cbr.ru/press/event?id=32802",
+   "source_date": "2026-08-31",
+   "as_of": "2026-12-25",
    "falsifier": "The Bank of Russia's usage report",
    "file": "round34/lanes/R34B-money.md"
   },
@@ -25708,12 +25741,12 @@
   },
   {
    "id": "R34B-19",
-   "claim": "EU lawmakers reached a provisional deal on the digital euro law on 10 December 2026, after a Parliament committee vote of 43 to 14 in June 2026. Formal adoption is still pending (search results, eur-lex refused the download, BLK-029)",
-   "tier": "T5",
-   "status": "unverified",
-   "source": "https://thepaypers.com/crypto-web3-and-cbdc/news/european-parliament-and-council-agree-on-digital-euro-framework (search result)",
+   "claim": "The Council and the European Parliament reached a provisional political agreement on the digital euro law on 10 December 2026, in a package with rules on cash. The Council's own release, read in the owner's browser on 25 December 2026 (SRC-030A), says the digital euro will be free for basic use and usable online and offline, with holding limits set by the ECB under a ceiling set by the Council, and that the texts must still be finalised and formally endorsed. It leaves the first issue date to the ECB and expects a pilot in 2027. The Parliament committee vote of 43 to 14 in June 2026 rests on search results",
+   "tier": "T2",
+   "status": "confirmed (the deal and its terms), plausible (the committee vote)",
+   "source": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
    "source_date": "2026-12-10",
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-25",
    "falsifier": "Publication in the Official Journal",
    "file": "round34/lanes/R34B-money.md"
   },
@@ -25828,6 +25861,28 @@
    "file": "round34/lanes/R34C-energy.md"
   },
   {
+   "id": "R34C-11",
+   "claim": "US homes paid 18.64 cents per kWh on average in October 2026 (preliminary), up from 17.95 a year before. The dearest states were Hawaii (49.68), Rhode Island (34.22) and California (32.78). The cheapest were Utah (12.78), Tennessee (13.21) and Idaho (13.25). EIA Electric Power Monthly, Table 5.6.A, released 22 December 2026, read in the owner's browser on 25 December 2026 (SRC-030A). FRED's city average for November 2026 (0.194 dollars per kWh) measures something else",
+   "tier": "T0",
+   "status": "confirmed",
+   "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
+   "source_date": "2026-12-22",
+   "as_of": "2026-10-31",
+   "falsifier": "The final 2026 figures differ",
+   "file": "round34/lanes/R34C-energy.md"
+  },
+  {
+   "id": "R34C-12",
+   "claim": "Data centres used about 415 TWh of electricity in 2024, about 1.5% of the world's use, and the IEA expects about 945 TWh by 2030 in its Base Case. IEA, Energy and AI, executive summary (April 2025), read in the owner's browser on 25 December 2026 (SRC-030A). The summary has no sentence comparing data centres with crypto mining. Next to Cambridge's 138 TWh for Bitcoin (R34C-10), data centres used about three times as much in 2024. The comparison is the Desk's",
+   "tier": "T4",
+   "status": "confirmed",
+   "source": "https://www.iea.org/reports/energy-and-ai/executive-summary",
+   "source_date": "2025-04-10",
+   "as_of": "2024",
+   "falsifier": "A later IEA estimate",
+   "file": "round34/lanes/R34C-energy.md"
+  },
+  {
    "id": "R34D-01",
    "claim": "US gainful workers aged 10 and over (Census 1943, Part II, Table 8): 29,073,233 in 1900, 37,370,794 in 1910, 42,433,535 in 1920, 48,829,920 in 1930. Farmers (owners and tenants) 6,132,380 in 1910, 6,387,360 in 1920 and 6,012,012 in 1930. Farm labourers 4,969,086 in 1920 and 4,392,764 in 1930",
    "tier": "T0",
@@ -25906,12 +25961,12 @@
   },
   {
    "id": "R34D-08",
-   "claim": "St. Louis Fed economists (August 2025) found that occupations more exposed to AI saw larger rises in unemployment from 2022 to 2025, with a correlation of about 0.47 (search results, the site failed to load)",
-   "tier": "T5",
-   "status": "plausible",
-   "source": "https://www.stlouisfed.org/on-the-economy/2025/aug/is-ai-contributing-unemployment-evidence-occupational-variation (search result, BLK-028)",
-   "source_date": "2025-08",
-   "as_of": "2026-12-24",
+   "claim": "St. Louis Fed economists (26 August 2025) found that occupations more exposed to AI saw larger rises in unemployment from 2022 to 2025, with a correlation of 0.47, and 0.57 with actual use of generative AI. The note says this is correlation, not causation (read in the owner's browser on 25 December 2026, SRC-030A)",
+   "tier": "T4",
+   "status": "confirmed",
+   "source": "https://www.stlouisfed.org/on-the-economy/2025/aug/is-ai-contributing-unemployment-evidence-occupational-variation",
+   "source_date": "2025-08-26",
+   "as_of": "2025",
    "falsifier": "The note read directly",
    "file": "round34/lanes/R34D-jobs.md"
   },
@@ -25957,6 +26012,17 @@
    "source_date": "2025",
    "as_of": "2026-12-24",
    "falsifier": "An independent test of such credentials",
+   "file": "round34/lanes/R34D-jobs.md"
+  },
+  {
+   "id": "R34D-13",
+   "claim": "A second St. Louis Fed note (30 June 2026): for workers aged 18 to 24, rising demand for AI jobs accounted for roughly 45% of the fall in their employment to population ratio and one third of the rise in their unemployment rate, from April 2023 to December 2025. A fall in job openings overall was the largest factor. The note says AI is not eliminating jobs across the wider US economy (read in the owner's browser on 25 December 2026, SRC-030A)",
+   "tier": "T4",
+   "status": "confirmed",
+   "source": "https://www.stlouisfed.org/on-the-economy/2026/jun/how-shifts-labor-supply-demand-shape-outcomes-young-workers",
+   "source_date": "2026-06-30",
+   "as_of": "2025-12",
+   "falsifier": "A later note that revises the shares",
    "file": "round34/lanes/R34D-jobs.md"
   },
   {

@@ -111,10 +111,10 @@
      "c": 75,
      "q": "Is anyone using Bitcoin as money?",
      "a": [
-      "El Salvador changed its Bitcoin law in January 2025 under an IMF loan deal: accepting Bitcoin became voluntary, and taxes are paid in US dollars only. The IMF later urged an end to its status as legal money (search results, the IMF site refused the download).",
+      "El Salvador changed its Bitcoin law in January 2025 under an IMF loan deal: accepting Bitcoin became voluntary, and taxes are paid in US dollars only. The IMF's own release of 26 February 2025 confirms this and adds that the deal limits the government's Bitcoin dealings and purchases. A later IMF call to end its status as legal money rests on search results.",
       "The US holds Bitcoin as a reserve, not as money. Executive Order 14233 (March 2025) put coins the government had seized into a Strategic Bitcoin Reserve, where they 'shall not be sold'. More coins may only be added in ways that cost taxpayers nothing extra.",
       "As a unit of account (prices written in Bitcoin) the Desk tested nothing this round.",
-      "Limits. The El Salvador rows rest on search results of IMF press releases."
+      "Limits. The IMF's release was read in the owner's browser. It gives no figure for how much Bitcoin the state holds."
      ],
      "v": {
       "g": "The Federal Register publishes US executive orders. The IMF publishes its reviews of El Salvador's loan.",
@@ -172,8 +172,8 @@
       "Most are looking. In a 2024 BIS survey, 85 of 93 central banks (91%) were exploring a digital currency for the public, for banks, or both.",
       "The US said no. Executive Order 14178 (January 2025) bars US agencies from any action 'to establish, issue, or promote CBDCs'.",
       "China went further. From 1 January 2026 its e-CNY in bank wallets earns interest like a deposit. To the end of November 2025 it handled 3.48 billion payments worth 16.7 trillion yuan.",
-      "Russia's digital ruble began mass use on 1 September 2026 at the largest banks (search results, the Bank of Russia refused the download). The ECB says a digital euro pilot could start in 2027 and a first issue could come during 2029, if the law passes. EU lawmakers reportedly reached a deal on that law on 10 December 2026 (not confirmed).",
-      "Limits. The Russian rows and the EU deal rest on search results."
+      "Russia's digital ruble began mass use on 1 September 2026 at the largest banks and retailers, by the Bank of Russia's own note, and people can top it up by up to 300 thousand roubles a month. The ECB says a digital euro pilot could start in 2027 and a first issue could come during 2029, if the law passes. On 10 December 2026 EU governments and the European Parliament agreed that law, by the Council's own release. It still needs formal approval, and the holding limit has no number yet.",
+      "Limits. The Bank of Russia's note and the Council's release were read in the owner's browser. How many Russian banks take part comes from news reports."
      ],
      "v": {
       "g": "The BIS, the ECB and China's government publish these plans. The Bank of Russia and EU law pages refused the Desk's downloads.",
@@ -199,9 +199,9 @@
      "q": "Would a kilowatt hour money gain value gradually, as the speaker suggests?",
      "a": [
       "Not gradually. If 'deflationary' means energy gets cheaper, EU homes saw the opposite: electricity prices rose 113.7% from 2007 to 2025, against 52.0% for all prices. If it means a kilowatt hour buys more goods over time, the long run fits (goods priced in kilowatt hours fell about 29%), but most of that came in one jump: from 2020 to 2022 electricity rose 44.3% against 12.3% for all prices.",
-      "Today a household kilowatt hour costs EUR 0.2832 on average in the EU (first half of 2026), EUR 0.3618 in Germany and EUR 0.2485 in France. Denmark's price hit EUR 0.5871 in late 2022 and is now EUR 0.2375.",
+      "Today a household kilowatt hour costs EUR 0.2832 on average in the EU (first half of 2026), EUR 0.3618 in Germany and EUR 0.2485 in France. Denmark's price hit EUR 0.5871 in late 2022 and is now EUR 0.2375. In the US, homes paid 18.64 US cents on average in October 2026, from 12.78 cents in Utah to 49.68 cents in Hawaii (EIA, preliminary).",
       "Energy money is an old idea. Henry Ford proposed an 'energy currency' in 1921, tied to power from the Muscle Shoals dam, and the Technocracy movement proposed 'energy certificates' in 1933. Neither was ever used (search results).",
-      "Limits. Household prices include taxes and grid fees. The price index is an EU average."
+      "Limits. Household prices include taxes and grid fees. The price index is an EU average. The 1921 newspaper page could not be read, because the Library of Congress site was down on 25 December 2026."
      ],
      "v": {
       "g": "Eurostat publishes household electricity prices twice a year and price indexes every year.",
@@ -236,11 +236,11 @@
      "c": 70,
      "q": "How much energy does Bitcoin use, and could it have used less?",
      "a": [
-      "The Cambridge Centre for Alternative Finance (April 2025) put Bitcoin's use at about 138 TWh a year, about 0.5% of world electricity, with 52.4% from renewables and nuclear (search results).",
+      "The Cambridge Centre for Alternative Finance (April 2025) put Bitcoin's use at about 138 TWh a year, about 0.5% of world electricity, with 52.4% from renewables and nuclear (search results). For scale, the IEA puts the world's data centres at 415 TWh in 2024, about 1.5% of world electricity, heading for about 945 TWh by 2030.",
       "Iran used cheap, subsidised power, mostly from gas, to mine. Its share of world mining was about 4 to 8% at the peak and under 1.5% by 2025, and unlicensed mining was blamed for blackouts (Persian-language news in search results). The speaker's point, energy that cannot be sold abroad turned into money, holds. 'Burn the oil' is loose.",
       "The speaker says proof of stake (writers chosen by the coins they lock up, not by computing work) could have been used from the start. That is an opinion. The 1990 patent did pick witnesses at random, but not by stake. Ethereum's move to proof of stake in September 2022 cut its energy use by an estimated 99.95% (the project's own figure).",
       "A line credited to Nvidia's chief executive, that Bitcoin turns surplus energy into an asset, appears only on crypto news sites, with no video or transcript. The Desk marks it unverified.",
-      "Limits. Every row on this card rests on search results."
+      "Limits. The Bitcoin rows rest on search results. The IEA figures were read in the owner's browser, and the IEA's summary does not compare data centres with Bitcoin. The comparison is the Desk's."
      ],
      "v": {
       "g": "Cambridge publishes a running estimate of Bitcoin's electricity use. Iran's figures come from news reports.",
@@ -287,7 +287,7 @@
      "a": [
       "Not yet, by the studies. Stanford's Digital Economy Lab (payroll data to June 2026): 'We find no evidence of widespread, economy-wide job displacement'.",
       "The New York Fed's survey of firms in its region (September 2026): more than 60% of service firms use AI, up from 40% a year earlier. 'Only 4 percent' laid workers off because of AI, and about 15% hired fewer. Firms were far more likely to retrain workers than to replace them.",
-      "The warning sign: workers in their early twenties in the jobs most exposed to AI are 19% below their earlier trend, mostly through fewer hires (Stanford). Worldwide, one worker in four is in a job with some exposure to generative AI, and 3.3% are in the most exposed group (ILO, May 2025).",
+      "The warning sign: workers in their early twenties in the jobs most exposed to AI are 19% below their earlier trend, mostly through fewer hires (Stanford). A St. Louis Fed note (June 2026) finds that rising demand for AI jobs accounted for roughly 45% of the fall in the share of 18 to 24 year olds in work from April 2023 to December 2025, while AI is not cutting jobs across the wider economy. Worldwide, one worker in four is in a job with some exposure to generative AI, and 3.3% are in the most exposed group (ILO, May 2025).",
       "Limits. Exposure is not loss. These studies cover 2025 and 2026 only."
      ],
      "v": {

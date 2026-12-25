@@ -57,3 +57,9 @@ Fourteen dated predictions, P33-01 to P33-14. One differs from a market by 10 po
 - The London gold price page (BLK-010), Euroclear (BLK-011), the IMF (BLK-013), the World Economic Forum (BLK-016) and the Bank of Russia's method note (BLK-017) refused downloads. The affected rows are marked and rest on other records or on search summaries.
 
 Information, not instruction.
+
+## Update, 25 December 2026 (REQ-030, SRC-030A, D-33-06)
+
+A browsing Claude chat read the blocked pages in the owner's browser. The answers above are kept as written on 24 December. What changed:
+- Q11: Euroclear's own release gives EUR 202 billion at the end of June 2026 (R33C-16). The Bank of Russia's method note does not say whether frozen assets are counted, so that question stays open (R33C-17).
+- Q15: the forum's own pages confirm the co-chairs and the February 2026 statement. Its leadership page no longer says interim (R33D-10).

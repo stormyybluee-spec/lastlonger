@@ -22,7 +22,7 @@ Europe chose a public option with a cap. A digital euro pilot could start in Sep
 
 China chose public money and public data. On 1 January 2026 it turned the e-CNY in bank wallets into a balance that earns interest like a deposit. To the end of November 2025 it handled 3.48 billion payments worth 16.7 trillion yuan. [Desk: R34-8]
 
-The rest of the world is mostly looking. In a 2024 survey by the Bank for International Settlements, 85 of 93 central banks, 91%, were exploring a digital currency for the public, for banks or both. Russia's digital ruble began mass use on 1 September 2026 at its largest banks, a fact the Desk could only find in search results. [Desk: R34-8]
+The rest of the world is mostly looking. In a 2024 survey by the Bank for International Settlements, 85 of 93 central banks, 91%, were exploring a digital currency for the public, for banks or both. Russia's digital ruble began mass use on 1 September 2026 at its largest banks and retailers, by the Bank of Russia's own note. [Desk: R34-8]
 
 **What each bloc chose.** 
 - The United States: private stablecoins backed by Treasury bills, bank deposit tokens, and a legal ban on a Fed retail CBDC. [Desk: DQ4]

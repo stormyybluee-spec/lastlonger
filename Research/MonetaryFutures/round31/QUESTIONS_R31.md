@@ -75,3 +75,10 @@ The owner asked for 10 to 20 questions or comical views on globalism against the
 - Does the Bank of Russia still count the frozen part in its reserves? (R31C-12)
 - An official 2026 PBoC balance sheet, and Swift's own 2026 currency tables, if the owner can open them (BLK-011).
 - IMF votes country by country, to compare each club's votes with each member's share of world GDP.
+
+## Update, 25 December 2026 (REQ-030, SRC-030A, D-31-07)
+
+A browsing Claude chat read the blocked pages in the owner's browser. The answers above are kept as written on 24 December. What changed:
+- Q11 and Q16: Euroclear's own half year release gives EUR 202 billion of sanctioned Russian assets at the end of June 2026 (R31C-10). Swift's own tracker gives the yuan 2.08% of payments outside the euro area in October 2026 (sixth) and the dollar 60.64% (R31D-24). The January figure of 2.42% above came from search summaries.
+- Q15: the official Bilderberg list names 128 participants, 122 from 22 countries and 6 from international bodies, not 23 countries. By the Desk's count 29 held a current public post, 34 on a wider reading (R31D-12, R31D-23).
+- B5: the yuan's share of Swift payments outside the euro area is now 2.08% (October 2026).

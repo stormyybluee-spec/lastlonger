@@ -581,6 +581,27 @@
 ]
 },
 {
+"id": "REQ-029",
+"type": "request",
+"text": "Show the handoff inside the browse list Sheet. Asks: Make the handoff visible inside the Sheet, where the owner was looking for it. Left out: ",
+"file": "vault/requests/REQ-029.md",
+"date": "2026-12-25",
+"status": "done",
+"left_out": []
+},
+{
+"id": "REQ-030",
+"type": "request",
+"text": "Read back the filled browse list and apply it. Asks: Check the browse list the browsing chat filled in / Apply what it found to the Desk, as Block 2 of the handoff describes. Left out: P20-20 is not scored: the IEA's first quarter figure is in a subscriber table. It is void if no source shows it by 31 January 2027 (D-20-03) / BLK-026 could not be read because loc.gov was down, and BLK-009 is not out until about 20 January 2027",
+"file": "vault/requests/REQ-030.md",
+"date": "2026-12-25",
+"status": "done",
+"left_out": [
+"P20-20 is not scored: the IEA's first quarter figure is in a subscriber table. It is void if no source shows it by 31 January 2027 (D-20-03)",
+"BLK-026 could not be read because loc.gov was down, and BLK-009 is not out until about 20 January 2027"
+]
+},
+{
 "id": "SRC-004A",
 "type": "source",
 "text": "YouTube video transcript, \"the real fourth sector\" https://www.youtube.com/watch?v=LMiadHKsf64&list=PLgImx0ljoCnaMY68IrUegAX7gqf0kFEsM&index=38",
@@ -663,6 +684,13 @@
 "text": "YouTube interview transcript, Scott Stornetta on blockchain, money and AI (co-hosted interview, 2026) https://www.youtube.com/watch?v=RYs_mEQ5ZX4",
 "file": "vault/sources/SRC-022A.md",
 "date": "2026-12-24"
+},
+{
+"id": "SRC-030A",
+"type": "source",
+"text": "The Desk browse list as filled by a browsing Claude chat: IEA, Euroclear, Swift, Bilderberg, IMF, Japan's foreign ministry, the World Economic Forum, the Bank of Russia, EIA, the EU Council, EUR-Lex, the St. Louis Fed and loc.gov, read in the owner's browser https://claude.ai/artifact/RbbJ9XQtpWB4H4RxRHN2KF (Sheet revision 13)",
+"file": "vault/sources/SRC-030A.md",
+"date": "2026-12-25"
 },
 {
 "id": "R-LADDER",
@@ -17997,9 +18025,9 @@
 {
 "id": "R31C-10",
 "type": "claim",
-"text": "Euroclear's half year 2026 results put 202 billion euros of its balance sheet in relation to sanctioned Russian assets (search summary, Euroclear's page refused the download)",
+"text": "Euroclear's half year 2026 results: Euroclear Bank's balance sheet was EUR 241 billion at the end of June 2026, of which EUR 202 billion relate to sanctioned Russian assets. Interest earned on them was EUR 2.3 billion in the half year, 13% less than a year before (read in the owner's browser on 25 December 2026, SRC-030A)",
 "file": "round31/lanes/R31C-leaks.md",
-"status": "plausible (search summary of the company's release)",
+"status": "confirmed",
 "as_of": "2026-06-30"
 },
 {
@@ -18013,7 +18041,7 @@
 {
 "id": "R31C-12",
 "type": "claim",
-"text": "The Desk could not find whether the Bank of Russia still counts the frozen part inside its 687.1 billion. If it does, the money Russia can actually use is much smaller than the headline. This stays open",
+"text": "The Desk could not find whether the Bank of Russia still counts the frozen part inside its 687.1 billion. If it does, the money Russia can actually use is much smaller than the headline. The bank's own method note, read in the owner's browser on 25 December 2026, does not say either (R33C-17, SRC-030A). This stays open",
 "file": "round31/lanes/R31C-leaks.md",
 "status": "unverified (no record either way)",
 "as_of": "2026-11-30"
@@ -18133,9 +18161,9 @@
 {
 "id": "R31D-12",
 "type": "claim",
-"text": "The 2026 Bilderberg meeting was held from 9 to 12 April 2026 in Washington DC with 128 participants from 23 countries (news and encyclopedia summaries, the official site refused the download). By the organisers' own account, quoted in the press, the meeting is for informal discussion: no votes are taken and no policy statements are issued",
+"text": "The 2026 Bilderberg meeting was held from 9 to 12 April 2026 in Washington DC. Its official list, read in the owner's browser on 25 December 2026 (SRC-030A), names 128 participants: 122 from 22 countries (Greenland listed apart from Denmark) and 6 from international bodies. News reports said 23 countries, which fits if the international group is counted as one. The organisers' own pages say the meetings are held under the Chatham House Rule and that participants agree not to quote each other. The line that no votes are taken and no policy statements are issued is still from press quotes of the organisers",
 "file": "round31/lanes/R31D-clubs.md",
-"status": "plausible (secondary sources only)",
+"status": "confirmed (the list and the rules), plausible (no votes, from press quotes)",
 "as_of": "2026-04-12"
 },
 {
@@ -18217,6 +18245,22 @@
 "file": "round31/lanes/R31D-clubs.md",
 "status": "plausible (the Desk's synthesis)",
 "as_of": "2026-12-24"
+},
+{
+"id": "R31D-23",
+"type": "claim",
+"text": "Public office holders on the 2026 Bilderberg list. The browsing chat copied the name and post of each current office holder from the official list (SRC-030A), and the Desk checked each post: 29 hold a current public post (a head of state, a prime minister, ministers, members of parliament, a central bank governor, heads of public and international bodies and senior officers). 34 if a monarch, two advisers, the head of Norway's state fund manager and a staff chief are counted. That is 23% to 27% of 128, close to the organisers' own \"approximately a quarter from politics and government\". Private persons are not named or counted here (D-31-04)",
+"file": "round31/lanes/R31D-clubs.md",
+"status": "confirmed (the list), plausible (the count rests on one reading)",
+"as_of": "2026-04-12"
+},
+{
+"id": "R31D-24",
+"type": "claim",
+"text": "Swift Global Currency Tracker, November 2026 edition (data for October 2026), read in the owner's browser on 25 December 2026 (SRC-030A). Shares of payments by value, all payments: dollar 51.30%, euro 20.82%, pound 7.02%, yen 3.76%, yuan 2.95% (fifth). Payments outside the euro area: dollar 60.64%, euro 12.73%, yen 5.36%, pound 5.21%, Canadian dollar 2.54%, yuan 2.08% (sixth). The dollar's 60.64% sits above the 59.0% line of Kalshi's December market (R31D-19)",
+"file": "round31/lanes/R31D-clubs.md",
+"status": "confirmed",
+"as_of": "2026-10-31"
 },
 {
 "id": "R32A-01",
@@ -18349,15 +18393,15 @@
 {
 "id": "R32A-17",
 "type": "claim",
-"text": "The video says the IMF's October 2025 outlook projected China's surplus at 2.8% of GDP for 2026 and that the October 2026 edition \"has it at about 4% and still climbing\". About 4% is confirmed (R32A-14). The 2.8% could not be checked: the IMF site refused the October 2025 tables. \"Still climbing\" does not match the IMF's own path, which falls after 2026",
+"text": "The video says the IMF's October 2025 outlook projected China's surplus at 2.8% of GDP for 2026 and that the October 2026 edition \"has it at about 4% and still climbing\". Both numbers are right. The October 2025 Statistical Appendix, Table A12, read in the owner's browser on 25 December 2026 (SRC-030A), projects 3.3% for 2025 and 2.8% for 2026, and the current path is about 4% (R32A-14). \"Still climbing\" does not match the IMF's own path, which falls after 2026",
 "file": "round32/lanes/R32A-surplus.md",
-"status": "confirmed (about 4%), unverified (2.8%), refuted (a still climbing IMF path)",
-"as_of": "2026-12-24"
+"status": "confirmed (2.8% and about 4%), refuted (a still climbing IMF path)",
+"as_of": "2026-12-25"
 },
 {
 "id": "R32A-18",
 "type": "claim",
-"text": "Comic view, the Desk re-referees the video's scoreboard. Match one (has the surplus peaked?): China wins on the record (R32A-13). Match two (will mainland China be the world's largest luxury market by 2025?): China wins, Bain's own estimate for 2025 is 40 to 45 billion euros after two years of decline (R32B-19). Match three (the IMF): the IMF's forecast for 2026 moved up during 2026 (R32A-15, R32A-14), China wins. Score: China 3, forecasters 0. One match is judged from search summaries only",
+"text": "Comic view, the Desk re-referees the video's scoreboard. Match one (has the surplus peaked?): China wins on the record (R32A-13). Match two (will mainland China be the world's largest luxury market by 2025?): China wins, Bain's own estimate for 2025 is 40 to 45 billion euros after two years of decline (R32B-19). Match three (the IMF): the IMF's forecast for 2026 moved up during 2026 (R32A-15, R32A-14), China wins. Score: China 3, forecasters 0. One match (luxury goods) is judged from search summaries only. The IMF match also rests on the IMF's own October 2025 table since 25 December 2026: 2.8% expected for 2026, about 4% now (R32A-17)",
 "file": "round32/lanes/R32A-surplus.md",
 "status": "plausible (a reading of checked numbers)",
 "as_of": "2026-12-24"
@@ -18565,7 +18609,7 @@
 {
 "id": "R32C-04",
 "type": "claim",
-"text": "How cheap is the yuan? The video quotes CFR's Brad Setser: the IMF's own model puts the yuan about 21% below where it should be, using the official current account surplus of about 4% of GDP, and if the true surplus is closer to 6% (as Setser thinks) the yuan is more than 30% too cheap. A PIIE post (search summary) gives 21% for 2025 and its own estimate of about 20% for 2026. The IMF's tables were refused when fetched (BLK-013)",
+"text": "How cheap is the yuan? The video quotes CFR's Brad Setser: the IMF's own model puts the yuan about 21% below where it should be, using the official current account surplus of about 4% of GDP, and if the true surplus is closer to 6% (as Setser thinks) the yuan is more than 30% too cheap. A PIIE post (search summary) gives 21% for 2025 and its own estimate of about 20% for 2026. The IMF's own last estimate, for 2024, is in R32C-24",
 "file": "round32/lanes/R32C-exits.md",
 "status": "plausible (estimates by named analysts, read through search summaries)",
 "as_of": "2026"
@@ -18653,9 +18697,9 @@
 {
 "id": "R32C-15",
 "type": "claim",
-"text": "In 1981 Japan agreed to limit car exports to the US to 1.68 million a year (fiscal years 1981 to 1983), then 1.85 million (1984), 2.30 million (1985 to 1991) and 1.65 million (1992 and 1993). Japan's foreign ministry history and a Hokkaido University paper give these numbers (search summary in Japanese). The video's 1.68 million matches",
+"text": "In 1981 Japan agreed to limit car exports to the US to 1.68 million a year (fiscal years 1981 to 1983), then 1.85 million (1984), 2.30 million (1985 to 1991) and 1.65 million (1992 and 1993). Japan's foreign ministry history file (March 2012), read in the owner's browser on 25 December 2026 (SRC-030A), gives these numbers. The video's 1.68 million matches",
 "file": "round32/lanes/R32C-exits.md",
-"status": "plausible (the ministry's file was refused when fetched, see BLK-015)",
+"status": "confirmed",
 "as_of": "1981"
 },
 {
@@ -18721,6 +18765,14 @@
 "file": "round32/lanes/R32C-exits.md",
 "status": "plausible (a reading of checked numbers)",
 "as_of": "2026-12-24"
+},
+{
+"id": "R32C-24",
+"type": "claim",
+"text": "The IMF's own estimate of how cheap the yuan was in 2024 (External Sector Report, July 2025, read in the owner's browser on 25 December 2026, SRC-030A): the real exchange rate gap is -8.5% at the midpoint, in a range of -3.8% to -13.1%, so the yuan was about 8.5% cheaper than the IMF's estimate of its fair value. The current account gap is 1.2% of GDP (range 0.5 to 1.8). The analysts' 21% (R32C-04) is for 2025 and 2026, when the surplus was larger. The IMF's 2026 report, on 2025, is not yet read (BLK-031)",
+"file": "round32/lanes/R32C-exits.md",
+"status": "confirmed",
+"as_of": "2024"
 },
 {
 "id": "R32D-01",
@@ -19309,18 +19361,18 @@
 {
 "id": "R33C-16",
 "type": "claim",
-"text": "Most of the frozen money sits at Euroclear in Belgium. Search summaries of its results give EUR 202 billion of sanctioned Russian assets at the end of June 2026 (balance sheet EUR 241 billion) and EUR 204 billion at the end of September. Euroclear's own page refused the download",
+"text": "Most of the frozen money sits at Euroclear in Belgium. Euroclear's own half year release, read in the owner's browser on 25 December 2026 (SRC-030A), gives EUR 202 billion of sanctioned Russian assets at the end of June 2026 (balance sheet EUR 241 billion). Search summaries give EUR 204 billion at the end of September",
 "file": "round33/lanes/R33C-hidden.md",
-"status": "unverified (search summaries only, BLK-011)",
+"status": "confirmed (June), plausible (September, search summaries)",
 "as_of": "2026-09-30"
 },
 {
 "id": "R33C-17",
 "type": "claim",
-"text": "Does Russia still count the frozen money in its official reserves? A data site says yes. The Bank of Russia's own method note refused the download, so the Desk cannot confirm it. Round 31 left this open and it stays open",
+"text": "Does Russia still count the frozen money in its official reserves? A data site says yes. The Bank of Russia's own method note and its answers page, read in the owner's browser on 25 December 2026 (SRC-030A), do not say. The note defines international reserves as external assets \"freely available\" to the Bank of Russia and the government. The answers page (March 2022) calls the frozen money part of Russian reserves, which is not a statement on how the statistics count it. Round 31 left this open and it stays open",
 "file": "round33/lanes/R33C-hidden.md",
-"status": "unverified (BLK-017)",
-"as_of": "2026-12-24"
+"status": "unverified (the bank's own pages do not say)",
+"as_of": "2026-12-25"
 },
 {
 "id": "R33C-18",
@@ -19469,10 +19521,10 @@
 {
 "id": "R33D-10",
 "type": "claim",
-"text": "The World Economic Forum's board chose Larry Fink (head of BlackRock) and André Hoffmann (vice chair of Roche) as interim co-chairs on 15 August 2025, after the interim chair Peter Brabeck-Letmathe stepped down. The board said it had finished an investigation of claims made by anonymous whistleblowers. Its 2025 to 2026 annual report lists the two as co-chairs",
+"text": "The World Economic Forum's board chose Larry Fink (head of BlackRock) and André Hoffmann (vice chair of Roche) as interim co-chairs on 15 August 2025, after the interim chair Peter Brabeck-Letmathe stepped down. The board said it had finished an investigation of claims made by anonymous whistleblowers. The forum's own pages, read in the owner's browser on 25 December 2026 (SRC-030A), confirm this. Its leadership page now calls the two co-chairs, no longer interim, and names Alois Zwinggi president and chief executive. A February 2026 statement had named him interim president and chief executive",
 "file": "round33/lanes/R33D-owners.md",
-"status": "plausible (the forum's own statements, seen only in search summaries, BLK-016)",
-"as_of": "2026-12-24"
+"status": "confirmed",
+"as_of": "2026-12-25"
 },
 {
 "id": "R33D-11",
@@ -19693,10 +19745,10 @@
 {
 "id": "R34B-05",
 "type": "claim",
-"text": "El Salvador changed its Bitcoin law in January 2025 under an IMF loan deal: accepting Bitcoin became voluntary and taxes are paid in US dollars only. The IMF later urged an end to its legal tender status (search results of IMF press releases 24/485 and 25/043, imf.org refused the download)",
+"text": "El Salvador changed its Bitcoin law in January 2025 under an IMF loan deal: accepting Bitcoin became voluntary and taxes are paid in US dollars only. The IMF's press release 25/43 of 26 February 2025, read in the owner's browser on 25 December 2026 (SRC-030A), confirms this. The 40 month loan of about USD 1.4 billion also confines the government's Bitcoin dealings and purchases, and the government plans to unwind its part in the public crypto wallet. The later IMF call to end its legal tender status rests on search results",
 "file": "round34/lanes/R34B-money.md",
-"status": "plausible",
-"as_of": "2026-12-24"
+"status": "confirmed (the release), plausible (the later call)",
+"as_of": "2026-12-25"
 },
 {
 "id": "R34B-06",
@@ -19789,10 +19841,10 @@
 {
 "id": "R34B-17",
 "type": "claim",
-"text": "Russia: the digital ruble began mass use on 1 September 2026 at the 12 largest banks and large retailers, with smaller banks and shops to follow in 2027 and 2028 (Russian-language search results, cbr.ru refused the download)",
+"text": "Russia: the digital ruble began mass use on 1 September 2026. The Bank of Russia's own note of 31 August 2026, read in the owner's browser on 25 December 2026 (SRC-030A), says the largest banks and retail companies open their systems to it from that day, a person may top up a digital ruble account by up to 300 thousand roubles a month, and it is free for citizens. The 12 largest banks and the later dates for smaller banks and shops (2027 and 2028) come from Russian-language news and are not in the bank's note",
 "file": "round34/lanes/R34B-money.md",
-"status": "plausible",
-"as_of": "2026-12-24"
+"status": "confirmed (the date and the limit), plausible (12 banks, later dates)",
+"as_of": "2026-12-25"
 },
 {
 "id": "R34B-18",
@@ -19805,10 +19857,10 @@
 {
 "id": "R34B-19",
 "type": "claim",
-"text": "EU lawmakers reached a provisional deal on the digital euro law on 10 December 2026, after a Parliament committee vote of 43 to 14 in June 2026. Formal adoption is still pending (search results, eur-lex refused the download, BLK-029)",
+"text": "The Council and the European Parliament reached a provisional political agreement on the digital euro law on 10 December 2026, in a package with rules on cash. The Council's own release, read in the owner's browser on 25 December 2026 (SRC-030A), says the digital euro will be free for basic use and usable online and offline, with holding limits set by the ECB under a ceiling set by the Council, and that the texts must still be finalised and formally endorsed. It leaves the first issue date to the ECB and expects a pilot in 2027. The Parliament committee vote of 43 to 14 in June 2026 rests on search results",
 "file": "round34/lanes/R34B-money.md",
-"status": "unverified",
-"as_of": "2026-12-24"
+"status": "confirmed (the deal and its terms), plausible (the committee vote)",
+"as_of": "2026-12-25"
 },
 {
 "id": "R34C-01",
@@ -19891,6 +19943,22 @@
 "as_of": "2026-12-24"
 },
 {
+"id": "R34C-11",
+"type": "claim",
+"text": "US homes paid 18.64 cents per kWh on average in October 2026 (preliminary), up from 17.95 a year before. The dearest states were Hawaii (49.68), Rhode Island (34.22) and California (32.78). The cheapest were Utah (12.78), Tennessee (13.21) and Idaho (13.25). EIA Electric Power Monthly, Table 5.6.A, released 22 December 2026, read in the owner's browser on 25 December 2026 (SRC-030A). FRED's city average for November 2026 (0.194 dollars per kWh) measures something else",
+"file": "round34/lanes/R34C-energy.md",
+"status": "confirmed",
+"as_of": "2026-10-31"
+},
+{
+"id": "R34C-12",
+"type": "claim",
+"text": "Data centres used about 415 TWh of electricity in 2024, about 1.5% of the world's use, and the IEA expects about 945 TWh by 2030 in its Base Case. IEA, Energy and AI, executive summary (April 2025), read in the owner's browser on 25 December 2026 (SRC-030A). The summary has no sentence comparing data centres with crypto mining. Next to Cambridge's 138 TWh for Bitcoin (R34C-10), data centres used about three times as much in 2024. The comparison is the Desk's",
+"file": "round34/lanes/R34C-energy.md",
+"status": "confirmed",
+"as_of": "2024"
+},
+{
 "id": "R34D-01",
 "type": "claim",
 "text": "US gainful workers aged 10 and over (Census 1943, Part II, Table 8): 29,073,233 in 1900, 37,370,794 in 1910, 42,433,535 in 1920, 48,829,920 in 1930. Farmers (owners and tenants) 6,132,380 in 1910, 6,387,360 in 1920 and 6,012,012 in 1930. Farm labourers 4,969,086 in 1920 and 4,392,764 in 1930",
@@ -19949,10 +20017,10 @@
 {
 "id": "R34D-08",
 "type": "claim",
-"text": "St. Louis Fed economists (August 2025) found that occupations more exposed to AI saw larger rises in unemployment from 2022 to 2025, with a correlation of about 0.47 (search results, the site failed to load)",
+"text": "St. Louis Fed economists (26 August 2025) found that occupations more exposed to AI saw larger rises in unemployment from 2022 to 2025, with a correlation of 0.47, and 0.57 with actual use of generative AI. The note says this is correlation, not causation (read in the owner's browser on 25 December 2026, SRC-030A)",
 "file": "round34/lanes/R34D-jobs.md",
-"status": "plausible",
-"as_of": "2026-12-24"
+"status": "confirmed",
+"as_of": "2025"
 },
 {
 "id": "R34D-09",
@@ -19985,6 +20053,14 @@
 "file": "round34/lanes/R34D-jobs.md",
 "status": "plausible",
 "as_of": "2026-12-24"
+},
+{
+"id": "R34D-13",
+"type": "claim",
+"text": "A second St. Louis Fed note (30 June 2026): for workers aged 18 to 24, rising demand for AI jobs accounted for roughly 45% of the fall in their employment to population ratio and one third of the rise in their unemployment rate, from April 2023 to December 2025. A fall in job openings overall was the largest factor. The note says AI is not eliminating jobs across the wider US economy (read in the owner's browser on 25 December 2026, SRC-030A)",
+"file": "round34/lanes/R34D-jobs.md",
+"status": "confirmed",
+"as_of": "2025-12"
 },
 {
 "id": "R4A-01",
@@ -33139,6 +33215,110 @@
 "status": "confirmed"
 },
 {
+"id": "S30-001",
+"type": "price",
+"text": "Swift share of world payments by value, US dollar, October 2026 51.30 percent, monthly_avg, Swift Global Currency Tracker (November 2026 edition) , as of 2026-10-31. Euro 20.82, pound 7.02, yen 3.76. Read in the owner's browser on 25 Dec 2026. Source: SRC-030A",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-10-31",
+"status": "single"
+},
+{
+"id": "S30-002",
+"type": "price",
+"text": "Swift share of world payments by value, Chinese yuan, October 2026 2.95 percent, monthly_avg, Swift Global Currency Tracker (November 2026 edition) , as of 2026-10-31. Fifth. August 2026 was 3.26 (S9-008). Read in the owner's browser on 25 Dec 2026. Source: SRC-030A",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-10-31",
+"status": "single"
+},
+{
+"id": "S30-003",
+"type": "price",
+"text": "Swift share of payments outside the euro area, US dollar, October 2026 60.64 percent, monthly_avg, Swift Global Currency Tracker (November 2026 edition) , as of 2026-10-31. Above the 59.0 line of Kalshi KXUSDINTLPAY for December 2026 (R31D-19). Read in the owner's browser on 25 Dec 2026. Source: SRC-030A",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-10-31",
+"status": "single"
+},
+{
+"id": "S30-004",
+"type": "price",
+"text": "Swift share of payments outside the euro area, Chinese yuan, October 2026 2.08 percent, monthly_avg, Swift Global Currency Tracker (November 2026 edition) , as of 2026-10-31. Sixth. January 2026 was 2.42 by search summaries (R31D-18). Read in the owner's browser on 25 Dec 2026. Source: SRC-030A",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-10-31",
+"status": "single"
+},
+{
+"id": "S30-005",
+"type": "price",
+"text": "US average residential electricity price, October 2026 (preliminary) 18.64 US cents per kWh, retail_avg, EIA Electric Power Monthly, Table 5.6.A , as of 2026-10-31. October 2025: 17.95. Next release 25 Jan 2027. Read in the owner's browser on 25 Dec 2026. Source: SRC-030A",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-10-31",
+"status": "single"
+},
+{
+"id": "S30-006",
+"type": "price",
+"text": "Hawaii average residential electricity price, October 2026 (preliminary) 49.68 US cents per kWh, retail_avg, EIA Electric Power Monthly, Table 5.6.A , as of 2026-10-31. Highest state. Read in the owner's browser on 25 Dec 2026. Source: SRC-030A",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-10-31",
+"status": "single"
+},
+{
+"id": "S30-007",
+"type": "price",
+"text": "Utah average residential electricity price, October 2026 (preliminary) 12.78 US cents per kWh, retail_avg, EIA Electric Power Monthly, Table 5.6.A , as of 2026-10-31. Lowest state. Read in the owner's browser on 25 Dec 2026. Source: SRC-030A",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-10-31",
+"status": "single"
+},
+{
+"id": "S30-008",
+"type": "price",
+"text": "Euroclear Bank balance sheet relating to sanctioned Russian assets 202 EUR billion, claim, Euroclear half year 2026 results , as of 2026-06-30. Of a balance sheet of 241. Interest earned on these assets 2.3 in H1 2026. Read in the owner's browser on 25 Dec 2026. Source: SRC-030A",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-06-30",
+"status": "claim-confirmed"
+},
+{
+"id": "S30-009",
+"type": "price",
+"text": "IEA forecast of world oil demand in 2027 (Oil Market Report, December 2026) 104.4 million barrels a day, claim, IEA Oil Market Report , as of 2026-12-11. Public page. The quarterly table is for subscribers only (BLK-030). Read in the owner's browser on 25 Dec 2026. Source: SRC-030A",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-11",
+"status": "claim-confirmed"
+},
+{
+"id": "S30-010",
+"type": "price",
+"text": "IEA forecast of world oil supply in 2027 (Oil Market Report, December 2026) 106.9 million barrels a day, claim, IEA Oil Market Report , as of 2026-12-11. Revised down by 1.3. Supply minus demand 2.5 by the Desk's subtraction, which news reports also give. Read in the owner's browser on 25 Dec 2026. Source: SRC-030A",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-11",
+"status": "claim-confirmed"
+},
+{
+"id": "S30-011",
+"type": "price",
+"text": "IMF projection of China's current account balance for 2026 (World Economic Outlook, October 2025, Table A12) 2.8 percent of GDP, claim, IMF World Economic Outlook , as of 2025-10-14. The video's figure, confirmed. Projection for 2025: 3.3. Read in the owner's browser on 25 Dec 2026. Source: SRC-030A",
+"file": "vault/prices/observations.csv",
+"as_of": "2025-10-14",
+"status": "claim-confirmed"
+},
+{
+"id": "S30-012",
+"type": "price",
+"text": "IMF staff estimate of the yuan's real exchange rate gap, 2024 (External Sector Report 2025) -8.5 percent, claim, IMF External Sector Report , as of 2024-12-31. Range -3.8 to -13.1. Negative means cheaper than the IMF's estimate of fair value. Read in the owner's browser on 25 Dec 2026. Source: SRC-030A",
+"file": "vault/prices/observations.csv",
+"as_of": "2024-12-31",
+"status": "claim-confirmed"
+},
+{
+"id": "S30-013",
+"type": "price",
+"text": "World data centre electricity use, 2024 (IEA, Energy and AI) 415 TWh, claim, IEA Energy and AI , as of 2024-12-31. About 1.5% of world use. About 945 by 2030 (Base Case). Read in the owner's browser on 25 Dec 2026. Source: SRC-030A",
+"file": "vault/prices/observations.csv",
+"as_of": "2024-12-31",
+"status": "claim-confirmed"
+},
+{
 "id": "round22",
 "type": "round",
 "text": "Reserved, not yet run: Level 3 chapter, the lever",
@@ -35340,6 +35520,62 @@
 "plan_version": "6.2"
 },
 {
+"id": "D-20-03",
+"type": "decision",
+"text": "P20-20 waits for the IEA's own figure for the first quarter of 2027. The December 2026 report's public pages say the market 'looks set to be in surplus for both 4Q26 and 2027', with 2027 supply at 106.9 and demand at 104.4 million barrels a day, but the quarterly table is for subscribers only. The court does not read a quarter from a year. P20-20 is scored from the 1Q27 figure itself, read in the report or quoted from it in a news report (depth D1 accepted for this one figure, and marked). If no source shows it by 31 January 2027, P20-20 is void and not scored. The rule was set before the Desk searched for the figure. Why: The registered rule names the world balance for Q1 2027 in the IEA table. Supply is forecast to recover through 2027 and a news report has stocks rebuilding only from about mid-2027, so the first quarter could be close to balance. Two news searches on 25 December found no report that quotes the quarterly figure (SRC-030A, BLK-030)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-25",
+"plan_version": "6.2"
+},
+{
+"id": "D-31-07",
+"type": "decision",
+"text": "Round 31 cards R31-11, R31-15 and R31-16 updated from pages read in the owner's browser (SRC-030A). Euroclear's own release: EUR 202 billion of a EUR 241 billion balance sheet relate to sanctioned Russian assets at the end of June 2026 (R31C-10, now confirmed). Bilderberg's official list: 128 participants, 122 from 22 countries and 6 from international bodies, not 23 countries, and 29 to 34 current public office holders by the Desk's count (R31D-12, new R31D-23). Swift's own tracker for October 2026: the yuan 2.08% of payments outside the euro area and 2.95% of all payments, the dollar 60.64% and 51.30% (new R31D-24), in place of January's 2.42% from search summaries on the card. Why: BLK-011 and BLK-012 asked for these pages, and a browsing chat read them by eye. The office holder count names no private person and counts posts, not people's views (D-31-04)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-25",
+"plan_version": "6.2"
+},
+{
+"id": "D-32-06",
+"type": "decision",
+"text": "Round 32 cards R32-4, R32-9 and R32-12 updated from files read in the owner's browser (SRC-030A). The video's 2.8% is confirmed: the IMF's October 2025 Table A12 projected China's current account at 3.3% of GDP for 2025 and 2.8% for 2026 (R32A-17), so the IMF match on the scoreboard now rests on the IMF's own tables and the score stays China 3, forecasters 0. The IMF's own last estimate put the yuan 8.5% too cheap in 2024, range 3.8% to 13.1% (new R32C-24), shown next to the analysts' 21% for 2025 and 2026. The 1981 car cap of 1.68 million is confirmed from Japan's foreign ministry file (R32C-15). Why: BLK-013 and BLK-015 asked for these files. The IMF figure is for an older year with a smaller surplus, so it sits beside the 21% and does not replace it",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-25",
+"plan_version": "6.2"
+},
+{
+"id": "D-33-06",
+"type": "decision",
+"text": "Round 33 cards R33-11 and R33-15 updated from pages read in the owner's browser (SRC-030A). Euroclear's EUR 202 billion at the end of June 2026 now comes from its own release (R33C-16). The Bank of Russia's method note and answers page were read and do not say whether frozen assets are counted, so R33C-17 stays open. The World Economic Forum's own pages confirm the co-chairs chosen on 15 August 2025, and its leadership page no longer calls them interim (R33D-10). Why: BLK-011, BLK-016 and BLK-017 asked for these pages. A page that does not answer a question leaves it open: the Desk does not read an answer into the words 'freely available'",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-25",
+"plan_version": "6.2"
+},
+{
+"id": "D-34-10",
+"type": "decision",
+"text": "Round 34 cards R34-5, R34-8, R34-9, R34-11 and R34-13 updated from pages read in the owner's browser (SRC-030A). Confirmed from the issuers' own texts: El Salvador's IMF terms (R34B-05), the digital ruble's start on 1 September 2026 with a top-up limit of 300 thousand roubles a month (R34B-17), the digital euro deal of 10 December 2026, still to be formally endorsed (R34B-19), and the St. Louis Fed's 0.47 (R34D-08). Added: US home power prices for October 2026 from the EIA (R34C-11), the IEA's 415 TWh for data centres in 2024 (R34C-12) and the St. Louis Fed's June 2026 note on young workers (R34D-13). The 1921 newspaper page stays unread because loc.gov was down (BLK-026). Why: BLK-020, BLK-024, BLK-025, BLK-027, BLK-028 and BLK-029 asked for these pages. The Bank of Russia's note does not say how many banks take part, so the 12 banks stay a news figure",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-25",
+"plan_version": "6.2"
+},
+{
+"id": "D-LS3-06",
+"type": "decision",
+"text": "The Landscape follows the cards updated from the browse list (SRC-030A): the Bilderberg counts in all three views, Swift's October 2026 figures in the Business view's chart, the Bank of Russia's own note for the digital ruble, and the digital euro deal of 10 December 2026. Why: Every number in the story is traced to a card (D-LS2-03), so a card update carries into the story. The number trace found 0 problems after the change",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-25",
+"plan_version": "6.2"
+},
+{
+"id": "D-BRW-02",
+"type": "decision",
+"text": "The first pass of the Desk browse list was read back on 25 December 2026 (REQ-030, SRC-030A). Of 15 rows, 12 were read and applied, BLK-030 was not public, BLK-026 could not be opened because loc.gov was down, and BLK-009 is not out yet. The filled rows stay on the Sheet as the chat left them. The second pass goes in new rows below them: BLK-030 (a news quote of the 1Q27 figure, by 31 January 2027), BLK-026 (try again), the new BLK-031 (the IMF's 2026 report on the yuan) and BLK-009 (after about 20 January 2027). Why: The chat's cells are the record of what was read, so the Desk does not write over them. Each fact enters the Desk only through a lane row, a card update and a decision",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-25",
+"plan_version": "6.2"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -35424,7 +35660,7 @@
 "type": "blocked_source",
 "text": "Euroclear's own figures for sanctioned Russian assets in 2026, and Swift's monthly currency shares of payments for late 2026. Search summaries of the Euroclear H1 2026 release (balance sheet 241 billion euros, 202 billion euros tied to sanctioned Russian assets), the European Parliament research briefing of September 2025, and the Reserve Bank of Australia bulletin of August 2026",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-030A). Euroclear's H1 2026 release: EUR 202 billion of a EUR 241 billion balance sheet tied to sanctioned Russian assets at the end of June 2026. Swift's tracker, November 2026 edition (October data): yuan 2.95% of all payments (5th) and 2.08% outside the euro area (6th), dollar 51.30% and 60.64%",
 "url": "https://www.euroclear.com/ (H1 2026 results release) and https://www.swift.com/ (Global Currency Tracker PDFs, November 2026)"
 },
 {
@@ -35432,7 +35668,7 @@
 "type": "blocked_source",
 "text": "The official 2026 Bilderberg participant list and the meeting's own description of its rules. News reports of the 2026 meeting (9 to 12 April 2026, Washington DC, 128 participants from 23 countries) and older reports quoting the site's own words that no votes are taken and no policy statements are issued",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-030A). The official list names 128 participants, 122 from 22 countries and 6 from international bodies. 29 hold a current public post, 34 on a wider reading (Desk count of the posts the chat copied, R31D-23)",
 "url": "https://www.bilderbergmeetings.org/ (2026 participant list and FAQ)"
 },
 {
@@ -35440,7 +35676,7 @@
 "type": "blocked_source",
 "text": "The IMF's October 2025 World Economic Outlook tables (China's 2026 current account forecast) and the External Sector Report tables on the yuan. The IMF DataMapper API served the current forecast path (saved as imf_weo_BCA_NGDPD.json). The April 2026 projection and the currency estimates were read through search summaries of PIIE, CFR and news reports",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-030A). WEO October 2025, Table A12: China 3.3% of GDP for 2025 and 2.8% for 2026, so the video's 2.8% is right. ESR 2025: real exchange rate gap of -8.5% for 2024 (range -3.8 to -13.1)",
 "url": "https://www.imf.org/ (World Economic Outlook database pages and /-/media/ report files)"
 },
 {
@@ -35456,7 +35692,7 @@
 "type": "blocked_source",
 "text": "Japan's foreign ministry file on the 1981 voluntary limit on car exports to the US. Search summaries of histories of the 1981 agreement, which give 1.68 million cars a year for fiscal 1981 to 1983",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-030A). The ministry's file (March 2012) gives 1.68 million cars a year in fiscal 1981 to 1983, as the card says",
 "url": "https://www.mofa.go.jp/ (j_us_rekishi.pdf, a history of Japan and US relations)"
 },
 {
@@ -35464,7 +35700,7 @@
 "type": "blocked_source",
 "text": "The World Economic Forum's own statement naming its co-chairs and its leadership and governance page. Search summaries of the forum's own pages and of news reports",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-030A). Co-chairs since 15 August 2025, first as interim co-chairs. The forum's leadership page no longer says interim",
 "url": "https://www.weforum.org/ (August 2025 statement of the interim co-chairs, Annual Report 2025-2026 leadership page)"
 },
 {
@@ -35472,7 +35708,7 @@
 "type": "blocked_source",
 "text": "The Bank of Russia's answers on frozen reserves and its method note for reserve statistics. Search summaries (an encyclopedia entry and a data aggregator). The question stays open",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-030A). Neither page says whether frozen assets are counted. The method note defines reserves as assets freely available to the bank and the government. The question stays open (R33C-17)",
 "url": "https://cbr.ru/faq/w_fin_sector and https://cbr.ru/StaticHtml/File/105133/mra_m.pdf"
 },
 {
@@ -35496,7 +35732,7 @@
 "type": "blocked_source",
 "text": "US average retail electricity prices by state (Electric Power Monthly, table 5.3). None used. The card uses Eurostat's EU prices",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-030A). EIA Table 5.6.A, October 2026 (preliminary): US homes 18.64 cents per kWh, from 12.78 (Utah) to 49.68 (Hawaii)",
 "url": "https://www.eia.gov/electricity/monthly/xls/table_5_03.xlsx"
 },
 {
@@ -35528,7 +35764,7 @@
 "type": "blocked_source",
 "text": "The Bank of Russia's own news on the digital ruble's mass launch. Russian-language search results",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-030A). The Bank of Russia's note of 31 August 2026: mass use from 1 September 2026 at the largest banks and retailers, top-ups up to 300 thousand roubles a month",
 "url": "https://cbr.ru/press/event?id=32802"
 },
 {
@@ -35536,7 +35772,7 @@
 "type": "blocked_source",
 "text": "The IMF's press release on El Salvador's loan and its Bitcoin terms. Search results of the IMF's press releases 24/485 and 25/043",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-030A). IMF press release 25/43 confirms voluntary acceptance, taxes in dollars only and limits on the government's Bitcoin dealings",
 "url": "https://www.imf.org/en/news/articles/2025/02/26/pr25043-el-salvador-imf-approves-new-40-month-us1-bn-eff-arr"
 },
 {
@@ -35552,7 +35788,7 @@
 "type": "blocked_source",
 "text": "The IEA's report on energy and AI. None used. The card uses the Cambridge estimate from search results",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-030A). 415 TWh in 2024 and about 945 TWh by 2030. The summary has no comparison with crypto mining",
 "url": "https://www.iea.org/reports/energy-and-ai/executive-summary"
 },
 {
@@ -35560,7 +35796,7 @@
 "type": "blocked_source",
 "text": "A St. Louis Fed note on young workers, and the bank's notes on AI exposure and unemployment. Search results of the August 2025 note",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-030A). The August 2025 note's 0.47 is confirmed. The June 2026 note on young workers was also read (R34D-13)",
 "url": "https://www.stlouisfed.org/on-the-economy/2026/jun/how-shifts-labor-supply-demand-shape-outcomes-young-workers"
 },
 {
@@ -35568,16 +35804,24 @@
 "type": "blocked_source",
 "text": "EUR-Lex, the EU's law site (the crypto-asset regulation and the digital euro file). News reports in search results",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-030A). Council release of 10 December 2026: provisional agreement, formal endorsement still to come, pilot expected in 2027. The title of Regulation (EU) 2023/1114 was copied",
 "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114"
 },
 {
 "id": "BLK-030",
 "type": "blocked_source",
-"text": "The IEA Oil Market Report of December 2026: the world supply and demand balance for the first quarter of 2027. News of 11 December 2026 reports a surplus in Q4 2026 and in 2027 (2.5 mb/d), with stocks rebuilding only from around mid-2027. Not used to score P20-20, whose rule names the IEA table",
+"text": "The IEA Oil Market Report of December 2026: the world supply and demand balance for the first quarter of 2027. News of 11 December 2026 reports a surplus in Q4 2026 and in 2027 (2.5 mb/d), with stocks rebuilding only from around mid-2027. Not used to score P20-20, whose rule names the IEA table. The report's public pages (SRC-030A): surplus for both 4Q26 and 2027, 2027 supply 106.9 and demand 104.4 mb/d",
 "file": "vault/blocked.jsonl",
 "status": "waiting on owner",
 "url": "https://www.iea.org/topics/oil-market-report"
+},
+{
+"id": "BLK-031",
+"type": "blocked_source",
+"text": "The IMF External Sector Report 2026 (July 2026), China: the current account gap and the real exchange rate gap for 2025, with their ranges. The 2025 report (on 2024) was read in the owner's browser (SRC-030A): a gap of -8.5% at the midpoint. Analysts give about 21% for 2025 (search summaries, R32C-04)",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://www.imf.org/en/Publications/ESR"
 },
 {
 "id": "plan-5.4",
@@ -35748,6 +35992,31 @@
 "to": "round34"
 },
 {
+"from": "REQ-030",
+"rel": "fed",
+"to": "round20"
+},
+{
+"from": "REQ-030",
+"rel": "fed",
+"to": "round31"
+},
+{
+"from": "REQ-030",
+"rel": "fed",
+"to": "round32"
+},
+{
+"from": "REQ-030",
+"rel": "fed",
+"to": "round33"
+},
+{
+"from": "REQ-030",
+"rel": "fed",
+"to": "round34"
+},
+{
 "from": "REQ-004",
 "rel": "contains",
 "to": "SRC-004A"
@@ -35806,6 +36075,11 @@
 "from": "REQ-022",
 "rel": "contains",
 "to": "SRC-022A"
+},
+{
+"from": "REQ-030",
+"rel": "contains",
+"to": "SRC-030A"
 },
 {
 "from": "L1-01",
@@ -46498,6 +46772,16 @@
 "to": "round31"
 },
 {
+"from": "R31D-23",
+"rel": "in",
+"to": "round31"
+},
+{
+"from": "R31D-24",
+"rel": "in",
+"to": "round31"
+},
+{
 "from": "R32A-01",
 "rel": "in",
 "to": "round32"
@@ -46809,6 +47093,11 @@
 },
 {
 "from": "R32C-23",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "R32C-24",
 "rel": "in",
 "to": "round32"
 },
@@ -47543,6 +47832,16 @@
 "to": "round34"
 },
 {
+"from": "R34C-11",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34C-12",
+"rel": "in",
+"to": "round34"
+},
+{
 "from": "R34D-01",
 "rel": "in",
 "to": "round34"
@@ -47599,6 +47898,11 @@
 },
 {
 "from": "R34D-12",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "R34D-13",
 "rel": "in",
 "to": "round34"
 },
@@ -55978,6 +56282,71 @@
 "to": "round27"
 },
 {
+"from": "S30-001",
+"rel": "in",
+"to": "round31"
+},
+{
+"from": "S30-002",
+"rel": "in",
+"to": "round31"
+},
+{
+"from": "S30-003",
+"rel": "in",
+"to": "round31"
+},
+{
+"from": "S30-004",
+"rel": "in",
+"to": "round31"
+},
+{
+"from": "S30-005",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "S30-006",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "S30-007",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "S30-008",
+"rel": "in",
+"to": "round31"
+},
+{
+"from": "S30-009",
+"rel": "in",
+"to": "round20"
+},
+{
+"from": "S30-010",
+"rel": "in",
+"to": "round20"
+},
+{
+"from": "S30-011",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "S30-012",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "S30-013",
+"rel": "in",
+"to": "round34"
+},
+{
 "from": "D-20-01",
 "rel": "in",
 "to": "round20"
@@ -61953,6 +62322,186 @@
 "to": "REQ-028"
 },
 {
+"from": "D-20-03",
+"rel": "in",
+"to": "round20"
+},
+{
+"from": "D-20-03",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-20-03",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-20-03",
+"rel": "relied_on",
+"to": "R-DEPTH"
+},
+{
+"from": "D-20-03",
+"rel": "used",
+"to": "REQ-030"
+},
+{
+"from": "D-20-03",
+"rel": "used",
+"to": "BLK-030"
+},
+{
+"from": "D-31-07",
+"rel": "in",
+"to": "round31"
+},
+{
+"from": "D-31-07",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-31-07",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-31-07",
+"rel": "relied_on",
+"to": "R-NEUTRAL"
+},
+{
+"from": "D-31-07",
+"rel": "relied_on",
+"to": "R-DEPTH"
+},
+{
+"from": "D-31-07",
+"rel": "used",
+"to": "REQ-030"
+},
+{
+"from": "D-31-07",
+"rel": "used",
+"to": "D-31-04"
+},
+{
+"from": "D-32-06",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "D-32-06",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-32-06",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-32-06",
+"rel": "relied_on",
+"to": "R-DEPTH"
+},
+{
+"from": "D-32-06",
+"rel": "used",
+"to": "REQ-030"
+},
+{
+"from": "D-33-06",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "D-33-06",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-33-06",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-33-06",
+"rel": "used",
+"to": "REQ-030"
+},
+{
+"from": "D-34-10",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "D-34-10",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-34-10",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-34-10",
+"rel": "relied_on",
+"to": "R-DEPTH"
+},
+{
+"from": "D-34-10",
+"rel": "used",
+"to": "REQ-030"
+},
+{
+"from": "D-LS3-06",
+"rel": "in",
+"to": "landscape-3"
+},
+{
+"from": "D-LS3-06",
+"rel": "relied_on",
+"to": "R-PLAIN"
+},
+{
+"from": "D-LS3-06",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-LS3-06",
+"rel": "used",
+"to": "REQ-030"
+},
+{
+"from": "D-LS3-06",
+"rel": "used",
+"to": "D-LS2-03"
+},
+{
+"from": "D-BRW-02",
+"rel": "in",
+"to": "page-browse"
+},
+{
+"from": "D-BRW-02",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-BRW-02",
+"rel": "used",
+"to": "REQ-030"
+},
+{
+"from": "D-BRW-02",
+"rel": "used",
+"to": "D-BRW-01"
+},
+{
 "from": "REQ-008",
 "rel": "waits_on",
 "to": "BLK-001"
@@ -62101,6 +62650,11 @@
 "from": "REQ-028",
 "rel": "waits_on",
 "to": "BLK-030"
+},
+{
+"from": "REQ-030",
+"rel": "waits_on",
+"to": "BLK-031"
 }
 ]
 }

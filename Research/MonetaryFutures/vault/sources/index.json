@@ -118,5 +118,15 @@
   "sha256_16": "c7187b2c35c1850a",
   "chars": 61283,
   "file": "vault/sources/SRC-022A.md"
+ },
+ {
+  "id": "SRC-030A",
+  "title": "The Desk browse list as filled by a browsing Claude chat: IEA, Euroclear, Swift, Bilderberg, IMF, Japan's foreign ministry, the World Economic Forum, the Bank of Russia, EIA, the EU Council, EUR-Lex, the St. Louis Fed and loc.gov, read in the owner's browser",
+  "request": "REQ-030",
+  "received": "2026-12-25",
+  "link": "https://claude.ai/artifact/RbbJ9XQtpWB4H4RxRHN2KF (Sheet revision 13)",
+  "sha256_16": "f1dbf157fcb564ee",
+  "chars": 37018,
+  "file": "vault/sources/SRC-030A.md"
  }
 ]

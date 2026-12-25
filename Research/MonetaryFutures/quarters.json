@@ -294,6 +294,20 @@
      "title": "List the blocked sites and make a browse list for a browsing chat",
      "status": "done",
      "landed": "25 December 2026. 30 blocked items logged since 23 December: 15 closed (8 read or pasted through the owner's browser, 6 through another open source, 1 not public) and 15 open. BLK-023 closed today because FRED answered again, and BLK-030 was added for the IEA's December oil report (prediction P20-20, due 31 December). The open items are rows on the Desk browse list, a Sheet that a browsing chat fills in, built from vault/blocked.jsonl by tools/browse_rows.py. HANDOFF.md Block 1 and Block 2 point to it"
+    },
+    {
+     "date": "2026-12-25",
+     "id": "REQ-029",
+     "title": "Show the handoff inside the browse list Sheet",
+     "status": "done",
+     "landed": "25 December 2026. The Sheet's first tab is now Handoff: the links, how the work flows back, Block 1 for the browsing chat and Block 2 for Claude Code (Sheet revision 6). HANDOFF.md in the repository stays the master copy"
+    },
+    {
+     "date": "2026-12-25",
+     "id": "REQ-030",
+     "title": "Read back the filled browse list and apply it",
+     "status": "done",
+     "landed": "25 December 2026. The chat's 15 rows are stored word for word (SRC-030A). 12 pages were read and applied: 11 lane rows rewritten, 3 edited and 6 new, 13 cards updated through 7 court rulings, 13 price rows and 3 belief records. Corrected: Bilderberg's 22 countries and international bodies (not 23 countries), and the yuan's Swift share outside the euro area, 2.08% for October 2026. Pass 2 (4 rows) is on the Sheet with Block 3"
     }
    ],
    "outputs": [
@@ -846,6 +860,16 @@
      "summary": "The owner asked which sites refuse the Desk's machine and for one artifact to hand to a Claude chat with a browser.",
      "round": null,
      "link": "#desk"
+    },
+    {
+     "date": "2026-12-25",
+     "end": "2026-12-25",
+     "kind": "Update",
+     "area": "Plan",
+     "title": "Browse list, pass 1 read back: 12 pages applied through 7 court rulings (REQ-029, REQ-030)",
+     "summary": "A browsing Claude chat filled the Desk browse list in the owner's browser.",
+     "round": null,
+     "link": "#plan"
     }
    ],
    "rounds": [

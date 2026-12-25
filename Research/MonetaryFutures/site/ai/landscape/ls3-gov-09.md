@@ -57,7 +57,7 @@ The Swiss National Bank's capital is CHF 25 million, about 55% held by cantons a
 
 ### Private forums: talk, not votes
 
-What about the private forums that attract so much suspicion? The private Group of Thirty lists 29 current members. Seven hold national public office, including the heads of the central banks of the UK, Japan, China, Germany and South Africa. The 2026 Bilderberg meeting, held in Washington from 9 to 12 April, had 128 participants from 23 countries and, by the organisers' own account, no votes and no policy statements. [Desk: R31-15]
+What about the private forums that attract so much suspicion? The private Group of Thirty lists 29 current members. Seven hold national public office, including the heads of the central banks of the UK, Japan, China, Germany and South Africa. The 2026 Bilderberg meeting, held in Washington from 9 to 12 April, had 128 participants by its official list, 122 from 22 countries and 6 from international bodies. By the Desk's count 29 of them held a current public post, about a quarter, and by the organisers' account in the press there were no votes and no policy statements. [Desk: R31-15]
 
 The binding rules come from public clubs: the IMF, the BIS and its Basel Committee, which has 45 members from 28 jurisdictions, and the Financial Stability Board. Their members and votes are public, and China sits in them. The Desk's reading: the inner circle is mostly in plain sight. What stays hidden is the talk, not who belongs or how they vote. A guest list is not evidence of control. [Desk: R31-15]
 

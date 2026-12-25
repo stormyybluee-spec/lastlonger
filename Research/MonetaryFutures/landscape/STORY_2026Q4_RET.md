@@ -450,7 +450,7 @@ The panel's phrase for the US design is "control without liability": the state g
 
 ### State digital money elsewhere
 
-Most central banks are at least looking. In a 2024 survey, 85 of 93 central banks, 91%, were exploring a digital currency for the public, for banks or both. China went furthest: from 1 January 2026 its digital yuan in bank wallets earns interest like a deposit, and to the end of November 2025 it handled 3.48 billion payments worth 16.7 trillion yuan. Russia's digital ruble began mass use at the largest banks on 1 September 2026. The European Central Bank says a digital euro pilot could start in 2027 and a first issue could come during 2029, if the law passes. The card's line for ordinary people: people in China, Russia and the euro area are likely to meet state digital money first. {R34-8}
+Most central banks are at least looking. In a 2024 survey, 85 of 93 central banks, 91%, were exploring a digital currency for the public, for banks or both. China went furthest: from 1 January 2026 its digital yuan in bank wallets earns interest like a deposit, and to the end of November 2025 it handled 3.48 billion payments worth 16.7 trillion yuan. Russia's digital ruble began mass use at the largest banks on 1 September 2026. The European Central Bank says a digital euro pilot could start in 2027 and a first issue could come during 2029, if the law passes. EU governments and the European Parliament agreed that law on 10 December 2026, and it still needs formal approval. The card's line for ordinary people: people in China, Russia and the euro area are likely to meet state digital money first. {R34-8}
 
 A digital euro would be capped and pay no interest, so that it does not drain deposits from banks. The holding cap of about EUR 3,000 is still being negotiated. {DQ4}
 
@@ -797,9 +797,9 @@ The binding rules for money come from a few public bodies: the International Mon
 
 Inside them, power is uneven but visible. At the IMF the US holds 16.49% of the votes, and big decisions need 85%, so the US alone can block them. The central banks' own bank is owned by 63 central banks from countries that make about 95% of world output. In 2023 IMF members agreed to raise every member's quota by 50%, but the plan cannot start until the US Congress passes its part. {R31-14}
 
-What about the private forums? The private Group of Thirty lists 29 current members, and seven of them hold national public office. The 2026 meeting of the Bilderberg group had 128 participants from 23 countries and, by the organisers' own account, no votes and no policy statements. {R31-15}
+What about the private forums? The private Group of Thirty lists 29 current members, and seven of them hold national public office. The 2026 meeting of the Bilderberg group had 128 participants, 122 from 22 countries and 6 from international bodies, and by the organisers' account in the press no votes and no policy statements. About a quarter held a public post. {R31-15}
 
-!comic THE.GUEST.LIST | 128 people from 23 countries met behind closed doors in Washington in April 2026. No votes were taken and no statements were made. A guest list shows who talks. It is not evidence of who rules. {R31-15}
+!comic THE.GUEST.LIST | 128 people from 22 countries and international bodies met behind closed doors in Washington in April 2026. About a quarter held public office. By the organisers' account no votes were taken and no statements were made. A guest list shows who talks. It is not evidence of who rules. {R31-15}
 
 The best known private forum works the same way. The head of the biggest fund firm co-chairs it, a public fact. It can invite leaders, hold talks and publish ideas. It cannot pass laws, raise taxes or print money. In the card's words for ordinary people, leaders and firms that attend get access, and everyone else reads what comes out. {R33-15}
 

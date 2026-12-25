@@ -75,3 +75,12 @@ Thirteen dated predictions, P34-01 to P34-13. Four have market prices. Two diffe
 - The 1991, 1993 and 1997 papers sit behind publisher paywalls. Their titles come from the white paper's reference list.
 
 Information, not instruction.
+
+## Update, 25 December 2026 (REQ-030, SRC-030A, D-34-10)
+
+A browsing Claude chat read the blocked pages in the owner's browser. The answers above are kept as written on 24 December. What changed:
+- Q5: the IMF's own release confirms El Salvador's changes (R34B-05).
+- Q8: the Bank of Russia's own note confirms the digital ruble's start on 1 September 2026 (R34B-17). The Council's own release confirms the digital euro deal of 10 December 2026, still to be formally approved (R34B-19).
+- Q9: US homes paid 18.64 US cents per kWh in October 2026 (R34C-11). The 1921 newspaper page could not be read, because the Library of Congress site was down (BLK-026).
+- Q12: data centres used 415 TWh in 2024 (IEA, R34C-12), about three times Bitcoin's 138 TWh.
+- Q14: the St. Louis Fed's 0.47 is confirmed (R34D-08), and its June 2026 note on young workers is added (R34D-13).

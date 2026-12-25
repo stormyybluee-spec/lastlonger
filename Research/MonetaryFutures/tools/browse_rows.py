@@ -7,8 +7,12 @@ live on the Claude Docs server, so this tool cannot write them. It prints the
 cells as JSON, and a Claude session sends them with the Claude Docs connector.
 
 Usage:
-  python3 -I tools/browse_rows.py .            print the cells as JSON
-  python3 -I tools/browse_rows.py . --check    check the browse fields only
+  python3 -I tools/browse_rows.py .                     print the cells as JSON
+  python3 -I tools/browse_rows.py . --first-row 20      the same, for a later pass that starts at row 20
+  python3 -I tools/browse_rows.py . --check             check the browse fields only
+
+Filled rows stay on the Sheet as the record of what was read. A later pass adds
+its rows below the last pass (decision D-BRW-02).
 
 Each open item ("waiting ...") needs a "browse" field with priority, status,
 read, start (Markdown links) and needed. The style check refuses em-dashes,
@@ -39,6 +43,7 @@ RULES = [
     "11. With the Claude Docs connector, write into this Sheet through the connector (call its guide with topic.sheets first). Without it, type into the cells in the browser, or write a return note in the chat for the owner to paste into Claude Code.",
     "12. When you finish, tell the owner: The browse list is filled. Claude Code then reads this Sheet, stores it word for word in the Desk's Vault, closes the items it settles and scores any prediction they decide.",
     "13. Plain English. No em-dashes and no semicolons. This is research, not financial advice.",
+    "14. Second pass (from 25 December 2026): rows 4 to 18 are done and already read by the Desk. Work only the rows from row 20 down. For BLK-030, look for a news report or a free IEA page that quotes the December report's figure for the first quarter of 2027.",
 ]
 LINK = re.compile(r"\[[^\]]+\]\((https?://[^)\s]+)\)")
 
@@ -71,13 +76,13 @@ def check(items):
     return bad
 
 
-def cells(items):
+def cells(items, first_row=4):
     items = sorted(items, key=lambda r: (r["browse"]["priority"], r["id"]))
     rows = [[r["id"], r["browse"]["priority"], r["browse"]["status"], r["browse"]["read"],
              {"markdown": r["browse"]["start"]}, r["browse"]["needed"], None, None, None, None, None, None]
             for r in items]
     return {"sheet_url": SHEET_URL, "note": NOTE, "header": HEADER, "rows": rows,
-            "first_row": 4, "last_row": 3 + len(rows),
+            "first_row": first_row, "last_row": first_row - 1 + len(rows),
             "status_options": [{"label": s, "color": {"kind": "standard", "hue": h, "shade": 200}} for s, h in STATUS],
             "rules": [[x] for x in RULES]}
 
@@ -92,7 +97,8 @@ def main():
     if "--check" in sys.argv:
         print(f"browse list: {len(items)} open items, all with browse fields, style clean")
         return
-    print(json.dumps(cells(items), ensure_ascii=False, indent=1))
+    first = int(sys.argv[sys.argv.index("--first-row") + 1]) if "--first-row" in sys.argv else 4
+    print(json.dumps(cells(items, first), ensure_ascii=False, indent=1))
 
 
 if __name__ == "__main__":

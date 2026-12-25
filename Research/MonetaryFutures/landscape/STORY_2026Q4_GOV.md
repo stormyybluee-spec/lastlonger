@@ -469,7 +469,7 @@ Europe chose a public option with a cap. A digital euro pilot could start in Sep
 
 China chose public money and public data. On 1 January 2026 it turned the e-CNY in bank wallets into a balance that earns interest like a deposit. To the end of November 2025 it handled 3.48 billion payments worth 16.7 trillion yuan. {R34-8}
 
-The rest of the world is mostly looking. In a 2024 survey by the Bank for International Settlements, 85 of 93 central banks, 91%, were exploring a digital currency for the public, for banks or both. Russia's digital ruble began mass use on 1 September 2026 at its largest banks, a fact the Desk could only find in search results. {R34-8}
+The rest of the world is mostly looking. In a 2024 survey by the Bank for International Settlements, 85 of 93 central banks, 91%, were exploring a digital currency for the public, for banks or both. Russia's digital ruble began mass use on 1 September 2026 at its largest banks and retailers, by the Bank of Russia's own note. {R34-8}
 
 !list What each bloc chose
 - The United States: private stablecoins backed by Treasury bills, bank deposit tokens, and a legal ban on a Fed retail CBDC. {DQ4}
@@ -857,7 +857,7 @@ The Swiss National Bank's capital is CHF 25 million, about 55% held by cantons a
 
 ### Private forums: talk, not votes
 
-What about the private forums that attract so much suspicion? The private Group of Thirty lists 29 current members. Seven hold national public office, including the heads of the central banks of the UK, Japan, China, Germany and South Africa. The 2026 Bilderberg meeting, held in Washington from 9 to 12 April, had 128 participants from 23 countries and, by the organisers' own account, no votes and no policy statements. {R31-15}
+What about the private forums that attract so much suspicion? The private Group of Thirty lists 29 current members. Seven hold national public office, including the heads of the central banks of the UK, Japan, China, Germany and South Africa. The 2026 Bilderberg meeting, held in Washington from 9 to 12 April, had 128 participants by its official list, 122 from 22 countries and 6 from international bodies. By the Desk's count 29 of them held a current public post, about a quarter, and by the organisers' account in the press there were no votes and no policy statements. {R31-15}
 
 The binding rules come from public clubs: the IMF, the BIS and its Basel Committee, which has 45 members from 28 jurisdictions, and the Financial Stability Board. Their members and votes are public, and China sits in them. The Desk's reading: the inner circle is mostly in plain sight. What stays hidden is the talk, not who belongs or how they vote. A guest list is not evidence of control. {R31-15}
 

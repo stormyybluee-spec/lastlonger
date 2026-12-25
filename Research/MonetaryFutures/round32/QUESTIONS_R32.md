@@ -76,3 +76,10 @@ Round 32 (REQ-021), written 2026-12-24 by the Desk. It answers the 14 questions 
 5. The EU's new instrument and the hybrid car cap, from the legal texts.
 6. Japan's share of world factory output from 1986 to 2006, to test the video's "nearly 60%".
 7. China's share of the world's official gold, to test the France comparison properly.
+
+## Update, 25 December 2026 (REQ-030, SRC-030A, D-32-06)
+
+A browsing Claude chat read the blocked pages in the owner's browser. The answers above are kept as written on 24 December. What changed:
+- Q4 and the scoreboard: the video's 2.8% is right. The IMF's October 2025 table projected China's current account at 3.3% of GDP for 2025 and 2.8% for 2026 (R32A-17). One match (luxury goods) still rests on search summaries.
+- Q7: the IMF's own last estimate put the yuan 8.5% too cheap in 2024, in a range of 3.8% to 13.1% (R32C-24). The analysts' 21% is for 2025 and 2026.
+- Q10 and B4: the car cap of 1.68 million is confirmed from the Japanese foreign ministry's own file (R32C-15).

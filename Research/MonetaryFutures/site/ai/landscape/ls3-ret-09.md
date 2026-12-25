@@ -14,9 +14,9 @@ The binding rules for money come from a few public bodies: the International Mon
 
 Inside them, power is uneven but visible. At the IMF the US holds 16.49% of the votes, and big decisions need 85%, so the US alone can block them. The central banks' own bank is owned by 63 central banks from countries that make about 95% of world output. In 2023 IMF members agreed to raise every member's quota by 50%, but the plan cannot start until the US Congress passes its part. [Desk: R31-14]
 
-What about the private forums? The private Group of Thirty lists 29 current members, and seven of them hold national public office. The 2026 meeting of the Bilderberg group had 128 participants from 23 countries and, by the organisers' own account, no votes and no policy statements. [Desk: R31-15]
+What about the private forums? The private Group of Thirty lists 29 current members, and seven of them hold national public office. The 2026 meeting of the Bilderberg group had 128 participants, 122 from 22 countries and 6 from international bodies, and by the organisers' account in the press no votes and no policy statements. About a quarter held a public post. [Desk: R31-15]
 
-> **Comic view, checked (THE.GUEST.LIST).** 128 people from 23 countries met behind closed doors in Washington in April 2026. No votes were taken and no statements were made. A guest list shows who talks. It is not evidence of who rules. [Desk: R31-15]
+> **Comic view, checked (THE.GUEST.LIST).** 128 people from 22 countries and international bodies met behind closed doors in Washington in April 2026. About a quarter held public office. By the organisers' account no votes were taken and no statements were made. A guest list shows who talks. It is not evidence of who rules. [Desk: R31-15]
 
 The best known private forum works the same way. The head of the biggest fund firm co-chairs it, a public fact. It can invite leaders, hold talks and publish ideas. It cannot pass laws, raise taxes or print money. In the card's words for ordinary people, leaders and firms that attend get access, and everyone else reads what comes out. [Desk: R33-15]
 
