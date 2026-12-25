@@ -18,7 +18,7 @@ Host governments are adapting by writing US rules into their own. Malaysia's tra
 
 Supply is concentrated in a second way too. Nvidia's data centre sales were USD 107.6 billion in the three months to 25 October 2026, more than double a year before. Custom chips designed with Broadcom grow faster from a smaller base. Chip design is spreading from one main seller to many designers, but almost all of them use one chip factory firm, TSMC. [Desk: R25-1]
 
-The state's reach showed in a stranger way too. On 12 November Nvidia announced that its chief executive, Jensen Huang, had resigned. On 23 November the board reinstated him, after input from senior US government officials, while a board committee looked into reports that he was the target of a foreign intelligence effort. [Desk: R25-1] When a company becomes strategic, its leadership becomes a matter of state.
+The state's reach showed in a stranger way too. On 12 November Nvidia announced that its chief executive, Jensen Huang, had resigned. On 23 November the board reinstated Huang, after input from senior US government officials, while a board committee looked into reports that Huang was the target of a foreign intelligence effort. [Desk: R25-1] When a company becomes strategic, its leadership becomes a matter of state.
 
 ### Who pays for the power
 

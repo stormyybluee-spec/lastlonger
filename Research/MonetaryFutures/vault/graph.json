@@ -509,11 +509,15 @@
 {
 "id": "REQ-024",
 "type": "request",
-"text": "The Landscape in three tiers: the government view, the business view and the retail view, with longer sections. Asks: Reorganize the Landscape into three tiers, shown at the top of the page as the order to read it: the government point of view, the business point of view and the retail point of view (ordinary people, households and small savers) / The current story reads as a little summarized. Make it longer, in 12 sections. Left out: ",
+"text": "The Landscape in three tiers: the government view, the business view and the retail view, with longer sections. Asks: Reorganize the Landscape into three tiers, shown at the top of the page as the order to read it: the government point of view, the business point of view and the retail point of view (ordinary people, households and small savers) / The current story reads as a little summarized. Make it longer, in 12 sections. Left out: No new rounds were run for this request. All three views use the same evidence, so a theme where one seat has little evidence ends shorter rather than padded (D-LS3-05) / The Retail view gives general education, not personal guidance. Lines on the cards that read as advice are reported as the evidence (D-LS3-04) / Version 2 is kept as a source file, not as a page. Its links open the same theme in the views (D-LS3-03)",
 "file": "vault/requests/REQ-024.md",
 "date": "2026-12-25",
-"status": "open",
-"left_out": []
+"status": "done",
+"left_out": [
+"No new rounds were run for this request. All three views use the same evidence, so a theme where one seat has little evidence ends shorter rather than padded (D-LS3-05)",
+"The Retail view gives general education, not personal guidance. Lines on the cards that read as advice are reported as the evidence (D-LS3-04)",
+"Version 2 is kept as a source file, not as a page. Its links open the same theme in the views (D-LS3-03)"
+]
 },
 {
 "id": "SRC-004A",
@@ -35045,6 +35049,46 @@
 "plan_version": "6.0"
 },
 {
+"id": "D-LS3-01",
+"type": "decision",
+"text": "The Landscape becomes three views behind one toggle at the top, in the order the owner gave: Government, Business, Retail. Each view has an intro and twelve sections on the same twelve themes in the same order (energy, debt, pipes, gold, rails, factory, machines, owners, clubs, edges, score, path), with ids ls3-gov-NN, ls3-biz-NN and ls3-ret-NN, so a reader who switches views stays on the same theme. Why: The owner asked for three tiers read from the top and described a toggle where the quarter stays the same and different inputs show up. Shared themes make the views comparable, keep one set of windows in the hero and let a link carry across views",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-25",
+"plan_version": "6.0"
+},
+{
+"id": "D-LS3-02",
+"type": "decision",
+"text": "For a round tag such as {R31}, the story builder now traces numbers against the round's own confirmed and plausible rows in claims.json, as well as the round text and its REPORT paragraph. Refuted, speculative, unverified, memory and model figures stay out of the pool. Card tags work as before. Why: Sections of about 2,000 words cite round findings that sit in the ledger but not on a card. Widening the pool to graded rows lets them be traced without letting weak figures in. The rule that every number traces to cited evidence is unchanged",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-25",
+"plan_version": "6.0"
+},
+{
+"id": "D-LS3-03",
+"type": "decision",
+"text": "Landscape version 3 replaces version 2. The version 2 source is kept in landscape/archive/STORY_2026Q4_v2.md. Old page links (#ls2-NN) open the same theme in the reader's chosen view, and the AI pack keeps a short note at each old ls2-NN name that points to the three views. The October 2026 Landscape stays as the archive below the story (D-LS2-04). Why: Readers and AI assistants may hold links to the version 2 parts, which used the same twelve themes. A link should land on the matching theme, not on an empty page or an old copy that reads as current",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-25",
+"plan_version": "6.0"
+},
+{
+"id": "D-LS3-04",
+"type": "decision",
+"text": "The Retail view is information, not instruction. Where a card's line for ordinary people reads as advice, the view reports what the evidence shows, or quotes the line as the card's reading. Safety advice from police or regulators is reported as theirs. Nothing in the view tells a reader what to buy, sell or do with money. The Business view reports a card's advice to firms the same way, as the Desk's reading. Why: The Desk gives general education, not financial advice. Households are the readers most likely to act on a single line, so each line must stay a report of the evidence",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-25",
+"plan_version": "6.0"
+},
+{
+"id": "D-LS3-05",
+"type": "decision",
+"text": "Where the evidence for a theme from one seat is thin, the section says so and ends shorter, rather than repeating another view or adding facts no card holds. By the builder's rough count the sections run from about 1,500 to 2,700 words. Government and Business average about 2,100 to 2,200, Retail about 1,900. Why: The owner chose about 2,000 words a section. A count reached by padding would hide where the record is thin, and new facts must pass through a round first (D-LS2-03)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-25",
+"plan_version": "6.0"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -61348,6 +61392,111 @@
 "from": "D-LS2-05",
 "rel": "used",
 "to": "REQ-023"
+},
+{
+"from": "D-LS3-01",
+"rel": "in",
+"to": "landscape-3"
+},
+{
+"from": "D-LS3-01",
+"rel": "relied_on",
+"to": "R-PLAIN"
+},
+{
+"from": "D-LS3-01",
+"rel": "relied_on",
+"to": "R-TWO-STACKS"
+},
+{
+"from": "D-LS3-01",
+"rel": "used",
+"to": "REQ-024"
+},
+{
+"from": "D-LS3-02",
+"rel": "in",
+"to": "landscape-3"
+},
+{
+"from": "D-LS3-02",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-LS3-02",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-LS3-02",
+"rel": "used",
+"to": "REQ-024"
+},
+{
+"from": "D-LS3-03",
+"rel": "in",
+"to": "landscape-3"
+},
+{
+"from": "D-LS3-03",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-LS3-03",
+"rel": "relied_on",
+"to": "R-TWO-STACKS"
+},
+{
+"from": "D-LS3-03",
+"rel": "used",
+"to": "REQ-024"
+},
+{
+"from": "D-LS3-03",
+"rel": "used",
+"to": "REQ-023"
+},
+{
+"from": "D-LS3-04",
+"rel": "in",
+"to": "landscape-3"
+},
+{
+"from": "D-LS3-04",
+"rel": "relied_on",
+"to": "R-PLAIN"
+},
+{
+"from": "D-LS3-04",
+"rel": "relied_on",
+"to": "R-NEUTRAL"
+},
+{
+"from": "D-LS3-04",
+"rel": "used",
+"to": "REQ-024"
+},
+{
+"from": "D-LS3-05",
+"rel": "in",
+"to": "landscape-3"
+},
+{
+"from": "D-LS3-05",
+"rel": "relied_on",
+"to": "R-PLAIN"
+},
+{
+"from": "D-LS3-05",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-LS3-05",
+"rel": "used",
+"to": "REQ-024"
 },
 {
 "from": "REQ-008",

@@ -264,8 +264,8 @@
      "date": "2026-12-25",
      "id": "REQ-024",
      "title": "The Landscape in three tiers: the government view, the business view and the retail view, with longer sections",
-     "status": "open",
-     "landed": ""
+     "status": "done",
+     "landed": "Landscape version 3 on 25 December 2026. One toggle at the top switches between the Government, Business and Retail views, in that order. Each view has an intro and twelve sections on the same twelve themes, about 76,200 words in all (Government about 26,100, Business about 27,200, Retail about 23,000 by the builder's count), and all 2,799 numbers were traced to the Desk card or round they cite by tools/build_landscape.py. Files: landscape/STORY_2026Q4_GOV.md, STORY_2026Q4_BIZ.md and STORY_2026Q4_RET.md, with version 2 kept in landscape/archive. AI pack: ai/landscape/ls3-gov, ls3-biz and ls3-ret files. Plan log entry and decisions D-LS3-01 to D-LS3-05"
     }
    ],
    "outputs": [
@@ -768,6 +768,16 @@
      "summary": "The owner sent a long video interview with Scott Stornetta, co-author with Stuart Haber of the 1991 time-stamping paper that Bitcoin's white paper cites, and asked the Desk to find related records and check the claims.",
      "round": 34,
      "link": "#r34host"
+    },
+    {
+     "date": "2026-12-25",
+     "end": "2026-12-25",
+     "kind": "Update",
+     "area": "Landscape",
+     "title": "Landscape version 3: the 2026 Q4 evidence in three views, government, business and retail",
+     "summary": "The owner asked to organize the Landscape in three tiers, read from the top as the government view, the business view and the retail view, and to make the summarized story longer, in 12 sections.",
+     "round": null,
+     "link": "#landscape"
     }
    ],
    "rounds": [

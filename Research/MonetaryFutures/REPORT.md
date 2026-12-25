@@ -109,6 +109,9 @@ The owner sent a long video interview with Scott Stornetta, co-author with Stuar
 ## Landscape version 2 in one paragraph (2026-12-24, the 2026 Q4 story)
 The Landscape was rewritten as one long story from the whole 2026 Q4 evidence stack, in 13 parts and about 10,400 words, following ideas rather than round order: energy and money, debt, the pipes, gold, new rails, China's factory, the machines, who gets paid, who writes the rules, the edges, how sure the Desk is, and the likeliest path. Every one of its 396 numbers was traced to a Desk card by tools/build_landscape.py before the page was built, and the story adds no new facts. The section now opens as a pixel desktop with one window per part, and the story sits on a white page over a moving pond that readers can switch off. The October Landscape is kept whole below it as an archive.
 
+## Landscape version 3 in one paragraph (2026-12-25, three views of the 2026 Q4 evidence)
+The Landscape now reads the same 2026 Q4 evidence from three seats, chosen with one toggle at the top: the Government view (states, central banks and treasuries), the Business view (companies, banks and investors) and the Retail view (households, savers and workers). Each view has an intro and twelve sections on the same twelve themes in the same order, so a reader who switches views stays on the same theme. In all the views hold about 76,200 words, against about 10,400 in version 2, and all 2,799 of their numbers were traced to the Desk cards or rounds they cite before the page was built. The views add no new facts. The Retail view reports what the evidence shows for a household and never tells anyone what to buy or sell. Version 2 is kept as a source file, and its links open the same theme in the chosen view.
+
 ## Where everything lives
 | File | What |
 |---|---|
@@ -120,7 +123,7 @@ The Landscape was rewritten as one long story from the whole 2026 Q4 evidence st
 | round1/RELOOP.md | Gap-filling round |
 | claims.json | 1,181 claims ledger, rebuilt by tools/build_ledger.py |
 | site/index.html | Source of the live site (Desk, Landscape, Rulebook and Plan views) |
-| landscape/STORY_2026Q4.md | The Landscape story (version 2), built into site/landscape.json by tools/build_landscape.py, which traces every number to a Desk card |
+| landscape/STORY_2026Q4_GOV.md, STORY_2026Q4_BIZ.md, STORY_2026Q4_RET.md | The Landscape (version 3): three views on the same twelve themes, built into site/landscape.json by tools/build_landscape.py, which traces every number to the Desk card or round it cites. Version 2 is kept in landscape/archive/ |
 | site/landscape.css, site/landscape_engine.js, site/landscape_v1.json | The Landscape's look (pixel desktop and pond) and the October Landscape kept as an archive |
 | round2/ | Round 2 brief, five lanes, cross-examination, page data |
 | round5/ | Round 5 brief, five lanes, court (DEBATE_R5.md), page data, pre-registration ledger (prereg.json) and edit files |

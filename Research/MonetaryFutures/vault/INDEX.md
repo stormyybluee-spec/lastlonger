@@ -8,7 +8,7 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 |---|---|
 | blocked_source | 29 |
 | claim | 3472 |
-| decision | 120 |
+| decision | 125 |
 | plan_version | 1 |
 | prediction | 209 |
 | price | 322 |
@@ -17,7 +17,7 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 | round | 39 |
 | rule | 43 |
 | source | 12 |
-| links | 5242 |
+| links | 5263 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 

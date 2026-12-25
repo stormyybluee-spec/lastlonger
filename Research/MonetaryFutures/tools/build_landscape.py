@@ -327,6 +327,12 @@ def style(chapters, fm):
         for ch, name in (("\u2014", "em dash"), ("\u2013", "en dash"), (";", "semicolon")):
             if ch in t:
                 bad.append(f"{name} in: {t[:90]}")
+        # house style: they/them or a name, never a gendered pronoun in the Desk's own words (REQ-024).
+        # Quoted words are someone else's, so text inside quotation marks is skipped.
+        own = re.sub(r'\\"[^"\\]*\\"|\u201c[^\u201d]*\u201d', " ", t)
+        m = re.search(r"\b(he|she|his|her|hers|him|himself|herself)\b", own, re.I)
+        if m:
+            bad.append(f"gendered pronoun '{m.group(0)}' in: {own[max(0, m.start() - 60):m.start() + 40]}")
     return bad
 
 

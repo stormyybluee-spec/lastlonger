@@ -18,7 +18,11 @@ import json, re, sys
 src, out, debate, cid = sys.argv[1:5]
 head = sys.argv[5] if len(sys.argv) > 5 else cid
 d = json.load(open(src, encoding="utf-8"))
-ch = next(c for c in d["chapters"] if c["id"] == cid)
+# Landscape v3 (REQ-024) keeps its chapters inside three views, each with an intro (ls3-gov-00 and so on)
+pool = list(d.get("chapters", []))
+for v in d.get("views", []):
+    pool += ([v["intro"]] if v.get("intro") else []) + v.get("chapters", [])
+ch = next(c for c in pool if c["id"] == cid)
 text = open(debate, encoding="utf-8").read()
 sec = text[text.index("## 3. Edits for the Editor"):]
 m = re.search(r"\n## 4\.", sec)

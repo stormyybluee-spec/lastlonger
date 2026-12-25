@@ -1,6 +1,7 @@
 """Export Rulebook or Landscape chapters to readable markdown for the verifier and red team.
 
 Usage: python3 -I tools/export_chapters.py <research_root> <out.md> <chapter_id> [<chapter_id> ...]
+       python3 -I tools/export_chapters.py <research_root> - --list   (prints every chapter id it can export)
 Block numbers in [brackets] equal the block index in site/rulebook.json (nested "go deeper" blocks are
 numbered parent.child), so a court edit list can refer to them.
 """
@@ -12,8 +13,16 @@ chapters = {}
 for f in ("site/rulebook.json", "site/landscape.json", "site/landscape_v1.json"):  # v1: the October 2026 Landscape archive
     if not (root / f).exists():
         continue
-    for c in json.load(open(root / f, encoding="utf-8")).get("chapters", []):
+    d = json.load(open(root / f, encoding="utf-8"))
+    for c in d.get("chapters", []):
         chapters[c["id"]] = c
+    # Landscape v3 (REQ-024): three views with the same twelve themes, ids ls3-gov-NN, ls3-biz-NN, ls3-ret-NN (00 is each intro)
+    for v in d.get("views", []):
+        for c in ([v["intro"]] if v.get("intro") else []) + v.get("chapters", []):
+            chapters[c["id"]] = c
+if not ids or ids == ["--list"]:
+    print("\n".join(f"{k}  {c.get('title', '')}" for k, c in chapters.items()))
+    sys.exit(0)
 
 def cell(x):
     return str(x).replace("|", "/")
@@ -59,7 +68,7 @@ def block(b, tag):
         lines += [f"- Band up to {x['max']}: {x['label']}: {x['text']}" for x in b.get("bands", [])]
         lines.append(f"- Footnote: {b.get('footnote', '')}")
         return "\n".join(lines)
-    # Landscape v2 (the 2026 Q4 story); refs stay as {R32-1} so a checker can trace them
+    # Landscape v2 and v3 (the 2026 Q4 story); refs stay as {R32-1} so a checker can trace them
     if t in ("pull", "comic"):
         return f"{tag} {('(' + b['label'] + ') ') if b.get('label') else ''}{b['text']}"
     if t == "fig":

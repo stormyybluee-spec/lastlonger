@@ -232,7 +232,7 @@ if VIEW_ORDER:
     for n in range(13):
         alts = [f"- {v['name']} view: {BASE}/ai/landscape/ls3-{v['id']}-{n:02d}.md" for v in VIEW_ORDER if any(c["id"] == f"ls3-{v['id']}-{n:02d}" for c in land_parts)]
         write(f"ai/landscape/ls2-{n:02d}.md", f"# Moved: Landscape part {n:02d}\n\nThis address held part {n:02d} of the December 2026 Landscape, which told the quarter as one story. "
-              f"On {land.get('asOf', '')} it was replaced by three views on the same twelve themes. The same theme is here:\n\n" + "\n".join(alts)
+              "On 2026-12-25 it was replaced by three views on the same twelve themes (REQ-024). The same theme is here:\n\n" + "\n".join(alts)
               + f"\n\nAll parts: {BASE}/ai/landscape/index.md . Web page: {BASE}/#ls3-gov-{n:02d}\n")
     land_idx.append("## Older links\n\nThe December 2026 Landscape (one story in 13 parts, ids ls2-00 to ls2-12) was replaced by the views above. "
                     "Each old file now points to the same theme in the views, and the web page sends old links to the same part of the chosen view.")

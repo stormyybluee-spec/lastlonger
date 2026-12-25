@@ -478,8 +478,12 @@
    "The current story reads as a little summarized. Make it longer, in 12 sections"
   ],
   "rounds": [],
-  "landed": "",
-  "left_out": [],
-  "status": "open"
+  "landed": "Landscape version 3 on 25 December 2026. One toggle at the top switches between the Government, Business and Retail views, in that order. Each view has an intro and twelve sections on the same twelve themes, about 76,200 words in all (Government about 26,100, Business about 27,200, Retail about 23,000 by the builder's count), and all 2,799 numbers were traced to the Desk card or round they cite by tools/build_landscape.py. Files: landscape/STORY_2026Q4_GOV.md, STORY_2026Q4_BIZ.md and STORY_2026Q4_RET.md, with version 2 kept in landscape/archive. AI pack: ai/landscape/ls3-gov, ls3-biz and ls3-ret files. Plan log entry and decisions D-LS3-01 to D-LS3-05",
+  "left_out": [
+   "No new rounds were run for this request. All three views use the same evidence, so a theme where one seat has little evidence ends shorter rather than padded (D-LS3-05)",
+   "The Retail view gives general education, not personal guidance. Lines on the cards that read as advice are reported as the evidence (D-LS3-04)",
+   "Version 2 is kept as a source file, not as a page. Its links open the same theme in the views (D-LS3-03)"
+  ],
+  "status": "done"
  }
 ]
