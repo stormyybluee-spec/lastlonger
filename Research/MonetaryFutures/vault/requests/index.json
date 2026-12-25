@@ -538,5 +538,22 @@
    "Net interest stays at the 12 months to October 2026, the newest yearly figure on a Desk card. A figure for the 12 months to November needs a new card, which the next round can add from the November Treasury statement already in round33/records"
   ],
   "status": "done"
+ },
+ {
+  "id": "REQ-028",
+  "date": "2026-12-25",
+  "title": "List the blocked sites and make a browse list for a browsing chat",
+  "asks": [
+   "List every site or data source in the stack that refuses the Desk's machine and needs the owner's browser",
+   "Make an artifact here that a Claude chat with a browser can take, fill with the data it finds and hand back",
+   "Keep the handoff ready to share with that chat, which can already open the Desk artifact"
+  ],
+  "rounds": [],
+  "landed": "25 December 2026. 30 blocked items logged since 23 December: 15 closed (8 read or pasted through the owner's browser, 6 through another open source, 1 not public) and 15 open. BLK-023 closed today because FRED answered again, and BLK-030 was added for the IEA's December oil report (prediction P20-20, due 31 December). The open items are rows on the Desk browse list, a Sheet that a browsing chat fills in, built from vault/blocked.jsonl by tools/browse_rows.py. HANDOFF.md Block 1 and Block 2 point to it",
+  "left_out": [
+   "The machine's own browser (PLAN 8.7 step 2) was not tried again on the 13 upgrade items. The owner's browser is the stronger route, and these items change no score",
+   "The Bank of Russia's first estimate of the 2026 balance of payments (P31-07, late January 2027) is not on the list. The next round tries the machine first"
+  ],
+  "status": "done"
  }
 ]

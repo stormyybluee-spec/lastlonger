@@ -72,7 +72,7 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 
 ## 2026 Q4 (October to December 2026)
 
-Requests in: 27. Rounds and updates out: 54. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
+Requests in: 28. Rounds and updates out: 55. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
 
 ### Inputs
 
@@ -105,6 +105,7 @@ Requests in: 27. Rounds and updates out: 54. Predictions scored: 70, Brier 0.131
 | 2026-12-25 | REQ-025 | Raise forecast accuracy as far as sound methods allow, study world-class and unorthodox experts, and add a creative seat to the intelligence stack | done |
 | 2026-12-25 | REQ-026 | Adopt the six version 6.1 rules, and add a curiosity seat that wakes during collection and searches other fields | done |
 | 2026-12-25 | REQ-027 | Refresh the six header figures from the Desk's own cards | done |
+| 2026-12-25 | REQ-028 | List the blocked sites and make a browse list for a browsing chat | done |
 
 ### Outputs
 
@@ -164,6 +165,7 @@ Requests in: 27. Rounds and updates out: 54. Predictions scored: 70, Brier 0.131
 | 2026-12-25 | Rule change (Plan) | Plan upgrade to version 6.1: sharper odds and a creative seat, a trial with a live pilot (REQ-025) | The Desk diagnosed its 70 scored predictions (honest odds, but too little separation, too timid near the edges, weakest on data releases, no number ever updated), studied 30 texts on forecasting, creativity and unorthodox money thinking, and wrote version... |
 | 2026-12-25 | Rule change (Plan) | Plan upgrade to version 6.2: the six 6.1 rules adopted and a curiosity seat (REQ-026) | The owner said yes to the six version 6.1 rules and asked for a seat with the strongest creative mind that watches the Desk while it collects and reasons, acts only after set conditions are met, asks forward-looking questions and looks for sources in other... |
 | 2026-12-25 | Update (Desk) | Header figures refreshed: the six top-panel figures brought up to date from Desk records (REQ-027) | The six figures at the top of the page still showed facts from 26 November, including the Fed funds range from before the 9 December rise. |
+| 2026-12-25 | Update (Desk) | Browse list for blocked pages: one Sheet that a browsing chat fills in and the Desk reads back (REQ-028) | The owner asked which sites refuse the Desk's machine and for one artifact to hand to a Claude chat with a browser. |
 
 ### Predictions due
 

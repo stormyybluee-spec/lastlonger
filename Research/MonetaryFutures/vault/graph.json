@@ -236,6 +236,12 @@
 "file": "site/index.html"
 },
 {
+"id": "page-browse",
+"type": "round",
+"text": "The Desk browse list: a Sheet that a Claude chat with a real browser fills in with the pages the Desk's machine cannot open (PLAN 8.7)",
+"file": "vault/blocked.jsonl"
+},
+{
 "id": "REQ-001",
 "type": "request",
 "text": "Level 3 chapter 1 read-through notes. Asks: Feedback on Level 3: first three questions answered well, go deeper on the rest. Left out: Pre-vault: the exact follow-ups were tracked only in PLAN.md round log entries for Rounds 12 and 13",
@@ -560,6 +566,18 @@
 "status": "done",
 "left_out": [
 "Net interest stays at the 12 months to October 2026, the newest yearly figure on a Desk card. A figure for the 12 months to November needs a new card, which the next round can add from the November Treasury statement already in round33/records"
+]
+},
+{
+"id": "REQ-028",
+"type": "request",
+"text": "List the blocked sites and make a browse list for a browsing chat. Asks: List every site or data source in the stack that refuses the Desk's machine and needs the owner's browser / Make an artifact here that a Claude chat with a browser can take, fill with the data it finds and hand back / Keep the handoff ready to share with that chat, which can already open the Desk artifact. Left out: The machine's own browser (PLAN 8.7 step 2) was not tried again on the 13 upgrade items. The owner's browser is the stronger route, and these items change no score / The Bank of Russia's first estimate of the 2026 balance of payments (P31-07, late January 2027) is not on the list. The next round tries the machine first",
+"file": "vault/requests/REQ-028.md",
+"date": "2026-12-25",
+"status": "done",
+"left_out": [
+"The machine's own browser (PLAN 8.7 step 2) was not tried again on the 13 upgrade items. The owner's browser is the stronger route, and these items change no score",
+"The Bank of Russia's first estimate of the 2026 balance of payments (P31-07, late January 2027) is not on the list. The next round tries the machine first"
 ]
 },
 {
@@ -35314,6 +35332,14 @@
 "plan_version": "6.2"
 },
 {
+"id": "D-BRW-01",
+"type": "decision",
+"text": "Pages the Desk's machine cannot open go on the Desk browse list, a Sheet (claude.ai artifact) that a Claude chat with a real browser fills in. Each open item in vault/blocked.jsonl carries a browse field (priority, what to read, start page, why it is needed), tools/browse_rows.py turns those into rows, and Claude Code reads the filled Sheet with the Claude Docs connector and stores it word for word in vault/sources/ before any figure is used. The chat never edits the Desk artifact. Why: The owner asked for one artifact to hand to a browsing chat that comes back with data. Until now a return note had to be pasted by hand, and the list in HANDOFF.md went stale within a day (7 of its 8 items were closed). A Sheet keeps each ask and its answer in one row, and the chat can fill it without touching the Desk artifact, which every build overwrites",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-25",
+"plan_version": "6.2"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -35494,7 +35520,7 @@
 "type": "blocked_source",
 "text": "FRED's series for the US average price of electricity per kWh. None used. The card uses Eurostat's EU prices",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: the machine read FRED on 25 Dec 2026 (round34/records/fred_APU000072610_2026-12-25.csv): November 2026, 0.194 dollars per kWh",
 "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=APU000072610"
 },
 {
@@ -35544,6 +35570,14 @@
 "file": "vault/blocked.jsonl",
 "status": "waiting on owner",
 "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114"
+},
+{
+"id": "BLK-030",
+"type": "blocked_source",
+"text": "The IEA Oil Market Report of December 2026: the world supply and demand balance for the first quarter of 2027. News of 11 December 2026 reports a surplus in Q4 2026 and in 2027 (2.5 mb/d), with stocks rebuilding only from around mid-2027. Not used to score P20-20, whose rule names the IEA table",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://www.iea.org/topics/oil-market-report"
 },
 {
 "id": "plan-5.4",
@@ -61904,6 +61938,21 @@
 "to": "REQ-027"
 },
 {
+"from": "D-BRW-01",
+"rel": "in",
+"to": "page-browse"
+},
+{
+"from": "D-BRW-01",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-BRW-01",
+"rel": "used",
+"to": "REQ-028"
+},
+{
 "from": "REQ-008",
 "rel": "waits_on",
 "to": "BLK-001"
@@ -62047,6 +62096,11 @@
 "from": "REQ-022",
 "rel": "waits_on",
 "to": "BLK-029"
+},
+{
+"from": "REQ-028",
+"rel": "waits_on",
+"to": "BLK-030"
 }
 ]
 }

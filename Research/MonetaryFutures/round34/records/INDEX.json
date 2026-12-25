@@ -398,5 +398,13 @@
   "origin": "YouTube oEmbed record for the interview video (title and channel)",
   "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=RYs_mEQ5ZX4&format=json",
   "read": "2026-12-24"
+ },
+ {
+  "file": "fred_APU000072610_2026-12-25.csv",
+  "bytes": 9829,
+  "sha256": "b591d1b789528ce4a579347c5558c9e4b6ac11416ff9e8e49e097106c40fc2dc",
+  "origin": "FRED CSV, US city average price of electricity per kWh (BLS series APU000072610), read on 25 December 2026 after the transport error of 24 December cleared (one try). Newest value: November 2026, 0.194 dollars",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=APU000072610",
+  "read": "2026-12-25"
  }
 ]

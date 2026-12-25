@@ -1125,6 +1125,8 @@ The steps, in order. Stop at the first that works.
 4. Ask the owner. Name the exact address, what to look for (for example "the yuan share in the September 2026 edition"), and what it is needed for. The owner opens it and attaches the file or pastes the text. Store what they send in `vault/sources/` like any other source.
 Meanwhile, log the item in `vault/blocked.jsonl` (address, what, needed for, tries, status, what to ask). `tools/build_vault.py` lists open items in `vault/INDEX.md` under "Waiting on the owner", so the next round sees them first.
 
+Update (25 December 2026, REQ-028, decision D-BRW-01): step 3 now runs through the Desk browse list, a Sheet (claude.ai artifact) that a Claude chat with a real browser fills in. Each open item in `vault/blocked.jsonl` carries a `browse` field (priority, what to read, start page, why it is needed), and `tools/browse_rows.py` turns those into the Sheet's rows. Claude Code reads the filled Sheet with the Claude Docs connector and stores what it returns word for word in `vault/sources/` before any figure is used. The chat never edits the Desk artifact. The link and the two messages to paste are at the top of HANDOFF.md.
+
 Rules:
 - Never guess what a blocked page says. A search summary or a third-party dashboard that quotes a blocked file is a lower-tier source. Use it only if labelled as such, and never to score a prediction whose rule names the original.
 - Do not use tricks to get around a site's block (mirror sites, scraping services, faked identities) unless the owner says so for that site. A browser the owner controls is not a trick.
@@ -2026,3 +2028,16 @@ What changed:
 Left out: a figure for net interest in the 12 months to November 2026. It needs a new card, from the November Treasury statement already in round33/records, so the next round can add it.
 Lesson: figures typed by hand go stale without a warning. The Round 26 court updated the two odds in the header on 24 December, but the four facts beside them kept their November values from Round 20.
 Effort: main loop max on 26 steps (thinking 13.5 s a step, 72% of 0.05M written tokens were thinking), no helpers. Token cost about 3 dollars at the main model's list rate: writing 34%, re-reading the conversation 46%, cache writes 20%. Measured before the final build.
+
+### Browse list for blocked pages (2026-12-25): one Sheet that a browsing chat fills in and the Desk reads back (REQ-028)
+Summary: The owner asked which sites refuse the Desk's machine and for one artifact to hand to a Claude chat with a browser. The Desk has logged 30 blocked items since 23 December: 15 are closed and 15 are open. The open ones are now rows on the Desk browse list, a Sheet that the chat fills in and the Desk reads back.
+Request: REQ-028 (kept whole in vault/requests/REQ-028.md). Owner's ask, paraphrased: say what is blocked and still needs the owner's browser, and make an artifact that a browsing chat can take, fill with data and hand back, next to the handoff. No round: no new fact entered a Desk card.
+What changed:
+- vault/blocked.jsonl: BLK-023 closed, because FRED answered on one try after the transport error of 24 December (round34/records/fred_APU000072610_2026-12-25.csv, November 2026: 0.194 dollars per kWh). BLK-030 added: the IEA Oil Market Report of December 2026, which settles P20-20 on 31 December. Each of the 15 open items has a browse field.
+- The Desk browse list: a Sheet with one row per open item (ID, priority, status, what to read, start page, needed for) and yellow cells for what the chat finds (figures, quote, page address, page date, time read, notes), plus a sheet of rules. 1 item is due soon (BLK-030), 13 would upgrade cards that stand on second-hand sources, and 1 waits for China's December customs data (BLK-009).
+- tools/browse_rows.py: turns the browse fields into Sheet rows. With --check it refuses an open item without a browse field, and any dash or semicolon.
+- HANDOFF.md: Block 1 (for the browsing chat) and Block 2 (for Claude Code) now point to the Sheet. The old list of 8 items, 7 of them closed, is gone.
+- PLAN 8.7: an update line on the browse list. tools/build_vault.py: a Vault node for the browse list (page-browse), so decision D-BRW-01 links to it. Request REQ-028 and its index entry.
+Left out: the machine's own browser (8.7 step 2) was not tried again on the 13 upgrade items, because the owner's browser is the stronger route and these items change no score. The Bank of Russia's first estimate of the 2026 balance of payments (P31-07, late January 2027) is not on the list: the next round tries the machine first.
+Lesson: a list kept in the handoff went stale within a day, with 7 of its 8 items already closed. The list now comes from vault/blocked.jsonl, the one place the rounds keep current.
+Effort: main loop max on 41 steps (thinking 15.8 s a step, 69% of 0.10M written tokens were thinking), no helpers. Token cost about 6 dollars at the main model's list rate: writing 32%, re-reading the conversation 33%, cache writes 35%. Measured before the final build.

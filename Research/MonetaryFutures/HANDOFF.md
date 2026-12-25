@@ -1,55 +1,50 @@
-# Handoff: finish the blocked list in a Claude chat with a browser (2026-12-24)
+# Handoff: the Desk browse list, for a Claude chat with a browser (updated 25 December 2026)
 
-Use this when you open the Monetary Futures Desk artifact in a Claude chat that can browse websites on your computer (the Claude desktop app with Claude in Chrome or its built-in browser).
+Use this when you open a Claude chat that can browse websites on your computer (the Claude desktop app with its built-in browser, or Claude in Chrome).
 
-Artifact: https://claude.ai/artifact/2QJg4KuARQPAhm6FRbKmLq
+Desk browse list (a Sheet the chat fills in): https://claude.ai/artifact/RbbJ9XQtpWB4H4RxRHN2KF
+Monetary Futures Desk artifact: https://claude.ai/artifact/2QJg4KuARQPAhm6FRbKmLq
 Repository: stormyybluee-spec/lastlonger, branch claude/agent-financial-futures-framework-5s5jlr, folder Research/MonetaryFutures.
 
 ## How the work flows back
 
-A Claude chat can browse, but it cannot change the repository. So the chat does the reading and writes one "return note". You then paste that note into a Claude Code session on this repository (this one, or a new one), which stores it in the Vault, scores what is due, rebuilds the site and updates the artifact.
+1. The browse list holds every page the Desk's machine cannot open (the items "waiting on owner" in vault/blocked.jsonl). One row per item: what to read, where to start, why the Desk needs it, and yellow cells for what the chat finds.
+2. The browsing chat reads each page in your browser and writes what it finds into the Sheet through the Claude Docs connector. Without that connector it can type into the cells in the browser, or write a return note in the chat for you to paste into Claude Code.
+3. You tell Claude Code "The browse list is filled" (Block 2). Claude Code reads the Sheet with the same connector, stores it word for word in vault/sources/ first, then closes items, scores what they settle, rebuilds and updates the Desk artifact.
 
-Important: the chat should NOT republish or edit the artifact. The next build from the repository would overwrite its changes.
+The chat must NOT edit the Monetary Futures Desk artifact: the next build from the repository would overwrite its changes. The Sheet is separate, so the chat can fill it freely.
 
-If you use Claude Code in the desktop app with the repository open, it can browse and write in one go. Then skip the return note and use Block 2 alone.
+To refresh the list after new blocks: run `python3 -I tools/browse_rows.py .` and write its rows into the Sheet with the Claude Docs connector. Keep the rows that already hold returns.
+
+On the list now (15 items, 25 December 2026):
+- Due soon: BLK-030, the IEA Oil Market Report of December 2026 (the world balance for the first quarter of 2027). It settles prediction P20-20 on 31 December.
+- Upgrades (13): these cards already stand on second-hand sources, and the primary page would confirm them. BLK-011 Euroclear and Swift, BLK-012 the Bilderberg list, BLK-013 IMF outlook tables, BLK-015 Japan's 1981 car limit, BLK-016 World Economic Forum chairs, BLK-017 and BLK-024 Bank of Russia, BLK-020 EIA power prices by state, BLK-025 IMF on El Salvador, BLK-026 the New-York Tribune of 1921, BLK-027 IEA Energy and AI, BLK-028 St. Louis Fed notes, BLK-029 the digital euro deal.
+- Later: BLK-009, China customs for December 2026 (after about 20 January 2027), for prediction P27-01.
 
 ---
 
 ## Block 1: paste this as the first message of the Claude chat
 
-You are helping the Monetary Futures research desk. Its sites block automated readers, so please open each page below in my browser, read it, and write a return note. Do not edit or republish the Monetary Futures Desk artifact. Plain English, no em-dashes, no semicolons. Every number needs the page address, the date on the page and the date you read it. If a page will not open or the figure is not there, say so plainly. Never guess a number.
+You are helping the Monetary Futures research desk. Some sites refuse the Desk's machine, so please open them in my browser. The list is a Sheet: https://claude.ai/artifact/RbbJ9XQtpWB4H4RxRHN2KF. Read its sheet "How to fill this in" first, then work down the sheet "Browse list", starting with BLK-030 (due 31 December). For each row, open the start page, find what "What to read" asks for, and fill the yellow cells: Status, Figures, Quote, Page address, Page date, Read at and Notes. Copy numbers exactly, with units, and never guess. A blank cell is better than a guess. Read public pages only: do not sign in, pay or accept new terms, and do not use tricks to get past a block. Do not edit the Monetary Futures Desk artifact. If you have the Claude Docs connector, write into the Sheet with it (call its guide with topic.sheets first). If you do not, type into the cells in the browser, or write a return note here in the format below. Plain English, no em-dashes, no semicolons. Not financial advice. When you finish, say "The browse list is filled".
 
-Read in this order (the first three have deadlines):
-
-1. BLK-006, Bank Negara (bnm.gov.my). Open the statements of international reserves as at 30 November 2026 and 15 December 2026. Copy the reserves in US dollars and the sentence that gives the cover of short-term external debt (for example "0.9 times"), with its footnote. Then the Quarterly Bulletin Q3 2026 annex tables on short-term external debt, and the insight article "Rebuilding retirement savings and financial safety nets in Malaysia": any table of 2020 to 2022 EPF withdrawals by age or income.
-2. BLK-009, China customs (stats.customs.gov.cn, English or Chinese query). Crude oil imports from Malaysia, December 2026, in tonnes, when published (expected around 20 January 2027). Also ASNB (asnb.com.my): for each fund, who may hold it (all Malaysians or Bumiputera only).
-3. BLK-007, Kalshi (kalshi.com, search "debt limit"). The market on when the US debt limit is raised or suspended, and any US default market. Copy each date bucket with its Yes price, and the time you read it.
-4. BLK-001, SWIFT RMB Tracker document centre (swift.com, search "RMB Tracker"). The September 2026 edition: the yuan's share of world payments by value, and the yuan's rank.
-5. BLK-004, Gartner newsroom (gartner.com/en/newsroom). The release of 12 November 2026 on worldwide AI spending: the table of yearly totals for 2025, 2026 and 2027.
-6. BLK-005, CME Group press releases (cmegroup.com). Did GPU compute futures start trading on 5 October 2026? The launch release and any first volume figures.
-7. BLK-008, Business Today Malaysia (businesstoday.com.my): "Gig workers retirement gap remains key concern" (8 July 2026), the count and EPF balances of gig workers. "Can Malaysians really pay for their housing" (1 November 2026), the Khazanah Research Institute house price to income ratio by state.
-8. BLK-010, IMF Annual Reports 1998, 1999 and 2000 (imf.org): the table of currency shares of official foreign exchange reserves. Also check that lbma.org.uk "precious metal prices" opens and shows the gold PM price.
-
-Return note format, one section per item:
+Return note format (only if you cannot write into the Sheet), one section per row:
 
     BLK-0xx  <short name>
-    Opened: yes or no (what happened if no)
+    Status: Done, Could not open, Not public or Not out yet
     Page: <address>   Page date: <date>   Read: <date and time, with time zone>
     Figures: <each number with its unit, copied exactly>
-    Quote: <the sentence the number comes from>
+    Quote: <the sentence or table row the number comes from>
     Notes: <anything odd, such as a revised figure or a missing table>
-
-At the end, list anything you could not find, then stop. Not financial advice.
 
 ---
 
-## Block 2: paste this into Claude Code with the return note
+## Block 2: paste this into Claude Code when the chat is done
 
 Continue the Monetary Futures research desk. Repository stormyybluee-spec/lastlonger, branch claude/agent-financial-futures-framework-5s5jlr, folder Research/MonetaryFutures. Read HANDOFF.md, PLAN.md sections 0, 8.6 and 8.7, then run `python3 -I tools/build_vault.py .`.
 
-Below is a return note from a browsing chat. Store it word for word in vault/sources/ and as a request in vault/requests/ first. Then for each item: add price rows to vault/prices/observations.csv, close or update its line in vault/blocked.jsonl, score any prediction it settles with tools/score_prereg.py, and fix any Desk card it contradicts through a short court ruling. Then rebuild (build_ledger, build_vault, build_site, build_ai_pack with --dist), commit, push, update the Monetary Futures Desk artifact and send me the Netlify zip.
+The browsing chat has filled the Desk browse list (https://claude.ai/artifact/RbbJ9XQtpWB4H4RxRHN2KF). Read it with the Claude Docs connector (its guide with topic.sheets, then readCells on the sheet "Browse list" from row 3 to the last row). Store what it returns word for word in vault/sources/ and log this as a request in vault/requests/ first. Then for each row marked Done: add price rows to vault/prices/observations.csv, close or update its line in vault/blocked.jsonl, score any prediction it settles with tools/score_prereg.py, and fix any Desk card it contradicts through a short court ruling. For rows marked Could not open or Not public, record that in vault/blocked.jsonl. Then rebuild (build_ledger, build_vault, build_site, build_ai_pack with --dist), commit, push, update the Monetary Futures Desk artifact and send me the Netlify zip.
 
-<paste the return note here>
+If the chat wrote a return note instead, paste it below this message.
 
 ---
 
@@ -69,8 +64,9 @@ Below is a return note from a browsing chat. Store it word for word in vault/sou
 - Plan version 6.1 (25 December 2026, REQ-025, in force on the owner's yes the same day, REQ-026): sharper odds and a creative seat (PLAN section 8.9). The Desk's diagnosis is in engine/scorecards/FORECAST_2026-12-25.md (rebuild it with python3 -I tools/forecast_diag.py . --out <file>). The odds protocol: a blind number before any market price, a distribution for every threshold on a number, a belief record with small dated updates in vault/beliefs.json (check it with python3 -I tools/check_beliefs.py vault/beliefs.json), and failure paths for calls at 75 or above or 25 or below. The Creative seat (engine/ROLES.md, Version 6.1) writes questions and leads before collection (C1) and tests sources by their own logic before the court (C2), checked by python3 -I tools/check_creative.py. Its outputs stay provocations until a lane finds a record or the court upholds the logic. Pilot 1 (engine/pilots/2026-12-25/PILOT_RESULTS.md): 38 creative items, 9 of 11 tested found a record or were upheld, ten Landscape lines corrected, 20 blind numbers, 9 dated updates. Queued for the next Desk round: the dates on card R30-11, the gold-share odds on card R4-12, BEA's third-quarter profits table (P21-03), China's December customs table (P32-13) and the Bank of Russia's monthly balance of payments table (P31-07). The six rules (R-BLIND-FIRST, R-DISTRIBUTION, R-BELIEF-RECORD, R-EDGE-CHECK, R-CREATIVE-SEAT, R-SHADOW-RECAL) are in force for rounds opened from 25 December 2026, and the round gate checks them (PLAN 8.9.8). Open predictions get their records and failure paths at their next review.
 - Plan version 6.2 (25 December 2026, REQ-026): the curiosity seat (PLAN section 8.10, engine/ROLES.md Version 6.2, rule R-CURIOSITY in force). At two checkpoints or more in every Standard and Full round, run python3 -I tools/curiosity_watch.py . --round N, probe only a candidate at 3 points or more that passes the stake and learnable gates (at most 3 probes, each with 4 searches and 4 reads), and log every run in vault/curiosity.json, checked by python3 -I tools/check_curiosity.py vault/curiosity.json --round N. The round gate checks it. Side notes show on the Desk page under Evidence (Show curiosity notes). Pilot (engine/pilots/2026-12-25/CURIOSITY_RESULTS.md): P24-12 moved from 42 to 52, P33-06 from 30 to 22, three side notes, and three plain record reads went to the collection manager. The settings are reviewed after three rounds.
 - Header figures (25 December 2026, REQ-027): the six figures at the top of the page come from the Desk's newest records, each with its source in a note: US debt $40.87T on 22 December (R33B-19), the 10-year yield 5.02% on 22 December (P28-032), Fed funds 4.00 to 4.25% since 10 December (R24B-18), net interest $1,064.0B for the year to October (R20B-02) and the odds 76 and 15 (round3/scen.json). tools/build_site.py warns when the header is over 21 days old, past its next refresh (FOMC 01-27) or out of line with the odds file. Queued: a card for net interest in the 12 months to November 2026, from round33/records/fiscaldata_mts9_2026-11.json.
+- Browse list (25 December 2026, REQ-028): the pages the machine cannot open are now one Sheet that a browsing chat fills in, the Desk browse list (link at the top of this file, decision D-BRW-01, PLAN 8.7). vault/blocked.jsonl holds each open item with a "browse" field (priority, what to read, start page), and python3 -I tools/browse_rows.py . turns those into Sheet rows (with --check it checks them). On 25 December: 15 items open (1 due soon, 13 upgrades, 1 later), BLK-030 added for the IEA report, BLK-023 closed because FRED answered again (round34/records/fred_APU000072610_2026-12-25.csv).
 - Scenario odds for end 2028: dollar extension 76, neutral gold layer 8, energy or compute money 1, disorderly reset 15. Rule 4.4a (how the Desk decides which future came true) is in force since 24 December 2026 (D-26-16).
-- Due soon: 24 predictions fell due on 31 December 2026. 9 were already settled and scored on 24 December (engine/scorecards/RESOLUTION_2026-12-24.md, Brier now 0.131 on 70). 15 are still open, each with its reading on 24 December in that file. P20-20 needs the IEA's Q1 2027 row read in the owner's browser (iea.org refuses the machine). P21-06 is already scored YES. P27-01 resolves on 31 January 2027 from China's customs figure: November was 0.3044 Mt (read in the owner's browser), December appears on stats.customs.gov.cn around 20 January (code 27090000, partner Malaysia 122). Round 28 rules start counting from 1 January 2027.
+- Due soon: 24 predictions fell due on 31 December 2026. 9 were already settled and scored on 24 December (engine/scorecards/RESOLUTION_2026-12-24.md, Brier now 0.131 on 70). 15 are still open, each with its reading on 24 December in that file. P20-20 needs the IEA's Q1 2027 row read in the owner's browser (iea.org refuses the machine): it is BLK-030, first on the browse list. P21-06 is already scored YES. P27-01 resolves on 31 January 2027 from China's customs figure: November was 0.3044 Mt (read in the owner's browser), December appears on stats.customs.gov.cn around 20 January (code 27090000, partner Malaysia 122). Round 28 rules start counting from 1 January 2027.
 - Every round from now (version 6.0): run python3 -I tools/early_yes.py . and score what the rule's own source already settled, run the agent scorecard for the round's window, and follow the search protocol in Plan 8.8.3 (a record query, a local-language query, a disconfirming query, then copy the exact words a claim rests on). Rule R-DISAGREE (adopted 24 December 2026, REQ-017): in a round with market-priced events, look for at least two predictions where the Desk has a written reason to differ from the market by 10 points or more, fill why_differ, or write "none found". Open each round with round<N>/ROUND.json and close it with python3 -I tools/round_gate.py . --round N --record (R-ROUND-GATE, from Round 30: the site build stops while a check fails, unless the failure is waived in writing). Helpers that check work run on the main loop's model at high effort or above (R-CHECKER-SEAT). Copy the gate's Effort line into the log entry (R-EFFORT-LOG).
 - Quarter log (REQ-014): the Quarter page beside Landscape files every request and update under its quarter. It rebuilds itself on every site build. Every new PLAN log entry needs a dated heading and a "Summary:" line in plain words, and every request goes into vault/requests/index.json.
 - Still waiting on your yes or no: slim the 37 older Desk cards that break the price limit, and add a preview picture for the site.

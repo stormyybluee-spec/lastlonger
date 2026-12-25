@@ -59,6 +59,8 @@ for lid, title, rel in (("landscape-2", "Landscape version 2: the whole 2026 Q4 
         node(lid, "round", title, rel)
 # the six figures at the top of the page, refreshed from Desk records between rounds (REQ-027)
 node("page-header", "round", "The six header figures at the top of the page, refreshed from the Desk's newest cards and Vault price records", "site/index.html")
+# the Desk browse list: a Sheet a browsing chat fills in with the pages the machine cannot open (REQ-028)
+node("page-browse", "round", "The Desk browse list: a Sheet that a Claude chat with a real browser fills in with the pages the Desk's machine cannot open (PLAN 8.7)", "vault/blocked.jsonl")
 
 # requests
 reqs = json.loads((V / "requests" / "index.json").read_text(encoding="utf-8"))

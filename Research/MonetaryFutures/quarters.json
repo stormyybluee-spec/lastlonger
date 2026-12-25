@@ -287,6 +287,13 @@
      "title": "Refresh the six header figures from the Desk's own cards",
      "status": "done",
      "landed": "25 December 2026. US debt $40.87T on 22 December (card R33B-19), the 10-year yield 5.02% at the close of 22 December (Vault price record P28-032), Fed funds 4.00 to 4.25% since 10 December (cards R24B-18 and R30C-11), net interest $1,064.0B for the year to October 2026 (R20B-02), dollar road 76% and reset risk 15% (round3/scen.json, already current). Each figure names its source, facts are as of 22 December and the next refresh is the Fed meeting of 26 and 27 January 2027. The site build now warns when the header falls behind"
+    },
+    {
+     "date": "2026-12-25",
+     "id": "REQ-028",
+     "title": "List the blocked sites and make a browse list for a browsing chat",
+     "status": "done",
+     "landed": "25 December 2026. 30 blocked items logged since 23 December: 15 closed (8 read or pasted through the owner's browser, 6 through another open source, 1 not public) and 15 open. BLK-023 closed today because FRED answered again, and BLK-030 was added for the IEA's December oil report (prediction P20-20, due 31 December). The open items are rows on the Desk browse list, a Sheet that a browsing chat fills in, built from vault/blocked.jsonl by tools/browse_rows.py. HANDOFF.md Block 1 and Block 2 point to it"
     }
    ],
    "outputs": [
@@ -827,6 +834,16 @@
      "area": "Desk",
      "title": "Header figures refreshed: the six top-panel figures brought up to date from Desk records (REQ-027)",
      "summary": "The six figures at the top of the page still showed facts from 26 November, including the Fed funds range from before the 9 December rise.",
+     "round": null,
+     "link": "#desk"
+    },
+    {
+     "date": "2026-12-25",
+     "end": "2026-12-25",
+     "kind": "Update",
+     "area": "Desk",
+     "title": "Browse list for blocked pages: one Sheet that a browsing chat fills in and the Desk reads back (REQ-028)",
+     "summary": "The owner asked which sites refuse the Desk's machine and for one artifact to hand to a Claude chat with a browser.",
      "round": null,
      "link": "#desk"
     }
