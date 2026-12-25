@@ -524,5 +524,19 @@
    "The wake score and the budgets are starting settings. They are reviewed after three rounds, and any change goes to the owner"
   ],
   "status": "done"
+ },
+ {
+  "id": "REQ-027",
+  "date": "2026-12-25",
+  "title": "Refresh the six header figures from the Desk's own cards",
+  "asks": [
+   "Refresh the six figures at the top of the page from the Desk's own cards"
+  ],
+  "rounds": [],
+  "landed": "25 December 2026. US debt $40.87T on 22 December (card R33B-19), the 10-year yield 5.02% at the close of 22 December (Vault price record P28-032), Fed funds 4.00 to 4.25% since 10 December (cards R24B-18 and R30C-11), net interest $1,064.0B for the year to October 2026 (R20B-02), dollar road 76% and reset risk 15% (round3/scen.json, already current). Each figure names its source, facts are as of 22 December and the next refresh is the Fed meeting of 26 and 27 January 2027. The site build now warns when the header falls behind",
+  "left_out": [
+   "Net interest stays at the 12 months to October 2026, the newest yearly figure on a Desk card. A figure for the 12 months to November needs a new card, which the next round can add from the November Treasury statement already in round33/records"
+  ],
+  "status": "done"
  }
 ]

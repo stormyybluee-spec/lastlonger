@@ -280,6 +280,13 @@
      "title": "Adopt the six version 6.1 rules, and add a curiosity seat that wakes during collection and searches other fields",
      "status": "done",
      "landed": "Plan version 6.2 on 25 December 2026. The six version 6.1 rules are in force with eight new round gate checks (PLAN 8.9.8). A curiosity seat (PLAN 8.10, rule R-CURIOSITY) watches at checkpoints, wakes only past a score of 3 with two gates, asks forward questions and probes other fields. New: tools/curiosity_watch.py, tools/check_curiosity.py, the log vault/curiosity.json and Curiosity notes on the Desk page under Evidence. Pilot: 3 probes, P24-12 moved from 42 to 52, P33-06 from 30 to 22, and three side notes"
+    },
+    {
+     "date": "2026-12-25",
+     "id": "REQ-027",
+     "title": "Refresh the six header figures from the Desk's own cards",
+     "status": "done",
+     "landed": "25 December 2026. US debt $40.87T on 22 December (card R33B-19), the 10-year yield 5.02% at the close of 22 December (Vault price record P28-032), Fed funds 4.00 to 4.25% since 10 December (cards R24B-18 and R30C-11), net interest $1,064.0B for the year to October 2026 (R20B-02), dollar road 76% and reset risk 15% (round3/scen.json, already current). Each figure names its source, facts are as of 22 December and the next refresh is the Fed meeting of 26 and 27 January 2027. The site build now warns when the header falls behind"
     }
    ],
    "outputs": [
@@ -812,6 +819,16 @@
      "summary": "The owner said yes to the six version 6.1 rules and asked for a seat with the strongest creative mind that watches the Desk while it collects and reasons, acts only after set conditions are met, asks forward-looking questions and looks for sources in other...",
      "round": null,
      "link": "#plan"
+    },
+    {
+     "date": "2026-12-25",
+     "end": "2026-12-25",
+     "kind": "Update",
+     "area": "Desk",
+     "title": "Header figures refreshed: the six top-panel figures brought up to date from Desk records (REQ-027)",
+     "summary": "The six figures at the top of the page still showed facts from 26 November, including the Fed funds range from before the 9 December rise.",
+     "round": null,
+     "link": "#desk"
     }
    ],
    "rounds": [

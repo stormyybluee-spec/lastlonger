@@ -4,7 +4,7 @@ Usage: python3 -I tools/build_site.py <research_root>
 Each block is optional: a missing file leaves the block as null or {}.
 LEARN and ODDS merge every matching file so new rounds only add files.
 """
-import json, sys, pathlib, subprocess
+import json, sys, pathlib, subprocess, datetime, re
 
 root = pathlib.Path(sys.argv[1])
 # the quarter log is rebuilt on every site build, so new work lands in its quarter by itself
@@ -72,3 +72,24 @@ for marker, rel in (("LANDSCAPE_CSS", "site/landscape.css"), ("LANDSCAPE_ENGINE"
     s = s[:i] + a + "\n" + body + "\n" + s[j:]
     print(f"{marker}: {len(body)} characters")
 page.write_text(s)
+
+# The six header figures are typed by hand, so the build warns when they fall behind.
+# The header once kept November figures for a month after the Fed moved (REQ-027).
+today = datetime.datetime.now(datetime.timezone.utc).date()
+m = re.search(r"Facts as of <b>(\d{4}-\d{2}-\d{2})</b>", s)
+if m:
+    asof = datetime.date.fromisoformat(m.group(1))
+    if (today - asof).days > 21:
+        print(f"WARNING header: facts as of {asof}, {(today - asof).days} days old. Refresh the six figures from the Desk's newest cards")
+    n = re.search(r"Next refresh <b>FOMC (\d{2})-(\d{2})</b>", s)
+    if n:
+        due = datetime.date(asof.year, int(n.group(1)), int(n.group(2)))
+        if due < asof:
+            due = due.replace(year=due.year + 1)
+        if today > due:
+            print(f"WARNING header: the next refresh date ({due}) has passed")
+odds = ((load("quarters.json") or {}).get("odds_now") or {}).get("H0", {})
+for label, key in (("Dollar road, 2028", "S1"), ("Reset risk, 2028", "S4")):
+    h = re.search(re.escape(label) + r"</dt><dd>(\d+)%</dd>", s)
+    if h and key in odds and int(h.group(1)) != odds[key]:
+        print(f"WARNING header: {label} shows {h.group(1)}% but the Desk's odds are {odds[key]}% (round3/scen.json)")

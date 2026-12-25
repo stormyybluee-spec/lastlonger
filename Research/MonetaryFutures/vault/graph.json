@@ -230,6 +230,12 @@
 "file": "landscape/STORY_2026Q4_GOV.md"
 },
 {
+"id": "page-header",
+"type": "round",
+"text": "The six header figures at the top of the page, refreshed from the Desk's newest cards and Vault price records",
+"file": "site/index.html"
+},
+{
 "id": "REQ-001",
 "type": "request",
 "text": "Level 3 chapter 1 read-through notes. Asks: Feedback on Level 3: first three questions answered well, go deeper on the rest. Left out: Pre-vault: the exact follow-ups were tracked only in PLAN.md round log entries for Rounds 12 and 13",
@@ -543,6 +549,17 @@
 "left_out": [
 "One seat, run by the main loop or by one helper, not a team of agents. One strong seat with a budget is easier to check, and more can be added if three rounds show the need",
 "The wake score and the budgets are starting settings. They are reviewed after three rounds, and any change goes to the owner"
+]
+},
+{
+"id": "REQ-027",
+"type": "request",
+"text": "Refresh the six header figures from the Desk's own cards. Asks: Refresh the six figures at the top of the page from the Desk's own cards. Left out: Net interest stays at the 12 months to October 2026, the newest yearly figure on a Desk card. A figure for the 12 months to November needs a new card, which the next round can add from the November Treasury statement already in round33/records",
+"file": "vault/requests/REQ-027.md",
+"date": "2026-12-25",
+"status": "done",
+"left_out": [
+"Net interest stays at the 12 months to October 2026, the newest yearly figure on a Desk card. A figure for the 12 months to November needs a new card, which the next round can add from the November Treasury statement already in round33/records"
 ]
 },
 {
@@ -35289,6 +35306,14 @@
 "plan_version": "6.2"
 },
 {
+"id": "D-HDR-01",
+"type": "decision",
+"text": "The six header figures come from the Desk's newest cards and Vault price records: US debt $40.87T (R33B-19), the 10-year yield 5.02% (P28-032), Fed funds 4.00 to 4.25% (R24B-18, R30C-11), net interest $1,064.0B for the year to October (R20B-02) and the scenario odds 76 and 15 (round3/scen.json). Each figure carries its source and date, and the site build warns when the header is over 21 days old, past its next refresh date, or out of line with the odds file. Why: The header still showed facts from 26 November, including the Fed funds range from before the 9 December rise, and nothing flagged it. A figure on the page must trace to a dated Desk record, so net interest keeps the newest yearly card rather than a new sum that no card holds",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-25",
+"plan_version": "6.2"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -61857,6 +61882,26 @@
 "from": "D-V62-03",
 "rel": "used",
 "to": "REQ-026"
+},
+{
+"from": "D-HDR-01",
+"rel": "in",
+"to": "page-header"
+},
+{
+"from": "D-HDR-01",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-HDR-01",
+"rel": "relied_on",
+"to": "R-PRICE-DIET"
+},
+{
+"from": "D-HDR-01",
+"rel": "used",
+"to": "REQ-027"
 },
 {
 "from": "REQ-008",

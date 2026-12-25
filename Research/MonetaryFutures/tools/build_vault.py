@@ -57,6 +57,8 @@ for lid, title, rel in (("landscape-2", "Landscape version 2: the whole 2026 Q4 
                         ("landscape-3", "Landscape version 3: the 2026 Q4 evidence in three views (government, business, retail) on the same twelve themes", "landscape/STORY_2026Q4_GOV.md")):
     if (root / rel).exists():
         node(lid, "round", title, rel)
+# the six figures at the top of the page, refreshed from Desk records between rounds (REQ-027)
+node("page-header", "round", "The six header figures at the top of the page, refreshed from the Desk's newest cards and Vault price records", "site/index.html")
 
 # requests
 reqs = json.loads((V / "requests" / "index.json").read_text(encoding="utf-8"))
@@ -136,7 +138,7 @@ for r, why in (("round19", "Level 3 chapter, the gate"), ("round22", "Level 3 ch
 decisions = [json.loads(l) for l in (V / "decisions.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
 for d in decisions:
     node(d["id"], "decision", d["decision"] + ". Why: " + d["why"], "vault/decisions.jsonl", date=d["date"], plan_version=d["plan_version"])
-    rnd = str(d["round"]) if str(d["round"]).startswith(("round", "plan-", "landscape-")) else "round" + str(d["round"])
+    rnd = str(d["round"]) if str(d["round"]).startswith(("round", "plan-", "landscape-", "page-")) else "round" + str(d["round"])
     if rnd.startswith("plan-") and rnd not in nodes:
         node(rnd, "plan_version", f"Plan upgrade to version {rnd[5:]} (PLAN.md round log)", "PLAN.md")
     link(d["id"], "in", rnd)
