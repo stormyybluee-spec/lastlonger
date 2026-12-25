@@ -499,10 +499,29 @@
   "rounds": [],
   "landed": "Plan version 6.1 on 25 December 2026, a trial (PLAN section 8.9): an odds protocol with a blind number first, distributions for thresholds on a number, a belief record with small dated updates and failure paths near the edges, and a Creative seat with two passes (C1 questions and leads before collection, C2 tests of the sources' own logic before the court), an operator deck of 14 and a lens deck of 5. Study: engine/STUDY_2026-12-25.md (30 texts). Diagnosis: engine/scorecards/FORECAST_2026-12-25.md and tools/forecast_diag.py. Checkers: tools/check_creative.py and tools/check_beliefs.py. Cards: engine/ROLES.md (Version 6.1). Pilot 1 (engine/pilots/2026-12-25/): 38 creative items, 11 tested, 9 found or upheld, three errors in the Landscape fixed in ten lines, 20 blind numbers, 9 trial updates in vault/beliefs.json. Six rules proposed in vault/rules.json. Decisions D-V61-01 to D-V61-03",
   "left_out": [
-   "The six proposed rules wait for the owner's yes, so they are not in force",
+   "The six rules were proposed as a trial and adopted the same day on the owner's yes (REQ-026)",
    "27 creative leads are left open for later rounds",
    "Card R30-11 and the odds on card R4-12 wait for the next Desk round",
    "P21-03 and P32-13 keep their numbers until the Desk reads the records the blind file cites"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "REQ-026",
+  "date": "2026-12-25",
+  "title": "Adopt the six version 6.1 rules, and add a curiosity seat that wakes during collection and searches other fields",
+  "asks": [
+   "Adopt the six rules proposed in version 6.1",
+   "Add a fourth part to the list of what version 6.1 added: one agent, or more, with the strongest creative mind, that watches the Desk's searching, collecting and reasoning and follows its own curiosity on side questions",
+   "The seat should not act all the time. It should first meet set conditions that move it from watching to asking forward-looking questions",
+   "Those questions should lead it to search sources and data from other fields to answer its curiosity",
+   "If what it finds fits the stack, add it in. If not, list it in the Desk's evidence"
+  ],
+  "rounds": [],
+  "landed": "Plan version 6.2 on 25 December 2026. The six version 6.1 rules are in force with eight new round gate checks (PLAN 8.9.8). A curiosity seat (PLAN 8.10, rule R-CURIOSITY) watches at checkpoints, wakes only past a score of 3 with two gates, asks forward questions and probes other fields. New: tools/curiosity_watch.py, tools/check_curiosity.py, the log vault/curiosity.json and Curiosity notes on the Desk page under Evidence. Pilot: 3 probes, P24-12 moved from 42 to 52, P33-06 from 30 to 22, and three side notes",
+  "left_out": [
+   "One seat, run by the main loop or by one helper, not a team of agents. One strong seat with a budget is easier to check, and more can be added if three rounds show the need",
+   "The wake score and the budgets are starting settings. They are reviewed after three rounds, and any change goes to the owner"
   ],
   "status": "done"
  }

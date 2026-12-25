@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check blind estimate files and the belief registry (PLAN 8.9.2, version 6.1 trial, REQ-025).
+"""Check blind estimate files and the belief registry (PLAN 8.9.2, version 6.1, REQ-025, in force since REQ-026).
 
 Usage:
   python3 -I tools/check_beliefs.py <blind file> --blind [--root <repo root>]
@@ -13,7 +13,7 @@ or 25 or less), against, moves_it (list of {what, when}), sources (links) and ex
 
 The belief registry (vault/beliefs.json) is {"version": 1, "items": {id: {"blind": [...],
 "updates": [...], "state": {...}}}}. Registered predictions are never edited: a later
-number is a dated row here (R-BELIEF-RECORD, proposed).
+number is a dated row here (R-BELIEF-RECORD).
 
 The checker never prints the Desk's own numbers, so a blind estimator can run it.
 Exit 1 when any FAIL is found.

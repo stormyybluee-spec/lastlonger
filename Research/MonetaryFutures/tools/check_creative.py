@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check a creative seat file (PLAN 8.9.3, version 6.1 trial, REQ-025).
+"""Check a creative seat file (PLAN 8.9.3, version 6.1, REQ-025, in force since REQ-026).
 
 Usage: python3 -I tools/check_creative.py <file> [--root <repo root>]
 

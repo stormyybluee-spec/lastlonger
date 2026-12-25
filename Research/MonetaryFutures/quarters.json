@@ -273,6 +273,13 @@
      "title": "Raise forecast accuracy as far as sound methods allow, study world-class and unorthodox experts, and add a creative seat to the intelligence stack",
      "status": "done",
      "landed": "Plan version 6.1 on 25 December 2026, a trial (PLAN section 8.9): an odds protocol with a blind number first, distributions for thresholds on a number, a belief record with small dated updates and failure paths near the edges, and a Creative seat with two passes (C1 questions and leads before collection, C2 tests of the sources' own logic before the court), an operator deck of 14 and a lens deck of 5. Study: engine/STUDY_2026-12-25.md (30 texts). Diagnosis: engine/scorecards/FORECAST_2026-12-25.md and tools/forecast_diag.py. Checkers: tools/check_creative.py and tools/check_beliefs.py. Cards: engine/ROLES.md (Version 6.1). Pilot 1 (engine/pilots/2026-12-25/): 38 creative items, 11 tested, 9 found or upheld, three errors in the Landscape fixed in ten lines, 20 blind numbers, 9 trial updates in vault/beliefs.json. Six rules proposed in vault/rules.json. Decisions D-V61-01 to D-V61-03"
+    },
+    {
+     "date": "2026-12-25",
+     "id": "REQ-026",
+     "title": "Adopt the six version 6.1 rules, and add a curiosity seat that wakes during collection and searches other fields",
+     "status": "done",
+     "landed": "Plan version 6.2 on 25 December 2026. The six version 6.1 rules are in force with eight new round gate checks (PLAN 8.9.8). A curiosity seat (PLAN 8.10, rule R-CURIOSITY) watches at checkpoints, wakes only past a score of 3 with two gates, asks forward questions and probes other fields. New: tools/curiosity_watch.py, tools/check_curiosity.py, the log vault/curiosity.json and Curiosity notes on the Desk page under Evidence. Pilot: 3 probes, P24-12 moved from 42 to 52, P33-06 from 30 to 22, and three side notes"
     }
    ],
    "outputs": [
@@ -793,6 +800,16 @@
      "area": "Plan",
      "title": "Plan upgrade to version 6.1: sharper odds and a creative seat, a trial with a live pilot (REQ-025)",
      "summary": "The Desk diagnosed its 70 scored predictions (honest odds, but too little separation, too timid near the edges, weakest on data releases, no number ever updated), studied 30 texts on forecasting, creativity and unorthodox money thinking, and wrote version...",
+     "round": null,
+     "link": "#plan"
+    },
+    {
+     "date": "2026-12-25",
+     "end": "2026-12-25",
+     "kind": "Rule change",
+     "area": "Plan",
+     "title": "Plan upgrade to version 6.2: the six 6.1 rules adopted and a curiosity seat (REQ-026)",
+     "summary": "The owner said yes to the six version 6.1 rules and asked for a seat with the strongest creative mind that watches the Desk while it collects and reasons, acts only after set conditions are met, asks forward-looking questions and looks for sources in other...",
      "round": null,
      "link": "#plan"
     }

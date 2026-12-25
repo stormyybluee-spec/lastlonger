@@ -72,7 +72,7 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 
 ## 2026 Q4 (October to December 2026)
 
-Requests in: 25. Rounds and updates out: 52. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
+Requests in: 26. Rounds and updates out: 53. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
 
 ### Inputs
 
@@ -103,6 +103,7 @@ Requests in: 25. Rounds and updates out: 52. Predictions scored: 70, Brier 0.131
 | 2026-12-24 | REQ-023 | A new Landscape: the whole 2026 Q4 evidence stack retold as one long story, in the owner's visual taste | done |
 | 2026-12-25 | REQ-024 | The Landscape in three tiers: the government view, the business view and the retail view, with longer sections | done |
 | 2026-12-25 | REQ-025 | Raise forecast accuracy as far as sound methods allow, study world-class and unorthodox experts, and add a creative seat to the intelligence stack | done |
+| 2026-12-25 | REQ-026 | Adopt the six version 6.1 rules, and add a curiosity seat that wakes during collection and searches other fields | done |
 
 ### Outputs
 
@@ -160,6 +161,7 @@ Requests in: 25. Rounds and updates out: 52. Predictions scored: 70, Brier 0.131
 | 2026-12-24 | Round (Desk) | Round 34: The time-stamping pioneer, checked: chains of records, Bitcoin as money, energy money, jobs and deepfakes | The owner sent a long video interview with Scott Stornetta, co-author with Stuart Haber of the 1991 time-stamping paper that Bitcoin's white paper cites, and asked the Desk to find related records and check the claims. |
 | 2026-12-25 | Update (Landscape) | Landscape version 3: the 2026 Q4 evidence in three views, government, business and retail | The owner asked to organize the Landscape in three tiers, read from the top as the government view, the business view and the retail view, and to make the summarized story longer, in 12 sections. |
 | 2026-12-25 | Rule change (Plan) | Plan upgrade to version 6.1: sharper odds and a creative seat, a trial with a live pilot (REQ-025) | The Desk diagnosed its 70 scored predictions (honest odds, but too little separation, too timid near the edges, weakest on data releases, no number ever updated), studied 30 texts on forecasting, creativity and unorthodox money thinking, and wrote version... |
+| 2026-12-25 | Rule change (Plan) | Plan upgrade to version 6.2: the six 6.1 rules adopted and a curiosity seat (REQ-026) | The owner said yes to the six version 6.1 rules and asked for a seat with the strongest creative mind that watches the Desk while it collects and reasons, acts only after set conditions are met, asks forward-looking questions and looks for sources in other... |
 
 ### Predictions due
 

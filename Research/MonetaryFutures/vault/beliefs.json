@@ -137,13 +137,31 @@
       "https://www.cbr.ru/scripts/xml_metall.asp",
       "https://www.cbr.ru/scripts/XML_dynamic.asp"
      ]
+    },
+    {
+     "date": "2026-12-25",
+     "p": 22,
+     "factor": 0.66,
+     "why": "Curiosity probe CU-003 read the records behind the Desk's open question. The ministry is buying, not selling: 176.5 billion roubles of currency and gold from 7 December to 14 January, after 312.63 billion in November (its notice, as reported on 3 December). Purchases do not reach the fund's ready money within the month: the end-November holdings priced at end-October Bank of Russia rates give 3,567.5 billion, within 11 billion of the ministry's 3,578.5 for end-October. On 9 December the ministry sold 1.5 trillion roubles of bonds in one day and met its borrowing plan for the year, so a year-end draw for the deficit is less likely. YES now rests mostly on prices: the yuan and gold must lose about 2.0% in roubles by the rates for 31 December, which the basket did in 10 of 56 four-day windows since October.",
+     "sources": [
+      "https://ru.themoscowtimes.com/2026/12/03/minfin-i-cbr-vdvoe-sokratyat-pokupki-valyuty-v-dekabre-do-7-42-mlrd-r-v-den-a813520",
+      "https://ru.themoscowtimes.com/2026/12/09/fakticheskoe-pechatanie-deneg-minfin-pri-pomoshchi-cb-vzyal-v-dolg-dlya-a813992",
+      "https://minfin.gov.ru/common/upload/library/2026/12/main/Dannye_20261201.xlsx",
+      "https://www.cbr.ru/scripts/XML_dynamic.asp?date_req1=01/10/2026&date_req2=24/12/2026&VAL_NM_RQ=R01375"
+     ]
     }
    ],
    "state": {
-    "for": [],
-    "against": [],
+    "for": [
+     "A fall of about 2.0% in the rouble value of the fund's yuan and gold by the rates for 31 December",
+     "A year-end placement of ready money into other assets"
+    ],
+    "against": [
+     "The ministry is buying, not selling, from 7 December to 14 January, and purchases do not reach the ready money within the month (CU-003)",
+     "The year's borrowing plan was met on 9 December, so a deficit draw is less needed (CU-003)"
+    ],
     "open": [
-     "The ministry's December operations and the rates set on 31 December"
+     "The Bank of Russia rates in force on 31 December, and any December placement shown in the ministry's January file"
     ],
     "next_review": "2027-01-05"
    }
@@ -367,15 +385,31 @@
      "sources": [
       "https://www.eia.gov/dnav/pet/hist/RBRTED.htm"
      ]
+    },
+    {
+     "date": "2026-12-25",
+     "p": 52,
+     "factor": 1.5,
+     "why": "Curiosity probe CU-002 measured the volatility the Desk lacked. Brent's daily moves since 1 September give about 72% a year (EIA spot price on FRED), and options on oil price about 38% (CBOE crude oil volatility index, 23 December). Brent was 93.05 dollars on 22 December after an 8.1% jump on 17 December, and reached 135.51 in the autumn. With 68 trading days to 31 March, a barrier at 100 dollars checked on daily settles gives 46 to 61 at 35% to 38% volatility, for a front month between 90 and 93 dollars, the lower end when monthly rolls in backwardation pull the path down. The Desk moves to 52, near the middle. It does not use the higher realised figure, because options price the months ahead.",
+     "sources": [
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd=2026-01-01",
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=OVXCLS&cosd=2026-01-01"
+     ]
     }
    ],
    "state": {
-    "for": [],
-    "against": [],
-    "open": [
-     "Measure Brent's realised volatility since September at the next oil round"
+    "for": [
+     "Options price about 38% volatility, and realised volatility since September is about 72% (CU-002)",
+     "Brent reached 135.51 dollars in the autumn and jumped 8.1% on 17 December (CU-002)"
     ],
-    "next_review": "2027-01-25"
+    "against": [
+     "The front month sits below spot when the curve is in backwardation, and each roll moves to a cheaper month (CU-002)",
+     "The volatility index is built from options on a fund that tracks US crude, so Brent's own figure may be a little lower (CU-002)"
+    ],
+    "open": [
+     "The ICE front-month settle, which the Desk has not read (spot was 93.05 dollars on 22 December)"
+    ],
+    "next_review": "2027-01-15"
    }
   },
   "P28-01": {

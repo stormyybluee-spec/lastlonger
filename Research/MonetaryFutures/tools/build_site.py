@@ -52,6 +52,8 @@ blocks = [
     ("LANDSCAPE_DATA", "LANDSCAPE", load("site/landscape.json")),
     ("LANDSCAPE_V1_DATA", "LANDSCAPE_V1", load("site/landscape_v1.json")),
     ("QUARTERS_DATA", "QUARTERS", load("quarters.json")),
+    # the curiosity seat's runs (PLAN 8.10): side notes, finds added to the stack and open questions, shown under Evidence
+    ("CURIOSITY_DATA", "CURIOSITY", load("vault/curiosity.json")),
 ]
 for marker, name, data in blocks:
     a, b = f"/* {marker}_START */", f"/* {marker}_END */"

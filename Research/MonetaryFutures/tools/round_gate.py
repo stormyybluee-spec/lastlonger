@@ -20,6 +20,7 @@ ROUND.json fields
   local_languages: languages of actors who do not publish in English (an empty list when there are none)
   resolution_pass: one line saying when the tools/early_yes.py leads were checked and what was scored
   disagree_none_found: only when fewer than two reasoned market disagreements exist (R-DISAGREE). Say why
+  tier: "light", "standard" or "full" (standard when absent). Light rounds skip the creative and curiosity checks
   waivers: [{"check": "<check id>", "reason": "..."}]. A waiver is shown next to the failed check, never hidden
   measured, gate_result: written by --record
 """
@@ -291,6 +292,126 @@ if heads:
     entry = plan[i:j]
 res("plan-log", any(l.startswith("Summary:") for l in entry),
     "dated entry with a Summary line" if entry else f'no "### Round {N} (YYYY-MM-DD)" entry in PLAN.md section 10')
+
+# ---------- 13b. the version 6.1 rules (in force since 25 December 2026, REQ-026) and the curiosity seat (PLAN 8.9.8, 8.10)
+ADOPT = "2026-12-25T11:51:54Z"  # the owner's yes. Rounds opened before it are shown as N/A
+NEWCHECKS = ["blind-first", "distribution", "edge-check", "belief-records", "belief-reviews", "creative", "shadow-recal", "curiosity"]
+if str(M.get("started", "")) < ADOPT:
+    for c in NEWCHECKS:
+        res(c, True, "round opened before the curiosity seat (R-CURIOSITY) took force on 25 December 2026" if c == "curiosity"
+            else "round opened before the version 6.1 rules were adopted on 25 December 2026", na=True)
+else:
+    def days(a, b):
+        return (datetime.date.fromisoformat(b) - datetime.date.fromisoformat(a)).days
+
+    bf = root / "vault/beliefs.json"
+    B = json.loads(bf.read_text(encoding="utf-8")).get("items", {}) if bf.exists() else {}
+    end = str(M.get("ended") or NOW)[:10]
+    Ps = P or []
+    allp = {}
+    for f in sorted(root.glob("round*/prereg.json")):
+        for q in json.loads(f.read_text(encoding="utf-8")):
+            allp[q["id"]] = q
+    tier = str(M.get("tier", "standard")).lower()
+
+    # R-BLIND-FIRST: a blind row for every new prediction, dated by the round's end, from a blind file that passes its checker
+    missing, late, files, bad, blind_items = [], [], set(), [], {}
+    for p in Ps:
+        rows = B.get(p["id"], {}).get("blind", [])
+        if not rows:
+            missing.append(p["id"])
+            continue
+        if min(str(r.get("date", "9999")) for r in rows) > end:
+            late.append(p["id"])
+        files |= {str(r.get("file", "")) for r in rows if r.get("file")}
+    for f in sorted(files):
+        fp = root / f
+        if not fp.exists():
+            bad.append(f"{f} missing")
+            continue
+        if run(root / "tools/check_beliefs.py", fp, "--blind", "--root", root).returncode != 0:
+            bad.append(f"{f} fails tools/check_beliefs.py")
+        try:
+            for it in json.loads(fp.read_text(encoding="utf-8")).get("items", []):
+                blind_items[it.get("id")] = it
+        except (ValueError, AttributeError):
+            bad.append(f"{f} unreadable")
+    res("blind-first", bool(Ps) and not missing and not late and not bad,
+        f"{len(Ps)} predictions" + (f", no blind row: {', '.join(missing[:8])}" if missing else "")
+        + (f", blind row dated after the round: {', '.join(late[:8])}" if late else "") + (f", {'. '.join(bad[:4])}" if bad else "")
+        + ("" if missing or late or bad else ", each with a blind number written first"), na=not Ps)
+
+    # R-DISTRIBUTION: a threshold on a number carries a distribution in prereg.json or in its blind file
+    THR = re.compile(r"\b(at least|or more|or less|below|above|higher than|lower than|stronger than|weaker than|settles?|reaches|exceeds?|under|over)\b", re.I)  # as in tools/check_beliefs.py
+    need = [p for p in Ps if THR.search(str(p.get("event", ""))) and re.search(r"\d", str(p.get("event", "")))]
+    nodist = [p["id"] for p in need if not (isinstance(p.get("distribution"), dict) or isinstance(blind_items.get(p["id"], {}).get("distribution"), dict))]
+    res("distribution", not nodist,
+        (f"{len(need)} thresholds on a number, " + (f"no distribution: {', '.join(nodist[:8])}" if nodist else "each with a distribution")) if need
+        else "no threshold on a number this round", na=not need)
+
+    # R-EDGE-CHECK: a final number at 75 or above, or 25 or below, lists failure paths whose chances add up to the miss chance
+    edge = [p for p in Ps if isinstance(p.get("desk"), (int, float)) and (p["desk"] >= 75 or p["desk"] <= 25)]
+    eprob = []
+    for p in edge:
+        fl = p.get("failure_paths")
+        if not (isinstance(fl, list) and fl and all(isinstance(x, dict) and str(x.get("path", "")).strip() and isinstance(x.get("chance"), (int, float)) for x in fl)):
+            eprob.append(f"{p['id']} has no failure_paths")
+            continue
+        want = 100 - p["desk"] if p["desk"] >= 75 else p["desk"]
+        got = sum(x["chance"] for x in fl)
+        if abs(got - want) > 5:
+            eprob.append(f"{p['id']} paths add to {got:g}, its number implies {want:g}")
+    res("edge-check", not eprob, (f"{len(edge)} calls at 75 or above or 25 or below, " + ("problems: " + ", ".join(eprob[:6]) if eprob else "each with failure paths that add up")) if edge
+        else "no call near the edges this round", na=not edge)
+
+    # R-BELIEF-RECORD: the round's predictions due within 120 days have a record, and no open record is more than 7 days past its review
+    soon = [p for p in Ps if p.get("status") == "open" and days(end, str(p["date"])) <= 120]
+    norec = [p["id"] for p in soon if not isinstance(B.get(p["id"], {}).get("state"), dict)]
+    backlog = [q["id"] for q in allp.values() if q.get("status") == "open" and 0 <= days(end, str(q["date"])) <= 120 and q["id"] not in B]
+    res("belief-records", not norec, f"{len(soon)} of this round's predictions are due within 120 days"
+        + (f", no belief record: {', '.join(norec[:8])}" if norec else ", each with a belief record")
+        + f". Desk-wide, {len(backlog)} open predictions due within 120 days still have no record, cleared at their next review", na=not soon)
+    overdue = []
+    for pid, rec in B.items():
+        q, nr = allp.get(pid), (rec.get("state") or {}).get("next_review")
+        if q and q.get("status") == "open" and str(q["date"]) >= end and nr and re.match(r"\d{4}-\d\d-\d\d$", nr) and days(nr, end) > 7:
+            overdue.append(f"{pid} (due for review {nr})")
+    res("belief-reviews", not overdue, f"{len(B)} belief records, " + (f"{len(overdue)} more than 7 days past their review: {', '.join(overdue[:8])}" if overdue else "none more than 7 days past its review"))
+
+    # R-CREATIVE-SEAT: C1 and C2 in Standard and Full rounds, checked, and a "Creative seat:" line in the log entry
+    cf = rdir / f"CREATIVE_R{N}.json"
+    if tier == "light":
+        res("creative", True, "Light round: the Creative seat is not required", na=True)
+    elif not cf.exists():
+        res("creative", False, f"{cf.name} missing (pass C1 before collection, pass C2 before the court)")
+    else:
+        cc = run(root / "tools/check_creative.py", cf)
+        cm = re.search(r"\((\d+) in C1, (\d+) in C2\)", cc.stdout)
+        logged = any(l.startswith("Creative seat:") for l in entry)
+        okc = cc.returncode == 0 and bool(cm) and int(cm.group(1)) > 0 and int(cm.group(2)) > 0 and logged
+        res("creative", okc, (f"{cm.group(1)} items in C1, {cm.group(2)} in C2" if cm else "no item count")
+            + (", tools/check_creative.py passes" if cc.returncode == 0 else ", tools/check_creative.py fails")
+            + ("" if logged else ', no "Creative seat:" line in the log entry'))
+
+    # R-SHADOW-RECAL: a forecast diagnosis dated inside the round, with its shadow recalibration
+    sd = str(M.get("started", ""))[:10]
+    diag = [f.name for f in (root / "engine/scorecards").glob("FORECAST_*.md")
+            if sd <= f.stem[9:] <= end and "shadow" in f.read_text(encoding="utf-8").lower()]
+    res("shadow-recal", bool(diag), ", ".join(diag) if diag else "run python3 -I tools/forecast_diag.py . --out engine/scorecards/FORECAST_<date>.md during the round")
+
+    # R-CURIOSITY (version 6.2): a curiosity run for the round, at least two checkpoints, and a clean check
+    cu = root / "vault/curiosity.json"
+    runs = [r for r in json.loads(cu.read_text(encoding="utf-8")).get("runs", []) if str(r.get("round")) == str(N)] if cu.exists() else []
+    if tier == "light":
+        res("curiosity", True, "Light round: the curiosity seat is not required", na=True)
+    elif not runs:
+        res("curiosity", False, "no run for this round in vault/curiosity.json (observe at each checkpoint, probe only when the trigger fires)")
+    else:
+        ck = run(root / "tools/check_curiosity.py", cu, "--round", N)
+        cps = sum(len(r.get("checkpoints", [])) for r in runs)
+        prb = sum(len(r.get("probes", [])) for r in runs)
+        last = (ck.stdout.strip().splitlines() or [""])[-1][:200]
+        res("curiosity", ck.returncode == 0 and cps >= 2, f"{cps} checkpoints, {prb} probes, " + ("tools/check_curiosity.py passes" if ck.returncode == 0 else "tools/check_curiosity.py fails: " + last))
 
 # ---------- 14. Vault (0 re-check flags, 0 warnings)
 vb = run(root / "tools/build_vault.py", root)

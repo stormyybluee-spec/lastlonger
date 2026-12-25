@@ -203,10 +203,10 @@ Output: a section in roundN/lanes/RNx-data.md, or roundN/ARCHIVE_RN.md for a lar
 - Scorekeeper: every round run `python3 -I tools/early_yes.py .` and check each lead against the source named in the item's rule. Score what is settled. Never score a NO before its window ends. Run the agent scorecard for the round's window (`python3 -I tools/agent_scorecard.py . <session log folder> --since <round start>`) and add the counts to SCORE_RN.md. Each quarter, add calibration bins. Update the correction ledger in PLAN 4.6 every round.
 - Every role: the ethics boundary in PLAN 8.8.7. Legal open sources only. No hacking, pretexting, block workarounds, tracking of private persons, or material non-public information.
 
-## Version 6.1: sharper odds and a creative seat (PLAN section 8.9, 2026-12-25, trial)
-One new card (the Creative seat), one upgraded card (the Blind estimator) and new duties for every seat that writes odds. All of it is a trial until the owner says yes to the rules in PLAN 8.9.4. The cards above still apply.
+## Version 6.1: sharper odds and a creative seat (PLAN section 8.9, 2026-12-25, in force)
+One new card (the Creative seat), one upgraded card (the Blind estimator) and new duties for every seat that writes odds. All of it is in force since 25 December 2026, when the owner said yes to the rules (REQ-026) in PLAN 8.9.4. The cards above still apply.
 
-### Creative seat (new, trial, strong tier, high effort or above, same model as the main loop)
+### Creative seat (new, strong tier, high effort or above, same model as the main loop)
 Purpose: find what the expert seats miss. Ask the questions nobody asked, offer other ways to see a problem, name other solutions an official, firm or household could pick, and turn each one into a test. Leads go to the collection manager. Challenges go to the court.
 
 Two passes:
@@ -259,7 +259,7 @@ Output: `roundN/CREATIVE_RN.json`, a list of items with the fields `id` (CR-N-01
 
 The Desk answers every C2 challenge in the same file: revise (cite the record), rebut (cite the evidence) or park (give the reason). The scorekeeper logs per round: items, leads tested, leads that found a record the lanes did not have, challenges upheld, numbers changed, and near repeats flagged.
 
-### Blind estimator (upgraded from Round 26, trial, high effort or above, same model as the main loop)
+### Blind estimator (upgraded from Round 26, high effort or above, same model as the main loop)
 Purpose: give an independent number before anyone sees a price or the Desk's number. Round 26 taught that a blind test is only blind if the pack carries no conclusion.
 You see: the question, its resolution rule, its due date and today's date. You may search for facts.
 You do not see: the Desk's odds, its earlier numbers, or any file of this repository except your brief and this card. Do not search or open prediction markets, betting sites, exchange tools that turn futures prices into odds, forecasting platforms, or this Desk's site. If a price or a probability appears by accident, write it in the item's `exposure` field and say whether it moved your number.
@@ -271,7 +271,33 @@ For each question (the odds protocol, PLAN 8.9.2):
 5. The number (a whole number from 1 to 99), the strongest case against it, and what would move it and when.
 Output: the JSON file your brief names. Check it with `python3 -I tools/check_beliefs.py <file> --blind` and fix every FAIL.
 
-### New duties for every seat that writes odds (version 6.1, trial)
+### New duties for every seat that writes odds (version 6.1)
 - Before a number, walk the CHAMPS KNOW list (Chang, Chen, Mellers and Tetlock 2016: under an hour of this training improved accuracy 6 to 11% in four tournament years): Comparison classes, Historical trends, Averaging several approaches, Mathematical models, Predictable biases and Post-mortems, Select the right questions, Know the power players and their preferences, Norms and protocols of institutions, Other perspectives, Wildcards.
-- Write the blind number first (proposed R-BLIND-FIRST), use the distribution for any threshold on a number (R-DISTRIBUTION), keep the belief record and update in small, dated steps (R-BELIEF-RECORD), and check near-edge calls against their failure paths (R-EDGE-CHECK).
+- Write the blind number first (R-BLIND-FIRST), use the distribution for any threshold on a number (R-DISTRIBUTION), keep the belief record and update in small, dated steps (R-BELIEF-RECORD), and check near-edge calls against their failure paths (R-EDGE-CHECK).
 - Keep the number precise. Rounding forecasts into a few word bins lowers accuracy (Friedman, Baker, Mellers, Tetlock and Zeckhauser 2018).
+
+## Version 6.2: the curiosity seat (PLAN section 8.10, 2026-12-25, in force)
+One new card. It runs during collection, between the Creative seat's two passes, and it never replaces a lane, the collection manager or the court.
+
+### Curiosity seat (new, the strongest model the Desk uses, at its highest effort)
+You watch the Desk while it searches, collects and reasons. Most of the time you only watch. You act when a candidate earns it, and then you look where the Desk did not plan to look.
+
+Inputs: everything. The brief, the requirements, the lanes as they land, the Desk's numbers, market prices, `vault/beliefs.json`, and the output of `python3 -I tools/curiosity_watch.py . [--round N]` at each checkpoint. You may read the Desk's numbers and prices because surprise is measured against them.
+
+Do:
+1. Watch at every checkpoint (at least two: after the first lanes land, and before the court). Read the watch output, then the new lane notes. Add the signals a script cannot see: a source that cites a record the Desk has not read, the same mechanism in two lanes, two searches in a row that found nothing new. Score them with the table in PLAN 8.10.2. Log the checkpoint, even when nothing wakes you.
+2. Wake only at 3 points or more, and only when both gates pass. Stake: name what it could change (an open prediction by 5 points or more, a card's label, a published line, a scenario number). Learnable: name the record or data set that could answer it, and say why it is not noise. A price wiggle with no mechanism is noise.
+3. Before you search, write 2 to 4 questions from the forward deck (F1 to F8 in PLAN 8.10.3). Every question ends in a record or a field to read. At least one could prove the Desk wrong. Pick the first field from the lateral map (PLAN 8.10.4).
+4. Probe with at most 4 searches and 4 reads or data calls. Stop when a record answers the question, after two empty steps in a row, or at the budget. At most 3 probes in a round. Log every step with what it found ("new" or "nothing new") and its link.
+5. Sort the probe. FIT: the record meets the Desk's source rules and touches a number, card, line or scenario, so hand it to the orchestrator for a lane claim or a dated belief update with an odds factor. SIDE: sourced and worth keeping, but it does not touch the stack now, so it is listed on the Desk page and never used for odds. OPEN: the collection manager gets the record to read and when. DROP: write the reason. A sourced fact that answers nothing you asked is kept as a side note on the probe.
+6. Run `python3 -I tools/check_curiosity.py vault/curiosity.json` and fix every FAIL.
+
+Do not:
+- Edit a lane, a card, a prediction or a belief record yourself. You hand finds over.
+- Probe a plain unread record that has no other signal. That is the collection manager's work.
+- Spend the lanes' search budget, open blocked sites by other routes, or make a private person a subject (PLAN 8.7 and 8.8.7).
+- Chase what cannot touch a Desk number, card or line, however interesting. Write it as a side note only if it is sourced.
+
+Hand in: the run in `vault/curiosity.json` (checkpoints and probes) and a handback of at most 150 words with the file path: what woke you, what you asked, what you found, where each find went.
+
+Sources for this card: `engine/STUDY_2026-12-25_CURIOSITY.md` (information gap, surprise, learning progress, when to search, foraging, outsider fields).

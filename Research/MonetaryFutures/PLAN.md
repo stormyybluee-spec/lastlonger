@@ -1,6 +1,6 @@
 # Monetary Futures Intelligence Core: Master Plan
 
-Version 6.1. Last updated 2026-12-25. Version 6.1, "sharper odds and a creative seat", is a trial (section 8.9): a blind number before any market price, distributions for thresholds on a number, a belief record with small dated updates, failure paths for calls near the edges, and a Creative seat that asks questions, offers other solutions and tests sources by their own logic. Its six rules are proposed and wait for the owner's yes. Version 6.0, "deep collection", upgrades how agents find, check and prove information (section 8.8), after a study of expert methods and a review of the Desk's own agents (engine/scorecards/AGENTS_2026-12-24.md). It adds three agents (Collection manager, Language lane, Archivist), upgrades seven, keeps eleven, adds 14 rules, a reach map of primary data sources and three tools. The old and new stack are listed side by side in section 8.8.1. The full list of what changed from version 5.4 is in the round log under "Plan upgrade to version 6.0". Earlier versions, kept for the record: Version 5.4. Last updated 2026-12-23. Version 5.4 adds a rule for blocked sources (section 8.7): when a site or a PDF refuses an AI tool, try a real browser, then a browser on the owner's computer, then ask the owner for the file, and keep a waiting list in the Vault. The full list of what changed from version 5.3 is in the round log under "Plan upgrade to version 5.4". Earlier versions, kept for the record: Version 5.3. Last updated 2026-12-23. Version 5.3 adds the Vault (section 8.6), the background store of the Intelligence stack: every owner request and every pasted source kept whole, a price table that holds the venue record so the Desk can stay light, court decisions stamped with the rules they relied on, a rule registry with dates, a link graph, a sweep that flags old decisions when a rule changes, and two tools to build and ask it. It also adds the speech-claim grading scale (engine/SOURCES.md). The full list of what changed from version 5.2 is in the round log under "Plan upgrade to version 5.3". Earlier versions, kept for the record: Version 5.2. Last updated 2026-12-11. Version 5.2 adds Case 4 (section 2D, the owner's fiction-to-mechanism test), five perspective and market-plumbing lenses in the intel flow (section 4.8), a standing world-events lane for every Desk round (section 6.5 and engine/ROLES.md), new footprint rows for shadow supply and trading around the clock (section 8.4), a source rule for fiction and AI search summaries (engine/SOURCES.md) and a queue of unverified leads (section 5.8). The full list of what changed from version 5.1 is in the round log under "Plan upgrade to version 5.2". Earlier versions, kept for the record: Version 5.1 adds the two-stack rule (section 1.1), the AI reading pack that lets any outside AI read and build on the site (section 8.5), and model tiers set for the owner's usual model (section 6.4b). Version 5.0 (section 2C, 4.7, 6 and 8.4) added Unseen mode, a graded way to reason past the point where documents stop, and a cost router that gives each role a model tier, moves checks into scripts and catches errors earlier. Rounds 6 to 8 added Rulebook Levels 2 and 4. Earlier status: Rounds 0 to 5 complete, plus a decoded-intent segment, a what-if lane and 23 Rulebook chapters. Version 4.0 rebuilt the backend after the owner's second test (Case 2, section 2B): the 7 moves are now a full intel flow with sourcing steps and pass tests (section 4.5), scored against known cases (section 4.6). Version 4.1 rebuilds the agent architecture around that flow (section 6): a cold framer, a librarian, standing Data, Ledger and Sweep lanes, a verifier, a blind red team, a completeness auditor, a propagator, a scorekeeper and tiers. Role prompts are in engine/ROLES.md. Run the flow on every question, above all on questions nobody on the desk knows the answer to.
+Version 6.2. Last updated 2026-12-25. Version 6.2, "the curiosity seat" (section 8.10), adds a seat that watches the Desk while it searches and reasons, wakes only when a scored test is passed, asks forward-looking questions and looks for answers in other fields. What fits goes into the stack. The rest is listed with the Desk's evidence. Version 6.1, "sharper odds and a creative seat" (section 8.9), is in force since 25 December 2026, when the owner said yes to its six rules: a blind number before any market price, distributions for thresholds on a number, a belief record with small dated updates, failure paths for calls near the edges, and a Creative seat that asks questions, offers other solutions and tests sources by their own logic. Version 6.0, "deep collection", upgrades how agents find, check and prove information (section 8.8), after a study of expert methods and a review of the Desk's own agents (engine/scorecards/AGENTS_2026-12-24.md). It adds three agents (Collection manager, Language lane, Archivist), upgrades seven, keeps eleven, adds 14 rules, a reach map of primary data sources and three tools. The old and new stack are listed side by side in section 8.8.1. The full list of what changed from version 5.4 is in the round log under "Plan upgrade to version 6.0". Earlier versions, kept for the record: Version 5.4. Last updated 2026-12-23. Version 5.4 adds a rule for blocked sources (section 8.7): when a site or a PDF refuses an AI tool, try a real browser, then a browser on the owner's computer, then ask the owner for the file, and keep a waiting list in the Vault. The full list of what changed from version 5.3 is in the round log under "Plan upgrade to version 5.4". Earlier versions, kept for the record: Version 5.3. Last updated 2026-12-23. Version 5.3 adds the Vault (section 8.6), the background store of the Intelligence stack: every owner request and every pasted source kept whole, a price table that holds the venue record so the Desk can stay light, court decisions stamped with the rules they relied on, a rule registry with dates, a link graph, a sweep that flags old decisions when a rule changes, and two tools to build and ask it. It also adds the speech-claim grading scale (engine/SOURCES.md). The full list of what changed from version 5.2 is in the round log under "Plan upgrade to version 5.3". Earlier versions, kept for the record: Version 5.2. Last updated 2026-12-11. Version 5.2 adds Case 4 (section 2D, the owner's fiction-to-mechanism test), five perspective and market-plumbing lenses in the intel flow (section 4.8), a standing world-events lane for every Desk round (section 6.5 and engine/ROLES.md), new footprint rows for shadow supply and trading around the clock (section 8.4), a source rule for fiction and AI search summaries (engine/SOURCES.md) and a queue of unverified leads (section 5.8). The full list of what changed from version 5.1 is in the round log under "Plan upgrade to version 5.2". Earlier versions, kept for the record: Version 5.1 adds the two-stack rule (section 1.1), the AI reading pack that lets any outside AI read and build on the site (section 8.5), and model tiers set for the owner's usual model (section 6.4b). Version 5.0 (section 2C, 4.7, 6 and 8.4) added Unseen mode, a graded way to reason past the point where documents stop, and a cost router that gives each role a model tier, moves checks into scripts and catches errors earlier. Rounds 6 to 8 added Rulebook Levels 2 and 4. Earlier status: Rounds 0 to 5 complete, plus a decoded-intent segment, a what-if lane and 23 Rulebook chapters. Version 4.0 rebuilt the backend after the owner's second test (Case 2, section 2B): the 7 moves are now a full intel flow with sourcing steps and pass tests (section 4.5), scored against known cases (section 4.6). Version 4.1 rebuilds the agent architecture around that flow (section 6): a cold framer, a librarian, standing Data, Ledger and Sweep lanes, a verifier, a blind red team, a completeness auditor, a propagator, a scorekeeper and tiers. Role prompts are in engine/ROLES.md. Run the flow on every question, above all on questions nobody on the desk knows the answer to.
 Live site: https://claude.ai/artifact/2QJg4KuARQPAhm6FRbKmLq (header: Intelligence (sub-pages Desk and Landscape), Rulebook, Plan). Private until the owner shares it. The Plan page sits behind a password gate (ask the owner). The gate is a courtesy screen, not security: PLAN.md is also a published file of the artifact.
 
 This file is the backend. It is written so that any future AI (or human) can pick the project up cold and continue without the original conversation. Do not over-summarize when editing it. Keep the origin case (section 2) and the owner's thesis (section 3) intact: they define what "good" looks like.
@@ -17,7 +17,8 @@ This file is the backend. It is written so that any future AI (or human) can pic
 2d. If the question involves a price shock, a supply change, sanctions or "who knew first", run the five lenses in section 4.8 (whose seat, what kind of actor, two markets, where and when the price is set, who knows first). Read Case 4 (section 2D) first. Fiction and unfetched AI search answers are hypotheses, never facts.
 2e. Before any search, read section 8.8 (deep collection, version 6.0): the reach map (`vault/reach.json`), the search protocol (8.8.3) and the proof checks (8.8.5). When a round has market-priced events, apply R-DISAGREE (8.8.6).
 2f. Open each round with `round<N>/ROUND.json` and close it with the round gate (8.8.9): `python3 -I tools/round_gate.py . --round N --record`. Fix every FAIL or waive it in writing, and copy the printed Effort line into the log entry. Helpers that check work run on the main loop's model at high effort or above (R-CHECKER-SEAT).
-2g. Before writing odds, read section 8.9 (version 6.1, a trial until the owner adopts its rules): blind number first, a distribution for any threshold on a number, the belief record in `vault/beliefs.json`, failure paths near the edges. Diagnose the record with `python3 -I tools/forecast_diag.py .`. The Creative seat (card in `engine/ROLES.md`) runs pass C1 after the brief and pass C2 before the court.
+2g. Before writing odds, read section 8.9 (version 6.1, in force since 25 December 2026): blind number first, a distribution for any threshold on a number, the belief record in `vault/beliefs.json`, failure paths near the edges. Diagnose the record with `python3 -I tools/forecast_diag.py .`. The Creative seat (card in `engine/ROLES.md`) runs pass C1 after the brief and pass C2 before the court.
+2h. During collection, run the curiosity seat (section 8.10): `python3 -I tools/curiosity_watch.py .` at each checkpoint, probe only a candidate that scores 3 or more and passes both gates, and log every run in `vault/curiosity.json` (checked by `tools/check_curiosity.py`). Side notes show on the Desk page under Evidence.
 3. Pick a tier (Quick, Standard or Full) and run the process in section 6, using the role prompts in `engine/ROLES.md`. Write lane files, debate files, a reloop file, rebuild the ledger, update the site, update section 10 (round log) of this file.
 4. Rules that never change:
    - Owner style rule: never use em-dashes or semicolons in prose written for the owner.
@@ -732,7 +733,7 @@ Version 6.0 additions. The 5.0 diagram above still runs. These boxes slot into i
  SCOREKEEPER adds the early-score sweep and the agent scorecard
 ```
 
-Version 6.1 additions (trial, section 8.9). These slot into the boxes above:
+Version 6.1 additions (in force since 25 December 2026, section 8.9). These slot into the boxes above:
 ```
  BRIEF
    |
@@ -750,6 +751,21 @@ Version 6.1 additions (trial, section 8.9). These slot into the boxes above:
    and time-averaged scores
 ```
 
+Version 6.2 additions (in force since 25 December 2026, section 8.10). These run during Wave 1 and Wave 2:
+```
+ CURIOSITY SEAT (strongest model, highest effort) watches at each checkpoint
+   |   tools/curiosity_watch.py scores every open item. No searching while it watches
+   |   score 3 or more, and the stake and learnable gates pass: it wakes
+   v
+ PROBE: 2 to 4 forward questions, then other fields
+   |   at most 3 probes a round, each with at most 4 searches and 4 reads
+   |
+   +--> FIT: into a lane or a dated belief update, under the Desk's usual rules
+   +--> SIDE: listed on the Desk page (Evidence, Curiosity notes), never used for odds
+   +--> OPEN: to the collection manager
+   +--> DROP: reason logged
+```
+
 ### 6.3 Who sees what (independence rules)
 | Agent | Sees | Must not see | Why |
 |---|---|---|---|
@@ -762,9 +778,10 @@ Version 6.1 additions (trial, section 8.9). These slot into the boxes above:
 | Examinee | One test question and PLAN section 4.5 | The engine folder, git history, the keys | A test with a visible key measures nothing |
 | Pathfinder (Unseen mode) | The brief, the answer spec, the registries, the lane claims tables | The court, the desk's earlier verdicts on the topic, other holes in progress | A hole dug toward a known verdict finds that verdict |
 | Editor | The rulings and the draft | The lanes and the red-team files | It writes what was ruled, it does not re-argue |
-| Creative seat, pass C1 (version 6.1 trial) | The brief, the answer spec, open questions (events and rules only), the registries, its decks | The Desk's odds, market prices, earlier verdicts on the topic | Ideas formed after the answer is known bend toward it |
-| Creative seat, pass C2 (version 6.1 trial) | The lane claims tables and records | The court draft | It tests the sources' own logic, not the Desk's ruling |
-| Blind estimator (version 6.1 trial) | One question, its rule, its due date, today's date, its card | The Desk's odds, market prices, betting and forecasting sites, this site, the repository | A number written after seeing the price measures the price |
+| Creative seat, pass C1 (version 6.1) | The brief, the answer spec, open questions (events and rules only), the registries, its decks | The Desk's odds, market prices, earlier verdicts on the topic | Ideas formed after the answer is known bend toward it |
+| Creative seat, pass C2 (version 6.1) | The lane claims tables and records | The court draft | It tests the sources' own logic, not the Desk's ruling |
+| Blind estimator (version 6.1) | One question, its rule, its due date, today's date, its card | The Desk's odds, market prices, betting and forecasting sites, this site, the repository | A number written after seeing the price measures the price |
+| Curiosity seat (version 6.2) | Everything: the brief, the lanes as they land, the Desk's numbers, market prices, the watch output | Nothing is hidden, but it edits no lane, card or number | Surprise is measured against the Desk's own numbers |
 
 ### 6.4 Tiers
 | Tier | When | Agents | Minimum steps |
@@ -832,13 +849,15 @@ Cost rules:
 1. Triage and intake: the owner's prompt verbatim, the Plan page proposals (section 0), the tier, Unseen mode on or off, the model tier of each role and the token budget.
 2. Cold framer with pre-mortem (FRAME_RN.md) and the librarian script (CONTEXT_RN.md), side by side.
 3. The orchestrator merges them into BRIEF_RN.md: questions, answer specs, blind spots, hidden hypotheses, lanes, budgets.
-3a. Version 6.1 (trial): the Creative seat runs pass C1 on the brief (`roundN/CREATIVE_RN.json`, checked by `tools/check_creative.py`). Its leads go to the collection manager.
+3a. Version 6.1: the Creative seat runs pass C1 on the brief (`roundN/CREATIVE_RN.json`, checked by `tools/check_creative.py`). Its leads go to the collection manager.
 3b. Version 6.0: the Collection manager writes REQS_RN.md from the brief (requirements, the record for each, its place on the reach map, languages, budgets).
 4. Wave 1, at most three at once: topic lanes plus the standing Data (with footprints), Ledger (with cap tables, for money and ownership topics) and Sweep (with source cards) lanes.
+4a. Version 6.2: curiosity checkpoint 1 after the first lanes land. Run `tools/curiosity_watch.py . --round N`, then probe what wakes the seat (8.10). FIT finds go to the lanes, the rest to `vault/curiosity.json`.
 5. Unseen mode only: the Pathfinder digs the holes named in the brief (roundN/holes/), and `tools/check_chain.py` must pass.
 6. Draft, then the lint scripts.
 7. Wave 2, side by side: verifier and the blind red team.
-7b. Version 6.1 (trial): the Creative seat runs pass C2 on the lane claims tables, side by side with the verifier and the red team. Its challenges go on the court docket.
+7b. Version 6.1: the Creative seat runs pass C2 on the lane claims tables, side by side with the verifier and the red team. Its challenges go on the court docket.
+7c. Version 6.2: curiosity checkpoint 2 on all lane files, before the court.
 8. Court docket with the completeness auditor: rulings, a list of changed rulings, and in Unseen mode the rival-readings table and coordination level for each inferred conclusion.
 9. Editor writes the edit file and page data from the rulings. Reloop on failed pass tests and decisive gaps (at most two).
 10. Cold readers on reader chapters (changed text only on a retest). Pass mark 8 of 10 for both readers.
@@ -846,7 +865,7 @@ Cost rules:
 11. Publish: rebuild the ledger and the site, then the AI reading pack (`tools/build_ai_pack.py`, section 8.5), update REPORT.md and section 10. The propagator writes edit files for every page that still carries a changed view (Level 1 edits wait for the owner).
 12. Scorekeeper: score due predictions and due inferred links, update the patch ledger and section 4.6, record the cost meter, run one blind exam.
 12b. Version 6.0: run `tools/early_yes.py` and score what the rule's own source has already settled, run the agent scorecard for the round's window, and add calibration bins each quarter.
-12c. Version 6.1 (trial): for each new prediction, the blind estimator writes first (8.9.2), then the Desk reads the market and writes its final number. Update the belief records of open predictions due within 120 days, then run `python3 -I tools/forecast_diag.py . --out engine/scorecards/FORECAST_<date>.md`.
+12c. Version 6.1: for each new prediction, the blind estimator writes first (8.9.2), then the Desk reads the market and writes its final number. Update the belief records of open predictions due within 120 days, then run `python3 -I tools/forecast_diag.py . --out engine/scorecards/FORECAST_<date>.md`.
 
 ### 6.7 Pipeline history: older versions (read only, not executed)
 Kept so the owner and the next AI can see what was upgraded and when. Rounds run on the current pipeline in sections 6.2 to 6.6. Nothing here is a step to execute.
@@ -1296,40 +1315,40 @@ Owner's option, not a rule: run rounds at high, and switch to max once, between 
 First reading (Round 29, report mode, run after the round on 24 December 2026): 16 passed, 3 failed, 2 not applicable. The failures were search operators (0 of 48), disconfirming searches (1 of 48) and the search budget (48 against 45), all three already recorded as missed in 8.8.8. On its first run the gate also failed the claims check: four claim labels in Round 29 broke the claim rules. They were fixed the same day (section 10, "Round gate").
 ---
 
-## 8.9 Sharper odds and a creative seat (version 6.1, 2026-12-25, trial)
+## 8.9 Sharper odds and a creative seat (version 6.1, 2026-12-25, in force)
 Why (the owner's request of 2026-12-25, REQ-025, kept whole in `vault/requests/REQ-025.md`): the owner asked the Desk to raise the accuracy of its predictions and scores as far as sound methods allow, to study the best experts in many fields (unorthodox ones too) and add what the stack lacks, and to add a creative seat beside the expert seats. That seat asks questions, offers other solutions and points of view that officials and insiders may miss, gives the collection side new leads (some need a source, some do not), and tests a source's claims against the source's own logic when that logic holds. The owner's own example (kept private) was a practical fix that reused a part the system already had.
 
-Status: a trial. Nothing in 8.8 is removed. The six rules in 8.9.4 are proposed and are not in force until the owner says yes. The pilot in 8.9.7 ran on 25 December 2026, with the owner's yes to use helpers for the creative seat and the blind estimates only.
+Status: in force since 25 December 2026. The owner said yes to all six rules in 8.9.4 (REQ-026) the same day they were proposed as a trial (REQ-025). Nothing in 8.8 is removed. The pilot in 8.9.7 ran before the yes, with the owner's yes to use helpers for the creative seat and the blind estimates only. Open predictions get their belief records and failure paths at their next review, so the backlog in 8.9.6 is cleared round by round, and every round that opens after the yes is checked by the round gate (8.9.8).
 
 What was studied (`engine/STUDY_2026-12-25.md`, 30 primary texts read on 25 December 2026, some only as the authors' own abstract, each marked): forecasting tournaments (the CHAMPS KNOW training, how the best forecasters update, how they write their reasons, the cost of rounding odds into words, how to average forecasters), the calibration of intelligence analysts (1,514 strategic forecasts), AI forecasters (search-and-reason systems, crowds of models, a benchmark against superforecasters, under-reaction to news, belief states), inflation nowcasts and decision hygiene, inventors and creative thinkers (TRIZ, de Bono, Klein, Dunbar's study of working labs, morphological analysis, causal layered analysis, the UK and CIA red-team handbooks, scenario planners), research on AI idea generation (more novel ideas, but many near copies and weak self-judging), and five money thinkers outside the usual schools (the money view, Minsky, Borio, Rey, Soros).
 
 What was measured (`engine/scorecards/FORECAST_2026-12-25.md`, built by `tools/forecast_diag.py`). In one line: on 70 scored predictions the Desk's odds are honest (reliability 0.012) but do not separate what happens from what does not well enough (resolution 0.125), the Desk is a little timid (all 16 calls at 80 or above happened), data releases are the weakest kind, six of the ten costliest misses were thresholds on a number, two themes leaned one way (central bank gold and Treasury holdings), there is no lean toward yes, and no registered number was ever updated.
 
 ### 8.9.1 What changes in the stack: kept, upgraded and new
-Nothing from version 6.0 is removed. "Proposed" rows wait for the owner's yes. The pilot (8.9.7) ran rows 1, 2, 4, 7, 8, 9 and 10 once as a trial.
-| # | Part of the stack | Version 6.0 (still in force) | Version 6.1 (trial) | Status | Why (evidence) |
+Nothing from version 6.0 is removed. Every row is in force since 25 December 2026 (REQ-026). The pilot (8.9.7) ran rows 1, 2, 4, 7, 8, 9 and 10 once, before the yes.
+| # | Part of the stack | Version 6.0 (still in force) | Version 6.1 (in force since 25 December 2026) | Status | Why (evidence) |
 |---|---|---|---|---|---|
-| 1 | Order of writing odds | The Desk reads the market price, then writes one number | A blind number first (from a blind estimator, or the lane before it sees any price), then the market, then the Desk's final number. All three are kept and scored (R-BLIND-FIRST) | New, proposed | With the price in view, the Desk's own skill cannot be told apart from the market's. Models shown a crowd's number lean on it (Schoenegger 2024) |
-| 2 | Thresholds on a number | A story and a base rate (R-STATUS-QUO) | A written distribution: a central estimate (the official nowcast where one exists), a spread from the series' own history, the chance past the threshold. A story moves it only through a written odds factor (R-DISTRIBUTION) | Upgraded, proposed | 6 of the 10 costliest misses. Data releases score 0.261, worse than honest odds would (0.226). Inflation nowcasts beat the consensus (Cleveland Fed) |
-| 3 | Updates | One number, never changed (a registered prediction is never rewritten) | A belief record per open question in `vault/beliefs.json`: what supports it, what is against it, what is open, the next review, and small dated updates sized as odds factors. The registered number stays as it is (R-BELIEF-RECORD) | New, proposed | 0 updates on 209 items. The best forecasters update often and in small steps (Atanasov 2020). Models under-react to news (EVOLVECAST 2026). Belief states help AI forecasters (two 2026 papers) |
-| 4 | Calls near the edges | Nothing special | A call at 75 or above, or 25 or below, lists the ways it could turn out wrong with a chance for each, and the number follows from them (R-EDGE-CHECK) | New, proposed | All 16 calls at 80 or above happened. Analysts and models are underconfident on hard calls (Mandel and Barnes 2014, Halawi 2024) |
-| 5 | Calibration | Bins each quarter. No extremizing before 150 scored | Same, plus a held-out shadow recalibration in every diagnosis. At 150 scored items it is proposed only if it beats the raw numbers by more than 0.005 (R-SHADOW-RECAL) | Upgraded, proposed | A stretch of 1.53 fitted on 70 items gains 0.0004 when tested fairly, too little to act on |
+| 1 | Order of writing odds | The Desk reads the market price, then writes one number | A blind number first (from a blind estimator, or the lane before it sees any price), then the market, then the Desk's final number. All three are kept and scored (R-BLIND-FIRST) | New, in force | With the price in view, the Desk's own skill cannot be told apart from the market's. Models shown a crowd's number lean on it (Schoenegger 2024) |
+| 2 | Thresholds on a number | A story and a base rate (R-STATUS-QUO) | A written distribution: a central estimate (the official nowcast where one exists), a spread from the series' own history, the chance past the threshold. A story moves it only through a written odds factor (R-DISTRIBUTION) | Upgraded, in force | 6 of the 10 costliest misses. Data releases score 0.261, worse than honest odds would (0.226). Inflation nowcasts beat the consensus (Cleveland Fed) |
+| 3 | Updates | One number, never changed (a registered prediction is never rewritten) | A belief record per open question in `vault/beliefs.json`: what supports it, what is against it, what is open, the next review, and small dated updates sized as odds factors. The registered number stays as it is (R-BELIEF-RECORD) | New, in force | 0 updates on 209 items. The best forecasters update often and in small steps (Atanasov 2020). Models under-react to news (EVOLVECAST 2026). Belief states help AI forecasters (two 2026 papers) |
+| 4 | Calls near the edges | Nothing special | A call at 75 or above, or 25 or below, lists the ways it could turn out wrong with a chance for each, and the number follows from them (R-EDGE-CHECK) | New, in force | All 16 calls at 80 or above happened. Analysts and models are underconfident on hard calls (Mandel and Barnes 2014, Halawi 2024) |
+| 5 | Calibration | Bins each quarter. No extremizing before 150 scored | Same, plus a held-out shadow recalibration in every diagnosis. At 150 scored items it is proposed only if it beats the raw numbers by more than 0.005 (R-SHADOW-RECAL) | Upgraded, in force | A stretch of 1.53 fitted on 70 items gains 0.0004 when tested fairly, too little to act on |
 | 6 | Forecast training | The base rates file, the status-quo and calendar rules | The CHAMPS KNOW checklist for every seat that writes odds (`engine/ROLES.md`) | Upgraded | Under an hour of this training gave 6 to 11% better scores in four tournament years (Chang 2016) |
 | 7 | Written reasons | `why_differ` for gaps with the market | Every belief record names a comparison class, the strongest case against, and what would move the number and when. `tools/check_beliefs.py` checks the fields | Upgraded | Comparison classes and holding clashing views mark accurate forecasters, oversimplifying and gut calls mark weak ones (Karvetski 2022, 2026) |
 | 8 | More than one mind | Three blind forecasters once (Round 26, scenarios) | Blind estimator helpers with their own pack. Independent numbers are combined by the average of log odds | Upgraded | Crowds of models match crowds of people (Schoenegger 2024). A plain average drifts toward 50 (Baron 2014) |
-| 9 | A seat that invents | None. The red team attacks and the framer frames | The Creative seat (8.9.3): pass C1 writes questions, reframes and leads before collection, pass C2 tests the sources' own logic before the court. Everything it writes is a provocation until a lane finds the record or the court upholds the logic (R-CREATIVE-SEAT) | New, proposed | REQ-025. TRIZ, de Bono, Klein, Dunbar, the red-team handbooks (STUDY Part 3) |
+| 9 | A seat that invents | None. The red team attacks and the framer frames | The Creative seat (8.9.3): pass C1 writes questions, reframes and leads before collection, pass C2 tests the sources' own logic before the court. Everything it writes is a provocation until a lane finds the record or the court upholds the logic (R-CREATIVE-SEAT) | New, in force | REQ-025. TRIZ, de Bono, Klein, Dunbar, the red-team handbooks (STUDY Part 3) |
 | 10 | Testing a source by its own logic | The verifier checks numbers against the source. The red team attacks the argument | C2 takes a source's premises as given, works out what else must then be true, and names the check. The court answers each challenge: revise, rebut or park | New | REQ-025. Klein: sharpen a contradiction, never smooth it over |
 | 11 | Where leads come from | The librarian's list and the collection manager's requirements | Creative leads with a test and a source flag go to the collection manager as requirements | Upgraded | Dunbar: progress came from chasing the unexpected finding |
 | 12 | Themes that lean one way | Not tracked | The diagnosis flags any theme with three or more scored items whose errors lean one way by 0.20 or more. The Creative seat takes it as a first target | New | Central bank gold (+0.47) and Treasury holdings (minus 0.26) |
 | 13 | Diagnosing the record | `tools/score_prereg.py`: totals and the market head to head | `tools/forecast_diag.py`: buckets, Murphy's split, lean toward yes, kinds of question, the edges, the costliest misses, leaning themes, blends, the shadow recalibration, blind and update scores | Upgraded | Resolution, not reliability, is what limits the Desk |
 
-### 8.9.2 The odds protocol, step by step (trial)
+### 8.9.2 The odds protocol, step by step
 For a new prediction, or an open one under review:
 1. Question, rule and date as before. The date comes from the issuer's own calendar (R-CALENDAR). A change inside a short window writes the "nothing happens" base rate first (R-STATUS-QUO).
 2. Blind number. A blind estimator (a helper with the card "Blind estimator", or the lane before it reads any price) sees only the question, the rule, the due date and today's date. It writes the comparison class and base rate with counts, a distribution for any threshold on a number, adjustments as odds factors, the ways it could turn out wrong near the edges, a whole number from 1 to 99, the strongest case against, and what would move the number and when. It never opens prediction markets, betting sites, tools that turn futures prices into odds, forecasting platforms or this Desk's site, and it logs any price it sees by accident. `python3 -I tools/check_beliefs.py <file> --blind` must pass.
 3. Market. Then the Desk reads the market price, if there is one.
 4. Final number. The Desk writes its own number after both. A gap of 15 points or more from the blind number gets one line on why. R-DISAGREE still applies to gaps with the market.
-5. Register. `prereg.json` takes the final number as before. `vault/beliefs.json` takes the blind number and the belief state.
+5. Register. `prereg.json` takes the final number as before. A final number at 75 or above, or 25 or below, also takes a `failure_paths` list ({path, chance}) whose chances add up, within 5 points, to the chance of being wrong (R-EDGE-CHECK). A threshold on a number takes a `distribution` ({central, spread, threshold, chance, method}) here or in its blind file (R-DISTRIBUTION). `vault/beliefs.json` takes the blind number and the belief state.
 6. Review. An open item due within 120 days is reviewed at least every 30 days, at each trigger it names, and in every round that touches its theme. An update is a dated entry with a new number and the odds factor behind it. The registered number is never rewritten.
 7. Score. The scorekeeper scores the blind number, the market, the final number, and for updated items the first, latest and time-averaged numbers (`tools/forecast_diag.py`). After 30 scored items carry both a blind number and a market price, the Desk compares the ways to combine them (the final number as written, the log-odds average of blind and market, a weighted average) and proposes the best to the owner. Until then the final number stays the Desk's own judgment.
 
@@ -1342,7 +1361,7 @@ Card: `engine/ROLES.md`, "Version 6.1". Strong tier, high effort or above, on th
 - Where its work goes: leads become requirements for the collection manager. Challenges go on the court docket, and the court answers each one (revise, rebut or park). A provocation never goes on a card or into the Landscape (D-LS2-03). Each round logs items, unique items, leads tested, leads that found a record, challenges upheld, and numbers or cards changed because of the seat.
 - Why it is not a second red team: the red team attacks the Desk's draft. The Creative seat works before the draft exists (C1) and on the sources rather than the draft (C2), and its job is to add options, not only to remove errors.
 
-### 8.9.4 Proposed rules (in `vault/rules.json` as "proposed (trial)", not in force until the owner says yes)
+### 8.9.4 The six rules (in force since 25 December 2026, on the owner's yes, REQ-026)
 | Rule id | Rule | Scope |
 |---|---|---|
 | R-BLIND-FIRST | A blind number with its comparison class, odds factors and case against is written before the Desk sees a market price or its own earlier number. Blind, market and final numbers are all scored. After 30 scored pairs, the best way to combine them is proposed to the owner | new-prediction, scoring |
@@ -1351,7 +1370,7 @@ Card: `engine/ROLES.md`, "Version 6.1". Strong tier, high effort or above, on th
 | R-EDGE-CHECK | A call at 75 or above, or 25 or below, lists the ways it could turn out wrong with a chance for each, and the number follows from them | new-prediction |
 | R-CREATIVE-SEAT | Standard and Full rounds run the Creative seat, C1 before collection and C2 before the court. Its output is a provocation until tested, never a card. The court answers each challenge. The round logs what the seat changed | round |
 | R-SHADOW-RECAL | Every diagnosis reports a held-out shadow recalibration. At 150 scored items one is proposed only if it beats the Desk's own numbers by more than 0.005. R-CALIBRATION stays in force | scoring |
-The scopes look forward only, and the Vault's rule-change sweep skips a rule while it is proposed (`tools/build_vault.py`). If the owner adopts a rule, its status becomes "in force" with that date, and the sweep then checks the older rulings in its scope.
+The scopes look forward only. The Vault's rule-change sweep skips a rule while it is proposed (`tools/build_vault.py`). On adoption the six rules became "in force" with the date 25 December 2026, and the sweep flagged 19 older rulings in their scope (six decisions). All 19 were re-checked the same day (`vault/rechecks.jsonl`): each holds, and the rules apply to the open predictions in them at their next review.
 
 ### 8.9.5 Tools and files
 | Tool or file | What it does |
@@ -1381,8 +1400,127 @@ Full results: `engine/pilots/2026-12-25/PILOT_RESULTS.md`. Two helpers ran on th
 - Creative seat: 38 items (30 in C1, 8 challenges in C2), every operator family and lens, 3 provocations, no near repeats. The main loop tested 11: 9 found a record or were upheld, 1 found nothing (no sign that the Treasury is holding back bills before the debt limit), 1 was rebutted. The rest go to the collection manager as leads.
 - What it changed: three errors in the published Landscape, each against the Desk's own cards, fixed in ten lines across the three views (the Fed "raised rates twice" in a span that held one rise, a balance sheet described as shrinking after bill purchases restarted on 11 December, and stablecoin issuers that "must buy" bills when the law also allows cash, deposits, repo and money funds). One stale number found: France's 2027 finance law was finally adopted on 18 December. The Desk's scoring file had noted it, but the registered 40 had no way to move, the gap the belief record fills. Two card corrections are queued for the next Desk round (R30-11 dates, R4-12 odds).
 - Blind estimator: 20 open predictions, 26 searches, one price seen by accident and logged, 15 distributions. Average gap from the Desk 17.1 points with no lean either way. 10 of 20 gaps were 15 points or more, and nine of those ten are thresholds on a number or dated legal steps, the kinds that cost the Desk most. It brought facts the Desk had not yet put into its numbers, and one wrong input (it measured room under the debt limit with total debt, 274 billion dollars instead of 471 billion), caught by the main loop.
-- The Desk's answers: 9 trial updates in `vault/beliefs.json`, among them P5-52 from 40 to 90, P33-01 from 55 to 27 (the first distribution test: nine comparable half-year ends since 2018 give about 26 in 100) and P33-07 from 60 to 45. Three big gaps were kept on purpose: the Fed in January (the market at 88 outweighs the blind 20), and two items where the Desk has not yet read the record itself.
+- The Desk's answers (on adoption these became the Desk's first belief updates under R-BELIEF-RECORD): 9 pilot updates in `vault/beliefs.json`, among them P5-52 from 40 to 90, P33-01 from 55 to 27 (the first distribution test: nine comparable half-year ends since 2018 give about 26 in 100) and P33-07 from 60 to 45. Three big gaps were kept on purpose: the Fed in January (the market at 88 outweighs the blind 20), and two items where the Desk has not yet read the record itself.
 - Lessons: the two seats find different things, and neither overlaps the red team. A blind number needs its arithmetic checked before it moves a Desk number. The Desk moves only on records it has read itself. P33-01 and P5-52 resolve on 31 December, the first score of the trial updates.
+
+### 8.9.8 Round gate checks for the six rules (from 25 December 2026)
+`tools/round_gate.py` runs these checks on every round opened after the owner's yes. Earlier rounds show them as N/A.
+| Check | Rule | Passes when |
+|---|---|---|
+| blind-first | R-BLIND-FIRST | Every new prediction has a blind row in `vault/beliefs.json`, dated by the round's end, from a blind file that passes `tools/check_beliefs.py --blind` |
+| distribution | R-DISTRIBUTION | Every threshold on a number has a distribution in `prereg.json` or in its blind file |
+| edge-check | R-EDGE-CHECK | Every final number at 75 or above, or 25 or below, has `failure_paths` whose chances add up to its chance of being wrong, within 5 points |
+| belief-records | R-BELIEF-RECORD | Every new prediction due within 120 days has a belief record. The Desk-wide backlog is shown, not failed, because open items get their records at their next review |
+| belief-reviews | R-BELIEF-RECORD | No open belief record is more than 7 days past its next review |
+| creative | R-CREATIVE-SEAT | A Standard or Full round has `roundN/CREATIVE_RN.json` with items in C1 and C2, the checker passes, and the log entry has a "Creative seat:" line |
+| shadow-recal | R-SHADOW-RECAL | A forecast diagnosis dated inside the round, with its shadow recalibration |
+| curiosity | R-CURIOSITY (8.10) | A Standard or Full round has a run in `vault/curiosity.json` with at least two checkpoints, and `tools/check_curiosity.py` passes |
+A Light round (the field `tier` in ROUND.json) skips the creative and curiosity checks. Tested on 25 December 2026 by dating Round 34 after the yes for one run: the seven checks that read data failed where they should (no blind rows, six thresholds with no distribution, eight edge calls with no failure paths, three items with no record, no creative file, no curiosity run), the review and diagnosis checks passed, and the file was restored.
+
+## 8.10 The curiosity seat (version 6.2, 2026-12-25, in force)
+Why: the owner asked for a seat with the strongest creative mind that watches the Desk while it searches, collects and reasons, follows its own curiosity on side questions, and acts only after it meets set conditions. Then it asks forward-looking questions and looks for sources and data in other fields. What fits the stack goes in, and what does not is listed with the Desk's evidence (REQ-026). The stack had no such seat. The Creative seat works before collection (C1) and before the court (C2), and the collection manager follows a plan written in advance, so nothing watched the collection itself. In the pilot of 8.9.7, three of the most useful facts (France's adopted budget law, the ECB's rate rises, the true room under the debt limit) turned up in the middle of the work, from a helper that was not asked to look for them.
+
+Status: in force from 25 December 2026 at the owner's request (REQ-026), with rule R-CURIOSITY. The score of 3 and the budgets are starting settings. They are reviewed after three rounds, and any change goes to the owner. What was studied: `engine/STUDY_2026-12-25_CURIOSITY.md` (27 sources checked against Crossref or arXiv, plus two classics).
+
+What versions 6.1 and 6.2 added, in plain words:
+- A creative seat raises questions and proposes leads before any search. Later it judges each source on that source's own reasoning, and an idea counts only after a record supports it or its reasoning holds up when checked.
+- A blind estimator gives its number first, before it may look at the Desk's odds or at any market.
+- When the question is whether a figure will cross a line, the Desk starts from the spread of past data. A prediction can move later in small steps, each dated, while its first number is the one scored.
+- A curiosity seat watches the Desk while it searches and reasons. It stays quiet until a scored test is passed, then asks forward-looking questions and looks for answers in other fields. Finds that fit go into the Desk's work. The rest are listed with the Desk's evidence.
+
+### 8.10.1 How it works
+1. Watch. At each checkpoint (at least two in a Standard or Full round: after the first lanes land, and before the court) run `python3 -I tools/curiosity_watch.py . [--round N]`. It scores every open prediction from the Desk's own files, and with --round it also looks for bridges between the round's lanes. The seat then reads the new lane notes and adds signals a script cannot see, such as a source that cites a record the Desk has not read. Watching costs no searches.
+2. Wake. A candidate wakes the seat only when it scores 3 points or more (8.10.2) and passes two gates. Stake: it names what it could change (an open prediction by 5 points or more, a card's label, a published line or a scenario number). Learnable: it names the record or data set that could answer it, and says why the surprise is not noise.
+3. Ask. Before any search the seat writes 2 to 4 questions from the forward deck (8.10.3). At least one could prove the Desk wrong. It picks the first field to try from the lateral map (8.10.4).
+4. Probe. At most 4 searches and 4 reads or data calls per probe, and at most 3 probes per round, inside the round's search budget. A probe stops when a record answers it, after two empty steps in a row, or at the budget. The search protocol (8.8.3), the ethics boundary (8.8.7) and the blocked-source rule (8.7) apply.
+5. Sort. Every probe ends as FIT, SIDE, OPEN or DROP (8.10.5) and is logged in `vault/curiosity.json`, and `python3 -I tools/check_curiosity.py vault/curiosity.json` must pass.
+
+### 8.10.2 Wake signals
+| Signal | Points | When |
+|---|---|---|
+| Surprise | 2 | A record, a blind number or another outside estimate sits 15 points or more from the Desk's number, or a record contradicts a published Desk or Landscape line |
+| Smaller surprise | 1 | The same, at 10 to 14 points |
+| Conflict | 2 | Two records disagree by more than rounding, or two outside numbers (a blind number and a market) differ by 20 points or more |
+| Gap | 1 | A record the item needs is still unread, or a source cites a record the Desk has not read |
+| Due soon | 1 | Added to a gap when the item is due within 30 days |
+| Fragile | 1 | A claim under an open prediction or a card rests on one source, or is still plausible or unverified |
+| Bridge | 1 | The same mechanism, actor or figure appears in two themes or lanes that do not cite each other |
+| Stall | 1 | Two searches in a row on one requirement found nothing new |
+| Unexplained market gap | 1 | The Desk differs from a market by 15 points or more and has no why_differ |
+An unread record with no other signal is the collection manager's work, not a probe, and goes on the OPEN list.
+
+### 8.10.3 The forward question deck
+| Id | Question | It must end in |
+|---|---|---|
+| F1 | Next domino: if the best guess holds, what else must change in the next 3 to 12 months, and where would that show first? | A record and a date to read it |
+| F2 | Mirror record: who records the other side of this flow? | The partner's customs, the counterparty's filing or the other balance sheet (as in D-27-04) |
+| F3 | Early witness: who sees this before the official number? | Shippers, ports, auctions, payment or payroll data, courts, grid operators or procurement notices |
+| F4 | Outsider field: which other field studies the same mechanism under another name, and what do its data say? | The field, its record and the shared idea that bridges them |
+| F5 | Missing signal: if this were true, what should we see that we do not? | The record where it should appear |
+| F6 | Price of the doubt: which market prices this uncertainty directly, and what does that price imply? | An options, futures, spread or insurance series, read as a chance or a range |
+| F7 | How the number is made: who measures it, how, and could a change of method explain the surprise? | The method note or the revision history |
+| F8 | Required acts: who must act before the due date, and where is that act recorded? | A filing, an auction, a vote, a notice or a court docket |
+The Creative seat's decks (8.9.3) reframe the problem. This deck chooses where to look next, so every question ends in a record or a field to read.
+
+### 8.10.4 Lateral map: fields next to each theme, with open records
+Records marked "reached" opened directly from this machine in the reach test (`vault/reach.json`). Others are tried once, logged, and never forced (8.7).
+| Theme | Fields next door | Open records to try first |
+|---|---|---|
+| Energy | Options markets, trader positions, prediction markets | FRED implied oil volatility (OVXCLS) and Brent price (DCOILBRENTEU), CFTC trader positions (reached), Kalshi and Polymarket (reached) |
+| Debt | The bill market as an early witness, auctions, cash | Treasury yield curve (reached), FRED bill yields (DTB3, DTB6), Daily Treasury Statement and debt limit (reached), Monthly Statement of the Public Debt (reached) |
+| Pipes | Funding markets, central bank balance sheets, stablecoin issuers as bill buyers | NY Fed SOFR (reached), FRED reverse repo (reached), Fed H.4.1 (reached), TIC (reached), DefiLlama stablecoins (reached) |
+| Gold | Reserve statistics, futures positions, customs flows | World Gold Council (reached), DBnomics COFER and IMF data (reached), CFTC trader positions (reached), UN Comtrade gold flows (reached) |
+| Rails | Rule-making records, sanctions lists, on-chain supply | Federal Register and GovInfo (reached), OFAC sanctions list (reached), DefiLlama (reached) |
+| Factory | Mirror trade, partner customs | UN Comtrade (reached), China customs main site (reached), data.gov.my trade (reached) |
+| Machines | Export rules, trade in chips, jobs | Federal Register (reached), UN Comtrade chips (reached), BLS API (reached) |
+| Owners | Household and wage records | BLS API (reached), FRED (reached), World Bank (reached) |
+| Clubs | Other central banks and statistics bodies | ECB, Eurostat, Bank of England and IMF (reached), Japan's Ministry of Finance (reached), BIS (refused once with 503) |
+| Edges | Sanctions, trade mirrors, changed pages | OFAC (reached), UN Comtrade (reached), Wayback availability (reached) |
+| Score and Path | Prediction markets as an outside check | Kalshi and Polymarket (reached), read only after the blind number (R-BLIND-FIRST) |
+Pilot lesson (CU-001): in late 2026 the forward rate between the 1-month and 2-month bills sat 22 to 34 basis points above the 1-month bill before Fed meetings with and without a rise, so the bill curve is not a clean read of one meeting. Use it for the path over a year, and the prediction markets for one meeting.
+
+### 8.10.5 Where the finds go
+| Ending | Means | Goes to | Shown where |
+|---|---|---|---|
+| FIT | A record that meets the Desk's source rules (grade, depth, quote) and touches a number, card, line or scenario | A claim row in a lane during a round, or a dated belief update with its odds factor between rounds. A fact the Landscape lacks still goes through a round first (D-LS2-03) | In the Desk's work, and in the curiosity notes as "added to the stack" |
+| SIDE | Sourced and worth keeping, but it does not touch the stack now, or only weakly | `vault/curiosity.json`, never used for odds. Reviewed when a round touches its theme, and moved to FIT if it then touches a number | Desk page, Evidence, curiosity notes |
+| OPEN | Not answered inside the budget | The collection manager, with the record to read and when | Curiosity notes, as an open question |
+| DROP | Noise, a unit error or a dead end | The log, with the reason. DROP counts help tune the trigger | Not shown |
+A probe may also keep side notes: sourced finds that answer nothing it asked. They are logged with the probe, follow the SIDE rules and are listed with the other side notes.
+
+### 8.10.6 Who runs it
+The seat runs on the strongest model the Desk uses, at its highest effort setting, as the owner asked. In a round without helpers the orchestrator plays the seat at each checkpoint. In a round with helpers, one helper on the main loop's model at the highest effort runs it and receives the watch output and the lane notes as they land (R-CHECKER-SEAT). Unlike the blind estimator it sees everything, including the Desk's numbers and market prices, because surprise is measured against them. It never edits a lane, a card or a number. It hands FIT finds to the orchestrator, who applies the Desk's usual rules. A private person is never a subject (8.8.7).
+
+### 8.10.7 Rule (in `vault/rules.json`, in force from 25 December 2026)
+| Rule id | Rule | Scope |
+|---|---|---|
+| R-CURIOSITY | Standard and Full rounds run the curiosity seat. It watches at two or more checkpoints and probes only a candidate that scores 3 or more and passes the stake and learnable gates: at most 3 probes, each with at most 4 searches and 4 reads, stopping after two empty steps in a row. Every probe ends FIT, SIDE, OPEN or DROP in `vault/curiosity.json`. FIT finds enter the stack only under the Desk's usual source rules. SIDE notes are shown on the Desk page and never used for odds | round |
+
+### 8.10.8 Tools and files
+| File | What it does |
+|---|---|
+| `tools/curiosity_watch.py` | Watch mode. Scores every open prediction from `vault/beliefs.json`, the predictions files and the run log, lists the candidates at 3 or more, and holds items probed or routed in the last 14 days. A market that prices a different event gives no points |
+| `tools/check_curiosity.py` | Checks `vault/curiosity.json`: score arithmetic, both gates, the budget, the stop rule, the fields each ending needs, links and house style. With --round N it checks one round |
+| `vault/curiosity.json` | Every run: its checkpoints (what the watch saw) and its probes (signals, questions, steps, ending) |
+| Desk page, Evidence | A "Show curiosity notes" button lists side notes, finds added to the stack and open questions |
+| `tools/round_gate.py` | The check "curiosity" (8.9.8) |
+
+### 8.10.9 Targets (reviewed after three rounds)
+| Measure | Target |
+|---|---|
+| Probes that end FIT or SIDE | Half or more |
+| Probes that end DROP | Under a third |
+| FIT finds that move a number by 5 points or more, or fix a line | At least one a round on average |
+| Searches spent by the seat | Under 15% of the round's searches |
+
+### 8.10.10 Pilot (25 December 2026)
+One Desk-wide run in the main loop, with no helpers and no round open (`engine/pilots/2026-12-25/CURIOSITY_RESULTS.md`, run RUN-2026-12-25-P1 in `vault/curiosity.json`).
+- Checkpoint 1: the watch scored 139 open predictions and put 5 at 3 points or more. The seat woke on one of them (P24-10). It routed three to the collection manager, because their surprise came only from a record the Desk had not read (P32-13, P31-07, P21-03), and set one aside, because its market priced a different event (P28-01). Reading the records, it added signals the script could not see to two watched items and woke on them (P24-12 and P33-06).
+- CU-001 (P24-10, the Fed in January): the bill curve cannot tell a January rise from a later one. SIDE, nothing moved.
+- CU-002 (P24-12, Brent over 100 dollars): options price about 38% volatility and realised volatility since September is about 72%, so the chance of touching 100 is 46 to 61. FIT, 42 to 52.
+- CU-003 (P33-06, Russia's fund): the ministry is buying, not selling, its purchases reach the fund later, and it met its borrowing plan on 9 December. FIT, 30 to 22, with two side notes (the Bank of Russia's repo lending behind the bond sales, and Urals falling by almost a third in November).
+- Cost: 2 searches and 7 reads or data calls. Against the targets: 3 of 3 probes ended FIT or SIDE, none DROP, and two finds moved a number by 8 to 10 points.
+- Four fixes to the watch tool came out of the pilot, and the log gained side notes (listed in the results file). The settings stay until three rounds have run.
 
 ## 9. Continuous mode
 - Every round is versioned in git on branch `claude/agent-financial-futures-framework-5s5jlr`. Each refresh is a readable diff.
@@ -1596,7 +1734,7 @@ Lessons: (1) the draft drew a wall between "buying bonds" and "printing to pay t
 Open (DEBATE_R18.md section 4): how far Indonesia's rupiah fell in 1998, central bank rate rises in 2022, the share of the Fed's new money held as bank reserves, the chicken subsidy's size and take-up, and the feed cost and export halt from a primary source.
 
 ### Round 20 (2026-11-26 to 2026-12-01): Desk update for 23 October to 26 November, and the first scored predictions (Intelligence tab, Desk)
-Owner's ask: "according to todays date: its time to update the intelligence tab: under desk: many things have happened since".
+Owner's ask, paraphrased: bring the Desk up to date with everything that has happened since its last update (kept whole in vault/requests/REQ-003.md).
 Pipeline: frame by the orchestrator, three lanes side by side (R20A scorekeeping of the 37 Round 5 predictions due by 18 November, R20B rates, Treasury and the Fed with 53 ledger rows, R20C energy, gold, reserves and Europe with 45 ledger rows), draft round data (5 groups, 18 items, 4 tables) with 29 front-page edits and 19 new predictions, verifier and blind red team side by side (14 blocking points), court (152 rulings: 125 accept, 23 in part, 4 reject), applied by round20/r20_apply_court.py (92 edits, 5 new blocks, 2 removals, 30 front-page edits, all verified after apply). Usage limits stopped agents more than once. Each was resumed.
 Findings on the page: the Fed held at 3.75% to 4.00% on 28 October with two votes for a hike, and its minutes point to a December hike if the economy moves as expected, but that meeting came before oil fell. The 10-year yield fell from 5.13% to 4.91% while the real yield stayed near 2.8%. Brent fell about a sixth in one week, then held between about $92 and $96. Central banks bought 321 tonnes of gold in the third quarter. US debt was $40.79T on 24 November against a $41.1T limit. Democrats won both houses on 3 November, as reported. NVIDIA's chief executive resigned on 11 November, stated once in neutral words. Scenario odds kept at 62/15/1/22 for 2028: one month is not a trend.
 Scorecard: desk Brier 0.117 on 37 (0.138 if the two rules that depend on reading are scored against the desk). On the 12 with a market price the desk scored 0.095 and the market 0.115, but one thin French market decides that. Without it the market scored 0.051 and the desk 0.059. The update says plainly that this cannot show the desk beats markets.
@@ -1859,3 +1997,20 @@ Main sources studied: Chang and others 2016 (https://journal.sjdm.org/16/16511/j
 Pilot readings: Creative seat 38 items, 0 near repeats, 11 tested by the main loop, 9 found or upheld, 1 not found, 1 rebutted. Blind estimator 20 items, average gap from the Desk 17.1 points with no lean, 10 gaps of 15 or more, one wrong input caught (debt-limit room measured with total debt). Trial updates: P5-52 40 to 90, P33-01 55 to 27, P32-03 70 to 90, P5-57 65 to 88, P20-15 70 to 85, P33-07 60 to 45, P31-07 55 to 45, P24-12 35 to 42, P33-06 25 to 30. P33-01 and P5-52 resolve on 31 December.
 Lessons: (1) The Desk's limit is separation, not honesty, and the biggest misses sit on thresholds on a number, so arithmetic must come before the story. (2) A registered number that cannot move goes stale even when the Desk holds the fact that should move it: P5-52 sat at 40 a week after the Desk's own scoring file noted the adoption. (3) A creative seat earns its place by being tested. The ideas that paid off were cheap to check against the Desk's own cards and records. (4) A blind helper's arithmetic needs the same check as a lane's. (5) The main loop's searches in this window used almost no operators (2.0%) and few disconfirming queries (2.0%), below the 8.8.8 targets. Most of the testing ran on data APIs instead, which the search counters do not see.
 Effort: main loop max on 151 steps (thinking 11.9 s a step, 60% of 0.32M written tokens were thinking), 2 helpers (2 on the main loop's model, 2 in checking seats). Token cost about 26 dollars at the main model's list rate: writing 32%, re-reading the conversation 39%, cache writes 30%. Measured before the final build.
+
+### Plan upgrade to version 6.2 (2026-12-25): the six 6.1 rules adopted and a curiosity seat (REQ-026)
+Summary: The owner said yes to the six version 6.1 rules and asked for a seat with the strongest creative mind that watches the Desk while it collects and reasons, acts only after set conditions are met, asks forward-looking questions and looks for sources in other fields, adding what fits to the stack and listing the rest with the Desk's evidence. The six rules are in force, with eight new round gate checks for rounds opened from 25 December. The Desk studied 29 texts on curiosity, surprise and lateral search, wrote the curiosity seat as section 8.10 with rule R-CURIOSITY, built a watch tool, a checker and a curiosity notes panel on the Desk page, and ran a live pilot: three probes, two numbers moved, three side notes.
+Request: REQ-026 (kept whole in vault/requests/REQ-026.md). Tier: Standard. No helpers: the main loop played the seat.
+What changed, by place:
+- Header and section 0: the version 6.2 note, version 6.1 marked in force, quick-start step 2h.
+- 6.2: the version 6.2 box. 6.3: the Curiosity seat row. 6.6: steps 4a and 7c (curiosity checkpoints).
+- 8.9: the word trial removed, the six rules in force since 25 December, and 8.9.8 (new): the round gate checks for the six rules and the curiosity seat.
+- 8.10 (new): why, how it works, wake signals, the forward question deck F1 to F8, a lateral map of fields and open records by theme, where finds go, who runs it, rule R-CURIOSITY, tools, targets and the pilot.
+- engine/ROLES.md: the version 6.1 cards in force, and a Version 6.2 card for the Curiosity seat.
+- vault/rules.json: the six rules in force, each with a change entry, and R-CURIOSITY added. vault/rechecks.jsonl: 20 re-checks (19 for the six rules, 1 for R-CURIOSITY), all hold. vault/beliefs.json: two dated updates from the pilot. vault/curiosity.json (new): the seat's log. Decisions D-V61-04 and D-V62-01 to D-V62-03.
+- New tools: tools/curiosity_watch.py and tools/check_curiosity.py. tools/round_gate.py: eight checks for rounds opened from 25 December (blind-first, distribution, edge-check, belief-records, belief-reviews, creative, shadow-recal, curiosity), and a light tier that skips the two seat checks. tools/build_site.py and the Desk page: Show curiosity notes under Evidence.
+- New files: engine/STUDY_2026-12-25_CURIOSITY.md and engine/pilots/2026-12-25/CURIOSITY_RESULTS.md. engine/scorecards/FORECAST_2026-12-25.md refreshed.
+Main sources studied: Loewenstein 1994 (https://doi.org/10.1037/0033-2909.116.1.75), Gottlieb and others 2013 (https://doi.org/10.1016/j.tics.2013.09.001), Oudeyer and others 2007 (https://doi.org/10.1109/TEVC.2006.890271), Itti and Baldi 2009 (https://doi.org/10.1016/j.visres.2008.09.007), Howard 1966 (https://doi.org/10.1109/TSSC.1966.300074), Pirolli and Card 1999 (https://doi.org/10.1037/0033-295X.106.4.643), Swanson 1986 (https://doi.org/10.1353/pbm.1986.0087), Jeppesen and Lakhani 2010 (https://doi.org/10.1287/orsc.1090.0491), FLARE (https://arxiv.org/abs/2305.06983), Self-RAG (https://arxiv.org/abs/2310.11511), DRAGIN (https://arxiv.org/abs/2403.10081) and Co-STORM (https://arxiv.org/abs/2408.15232). All 29 are listed in engine/STUDY_2026-12-25_CURIOSITY.md.
+Pilot readings: checkpoint 1 scored 139 open predictions and put 5 at 3 points or more. The seat woke on 3 items (one the script found, two where it added signals the script could not see), routed 3 plain record reads to the collection manager and set aside one proxy market. CU-001 (P24-10): the bill curve cannot tell a January Fed rise from a later one, a side note. CU-002 (P24-12): oil options price about 38% volatility and realised volatility is about 72%, so the chance of touching 100 dollars is 46 to 61, FIT, 42 to 52. CU-003 (P33-06): the ministry is buying, not selling, its purchases reach the fund later, and it met its borrowing plan on 9 December, FIT, 30 to 22, with two side notes. The probes used 2 searches and 7 reads. Checkpoint 2 found nothing new.
+Lessons: (1) Three of the script's five candidates were plain record reads, and the best probes came from reading the Desk's own open notes, so the seat's reading matters more than the score. (2) A market that prices a related event must not count as a conflict, and market gaps must be compared at registration. Four tool fixes came from this. (3) A lateral source can fail its own test: the bill curve looked like a second market for the Fed but could not separate meetings, and saying so is a useful side note. (4) Probes turn up sourced facts that answer nothing they asked, so the log keeps them as side notes and nothing found is lost.
+Effort: main loop max on 129 steps (thinking 12.7 s a step, 62% of 0.28M written tokens were thinking), no helpers. Token cost about 17 dollars at the main model's list rate: writing 33%, re-reading the conversation 41%, cache writes 26%. Measured before the final build.

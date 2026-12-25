@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Diagnose the Desk's forecast record (PLAN 8.9.6, version 6.1 trial, REQ-025).
+"""Diagnose the Desk's forecast record (PLAN 8.9.6, version 6.1, REQ-025, in force since REQ-026).
 
 Usage: python3 -I tools/forecast_diag.py <root> [--out <file.md>] [--date YYYY-MM-DD]
 
 Reads every round*/prereg.json and, when present, vault/beliefs.json (blind numbers and
-dated updates, R-BLIND-FIRST and R-BELIEF-RECORD, proposed). Prints, and writes with --out:
+dated updates, R-BLIND-FIRST and R-BELIEF-RECORD). Prints, and writes with --out:
 - the record: counts, Brier score, the climate baseline, skill, what honest odds would score
 - calibration by bucket and Murphy's split (reliability, resolution, uncertainty)
 - lean toward yes, the middle range by kind of question, the edges
@@ -183,7 +183,7 @@ def main():
     nthr = sum(1 for r in top if numeric_threshold(r["event"]))
     L += ["## The costliest misses", "",
           f"The ten costliest items carry {100 * sum(r['_se'] for r in top) / tot:.0f}% of all squared error. {nthr} of the ten are thresholds on a number "
-          "(a data release or a market level), where a written distribution (proposed R-DISTRIBUTION) gives the starting point.", "",
+          "(a data release or a market level), where a written distribution (R-DISTRIBUTION) gives the starting point.", "",
           "| Item | Desk | Market | Happened | Squared error | Threshold on a number | Question |", "|---|---|---|---|---|---|---|"]
     for r in top:
         L.append(f"| {r['id']} | {r['desk']} | {r.get('market') if r.get('market') is not None else 'none'} | {'yes' if r['outcome'] else 'no'} | {r['_se']:.2f} | "
@@ -206,7 +206,7 @@ def main():
         L += ["## Blending with markets (head-to-head items)", "",
               f"On the {len(hh)} scored items with a market price: Desk {brier(hh, D):.4f}, market {brier(hh, M):.4f}, "
               f"plain average {brier(hh, lambda r: (D(r) + M(r)) / 2):.4f}, average of log odds {brier(hh, lambda r: sg((lg(D(r)) + lg(M(r))) / 2)):.4f}. "
-              "The Desk saw the market before it wrote these numbers, so this is not a blind test. R-BLIND-FIRST (proposed) records the blind number to make one.", ""]
+              "The Desk saw the market before it wrote these numbers, so this is not a blind test. R-BLIND-FIRST records the blind number to make one.", ""]
 
     def fit(rows):
         best = None
@@ -229,7 +229,7 @@ def main():
         byid = {r["id"]: r for r in items}
         nb = sum(1 for v in reg.values() if v.get("blind"))
         nu = sum(1 for v in reg.values() if v.get("updates"))
-        L += ["## Blind numbers and updates (proposed R-BLIND-FIRST and R-BELIEF-RECORD)", "",
+        L += ["## Blind numbers and updates (R-BLIND-FIRST and R-BELIEF-RECORD)", "",
               f"The belief registry holds {len(reg)} items: {nb} with a blind number, {nu} with dated updates."]
         bl = [(byid[k], v["blind"][-1]["p"] / 100) for k, v in reg.items() if v.get("blind") and k in byid and "outcome" in byid[k]]
         if bl:
