@@ -1,6 +1,6 @@
 # Quarter log: what came in and what went out, by quarter
 
-Built 2026-12-24 from the Desk's dated records (the Plan log, the request index and the scored predictions). Web page: https://neetmonetary.netlify.app/#quarter . Owner requests are listed by title only.
+Built 2026-12-25 from the Desk's dated records (the Plan log, the request index and the scored predictions). Web page: https://neetmonetary.netlify.app/#quarter . Owner requests are listed by title only.
 
 ## 2027 Q1 (January to March 2027), coming next
 
@@ -72,7 +72,7 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 
 ## 2026 Q4 (October to December 2026)
 
-Requests in: 23. Rounds and updates out: 50. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
+Requests in: 24. Rounds and updates out: 50. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
 
 ### Inputs
 
@@ -101,6 +101,7 @@ Requests in: 23. Rounds and updates out: 50. Predictions scored: 70, Brier 0.131
 | 2026-12-24 | REQ-021 | Two video transcripts: China makes everything and buys nothing, and the top 100 breakthroughs of 2026 (productivity) | done |
 | 2026-12-24 | REQ-022 | Go deeper on the money clubs and their size, then check an interview with a co-inventor of the time-stamped chain of records (blockchain) | done |
 | 2026-12-24 | REQ-023 | A new Landscape: the whole 2026 Q4 evidence stack retold as one long story, in the owner's visual taste | done |
+| 2026-12-25 | REQ-024 | The Landscape in three tiers: the government view, the business view and the retail view, with longer sections | open |
 
 ### Outputs
 

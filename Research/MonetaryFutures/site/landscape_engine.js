@@ -1,9 +1,10 @@
-/* Landscape v2 engine (REQ-023). Inlined into site/index.html by tools/build_site.py.
-   Hero: a pixel desktop in the owner's retro taste, with original art and original labels.
-   Reader: the 2026 Q4 story over a live pond. The pond is optional: "still water" and a plain page always work. */
-(function landscapeV2() {
+/* Landscape v3 engine (REQ-024, design from REQ-023). Inlined into site/index.html by tools/build_site.py.
+   Hero: a pixel desktop in the owner's retro taste, with original art and original labels, and the view toggle.
+   Reader: the 2026 Q4 story in three views (government, business, retail) on the same twelve themes, over a live pond.
+   The pond is optional: "still water" and a plain page always work. */
+(function landscapeV3() {
   "use strict";
-  const DATA = (typeof LANDSCAPE === "object" && LANDSCAPE && LANDSCAPE.version === 2) ? LANDSCAPE : null;
+  const DATA = (typeof LANDSCAPE === "object" && LANDSCAPE && LANDSCAPE.version === 3) ? LANDSCAPE : null;
   const view = document.getElementById("view-landscape");
   if (!DATA || !view) return;
   const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -230,7 +231,7 @@
 
   /* ---------- evidence chips ---------- */
   const CHIP = { DESK: "DESK", STACK: "LEDGER", DC: "DECODE" };
-  const href = r => r === "DESK" ? "#desk" : r === "STACK" ? "#q-2026-Q4" : r === "R10" ? "#ls-14" : r === "DC" ? "#dchost" : r === "R2" ? "#round2" : /^R\d+$/.test(r) ? "#r" + r.slice(1) + "host" : "#q-" + r;
+  const href = r => r === "DESK" || r === "R1" ? "#desk" : r === "STACK" ? "#q-2026-Q4" : r === "R10" ? "#ls-14" : r === "DC" ? "#dchost" : r === "R2" ? "#round2" : /^R\d+$/.test(r) ? "#r" + r.slice(1) + "host" : "#q-" + r;
   const tip = r => r === "STACK" ? "Open the prediction ledger for 2026 Q4" : r === "DESK" ? "Open the Desk's summary answer" : r === "R10" ? "Open the October chapter that holds Round 10" : /^R\d+$|^DC$/.test(r) ? "Open this round on the Desk" : "Open the evidence card " + r + " on the Desk";
   function chip(r) { const a = mk("a", "lx-chip", CHIP[r] || r); a.href = href(r); a.title = tip(r); return a; }
   function rich(parent, text) {
@@ -254,7 +255,9 @@
     const body = mk("div", "lx-body"); w.append(bar, body);
     return { w, body };
   }
-  const LISTNAME = t => /^Questions/.test(t) ? "OPEN.QUESTIONS" : /^What would/.test(t) ? "TRIPWIRES" : /^Where the Desk/.test(t) ? "AGAINST.THE.MARKET" : "NOTES";
+  const CAPS = t => /^[A-Z][A-Z.]+$/.test(t || "");
+  const LISTNAME = t => CAPS(t) ? t : /^Questions|^Open questions/.test(t) ? "OPEN.QUESTIONS" : /^What would|^Signals/.test(t) ? "TRIPWIRES" : /^Where the Desk/.test(t) ? "AGAINST.THE.MARKET" : /^The tells/.test(t) ? "TELLS" : "NOTES";
+  const LISTHEAD = { TRIPWIRES: "Tripwires: signs that would change this picture" };
   function block(b) {
     if (b.type === "p") return rich(mk("p"), b.text);
     if (b.type === "h") return mk("h3", "lx-h3", b.text);
@@ -271,10 +274,10 @@
       f.append(list, rich(mk("p", "lx-cap"), b.caption)); body.appendChild(f); return w;
     }
     if (b.type === "split") {
-      const { w, body } = win("FUTURES.2028", "lx-fig"), f = mk("figure");
+      const { w, body } = win("FUTURES.ODDS", "lx-fig"), f = mk("figure"), lw = Math.max(4.5, Math.max(...b.rows.map(r => r.label.length)) * .66);
       f.appendChild(mk("figcaption", "lx-ftitle", b.title));
       b.rows.forEach(r => {
-        const row = mk("div", "lx-srow"), bar = mk("span", "lx-stack");
+        const row = mk("div", "lx-srow"), bar = mk("span", "lx-stack"); row.style.gridTemplateColumns = lw.toFixed(2) + "em minmax(0, 1fr)";
         row.appendChild(mk("span", "lx-rl", r.label));
         r.values.forEach((v, i) => { const seg = mk("span", "lx-seg s" + i, v >= 6 ? String(v) : ""); seg.style.width = v + "%"; seg.title = b.series[i] + ": " + v; bar.appendChild(seg); });
         bar.setAttribute("aria-hidden", "true");
@@ -297,47 +300,87 @@
     }
     if (b.type === "list" || b.type === "tips") {
       const { w, body } = win(b.type === "tips" ? "READ.ME" : LISTNAME(b.label), "lx-list"), ul = mk("ul", "lx-ul");
-      if (b.label) body.appendChild(mk("h4", "lx-ftitle", b.label));
+      const head = CAPS(b.label) ? LISTHEAD[b.label] : b.label;
+      if (head) body.appendChild(mk("h4", "lx-ftitle", head));
       b.items.forEach(t => ul.appendChild(rich(mk("li"), t)));
       body.appendChild(ul); return w;
     }
     return mk("p", null, b.text || "");
   }
 
-  /* ---------- build the page ---------- */
-  const chapters = DATA.chapters || [];
+  /* ---------- build the page: three views on the same twelve themes (REQ-024) ---------- */
+  let pond = null;
+  const VIEWS = (DATA.views || []).filter(v => v && v.id), THEMES = DATA.themes || [];
+  if (!VIEWS.length || THEMES.length !== 12) return;
+  const byId = {}; VIEWS.forEach(v => { byId[v.id] = v; });
   const hero = $("lxHero"), desk = $("lxDesk"), skyCv = $("lxSky"), titleCv = $("lxTitle"), book = $("lxBook"), nav = $("lxNav"), read = $("lxRead");
   if (!hero || !book || !nav || !read) return;
+  const two = n => String(n).padStart(2, "0");
+  const sid = (v, n) => "ls3-" + v + "-" + two(n);
+  const themeName = n => n ? THEMES[n - 1].label.charAt(0) + THEMES[n - 1].label.slice(1).toLowerCase() : "Intro";
+  const chapterOf = (v, n) => { const V = byId[v]; if (!V) return null; return n === 0 ? V.intro : (V.chapters || []).find(c => c.num === two(n)) || null; };
+  const firstReady = () => (VIEWS.find(v => v.ready) || VIEWS[0]).id;
+  // which view: a link to a section wins, then the reader's last choice, then the owner's order
+  const fromHash = () => { const m = /^#ls3-(gov|biz|ret)(?:-\d\d)?$/.exec(decodeURIComponent(location.hash || "")); return m && byId[m[1]] ? m[1] : null; };
+  const saved = getK("mfd-lx-view", "");
+  let active = fromHash() || (byId[saved] ? saved : VIEWS[0].id);
+  const replaceHash = id => { try { history.replaceState(null, "", "#" + id); } catch (e) { location.replace("#" + id); } };
+  // the October 2026 to December 2026 links (#ls2-NN) open the same part of the chosen view
+  const mapOld = () => { const m = /^#ls2-(\d\d)$/.exec(location.hash || ""); if (m) replaceHash(sid(active, Math.min(12, +m[1]))); };
+  mapOld();
+
   const status = $("lxStatus");
-  if (status) status.textContent = "2026 Q4 \u00b7 " + chapters.length + " PARTS \u00b7 " + fmt(String(DATA.words || 0)) + " WORDS" + (DATA.traced ? " \u00b7 " + DATA.traced + " NUMBERS TRACED" : "");
+  if (status) status.textContent = "2026 Q4 \u00b7 " + VIEWS.length + " VIEWS \u00b7 12 THEMES \u00b7 " + fmt(String(DATA.words || 0)) + " WORDS" + (DATA.traced ? " \u00b7 " + fmt(String(DATA.traced)) + " NUMBERS TRACED" : "");
   // the subtitle in pixel letters: one line on wide screens, two lines on phones
-  const SUB = "THE WHOLE 2026 Q4 EVIDENCE STACK, TOLD AS ONE STORY", subBox = $("lxSub");
+  const SUB = String(DATA.subtitle || "The 2026 Q4 evidence in three views").toUpperCase(), subBox = $("lxSub");
+  const SUB2 = (() => { const w = SUB.split(" "); let best = [SUB, ""], gap = 1e9; for (let i = 1; i < w.length; i++) { const a = w.slice(0, i).join(" "), b = w.slice(i).join(" "), g = Math.abs(a.length - b.length); if (g < gap) { gap = g; best = [a, b]; } } return best; })();
   let subW = 0;
   function drawSub(W) {
     if (!subBox || Math.abs(W - subW) < 40) return;
     subW = W; subBox.replaceChildren();
     const room = W * .92, one = [2, 1.5].find(s => labelW(SUB, s) <= room);
-    const lines = one ? [SUB] : ["THE WHOLE 2026 Q4 EVIDENCE STACK,", "TOLD AS ONE STORY"], s = one || (labelW(lines[0], 1.5) <= room ? 1.5 : 1);
+    const lines = one ? [SUB] : SUB2, s = one || (labelW(lines[0], 1.5) <= room ? 1.5 : 1);
     lines.forEach(t => subBox.appendChild(label(t, s, "#efecf8", "#14126a")));
   }
 
-  // hero windows, one per part (the bar label needs 9 px a letter at size 1.5, plus 42 px of bar)
-  const SLOTS = [[3, 10, "L"], [20, 4, "M"], [37, 9, "S"], [52, 3, "M"], [68, 8, "S"], [82, 4, "L"], [2, 46, "M"], [84, 40, "M"], [5, 72, "L"], [23, 78, "S"], [64, 74, "M"], [80, 70, "S"], [88, 84, "M"]];
+  // the view toggle, the same buttons at the top of the page and beside the story
+  const toggles = [];
+  function makeToggle(cls, withShort) {
+    const g = mk("div", "lx-toggle " + cls); g.setAttribute("role", "group"); g.setAttribute("aria-label", "Choose a view");
+    VIEWS.forEach(v => {
+      const b = mk("button"); b.type = "button"; b.dataset.view = v.id; b.title = (v.about || v.name + " view: " + v.short) + (v.ready ? "" : " This view is being written.");
+      b.appendChild(mk("b", null, v.name));
+      if (withShort && v.short) b.appendChild(mk("span", null, v.short));
+      b.addEventListener("click", () => setView(v.id, { keep: true }));
+      g.appendChild(b);
+    });
+    toggles.push(g); return g;
+  }
+  const tbox = $("lxTitleBox"), cta = $("lxCta");
+  if (tbox) { const ht = makeToggle("lx-thero", true); if (subBox && subBox.nextSibling) tbox.insertBefore(ht, subBox.nextSibling); else tbox.appendChild(ht); }
+
+  // hero windows, one per theme (the bar label needs 9 px a letter at size 1.5, plus 42 px of bar)
+  const SLOTS = [[3, 10, "L"], [20, 4, "M"], [37, 9, "S"], [52, 3, "M"], [68, 8, "S"], [82, 4, "L"], [2, 46, "M"], [84, 40, "M"], [5, 72, "L"], [23, 78, "S"], [64, 74, "M"], [82, 72, "M"]];
   const SIZES = { S: [60, 38], M: [72, 44], L: [88, 56] };
   const heroArts = [], wins = [];
-  chapters.forEach((ch, i) => {
-    let [sx, sy, sz] = SLOTS[i % SLOTS.length];
-    const name = ch.num + "." + (ch.label || "");
+  THEMES.forEach((th, i) => {
+    let [sx, sy, sz] = SLOTS[i];
+    const name = th.num + "." + th.label;
     if (labelW(name, 1.5) + 44 > SIZES[sz][0] * 2) sz = labelW(name, 1.5) + 44 > SIZES.M[0] * 2 ? "L" : "M";
     const [aw, ah] = SIZES[sz];
-    const a = mk("a", "lx-win"); a.href = "#" + ch.id; a.setAttribute("aria-label", "Part " + Number(ch.num) + ": " + ch.title);
+    const a = mk("a", "lx-win");
     const bar = mk("div", "lx-bar"), tag = mk("span", "lx-tag");
     tag.appendChild(label(name, 1.5, "#0d0b1f"));
     bar.append(tag, mk("span", "lx-sq"), mk("span", "lx-sq"), mk("span", "lx-sq"));
-    const art = new Art(aw, ah, ch.art); art.c.style.setProperty("--aw", aw * 2 + "px"); art.c.style.setProperty("--ah", ah * 2 + "px");
+    const art = new Art(aw, ah, th.art); art.c.style.setProperty("--aw", aw * 2 + "px"); art.c.style.setProperty("--ah", ah * 2 + "px");
     a.append(bar, art.c); desk.appendChild(a); heroArts.push(art);
-    wins.push({ el: a, sx, sy, w: aw * 2 + 4, h: ah * 2 + 23 });
+    wins.push({ el: a, n: i + 1, sx, sy, w: aw * 2 + 4, h: ah * 2 + 23 });
   });
+  function heroLinks() {
+    const V = byId[active];
+    wins.forEach(o => { const ch = chapterOf(active, o.n); o.el.href = "#" + sid(active, o.n); o.el.setAttribute("aria-label", V.name + " view, part " + o.n + ": " + (ch ? ch.title : themeName(o.n) + ", being written")); });
+    if (cta) cta.href = "#" + sid(active, 0);
+  }
   let zTop = 10, gridMode = false;
   // decided before the view is shown, so a link straight to a part scrolls to the right place
   function decideGrid() {
@@ -350,7 +393,15 @@
   }
   function layout() {
     const W = decideGrid();
+    if (gridMode) hero.style.minHeight = "";
     if (gridMode || view.hidden) return;
+    // on short screens the hero grows just enough for a row of windows above and below the title and the toggle
+    const need = Math.ceil($("lxTitleBox").getBoundingClientRect().height + 2 * (SIZES.M[1] * 2 + 23 + 26) + 32);
+    const was = read.getBoundingClientRect().top;
+    hero.style.minHeight = "max(" + need + "px, clamp(600px, calc(100svh - var(--lx-top)), 900px))";
+    // a reader already sent to a part stays on it (browsers without scroll anchoring would move the text)
+    const now = read.getBoundingClientRect().top;
+    if (was < innerHeight * .5 && Math.abs(now - was) > 1) scrollBy(0, now - was);
     const H = hero.getBoundingClientRect().height - 32, tb = $("lxTitleBox").getBoundingClientRect(), dr = desk.getBoundingClientRect();
     const tl = tb.left - dr.left - 12, tr = tb.right - dr.left + 12, tt = tb.top - dr.top - 12, tbm = tb.bottom - dr.top + 12;
     for (const o of wins) {
@@ -373,41 +424,113 @@
 
   // menu bar
   const drop = $("lxDrop"), partsBtn = $("lxPartsBtn");
-  if (drop) { const ol = mk("ol"); chapters.forEach(ch => { const li = mk("li"), a = mk("a"); a.href = "#" + ch.id; a.append(mk("span", null, ch.num), mk("span", null, ch.title)); li.appendChild(a); ol.appendChild(li); }); drop.appendChild(ol); drop.addEventListener("click", e => { if (e.target.closest("a")) { drop.hidden = true; partsBtn.setAttribute("aria-expanded", "false"); } }); }
+  function buildDrop() {
+    if (!drop) return;
+    const ol = mk("ol");
+    for (let n = 0; n <= 12; n++) { const ch = chapterOf(active, n), li = mk("li"), a = mk("a"); a.href = "#" + sid(active, n); a.append(mk("span", null, two(n)), mk("span", null, ch ? ch.title : themeName(n) + " (being written)")); li.appendChild(a); ol.appendChild(li); }
+    drop.replaceChildren(ol); drop.setAttribute("aria-label", "Jump to a part of the " + byId[active].name + " view");
+  }
+  if (drop) drop.addEventListener("click", e => { if (e.target.closest("a")) { drop.hidden = true; partsBtn.setAttribute("aria-expanded", "false"); } });
   if (partsBtn) partsBtn.addEventListener("click", () => { const open = drop.hidden; drop.hidden = !open; partsBtn.setAttribute("aria-expanded", String(open)); });
   document.addEventListener("click", e => { if (drop && !drop.hidden && !e.target.closest("#lxDrop, #lxPartsBtn")) { drop.hidden = true; partsBtn.setAttribute("aria-expanded", "false"); } });
   const go = id => { if (location.hash === "#" + id) { const t = $(id); if (t) t.scrollIntoView(); } else location.hash = "#" + id; };
-  const readBtn = $("lxReadBtn"); if (readBtn) readBtn.addEventListener("click", () => go(chapters[0] ? chapters[0].id : "lxRead"));
+  const readBtn = $("lxReadBtn"); if (readBtn) readBtn.addEventListener("click", () => go(sid(active, 0)));
   const oldBtn = $("lxOldBtn"); if (oldBtn) oldBtn.addEventListener("click", () => go("lxV1"));
 
-  // the reader
-  chapters.forEach((ch, i) => {
-    const sec = mk("section", "lx-part"); sec.id = ch.id; sec.setAttribute("aria-labelledby", ch.id + "-h"); sec.dataset.i = i;
-    const head = mk("header", "lx-head"), h2 = mk("h2");
-    head.appendChild(label("PART " + ch.num + " \u00b7 " + (ch.label || ""), 2, "#2323b8"));
-    h2.id = ch.id + "-h"; h2.append(mk("span", "lx-vh", "Part " + Number(ch.num) + ". "), document.createTextNode(ch.title)); head.appendChild(h2);
+  // the reader: one box per view, the boxes not chosen stay hidden
+  function section(v, ch, n) {
+    const sec = mk("section", "lx-part"); sec.id = ch.id; sec.setAttribute("aria-labelledby", ch.id + "-h"); sec.dataset.n = n;
+    const head = mk("header", "lx-head"), h2 = mk("h2"), lab = n ? ch.label : "INTRO";
+    head.appendChild(label("PART " + two(n) + " \u00b7 " + lab, 2, "#2323b8"));
+    head.appendChild(mk("span", "lx-vtag", v.name + " view"));
+    h2.id = ch.id + "-h"; h2.append(mk("span", "lx-vh", "Part " + n + ". "), document.createTextNode(ch.title)); head.appendChild(h2);
     if (ch.kicker) head.appendChild(mk("p", "lx-kicker", ch.kicker));
-    const mw = win(ch.num + "." + (ch.label || ""), "lx-margin"); mw.w.setAttribute("aria-hidden", "true");
-    const ma = new Art(72, 44, ch.art); ma.draw(2.5 + i * .7); mw.body.appendChild(ma.c); mw.body.style.padding = "0"; head.appendChild(mw.w);
+    const mw = win(two(n) + "." + lab, "lx-margin"); mw.w.setAttribute("aria-hidden", "true");
+    const ma = new Art(72, 44, ch.art || (n ? THEMES[n - 1].art : "pond")); ma.draw(2.5 + n * .7); mw.body.appendChild(ma.c); mw.body.style.padding = "0"; head.appendChild(mw.w);
     sec.appendChild(head);
     (ch.blocks || []).forEach(b => sec.appendChild(block(b)));
     if (ch.rounds && ch.rounds.length) { const t = mk("p", "lx-trail"); t.appendChild(document.createTextNode("Read for this part:")); ch.rounds.forEach(r => { t.appendChild(document.createTextNode(" ")); t.appendChild(chip(r)); }); sec.appendChild(t); }
-    book.appendChild(sec);
+    return sec;
+  }
+  function jump(text, v, n) { const b = mk("button", "lx-jump", text); b.type = "button"; b.addEventListener("click", () => setView(v, { n })); return b; }
+  function placeholder(v, n) {
+    const sec = mk("section", "lx-part lx-wip"); sec.id = sid(v.id, n); sec.dataset.n = n; sec.setAttribute("aria-labelledby", sec.id + "-h");
+    const { w, body } = win(two(n) + "." + (n ? THEMES[n - 1].label : "INTRO"), "lx-wipwin"), h = mk("h2", "lx-wiph"); h.id = sec.id + "-h";
+    const ready = byId[firstReady()];
+    if (n === 0) {
+      h.textContent = "The " + v.name.toLowerCase() + " view is being written";
+      body.append(h, mk("p", null, "This view reads the same evidence from the seat of " + (v.short || "another reader") + ". It will follow the same twelve themes, so you can switch at any point and stay on the same theme. Until it is ready, the " + ready.name.toLowerCase() + " view is complete."));
+      if (ready.id !== v.id) body.appendChild(jump("Read the " + ready.name.toLowerCase() + " view", ready.id, 0));
+    } else {
+      h.textContent = "Part " + two(n) + ": " + themeName(n);
+      body.append(h, mk("p", null, "Being written for the " + v.name.toLowerCase() + " view."));
+      if (ready.id !== v.id && chapterOf(ready.id, n)) body.appendChild(jump("Read part " + two(n) + " in the " + ready.name.toLowerCase() + " view", ready.id, n));
+    }
+    sec.appendChild(w); return sec;
+  }
+  function ending(v) {
+    const d = mk("div", "lx-endbox"), end = mk("p", "lx-end");
+    end.append(mk("i"), document.createTextNode("END OF THE " + v.name.toUpperCase() + " VIEW \u00b7 GENERAL EDUCATION, NOT FINANCIAL ADVICE"));
+    const p = mk("p", "lx-next"); p.appendChild(document.createTextNode("Read the same twelve themes from another seat:"));
+    VIEWS.filter(o => o.id !== v.id).forEach(o => { p.appendChild(document.createTextNode(" ")); p.appendChild(jump(o.name + " view" + (o.ready ? "" : ", being written"), o.id, 0)); });
+    d.append(end, p); return d;
+  }
+  const boxes = [];
+  book.replaceChildren();
+  VIEWS.forEach(v => {
+    const box = mk("div", "lx-view"); box.id = "ls3-" + v.id; box.dataset.view = v.id; box.hidden = v.id !== active;
+    for (let n = 0; n <= 12; n++) { const ch = chapterOf(v.id, n); box.appendChild(ch ? section(v, ch, n) : placeholder(v, n)); }
+    box.appendChild(ending(v)); book.appendChild(box); boxes.push(box);
   });
-  const end = mk("p", "lx-end"); end.append(mk("i"), document.createTextNode("END OF THE 2026 Q4 STORY \u00b7 GENERAL EDUCATION, NOT FINANCIAL ADVICE")); book.appendChild(end);
 
-  // the side nav: short lowercase words, the current one darker
-  const navList = mk("ol"), links = [];
-  nav.append(mk("b", "lx-name", "where money is heading"), mk("span", "lx-meta", "2026 q4, a long read"));
-  chapters.forEach(ch => { const li = mk("li"), a = mk("a"); a.href = "#" + ch.id; a.title = ch.title; a.append(mk("b", null, ch.num), document.createTextNode((ch.label || ch.title).toLowerCase())); li.appendChild(a); navList.appendChild(li); links.push(a); });
+  // the side nav: the toggle, then short lowercase words, the current one darker
+  const navToggle = makeToggle("lx-tnav", false), navMeta = mk("span", "lx-meta"), navList = mk("ol");
+  let links = [];
+  function buildNav() {
+    navMeta.textContent = "2026 q4, the " + byId[active].name.toLowerCase() + " view";
+    navList.replaceChildren(); links = [];
+    for (let n = 0; n <= 12; n++) {
+      const ch = chapterOf(active, n), li = mk("li"), a = mk("a"); a.href = "#" + sid(active, n); a.title = ch ? ch.title : themeName(n) + " (being written)";
+      a.append(mk("b", null, two(n)), document.createTextNode(n ? THEMES[n - 1].label.toLowerCase() : "intro"));
+      if (!ch) a.classList.add("lx-wipa");
+      li.appendChild(a); navList.appendChild(li); links.push(a);
+    }
+  }
+  const markCurrent = i => { links.forEach((a, k) => k === i ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current")); const cur = links[i]; if (cur && cur.scrollIntoView && innerWidth <= 900) cur.scrollIntoView({ block: "nearest", inline: "center" }); };
   const tools = mk("div", "lx-tools"), sizeBtn = mk("button", null, "text size"), waterBtn = mk("button", null, "still water");
-  sizeBtn.type = waterBtn.type = "button"; tools.append(sizeBtn, waterBtn); nav.append(navList, tools);
+  sizeBtn.type = waterBtn.type = "button"; tools.append(sizeBtn, waterBtn);
+  nav.append(mk("span", "lx-tcap", "read it as"), navToggle, mk("b", "lx-name", "where money is heading"), navMeta, navList, tools);
   if ("IntersectionObserver" in window) {
-    const io = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) { const i = +e.target.dataset.i; links.forEach((a, k) => k === i ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current")); const cur = links[i]; if (cur && cur.scrollIntoView && innerWidth <= 900) cur.scrollIntoView({ block: "nearest", inline: "center" }); } }, { rootMargin: "-38% 0px -56% 0px" });
+    const io = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) { const box = e.target.closest(".lx-view"); if (box && box.dataset.view === active) markCurrent(+e.target.dataset.n); } }, { rootMargin: "-38% 0px -56% 0px" });
     book.querySelectorAll(".lx-part").forEach(s => io.observe(s));
     const grow = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) { e.target.querySelectorAll(".lx-fill").forEach(f => { f.style.width = f.dataset.w + "%"; }); grow.unobserve(e.target); } }, { rootMargin: "0px 0px -12% 0px" });
     book.querySelectorAll(".lx-fig").forEach(f => grow.observe(f));
   } else book.querySelectorAll(".lx-fill").forEach(f => { f.style.width = f.dataset.w + "%"; });
+
+  // which part the reader is in now, or -1 above or below the story
+  function currentN() {
+    const r = read.getBoundingClientRect(), line = innerHeight * .4;
+    if (r.top > line || r.bottom < line) return -1;
+    const box = boxes.find(b => b.dataset.view === active); let n = 0;
+    if (box) box.querySelectorAll(".lx-part").forEach(s => { if (s.getBoundingClientRect().top <= line) n = +s.dataset.n; });
+    return n;
+  }
+  // switch views: the same theme stays on screen, and a link to the old view's part becomes a link to the new one
+  function setView(v, opts) {
+    if (!byId[v]) return;
+    opts = opts || {};
+    const n = opts.n != null ? opts.n : opts.keep && v !== active ? currentN() : -1;
+    active = v; setK("mfd-lx-view", v);
+    boxes.forEach(b => { b.hidden = b.dataset.view !== v; });
+    toggles.forEach(g => g.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.view === v))));
+    heroLinks(); buildDrop(); buildNav();
+    if (pond) pond.invalidate();
+    if (n >= 0) { const t = $(sid(v, n)); if (t) { t.scrollIntoView(); replaceHash(sid(v, n)); markCurrent(n); } }
+    else { const m = /^#ls3-(gov|biz|ret)(-\d\d)?$/.exec(location.hash || ""); if (m && m[1] !== v) replaceHash("ls3-" + v + (m[2] || "")); }
+  }
+  // a link to another view's part opens that view first; this runs before the page router scrolls
+  addEventListener("hashchange", () => { mapOld(); const v = fromHash(); if (v && v !== active) setView(v, {}); });
+  setView(active, {});
 
   // text size, kept between visits
   const SIZES_T = ["15.5px", "16.5px", "18px"];
@@ -693,7 +816,7 @@
     /* the words: a mirror of the visible text, drawn only where a ripple passes */
     const T = { cv: document.createElement("canvas"), sy: -1e9, M: 360, dirty: true, cache: new Map(), blocks: [], tex: null, idle: true };
     T.x = T.cv.getContext("2d");
-    function blocks() { T.blocks = Array.from(book.querySelectorAll(".lx-part > p, .lx-part > h3, .lx-head h2, .lx-head .lx-kicker, .lx-pull p")); }
+    function blocks() { T.blocks = Array.from((book.querySelector(".lx-view:not([hidden])") || book).querySelectorAll(".lx-part > p, .lx-part > h3, .lx-head h2, .lx-head .lx-kicker, .lx-pull p")); }
     function measure(elm) {
       const out = [], sy = scrollY, sx = scrollX, range = document.createRange();
       const tw = document.createTreeWalker(elm, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentElement && n.parentElement.closest(".lx-chip, .lx-vh") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
@@ -798,7 +921,6 @@
     bg.addEventListener("webglcontextlost", e => { e.preventDefault(); running = false; read.classList.add("lx-nopond"); });
     return { setOn, invalidate, sync };
   }
-  let pond = null;
   try { pond = Pond(); } catch (e) { pond = null; }
   const pondBtn = $("lxPondBtn");
   let pondOn = getK("mfd-lx-pond", "on") !== "off";

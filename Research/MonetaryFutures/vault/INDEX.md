@@ -1,4 +1,4 @@
-# The Vault: index (built 2026-12-24)
+# The Vault: index (built 2026-12-25)
 
 Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 -I tools/ask_vault.py . "your question"`.
 
@@ -12,9 +12,9 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 | plan_version | 1 |
 | prediction | 209 |
 | price | 322 |
-| request | 23 |
+| request | 24 |
 | review | 185 |
-| round | 38 |
+| round | 39 |
 | rule | 43 |
 | source | 12 |
 | links | 5242 |

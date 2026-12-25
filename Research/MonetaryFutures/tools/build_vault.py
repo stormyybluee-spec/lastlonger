@@ -53,7 +53,8 @@ for d in sorted(root.glob("round*")):
 for pv in ("plan-5.2", "plan-5.3"):
     node(pv, "round", "Plan upgrade to version " + pv[5:], "PLAN.md")
 # long-form pages built through the same flow as rounds (REQ-023): decisions can name them as their round
-for lid, title, rel in (("landscape-2", "Landscape version 2: the whole 2026 Q4 evidence stack told as one story", "landscape/STORY_2026Q4.md"),):
+for lid, title, rel in (("landscape-2", "Landscape version 2: the whole 2026 Q4 evidence stack told as one story (replaced by version 3, kept in the archive)", "landscape/archive/STORY_2026Q4_v2.md"),
+                        ("landscape-3", "Landscape version 3: the 2026 Q4 evidence in three views (government, business, retail) on the same twelve themes", "landscape/STORY_2026Q4_GOV.md")):
     if (root / rel).exists():
         node(lid, "round", title, rel)
 

@@ -468,5 +468,18 @@
    "The pond's bending of the words runs on computers with a mouse only. Phones get the pond without it, so scrolling stays smooth"
   ],
   "status": "done"
+ },
+ {
+  "id": "REQ-024",
+  "date": "2026-12-25",
+  "title": "The Landscape in three tiers: the government view, the business view and the retail view, with longer sections",
+  "asks": [
+   "Reorganize the Landscape into three tiers, shown at the top of the page as the order to read it: the government point of view, the business point of view and the retail point of view (ordinary people, households and small savers)",
+   "The current story reads as a little summarized. Make it longer, in 12 sections"
+  ],
+  "rounds": [],
+  "landed": "",
+  "left_out": [],
+  "status": "open"
  }
 ]

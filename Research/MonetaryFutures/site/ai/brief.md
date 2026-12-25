@@ -119,4 +119,4 @@ Scenario odds, thesis cards and round summaries: https://neetmonetary.netlify.ap
 - [Everything in one file](https://neetmonetary.netlify.app/llms-full.txt)
 - [The Vault: every price reading with venue and session, court decisions with the rules they used, the rule register](https://neetmonetary.netlify.app/ai/vault/index.md)
 
-Plan version 6.0. Pack built 2026-12-24.
+Plan version 6.0. Pack built 2026-12-25.

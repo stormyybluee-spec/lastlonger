@@ -10,7 +10,7 @@ Writes into <research_root>/site/:
   ai/method.md        the method: PLAN.md section 4 (evidence ladder, the seven moves, Unseen mode)
   ai/rulebook/*.md    one file per Rulebook chapter, plus index.md, rules.md and glossary.md
   ai/intelligence.md  the Desk: the report, scenario odds and every thesis card
-  ai/landscape/*.md   one file per Landscape chapter
+  ai/landscape/*.md   one file per Landscape part (ls3-<view>-NN), short notes at the old ls2-NN names, and the October archive
   ai/index.html       the same entry point as a plain HTML page
   ai/manifest.json    file list with sizes and the build date
   robots.txt, sitemap.xml
@@ -51,8 +51,22 @@ plan = open(root / "PLAN.md", encoding="utf-8").read()
 report = open(root / "REPORT.md", encoding="utf-8").read()
 page = open(site / "index.html", encoding="utf-8").read()
 version = re.search(r"Version ([0-9.]+)\.", plan).group(1)
+# version 3 (REQ-024): three views on the same twelve themes. A flat list of the written parts keeps one code path.
+VIEW_ORDER = []
+if land.get("version") == 3:
+    land_parts = []
+    for v in land["views"]:
+        VIEW_ORDER.append(v)
+        if not v.get("ready"):
+            continue
+        for c in ([v["intro"]] if v.get("intro") else []) + v["chapters"]:
+            c = dict(c)
+            c["view"], c["view_name"] = v["id"], v["name"]
+            land_parts.append(c)
+else:
+    land_parts = land.get("chapters", [])
 titles = {c["id"]: c["title"] for c in book["chapters"]}
-titles.update({c["id"]: c["title"] for c in land["chapters"]})
+titles.update({c["id"]: c["title"] + (f" ({c['view_name'].lower()} view)" if c.get("view_name") else "") for c in land_parts})
 if land1:
     titles.update({c["id"]: c["title"] + " (October 2026 archive)" for c in land1["chapters"]})
 levels = {l["n"]: l for l in book["levels"]}
@@ -66,7 +80,7 @@ def table(cols, rows):
 
 def ref(cid):
     if cid in titles:
-        folder = "landscape" if cid.startswith(("ls-", "ls2-")) else "rulebook"
+        folder = "landscape" if cid.startswith(("ls-", "ls2-", "ls3-")) else "rulebook"
         return f"[{titles[cid]}]({BASE}/ai/{folder}/{cid}.md)"
     return str(cid)
 
@@ -150,14 +164,18 @@ def chapter_md(c, kind, src=None):
     elif kind == "archive":
         head.append(f"ARCHIVE. October 2026 Landscape, chapter {c.get('num', '')}. Id: {c['id']}. Facts as of {src.get('asOf', 'see text')}. "
                     f"Replaced on {land.get('asOf', '')} by the new Landscape ({BASE}/ai/landscape/index.md). Kept so older links work. Some numbers here are out of date.")
+    elif c.get("view_name"):
+        head.append(f"Landscape, {c['view_name'].lower()} view, part {c.get('num', '')} of 12 (00 is the view's intro). Stack: Intelligence (graded, dated findings, told from one seat). "
+                    f"Id: {c['id']}. Facts as of {land.get('asOf', 'see text')}. The same twelve themes are told in the government, business and retail views. "
+                    "Each [Desk: id] tag names the evidence card or round that holds the number.")
     else:
-        head.append(f"Landscape part {c.get('num', '')} of {len(land['chapters'])}. Stack: Intelligence (graded, dated findings told as one story). Id: {c['id']}. Facts as of {land.get('asOf', 'see text')}. "
+        head.append(f"Landscape part {c.get('num', '')} of {len(land_parts)}. Stack: Intelligence (graded, dated findings told as one story). Id: {c['id']}. Facts as of {land.get('asOf', 'see text')}. "
                     "Each [Desk: id] tag names the evidence card or round that holds the number.")
     head.append(f"Web page: {BASE}/#{c['id']} . Text built {DATE}. Guide for AI readers: {BASE}/llms.txt")
     if c.get("kicker"):
         head.append(f"*{c['kicker']}*")
     body = "\n\n".join(x for x in (block(b) for b in c["blocks"]) if x)
-    if kind == "landscape" and land.get("version") == 2:
+    if kind == "landscape" and land.get("version") in (2, 3):
         body = refs(body)
         if c.get("rounds"):
             body += "\n\nRead for this part: " + ", ".join(REF_NAME.get(r, r) for r in c["rounds"]) + "."
@@ -196,12 +214,32 @@ rules = ["# The rules, the mistakes and the questions (Fundamentals)\n", "## The
 write("ai/rulebook/rules.md", "\n\n".join(rules) + "\n")
 write("ai/rulebook/glossary.md", "# Glossary (Fundamentals)\n\n" + "\n".join(f"- **{g['t']}:** {g['d']}" for g in book["glossary"]) + "\n")
 
-# ---- landscape (the current story, then the October archive)
-for c in land["chapters"]:
+# ---- landscape (the current views, notes at the old names, then the October archive)
+for c in land_parts:
     write(f"ai/landscape/{c['id']}.md", chapter_md(c, "landscape"))
-land_idx = [f"# Landscape: {land.get('title', '')}\n\n{land.get('subtitle', '')}. Facts as of {land.get('asOf', '')}. {land.get('covers', '')}. "
-            f"About {land.get('words', 0)} words in {len(land['chapters'])} parts. Every number in the story was traced to a Desk card before the page was built. Built {DATE}.",
-            "\n".join(f"- [{c.get('num', '')}. {c['title']}]({BASE}/ai/landscape/{c['id']}.md): {c.get('kicker', '')}" for c in land["chapters"])]
+if VIEW_ORDER:
+    land_idx = [f"# Landscape: {land.get('title', '')}\n\n{land.get('subtitle', '')}. Facts as of {land.get('asOf', '')}. {land.get('covers', '')}. "
+                f"Three views read the same evidence from three seats, on the same twelve themes, so part 05 of one view and part 05 of another cover the same theme. "
+                f"About {land.get('words', 0)} words written so far. Every number was traced to a Desk card before the page was built. Built {DATE}."]
+    for v in VIEW_ORDER:
+        parts = [c for c in land_parts if c.get("view") == v["id"]]
+        if parts:
+            land_idx.append(f"## {v['name']} view ({v.get('short', '')})\n\n{v.get('about', '')}\n\n"
+                            + "\n".join(f"- [{c.get('num', '')}. {c['title']}]({BASE}/ai/landscape/{c['id']}.md): {c.get('kicker', '')}" for c in parts))
+        else:
+            land_idx.append(f"## {v['name']} view ({v.get('short', '')})\n\nBeing written. It will follow the same twelve themes.")
+    # the December 2026 story (ids ls2-00 to ls2-12) was replaced by the views: each old name now points to the same theme
+    for n in range(13):
+        alts = [f"- {v['name']} view: {BASE}/ai/landscape/ls3-{v['id']}-{n:02d}.md" for v in VIEW_ORDER if any(c["id"] == f"ls3-{v['id']}-{n:02d}" for c in land_parts)]
+        write(f"ai/landscape/ls2-{n:02d}.md", f"# Moved: Landscape part {n:02d}\n\nThis address held part {n:02d} of the December 2026 Landscape, which told the quarter as one story. "
+              f"On {land.get('asOf', '')} it was replaced by three views on the same twelve themes. The same theme is here:\n\n" + "\n".join(alts)
+              + f"\n\nAll parts: {BASE}/ai/landscape/index.md . Web page: {BASE}/#ls3-gov-{n:02d}\n")
+    land_idx.append("## Older links\n\nThe December 2026 Landscape (one story in 13 parts, ids ls2-00 to ls2-12) was replaced by the views above. "
+                    "Each old file now points to the same theme in the views, and the web page sends old links to the same part of the chosen view.")
+else:
+    land_idx = [f"# Landscape: {land.get('title', '')}\n\n{land.get('subtitle', '')}. Facts as of {land.get('asOf', '')}. {land.get('covers', '')}. "
+                f"About {land.get('words', 0)} words in {len(land_parts)} parts. Every number in the story was traced to a Desk card before the page was built. Built {DATE}.",
+                "\n".join(f"- [{c.get('num', '')}. {c['title']}]({BASE}/ai/landscape/{c['id']}.md): {c.get('kicker', '')}" for c in land_parts)]
 if land1:
     for c in land1["chapters"]:
         write(f"ai/landscape/{c['id']}.md", chapter_md(c, "archive", land1))
@@ -237,7 +275,7 @@ intel = ["# Intelligence: will energy replace money? (the Desk)",
          "## Scenario odds by horizon\n\nS1 dollar extension, S2 neutral reserve layer, S3 energy or compute standard, S4 disorderly reset. Percent, as of the report date below.\n\n" + table(["Horizon", "S1", "S2", "S3", "S4"], [[f"{h} ({lab.split(' · ')[-1]})", a, b_, c_, d] for h, lab, a, b_, c_, d in scen]),
          "## Thesis cards\n\nStatus comes from the best evidence tier behind the card. Confidence is the desk's probability in percent.\n\n" + table(["Id", "Topic", "Statement", "Status", "Confidence", "Horizon"], [[i, clusters.get(cl, cl), st, status, conf, h] for i, cl, st, status, conf, h in cards]),
          "## The report\n\n" + re.sub(r"^# .*\n", "", report, count=1).replace("\n## ", "\n### ").strip(),
-         "## Landscape (the 2026 Q4 findings told as one story)\n\n" + "\n".join(f"- [{c.get('num', '')}. {c['title']}]({BASE}/ai/landscape/{c['id']}.md): {first_line(c)}" for c in land["chapters"])
+         "## Landscape (the 2026 Q4 findings in three views: government, business and retail)\n\n" + "\n".join(f"- [{c.get('num', '')}. {titles.get(c['id'], c['title'])}]({BASE}/ai/landscape/{c['id']}.md): {first_line(c)}" for c in land_parts)
          + (f"\n\nThe October 2026 Landscape is kept as an archive: {BASE}/ai/landscape/index.md" if land1 else ""),
          f"## Every claim with its source\n\n{BASE}/claims.json holds the full ledger. Each entry has an id, the claim, an evidence tier, a status, a source URL, a source date, an as-of date and a falsifier."]
 write("ai/intelligence.md", "\n\n".join(intel) + "\n")
@@ -282,7 +320,8 @@ for lv in sorted(levels):
     chs = [c for c in book["chapters"] if c.get("level", 1) == lv]
     ll.append(f"## Fundamentals: Rulebook Level {lv}, {levels[lv]['name']}\n\n" + (chapter_list(chs, "rulebook") or "- Empty for now."))
 ll.append("## Fundamentals: reference\n\n" + "\n".join(index_lines[2:5]))
-ll.append("## Intelligence: the Landscape (the 2026 Q4 findings told as one story)\n\n" + chapter_list(land["chapters"], "landscape"))
+ll.append("## Intelligence: the Landscape (the 2026 Q4 findings in three views: government, business and retail, on the same twelve themes)\n\n"
+          + "\n".join(f"- [{titles.get(c['id'], c['title'])}]({BASE}/ai/landscape/{c['id']}.md): {first_line(c)}" for c in land_parts))
 ll.append("## Optional\n\n" + "\n".join(index_lines[6:] + ([f"- [Quarter log]({BASE}/ai/quarters.md): what came in and what went out, quarter by quarter"] if qf.exists() else [])
                                          + ([f"- [Landscape index and the October 2026 archive]({BASE}/ai/landscape/index.md): the earlier story, kept so older links work"] if land1 else [])))
 write("llms.txt", "\n\n".join(ll) + "\n")
@@ -291,7 +330,7 @@ write("llms.txt", "\n\n".join(ll) + "\n")
 full = [open(site / "llms.txt", encoding="utf-8").read(), brief, open(site / "ai/method.md", encoding="utf-8").read(), open(site / "ai/rulebook/rules.md", encoding="utf-8").read()]
 full += [open(site / f"ai/rulebook/{c['id']}.md", encoding="utf-8").read() for c in book["chapters"]]
 full += [open(site / "ai/rulebook/glossary.md", encoding="utf-8").read(), open(site / "ai/intelligence.md", encoding="utf-8").read()]
-full += [open(site / f"ai/landscape/{c['id']}.md", encoding="utf-8").read() for c in land["chapters"]]
+full += [open(site / f"ai/landscape/{c['id']}.md", encoding="utf-8").read() for c in land_parts]
 write("llms-full.txt", "\n\n---\n\n".join(full))
 
 # ---- plain HTML entry, robots, sitemap, manifest

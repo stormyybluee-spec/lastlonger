@@ -259,6 +259,13 @@
      "title": "A new Landscape: the whole 2026 Q4 evidence stack retold as one long story, in the owner's visual taste",
      "status": "done",
      "landed": "Landscape version 2 on 24 December 2026. A 13-part story of about 10,400 words from the whole 2026 Q4 stack (landscape/STORY_2026Q4.md), every one of its 396 numbers traced to a Desk card by tools/build_landscape.py. The section follows the videos' taste with original work: a pixel desktop hero with one window per part over a dithered night sky, and a white reading page over a WebGL pond with koi, lily pads, pointer ripples and words that bend where a ripple passes. The October Landscape is kept whole as an archive below the story. AI pack: ai/landscape/ls2-*.md and an index. Plan log entry and decisions D-LS2-01 to D-LS2-05"
+    },
+    {
+     "date": "2026-12-25",
+     "id": "REQ-024",
+     "title": "The Landscape in three tiers: the government view, the business view and the retail view, with longer sections",
+     "status": "open",
+     "landed": ""
     }
    ],
    "outputs": [

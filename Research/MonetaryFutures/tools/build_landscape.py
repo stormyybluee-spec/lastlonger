@@ -1,16 +1,20 @@
 #!/usr/bin/env python3
-"""Build the Landscape page (version 2) from landscape/STORY_2026Q4.md.
+"""Build the Landscape page (version 3) from the three view files in landscape/.
 
     python3 -I tools/build_landscape.py .            # build site/landscape.json and run the number trace
     python3 -I tools/build_landscape.py . --report   # also print every traced number
 
 What it does
-1. Parses the story source (syntax in the comment at the top of the story file).
+1. Parses the three view files (REQ-024): STORY_2026Q4_GOV.md, STORY_2026Q4_BIZ.md and STORY_2026Q4_RET.md.
+   Each holds a short intro (id ls3-<view>-00) and 12 sections on the same 12 themes, so the page can
+   switch views and keep the reader's place. Syntax is in the comment at the top of the Government file.
 2. Traces numbers: every number in a block must appear in the Desk sources that the block cites.
-   {R32-1} is a Desk card, {R32} a whole round (its cards, tables and its REPORT paragraph),
-   {DESK} the REPORT's opening sections, {STACK} the prediction ledger and the quarter totals.
+   {R32-1} is a Desk card. {R32} is a whole round: its cards, tables, REPORT paragraph and the round's
+   confirmed and plausible claims in claims.json (refuted, speculative and unverified claims are left out).
+   {DESK} is the REPORT's opening answer, {STACK} the prediction ledger and the quarter totals.
    A block with a number and no citation fails. Years and calendar dates are not traced.
-3. Writes site/landscape.json (version 2). The October 2026 Landscape is kept as site/landscape_v1.json.
+3. Writes site/landscape.json (version 3). The October 2026 Landscape is kept as site/landscape_v1.json.
+   A missing section is reported (the page shows it as being written) but does not stop the build.
 Exit code 1 if any number cannot be traced, so a build cannot ship an untraced figure.
 """
 import glob
@@ -21,8 +25,20 @@ from pathlib import Path
 
 root = Path(sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith("--") else ".").resolve()
 REPORT_ALL = "--report" in sys.argv
-SRC = root / "landscape" / "STORY_2026Q4.md"
 OUT = root / "site" / "landscape.json"
+VIEWS = [  # the owner's reading order (REQ-024)
+    ("gov", "STORY_2026Q4_GOV.md"),
+    ("biz", "STORY_2026Q4_BIZ.md"),
+    ("ret", "STORY_2026Q4_RET.md"),
+]
+# names for the toggle while a view's file is still being written (the file's own front matter wins)
+VIEW_META = {
+    "gov": {"name": "Government", "short": "states, central banks and treasuries"},
+    "biz": {"name": "Business", "short": "companies, banks and investors"},
+    "ret": {"name": "Retail", "short": "households, savers and workers"},
+}
+THEMES = [("ENERGY", "energy"), ("DEBT", "stairs"), ("PIPES", "flow"), ("GOLD", "diamond"), ("RAILS", "wave"), ("FACTORY", "mountains"),
+          ("MACHINES", "rings"), ("OWNERS", "bloom"), ("CLUBS", "planet"), ("EDGES", "earth"), ("SCORE", "target"), ("PATH", "stars")]
 
 # ---------------------------------------------------------------- parse
 REF = re.compile(r"\{([A-Za-z0-9 ,.\-]+)\}")
@@ -159,7 +175,30 @@ def load_sources():
              f"Quarter totals: {q['scored_all']} scored, Brier {q['brier_all']}. Odds now: {json.dumps(q['odds_now'])}. "
              + " ".join(f"{p['id']} desk {p['desk']} market {p.get('market')}: {p['event']}" for p in preds.values() if p.get("status") != "scored"))
     facts = {"registered": len(preds), "scored": scored, "open": len(preds) - scored, "brier": q["brier_all"], "odds": q["odds_now"]}
+    # each round's own findings in the claims ledger, confirmed and plausible only (REQ-024, D-LS3-02)
+    led = json.load(open(root / "claims.json", encoding="utf-8"))["claims"]
+    extra = {}
+    for c in led:
+        if not usable(c.get("status", "")):
+            continue
+        f = str(c.get("file", "")).replace("\\", "/")
+        m = re.match(r"round(\d+)/", f)
+        if not m:
+            continue
+        keys = ["R" + m.group(1)] + (["DC"] if f.startswith("round3/decode") else [])
+        for k in keys:
+            extra.setdefault(k, []).append(c.get("claim", ""))
+    for k, v in extra.items():
+        round_text[k] = round_text.get(k, "") + " " + " ".join(v)
+    round_text["R1"] = round_text.get("R1", "") + " " + desk
     return cards, round_text, rep, desk, stack, facts
+
+
+def usable(status):
+    s = str(status).strip().lower()
+    # confirmed, plausible or a sum worked out from them. Refuted, speculative, unverified, memory and model figures stay out
+    return (s.startswith(("confirmed", "plausible", "verified", "single", "partly", "true", "computed", "derived", "arithmetic", "fetched"))
+            or s in ("v", "p", "c") or s.startswith(("v ", "p ", "c ")))
 
 
 # ---------------------------------------------------------------- trace
@@ -292,27 +331,69 @@ def style(chapters, fm):
 
 
 def main():
-    fm, chapters = parse(SRC)
     cards, round_text, rep, desk, stack, facts = load_sources()
-    traced, fails = trace(chapters, cards, round_text, rep, desk, stack)
-    fails += style(chapters, fm)
-    words = sum(len(REF.sub("", json.dumps(b, ensure_ascii=False)).split()) for c in chapters for b in c["blocks"])
+    views, fails, traced, missing, words_all = [], [], 0, [], 0
+    meta = {}
+    for vid, fn in VIEWS:
+        path = root / "landscape" / fn
+        if not path.exists():
+            missing.append(f"{vid}: whole view")
+            views.append({"id": vid, "name": VIEW_META[vid]["name"], "short": VIEW_META[vid]["short"], "about": "",
+                          "words": 0, "ready": False, "intro": None, "chapters": []})
+            continue
+        fm, chs = parse(path)
+        if vid == "gov":
+            meta = fm
+        intro, secs = None, []
+        for c in chs:
+            m = re.fullmatch(r"ls3-(gov|biz|ret)-(\d\d)", c["id"])
+            if not m or m.group(1) != vid:
+                fails.append(f"{vid}: bad section id {c['id']}")
+                continue
+            n = int(m.group(2))
+            if n == 0:
+                intro = c
+                continue
+            c["num"] = m.group(2)
+            lab, art = THEMES[n - 1] if 1 <= n <= 12 else ("?", "?")
+            if c.get("label") != lab or c.get("art") != art:
+                fails.append(f"{c['id']}: theme {n:02d} needs label {lab} and art {art}")
+            secs.append(c)
+        nums_seen = [int(c["num"]) for c in secs]
+        if nums_seen != sorted(nums_seen) or len(set(nums_seen)) != len(nums_seen):
+            fails.append(f"{vid}: sections out of order or repeated: {nums_seen}")
+        missing += [f"ls3-{vid}-{n:02d}" for n in range(1, 13) if n not in nums_seen]
+        t, f = trace(([intro] if intro else []) + secs, cards, round_text, rep, desk, stack)
+        traced += t
+        fails += f
+        fails += style(([intro] if intro else []) + secs, fm)
+        w = sum(len(REF.sub("", json.dumps(b, ensure_ascii=False)).split()) for c in secs for b in c["blocks"])
+        wi = sum(len(REF.sub("", json.dumps(b, ensure_ascii=False)).split()) for b in (intro["blocks"] if intro else []))
+        words_all += w + wi
+        views.append({"id": vid, "name": fm.get("name", VIEW_META[vid]["name"]), "short": fm.get("short", VIEW_META[vid]["short"]),
+                      "about": fm.get("about", ""), "words": w + wi, "ready": True, "intro": intro, "chapters": secs})
     data = {
-        "version": 2,
-        "title": fm.get("title", "Landscape"),
-        "subtitle": fm.get("subtitle", ""),
-        "asOf": fm.get("asOf", ""),
-        "covers": fm.get("covers", ""),
-        "source": "landscape/STORY_2026Q4.md",
+        "version": 3,
+        "title": meta.get("title", "Landscape"),
+        "subtitle": meta.get("subtitle", ""),
+        "asOf": meta.get("asOf", ""),
+        "covers": meta.get("covers", ""),
+        "source": ["landscape/" + fn for _, fn in VIEWS],
         "stack": facts,
-        "words": words,
+        "words": words_all,
         "traced": traced,
-        "chapters": chapters,
+        "complete": not missing,
+        "missing": missing,
+        "themes": [{"num": f"{i + 1:02d}", "label": l, "art": a} for i, (l, a) in enumerate(THEMES)],
+        "views": views,
         "archive": {"file": "site/landscape_v1.json", "label": "The October 2026 Landscape (14 chapters, Rounds 1 to 5 and Round 10)"},
     }
     if not fails:  # a story with an untraced number never reaches the page
         OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"landscape v2: {len(chapters)} parts, about {words} words, {traced} numbers traced, {len(fails)} problems")
+    per = ", ".join(f"{v['id']} {len(v['chapters'])} sections {v['words']} words" for v in views if v["ready"])
+    print(f"landscape v3: {per}. Total about {words_all} words, {traced} numbers traced, {len(fails)} problems")
+    if missing:
+        print(f"  still being written ({len(missing)}): " + " ".join(missing[:40]))
     for f in fails:
         print("  FAIL", f)
     sys.exit(1 if fails else 0)

@@ -1,5 +1,5 @@
 {
-"built": "2026-12-24",
+"built": "2026-12-25",
 "nodes": [
 {
 "id": "round0",
@@ -220,8 +220,14 @@
 {
 "id": "landscape-2",
 "type": "round",
-"text": "Landscape version 2: the whole 2026 Q4 evidence stack told as one story",
-"file": "landscape/STORY_2026Q4.md"
+"text": "Landscape version 2: the whole 2026 Q4 evidence stack told as one story (replaced by version 3, kept in the archive)",
+"file": "landscape/archive/STORY_2026Q4_v2.md"
+},
+{
+"id": "landscape-3",
+"type": "round",
+"text": "Landscape version 3: the 2026 Q4 evidence in three views (government, business, retail) on the same twelve themes",
+"file": "landscape/STORY_2026Q4_GOV.md"
 },
 {
 "id": "REQ-001",
@@ -499,6 +505,15 @@
 "Sound: the first video's sound-wave shapes are drawn, but the page plays no audio",
 "The pond's bending of the words runs on computers with a mouse only. Phones get the pond without it, so scrolling stays smooth"
 ]
+},
+{
+"id": "REQ-024",
+"type": "request",
+"text": "The Landscape in three tiers: the government view, the business view and the retail view, with longer sections. Asks: Reorganize the Landscape into three tiers, shown at the top of the page as the order to read it: the government point of view, the business point of view and the retail point of view (ordinary people, households and small savers) / The current story reads as a little summarized. Make it longer, in 12 sections. Left out: ",
+"file": "vault/requests/REQ-024.md",
+"date": "2026-12-25",
+"status": "open",
+"left_out": []
 },
 {
 "id": "SRC-004A",
