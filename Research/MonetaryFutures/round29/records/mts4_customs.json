@@ -1,0 +1,195 @@
+{
+"note": "Rows of MTS table 4 whose classification_desc contains \"Customs\" (trimmed from the full pull of 2026-12-24)",
+"meta": 1314,
+"data": [
+{
+"record_date": "2024-09-30",
+"classification_desc": "Customs Duties",
+"current_month_net_rcpt_amt": "7249259468.35",
+"current_fytd_net_rcpt_amt": "77036909944.89",
+"prior_fytd_net_rcpt_amt": "80337268464.15"
+},
+{
+"record_date": "2024-10-31",
+"classification_desc": "Customs Duties",
+"current_month_net_rcpt_amt": "7297256976.25",
+"current_fytd_net_rcpt_amt": "7297256976.25",
+"prior_fytd_net_rcpt_amt": "6902737488.69"
+},
+{
+"record_date": "2024-11-30",
+"classification_desc": "Customs Duties",
+"current_month_net_rcpt_amt": "6711869037.96",
+"current_fytd_net_rcpt_amt": "14009126014.21",
+"prior_fytd_net_rcpt_amt": "13198943683.08"
+},
+{
+"record_date": "2024-12-31",
+"classification_desc": "Customs Duties",
+"current_month_net_rcpt_amt": "6814380564.22",
+"current_fytd_net_rcpt_amt": "20823506578.43",
+"prior_fytd_net_rcpt_amt": "18943396538.06"
+},
+{
+"record_date": "2025-01-31",
+"classification_desc": "Customs Duties",
+"current_month_net_rcpt_amt": "7341415936.58",
+"current_fytd_net_rcpt_amt": "28164922515.01",
+"prior_fytd_net_rcpt_amt": "25420022514.18"
+},
+{
+"record_date": "2025-02-28",
+"classification_desc": "Customs Duties",
+"current_month_net_rcpt_amt": "7246812675.38",
+"current_fytd_net_rcpt_amt": "35411735190.39",
+"prior_fytd_net_rcpt_amt": "31628410744.73"
+},
+{
+"record_date": "2025-03-31",
+"classification_desc": "Customs Duties",
+"current_month_net_rcpt_amt": "8167908459.56",
+"current_fytd_net_rcpt_amt": "43579643649.95",
+"prior_fytd_net_rcpt_amt": "37692695638.39"
+},
+{
+"record_date": "2025-04-30",
+"classification_desc": "Customs Duties",
+"current_month_net_rcpt_amt": "15633917348.71",
+"current_fytd_net_rcpt_amt": "59213560998.66",
+"prior_fytd_net_rcpt_amt": "44059204366.16"
+},
+{
+"record_date": "2025-05-31",
+"classification_desc": "Customs Duties",
+"current_month_net_rcpt_amt": "22172564539.21",
+"current_fytd_net_rcpt_amt": "81386125537.87",
+"prior_fytd_net_rcpt_amt": "49283866068.01"
+},
+{
+"record_date": "2025-06-30",
+"classification_desc": "Customs Duties",
+"current_month_net_rcpt_amt": "26631664231.77",
+"current_fytd_net_rcpt_amt": "108017789769.64",
+"prior_fytd_net_rcpt_amt": "55607210736.87"
+},
+{
+"record_date": "2025-07-31",
+"classification_desc": "Customs Duties",
+"current_month_net_rcpt_amt": "27670054031.40",
+"current_fytd_net_rcpt_amt": "135687843801.04",
+"prior_fytd_net_rcpt_amt": "62740698927.58"
+},
+{
+"record_date": "2025-08-31",
+"classification_desc": "Customs Duties",
+"current_month_net_rcpt_amt": "29502942749.54",
+"current_fytd_net_rcpt_amt": "165190786550.58",
+"prior_fytd_net_rcpt_amt": "69787650476.54"
+},
+{
+"record_date": "2025-09-30",
+"classification_desc": "Customs Duties",
+"current_month_net_rcpt_amt": "29674953322.24",
+"current_fytd_net_rcpt_amt": "194865739872.82",
+"prior_fytd_net_rcpt_amt": "77036909944.89"
+},
+{
+"record_date": "2025-10-31",
+"classification_desc": "Customs Duties",
+"current_month_net_rcpt_amt": "31353501081.11",
+"current_fytd_net_rcpt_amt": "31353501081.11",
+"prior_fytd_net_rcpt_amt": "7297256976.25"
+},
+{
+"record_date": "2025-11-30",
+"classification_desc": "Customs Duties",
+"current_month_net_rcpt_amt": "30755952020.41",
+"current_fytd_net_rcpt_amt": "62109453101.52",
+"prior_fytd_net_rcpt_amt": "14009126014.21"
+},
+{
+"record_date": "2025-12-31",
+"classification_desc": "Customs Duties",
+"current_month_net_rcpt_amt": "27892382035.20",
+"current_fytd_net_rcpt_amt": "90001835137.37",
+"prior_fytd_net_rcpt_amt": "20823506578.43"
+},
+{
+"record_date": "2026-01-31",
+"classification_desc": "Customs Duties",
+"current_month_net_rcpt_amt": "27742448220.24",
+"current_fytd_net_rcpt_amt": "117744283357.61",
+"prior_fytd_net_rcpt_amt": "28164922515.01"
+},
+{
+"record_date": "2026-02-28",
+"classification_desc": "Customs Duties",
+"current_month_net_rcpt_amt": "26593808711.49",
+"current_fytd_net_rcpt_amt": "144338092069.10",
+"prior_fytd_net_rcpt_amt": "35411735190.39"
+},
+{
+"record_date": "2026-03-31",
+"classification_desc": "Customs Duties",
+"current_month_net_rcpt_amt": "22154874400.70",
+"current_fytd_net_rcpt_amt": "166492966469.80",
+"prior_fytd_net_rcpt_amt": "43579643649.95"
+},
+{
+"record_date": "2026-04-30",
+"classification_desc": "Customs Duties",
+"current_month_net_rcpt_amt": "22124133547.43",
+"current_fytd_net_rcpt_amt": "188617100017.23",
+"prior_fytd_net_rcpt_amt": "59213560998.66"
+},
+{
+"record_date": "2026-05-31",
+"classification_desc": "Customs Duties",
+"current_month_net_rcpt_amt": "-42304566.23",
+"current_fytd_net_rcpt_amt": "188574795451.00",
+"prior_fytd_net_rcpt_amt": "81386125537.87"
+},
+{
+"record_date": "2026-06-30",
+"classification_desc": "Customs Duties",
+"current_month_net_rcpt_amt": "-25555668440.83",
+"current_fytd_net_rcpt_amt": "163019127010.17",
+"prior_fytd_net_rcpt_amt": "108017789769.64"
+},
+{
+"record_date": "2026-07-31",
+"classification_desc": "Customs Duties",
+"current_month_net_rcpt_amt": "-8546441906.97",
+"current_fytd_net_rcpt_amt": "154472685103.20",
+"prior_fytd_net_rcpt_amt": "135687843801.04"
+},
+{
+"record_date": "2026-08-31",
+"classification_desc": "Customs Duties",
+"current_month_net_rcpt_amt": "12835527290.42",
+"current_fytd_net_rcpt_amt": "167308212393.62",
+"prior_fytd_net_rcpt_amt": "165190786550.58"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Customs Duties",
+"current_month_net_rcpt_amt": "5910402249.78",
+"current_fytd_net_rcpt_amt": "173218614643.40",
+"prior_fytd_net_rcpt_amt": "194865739872.82"
+},
+{
+"record_date": "2026-10-31",
+"classification_desc": "Customs Duties",
+"current_month_net_rcpt_amt": "19217228460.18",
+"current_fytd_net_rcpt_amt": "19217228460.18",
+"prior_fytd_net_rcpt_amt": "31353501081.11"
+},
+{
+"record_date": "2026-11-30",
+"classification_desc": "Customs Duties",
+"current_month_net_rcpt_amt": "19903224272.34",
+"current_fytd_net_rcpt_amt": "39120452732.52",
+"prior_fytd_net_rcpt_amt": "62109453102.17"
+}
+]
+}

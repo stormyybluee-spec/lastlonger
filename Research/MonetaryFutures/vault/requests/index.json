@@ -1,0 +1,593 @@
+[
+ {
+  "id": "REQ-001",
+  "date": "2026-11-16",
+  "title": "Level 3 chapter 1 read-through notes",
+  "asks": [
+   "Feedback on Level 3: first three questions answered well, go deeper on the rest"
+  ],
+  "rounds": [
+   "round12",
+   "round13"
+  ],
+  "landed": [
+   "Rulebook Level 3 chapter 02",
+   "Level 3 epilogue plan"
+  ],
+  "left_out": [
+   "Pre-vault: the exact follow-ups were tracked only in PLAN.md round log entries for Rounds 12 and 13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "REQ-002",
+  "date": "2026-11-16",
+  "title": "Each of the seven questions becomes its own deeper chapter",
+  "asks": [
+   "One deep Level 3 chapter per question",
+   "Owner's points 2 to 5 graded in the epilogue"
+  ],
+  "rounds": [
+   "round14",
+   "round15",
+   "round16",
+   "round17",
+   "round18",
+   "round19",
+   "round22"
+  ],
+  "landed": [
+   "Rounds 14 to 18 published",
+   "Round 19 (the gate) lanes done, not drafted",
+   "Round 22 (the lever) reserved"
+  ],
+  "left_out": [
+   "Round 19 draft, review and publish",
+   "Round 22 the lever",
+   "Epilogue revision grading the owner's four points"
+  ],
+  "status": "open"
+ },
+ {
+  "id": "REQ-003",
+  "date": "2026-11-26",
+  "title": "Update the Intelligence tab Desk",
+  "asks": [
+   "Desk update for everything since the last Desk round"
+  ],
+  "rounds": [
+   "round20"
+  ],
+  "landed": [
+   "Round 20 Desk update, 37 Round 5 predictions scored"
+  ],
+  "left_out": [
+   "Summits and trade deals were missed, caught later by Round 23"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "REQ-004",
+  "date": "2026-12-01",
+  "title": "The real fourth sector video, MIC TIC FIC",
+  "asks": [
+   "Does the video make sense",
+   "A new way to measure and quantify for the Desk evidence room",
+   "Maybe quantify military, finance and tech complexes"
+  ],
+  "rounds": [
+   "round21"
+  ],
+  "landed": [
+   "Round 21 groups r21-video, r21-paid, r21-complexes, r21-money",
+   "P21-01 to P21-08"
+  ],
+  "left_out": [
+   "Video claims judged not useful were dropped from the page, kept in round21/lanes/R21A-claims.md",
+   "Control by complexes is stated as not shown, measured only by size and money flows"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "REQ-005",
+  "date": "2026-12-02",
+  "title": "ASEAN, Russia and the trilateral talk in China, trade talks",
+  "asks": [
+   "Verify the recollection of an ASEAN and Russia meeting in China and a Xi, Putin and Trump trilateral",
+   "Track all open trade talks"
+  ],
+  "rounds": [
+   "round23"
+  ],
+  "landed": [
+   "Trilateral of 19 Nov 2026 in Shenzhen confirmed",
+   "ASEAN and Russia meeting in China not found",
+   "Trade measures table, P23-01 to P23-12"
+  ],
+  "left_out": [
+   "No standing summits lane existed before, now added in Plan 5.2"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "REQ-006",
+  "date": "2026-12-11",
+  "title": "Lioness S1 AI Mode conversation: oil, market plumbing, briefing tiers",
+  "asks": [
+   "Add this knowledge to the plan or agent tasks",
+   "List what changed as a new plan version"
+  ],
+  "rounds": [
+   "plan-5.2"
+  ],
+  "landed": [
+   "Plan 5.2: Case 4, five lenses (4.8), world-events lane, footprint rows, fiction and AI-summary source rules"
+  ],
+  "left_out": [
+   "Four leads in PLAN 5.8 still to verify: 23/5 US stock trading, relabelled Malaysian crude mirror-data test, supply-shock base rates, off-hours oil volume",
+   "No fact from the conversation went to the Desk"
+  ],
+  "status": "open"
+ },
+ {
+  "id": "REQ-007",
+  "date": "2026-12-23",
+  "title": "The Vault, and the G20 Miami transcripts",
+  "asks": [
+   "Keep the price-venue rule but out of the Desk reading view",
+   "Store every owner request and all work so nothing is lost to summaries",
+   "Link everything so future questions are answered from the stack",
+   "Record why past decisions were made so rule changes can be re-checked",
+   "Update the Desk from four G20 transcripts, with salt"
+  ],
+  "rounds": [
+   "plan-5.3",
+   "round24"
+  ],
+  "landed": [
+   "PLAN 8.6 the Vault, version 5.3 (vault/, tools/build_vault.py, tools/ask_vault.py)",
+   "Lens 4 record moved to vault/prices/observations.csv, price diet on the Desk",
+   "Round 24 Desk: 18 cards on the Miami G20, 78 graded speaker claims, tension map, oil, rates, trade, Malaysia, scorecard",
+   "11 new predictions, 21 old ones scored",
+   "Calendar rows updated with results"
+  ],
+  "left_out": [
+   "P5-48 SWIFT yuan share not scored (source blocked)",
+   "Seven speaker claims listed as not checked this round (DEBATE_R24 section 2)",
+   "Tapis and Kimanis prices not found",
+   "Round 20, 21 and 23 cards over the price diet not yet slimmed",
+   "Shadow oil market (Iran by land, Venezuela) not sized"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "REQ-008",
+  "date": "2026-12-23",
+  "title": "Plain answers, the open items, an X post, and a rule for blocked sites",
+  "asks": [
+   "Explain what '3 blocks' means",
+   "Fix the open items: SWIFT yuan share (P5-48) and Tapis and Kimanis prices",
+   "Explain the gallery preview picture and the price-diet question in plain words",
+   "Read an X post (iamgingertrash, status 2134149318164537851) and the article it points to, and see what to update",
+   "Add a standing instruction: when a site or PDF is blocked for AI tools, open it in a real browser (the Claude desktop browser) instead of giving up"
+  ],
+  "rounds": [
+   "plan-5.4"
+  ],
+  "landed": [
+   "Plain answers in chat (blocks, preview picture, price diet)",
+   "PLAN 8.7 blocked sources, version 5.4, rule R-BLOCKED-SOURCE",
+   "vault/blocked.jsonl waiting list, shown in vault/INDEX.md",
+   "Tapis and Kimanis closed as not public (BLK-003)"
+  ],
+  "left_out": [
+   "P5-48 SWIFT yuan share: waiting on owner for the September 2026 tracker file (BLK-001)",
+   "Price-diet slimming of 37 older cards: waiting on owner yes or no",
+   "Gallery preview picture: waiting on owner yes or no"
+  ],
+  "status": "waiting on owner"
+ },
+ {
+  "id": "REQ-009",
+  "date": "2026-12-23",
+  "title": "The X post and article, pasted by the owner",
+  "asks": [
+   "Read the X post and the article and see what to update (continues REQ-008)"
+  ],
+  "rounds": [
+   "round25"
+  ],
+  "landed": [
+   "Post and article stored whole (SRC-008A, SRC-008B)",
+   "Round 25: 28 claims graded, 5 Desk cards, a who-gains table, 4 new predictions",
+   "Round 24 re-grade of the Putin AI spending line (D-25-10)",
+   "36 price rows in the Vault (P25-001 to P25-036)"
+  ],
+  "left_out": [
+   "Gartner page and CME notice blocked (BLK-004, BLK-005), waiting on the owner"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "REQ-010",
+  "date": "2026-12-23",
+  "title": "Curiosity questions from the whole evidence stack",
+  "asks": [
+   "Read the whole evidence stack",
+   "As world-class and niche experts with curiosity, list the deep questions (asked or not asked) that the stack does not answer, about 10 as a start, more if useful"
+  ],
+  "rounds": [
+   "round26"
+  ],
+  "landed": [
+   "Five expert readers swept the whole stack (round26/curiosity/C-A to C-E)",
+   "53 gap-checked questions with first guesses, ten ranked first (round26/curiosity/CURIOSITY.md)",
+   "Three findings about the Desk itself, and PLAN 5.9 queue"
+  ],
+  "left_out": [
+   "No question researched yet: the owner chooses which to run",
+   "Facts marked memory, to verify in the readers files were not fetched"
+  ],
+  "status": "waiting on owner"
+ },
+ {
+  "id": "REQ-011",
+  "date": "2026-12-23",
+  "title": "Run all three: self-audit, Malaysia round, 2027 debt-limit watch",
+  "asks": [
+   "Round 26: Desk self-audit (scoring rule for S1 to S4 tested on 1971 to 2025, blind re-estimate, fork ledger)",
+   "Round 27: Malaysia round (curiosity questions 5 to 8 and the Malaysia set)",
+   "Round 28: 2027 debt-limit and stablecoin-law watch, predictions before 18 January 2027"
+  ],
+  "rounds": [
+   "round26",
+   "round27",
+   "round28"
+  ],
+  "landed": "Rounds 26, 27 and 28 on the Desk (24 December 2026)",
+  "left_out": [],
+  "status": "done"
+ },
+ {
+  "id": "REQ-012",
+  "date": "2026-12-24",
+  "title": "Owner delegates the choice of the scenario scoring rule to the Desk",
+  "asks": [
+   "Decide between the one-sign rule (Round 26 court) and the stricter two-sign rule"
+  ],
+  "rounds": [
+   "round26"
+  ],
+  "landed": "PLAN 4.4a in force (one-sign rule, two-sign test printed beside it), decision D-26-16",
+  "left_out": [],
+  "status": "done"
+ },
+ {
+  "id": "REQ-013",
+  "date": "2026-12-24",
+  "title": "Apply the browsing chat's return note (eight blocked sources)",
+  "asks": [
+   "Store the note, add the numbers, close blocked items, score what it settles, fix cards it contradicts, rebuild and update the artifact"
+  ],
+  "rounds": [
+   "round24",
+   "round25",
+   "round27",
+   "round28"
+  ],
+  "landed": "SRC-009, 13 price rows, P5-48 and P21-06 scored YES, cards R24 (Gartner), R25-5 (CME), R27-3, R27-5, R27-8 corrected, BLK-001, 004, 005, 008, 010 closed",
+  "left_out": [
+   "China customs (BLK-009, after 20 January 2027)",
+   "SWIFT October edition figures (unverified)"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "REQ-014",
+  "date": "2026-12-24",
+  "title": "A quarter menu beside Desk and Landscape, to track inputs and outputs by quarter",
+  "asks": [
+   "A dropdown beside Desk and Landscape to pick a quarter",
+   "From 2027, file every request (input) and every update (output) under its quarter"
+  ],
+  "rounds": [],
+  "landed": "Quarter page and menu on the Intelligence tab (tools/build_quarters.py, quarters.json)",
+  "left_out": [],
+  "status": "done"
+ },
+ {
+  "id": "REQ-015",
+  "date": "2026-12-24",
+  "title": "Study how expert information hunters work, review the Desk's agents, and upgrade the stack with old and new listed side by side",
+  "asks": [
+   "Study expert and unorthodox methods of finding information (intelligence, investigators, open-source researchers), including 'Euclidean methods'",
+   "Say how many new agents are needed and whether current agents need better search logic and search operators",
+   "Review how the agents performed in this conversation: searching, inputs and outputs",
+   "Apply the study to upgrade the stack, and list what changed with the old and new both kept"
+  ],
+  "rounds": [],
+  "landed": "Plan version 6.0 (section 8.8, 6.1c, 6.2, 6.6, 4.6, 8), engine/ROLES.md version 6.0 cards, 14 rules in vault/rules.json, tools/reach_test.py, tools/agent_scorecard.py, tools/early_yes.py, engine/scorecards/ (agent review and resolution pass), 9 predictions scored",
+  "left_out": [
+   "Helper agents were not started for the study (the orchestrator ran it alone)",
+   "The Wayback capture index and GDELT do not connect from this machine, so the Archivist's first run waits for the owner's browser",
+   "P20-20 (the IEA's Q1 2027 balance) needs the owner's browser"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "REQ-016",
+  "date": "2026-12-24",
+  "title": "Ten or more untapped questions from the whole stack on the owner's thesis: who pays for a universal income, the world's collateral, Musk on money, and the 2030 plans",
+  "asks": [
+   "Read the whole stack again (evidence, Landscape, Rulebook)",
+   "Ask ten or more questions the stack has not tapped, on universal high income, collateral, Musk's view that money will matter less, the credit market and the 2030 plans",
+   "Find expert-level data for each and connect dots the stack has not connected",
+   "Keep going until curiosity is satisfied"
+  ],
+  "rounds": [
+   "round29"
+  ],
+  "landed": "Round 29: round29/QUESTIONS_R29.md (14 questions, belief checks B1 to B4, next questions), three lane files with 87 claims, VERIFY_R29.md, REDTEAM_R29.md, 34 records with checksums, 14 Desk cards and 8 tables, predictions P29-01 to P29-08, decisions D-29-01 to D-29-06, the Fed wealth correction to Rounds 2 and 21",
+  "left_out": [
+   "Helper agents were not started (the orchestrator ran the round alone)",
+   "Mongolia's mining-backed payments of 2010 to 2012 were not found",
+   "The full text of the 401(k) rule and the Malaysian names on the Entity List of 22 December were not read",
+   "How much foreign demand lowers the interest rate on all US debt was not measured",
+   "Searches with operators and separate disconfirming searches were mostly not run (scorecard: 0% and 2.1%)"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "REQ-017",
+  "date": "2026-12-24",
+  "title": "Adopt rule R-DISAGREE: the Desk's reasoned disagreements with markets",
+  "asks": [
+   "Adopt the rule proposed in Round 29 for future rounds"
+  ],
+  "rounds": [],
+  "landed": "Rule R-DISAGREE in vault/rules.json and PLAN 8.8.6, a target in 8.8.8, a disagreement line in tools/score_prereg.py, decision D-29-07, card R29-9 updated",
+  "left_out": [],
+  "status": "done"
+ },
+ {
+  "id": "REQ-018",
+  "date": "2026-12-24",
+  "title": "Effort level and quality: build the round gate",
+  "asks": [
+   "Does running at a lower effort level lower the quality of the output",
+   "How to keep max-level quality while running at high",
+   "Build the round gate, add effort and cost lines to the scorecard, and add rules R-CHECKER-SEAT and R-EFFORT-LOG"
+  ],
+  "rounds": [],
+  "landed": "tools/round_gate.py (21 checks, PLAN 8.8.9), effort and cost lines in tools/agent_scorecard.py, rules R-ROUND-GATE, R-CHECKER-SEAT and R-EFFORT-LOG, decision D-29-08, round29/ROUND.json in report mode, four Round 29 claim labels fixed",
+  "left_out": [],
+  "status": "done"
+ },
+ {
+  "id": "REQ-019",
+  "date": "2026-12-24",
+  "title": "Who made Senator Warren the Banking chair, and can she do what an X post fears",
+  "asks": [
+   "Who gave Senator Warren the power to chair the Senate Banking Committee",
+   "Can she do what the X post says (identity checks on wallets and miners, pressure on the SEC, control of crypto bills)",
+   "Check the X post and the chatbot reply against the record"
+  ],
+  "rounds": [
+   "round30"
+  ],
+  "landed": "round30: QUESTIONS_R30.md (the answer in one page and 13 beliefs graded), lanes R30A, R30B and R30C (57 claims), VERIFY_R30.md, REDTEAM_R30.md (16 findings), records/ (38 files with checksums), prereg.json (P30-01 to P30-07), r30_data.json (12 cards and the claim table), decisions D-30-01 to D-30-03",
+  "left_out": [],
+  "status": "done"
+ },
+ {
+  "id": "REQ-020",
+  "date": "2026-12-24",
+  "title": "Show the odds on every card that needs it, then a round on the money clubs and their size",
+  "asks": [
+   "Check which Desk cards lack the Show the odds button and add it where it is needed",
+   "Ask 10 to 20 deeper questions, some of them light-hearted, on global institutions against inner circles, and the hidden links and leaks between them",
+   "Focus on the economies that move the most: the G7 money printers, China and Russia, not Malaysia",
+   "Count millionaires by country in US dollars: the US, UK, Australia, Japan, China, Russia, Singapore and others"
+  ],
+  "rounds": [
+   "round31"
+  ],
+  "landed": "Part 1: 50 plausible cards in Rounds 20 to 30 got Show the odds panels, and the round gate now fails a plausible card without one. Part 2: Round 31 on the money clubs and their size, 16 Desk cards with 11 checked comic views, millionaires by country in US dollars (UBS, with Canada missing from its table), central bank balance sheets and broad money in US dollars, who holds US debt, hidden offshore money, Russia's frozen reserves, the clubs' members and votes, and 10 predictions",
+  "left_out": [
+   "Swift's own 2026 currency tables and Euroclear's 2026 report (blocked, BLK-011)",
+   "the Bilderberg 2026 list from its own site (blocked, BLK-012)",
+   "IMF votes country by country",
+   "an official 2026 PBoC balance sheet"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "REQ-021",
+  "date": "2026-12-24",
+  "title": "Two video transcripts: China makes everything and buys nothing, and the top 100 breakthroughs of 2026 (productivity)",
+  "asks": [
+   "Take in a video on China's trade surplus, its weak home spending, its currency, the walls going up and its pile of foreign assets and gold, and update the Desk",
+   "Use a second video on the year's science and technology breakthroughs as background on how the technology sector might change productivity and output"
+  ],
+  "rounds": [
+   "round32"
+  ],
+  "landed": "Round 32: 17 Desk cards in four groups (the surplus, the home economy, the four exits, the machines) with 3 tables and 10 Show the odds panels. Every number in the two videos that the Desk used was checked against a record or marked as not checked: China's 2026 trade (a record surplus of about USD 1.17 trillion in eleven months, exports past 4 trillion), home spending, borrowing, prices and bond yields, the yuan and its real value, US and EU walls, gold and reserves, Japan after 1985, France 1927 to 1932, US and euro area productivity, the US labour share, METR's AI task length, the Erdős and Riemann news, robots, robotaxis and clean power, and who buys the output. 14 predictions",
+  "left_out": [
+   "what China imports, item by item (customs tables not opened)",
+   "the IMF's October 2025 forecast and its own currency estimate (blocked, BLK-013)",
+   "China's national savings rate, loss-making firms and local government debt",
+   "the video's count of trade defence cases (WTO tables not found)",
+   "the EU instrument and the hybrid car cap from the legal texts",
+   "US lending in the 1920s"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "REQ-022",
+  "date": "2026-12-24",
+  "title": "Go deeper on the money clubs and their size, then check an interview with a co-inventor of the time-stamped chain of records (blockchain)",
+  "asks": [
+   "Ask 10 to 20 new and deeper questions, some light-hearted, on global institutions against inner circles and the hidden links between them, and answer them",
+   "Keep the focus on the big economies that move the most: the G7 money printers, China and Russia, not Malaysia",
+   "Go further on millionaires by country in US dollars: the US, UK, Australia, Japan, China, Russia, Singapore and others",
+   "Find related records for an interview with Scott Stornetta, co-author of the time-stamping papers cited in the Bitcoin white paper, and check its claims"
+  ],
+  "rounds": [
+   "round33",
+   "round34"
+  ],
+  "landed": "Round 33: 16 Desk cards in four groups (wealth and gold, the printers, the hidden holders, owners and forums) with 4 tables, 8 Show the odds panels and 14 predictions: who owns the money printers and where their profits go, the largest hidden holders of US debt, Russia's wealth fund and China's hidden local debt, every currency against gold since 2000 and 2007, millionaires and wealth per adult in US dollars, and what the forums can and cannot do. Round 34: 15 Desk cards in four groups (the record keepers, Bitcoin as money, energy money, jobs and trust) with 4 tables, 12 Show the odds panels and 13 predictions: the Stornetta interview checked claim by claim, from the white paper's references and the 1990 patent to the 21 million cap, Bitcoin and gold in 2026, crypto crime, stablecoins, central bank digital money, kilowatt hour money and German negative power prices, the telephone operators of the 1920s, AI and jobs, 200 years of growth and the Hong Kong deepfake call",
+  "left_out": [
+   "whether Russia counts the frozen money in its reserves (BLK-017)",
+   "Euroclear's own figures (BLK-011) and the London gold price (BLK-010)",
+   "the IMF's tables (BLK-013) and the World Economic Forum's own pages (BLK-016)",
+   "wider measures of China's local government company debt",
+   "the 1991, 1993 and 1997 time-stamping papers (behind paywalls)",
+   "an official text of the digital euro deal (BLK-029) and the Bank of Russia's digital ruble page (BLK-024)",
+   "the IMF's El Salvador releases (BLK-025), the 1921 newspaper page (BLK-026) and the St. Louis Fed note (BLK-028)",
+   "a primary source for the quote credited to Nvidia's chief executive",
+   "Bitcoin as a unit of account, and the speaker's product claims (not tested)"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "REQ-023",
+  "date": "2026-12-24",
+  "title": "A new Landscape: the whole 2026 Q4 evidence stack retold as one long story, in the owner's visual taste",
+  "asks": [
+   "Use two reference videos as the owner's visual taste and apply it, as closely as possible, to the whole Landscape section. The first shows dithered retro computer art: small pixel windows with striped title bars, a blue, violet and pink palette, particle flowers and sound-wave shapes. The second shows a calm page of text over a living pond, where fish swim under the words, the text ripples as they pass and the pointer makes rings",
+   "Read the entire Desk evidence stack for 2026 Q4 and retell it as one long story in reading mode, not bound to the Desk's order",
+   "Replace the old Landscape, a summary from October, with this new version"
+  ],
+  "rounds": [],
+  "landed": "Landscape version 2 on 24 December 2026. A 13-part story of about 10,400 words from the whole 2026 Q4 stack (landscape/STORY_2026Q4.md), every one of its 396 numbers traced to a Desk card by tools/build_landscape.py. The section follows the videos' taste with original work: a pixel desktop hero with one window per part over a dithered night sky, and a white reading page over a WebGL pond with koi, lily pads, pointer ripples and words that bend where a ripple passes. The October Landscape is kept whole as an archive below the story. AI pack: ai/landscape/ls2-*.md and an index. Plan log entry and decisions D-LS2-01 to D-LS2-05",
+  "left_out": [
+   "The videos themselves are not stored, and no name, text, label, logo or code from them was reused (D-LS2-01, D-LS2-02)",
+   "Sound: the first video's sound-wave shapes are drawn, but the page plays no audio",
+   "The pond's bending of the words runs on computers with a mouse only. Phones get the pond without it, so scrolling stays smooth"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "REQ-024",
+  "date": "2026-12-25",
+  "title": "The Landscape in three tiers: the government view, the business view and the retail view, with longer sections",
+  "asks": [
+   "Reorganize the Landscape into three tiers, shown at the top of the page as the order to read it: the government point of view, the business point of view and the retail point of view (ordinary people, households and small savers)",
+   "The current story reads as a little summarized. Make it longer, in 12 sections"
+  ],
+  "rounds": [],
+  "landed": "Landscape version 3 on 25 December 2026. One toggle at the top switches between the Government, Business and Retail views, in that order. Each view has an intro and twelve sections on the same twelve themes, about 76,200 words in all (Government about 26,100, Business about 27,200, Retail about 23,000 by the builder's count), and all 2,799 numbers were traced to the Desk card or round they cite by tools/build_landscape.py. Files: landscape/STORY_2026Q4_GOV.md, STORY_2026Q4_BIZ.md and STORY_2026Q4_RET.md, with version 2 kept in landscape/archive. AI pack: ai/landscape/ls3-gov, ls3-biz and ls3-ret files. Plan log entry and decisions D-LS3-01 to D-LS3-05",
+  "left_out": [
+   "No new rounds were run for this request. All three views use the same evidence, so a theme where one seat has little evidence ends shorter rather than padded (D-LS3-05)",
+   "The Retail view gives general education, not personal guidance. Lines on the cards that read as advice are reported as the evidence (D-LS3-04)",
+   "Version 2 is kept as a source file, not as a page. Its links open the same theme in the views (D-LS3-03)"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "REQ-025",
+  "date": "2026-12-25",
+  "title": "Raise forecast accuracy as far as sound methods allow, study world-class and unorthodox experts, and add a creative seat to the intelligence stack",
+  "asks": [
+   "Push the accuracy of the Desk's predictions and scores as high as any sound method or route allows, accepting that no forecast can be perfect",
+   "Self-study world-class experts across many fields, unorthodox ones included, and add what the intelligence stack lacks, under the Plan's rules",
+   "Add a creative, out-of-the-box seat beside the expert seats. It asks questions and offers other points of view and other solutions that officials and industry insiders may miss, gives the sourcing seat new leads, and may test the Desk's reasoning with the sources' own logic",
+   "Study the best creative thinkers and methods, from this field or any other, to build that seat. The owner's own example showed the gap: in an everyday product problem, the fix came from reusing a part the system already had, and the owner found it, not an AI assistant"
+  ],
+  "rounds": [],
+  "landed": "Plan version 6.1 on 25 December 2026, a trial (PLAN section 8.9): an odds protocol with a blind number first, distributions for thresholds on a number, a belief record with small dated updates and failure paths near the edges, and a Creative seat with two passes (C1 questions and leads before collection, C2 tests of the sources' own logic before the court), an operator deck of 14 and a lens deck of 5. Study: engine/STUDY_2026-12-25.md (30 texts). Diagnosis: engine/scorecards/FORECAST_2026-12-25.md and tools/forecast_diag.py. Checkers: tools/check_creative.py and tools/check_beliefs.py. Cards: engine/ROLES.md (Version 6.1). Pilot 1 (engine/pilots/2026-12-25/): 38 creative items, 11 tested, 9 found or upheld, three errors in the Landscape fixed in ten lines, 20 blind numbers, 9 trial updates in vault/beliefs.json. Six rules proposed in vault/rules.json. Decisions D-V61-01 to D-V61-03",
+  "left_out": [
+   "The six rules were proposed as a trial and adopted the same day on the owner's yes (REQ-026)",
+   "27 creative leads are left open for later rounds",
+   "Card R30-11 and the odds on card R4-12 wait for the next Desk round",
+   "P21-03 and P32-13 keep their numbers until the Desk reads the records the blind file cites"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "REQ-026",
+  "date": "2026-12-25",
+  "title": "Adopt the six version 6.1 rules, and add a curiosity seat that wakes during collection and searches other fields",
+  "asks": [
+   "Adopt the six rules proposed in version 6.1",
+   "Add a fourth part to the list of what version 6.1 added: one agent, or more, with the strongest creative mind, that watches the Desk's searching, collecting and reasoning and follows its own curiosity on side questions",
+   "The seat should not act all the time. It should first meet set conditions that move it from watching to asking forward-looking questions",
+   "Those questions should lead it to search sources and data from other fields to answer its curiosity",
+   "If what it finds fits the stack, add it in. If not, list it in the Desk's evidence"
+  ],
+  "rounds": [],
+  "landed": "Plan version 6.2 on 25 December 2026. The six version 6.1 rules are in force with eight new round gate checks (PLAN 8.9.8). A curiosity seat (PLAN 8.10, rule R-CURIOSITY) watches at checkpoints, wakes only past a score of 3 with two gates, asks forward questions and probes other fields. New: tools/curiosity_watch.py, tools/check_curiosity.py, the log vault/curiosity.json and Curiosity notes on the Desk page under Evidence. Pilot: 3 probes, P24-12 moved from 42 to 52, P33-06 from 30 to 22, and three side notes",
+  "left_out": [
+   "One seat, run by the main loop or by one helper, not a team of agents. One strong seat with a budget is easier to check, and more can be added if three rounds show the need",
+   "The wake score and the budgets are starting settings. They are reviewed after three rounds, and any change goes to the owner"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "REQ-027",
+  "date": "2026-12-25",
+  "title": "Refresh the six header figures from the Desk's own cards",
+  "asks": [
+   "Refresh the six figures at the top of the page from the Desk's own cards"
+  ],
+  "rounds": [],
+  "landed": "25 December 2026. US debt $40.87T on 22 December (card R33B-19), the 10-year yield 5.02% at the close of 22 December (Vault price record P28-032), Fed funds 4.00 to 4.25% since 10 December (cards R24B-18 and R30C-11), net interest $1,064.0B for the year to October 2026 (R20B-02), dollar road 76% and reset risk 15% (round3/scen.json, already current). Each figure names its source, facts are as of 22 December and the next refresh is the Fed meeting of 26 and 27 January 2027. The site build now warns when the header falls behind",
+  "left_out": [
+   "Net interest stays at the 12 months to October 2026, the newest yearly figure on a Desk card. A figure for the 12 months to November needs a new card, which the next round can add from the November Treasury statement already in round33/records"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "REQ-028",
+  "date": "2026-12-25",
+  "title": "List the blocked sites and make a browse list for a browsing chat",
+  "asks": [
+   "List every site or data source in the stack that refuses the Desk's machine and needs the owner's browser",
+   "Make an artifact here that a Claude chat with a browser can take, fill with the data it finds and hand back",
+   "Keep the handoff ready to share with that chat, which can already open the Desk artifact"
+  ],
+  "rounds": [],
+  "landed": "25 December 2026. 30 blocked items logged since 23 December: 15 closed (8 read or pasted through the owner's browser, 6 through another open source, 1 not public) and 15 open. BLK-023 closed today because FRED answered again, and BLK-030 was added for the IEA's December oil report (prediction P20-20, due 31 December). The open items are rows on the Desk browse list, a Sheet that a browsing chat fills in, built from vault/blocked.jsonl by tools/browse_rows.py. HANDOFF.md Block 1 and Block 2 point to it",
+  "left_out": [
+   "The machine's own browser (PLAN 8.7 step 2) was not tried again on the 13 upgrade items. The owner's browser is the stronger route, and these items change no score",
+   "The Bank of Russia's first estimate of the 2026 balance of payments (P31-07, late January 2027) is not on the list. The next round tries the machine first"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "REQ-029",
+  "date": "2026-12-25",
+  "title": "Show the handoff inside the browse list Sheet",
+  "asks": [
+   "Make the handoff visible inside the Sheet, where the owner was looking for it"
+  ],
+  "rounds": [],
+  "landed": "25 December 2026. The Sheet's first tab is now Handoff: the links, how the work flows back, Block 1 for the browsing chat and Block 2 for Claude Code (Sheet revision 6). HANDOFF.md in the repository stays the master copy",
+  "left_out": [],
+  "status": "done"
+ },
+ {
+  "id": "REQ-030",
+  "date": "2026-12-25",
+  "title": "Read back the filled browse list and apply it",
+  "asks": [
+   "Check the browse list the browsing chat filled in",
+   "Apply what it found to the Desk, as Block 2 of the handoff describes"
+  ],
+  "rounds": [
+   "round20",
+   "round31",
+   "round32",
+   "round33",
+   "round34"
+  ],
+  "landed": "25 December 2026. The chat's 15 rows are stored word for word (SRC-030A). 12 pages were read and applied: 11 lane rows rewritten, 3 edited and 6 new, 13 cards updated through 7 court rulings, 13 price rows and 3 belief records. Corrected: Bilderberg's 22 countries and international bodies (not 23 countries), and the yuan's Swift share outside the euro area, 2.08% for October 2026. Pass 2 (4 rows) is on the Sheet with Block 3",
+  "left_out": [
+   "P20-20 is not scored: the IEA's first quarter figure is in a subscriber table. It is void if no source shows it by 31 January 2027 (D-20-03)",
+   "BLK-026 could not be read because loc.gov was down, and BLK-009 is not out until about 20 January 2027"
+  ],
+  "status": "done"
+ }
+]

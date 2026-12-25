@@ -1,0 +1,282 @@
+[
+ {
+  "file": "A939RX0Q048SBEA.csv",
+  "bytes": 5456,
+  "sha256": "ead9aab6bcbeeb76949c887e9256031613c2918b3af106b518856bbdd5e953fd",
+  "origin": "BEA via FRED",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A939RX0Q048SBEA",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "AWHAETP.csv",
+  "bytes": 4009,
+  "sha256": "22210d854275c060677cbf729fba04910531c688739e53cdd572ec91476b4b06",
+  "origin": "BLS CES via FRED",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=AWHAETP",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "AWHNONAG.csv",
+  "bytes": 12106,
+  "sha256": "4ce0bd73756a06d3e80c6f6c70bbc3710c61875dac7a001611e2ec9585f3c041",
+  "origin": "BLS CES via FRED",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=AWHNONAG",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "B230RC0A052NBEA.csv",
+  "bytes": 1779,
+  "sha256": "db7299f106388efb878f09b546bdd8ef7844c3e6227990846965652587b0e0aa",
+  "origin": "BEA population via FRED",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=B230RC0A052NBEA",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "CURRCIR.csv",
+  "bytes": 23870,
+  "sha256": "c462f1c40319236be0c2860d416856ae4cedac83b93a3315cfc9f02986e45535",
+  "origin": "Fed via FRED",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CURRCIR",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "CUSR0000SAD.csv",
+  "bytes": 15860,
+  "sha256": "382db97954a2e9b7c7a088959683ca2c0b12d36b280a788598cf250a562a664a",
+  "origin": "BLS CPI via FRED",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUSR0000SAD",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "CUSR0000SAS.csv",
+  "bytes": 15859,
+  "sha256": "120537ff69a986cbd19732b2bfe6203cfa9abd864d7fe01c03337a3c30c1cf09",
+  "origin": "BLS CPI via FRED",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUSR0000SAS",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "CUSR0000SEHF01.csv",
+  "bytes": 16725,
+  "sha256": "e58a451d65ab983c53913a26086c3cf6547db71e5f7a84e5651116994e0f034d",
+  "origin": "BLS CPI via FRED",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUSR0000SEHF01",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "GDP.csv",
+  "bytes": 6419,
+  "sha256": "e71235da949796e2bc7804b48afaf808e42cd4493e7099c6ae3ba6309b4193f7",
+  "origin": "BEA via FRED",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDP",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "GDPCA.csv",
+  "bytes": 1996,
+  "sha256": "0dfa25e80bdd90dbb0457d409f8789ffd75f0c4cf0a386dbe5020233c763c92b",
+  "origin": "BEA via FRED",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPCA",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "IEABC.csv",
+  "bytes": 2092,
+  "sha256": "6a9c8f4545a6e2e891ae0c8f8fd6f558f861d51ce00747e545310c20c6f0ba9f",
+  "origin": "BEA via FRED",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IEABC",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "IEABCPI.csv",
+  "bytes": 1895,
+  "sha256": "8852378d0043b990579c778c37ab581c1881a8645a75ca15095854348ea01552",
+  "origin": "BEA via FRED",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IEABCPI",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "IIPUSNETIQ.csv",
+  "bytes": 1719,
+  "sha256": "be59bff81ad0588eecdb0fadd10e0751cc073bb7386d94acfd4bef931eb2b464",
+  "origin": "BEA via FRED",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IIPUSNETIQ",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "ROWCURQ027S.csv",
+  "bytes": 5322,
+  "sha256": "a6aab8a93bb80d582770907b52e3a3c46cb811aeb8e42ccbd0b05fe07ccce210",
+  "origin": "Fed Z.1 via FRED",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ROWCURQ027S",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "TB3MS.csv",
+  "bytes": 17897,
+  "sha256": "276cea746442ecdea400333337901c0c566676a3b8e1626db2f6700ab2932f91",
+  "origin": "Fed H.15 via FRED",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TB3MS",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "WFRBLB50107.csv",
+  "bytes": 2806,
+  "sha256": "099bcf0053ba979600b369ed659d6ddb360c957a6af447aab664921f87b48c28",
+  "origin": "Fed Distributional Financial Accounts via FRED, release of 18 Dec 2026",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WFRBLB50107",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "WFRBLN09053.csv",
+  "bytes": 2982,
+  "sha256": "07b7d31b80001bb6660bed1e2147740e1b995d3cce39e169de6d41795b4af359",
+  "origin": "Fed Distributional Financial Accounts via FRED, release of 18 Dec 2026",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WFRBLN09053",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "WFRBLN40080.csv",
+  "bytes": 2983,
+  "sha256": "27a34b96807bb83de2d2af2aa90d6965d2cb9451d1e42f5f5436ae8bb640132b",
+  "origin": "Fed Distributional Financial Accounts via FRED, release of 18 Dec 2026",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WFRBLN40080",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "WFRBLT01026.csv",
+  "bytes": 2972,
+  "sha256": "6cd3804f6da61120bd3fb69d355316d944a3ea9c37cf8ec8e6e17c4ba29653c0",
+  "origin": "Fed Distributional Financial Accounts via FRED, release of 18 Dec 2026",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WFRBLT01026",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "WFRBSB50203.csv",
+  "bytes": 2264,
+  "sha256": "3e9091d7efb9f2147d78a493861089bd166d5d7dbfd7db82e4d6c3ef70061ab7",
+  "origin": "Fed Distributional Financial Accounts via FRED, release of 18 Dec 2026",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WFRBSB50203",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "WFRBSB50215.csv",
+  "bytes": 2264,
+  "sha256": "ef7eb30bf1f9208a95d722dbeee7a7499b838c85b7f4a15f8591c041aa0a6658",
+  "origin": "Fed Distributional Financial Accounts via FRED, release of 18 Dec 2026",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WFRBSB50215",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "WFRBST01122.csv",
+  "bytes": 4499,
+  "sha256": "8c537f4af50bd416faf851250e77e14a937c1b8975a579a8632ae4f9c03cc5c5",
+  "origin": "Fed Distributional Financial Accounts via FRED, release of 18 Dec 2026",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WFRBST01122",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "WFRBST01134.csv",
+  "bytes": 4499,
+  "sha256": "b35808bc73412e166d2c3997282757287a42d5fe691d3acc2c7cf22b97109e3b",
+  "origin": "Fed Distributional Financial Accounts via FRED, release of 18 Dec 2026",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WFRBST01134",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "WFRBSTP1286.csv",
+  "bytes": 2413,
+  "sha256": "e505dbb15c78efc4c2a3bc40b9ceb60a48c0183af8c647c243e3d16a0f5dddfe",
+  "origin": "Fed Distributional Financial Accounts via FRED, release of 18 Dec 2026",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WFRBSTP1286",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "WFRBSTP1300.csv",
+  "bytes": 2381,
+  "sha256": "7f7aa58f01c116bfe83a43dce449683fdb0765fe18a637bb9b98ffde9cfc0f75",
+  "origin": "Fed Distributional Financial Accounts via FRED, release of 18 Dec 2026",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WFRBSTP1300",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "alfred_WFRBSB50203_20261201.csv",
+  "bytes": 2258,
+  "sha256": "bd7d404f2017d774e6cea6c13d6b1eaae86e72073898a0cad16c959afdb158df",
+  "origin": "ALFRED vintage of 1 Dec 2026 (St. Louis Fed archive of earlier releases)",
+  "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=WFRBSB50203&vintage_date=2026-12-01",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "alfred_WFRBSB50215_20261201.csv",
+  "bytes": 2258,
+  "sha256": "449406201d1e48315d5d5add19075d22cf7339046a713c9e49035c2348c516d3",
+  "origin": "ALFRED vintage of 1 Dec 2026 (St. Louis Fed archive of earlier releases)",
+  "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=WFRBSB50215&vintage_date=2026-12-01",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "alfred_WFRBST01122_20261201.csv",
+  "bytes": 4478,
+  "sha256": "134ef59b82b200f2fab87125e3a863ab2535785a4c476fb0e7d8b3499a0b5cfb",
+  "origin": "ALFRED vintage of 1 Dec 2026 (St. Louis Fed archive of earlier releases)",
+  "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=WFRBST01122&vintage_date=2026-12-01",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "alfred_WFRBSTP1286_20261201.csv",
+  "bytes": 2406,
+  "sha256": "374c4b99de6fceaa70482e5ca1f60135e101931e153116dd36e8bb84090995c5",
+  "origin": "ALFRED vintage of 1 Dec 2026 (St. Louis Fed archive of earlier releases)",
+  "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=WFRBSTP1286&vintage_date=2026-12-01",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "alfred_WFRBSTP1300_20261201.csv",
+  "bytes": 2375,
+  "sha256": "01a9aaebadd4f9b7e47e5d4c8736ce5165f25b34363e262050162b602f65c510",
+  "origin": "ALFRED vintage of 1 Dec 2026 (St. Louis Fed archive of earlier releases)",
+  "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=WFRBSTP1300&vintage_date=2026-12-01",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "alfred_top1_2026-12-01.csv",
+  "bytes": 4478,
+  "sha256": "4ac2f0dfa5d55b33e53f750ec5be1ac72210e24f4e3ea59507bf792ad505e1a4",
+  "origin": "ALFRED vintage of 1 Dec 2026 (St. Louis Fed archive of earlier releases)",
+  "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=WFRBST01134&vintage_date=2026-12-01",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "dfa-networth-levels-detail_extract.csv",
+  "bytes": 7425,
+  "sha256": "e7156d1be4270869d515f32d64cae774d47c14996d78ce5280cf3c0ef750cba4",
+  "origin": "Federal Reserve DFA (dfa.zip, file date 17 Dec 2026, and announcements page)",
+  "url": "https://www.federalreserve.gov/releases/z1/dataviz/download/zips/dfa.zip",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "dfa_announcement_2026-12-18.txt",
+  "bytes": 848,
+  "sha256": "ab7d0b027e7afe5e678430f21ca3011d226d636ae2dbdcb8c5486d39147e8def",
+  "origin": "Federal Reserve DFA (dfa.zip, file date 17 Dec 2026, and announcements page)",
+  "url": "https://www.federalreserve.gov/releases/z1/dataviz/download/zips/dfa.zip",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "mts4_customs.json",
+  "bytes": 5932,
+  "sha256": "8e2b2e6a2d2febef9c3067857b8fbb81e6888e3a7d060ba291a4138b699a9a57",
+  "origin": "Treasury Monthly Treasury Statement table 4 (fiscaldata API), customs rows only",
+  "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_4",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "mof_kenyataan_prabelanjawan_2027.html",
+  "bytes": 172422,
+  "sha256": "07207cdeb9ab6270c32e5b167bbcab2e77f2e7ae26c2a2f544cbe65388a3df6b",
+  "origin": "Ministry of Finance Malaysia, pre-Budget 2027 statement (Malay)",
+  "url": "https://mof.gov.my/portal/ms/berita/siaran-media/kenyataan-prabelanjawan-2027",
+  "read": "2026-12-24"
+ }
+]

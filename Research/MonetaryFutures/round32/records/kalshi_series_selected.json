@@ -1,0 +1,157 @@
+{
+ "derived_from": "https://api.elections.kalshi.com/trade-api/v2/series?include_product_metadata=false",
+ "read": "2026-12-24",
+ "note": "Selected rows of Kalshi's full series list (18,345 series, 23.7 MB), kept to the series this round read. The full list is not stored in the repo because of its size.",
+ "series": [
+  {
+   "ticker": "KXALPOGERETRACT",
+   "title": "Alpöge Riemann proof retraction",
+   "category": "Science and Technology",
+   "frequency": "one_off"
+  },
+  {
+   "ticker": "KXAVGTARIFF",
+   "title": "Average tariff rate",
+   "category": "Politics",
+   "frequency": "custom"
+  },
+  {
+   "ticker": "KXCHEXPORTS",
+   "title": "China Exports YoY",
+   "category": "Economics",
+   "frequency": "monthly"
+  },
+  {
+   "ticker": "KXCHIMPORTS",
+   "title": "China Imports YoY",
+   "category": "Economics",
+   "frequency": "monthly"
+  },
+  {
+   "ticker": "KXCHINAUSGDP",
+   "title": "China overtakes US GDP",
+   "category": "Economics",
+   "frequency": "one_off"
+  },
+  {
+   "ticker": "KXCHRETAIL",
+   "title": "China Retail Sales YoY ",
+   "category": "Economics",
+   "frequency": "monthly"
+  },
+  {
+   "ticker": "KXCHTRADEBAL",
+   "title": "China Balance of Trade",
+   "category": "Economics",
+   "frequency": "monthly"
+  },
+  {
+   "ticker": "KXCNIMPORT",
+   "title": "US imports of goods from China",
+   "category": "Economics",
+   "frequency": "one_off"
+  },
+  {
+   "ticker": "KXCOMPANYACTIONWAYMO",
+   "title": "Waymo paid rides per week ",
+   "category": "Financials",
+   "frequency": "one_off"
+  },
+  {
+   "ticker": "KXEFFTARIFF",
+   "title": "What will the US effective tariff rate be?",
+   "category": "Politics",
+   "frequency": "one_off"
+  },
+  {
+   "ticker": "KXGDPCN",
+   "title": "China GDP growth",
+   "category": "World",
+   "frequency": "annual"
+  },
+  {
+   "ticker": "KXIPOSPACEX",
+   "title": "When will spacex IPO",
+   "category": "Financials",
+   "frequency": "one_off"
+  },
+  {
+   "ticker": "KXMETRHORIZON",
+   "title": "AI task-completion time horizon",
+   "category": "Science and Technology",
+   "frequency": "annual"
+  },
+  {
+   "ticker": "KXNFPROD",
+   "title": "US nonfarm productivity exceeds X% YoY in any quarter reported during [year]",
+   "category": "Economics",
+   "frequency": "one_off"
+  },
+  {
+   "ticker": "KXNFPRODYOY",
+   "title": "U.S. nonfarm labor productivity growth YoY",
+   "category": "Economics",
+   "frequency": "quarterly"
+  },
+  {
+   "ticker": "KXOPTIMUS",
+   "title": "Tesla Optimus",
+   "category": "Financials",
+   "frequency": "one_off"
+  },
+  {
+   "ticker": "KXOPTIMUSDATE",
+   "title": "When will Optimus release",
+   "category": "Science and Technology",
+   "frequency": "one_off"
+  },
+  {
+   "ticker": "KXPRODCAGR",
+   "title": "U.S. productivity growth",
+   "category": "Economics",
+   "frequency": "custom"
+  },
+  {
+   "ticker": "KXRIEMANN",
+   "title": "Riemann hypothesis solved",
+   "category": "Science and Technology",
+   "frequency": "one_off"
+  },
+  {
+   "ticker": "KXRIEMANNRES",
+   "title": "Riemann Hypothesis resolution",
+   "category": "Science and Technology",
+   "frequency": "one_off"
+  },
+  {
+   "ticker": "KXTARIFFRATEPRC",
+   "title": "Tariff rate China",
+   "category": "Politics",
+   "frequency": "custom"
+  },
+  {
+   "ticker": "KXTFP",
+   "title": "Total factor productivity",
+   "category": "Economics",
+   "frequency": "custom"
+  },
+  {
+   "ticker": "KXTRDDEFCN",
+   "title": "US-China trade deficit",
+   "category": "Economics",
+   "frequency": "weekly"
+  },
+  {
+   "ticker": "KXTRUMPTRADEGAP",
+   "title": "Will Trump close the China trade gap?",
+   "category": "Economics",
+   "frequency": "annual"
+  },
+  {
+   "ticker": "KXUSCHINATRUCE",
+   "title": "US-China trade truce extension",
+   "category": "Politics",
+   "frequency": "one_off"
+  }
+ ]
+}

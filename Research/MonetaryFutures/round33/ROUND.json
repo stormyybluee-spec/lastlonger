@@ -1,0 +1,78 @@
+{
+ "round": 33,
+ "request": "REQ-022",
+ "started": "2026-12-24T12:08:00Z",
+ "gate": "required",
+ "search_budget": 50,
+ "local_languages": [
+  "ja",
+  "ru",
+  "zh"
+ ],
+ "resolution_pass": "24 December 2026: tools/early_yes.py read 126 open predictions, 60 with keyword leads, 14 with leads in this round's files. The top lead of each was read: none settles a prediction before its date. P31-09 (the EU using the immobilised Russian assets) stays open: the EUR 90 billion loan agreed in December 2025 comes from EU borrowing, not from the assets (R33C-15). The scan showed that the draft P33-11 (China's December gold) repeated P31-02, so P33-11 now asks about the Cayman Islands in the November holder table (D-33-03). P23-07 and P24-09 (the US and China truce) stay open to 10 and 11 January 2027. P21-05 stays settled NO and is held to 31 January 2027 by R-EARLY-SCORE. The items due 31 December are scored on 1 January 2027 (P20-20 still needs the IEA row read in the owner's browser).",
+ "waivers": [],
+ "ended": "2026-12-24T13:05:23Z",
+ "disagree_none_found": "One reasoned gap of 10 points or more exists: P33-01, US debt reaching USD 41 trillion by 31 December 2026 (Desk 55 against Polymarket's last trade of 6.7, with the reasons in why_differ). The four other priced predictions sit within 7 points of their markets: P33-02 (Bank of Japan holds in January, Desk 95 against 96.8), P33-03 (ECB holds in February, 92 against 94.5), P33-04 (gold settles at or below USD 3,500, 22 against 15) and P33-05 (Russia rejoins the G7, 1 against 0.4). No market was found for the other nine predictions, so no second gap exists to reason about (decision D-33-02).",
+ "measured": {
+  "at": "2026-12-24T13:05:23Z",
+  "window": [
+   "2026-12-24T12:08:00Z",
+   "2026-12-24T13:05:23Z"
+  ],
+  "searches": 32,
+  "operators": 19,
+  "disconfirming": 6,
+  "non_english": 11,
+  "primary": 7,
+  "reached": 10,
+  "helpers": [],
+  "effort": [
+   {
+    "main": {
+     "steps": 208,
+     "out": 329660,
+     "thinking": 158556,
+     "in": 416,
+     "read": 52507679,
+     "w1h": 885091,
+     "w5m": 0,
+     "think_ms": 1416165,
+     "units": 1208856,
+     "by_effort": {
+      "max": 208
+     },
+     "model": "A"
+    },
+    "helpers": {
+     "units": 0,
+     "agents": 0,
+     "by_effort": {}
+    },
+    "usd": {
+     "main": 24.2,
+     "helpers_upper_bound": 0.0
+    },
+    "shares_pct": {
+     "writing": 27,
+     "re_reading": 43,
+     "cache_writes_1h": 29,
+     "cache_writes_5m": 0,
+     "fresh_input": 0
+    }
+   }
+  ],
+  "effort_lines": [
+   "Effort: main loop max on 208 steps (thinking 6.8 s a step, 48% of 0.33M written tokens were thinking), no helpers. Token cost about 24 dollars at the main model's list rate: writing 27%, re-reading the conversation 43%, cache writes 29%."
+  ]
+ },
+ "gate_result": {
+  "at": "2026-12-24T13:05:23Z",
+  "mode": "required",
+  "passed": 20,
+  "failed": [],
+  "waived": [],
+  "not_applicable": [
+   "helpers.checker-seats"
+  ]
+ }
+}

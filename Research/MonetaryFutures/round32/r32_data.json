@@ -1,0 +1,542 @@
+{
+ "lead": {
+  "title": "China makes everything and buys nothing, and the machines that make more: who buys the output?",
+  "paras": [
+   "The owner asked the Desk to take in a video on China's trade surplus, with a second video on the year's science and technology breakthroughs as extra light on productivity. The Desk answered 14 questions in four tracks from 26 saved records (China's statistics bureau, the central bank, FRED, the World Bank, the IMF, Kalshi and Polymarket) and 48 searches, and wrote down 14 predictions.",
+   "The short answer. China sold about USD 4.25 trillion of goods in the first eleven months of 2026 and bought about 3.08 trillion, a record surplus. Its imports grew faster than its exports, so 'buys nothing' is a joke about the gap. At home, spending on goods, cars and homes is weak while services and factory profits grow. Of the four ways out (spend at home, a stronger yuan, walls abroad, piling up foreign assets), all four are moving, slowly, and caps and quotas are arriving first. The machines: in lab tests the length of task an AI can finish doubles every few months, but US output per hour is up a modest 2.4% and Europe shows no jump yet. If machines make more while the share of income paid as wages falls, someone must buy the extra. China is the early, large case of that question.",
+   "How to read it. Speech in a video is a claim by the speaker, so each number was checked against a record or marked as not checked. Each card gives the record, its date and its limits. Dollar figures use FRED market rates: averages for flows, 18 December 2026 for stocks. Comic views are checked too. No private person is named. General education, not advice."
+  ]
+ },
+ "groups": [
+  {
+   "id": "r32-surplus",
+   "nav": "The surplus",
+   "eyebrow": "Round 32, the surplus",
+   "title": "How big is China's surplus, what does it buy, and who lost the forecast",
+   "intro": "Four cards on China's trade in 2026, from the statistics bureau's release of 15 December 2026 and World Bank and IMF data. Dollar figures at FRED market rates.",
+   "items": [
+    {
+     "id": "R32-1",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 90,
+     "q": "How big is China's trade surplus in 2026, and did exports pass 4 trillion US dollars?",
+     "a": [
+      "Yes, and the surplus is a record. From January to November 2026 China exported goods worth 28,875.4 billion yuan (up 18.1%) and imported 20,925.4 billion (up 24.6%). The surplus was 7,950.0 billion yuan, about USD 1.17 trillion at market rates. Exports were about USD 4.25 trillion, against 3.77 trillion in all of 2025.",
+      "November alone: exports up 23.4% and imports up 34.3% in yuan. In dollars that is about 31.5% and 43.2% at market rates, close to the 30.2% and 41.8% that news reports give from the customs release. The November surplus was 791.0 billion yuan, about USD 118.6 billion.",
+      "The video's figures (exports past USD 4 trillion, a surplus of 1.16 trillion, up 7.8%) all sit within about 1% of the Desk's own conversion. Customs converts each month at its own official rate, so small gaps are expected.",
+      "Will the full year beat 2025? Only a very weak December could stop it. The Desk puts 97 in 100 on a higher surplus than in 2025 when customs reports, about 14 January 2027 (prediction P32-01).",
+      "Limits. The bureau's release gives yuan, not dollars. The dollar figures use the average market rate for January to November (6.795 yuan per dollar)."
+     ],
+     "v": {
+      "g": "Customs and the statistics bureau publish trade data every month, on a calendar set in advance.",
+      "b": "A surplus this size means China's factories sell abroad much of what its own buyers do not take, so prices and jobs in other countries feel it. Information, not instruction.",
+      "p": "Cheap imported goods help shoppers abroad. Workers in industries that compete with them feel the pressure first."
+     }
+    },
+    {
+     "id": "R32-2",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 80,
+     "q": "Does China really make everything and buy nothing? What does it sell, and what does it buy?",
+     "a": [
+      "It buys more than the joke says. In 2026 imports grew faster than exports (24.6% against 18.1% in yuan). The surplus still grew because exports start from a much bigger base: China sells about 1.38 yuan of goods abroad for each yuan of goods it buys.",
+      "What it sells. Machinery and electrical goods, its biggest group, grew 25.9%. Cars are the clearest case: car sales at home fell 22.9% in November while car exports rose 46.8% (the car dealers' association, in news reports). Retail sales grew 2.8% this year without cars, but only 1.0% with them.",
+      "What it buys. The bureau's release has no item by item list of imports, so the Desk cannot name the top items from its records. Factory input prices rose 8.4% in a year, which raises the value of the same amount of imports.",
+      "Comic view, checked: the shopping list. From January to November households put 10.13 trillion yuan into the bank and paid back 1.8 trillion of loans: 5.6 yuan added to deposits for each yuan of debt repaid. Both are flows over the same eleven months, so the comparison is fair. Deposits also grow when families move money out of other assets, so not all of it is new saving.",
+      "Limits. The car figures come from the dealers' association through news reports. The video's claim about chips (value doubled while the number of chips rose 3%) was not checked."
+     ],
+     "v": {
+      "g": "Officials publish the totals monthly. The detail by product sits in customs tables the Desk did not open this round.",
+      "b": "Firms abroad that compete with Chinese cars and machinery face the fastest growing part of China's exports. Information, not instruction.",
+      "p": "When a country's own families save more and borrow less, its factories look abroad for buyers."
+     }
+    },
+    {
+     "id": "R32-3",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 85,
+     "q": "How big is China in the world's factories and exports, compared with Japan at its peak?",
+     "a": [
+      "Bigger than Japan ever was. China made 14.28% of the world's goods exports in 2025, against Japan's peak of 10.19% in 1986. China made 26.8% of the world's factory output in 2025 with 16.8% of the world's GDP (World Bank and IMF data).",
+      "Against the next three. In 2024 China's factory output was 1.02 times that of the US, Japan and Germany together (US 17.0%, Japan 4.6%, Germany 5.1% of the world). The video's 'more than the three combined' holds, narrowly. Its 'nearly one third' of world factory output is high on these current dollar figures.",
+      "Peaks can fade. Japan's share of world factory output fell from 16.0% in 2001 to 4.6% in 2024.",
+      "Limits. Shares use current dollars, so a strong or weak currency moves them. Factory output here is manufacturing value added, the World Bank's measure."
+     ],
+     "v": {
+      "g": "Shares this large give China weight in every trade talk and make its industrial policy a concern for other governments.",
+      "b": "For some goods, buyers of parts and machines have few suppliers outside China. Information, not instruction.",
+      "p": "Many everyday goods, from phones to solar panels, pass through Chinese factories at some stage."
+     }
+    },
+    {
+     "id": "R32-4",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 70,
+     "q": "The forecasters' scoreboard: did the forecasts that China's surplus had peaked fail?",
+     "a": [
+      "So far, yes. In July 2026 a well known research firm said the surplus had peaked (as reported by The Economist and described by CFR, which disputed it). Since then the eleven month surplus reached about USD 1.17 trillion, up on 2025.",
+      "The IMF's own forecast moved up during the year. In April 2026 it expected a small fall in China's current account surplus (trade plus income from abroad) in dollars, from 735 to 725 billion. Its current path is 3.7% of GDP in 2025 and 4.0% in 2026, then slowly down to 3.5% in 2031. China's own data for the first nine months already show 654.1 billion.",
+      "The peak in context. China's surplus was 9.8% of its GDP in 2007. Today's 4% is much smaller as a share, but the economy grew six times over in dollars, so the surplus is about 2.4 times bigger in dollars.",
+      "Comic view, checked: China 3, forecasters 0. The Desk re-refereed the video's three matches (the peak call, a forecast about luxury goods, the IMF) and the score stands, with one match judged from search summaries only. A fourth match: will the IMF's April 2027 outlook put China's 2027 surplus at 4.0% of GDP or more? The Desk says 55 in 100 (P32-14).",
+      "Limits. One match (luxury goods) rests on search summaries of Bain's estimate. The video's 2.8% is right: the IMF's October 2025 tables, read in the owner's browser, projected China's current account at 3.3% of GDP for 2025 and 2.8% for 2026. The current path has 3.7% and 4.0%, so the forecast for 2026 rose by 1.2 points in a year."
+     ],
+     "v": {
+      "g": "IMF forecasts shape what other governments expect, and what they ask for, in trade talks.",
+      "b": "Plans that assumed China's surplus would shrink soon have been wrong two years running. Information, not instruction.",
+      "p": "A forecast is a guess with a method. When the same guess fails again and again, ask what the method leaves out."
+     }
+    }
+   ]
+  },
+  {
+   "id": "r32-home",
+   "nav": "The home economy",
+   "eyebrow": "Round 32, the home economy",
+   "title": "Why China's own buyers buy so little",
+   "intro": "Four cards on spending, prices, borrowing and income inside China, from the statistics bureau and the central bank, November 2026.",
+   "items": [
+    {
+     "id": "R32-5",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 85,
+     "q": "How weak is spending inside China?",
+     "a": [
+      "Weak in goods, cars and homes. Retail sales grew 1.0% from January to November 2026 and 0.5% in November. Investment fell 8.9%, with property down 22.1% and private investment down 12.1%. New homes sold fell 14.6% by floor area, while resales of existing homes rose 11.7%.",
+      "Borrowing. Households paid back 1.8 trillion yuan of loans in eleven months (about USD 268.5 billion) and added 10.13 trillion yuan to bank deposits. December would need more than 1.8 trillion yuan of new household loans to make the year positive. The Desk puts 97 in 100 on a fall for the full year (P32-06).",
+      "House prices. About 22% below the 2021 peak on the BIS index of existing homes, and about 39% for resales in 30 big cities on a private survey. The number depends on the measure.",
+      "Not all weak. Spending on goods and services together grew 2.5% in eleven months, services alone 4.9%. The video's 'half a percent' is the headline November figure, which leaves most services out.",
+      "Limits. The video's 'steepest fall in investment since the early 1990s' was not checked against the long series."
+     ],
+     "v": {
+      "g": "Officials have cut rates and raised pensions a little. The data show households still paying down debt.",
+      "b": "Firms selling goods, cars and homes to Chinese households face weak demand. Services hold up better. Information, not instruction.",
+      "p": "Falling home prices are a common reason families save more and spend less."
+     }
+    },
+    {
+     "id": "R32-6",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 65,
+     "q": "Is China in deflation, and what do its bond yields say?",
+     "a": [
+      "Not in the plain sense, but bond markets expect a long slow patch. Consumer prices rose 0.6% in November 2026 (0.8% without food and energy). Factory gate prices rose 5.3% and factory input prices 8.4% on a year earlier. Yet China's 10 year government bond yield fell below 1.5% in mid December, the lowest on record (news reports).",
+      "What the yield says. Investors accept less than 1.5% a year to lend to the government for ten years. That suggests they expect slow growth and low interest rates for a long time. Part of the fall may also come from banks putting their fast growing deposits into government bonds. Government bonds outstanding reached 107.71 trillion yuan, up 14.3% in a year.",
+      "Jobs and hours. The urban survey unemployment rate was 5.1% in November. Employees worked 48.3 hours a week on average.",
+      "Limits. The bond yields come from news reports. The Desk did not open the ChinaBond series itself."
+     ],
+     "v": {
+      "g": "Low yields let the government borrow cheaply, which gives it room to spend more at home if it chooses.",
+      "b": "Firms can borrow cheaply, but they borrow to build only when they expect buyers. Information, not instruction.",
+      "p": "Low interest rates help borrowers and hurt savers. In China most families are savers."
+     }
+    },
+    {
+     "id": "R32-7",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 65,
+     "q": "Where does Chinese income go, if not into the shops?",
+     "a": [
+      "Much of it is saved. Personal income tax is small, about 1.2% of GDP in 2025 (PIIE's estimate). The basic pension for residents without a job pension rose by 20 yuan to 163 yuan a month in 2026, about USD 24.3, the third yearly rise in a row. A common reading is that people therefore save for old age and illness themselves.",
+      "Not checked this round: the video's national savings rate (about 43% of GDP), the share of industrial firms losing money (a record 32% in April 2026, from The Economist) and local government debt of about USD 9 trillion. Total industrial profits rose 16.0% in January to October, so if the 32% is right, profits sit in fewer firms.",
+      "Comic view, checked: luxury goods. A 2020 forecast said mainland China would be the world's biggest luxury market by 2025. Bain's own estimate for 2025 is about EUR 40 to 45 billion, after two years of decline. One more point for China against the forecasters.",
+      "Limits. The tax and luxury figures are the firms' own estimates, read through search summaries. The pension rise comes from news reports of the official decision."
+     ],
+     "v": {
+      "g": "A bigger pension and health safety net is the policy most often proposed to raise spending at home.",
+      "b": "Firms that sell to Chinese households depend on how much families feel they must save. Information, not instruction.",
+      "p": "A basic pension of 163 yuan a month is about USD 24. Families who expect only that pension have strong reasons to save."
+     }
+    },
+    {
+     "id": "R32-8",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 80,
+     "q": "Is it all gloom? What is growing inside China?",
+     "a": [
+      "Factories with new technology. High technology manufacturing grew 18.3% in November 2026, against 4.6% for all industry. Output of industrial robots grew 17.2%, lithium batteries 27.7% and 3D printers 75.3%. Industrial firms' total profits rose 16.0% in January to October.",
+      "Investment in ideas. Investment in software, research and other intellectual property rose 9.4%, and in high technology industries 3.6%, while total investment fell 8.9%.",
+      "Services. Spending on services grew 4.9% in eleven months, against 0.8% for goods.",
+      "What it means. China's economy is split: fast in new industry and services, weak in property and in goods for households. The fast part makes more than China's own households buy, and exports of machinery and electrical goods grew 25.9%."
+     ],
+     "v": {
+      "g": "Industrial policy has put money into high technology factories, and the output shows it.",
+      "b": "Buyers abroad see more Chinese machines, batteries and robots. Rival makers see more competition. Information, not instruction.",
+      "p": "Growth in new industries does not reach every family. Property, where many families keep their wealth, is still falling."
+     }
+    }
+   ]
+  },
+  {
+   "id": "r32-exits",
+   "nav": "The four exits",
+   "eyebrow": "Round 32, the four exits",
+   "title": "Four ways out of a surplus this big, and which ones are moving",
+   "intro": "The video lists four ways out: spend at home, a stronger currency, walls abroad, or keep piling up foreign assets and lending. The home economy cards cover the first. Four cards on the other three, and on history.",
+   "items": [
+    {
+     "id": "R32-9",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 70,
+     "q": "Is the yuan rising, and is it still cheap?",
+     "a": [
+      "Rising, from a low base. The yuan rose 8.9% against the dollar, from 7.2994 on 2 January 2025 to 6.7030 on 18 December 2026. But it is only 3.7% stronger than its 2008 average. After prices are counted, its real value fell 14.0% from April 2022 to March 2026, then rose 5.5% in the year to November 2026, still 12.7% below its March 2022 peak.",
+      "Still cheap? The video quotes CFR's Brad Setser: the IMF's own model puts the yuan about 21% too cheap, and more than 30% if the true surplus is bigger than reported. PIIE gives about 21% for 2025 and about 20% for 2026. These are estimates by named analysts, not facts. The IMF's own last published estimate, for 2024, when the surplus was much smaller, put the yuan 8.5% too cheap, in a range of 3.8% to 13.1%.",
+      "What it would do. A stronger yuan makes Chinese goods dearer abroad and foreign goods cheaper in China. It is one of the four exits, and it is moving, slowly. The Desk puts 30 in 100 on the yuan being stronger than 6.60 per dollar on 31 March 2027 (P32-11).",
+      "Limits. The real exchange rate is the BIS index, read through FRED. The IMF's 2026 report, which covers 2025, was not read."
+     ],
+     "v": {
+      "g": "Exchange rate policy is set by China's central bank. A faster rise would be a policy choice, watched closely by trade partners.",
+      "b": "A stronger yuan raises the price of Chinese goods for foreign buyers and lowers costs for Chinese importers. Information, not instruction.",
+      "p": "A stronger yuan makes foreign goods and trips abroad cheaper for Chinese families."
+     }
+    },
+    {
+     "id": "R32-10",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 75,
+     "q": "Is the world putting up walls against China's goods, and does managed trade come first?",
+     "a": [
+      "Walls are rising. US imports of goods from China were USD 289.5 billion in the twelve months to October 2026, 42.7% below 2017. After a Supreme Court decision against the earlier tariffs, the White House imposed a temporary 10% duty on imports for 150 days from 24 February 2026. A new US probe proposed tariffs of up to 40% on 14 trading partners.",
+      "The truce. The US and China truce agreed in Busan runs to 10 January 2027. Both sides said in December it would be extended again, but no new end date was published. The Desk puts 70 in 100 on a new date or text by 10 January (P32-03). Markets price the general US tariff rate on Chinese goods at 10% or more but under 15% at year end.",
+      "Europe. The EU imported goods worth EUR 559.4 billion from China in 2025, a deficit of EUR 359.8 billion, close to one billion euros a day. On 9 December 2026 the European Commission proposed a tool that could set tariffs and quotas unless a qualified majority of member states objects. Reports of a cap on Chinese hybrid car exports to the EU conflict, and no official figure was found.",
+      "The video's bet: managed trade (caps and quotas) comes before a big change at home. The record so far fits that bet.",
+      "Limits. The EU proposal and the US tariff proposal were read through news reports. The video's count of anti-dumping cases was not checked."
+     ],
+     "v": {
+      "g": "Walls are now built with temporary duties, probes and quotas more than with new trade treaties.",
+      "b": "Firms that import from China face rates that change every few months, which makes contracts harder to price. Information, not instruction.",
+      "p": "Importers pay tariffs at the border, and part of the cost can reach shop prices."
+     }
+    },
+    {
+     "id": "R32-11",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 65,
+     "q": "Is China piling up gold and foreign assets, as France did from 1927 to 1932?",
+     "a": [
+      "It keeps adding gold. China's official gold was 78.94 million ounces (about 2,455 tonnes) at the end of November 2026, the 25th month of additions in a row. Official foreign currency reserves were USD 3,384.1 billion. In 2023 CFR's Brad Setser estimated that China's state held close to USD 6 trillion of foreign assets, counting state banks and funds. Narrower measures are much smaller.",
+      "France, 1927 to 1932. The economic historian Douglas Irwin finds that France raised its share of the world's gold reserves from 7% to 27% and kept most of it out of its money supply, which put other countries under strong pressure to cut prices and wages.",
+      "The comparison is partial. France kept gold under a gold standard, so its gold pile squeezed other countries' money directly. Today most big currencies float, so a pile of reserves works through trade and capital flows instead. The Desk did not compute China's share of the world's official gold this round.",
+      "Limits. The gold and reserve figures come from news reports of the official data of 7 December. Round 31 put 88 in 100 on official gold rising again in December (P31-02)."
+     ],
+     "v": {
+      "g": "Reserves and gold give a state room to act in a crisis. They also mean its savings sit in, or are lent to, other countries.",
+      "b": "Central bank buying is one of the forces behind the gold price. Information, not instruction.",
+      "p": "When a country saves by buying foreign assets, other countries in effect borrow from it to buy its goods."
+     }
+    },
+    {
+     "id": "R32-12",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 80,
+     "q": "What happened to Japan, the last big country said to make too much?",
+     "a": [
+      "Walls first, then a strong currency. In 1981 Japan agreed to limit car exports to the US to 1.68 million a year. After the Plaza Accord of September 1985, the yen rose 65% against the dollar in two years. Japan's share of world goods exports peaked at 10.19% in 1986.",
+      "Then a long fall in factory weight. Japan's share of world factory output fell from 16.0% in 2001 to 4.6% in 2024. The video says the share shrank by nearly 60% in the two decades after 1986. The Desk's file starts in 2000, so that period was not checked.",
+      "The video's lesson: a 1986 Japanese government report (led by a former head of the Bank of Japan) asked for more spending at home, and the change took decades. The Desk did not open that report this round.",
+      "Limits. The car cap is from the Japanese foreign ministry's own history file, read in the owner's browser. The yen figures are FRED data."
+     ],
+     "v": {
+      "g": "Japan accepted caps and a stronger currency under pressure from its trading partners. China is larger, and the pressure now comes from more places.",
+      "b": "When walls rise, firms often build factories inside the markets they sell to. Information, not instruction.",
+      "p": "A stronger currency makes imports cheaper for families, but can cost jobs in export factories."
+     }
+    }
+   ]
+  },
+  {
+   "id": "r32-machines",
+   "nav": "The machines",
+   "eyebrow": "Round 32, the machines",
+   "title": "Do the 2026 breakthroughs raise output, and who buys it",
+   "intro": "Five cards on the second video: the productivity data, AI task length, mathematics, robots and energy, and the question of who buys the output.",
+   "items": [
+    {
+     "id": "R32-13",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 85,
+     "q": "Do the 2026 breakthroughs show in productivity data yet?",
+     "a": [
+      "A little, in the US. Output per hour in US nonfarm business grew 2.39% in the year to the third quarter of 2026 (4.9% at an annual rate in that quarter). Since 2019 it grew about 2.27% a year, faster than 1.52% from 2007 to 2019 but slower than 3.12% from 1995 to 2004, the computer boom.",
+      "Not yet in Europe. Real labour productivity per person in the euro area grew 0.5% in 2025, 0.2% in 2024, and fell 1.1% in 2023.",
+      "What traders expect. Kalshi prices for US productivity growth in the fourth quarter of 2027 put the middle of the range near 2%, with about one chance in four of more than 3%. That is not a boom.",
+      "The Desk puts 80 in 100 on US productivity growth above 2.0% for the fourth quarter of 2026 in the first estimate (P32-07). Since 2010 productivity fell in about one quarter in four.",
+      "Limits. Productivity is noisy from quarter to quarter and is revised often. Two good years are not yet a trend."
+     ],
+     "v": {
+      "g": "Productivity sets how fast wages and tax revenue can grow without inflation.",
+      "b": "Gains from a new technology often show in national data years after firms adopt it, as with computers. Information, not instruction.",
+      "p": "Faster productivity can mean higher pay. Whether it does depends on who gets the gain."
+     }
+    },
+    {
+     "id": "R32-14",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 60,
+     "q": "How fast is AI getting better at long tasks?",
+     "a": [
+      "Fast in lab tests, with wide error bars. METR measures the length of task, in expert working time, that an AI can finish half the time. It was about 1 hour in March 2025. In November 2026 METR estimated about 40 hours for the two strongest models it measured, a full working week, doubling every 3.6 months. Its tasks are mostly software, machine learning and cybersecurity work with clear pass or fail checks, not every kind of job.",
+      "The error bars are huge. For the 40 hour estimate, the 95% range runs from 13 hours to 2,645 hours. METR itself warns that measurements above 16 hours are unreliable with its current tasks, and on the tasks it can check best the top estimate is about 27 hours.",
+      "Comic view, checked: a working week of expert time, give or take a range from a day and a half of work to more than a year of full time weeks.",
+      "Lab tests are not output. A task an AI can finish in a test is not yet a job done in a firm, and the US productivity data show only a modest rise so far. The Desk puts 45 in 100 on METR reporting an estimate of 100 hours or more by 30 June 2027 (P32-10)."
+     ],
+     "v": {
+      "g": "Governments use tests like these to judge when AI might take over whole jobs, so the error bars matter for policy.",
+      "b": "Results vary widely between sets of tasks, so a firm's own results can differ from METR's numbers. Information, not instruction.",
+      "p": "If AI can do a week of expert work, some jobs could change fast. The numbers are still too uncertain to say which, or when."
+     }
+    },
+    {
+     "id": "R32-15",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 55,
+     "q": "What happened in mathematics, and will the Riemann hypothesis win its prize?",
+     "a": [
+      "Two big claims. In May 2026 a model from the AI company OpenAI found an example that disproves a guess the mathematician Paul Erdős made in 1946, and leading mathematicians accepted it. On 20 November 2026 a mathematician at the AI company Anthropic, working with the company's AI model, announced a computer checked proof of the Riemann hypothesis, open since 1859.",
+      "Where the Riemann claim stands. On 21 November the groups behind the Lean proof checker and its maths library said they certify both the statement and the proof. A critic's paper says one condition in the proof is empty, and a reply says the flagged code is not needed. On 4 December the Clay Institute called the work historically significant and announced no prize. Its rules need publication in a qualifying outlet, then at least two years before it even considers the work.",
+      "The odds. Kalshi traders put about 68 in 100 on a prize before 2030. The Desk says 45 (P32-08): the rules alone push a decision to late 2028 at the earliest, the only Millennium Prize so far came about seven years after the first paper, and the proof is far too long for a person to read whole (17 million lines of code, the video says).",
+      "Limits. The maths news comes from news reports. The Desk did not open the papers."
+     ],
+     "v": {
+      "g": "If computer checked proofs become normal, prize bodies and journals will need rules for work no person can read whole.",
+      "b": "AI companies now compete on hard mathematics as a public test of their models. Information, not instruction.",
+      "p": "A proof checked by a computer can be right even if no person reads all of it. Mathematicians are still deciding how far to trust that."
+     }
+    },
+    {
+     "id": "R32-16",
+     "mod": false,
+     "h": "H0 to H1",
+     "s": "plausible",
+     "c": 60,
+     "q": "Robots, robotaxis and clean power: which claims are real, and do they change output per worker soon?",
+     "a": [
+      "Most are real, and still small next to whole economies. Waymo reported 500,000 paid rides a week in 2026. Renewables made 33.8% of the world's electricity in 2025, more than coal (33.0%), on Ember's count. Grid batteries passed pumped hydro by power (about 250 GW against 202 GW), though pumped hydro still stores far more energy. China's output of industrial robots grew 17.2% in November.",
+      "Markets on the pace. Kalshi's market on Waymo announcing 1 million paid rides a week before 2027 trades at about 2 in 100. The Desk also says 2 (P32-09).",
+      "Size matters. Half a million robotaxi rides a week, or a record year for batteries, changes some industries. It does not yet move a whole economy's output per worker.",
+      "Not checked: humanoid robots on production lines, and robotaxis without steering wheels carrying paying riders in Texas.",
+      "Limits. Ember's figures, the battery counts and Waymo's rides come from news reports and search summaries."
+     ],
+     "v": {
+      "g": "Cheap solar and batteries change energy security, which matters more to many governments than output per worker.",
+      "b": "Transport, power and factory firms face the biggest changes first. Information, not instruction.",
+      "p": "Robotaxis and robots may change some jobs in some cities long before they show in national data."
+     }
+    },
+    {
+     "id": "R32-17",
+     "mod": false,
+     "h": "H0 to H1",
+     "s": "plausible",
+     "c": 60,
+     "q": "If machines make more, who buys the output?",
+     "a": [
+      "China shows the problem now. In November 2026 industrial output grew 4.6% while retail sales grew 0.5%, and the gap went abroad as a record surplus. In the US, output per hour rose 2.4% in a year while the share of business income paid as wages and benefits fell to its lowest since records began in 1947, with new lows in each of the last two quarters.",
+      "Four ways the extra output can be bought: higher wages, lower prices, public transfers such as the universal income the Desk studied in Round 29, or exports to someone else. China leans on the last. Not every country can sell more abroad than it buys at the same time, because one country's surplus is another's deficit.",
+      "Limits. The wage share also moves for other reasons, such as how income is measured, housing, and the wear on machines. The link to AI is a reading of the numbers, not a proof."
+     ],
+     "v": {
+      "g": "If wages lag output, governments face pressure to tax the gains and pay transfers, the question of Round 29.",
+      "b": "Firms that make more need customers with money to spend. Information, not instruction.",
+      "p": "When the wage share falls, workers get a smaller part of what they help make, even if their pay still rises."
+     }
+    }
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "id": "r32-t-scale",
+   "nav": "China against Japan",
+   "eyebrow": "Round 32 data",
+   "title": "China's size in world shares, against Japan at its peak",
+   "cols": [
+    "Measure",
+    "Value",
+    "Date",
+    "Source"
+   ],
+   "rows": [
+    [
+     "China, share of world goods exports",
+     "14.28%",
+     "2025",
+     "World Bank"
+    ],
+    [
+     "Japan, share of world goods exports at its peak",
+     "10.19%",
+     "1986",
+     "World Bank"
+    ],
+    [
+     "China, share of world factory output",
+     "26.8%",
+     "2025",
+     "World Bank"
+    ],
+    [
+     "US, Japan and Germany, shares of world factory output",
+     "17.0%, 4.6%, 5.1%",
+     "2024",
+     "World Bank"
+    ],
+    [
+     "Japan, share of world factory output",
+     "16.0% then 4.6%",
+     "2001 then 2024",
+     "World Bank"
+    ],
+    [
+     "China, share of world GDP",
+     "16.8%",
+     "2026",
+     "IMF estimate"
+    ],
+    [
+     "China, current account surplus, share of its GDP",
+     "9.8% then 4.0%",
+     "2007 then 2026",
+     "IMF estimate"
+    ]
+   ]
+  },
+  {
+   "id": "r32-t-exits",
+   "nav": "The four exits",
+   "eyebrow": "Round 32 data",
+   "title": "The four exits on 24 December 2026",
+   "cols": [
+    "Exit",
+    "What the record shows",
+    "Moving?"
+   ],
+   "rows": [
+    [
+     "Spend at home",
+     "Retail sales up 1.0% (January to November), household loans down 1.8 trillion yuan, services up 4.9%",
+     "Slowly"
+    ],
+    [
+     "A stronger currency",
+     "Yuan up 8.9% against the dollar since 2 January 2025, real value still 12.7% below its 2022 peak",
+     "Partly"
+    ],
+    [
+     "Walls abroad",
+     "US imports from China 42.7% below 2017, a temporary 10% US duty, a new EU tool proposed",
+     "Yes"
+    ],
+    [
+     "Pile up foreign assets and lend",
+     "Official gold up 25 months in a row, reserves USD 3,384.1 billion",
+     "Yes"
+    ]
+   ]
+  },
+  {
+   "id": "r32-t-machines",
+   "nav": "Machines in numbers",
+   "eyebrow": "Round 32 data",
+   "title": "The machines: lab tests against the national data",
+   "cols": [
+    "Measure",
+    "Value",
+    "Period",
+    "Source"
+   ],
+   "rows": [
+    [
+     "US output per hour, growth in a year",
+     "2.39%",
+     "To the third quarter of 2026",
+     "BLS data via FRED"
+    ],
+    [
+     "US output per hour, yearly growth",
+     "2.27%",
+     "Late 2019 to 2026",
+     "BLS data via FRED"
+    ],
+    [
+     "US output per hour, yearly growth",
+     "1.52%",
+     "2007 to 2019",
+     "BLS data via FRED"
+    ],
+    [
+     "US output per hour, yearly growth",
+     "3.12%",
+     "1995 to 2004",
+     "BLS data via FRED"
+    ],
+    [
+     "Euro area productivity per person",
+     "0.5%",
+     "2025",
+     "Eurostat"
+    ],
+    [
+     "US labour share (index)",
+     "93.279, lowest since 1947",
+     "Third quarter of 2026",
+     "BLS data via FRED"
+    ],
+    [
+     "AI task length, strongest models",
+     "about 40 hours (range 13 to 2,645)",
+     "November 2026",
+     "METR"
+    ],
+    [
+     "AI task length, doubling time",
+     "3.6 months",
+     "2025 to 2026",
+     "METR"
+    ],
+    [
+     "Renewables, share of world electricity",
+     "33.8% (coal 33.0%)",
+     "2025",
+     "Ember, via news reports"
+    ],
+    [
+     "US productivity above 3% in late 2027",
+     "about 24 in 100",
+     "Price on 24 December 2026",
+     "Kalshi"
+    ]
+   ]
+  }
+ ]
+}

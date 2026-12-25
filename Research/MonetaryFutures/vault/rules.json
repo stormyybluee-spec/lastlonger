@@ -1,0 +1,753 @@
+[
+ {
+  "id": "R-LADDER",
+  "name": "Evidence ladder: tiers and statuses for every claim",
+  "where": "PLAN 4.1",
+  "introduced": {
+   "version": "1.0",
+   "date": "2026-10-22"
+  },
+  "scope": [
+   "claim"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-DATED",
+  "name": "Every figure carries a source, a source date and an as-of date",
+  "where": "PLAN 4.1 and engine/SOURCES.md",
+  "introduced": {
+   "version": "1.0",
+   "date": "2026-10-22"
+  },
+  "scope": [
+   "claim",
+   "desk-price"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-MARKET-ODDS",
+  "name": "Compare desk odds with a market price where one exists",
+  "where": "PLAN 4.1c",
+  "introduced": {
+   "version": "3.0",
+   "date": "2026-10-22"
+  },
+  "scope": [
+   "prediction"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-PREREG",
+  "name": "Predictions are written before the event with an exact resolution rule and scored after",
+  "where": "PLAN round log Round 5, tools/score_prereg.py",
+  "introduced": {
+   "version": "3.5",
+   "date": "2026-10-23"
+  },
+  "scope": [
+   "prediction"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-7MOVES",
+  "name": "The intel flow: seven moves with sourcing steps and pass tests",
+  "where": "PLAN 4.5",
+  "introduced": {
+   "version": "4.0",
+   "date": "2026-10-24"
+  },
+  "scope": [
+   "desk-claim"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-INDEPENDENCE",
+  "name": "Verifier and red team work blind and in parallel, the court decides",
+  "where": "PLAN 6.3",
+  "introduced": {
+   "version": "4.1",
+   "date": "2026-10-24"
+  },
+  "scope": [
+   "court"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-UNSEEN",
+  "name": "Unseen mode: graded guesses past where documents stop, never shown as findings",
+  "where": "PLAN 4.7",
+  "introduced": {
+   "version": "5.0",
+   "date": "2026-11-11"
+  },
+  "scope": [
+   "desk-claim"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-TWO-STACKS",
+  "name": "Fundamentals stack and Intelligence stack are kept apart",
+  "where": "PLAN 1.1",
+  "introduced": {
+   "version": "5.1",
+   "date": "2026-11-11"
+  },
+  "scope": [
+   "page"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-PLAIN",
+  "name": "Plain English for an 18-year-old reader with English as a second language",
+  "where": "PLAN 8.1",
+  "introduced": {
+   "version": "1.0",
+   "date": "2026-10-22"
+  },
+  "scope": [
+   "page"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-NEUTRAL",
+  "name": "No blame on any people, nation or faith, neutral words on leaders",
+  "where": "PLAN 8.1",
+  "introduced": {
+   "version": "1.0",
+   "date": "2026-10-22"
+  },
+  "scope": [
+   "page",
+   "desk-claim"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-LENS-SEAT",
+  "name": "Lens 1, whose seat: winners and losers table, Malaysia always a row",
+  "where": "PLAN 4.8",
+  "introduced": {
+   "version": "5.2",
+   "date": "2026-12-11"
+  },
+  "scope": [
+   "price-shock"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-LENS-ACTOR",
+  "name": "Lens 2, what kind of actor, not only which nation",
+  "where": "PLAN 4.8",
+  "introduced": {
+   "version": "5.2",
+   "date": "2026-12-11"
+  },
+  "scope": [
+   "actor"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-LENS-TWO-MARKETS",
+  "name": "Lens 3, track the official and the shadow market side by side",
+  "where": "PLAN 4.8",
+  "introduced": {
+   "version": "5.2",
+   "date": "2026-12-11"
+  },
+  "scope": [
+   "oil",
+   "sanctions"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-LENS-PRICE-VENUE",
+  "name": "Lens 4, every price records venue, session and kind, a move counts as lasting only after a second dated reading",
+  "where": "PLAN 4.8",
+  "introduced": {
+   "version": "5.2",
+   "date": "2026-12-11"
+  },
+  "scope": [
+   "desk-price"
+  ],
+  "changes": [
+   {
+    "version": "5.3",
+    "date": "2026-12-23",
+    "what": "The venue record moves to the Vault price table (vault/prices/observations.csv). The Desk prints only the one or two prices that carry an argument, each with its Vault id."
+   }
+  ],
+  "status": "in force"
+ },
+ {
+  "id": "R-LENS-WHO-KNOWS",
+  "name": "Lens 5, who knows first, and the footprints each channel leaves",
+  "where": "PLAN 4.8",
+  "introduced": {
+   "version": "5.2",
+   "date": "2026-12-11"
+  },
+  "scope": [
+   "insider"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-WORLD-LANE",
+  "name": "Standing world-events lane in every Desk round",
+  "where": "PLAN 6.5, engine/ROLES.md",
+  "introduced": {
+   "version": "5.2",
+   "date": "2026-12-11"
+  },
+  "scope": [
+   "round"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-SRC-FICTION",
+  "name": "Fiction is class F, a source of hypotheses only",
+  "where": "engine/SOURCES.md",
+  "introduced": {
+   "version": "5.2",
+   "date": "2026-12-11"
+  },
+  "scope": [
+   "claim"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-SRC-AISUMMARY",
+  "name": "An AI search summary is T5 until each claim is checked against the page it cites",
+  "where": "engine/SOURCES.md",
+  "introduced": {
+   "version": "5.2",
+   "date": "2026-12-11"
+  },
+  "scope": [
+   "claim"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-SPEECH-CLAIM",
+  "name": "A number said in a speech or video is a claim by the speaker, graded confirmed, partly confirmed, contradicted, not found or opinion",
+  "where": "PLAN 8.6",
+  "introduced": {
+   "version": "5.3",
+   "date": "2026-12-23"
+  },
+  "scope": [
+   "speech"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-VAULT-FIRST",
+  "name": "Before new research, ask the Vault (tools/ask_vault.py) and reuse what is there",
+  "where": "PLAN 8.6",
+  "introduced": {
+   "version": "5.3",
+   "date": "2026-12-23"
+  },
+  "scope": [
+   "round"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-VERBATIM",
+  "name": "Every owner request and every pasted source is stored whole in the Vault before any summary",
+  "where": "PLAN 8.6",
+  "introduced": {
+   "version": "5.3",
+   "date": "2026-12-23"
+  },
+  "scope": [
+   "request"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-DECISION-STAMP",
+  "name": "Every court decision is written to vault/decisions.jsonl with the rules and plan version it relied on",
+  "where": "PLAN 8.6",
+  "introduced": {
+   "version": "5.3",
+   "date": "2026-12-23"
+  },
+  "scope": [
+   "court"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-RULE-SWEEP",
+  "name": "When a rule is added or changed, tools/build_vault.py lists every earlier decision that relied on it or falls in its scope, for re-checking",
+  "where": "PLAN 8.6",
+  "introduced": {
+   "version": "5.3",
+   "date": "2026-12-23"
+  },
+  "scope": [
+   "court"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-PRICE-DIET",
+  "name": "Price diet: the visible part of a Desk card (headline, question, first paragraph) carries at most two prices or money figures, the whole card at most five, every other reading lives in the Vault",
+  "where": "PLAN 8.6",
+  "introduced": {
+   "version": "5.3",
+   "date": "2026-12-23"
+  },
+  "scope": [
+   "desk-price"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-BLOCKED-SOURCE",
+  "name": "Blocked sources: when a site or PDF refuses an AI tool, try a real browser, then a browser on the owner's computer, then ask the owner for the file. Never guess the content, never treat a summary of a blocked file as the file, and never use tricks to get around a site's block. Log it in vault/blocked.jsonl",
+  "where": "PLAN.md section 8.7, engine/ROLES.md, engine/SOURCES.md",
+  "introduced": {
+   "version": "5.4",
+   "date": "2026-12-23"
+  },
+  "scope": [
+   "source"
+  ],
+  "changes": [],
+  "status": "active"
+ },
+ {
+  "id": "R-COLLECTION-PLAN",
+  "name": "Every Standard or Full round writes its requirements and the record for each before Wave 1 (REQS_RN.md, the Collection manager)",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "round"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-SEARCH-PROTOCOL",
+  "name": "Each requirement gets a record query, a local-language query when an actor does not publish in English, and a disconfirming query",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "search"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-API-FIRST",
+  "name": "Read vault/reach.json and use the data API or the record itself before any news page",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "source"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-DEPTH",
+  "name": "Claims carry a depth: D3 the record, D2 an official page about it, D1 news quoting it, D0 no traceable origin. T0 and T1 claims need D2 or D3",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "claim"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-QUOTE-RECORD",
+  "name": "Every T0 to T2 claim carries the exact words or cell value it rests on, copied at lane time",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "claim"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-SOURCE-GRADE",
+  "name": "Each source carries reliability A to F and credibility 1 to 6 (NATO scale) next to the evidence tier",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "source"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-CIRCULAR",
+  "name": "Reports that trace to one origin (one wire story, press release or dataset) count as one source",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "claim",
+   "source"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-IDENTITY-CHECK",
+  "name": "A number with an accounting partner is checked against it: mass balance, mirror trade, unit price, the Treasury cash identity, sectoral balances",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "claim",
+   "oil",
+   "price-shock"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-EARLY-SCORE",
+  "name": "Every round runs tools/early_yes.py and scores the predictions that the source named in their rule has already settled. A NO is never scored before its window ends",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "scoring"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-CALENDAR",
+  "name": "Scheduled dates come from the issuer's own published calendar. A search that finds no date is not proof that there is none",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "new-prediction"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-STATUS-QUO",
+  "name": "A prediction of change inside a short window writes the base rate of nothing happening first",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "new-prediction"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-CALIBRATION",
+  "name": "Calibration bins each quarter. No extremizing of the Desk's odds before 150 scored predictions",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "scoring"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-SCORECARD",
+  "name": "An agent scorecard every round for the round's time window (tools/agent_scorecard.py)",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "round"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-OPEN-SOURCE-ETHICS",
+  "name": "Legal open sources only. No hacking, pretexting, paywall or bot-block workarounds, tracking of private persons, or material non-public information",
+  "where": "PLAN 8.8",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "source",
+   "search"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-DISAGREE",
+  "name": "Each round with market-priced events looks for at least two predictions where the Desk has a written reason to differ from the market by 10 points or more, with the evidence that would prove it wrong (field why_differ), or says none was found. No disagreement without a reason",
+  "where": "PLAN 8.8.6",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "new-prediction"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-ROUND-GATE",
+  "name": "A round closes only when tools/round_gate.py passes. A check that cannot pass needs a written waiver with its reason in the round's ROUND.json. From Round 30 the site build stops while the newest required round fails",
+  "where": "PLAN 8.8.9",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "round-close"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-CHECKER-SEAT",
+  "name": "Helpers that check work (verifiers, red teams, cold readers, blind estimators, the court) run on the same model as the main loop at high effort or above, or the main loop does the check itself. Smaller models only for mechanical jobs such as downloads",
+  "where": "PLAN 8.8.6",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "helper-model"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-EFFORT-LOG",
+  "name": "Each round records its effort levels, helpers and token cost from tools/agent_scorecard.py, in ROUND.json and as an Effort line in its log entry, so quality can be compared across effort levels. Model names are not stored",
+  "where": "PLAN 8.8.6",
+  "introduced": {
+   "version": "6.0",
+   "date": "2026-12-24"
+  },
+  "scope": [
+   "round-close"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-BLIND-FIRST",
+  "name": "Before the Desk sees a market price or its own earlier number, a blind estimator writes a number with its comparison class, adjustments as odds factors and the strongest case against (PLAN 8.9.2). The blind number, the market price and the Desk's final number are all kept and scored. After 30 scored items carry both a blind number and a market price, the way of combining them that scores best is proposed to the owner. Until then the final number is the Desk's own judgment",
+  "where": "PLAN.md section 8.9, engine/ROLES.md (Version 6.1), engine/STUDY_2026-12-25.md",
+  "introduced": {
+   "version": "6.1",
+   "date": "2026-12-25"
+  },
+  "scope": [
+   "new-prediction",
+   "scoring"
+  ],
+  "changes": [
+   {
+    "version": "6.1",
+    "date": "2026-12-25",
+    "what": "Adopted on the owner's yes (REQ-026), the same day it was proposed as a trial (REQ-025). In force for new predictions and rounds from 25 December 2026. Open predictions get their records and failure paths at their next review"
+   }
+  ],
+  "status": "in force"
+ },
+ {
+  "id": "R-DISTRIBUTION",
+  "name": "A prediction on a threshold for a number (a data release, a market level, a count) writes a central estimate (the official nowcast where one exists), a spread from the series' own history or volatility, and the chance past the threshold, with the arithmetic. A story moves that chance only through a written odds factor",
+  "where": "PLAN.md section 8.9, engine/ROLES.md (Version 6.1), engine/STUDY_2026-12-25.md",
+  "introduced": {
+   "version": "6.1",
+   "date": "2026-12-25"
+  },
+  "scope": [
+   "new-prediction"
+  ],
+  "changes": [
+   {
+    "version": "6.1",
+    "date": "2026-12-25",
+    "what": "Adopted on the owner's yes (REQ-026), the same day it was proposed as a trial (REQ-025). In force for new predictions and rounds from 25 December 2026. Open predictions get their records and failure paths at their next review"
+   }
+  ],
+  "status": "in force"
+ },
+ {
+  "id": "R-BELIEF-RECORD",
+  "name": "Each open prediction due within 120 days has a belief record in vault/beliefs.json: what supports it, what is against it, what is still open, the next review date, and dated updates, each with a new number and the odds factor behind it. It is reviewed at each named trigger, in each round that touches its theme, and at least every 30 days. The registered number is never rewritten. The scorekeeper scores the first, latest and time-averaged numbers",
+  "where": "PLAN.md section 8.9, engine/ROLES.md (Version 6.1), engine/STUDY_2026-12-25.md",
+  "introduced": {
+   "version": "6.1",
+   "date": "2026-12-25"
+  },
+  "scope": [
+   "new-prediction",
+   "scoring"
+  ],
+  "changes": [
+   {
+    "version": "6.1",
+    "date": "2026-12-25",
+    "what": "Adopted on the owner's yes (REQ-026), the same day it was proposed as a trial (REQ-025). In force for new predictions and rounds from 25 December 2026. Open predictions get their records and failure paths at their next review"
+   }
+  ],
+  "status": "in force"
+ },
+ {
+  "id": "R-EDGE-CHECK",
+  "name": "A call at 75 or above, or 25 or below, lists the ways it could turn out wrong, with a chance for each, and the number follows from them",
+  "where": "PLAN.md section 8.9, engine/ROLES.md (Version 6.1), engine/STUDY_2026-12-25.md",
+  "introduced": {
+   "version": "6.1",
+   "date": "2026-12-25"
+  },
+  "scope": [
+   "new-prediction"
+  ],
+  "changes": [
+   {
+    "version": "6.1",
+    "date": "2026-12-25",
+    "what": "Adopted on the owner's yes (REQ-026), the same day it was proposed as a trial (REQ-025). In force for new predictions and rounds from 25 December 2026. Open predictions get their records and failure paths at their next review"
+   }
+  ],
+  "status": "in force"
+ },
+ {
+  "id": "R-CREATIVE-SEAT",
+  "name": "Standard and Full rounds run the Creative seat (PLAN 8.9.3): pass C1 after the brief and before collection, pass C2 beside the verifier and red team. Everything it writes is a provocation until a lane finds the record or the court upholds the logic, and nothing it writes goes on a card directly. The court answers each challenge (revise, rebut or park). The round logs items, unique items, leads tested and found, challenges upheld, and numbers or cards changed",
+  "where": "PLAN.md section 8.9, engine/ROLES.md (Version 6.1), engine/STUDY_2026-12-25.md",
+  "introduced": {
+   "version": "6.1",
+   "date": "2026-12-25"
+  },
+  "scope": [
+   "round"
+  ],
+  "changes": [
+   {
+    "version": "6.1",
+    "date": "2026-12-25",
+    "what": "Adopted on the owner's yes (REQ-026), the same day it was proposed as a trial (REQ-025). In force for new predictions and rounds from 25 December 2026. Open predictions get their records and failure paths at their next review"
+   }
+  ],
+  "status": "in force"
+ },
+ {
+  "id": "R-SHADOW-RECAL",
+  "name": "Every forecast diagnosis (tools/forecast_diag.py) reports a held-out shadow recalibration of the Desk's odds. At 150 scored items a recalibration is proposed to the owner only if it beats the Desk's own numbers by more than 0.005 on held-out items. Extends R-CALIBRATION, which stays in force",
+  "where": "PLAN.md section 8.9, engine/ROLES.md (Version 6.1), engine/STUDY_2026-12-25.md",
+  "introduced": {
+   "version": "6.1",
+   "date": "2026-12-25"
+  },
+  "scope": [
+   "scoring"
+  ],
+  "changes": [
+   {
+    "version": "6.1",
+    "date": "2026-12-25",
+    "what": "Adopted on the owner's yes (REQ-026), the same day it was proposed as a trial (REQ-025). In force for new predictions and rounds from 25 December 2026. Open predictions get their records and failure paths at their next review"
+   }
+  ],
+  "status": "in force"
+ },
+ {
+  "id": "R-CURIOSITY",
+  "name": "Added on 25 December 2026 at the owner's request (REQ-026). Standard and Full rounds run the curiosity seat. It watches at two or more checkpoints and probes only a candidate that scores 3 or more and passes the stake and learnable gates: at most 3 probes, each with at most 4 searches and 4 reads, stopping after two empty steps in a row. Every probe ends FIT, SIDE, OPEN or DROP in vault/curiosity.json. FIT finds enter the stack only under the Desk's usual source rules. SIDE notes are shown on the Desk page and never used for odds. The score and budgets are reviewed after three rounds, and changes go to the owner",
+  "where": "PLAN.md section 8.10, engine/ROLES.md (Version 6.2), engine/STUDY_2026-12-25_CURIOSITY.md",
+  "introduced": {
+   "version": "6.2",
+   "date": "2026-12-25"
+  },
+  "scope": [
+   "round"
+  ],
+  "changes": [],
+  "status": "in force"
+ }
+]

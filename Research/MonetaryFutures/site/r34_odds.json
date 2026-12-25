@@ -1,0 +1,155 @@
+{
+ "R34-2": {
+  "likely": 90,
+  "headline": "About 9 in 10: block 1,050,000, the next halving, is mined before 1 May 2028 (P34-13).",
+  "up": [
+   "Blocks came every 597.8 seconds on average since April 2024",
+   "The network resets its difficulty every 2,016 blocks to stay near 10 minutes"
+  ],
+  "down": [
+   "A long fall in mining power that keeps blocks slower than about 622 seconds on average for 16 months"
+  ],
+  "watch": "Bitcoin's block height and block times, in any public block explorer"
+ },
+ "R34-3": {
+  "likely": 5,
+  "headline": "About 1 in 20: coins in wallets labelled as the creator's move before 2028 (P34-02). Kalshi's last trade was 31 cents.",
+  "up": [
+   "A quantum computer able to break the signatures arrives far sooner than NIST's timetable",
+   "A wallet is wrongly labelled as the creator's and then moves"
+  ],
+  "down": [
+   "No coins labelled as the creator's have moved in about 16 years",
+   "Kalshi's market for the rest of 2026 trades at 1 to 3 cents"
+  ],
+  "watch": "Kalshi's market on the creator's coins, and Arkham's labels for those wallets"
+ },
+ "R34-4": {
+  "likely": 70,
+  "headline": "About 7 in 10: Bitcoin ends 2026 below USD 50,000 on Kalshi's year-end reading (P34-01). Kalshi said about 59.",
+  "up": [
+   "Bitcoin was USD 48,537.51 on 24 December, about 3% under the line",
+   "Replaying 2026's own 8-day moves ends below the line about 77% of the time"
+  ],
+  "down": [
+   "A rise of 3% or more in the last week of the year",
+   "Traders may expect a year-end bounce"
+  ],
+  "watch": "Kalshi's year-end Bitcoin market, settled on the CF Benchmarks index at midnight New York time on 1 January 2027"
+ },
+ "R34-5": {
+  "likely": 10,
+  "headline": "About 1 in 10: the US government announces that it bought Bitcoin (not seized) for its reserve by the end of 2027 (P34-12).",
+  "up": [
+   "The order allows ways to add coins that cost taxpayers nothing extra, which a later plan could use",
+   "A law from Congress that pays for purchases"
+  ],
+  "down": [
+   "The order rules out any extra cost to taxpayers",
+   "Bitcoin fell 46.3% in 2026, which weakens the case for buying"
+  ],
+  "watch": "Announcements from the Treasury and the White House, and the Federal Register"
+ },
+ "R34-6": {
+  "likely": 85,
+  "headline": "About 17 in 20: Chainalysis's next yearly report, due in early 2027, again puts the illicit share of traced volume below 1%.",
+  "up": [
+   "The share stayed below 1% in the report for 2025",
+   "The share is taken of all traced volume, which is very large"
+  ],
+  "down": [
+   "A big jump in sanctions evasion through rouble or dollar tokens",
+   "A change in how Chainalysis counts"
+  ],
+  "watch": "Chainalysis's Crypto Crime Report, early 2027"
+ },
+ "R34-7": {
+  "likely": 85,
+  "headline": "About 17 in 20: Tether still holds more than half of all dollar stablecoins on 30 June 2027 (P34-05).",
+  "up": [
+   "Tether held about 60.5% on 24 December 2026",
+   "Its lead over the next coin was about USD 100 billion"
+  ],
+  "down": [
+   "A fast rise of rival coins, such as USD Coin",
+   "A loss of trust in Tether's reserves"
+  ],
+  "watch": "DefiLlama's stablecoin page, on 30 June 2027"
+ },
+ "R34-8": {
+  "likely": 70,
+  "headline": "About 7 in 10: the EU law on the digital euro is published in the Official Journal by the end of 2027 (P34-06).",
+  "up": [
+   "A provisional deal was reported on 10 December 2026",
+   "The ECB wants the law in place to start a pilot in 2027"
+  ],
+  "down": [
+   "No official record of the deal was read",
+   "Legal review and votes after a deal often take many months"
+  ],
+  "watch": "The Official Journal of the European Union, and the European Parliament's votes in 2027"
+ },
+ "R34-9": {
+  "likely": 40,
+  "headline": "About 2 in 5: Eurostat's EU household price for the second half of 2026 comes in below EUR 0.2896 a kilowatt hour, the level a year earlier (P34-08).",
+  "up": [
+   "The first half of 2026 was lower, at EUR 0.2832"
+  ],
+  "down": [
+   "German wholesale power averaged EUR 164.93 a megawatt hour in the second half of 2026, against EUR 98.71 in the first",
+   "Wholesale rises reach home bills with a delay"
+  ],
+  "watch": "Eurostat's table nrg_pc_204, usually updated in April or May"
+ },
+ "R34-10": {
+  "likely": 65,
+  "headline": "About 2 in 3: Germany's power price is below zero in at least 400 hours of 2027 (P34-07).",
+  "up": [
+   "There were 462 such hours in 2026 to 25 December",
+   "Most fell in spring and summer, when solar output peaks"
+  ],
+  "down": [
+   "More batteries and flexible use soak up the cheap hours",
+   "A dull, cloudy spring and summer"
+  ],
+  "watch": "SMARD's hourly series for Germany and Luxembourg, read in early January 2028"
+ },
+ "R34-11": {
+  "likely": 70,
+  "headline": "About 7 in 10: the next yearly figure from the Cambridge Centre for Alternative Finance puts Bitcoin's electricity use above 138 TWh.",
+  "up": [
+   "A later news item put it near 190 TWh a year by late 2025 (not checked)"
+  ],
+  "down": [
+   "Bitcoin fell 46.3% in 2026, which pushes the least efficient miners to switch off",
+   "Newer machines use less power for the same work"
+  ],
+  "watch": "The Cambridge Centre for Alternative Finance's electricity index"
+ },
+ "R34-12": {
+  "likely": 70,
+  "headline": "About 7 in 10: O*NET's next figure for switchboard operators is below 35,400 (P34-10).",
+  "up": [
+   "O*NET marks the job 'Decline'",
+   "Operator jobs have fallen for decades"
+  ],
+  "down": [
+   "Answering services hire more as other firms hand their calls out",
+   "A change in how the jobs are counted"
+  ],
+  "watch": "O*NET's page for switchboard operators (43-2011.00), updated with new Labor Department projections"
+ },
+ "R34-13": {
+  "likely": 25,
+  "headline": "About 1 in 4: at least 8% of service firms in the New York Fed's 2027 survey say they laid off workers because of AI (P34-11).",
+  "up": [
+   "The share rose from 1% to 4% in a year",
+   "AI use by service firms rose from 40% to more than 60%"
+  ],
+  "down": [
+   "Firms so far retrain far more often than they replace",
+   "Doubling again in one year is a big step"
+  ],
+  "watch": "The New York Fed's Liberty Street Economics, around September 2027"
+ }
+}

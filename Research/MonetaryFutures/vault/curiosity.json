@@ -1,0 +1,460 @@
+{
+ "version": 1,
+ "note": "The curiosity seat's log (PLAN 8.10). Checked by tools/check_curiosity.py. Side notes are shown on the Desk page under Evidence and are never used for odds.",
+ "runs": [
+  {
+   "id": "RUN-2026-12-25-P1",
+   "round": "pilot",
+   "date": "2026-12-25",
+   "by": "The orchestrator, playing the curiosity seat in the main loop at the highest effort, with no helpers",
+   "checkpoints": [
+    {
+     "at": "2026-12-25T12:12:40Z",
+     "stage": "Desk-wide watch at the start of the pilot (no round open)",
+     "candidates_seen": 139,
+     "top": [
+      {
+       "key": "P32-13",
+       "score": 4,
+       "signals": [
+        "SURPRISE 2",
+        "GAP 1",
+        "DUE_SOON 1"
+       ]
+      },
+      {
+       "key": "P24-10",
+       "score": 4,
+       "signals": [
+        "SURPRISE 2",
+        "CONFLICT 2"
+       ]
+      },
+      {
+       "key": "P28-01",
+       "score": 4,
+       "signals": [
+        "SURPRISE 1",
+        "CONFLICT 2",
+        "MARKET_GAP 1"
+       ],
+       "seat_score": 1,
+       "seat_signals": [
+        "SURPRISE 1"
+       ]
+      },
+      {
+       "key": "P31-07",
+       "score": 3,
+       "signals": [
+        "SURPRISE 2",
+        "GAP 1"
+       ]
+      },
+      {
+       "key": "P21-03",
+       "score": 3,
+       "signals": [
+        "SURPRISE 2",
+        "GAP 1"
+       ]
+      },
+      {
+       "key": "P33-06",
+       "score": 2,
+       "signals": [
+        "SURPRISE 2"
+       ],
+       "seat_score": 4,
+       "seat_signals": [
+        "SURPRISE 2",
+        "GAP 1",
+        "DUE_SOON 1"
+       ]
+      },
+      {
+       "key": "P33-07",
+       "score": 2,
+       "signals": [
+        "SURPRISE 2"
+       ]
+      },
+      {
+       "key": "P5-46",
+       "score": 1,
+       "signals": [
+        "MARKET_GAP 1"
+       ]
+      },
+      {
+       "key": "P5-52",
+       "score": 1,
+       "signals": [
+        "MARKET_GAP 1"
+       ]
+      },
+      {
+       "key": "P24-12",
+       "score": 1,
+       "signals": [
+        "SURPRISE 1"
+       ],
+       "seat_score": 3,
+       "seat_signals": [
+        "SURPRISE 1",
+        "GAP 1",
+        "FRAGILE 1"
+       ]
+      }
+     ],
+     "woke": [
+      "P24-10",
+      "P24-12",
+      "P33-06"
+     ],
+     "not_woken": [
+      {
+       "key": "P28-01",
+       "why": "Its market prices a different event (a law raising the limit before 1 July 2027, a lower bound by its own note), so the conflict and market gap points do not count. The blind estimator's 85 used the wrong measure of room under the debt limit (total debt, not the debt that counts), which the Desk already corrected. Seat score 1."
+      },
+      {
+       "key": "P33-07",
+       "why": "Score 2, a blind gap only. The Desk already moved from 60 to 45 on the 2026 rate rises, and no record is due before the February accounts."
+      },
+      {
+       "key": "P5-52",
+       "why": "Score 1. The market gap compares the Desk's later update with a price read at registration. The ruling is due by 31 December and the Desk's scoring will read it."
+      },
+      {
+       "key": "P5-46",
+       "why": "Score 1. The gap is explained in its market note (supply flat for a year), and the item resolves on 31 December."
+      }
+     ],
+     "routed": [
+      {
+       "key": "P32-13",
+       "record": "China customs export totals for December 2025 and November 2026 (customs main site, reached)",
+       "when": "now, then the December 2026 release in mid January",
+       "why": "The surprise comes from the blind estimator's reading of the customs table, so reading it is faster than a probe"
+      },
+      {
+       "key": "P31-07",
+       "record": "The Bank of Russia's monthly balance of payments table, January to November 2026",
+       "when": "now, then the first 2026 estimate in January",
+       "why": "The surprise comes from the blind estimator's reading of the monthly table, which the Desk has not read itself"
+      },
+      {
+       "key": "P21-03",
+       "record": "BEA corporate profits and GDP for the third quarter of 2026 (also on FRED)",
+       "when": "now, then the fourth quarter release in late March",
+       "why": "The surprise comes from the blind estimator's figure of 14.85% of GDP, which the Desk has not read itself"
+      }
+     ]
+    },
+    {
+     "at": "2026-12-25T12:27:14Z",
+     "stage": "Desk-wide watch after the probes, with the watch tool's fixes from this pilot (the pilot's stand-in for the checkpoint before the court)",
+     "candidates_seen": 139,
+     "top": [
+      {
+       "key": "P33-07",
+       "score": 2,
+       "signals": [
+        "SURPRISE 2"
+       ]
+      },
+      {
+       "key": "P28-01",
+       "score": 1,
+       "signals": [
+        "SURPRISE 1"
+       ]
+      },
+      {
+       "key": "P32-13",
+       "score": 4,
+       "signals": [
+        "SURPRISE 2",
+        "GAP 1",
+        "DUE_SOON 1"
+       ],
+       "held": "routed to the collection manager on 2026-12-25: China customs export totals for December 2025 and November 2026 (custo"
+      },
+      {
+       "key": "P24-10",
+       "score": 4,
+       "signals": [
+        "SURPRISE 2",
+        "CONFLICT 2"
+       ],
+       "held": "CU-001 on 2026-12-25, ended SIDE"
+      },
+      {
+       "key": "P31-07",
+       "score": 3,
+       "signals": [
+        "SURPRISE 2",
+        "GAP 1"
+       ],
+       "held": "routed to the collection manager on 2026-12-25: The Bank of Russia's monthly balance of payments table, January to Nov"
+      },
+      {
+       "key": "P21-03",
+       "score": 3,
+       "signals": [
+        "SURPRISE 2",
+        "GAP 1"
+       ],
+       "held": "routed to the collection manager on 2026-12-25: BEA corporate profits and GDP for the third quarter of 2026 (also on F"
+      },
+      {
+       "key": "P33-06",
+       "score": 2,
+       "signals": [
+        "SURPRISE 2"
+       ],
+       "held": "CU-003 on 2026-12-25, ended FIT"
+      },
+      {
+       "key": "P24-12",
+       "score": 1,
+       "signals": [
+        "GAP 1"
+       ],
+       "held": "CU-002 on 2026-12-25, ended FIT"
+      }
+     ],
+     "woke": [],
+     "not_woken": [
+      {
+       "key": "P33-07",
+       "why": "Score 2, a blind gap only, and no record is due before the February accounts."
+      },
+      {
+       "key": "P28-01",
+       "why": "Score 1 now that its proxy market is not counted."
+      }
+     ]
+    }
+   ],
+   "probes": [
+    {
+     "id": "CU-001",
+     "key": "P24-10",
+     "checkpoint": 1,
+     "signals": [
+      {
+       "type": "SURPRISE",
+       "points": 2,
+       "evidence": "The blind number is 20 against the Desk's 75"
+      },
+      {
+       "type": "CONFLICT",
+       "points": 2,
+       "evidence": "The blind number is 20 against 87 and 88 on two prediction markets on 23 December"
+      }
+     ],
+     "score": 4,
+     "stake": "P24-10 is at 75 with a blind number of 20 and markets at 88. A second, independent market could move it by 5 points or more either way.",
+     "learnable": "The Treasury publishes the bill curve every day (reached) and FRED holds the effective funds rate. It is not noise: the blind and the markets differ by 68 points on a meeting a month away.",
+     "questions": [
+      {
+       "op": "F6",
+       "q": "What chance of a January rise does the Treasury bill curve price? If the money market expects none, the forward rate between the 1-month and 2-month bills should sit near the 1-month yield. If it expects a rise of 25 basis points, it should sit about 25 basis points higher.",
+       "disconfirming": true
+      },
+      {
+       "op": "F7",
+       "q": "How is the bill yield made in this period: how far above the funds rate do bills trade, and does that gap change before meetings with and without a rise? Calibrate on October (no rise) and December (a rise)."
+      },
+      {
+       "op": "F1",
+       "q": "If more rises are coming, how much does the 1-year bill price over the funds rate?"
+      }
+     ],
+     "lateral": "Money markets: the Treasury bill curve as a second market beside the prediction markets",
+     "actions": [
+      {
+       "kind": "read",
+       "what": "Treasury daily par yield curve, every day of 2026",
+       "result": "new",
+       "link": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
+      },
+      {
+       "kind": "read",
+       "what": "FRED effective funds rate and bill rates (DFF, DTB4WK, DTB3, DTB6) since 1 September 2026",
+       "result": "new",
+       "link": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF,DTB4WK,DTB3,DTB6&cosd=2026-09-01"
+      }
+     ],
+     "stop": "answered",
+     "ending": "SIDE",
+     "finding": "The bill curve cannot tell a January rise from a later one. The forward rate between the 1-month and 2-month bills sat 22 to 34 basis points above the 1-month bill before the October meeting, which brought no rise, 22 to 28 before the December meeting, which brought one, and 22 to 28 from 18 to 24 December. The effective funds rate rose to 3.88% on 17 September and to 4.14% on 10 December, and the 1-month bill has yielded 8 to 21 basis points more since September. The 1-year bill at 4.77% on 24 December shows the money market expects more rises in 2027, but not when.",
+     "sources": [
+      "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF,DTB4WK,DTB3,DTB6&cosd=2026-09-01"
+     ],
+     "why_not_stack": "It cannot separate January from a later meeting, so it does not move P24-10 (75). It is kept as a warning: in this period, bill spreads are not a clean read of one Fed meeting."
+    },
+    {
+     "id": "CU-002",
+     "key": "P24-12",
+     "checkpoint": 1,
+     "signals": [
+      {
+       "type": "SURPRISE",
+       "points": 1,
+       "evidence": "The blind number is 52 against the Desk's 42"
+      },
+      {
+       "type": "GAP",
+       "points": 1,
+       "evidence": "The Desk's own note asks for Brent's realised volatility since September, which no one has measured from the daily price record"
+      },
+      {
+       "type": "FRAGILE",
+       "points": 1,
+       "evidence": "The Desk's 42 rests on the blind estimator's assumed volatility of 40% to 55%, which is unverified"
+      }
+     ],
+     "score": 3,
+     "stake": "P24-12 is at 42. At 25% volatility the chance of touching 100 dollars is near 40 and at 38% near 55, so a measurement can move it by 5 points or more.",
+     "learnable": "FRED holds the EIA's daily Brent price and the CBOE crude oil volatility index (both reached). It is not noise: a touch chance depends mostly on the distance to the line and on volatility, and both can be measured.",
+     "questions": [
+      {
+       "op": "F6",
+       "q": "What volatility does the options market price for oil now, and what touch chance does it give for 100 dollars by 31 March? If it is near 25%, the Desk's move up to 42 was wrong.",
+       "disconfirming": true
+      },
+      {
+       "op": "F7",
+       "q": "How is the number made: the question uses ICE front-month settles, and the daily record is the spot price. How far apart can they be, and how much do monthly rolls lower the path when the curve is in backwardation?"
+      }
+     ],
+     "lateral": "Options markets: the CBOE crude oil volatility index, beside the daily spot record",
+     "actions": [
+      {
+       "kind": "read",
+       "what": "FRED Brent spot price (DCOILBRENTEU, from the EIA) since 1 January 2026",
+       "result": "new",
+       "link": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd=2026-01-01"
+      },
+      {
+       "kind": "read",
+       "what": "FRED CBOE crude oil volatility index (OVXCLS) since 1 January 2026",
+       "result": "new",
+       "link": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=OVXCLS&cosd=2026-01-01"
+      }
+     ],
+     "stop": "answered",
+     "ending": "FIT",
+     "finding": "Brent's daily moves since 1 September give realised volatility of about 72% a year, and options price about 38% (23 December). Brent was 93.05 dollars on 22 December after an 8.1% jump on 17 December, and reached 135.51 in the autumn. With 68 trading days to 31 March and daily settles, a line at 100 dollars gives a touch chance of 46 to 61 at 35% to 38% volatility, for a front month between 90 and 93 dollars, the lower end with monthly rolls in backwardation. The index is built from options on a fund that tracks US crude, so Brent's own figure may be a little lower.",
+     "sources": [
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd=2026-01-01",
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=OVXCLS&cosd=2026-01-01"
+     ],
+     "where": "vault/beliefs.json, P24-12 update of 2026-12-25 to 52 (factor 1.5, CU-002)"
+    },
+    {
+     "id": "CU-003",
+     "key": "P33-06",
+     "checkpoint": 1,
+     "signals": [
+      {
+       "type": "SURPRISE",
+       "points": 2,
+       "evidence": "The blind number is 55 against the Desk's 30"
+      },
+      {
+       "type": "GAP",
+       "points": 1,
+       "evidence": "The Desk's open note names the ministry's December operations, which it has not read"
+      },
+      {
+       "type": "DUE_SOON",
+       "points": 1,
+       "evidence": "Due 20 January 2027, in 26 days"
+      }
+     ],
+     "score": 4,
+     "stake": "P33-06 is at 30 with a blind number of 55. A record of sales or a year-end draw would move it toward the blind, a record of purchases or none would hold or lower it, so 5 points or more either way.",
+     "learnable": "The ministry announces its monthly currency operations and its borrowing, and news services report both. The Desk already holds the ministry's fund file and the Bank of Russia's daily rates. It is not noise: YES needs only about 67 billion roubles more.",
+     "questions": [
+      {
+       "op": "F8",
+       "q": "What must the Finance Ministry do before 1 January that changes the fund's ready money, and where is it recorded? Its monthly notice on currency operations sets what it buys or sells from early December to mid January."
+      },
+      {
+       "op": "F7",
+       "q": "How is the number made: do the ministry's purchases reach the fund's ready money in the month they are made? Test it on November with the Desk's own files."
+      },
+      {
+       "op": "F5",
+       "q": "If a year-end draw for the deficit were coming, what record should show it? Look for unmet borrowing needs in December.",
+       "disconfirming": true
+      }
+     ],
+     "lateral": "Russian-language reports of the Finance Ministry's notices and bond sales, with the Bank of Russia's rate files",
+     "actions": [
+      {
+       "kind": "search",
+       "what": "Russian-language search for the ministry's December notice on currency and gold operations",
+       "result": "new",
+       "link": "https://ru.themoscowtimes.com/2026/12/03/minfin-i-cbr-vdvoe-sokratyat-pokupki-valyuty-v-dekabre-do-7-42-mlrd-r-v-den-a813520"
+      },
+      {
+       "kind": "read",
+       "what": "The Desk's own files: the ministry's fund file of 10 December and the Bank of Russia's rates since 1 October, to price the end-November holdings at end-October rates",
+       "result": "new",
+       "link": "https://minfin.gov.ru/common/upload/library/2026/12/main/Dannye_20261201.xlsx"
+      },
+      {
+       "kind": "search",
+       "what": "Russian-language search for a December draw on the fund or a placement of its money",
+       "result": "new",
+       "link": "https://ru.themoscowtimes.com/2026/12/09/fakticheskoe-pechatanie-deneg-minfin-pri-pomoshchi-cb-vzyal-v-dolg-dlya-a813992"
+      },
+      {
+       "kind": "read",
+       "what": "News report of 9 December on the ministry's bond sales",
+       "result": "new",
+       "link": "https://ru.themoscowtimes.com/2026/12/09/fakticheskoe-pechatanie-deneg-minfin-pri-pomoshchi-cb-vzyal-v-dolg-dlya-a813992"
+      },
+      {
+       "kind": "read",
+       "what": "News report of 3 December on the ministry's currency notice",
+       "result": "new",
+       "link": "https://ru.themoscowtimes.com/2026/12/03/minfin-i-cbr-vdvoe-sokratyat-pokupki-valyuty-v-dekabre-do-7-42-mlrd-r-v-den-a813520"
+      }
+     ],
+     "stop": "answered",
+     "ending": "FIT",
+     "finding": "The ministry is buying, not selling: 176.5 billion roubles of currency and gold from 7 December to 14 January, 8.0 billion a day, after 312.63 billion in November (its notice, as reported on 3 December). The purchases do not reach the fund's ready money within the month: the end-November holdings priced at end-October Bank of Russia rates give 3,567.5 billion, within 11 billion of the ministry's 3,578.5 for end-October. On 9 December the ministry sold 1.5 trillion roubles of floating-rate bonds in one day and met its borrowing plan for the quarter and the year early. So a year-end draw is less likely, and YES rests on prices: the yuan and gold must lose about 2.0% in roubles by the rates for 31 December, which the basket did in 10 of 56 four-day windows since October.",
+     "sources": [
+      "https://ru.themoscowtimes.com/2026/12/03/minfin-i-cbr-vdvoe-sokratyat-pokupki-valyuty-v-dekabre-do-7-42-mlrd-r-v-den-a813520",
+      "https://ru.themoscowtimes.com/2026/12/09/fakticheskoe-pechatanie-deneg-minfin-pri-pomoshchi-cb-vzyal-v-dolg-dlya-a813992",
+      "https://minfin.gov.ru/common/upload/library/2026/12/main/Dannye_20261201.xlsx",
+      "https://www.cbr.ru/scripts/XML_dynamic.asp?date_req1=01/10/2026&date_req2=24/12/2026&VAL_NM_RQ=R01375"
+     ],
+     "where": "vault/beliefs.json, P33-06 update of 2026-12-25 to 22 (factor 0.66, CU-003)",
+     "side_notes": [
+      {
+       "finding": "The Bank of Russia restarted one-month repo on 7 December and lent banks 2 trillion roubles two days before the ministry's record bond sales. Its repo lending reached 7 trillion roubles, and since the end of 2025 its extra lending of 3.6 trillion matched 57% of the ministry's borrowing, by an economist's count from the Bank of Russia's own figures in the same report. The ministry expects a 2026 deficit of about 7 trillion roubles, nearly twice the first plan of 3.6 trillion.",
+       "sources": [
+        "https://ru.themoscowtimes.com/2026/12/09/fakticheskoe-pechatanie-deneg-minfin-pri-pomoshchi-cb-vzyal-v-dolg-dlya-a813992"
+       ],
+       "why_not_stack": "No open prediction or card turns on it. It belongs with central banks that fund their governments (the Pipes theme) and is reviewed when a round touches that theme."
+      },
+      {
+       "finding": "The average Urals price used for Russia's oil taxes fell by almost a third in November, to 70.82 dollars a barrel from 101.46 in October (the ministry, as reported on 3 December).",
+       "sources": [
+        "https://ru.themoscowtimes.com/2026/12/03/minfin-i-cbr-vdvoe-sokratyat-pokupki-valyuty-v-dekabre-do-7-42-mlrd-r-v-den-a813520"
+       ],
+       "why_not_stack": "No open prediction resolves on Urals. It matches Brent's fall from its autumn high (CU-002) and is kept for the Energy theme."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

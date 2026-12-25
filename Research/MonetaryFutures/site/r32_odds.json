@@ -1,0 +1,133 @@
+{
+ "R32-4": {
+  "likely": 75,
+  "headline": "About 3 in 4: the calls that China's surplus has peaked fail again, once the 2026 full year data arrive in January and the IMF updates its path in April 2027.",
+  "up": [
+   "Customs reports a 2026 surplus above 2025, about 14 January 2027 (P32-01, Desk 97)",
+   "The IMF's April 2027 outlook puts China's 2027 surplus at 4.0% of GDP or more (P32-14, Desk 55)"
+  ],
+  "down": [
+   "December exports fall by a fifth or more on a year earlier",
+   "The IMF cuts its 2027 path below the 3.9% it shows now"
+  ],
+  "watch": "Customs data about 14 January 2027 and the IMF World Economic Outlook in April 2027 (P32-01, P32-14)"
+ },
+ "R32-6": {
+  "likely": 65,
+  "headline": "About 2 in 3: China's 10 year yield is still below 1.60% on 31 March 2027, so bond markets keep expecting slow growth and low rates.",
+  "up": [
+   "Full year retail sales growth below 1.5% (P32-12, Desk 95)",
+   "The central bank cuts its policy rate in early 2027"
+  ],
+  "down": [
+   "A large spending package for households in March 2027",
+   "Consumer prices rise above 2% for three months in a row"
+  ],
+  "watch": "China's 10 year yield on 31 March 2027 and the National People's Congress in March 2027 (P32-05)"
+ },
+ "R32-7": {
+  "likely": 65,
+  "headline": "About 2 in 3: a thin public pension and low taxes on households are a large part of why Chinese families save so much. The Desk has not tested the savings rate itself.",
+  "up": [
+   "A large pension rise in 2027 followed by faster retail sales",
+   "IMF data on China's national savings, once its data service serves them"
+  ],
+  "down": [
+   "Retail sales stay weak even after a large pension rise",
+   "Surveys showing that saving is driven mainly by housing, not by old age or illness"
+  ],
+  "watch": "Full year retail sales about 19 January 2027 (P32-12) and the pension decision for 2027"
+ },
+ "R32-9": {
+  "likely": 70,
+  "headline": "About 7 in 10: the yuan keeps rising slowly and is still cheap on most estimates at the end of 2027.",
+  "up": [
+   "The yuan stays weaker than 6.60 per dollar on 31 March 2027 (the Desk gives only 30 in 100 to stronger, P32-11)",
+   "The IMF's next external sector report still finds the yuan undervalued"
+  ],
+  "down": [
+   "The yuan passes 6.30 per dollar in 2027",
+   "The IMF finds the yuan close to fair value"
+  ],
+  "watch": "The yuan on 31 March 2027 (P32-11) and the IMF's External Sector Report in mid 2027"
+ },
+ "R32-10": {
+  "likely": 75,
+  "headline": "About 3 in 4: the next steps between China and its big buyers are caps, quotas and managed deals, not a fast rise in China's home spending.",
+  "up": [
+   "A new US and China truce date or text by 10 January 2027 (P32-03, Desk 70)",
+   "The EU adopts its new instrument in 2027"
+  ],
+  "down": [
+   "China announces a large household spending package and retail sales jump",
+   "The US and China agree to cut tariffs broadly"
+  ],
+  "watch": "The truce date of 10 January 2027 (P32-03) and the US tariff rate on 31 December 2026 (P32-04)"
+ },
+ "R32-11": {
+  "likely": 70,
+  "headline": "About 7 in 10: China keeps adding gold and foreign assets through 2027 instead of spending the surplus at home.",
+  "up": [
+   "Official gold rises again in December 2026 (P31-02, Desk 88)",
+   "China's own data put the 2026 current account surplus above 900 billion"
+  ],
+  "down": [
+   "The central bank stops adding gold for three months",
+   "Official reserves fall by more than USD 100 billion in a quarter"
+  ],
+  "watch": "China's reserve data about 7 January 2027 (P31-02)"
+ },
+ "R32-14": {
+  "likely": 60,
+  "headline": "About 3 in 5: METR's next estimates keep the fast trend, with the best models' task length still doubling in well under a year.",
+  "up": [
+   "METR reports an estimate of 100 hours or more by 30 June 2027 (P32-10, Desk 45)",
+   "METR releases longer tasks that confirm the trend"
+  ],
+  "down": [
+   "Tests with longer tasks show the trend bending",
+   "METR's estimates stay near 40 hours through mid 2027"
+  ],
+  "watch": "METR's next update, by 30 June 2027 (P32-10)"
+ },
+ "R32-15": {
+  "likely": 45,
+  "headline": "Less than even, 45 in 100: the Riemann proof wins the Millennium Prize before 2030. Kalshi traders say about 68 (P32-08).",
+  "up": [
+   "A journal accepts the work in 2027",
+   "The Clay Institute names a committee",
+   "The critic's paper is withdrawn"
+  ],
+  "down": [
+   "A gap is found in how the computer proof states the problem",
+   "Publication slips past 2027, which pushes the two year wait past 2030"
+  ],
+  "watch": "Journal acceptance and statements by the Clay Institute (P32-08)"
+ },
+ "R32-16": {
+  "likely": 65,
+  "headline": "About 2 in 3: robots, robotaxis and clean power keep growing fast, but US output per hour does not grow faster than 3% a year by late 2027.",
+  "up": [
+   "Kalshi prices about 75 in 100 on US productivity growth of 3% or less in the fourth quarter of 2027",
+   "Waymo stays below 1 million paid rides a week through 2026 (P32-09, Desk 98)"
+  ],
+  "down": [
+   "US productivity growth above 3% for four quarters in a row",
+   "Humanoid robots sold to factories in the tens of thousands"
+  ],
+  "watch": "US productivity releases each quarter (P32-07) and Waymo's ride counts"
+ },
+ "R32-17": {
+  "likely": 60,
+  "headline": "About 3 in 5: the US wage share stays near its record low through 2027 while output per hour keeps rising, so the question of who buys the output grows.",
+  "up": [
+   "The labour share falls again in the next two quarters",
+   "US productivity growth above 2% in the first estimate for late 2026 (P32-07, Desk 80)"
+  ],
+  "down": [
+   "Wages grow faster than productivity for a year",
+   "The labour share climbs back above its 2019 level"
+  ],
+  "watch": "The US productivity and costs release in early February 2027 (P32-07)"
+ }
+}

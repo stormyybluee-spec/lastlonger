@@ -1,0 +1,132 @@
+[
+ {
+  "id": "SRC-004A",
+  "title": "YouTube video transcript, \"the real fourth sector\"",
+  "request": "REQ-004",
+  "received": "2026-12-01T17:59:08.479Z",
+  "link": "https://www.youtube.com/watch?v=LMiadHKsf64&list=PLgImx0ljoCnaMY68IrUegAX7gqf0kFEsM&index=38",
+  "sha256_16": "cb45ca25dcd83e46",
+  "chars": 16457,
+  "file": "vault/sources/SRC-004A.md"
+ },
+ {
+  "id": "SRC-006A",
+  "title": "Pasted Google AI Mode conversation about Lioness S1",
+  "request": "REQ-006",
+  "received": "2026-12-11T00:37:54.900Z",
+  "link": "(pasted text, no URL)",
+  "sha256_16": "59c80c4b8b10e8c1",
+  "chars": 58253,
+  "file": "vault/sources/SRC-006A.md"
+ },
+ {
+  "id": "SRC-007A",
+  "title": "G20 Miami 2026, White House video, transcript 1",
+  "request": "REQ-007",
+  "received": "2026-12-23T13:59:42.647Z",
+  "link": "https://www.youtube.com/watch?v=9iAaT7uyQ-g",
+  "sha256_16": "cca66def26561ebc",
+  "chars": 69373,
+  "file": "vault/sources/SRC-007A.md"
+ },
+ {
+  "id": "SRC-007B",
+  "title": "G20 Miami 2026, White House video, transcript 2",
+  "request": "REQ-007",
+  "received": "2026-12-23T13:59:42.647Z",
+  "link": "https://www.youtube.com/watch?v=RlL2907AGDU",
+  "sha256_16": "bee09211b1eea2a3",
+  "chars": 94130,
+  "file": "vault/sources/SRC-007B.md"
+ },
+ {
+  "id": "SRC-007C",
+  "title": "G20 Miami 2026, White House video, transcript 3",
+  "request": "REQ-007",
+  "received": "2026-12-23T13:59:42.647Z",
+  "link": "https://www.youtube.com/watch?v=Ajheoxhv01U",
+  "sha256_16": "96c4f61f85e684f1",
+  "chars": 64173,
+  "file": "vault/sources/SRC-007C.md"
+ },
+ {
+  "id": "SRC-007D",
+  "title": "G20 Miami 2026, White House video, transcript 4",
+  "request": "REQ-007",
+  "received": "2026-12-23T13:59:42.647Z",
+  "link": "https://www.youtube.com/watch?v=BBqtdu4nmqI",
+  "sha256_16": "5e4edb76d4caba0b",
+  "chars": 200357,
+  "file": "vault/sources/SRC-007D.md"
+ },
+ {
+  "id": "SRC-008A",
+  "title": "X posts by @iamgingertrash (Deepshard) on the T1 chip and custom inference silicon, 9 and 19 Dec 2026",
+  "request": "REQ-009",
+  "received": "2026-12-23T15:27:27.377Z",
+  "link": "https://x.com/iamgingertrash/status/2134149318164537851",
+  "sha256_16": "195b98ae0b16d00c",
+  "chars": 1734,
+  "file": "vault/sources/SRC-008A.md"
+ },
+ {
+  "id": "SRC-008B",
+  "title": "X article \"AI 10X acceleration in 2027\" (So much is happening in AI. Some random musings, many probably wrong), pasted by the owner",
+  "request": "REQ-009",
+  "received": "2026-12-23T15:27:27.377Z",
+  "link": "X article, link not given (pasted text)",
+  "sha256_16": "9e0b723a0b07dd9a",
+  "chars": 19227,
+  "file": "vault/sources/SRC-008B.md"
+ },
+ {
+  "id": "SRC-009",
+  "title": "Return note from a browsing Claude chat: Bank Negara, ASNB, Kalshi, SWIFT, Gartner, CME, Business Today, IMF and LBMA pages read in the owner's browser",
+  "request": "REQ-013",
+  "received": "2026-12-24",
+  "link": "none (pasted note)",
+  "sha256_16": "2fceeb2567ddc09d",
+  "chars": 19768,
+  "file": "vault/sources/SRC-009.md"
+ },
+ {
+  "id": "SRC-021A",
+  "title": "YouTube video transcript, \"China Makes Everything and Buys Nothing\" (Patrick Boyle)",
+  "request": "REQ-021",
+  "received": "2026-12-24T09:18:41.012Z",
+  "link": "https://www.youtube.com/watch?v=jwArGSpUHZk",
+  "sha256_16": "c5ba1be681b9eb8b",
+  "chars": 49340,
+  "file": "vault/sources/SRC-021A.md"
+ },
+ {
+  "id": "SRC-021B",
+  "title": "YouTube video transcript, \"TOP 100 Breakthroughs of 2026 In Science, Technology And Artificial Intelligence\" (SI COOKING), with the owner's note on productivity output",
+  "request": "REQ-021",
+  "received": "2026-12-24T09:18:41.012Z",
+  "link": "https://www.youtube.com/watch?v=HDsy8vWVGNw",
+  "sha256_16": "4e59f476b2c2dbac",
+  "chars": 64111,
+  "file": "vault/sources/SRC-021B.md"
+ },
+ {
+  "id": "SRC-022A",
+  "title": "YouTube interview transcript, Scott Stornetta on blockchain, money and AI (co-hosted interview, 2026)",
+  "request": "REQ-022",
+  "received": "2026-12-24T11:58:25.332Z",
+  "link": "https://www.youtube.com/watch?v=RYs_mEQ5ZX4",
+  "sha256_16": "c7187b2c35c1850a",
+  "chars": 61283,
+  "file": "vault/sources/SRC-022A.md"
+ },
+ {
+  "id": "SRC-030A",
+  "title": "The Desk browse list as filled by a browsing Claude chat: IEA, Euroclear, Swift, Bilderberg, IMF, Japan's foreign ministry, the World Economic Forum, the Bank of Russia, EIA, the EU Council, EUR-Lex, the St. Louis Fed and loc.gov, read in the owner's browser",
+  "request": "REQ-030",
+  "received": "2026-12-25",
+  "link": "https://claude.ai/artifact/RbbJ9XQtpWB4H4RxRHN2KF (Sheet revision 13)",
+  "sha256_16": "f1dbf157fcb564ee",
+  "chars": 37018,
+  "file": "vault/sources/SRC-030A.md"
+ }
+]

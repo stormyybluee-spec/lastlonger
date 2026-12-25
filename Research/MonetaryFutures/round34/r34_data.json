@@ -1,0 +1,559 @@
+{
+ "lead": {
+  "title": "The time-stamping pioneer, checked: chains of records, Bitcoin as money, energy money, jobs and deepfakes",
+  "paras": [
+   "The owner sent a long video interview with Scott Stornetta, who wrote the 1991 time-stamping paper with Stuart Haber that Bitcoin's white paper cites, and asked the Desk to find related records and check what was said. The Desk answered 17 questions in four tracks from 50 saved records: the white paper and the creator's first emails, a 1990 US patent, Bitcoin's block data, Coinbase and Kalshi prices, US executive orders and laws, the US Treasury, the BIS, the ECB, China's government, Eurostat, Germany's power market data, the 1943 US census, a 1947 Labor Department bulletin, O*NET, Stanford, the New York Fed, the ILO, the Maddison Project and the Hong Kong government. The speaker leads a company that sells identity credentials against deepfakes and invites partners for a kilowatt hour currency. The Desk checked the facts either way.",
+   "The short answer. The history is right: three of the white paper's eight references are Haber and Stornetta papers, and their 1990 patent already chained records together. The 21 million cap was the creator's own design, against money printing, and about 870,525 coins are left to mine. But Bitcoin was not a stable store of value in 2026 (down 46.3%), a kilowatt hour is a shaky unit for money (German power ranged from minus 499.00 to 936.87 euros a megawatt hour), and the switchboard story is wrong: in 1920 farmers outnumbered telephone operators about 33 to 1. AI has not ended jobs yet, and the Hong Kong deepfake video call was real.",
+   "How to read it. Each card gives the record, its date and its limits. Rows that rest on search results, because a site refused the download, are marked. Comic views are light-hearted, and checked like any other number. Bitcoin's creator is called the creator. General education, not advice."
+  ]
+ },
+ "groups": [
+  {
+   "id": "r34-chain",
+   "nav": "The record keepers",
+   "eyebrow": "Round 34, the chain of records",
+   "title": "Before Bitcoin: who first chained records together, and why 21 million?",
+   "intro": "Three cards from the Bitcoin white paper, a 1990 US patent, the creator's first emails, Bitcoin's own block data, a US executive order, NIST's quantum plan and Kalshi.",
+   "items": [
+    {
+     "id": "R34-1",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 90,
+     "q": "Did Bitcoin build on Haber and Stornetta's chain of records?",
+     "a": [
+      "Yes. Three of the white paper's eight references are Haber and Stornetta papers (1991, 1993 with Bayer, and 1997). A fourth is a 1999 design for a time-stamping service by Massias, Avila and Quisquater, which fits the speaker's mention of a colleague's working version. So four of eight are about time-stamping, as the speaker said.",
+      "Their US patent, filed on 2 August 1990, links each time-stamp receipt to other receipts of the same time, so that even the time-stamping agency cannot quietly change a document's place in time. In one version it picks the witnesses at random, using the document's own fingerprint (its hash) as the seed.",
+      "The white paper says the earlier services worked by 'widely publishing the hash, such as in a newspaper or Usenet post'. Bitcoin replaced the newspaper with proof of work: computers race to solve a puzzle, and the winner adds the next block. A hash printed in The New York Times every week since 1995 appears only in search results.",
+      "Grouping many records under one hash with a Merkle tree also came before Bitcoin. The white paper cites Merkle (1980) and the time-stamping papers for it.",
+      "Limits. The 1991, 1993 and 1997 papers sit behind paywalls. Their titles come from the white paper's reference list."
+     ],
+     "v": {
+      "g": "The white paper (2008) and the patent are public. The US patent office serves the patent as scanned pages.",
+      "b": "Bitcoin's chain of blocks grew out of time-stamping work from 1990 to 1999. Its new part was proof of work in place of a trusted newspaper. Information, not instruction.",
+      "p": "Anyone judging who invented what: the record backs the speaker's account."
+     }
+    },
+    {
+     "id": "R34-2",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 90,
+     "q": "Why 21 million coins, and how many are left?",
+     "a": [
+      "The cap was the creator's own design. The release email of 8 January 2009 says 'Total circulation will be 21,000,000 coins', with the reward for each block 'cut in half every 4 years'. A month later the creator wrote that 'the history of fiat currencies is full of breaches of that trust', meaning central banks that debase money. This matches the speaker's account.",
+      "By the issue schedule, 20,129,475 coins existed at block 981,431 (24 December 2026), so 870,525 are left to mine, 4.1% of the total. The 20 millionth coin came with block 939,999 on 9 March 2026.",
+      "Blocks came every 597.8 seconds on average since April 2024, a little faster than the 10 minute target. At that pace the next halving (block 1,050,000) falls near 11 April 2028.",
+      "A US executive order says the protocol 'permanently caps' the supply. The cap is a rule that the users' software enforces. It could change in theory, but only if nearly all of them agreed.",
+      "Limits. The schedule is an upper bound: it does not subtract coins that are lost or were never claimed."
+     ],
+     "v": {
+      "g": "Bitcoin's block data is public and grows by a block about every 10 minutes. The creator's emails are archived online.",
+      "b": "The 21 million cap was set on purpose, as a guard against money printing. Most coins already exist: new supply is now small and halves again in 2028. Information, not instruction.",
+      "p": "Miners: the reward for each block halves in 2028."
+     }
+    },
+    {
+     "id": "R34-3",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 70,
+     "q": "Could a quantum computer break Bitcoin, as the video's title warns?",
+     "a": [
+      "The video's Chinese title warns of a quantum threat, but the interview never mentions quantum computers. The title promises more than the talk.",
+      "The threat is real but slow on the official timetable. Bitcoin signs payments with ECDSA and Schnorr signatures on one curve, which a large quantum computer could break. NIST's draft plan marks the weakest ECDSA level 'Deprecated after 2030' and every level 'Disallowed after 2035' for US federal systems.",
+      "Bitcoin's own fix is early. BIP-360, a proposal for quantum-safe outputs, was added to the proposals list as a draft in February 2026, and a co-author spoke of about seven years for a full move. A companion draft deals with coins in old addresses that a quantum computer could take (search results).",
+      "Kalshi on 24 December 2026: coins in wallets labelled as the creator's move before 2027 at 1 to 3 cents, and before 2028 at a last trade of 31 cents in a thin market. The Desk says about 5 in 100.",
+      "Limits. NIST's dates are for US federal systems, not a forecast of when a quantum computer will exist."
+     ],
+     "v": {
+      "g": "NIST publishes its plan as a draft report (IR 8547). Bitcoin proposals are public. Kalshi prices change all the time.",
+      "b": "On the official timetable the risk to Bitcoin's signatures belongs to the 2030s, and Bitcoin's fix is still a draft. The title oversells the interview. Information, not instruction.",
+      "p": "Holders of coins in old addresses face the most risk if a quantum computer comes early."
+     }
+    }
+   ]
+  },
+  {
+   "id": "r34-money",
+   "nav": "Is Bitcoin money?",
+   "eyebrow": "Round 34, Bitcoin and new money",
+   "title": "Bitcoin, stablecoins and central bank coins: money, or not yet?",
+   "intro": "Five cards from Coinbase and Kalshi prices, the Bank of Russia's gold prices, US executive orders and laws, the Treasury, Chainalysis, DefiLlama, the Fed, the BIS, the ECB and China's government.",
+   "items": [
+    {
+     "id": "R34-4",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 90,
+     "q": "Was Bitcoin a stable store of value in 2026?",
+     "a": [
+      "No. Bitcoin's daily close on Coinbase was USD 87,497.94 at the end of 2025 and USD 47,002.85 on 23 December 2026: down 46.3%. From the year's highest close (14 January) to its lowest (5 December) it fell 55.6%.",
+      "Its typical daily move was 2.64%, against 1.82% for gold. Over a year that is about 50.4% against 28.8%. Bitcoin moved 5% or more in a day 23 times. Gold also fell, about 16.6%, so neither held its value this year, but Bitcoin swung far more.",
+      "Kalshi's year-end market on 24 December put about 59% on Bitcoin ending 2026 below USD 50,000, and 0 to 1 cent on it reaching USD 100,000 at any time in 2026.",
+      "Limits. One year says little about the long run, which this round did not test. Gold prices are the Bank of Russia's accounting prices in US dollars."
+     ],
+     "v": {
+      "g": "Coinbase and Kalshi publish prices all the time. Gold prices come from the Bank of Russia, saved in Round 33.",
+      "b": "In 2026 Bitcoin lost almost half its value and swung far more than gold. Whatever its long-run record, it was not a stable store this year. Information, not instruction.",
+      "p": "Savers who may need the money within a year carry the most risk."
+     }
+    },
+    {
+     "id": "R34-5",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 75,
+     "q": "Is anyone using Bitcoin as money?",
+     "a": [
+      "El Salvador changed its Bitcoin law in January 2025 under an IMF loan deal: accepting Bitcoin became voluntary, and taxes are paid in US dollars only. The IMF's own release of 26 February 2025 confirms this and adds that the deal limits the government's Bitcoin dealings and purchases. A later IMF call to end its status as legal money rests on search results.",
+      "The US holds Bitcoin as a reserve, not as money. Executive Order 14233 (March 2025) put coins the government had seized into a Strategic Bitcoin Reserve, where they 'shall not be sold'. More coins may only be added in ways that cost taxpayers nothing extra.",
+      "As a unit of account (prices written in Bitcoin) the Desk tested nothing this round.",
+      "Limits. The IMF's release was read in the owner's browser. It gives no figure for how much Bitcoin the state holds."
+     ],
+     "v": {
+      "g": "The Federal Register publishes US executive orders. The IMF publishes its reviews of El Salvador's loan.",
+      "b": "On these records Bitcoin is held more than spent: a reserve in the US, and voluntary money in El Salvador. Information, not instruction.",
+      "p": "Taxpayers: the US reserve holds seized coins and may not sell them."
+     }
+    },
+    {
+     "id": "R34-6",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 75,
+     "q": "Is crime only 'a very small percentage' of crypto?",
+     "a": [
+      "As a share, yes. Chainalysis, a firm that traces crypto payments, says the illicit share of traced volume 'remains below 1%'. The US Treasury's 2024 review says crypto money laundering 'remains far below that of fiat currency', meaning cash and bank money.",
+      "As a trend, the point is incomplete. Illicit addresses received at least USD 154 billion in 2025, a record and 162% more than in 2024, driven by sanctioned groups. Stablecoins, not Bitcoin, carried 84% of it.",
+      "One example: in August 2025 the Treasury sanctioned the Grinex exchange and the issuer of A7A5, 'a ruble-backed digital asset'. About 578.8 million roubles of A7A5 still circulate (DefiLlama, 24 December 2026).",
+      "Limits. Chainalysis counts only addresses it can label, and it sells tracing tools."
+     ],
+     "v": {
+      "g": "Chainalysis publishes its crime report early each year. The Treasury publishes national reviews of money laundering risk.",
+      "b": "Crime is a small share of crypto but a growing amount, and it has moved from Bitcoin to stablecoins. Information, not instruction.",
+      "p": "Regulators and exchanges: sanctions evasion is the fastest growing part."
+     }
+    },
+    {
+     "id": "R34-7",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 90,
+     "q": "Are stablecoins in the 'fourth inning' of replacing bank money?",
+     "a": [
+      "Not on the numbers. Dollar stablecoins (tokens that promise one US dollar each) totalled about USD 280 billion on 24 December 2026, in 369 coins. Two coins, Tether and USD Coin, held 85%.",
+      "That is about 1.2% of US M2 money (USD 23,623.4 billion in November 2026). The total fell 8.0% in 2026 after a peak of USD 312.26 billion on 17 May.",
+      "The GENIUS Act (July 2025) makes issuers hold at least one dollar of cash, deposits or short Treasury bills ('93 days or less') for each coin, and bans 'any form of interest or yield' to holders.",
+      "The BIS tests money three ways: is it always worth the same (singleness), can it grow when the economy needs it (elasticity), and does it keep crime out (integrity). It says stablecoins 'fall short' as the main money of a system.",
+      "Limits. DefiLlama sums the coins it tracks."
+     ],
+     "v": {
+      "g": "DefiLlama updates stablecoin totals daily. The Fed publishes M2 every month.",
+      "b": "Stablecoins are about 1.2% of US money and shrank in 2026, so an early inning fits better than the fourth. Information, not instruction.",
+      "p": "Savers: US law bars stablecoin issuers from paying interest to holders."
+     }
+    },
+    {
+     "id": "R34-8",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 85,
+     "q": "Will central banks issue their own digital money?",
+     "a": [
+      "Most are looking. In a 2024 BIS survey, 85 of 93 central banks (91%) were exploring a digital currency for the public, for banks, or both.",
+      "The US said no. Executive Order 14178 (January 2025) bars US agencies from any action 'to establish, issue, or promote CBDCs'.",
+      "China went further. From 1 January 2026 its e-CNY in bank wallets earns interest like a deposit. To the end of November 2025 it handled 3.48 billion payments worth 16.7 trillion yuan.",
+      "Russia's digital ruble began mass use on 1 September 2026 at the largest banks and retailers, by the Bank of Russia's own note, and people can top it up by up to 300 thousand roubles a month. The ECB says a digital euro pilot could start in 2027 and a first issue could come during 2029, if the law passes. On 10 December 2026 EU governments and the European Parliament agreed that law, by the Council's own release. It still needs formal approval, and the holding limit has no number yet.",
+      "Limits. The Bank of Russia's note and the Council's release were read in the owner's browser. How many Russian banks take part comes from news reports."
+     ],
+     "v": {
+      "g": "The BIS, the ECB and China's government publish these plans. The Bank of Russia and EU law pages refused the Desk's downloads.",
+      "b": "The world is split: the US banned a digital dollar, China pays interest on its digital yuan, and the euro area aims at 2029. Information, not instruction.",
+      "p": "People in China, Russia and the euro area are likely to meet state digital money first."
+     }
+    }
+   ]
+  },
+  {
+   "id": "r34-energy",
+   "nav": "Energy money",
+   "eyebrow": "Round 34, energy money",
+   "title": "Money backed by kilowatt hours: what the price data says",
+   "intro": "Three cards from Eurostat, Germany's power market data (SMARD), the Cambridge Centre for Alternative Finance and search results on Ford, the Technocracy movement and Iran.",
+   "items": [
+    {
+     "id": "R34-9",
+     "mod": false,
+     "h": "H0",
+     "s": "refuted",
+     "c": 85,
+     "q": "Would a kilowatt hour money gain value gradually, as the speaker suggests?",
+     "a": [
+      "Not gradually. If 'deflationary' means energy gets cheaper, EU homes saw the opposite: electricity prices rose 113.7% from 2007 to 2025, against 52.0% for all prices. If it means a kilowatt hour buys more goods over time, the long run fits (goods priced in kilowatt hours fell about 29%), but most of that came in one jump: from 2020 to 2022 electricity rose 44.3% against 12.3% for all prices.",
+      "Today a household kilowatt hour costs EUR 0.2832 on average in the EU (first half of 2026), EUR 0.3618 in Germany and EUR 0.2485 in France. Denmark's price hit EUR 0.5871 in late 2022 and is now EUR 0.2375. In the US, homes paid 18.64 US cents on average in October 2026, from 12.78 cents in Utah to 49.68 cents in Hawaii (EIA, preliminary).",
+      "Energy money is an old idea. Henry Ford proposed an 'energy currency' in 1921, tied to power from the Muscle Shoals dam, and the Technocracy movement proposed 'energy certificates' in 1933. Neither was ever used (search results).",
+      "Limits. Household prices include taxes and grid fees. The price index is an EU average. The 1921 newspaper page could not be read, because the Library of Congress site was down on 25 December 2026."
+     ],
+     "v": {
+      "g": "Eurostat publishes household electricity prices twice a year and price indexes every year.",
+      "b": "Electricity got dearer than other goods in a jump, not a steady glide. A kilowatt hour money would have been a bumpy ride. Information, not instruction.",
+      "p": "Households: in Germany electricity rose 101.2% from 2007 to 2025, against 48.2% for all prices."
+     }
+    },
+    {
+     "id": "R34-10",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 90,
+     "q": "Pay me in kilowatt hours? Which ones? (a comic view)",
+     "a": [
+      "Germany's wholesale power price changes every hour. In 2026 (to 25 December) the same megawatt hour cost from minus EUR 499.00 (1 May at lunchtime, a public holiday) to EUR 936.87 (3 December, late afternoon).",
+      "The price was below zero in 462 of 8,615 hours (5.4%): sellers paid buyers to take the power. Most of those hours fell in spring and summer: 123 in April, 77 in May and 79 in July.",
+      "So a kilowatt hour money would have had 8,615 different prices this year. Energy is worth most where and when it is scarce, so the speaker's own plan (energy delivered at a given place and time) means many kinds of kilowatt hour, more like many currencies than one.",
+      "Limits. These are wholesale prices, not home bills. Hours are in UTC."
+     ],
+     "v": {
+      "g": "SMARD, the German regulator's data site, posts hourly prices every day.",
+      "b": "A unit that swings from below zero to EUR 936.87 in one year is a commodity, not a stable money. Information, not instruction.",
+      "p": "Power users who can shift their use to cheap hours gain. A holder of energy money would not know what it is worth tomorrow."
+     }
+    },
+    {
+     "id": "R34-11",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 70,
+     "q": "How much energy does Bitcoin use, and could it have used less?",
+     "a": [
+      "The Cambridge Centre for Alternative Finance (April 2025) put Bitcoin's use at about 138 TWh a year, about 0.5% of world electricity, with 52.4% from renewables and nuclear (search results). For scale, the IEA puts the world's data centres at 415 TWh in 2024, about 1.5% of world electricity, heading for about 945 TWh by 2030.",
+      "Iran used cheap, subsidised power, mostly from gas, to mine. Its share of world mining was about 4 to 8% at the peak and under 1.5% by 2025, and unlicensed mining was blamed for blackouts (Persian-language news in search results). The speaker's point, energy that cannot be sold abroad turned into money, holds. 'Burn the oil' is loose.",
+      "The speaker says proof of stake (writers chosen by the coins they lock up, not by computing work) could have been used from the start. That is an opinion. The 1990 patent did pick witnesses at random, but not by stake. Ethereum's move to proof of stake in September 2022 cut its energy use by an estimated 99.95% (the project's own figure).",
+      "A line credited to Nvidia's chief executive, that Bitcoin turns surplus energy into an asset, appears only on crypto news sites, with no video or transcript. The Desk marks it unverified.",
+      "Limits. The Bitcoin rows rest on search results. The IEA figures were read in the owner's browser, and the IEA's summary does not compare data centres with Bitcoin. The comparison is the Desk's."
+     ],
+     "v": {
+      "g": "Cambridge publishes a running estimate of Bitcoin's electricity use. Iran's figures come from news reports.",
+      "b": "Bitcoin uses about 0.5% of the world's electricity. Stake systems use far less, but they pick who writes by coins locked up, not by work. Information, not instruction.",
+      "p": "Places with cheap or stranded power attract miners, and their grids feel it."
+     }
+    }
+   ]
+  },
+  {
+   "id": "r34-jobs",
+   "nav": "Jobs, wealth, trust",
+   "eyebrow": "Round 34, jobs, wealth and deepfakes",
+   "title": "Switchboards, AI, 200 years of growth and a fake video call",
+   "intro": "Four cards from the 1943 US census, a 1947 Women's Bureau bulletin, O*NET, Stanford, the New York Fed, the ILO, the Maddison Project, Adam Smith's 1776 book and the Hong Kong government.",
+   "items": [
+    {
+     "id": "R34-12",
+     "mod": false,
+     "h": "H0",
+     "s": "refuted",
+     "c": 90,
+     "q": "Were switchboard operators the biggest job of the 1920s?",
+     "a": [
+      "No. In 1920 the US had 190,160 telephone operators among 42,433,535 workers, 0.45%. Farmers alone numbered 6,387,360, about 33.6 times as many, and there were 4,969,086 farm labourers on top.",
+      "Operators peaked in 1930 at 248,884, still only 0.51% of workers. In 1920, 94% of them were women.",
+      "Today O*NET counts 35,400 switchboard operators and 3,500 telephone operators, 38,900 in all, about 84% below the 1930 peak. Small, but not zero, and both jobs are marked 'Decline'.",
+      "The interview host, who guessed farming, was right. The speaker's wider point, that a common job can shrink to a fraction when technology changes, fits the record.",
+      "Limits. The census of the time counted 'gainful workers' aged 10 and over, not jobs."
+     ],
+     "v": {
+      "g": "The census and the 1947 bulletin are scanned public records. O*NET updates its figures about once a year.",
+      "b": "The story is wrong in its facts but fair in its moral: a once common job can shrink to a fraction when technology changes. Information, not instruction.",
+      "p": "Workers in jobs that machines can do: the record shows shrinking, not instant vanishing."
+     }
+    },
+    {
+     "id": "R34-13",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 85,
+     "q": "Is AI ending jobs, as the speaker fears?",
+     "a": [
+      "Not yet, by the studies. Stanford's Digital Economy Lab (payroll data to June 2026): 'We find no evidence of widespread, economy-wide job displacement'.",
+      "The New York Fed's survey of firms in its region (September 2026): more than 60% of service firms use AI, up from 40% a year earlier. 'Only 4 percent' laid workers off because of AI, and about 15% hired fewer. Firms were far more likely to retrain workers than to replace them.",
+      "The warning sign: workers in their early twenties in the jobs most exposed to AI are 19% below their earlier trend, mostly through fewer hires (Stanford). A St. Louis Fed note (June 2026) finds that rising demand for AI jobs accounted for roughly 45% of the fall in the share of 18 to 24 year olds in work from April 2023 to December 2025, while AI is not cutting jobs across the wider economy. Worldwide, one worker in four is in a job with some exposure to generative AI, and 3.3% are in the most exposed group (ILO, May 2025).",
+      "Limits. Exposure is not loss. These studies cover 2025 and 2026 only."
+     ],
+     "v": {
+      "g": "Stanford, the New York Fed and the ILO publish these studies. The New York Fed's AI survey came out in September in 2025 and 2026.",
+      "b": "AI has not ended jobs so far. It is slowing the hiring of young people in exposed jobs, which is where to watch. Information, not instruction.",
+      "p": "Young workers entering the most exposed jobs feel it first."
+     }
+    },
+    {
+     "id": "R34-14",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 85,
+     "q": "Does the world make 100 times the goods it did 200 years ago? (a comic view)",
+     "a": [
+      "In total, yes. In the Maddison Project's data, world output grew about 110.7 times from 1820 to 2022.",
+      "Each person, no. Output per person grew about 14.8 times, from 1,127.7 to 16,676.7 in the database's fixed international dollars, because the world's population grew 7.49 times, from about 1.04 billion to 7.80 billion.",
+      "So the world is not 100 times richer for each person. It is about 15 times.",
+      "Adam Smith saw the endless wish list in 1776, 250 years ago as the speaker says: the need for food is limited by 'the narrow capacity of the human stomach', but the wish for comforts 'seems to have no limit or certain boundary'.",
+      "Limits. Numbers before 1900 are historians' estimates."
+     ],
+     "v": {
+      "g": "The Maddison Project updates its database every few years. The 2023 version runs to 2022.",
+      "b": "Total output grew about 110 times since 1820, but each person gained about 15 times. Wants grew too, as Smith expected. Information, not instruction.",
+      "p": "Everyone: richer than people in 1820 by about 15 times, not 100."
+     }
+    },
+    {
+     "id": "R34-15",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 90,
+     "q": "Was the deepfake video call real?",
+     "a": [
+      "Yes. The Hong Kong government told lawmakers (June 2024) that in January 2024 a fraudster used deepfake tools to pose as the finance chief of a firm's UK head office in a pre-recorded video conference. An employee paid about HKD 200 million (about USD 25.6 million) into five local bank accounts.",
+      "Police counted three deepfake fraud cases up to 31 May 2024.",
+      "Police advice: ask the person to turn their head up, down, left or right and watch the image, test them with questions about the conversation, call back by phone before sending money, and avoid unknown video calls.",
+      "The speaker's answer is a signed digital credential: sign the real person at the source, so a fake lacks a valid signature. It follows from the time-stamping idea. It is also the speaker's company's product, which the Desk did not test.",
+      "Limits. The official record does not name the firm."
+     ],
+     "v": {
+      "g": "The Hong Kong government publishes its replies to lawmakers' questions.",
+      "b": "Seeing is no longer believing on a video call. Checks outside the call, such as a phone call back, matter more. Information, not instruction.",
+      "p": "Staff who approve payments, and families asked for money by video."
+     }
+    }
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "id": "r34-t-refs",
+   "nav": "The white paper's sources",
+   "eyebrow": "Round 34 data",
+   "title": "The white paper's eight references",
+   "cols": [
+    "No.",
+    "Authors",
+    "Year",
+    "What it is about"
+   ],
+   "rows": [
+    [
+     "1",
+     "W. Dai (b-money)",
+     "1998",
+     "An earlier design for digital money"
+    ],
+    [
+     "2",
+     "Massias, Avila and Quisquater",
+     "1999",
+     "A time-stamping service that needs little trust"
+    ],
+    [
+     "3",
+     "Haber and Stornetta",
+     "1991",
+     "How to time-stamp a digital document"
+    ],
+    [
+     "4",
+     "Bayer, Haber and Stornetta",
+     "1993",
+     "Making time-stamping more efficient and reliable"
+    ],
+    [
+     "5",
+     "Haber and Stornetta",
+     "1997",
+     "Secure names for bit-strings"
+    ],
+    [
+     "6",
+     "A. Back (Hashcash)",
+     "2002",
+     "A computing cost to stop junk messages, the root of proof of work"
+    ],
+    [
+     "7",
+     "R. C. Merkle",
+     "1980",
+     "Protocols for public key systems, the source of Merkle trees"
+    ],
+    [
+     "8",
+     "W. Feller",
+     "1957",
+     "A textbook on probability"
+    ]
+   ],
+   "note": "Numbers 2 to 5 are about time-stamping. Numbers 3 to 5 are by Haber and Stornetta."
+  },
+  {
+   "id": "r34-t-btc",
+   "nav": "Bitcoin and gold in 2026",
+   "eyebrow": "Round 34 data",
+   "title": "Bitcoin and gold in 2026",
+   "cols": [
+    "Measure",
+    "Bitcoin (USD)",
+    "Gold (USD for each ounce)"
+   ],
+   "rows": [
+    [
+     "Close of 2025",
+     "87,497.94",
+     "4,337.0"
+    ],
+    [
+     "Latest (23 December 2026)",
+     "47,002.85",
+     "3,619.1"
+    ],
+    [
+     "Change in 2026",
+     "minus 46.3%",
+     "minus 16.6%"
+    ],
+    [
+     "Highest close to lowest close",
+     "minus 55.6%",
+     "not computed"
+    ],
+    [
+     "Typical daily move",
+     "2.64% (357 days)",
+     "1.82% (241 trading days)"
+    ],
+    [
+     "Typical yearly swing",
+     "about 50.4%",
+     "about 28.8%"
+    ],
+    [
+     "Days with a move of 5% or more",
+     "23",
+     "not counted"
+    ]
+   ],
+   "note": "Bitcoin: Coinbase daily closes. Gold: the Bank of Russia's accounting prices turned into US dollars at its own rates (Round 33). Yearly swing: the daily figure times the root of 365 days for Bitcoin and 250 trading days for gold."
+  },
+  {
+   "id": "r34-t-power",
+   "nav": "German power prices",
+   "eyebrow": "Round 34 data",
+   "title": "Germany's hourly power price in 2026 (EUR for each megawatt hour)",
+   "cols": [
+    "Measure",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Hours counted (1 January to 25 December, UTC)",
+     "8,615"
+    ],
+    [
+     "Hours below zero",
+     "462 (5.4%)"
+    ],
+    [
+     "Hours at or below zero",
+     "504"
+    ],
+    [
+     "Lowest",
+     "minus 499.00 (1 May, 11:00 UTC)"
+    ],
+    [
+     "Highest",
+     "936.87 (3 December, 15:00 UTC)"
+    ],
+    [
+     "Mean and median",
+     "131.54 and 126.19"
+    ],
+    [
+     "Mean, first half and second half",
+     "98.71 and 164.93"
+    ],
+    [
+     "Most hours below zero",
+     "April 123, July 79, May 77"
+    ]
+   ],
+   "note": "SMARD day-ahead prices, bidding zone Germany and Luxembourg. A megawatt hour is 1,000 kilowatt hours."
+  },
+  {
+   "id": "r34-t-jobs",
+   "nav": "Operators and farmers",
+   "eyebrow": "Round 34 data",
+   "title": "Telephone operators against all workers and farmers, 1900 to today",
+   "cols": [
+    "Year",
+    "All gainful workers",
+    "Telephone operators",
+    "Operators' share",
+    "Farmers (owners and tenants)"
+   ],
+   "rows": [
+    [
+     "1900",
+     "29,073,233",
+     "19,158",
+     "0.07%",
+     "not split from farm managers"
+    ],
+    [
+     "1910",
+     "37,370,794",
+     "97,893",
+     "0.26%",
+     "6,132,380"
+    ],
+    [
+     "1920",
+     "42,433,535",
+     "190,160",
+     "0.45%",
+     "6,387,360"
+    ],
+    [
+     "1930",
+     "48,829,920",
+     "248,884",
+     "0.51%",
+     "6,012,012"
+    ],
+    [
+     "1940",
+     "not in the table",
+     "208,319",
+     "not computed",
+     "not in the table"
+    ],
+    [
+     "2025",
+     "not compared",
+     "38,900",
+     "not computed",
+     "not compared"
+    ]
+   ],
+   "note": "Workers and farmers: Census 1943, Part II, Table 8. Operators to 1940: Women's Bureau Bulletin 218. Today: O*NET, switchboard and telephone operators together."
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+[
+ {
+  "id": "P24-01",
+  "event": "The third stage of the Russia and Ukraine prisoner exchange (at least 300 per side) takes place",
+  "date": "2026-12-31",
+  "desk": 60,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "YES if Ukraine's Coordination Headquarters, President Zelensky or Russia's Defence Ministry reports at least 300 prisoners per side handed over in one or more swaps dated 17 to 31 December 2026, Kyiv time. Exchanges of bodies do not count. Reports published by 7 January 2027 count.",
+  "lane": "R24A",
+  "status": "open"
+ },
+ {
+  "id": "P24-03",
+  "event": "The US announces the end of the naval blockade of Iran",
+  "date": "2027-03-31",
+  "desk": 15,
+  "market": null,
+  "market_source": "Polymarket asks only to 31 Dec 2026: 1.7% on 2026-12-23. No March 2027 market found",
+  "resolution_rule": "YES if the White House, the Pentagon or US Central Command states that the blockade of Iranian ports is lifted or suspended, between 23 December 2026 and 31 March 2027, US Eastern time. A pause of less than 7 days announced as temporary does not count. A partial easing for named cargoes (for example food or medicine) does not count.",
+  "lane": "R24A",
+  "status": "open"
+ },
+ {
+  "id": "P24-04",
+  "event": "The US certifies to Congress that Turkiye no longer has the S-400",
+  "date": "2027-06-30",
+  "desk": 25,
+  "market": null,
+  "market_source": "Related, wider question: Polymarket, Turkey rejoins F-35 program by June 30 2027, 36% on 2026-12-23. Thin market (about 13,000 dollars traded on that date, under the Plan 4.1c line). Its rule counts formal entry to the F-35 program, which the Desk reads as needing this certification first, so the market number looks high rather than the Desk number low. Desk kept at 25 because Turkiye has not confirmed giving up the S-400 and Indonesia denies buying it",
+  "resolution_rule": "YES if a certification by the Secretaries of State and Defense to Congress that Turkiye no longer has the S-400, as required by the National Defense Authorization Act for Fiscal Year 2020, is reported by the State Department, the Pentagon, or two of Reuters, AP and Bloomberg, dated on or before 30 June 2027. A waiver, a sale announcement or a sanctions change without that certification does not count.",
+  "lane": "R24A",
+  "status": "open"
+ },
+ {
+  "id": "P24-05",
+  "event": "A G7 or EU government blames an attack using AI tools for an outage of a critical public service lasting 24 hours or more",
+  "date": "2027-06-15",
+  "desk": 30,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "Window 15 December 2026 to 15 June 2027. YES if a minister or the national cyber agency of a G7 or EU country says the attackers used AI tools in an attack that caused an outage of power, water, payments, hospitals or air traffic lasting 24 hours or more, in a service used by at least 100,000 people, as published on the government or agency website or reported by Reuters, AP or the BBC. Saying only that AI may have been used does not count. Data breaches without a service outage, and portals taken offline as a precaution, do not count. No qualifying event was found from 15 to 23 December 2026. This is a narrower test than President Stubb's words.",
+  "lane": "R24A",
+  "status": "open"
+ },
+ {
+  "id": "P24-06",
+  "event": "WHO or ECDC reports more than 15,227 cumulative confirmed Ebola cases in the DRC",
+  "date": "2027-03-31",
+  "desk": 90,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "YES if a WHO Disease Outbreak News item or an ECDC update with a data cut-off on or before 31 March 2027, published by 15 April 2027, gives a DRC cumulative confirmed count above 15,227.",
+  "lane": "R24A",
+  "status": "open"
+ },
+ {
+  "id": "P24-07",
+  "event": "ICE Brent front month (the March 2027 contract) settles at 85.00 dollars or more on 15 January 2027",
+  "date": "2027-01-15",
+  "desk": 65,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "ICE settle for the March 2027 contract, the front month after the February contract expires on 31 December 2026, on 15 January 2027, as reported by ICE, CNBC or Reuters. If no settlement that day, use the next trading day.",
+  "lane": "R24B",
+  "status": "open"
+ },
+ {
+  "id": "P24-08",
+  "event": "The EIA weekly US regular gasoline average for 11 January 2027 is below 3.300 dollars a gallon",
+  "date": "2027-01-11",
+  "desk": 45,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "EIA Gasoline and Diesel Fuel Update, US regular retail, the weekly reading dated 11 January 2027 (first print).",
+  "lane": "R24B",
+  "status": "open"
+ },
+ {
+  "id": "P24-09",
+  "event": "A US and China truce extension with an end date on or after 10 March 2027 is published by 11 January 2027",
+  "date": "2027-01-11",
+  "desk": 50,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "YES if by 11 January 2027, Beijing time, China's commerce ministry (MOFCOM) or the US Trade Representative publishes a dated notice extending the US and China truce (the pauses that now end on 10 January 2027), with a new end date on or after 10 March 2027. The notice must extend at least China's 24% tariff suspension and the US pause on the Affiliates Rule. A stated length that ends on or after 10 March 2027 counts as an end date. Statements without an end date, an earlier end date, or no notice, resolve NO.",
+  "lane": "R24B",
+  "status": "open"
+ },
+ {
+  "id": "P24-10",
+  "event": "The Fed raises its target range above 4.00% to 4.25% at its meeting of 26 and 27 January 2027",
+  "date": "2027-01-27",
+  "desk": 75,
+  "market": 88,
+  "market_source": "Kalshi KXFEDDECISION-27JAN (rise of 25bp 0.87, rise of more than 25bp 0.02, last trades) and Polymarket Fed Decision in January (25bp rise 0.875, 50bp or more 0.0095), both read by the court on 2026-12-23 at 14:36 UTC through the public APIs. Both venues trade well over 1 million dollars and agree at about 88. The red team's report of Polymarket near 77% for a hold (12 December) is not current. Desk 75, 13 points below, because the December statement gave no signal for January, core CPI rose only 0.2% in November, and a rise at two meetings in a row would be faster than the 2026 pace (September, then December)",
+  "resolution_rule": "Federal Reserve press release for the meeting of 26 and 27 January 2027. YES if the target range is raised above 4.00% to 4.25%.",
+  "lane": "R24B",
+  "status": "open"
+ },
+ {
+  "id": "P24-11",
+  "event": "Malaysia's December 2026 total exports in ringgit are up 60% or more on December 2025",
+  "date": "2027-01-20",
+  "desk": 60,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "YES if DOSM's first release of Malaysia External Trade Statistics for December 2026 shows total exports in ringgit up 60.0% or more on December 2025. If the release comes after 20 January 2027, score on that release.",
+  "lane": "R24B",
+  "status": "open"
+ },
+ {
+  "id": "P24-12",
+  "event": "ICE Brent front month settles above 100.00 dollars on any trading day from 24 December 2026 to 31 March 2027",
+  "date": "2027-03-31",
+  "desk": 35,
+  "market": null,
+  "market_source": "No Brent market found on Polymarket or Kalshi, 2026-12-23",
+  "resolution_rule": "ICE settle of the contract ICE lists as front month on each day (the February 2027 contract until it expires on 31 December 2026, then each next month in turn), as reported by ICE, CNBC or Reuters. On the last trading day of a contract, use the next contract month's settle. Intraday prices and physical spot prices do not count.",
+  "lane": "R24B",
+  "status": "open"
+ }
+]
