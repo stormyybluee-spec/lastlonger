@@ -72,7 +72,7 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 
 ## 2026 Q4 (October to December 2026)
 
-Requests in: 31. Rounds and updates out: 57. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
+Requests in: 31. Rounds and updates out: 58. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
 
 ### Inputs
 
@@ -171,6 +171,7 @@ Requests in: 31. Rounds and updates out: 57. Predictions scored: 70, Brier 0.131
 | 2026-12-25 | Update (Desk) | Browse list for blocked pages: one Sheet that a browsing chat fills in and the Desk reads back (REQ-028) | The owner asked which sites refuse the Desk's machine and for one artifact to hand to a Claude chat with a browser. |
 | 2026-12-25 | Update (Plan) | Browse list, pass 1 read back: 12 pages applied through 7 court rulings (REQ-029, REQ-030) | A browsing Claude chat filled the Desk browse list in the owner's browser. |
 | 2026-12-27 | Update (Plan) | Plan version 7.0, Phase 1: the 2008 case file, who saw the break coming, when and from what (REQ-031) | The owner asked how the stack can spot a coming break early, as a few investors did before 2008 while most banks and officials did not, and asked for a plan first. |
+| 2026-12-27 | Update (Plan) | Plan version 7.0, Phases 2 and 3: the expert map and the math and physics map (REQ-031) | On the owner's yes, eight helpers scanned forecasting, market and crisis experts and the prize and method lists of 2006 to 2026, and the main loop checked every entry against one rule. |
 
 ### Predictions due
 

@@ -600,10 +600,14 @@
    "Give the plan first, before any work"
   ],
   "rounds": [],
-  "landed": "27 December 2026. Version 7.0 is proposed in seven phases in engine/PROPOSAL_2026-12-27_FAULTLINES.md: a 2008 case file from the record, the expert map, the math and physics map, a method library tested on past crises with data as known then, a Fault Line seat, six rules and a pilot. The owner chose Start Phase 1 at 10:49 UTC the same day. Phase 1 is done: engine/CASE_2008.md (who saw the break coming, when and from what, with 17 dated signals and 75 quotes checked against the records) and engine/case2008/ (53 records with checksums, the signal script and transcript word counts). Phases 2 to 7 wait on the owner",
+  "landed": "27 December 2026. Version 7.0 is proposed in seven phases in engine/PROPOSAL_2026-12-27_FAULTLINES.md: a 2008 case file from the record, the expert map, the math and physics map, a method library tested on past crises with data as known then, a Fault Line seat, six rules and a pilot. The owner chose Start Phase 1 at 10:49 UTC the same day. Phase 1 is done: engine/CASE_2008.md (who saw the break coming, when and from what, with 17 dated signals and 75 quotes checked against the records) and engine/case2008/ (53 records with checksums, the signal script and transcript word counts).. Phases 2 and 3 done the same day, on the owner's yes, with eight helpers: the expert map (137 people with public evidence, private by decision D-FL-02, engine/EXPERTS.md) and the math and physics map of 2006 to 2026 (315 items, 51 KEEP for the Phase 4 test, engine/MATHMAP_2006-2026.md). Phases 4 to 7 wait on the owner",
   "left_out": [
    "Copies of the film's script are not used, because unofficial copies are not legal open sources. The studio's own copy refused the machine (BLK-032), so the real record is read instead",
-   "The BIS credit gap figure, ABX index prices and credit default swap prices: the BIS portal was busy (BLK-035), and the two price series were never free"
+   "The BIS credit gap figure, ABX index prices and credit default swap prices: the BIS portal was busy (BLK-035), and the two price series were never free",
+   "The texts of fetched papers, because many are publisher copies. Each fetch is kept with its hash so the quotes can be checked again",
+   "91 people who did not meet the entry rule, listed with the reason in engine/EXPERTS.md. Only one self-taught claim could be backed by a source",
+   "Six method papers moved from KEEP to DROP because only in-sample evidence or an abstract could be read",
+   "Pages that refused the machine: BLK-036 to BLK-043, four of them on the browse list for the owner"
   ],
   "status": "waiting on owner"
  }

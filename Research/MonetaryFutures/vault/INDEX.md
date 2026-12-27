@@ -6,9 +6,9 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 
 | kind | count |
 |---|---|
-| blocked_source | 35 |
+| blocked_source | 43 |
 | claim | 3478 |
-| decision | 142 |
+| decision | 143 |
 | plan_version | 4 |
 | prediction | 209 |
 | price | 335 |
@@ -17,7 +17,7 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 | round | 41 |
 | rule | 50 |
 | source | 13 |
-| links | 5376 |
+| links | 5393 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
@@ -25,7 +25,7 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 - REQ-006 (2026-12-11, Lioness S1 AI Mode conversation: oil, market plumbing, briefing tiers): Four leads in PLAN 5.8 still to verify: 23/5 US stock trading, relabelled Malaysian crude mirror-data test, supply-shock base rates, off-hours oil volume / No fact from the conversation went to the Desk
 - REQ-008 (2026-12-23, Plain answers, the open items, an X post, and a rule for blocked sites): P5-48 SWIFT yuan share: waiting on owner for the September 2026 tracker file (BLK-001) / Price-diet slimming of 37 older cards: waiting on owner yes or no / Gallery preview picture: waiting on owner yes or no
 - REQ-010 (2026-12-23, Curiosity questions from the whole evidence stack): No question researched yet: the owner chooses which to run / Facts marked memory, to verify in the readers files were not fetched
-- REQ-031 (2026-12-27, Plan how the stack can spot a coming break early, with an expert map and a math map): Copies of the film's script are not used, because unofficial copies are not legal open sources. The studio's own copy refused the machine (BLK-032), so the real record is read instead / The BIS credit gap figure, ABX index prices and credit default swap prices: the BIS portal was busy (BLK-035), and the two price series were never free
+- REQ-031 (2026-12-27, Plan how the stack can spot a coming break early, with an expert map and a math map): Copies of the film's script are not used, because unofficial copies are not legal open sources. The studio's own copy refused the machine (BLK-032), so the real record is read instead / The BIS credit gap figure, ABX index prices and credit default swap prices: the BIS portal was busy (BLK-035), and the two price series were never free / The texts of fetched papers, because many are publisher copies. Each fetch is kept with its hash so the quotes can be checked again / 91 people who did not meet the entry rule, listed with the reason in engine/EXPERTS.md. Only one self-taught claim could be backed by a source / Six method papers moved from KEEP to DROP because only in-sample evidence or an abstract could be read / Pages that refused the machine: BLK-036 to BLK-043, four of them on the browse list for the owner
 
 ## Waiting on the owner: sources a tool could not open (PLAN 8.7)
 
@@ -36,6 +36,10 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 - BLK-032 (waiting on owner): The film's screenplay as posted by the studio itself for the 2015 to 2016 awards season. Ask: Optional: open the studio link in your own browser. If the PDF still opens, save it and share it, and the Desk will compare the film's scenes with the record. Do not use copies from other sites
 - BLK-034 (waiting on owner): Raghuram Rajan, Has Financial Development Made the World Riskier? (Jackson Hole symposium paper, August 2005). Ask: For Phase 2: open the Kansas City Fed's copy and send its opening summary and its conclusion
 - BLK-035 (waiting on owner): The BIS credit to GDP gap for the United States, quarterly. Ask: Only if Phase 4 still cannot read it: open the BIS credit to GDP gaps page and download the United States series
+- BLK-036 (waiting on owner): The full text of Predictable Financial Crises (Journal of Finance, 2022), which tests whether fast credit and asset price growth predict banking crises. Ask: Optional: open the paper from an author's page in your own browser and save the PDF for the Desk
+- BLK-038 (waiting on owner): The long-run US stock data (monthly prices, dividends, earnings and consumer prices from 1871) at the data site linked from the Yale data page. Ask: Only if Phase 4 still cannot reach it: download the monthly data file from the Yale page or the data site and share it
+- BLK-041 (waiting on owner): The FDIC chair's speech of 6 March 2023 on unrealized losses at US banks, four days before the first of the 2023 bank failures. Ask: Optional: open the speech in your own browser and copy the paragraph on unrealized losses
+- BLK-042 (waiting on owner): A UK Parliament committee page with a Bank of England letter on liability-driven investment, which may show the risk was flagged before the 2022 gilt crisis. Ask: Optional: open the page in your own browser and copy the passage on when the risk was first flagged
 
 ## Rule-change sweep: decisions to re-check
 
