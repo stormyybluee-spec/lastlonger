@@ -1,5 +1,5 @@
 {
-"built": "2026-12-25",
+"built": "2026-12-27",
 "nodes": [
 {
 "id": "round0",
@@ -599,6 +599,17 @@
 "left_out": [
 "P20-20 is not scored: the IEA's first quarter figure is in a subscriber table. It is void if no source shows it by 31 January 2027 (D-20-03)",
 "BLK-026 could not be read because loc.gov was down, and BLK-009 is not out until about 20 January 2027"
+]
+},
+{
+"id": "REQ-031",
+"type": "request",
+"text": "Plan how the stack can spot a coming break early, with an expert map and a math map. Asks: Plan how the stack can find early signs of a coming break, as a few investors did before the 2008 crisis while most banks and officials did not / Try the Desk's own routes first, then the owner's route: a map of up to 300 experts in prediction and hedge fund math, and a map of the proven math and physics of the last 20 years, judged for working theories / Give the plan first, before any work. Left out: Copies of the film's script are not used, because unofficial copies are not legal open sources. The real record is read instead",
+"file": "vault/requests/REQ-031.md",
+"date": "2026-12-27",
+"status": "waiting on owner",
+"left_out": [
+"Copies of the film's script are not used, because unofficial copies are not legal open sources. The real record is read instead"
 ]
 },
 {

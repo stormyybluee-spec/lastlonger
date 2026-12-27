@@ -589,5 +589,21 @@
    "BLK-026 could not be read because loc.gov was down, and BLK-009 is not out until about 20 January 2027"
   ],
   "status": "done"
+ },
+ {
+  "id": "REQ-031",
+  "date": "2026-12-27",
+  "title": "Plan how the stack can spot a coming break early, with an expert map and a math map",
+  "asks": [
+   "Plan how the stack can find early signs of a coming break, as a few investors did before the 2008 crisis while most banks and officials did not",
+   "Try the Desk's own routes first, then the owner's route: a map of up to 300 experts in prediction and hedge fund math, and a map of the proven math and physics of the last 20 years, judged for working theories",
+   "Give the plan first, before any work"
+  ],
+  "rounds": [],
+  "landed": "27 December 2026. Version 7.0 is proposed in seven phases in engine/PROPOSAL_2026-12-27_FAULTLINES.md: a 2008 case file from the record, the expert map, the math and physics map, a method library tested on past crises with data as known then, a Fault Line seat, six rules and a pilot. Waiting on the owner's yes",
+  "left_out": [
+   "Copies of the film's script are not used, because unofficial copies are not legal open sources. The real record is read instead"
+  ],
+  "status": "waiting on owner"
  }
 ]

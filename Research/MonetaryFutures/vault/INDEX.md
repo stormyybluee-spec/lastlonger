@@ -1,4 +1,4 @@
-# The Vault: index (built 2026-12-25)
+# The Vault: index (built 2026-12-27)
 
 Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 -I tools/ask_vault.py . "your question"`.
 
@@ -12,7 +12,7 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 | plan_version | 3 |
 | prediction | 209 |
 | price | 335 |
-| request | 30 |
+| request | 31 |
 | review | 185 |
 | round | 41 |
 | rule | 50 |
@@ -25,6 +25,7 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 - REQ-006 (2026-12-11, Lioness S1 AI Mode conversation: oil, market plumbing, briefing tiers): Four leads in PLAN 5.8 still to verify: 23/5 US stock trading, relabelled Malaysian crude mirror-data test, supply-shock base rates, off-hours oil volume / No fact from the conversation went to the Desk
 - REQ-008 (2026-12-23, Plain answers, the open items, an X post, and a rule for blocked sites): P5-48 SWIFT yuan share: waiting on owner for the September 2026 tracker file (BLK-001) / Price-diet slimming of 37 older cards: waiting on owner yes or no / Gallery preview picture: waiting on owner yes or no
 - REQ-010 (2026-12-23, Curiosity questions from the whole evidence stack): No question researched yet: the owner chooses which to run / Facts marked memory, to verify in the readers files were not fetched
+- REQ-031 (2026-12-27, Plan how the stack can spot a coming break early, with an expert map and a math map): Copies of the film's script are not used, because unofficial copies are not legal open sources. The real record is read instead
 
 ## Waiting on the owner: sources a tool could not open (PLAN 8.7)
 
