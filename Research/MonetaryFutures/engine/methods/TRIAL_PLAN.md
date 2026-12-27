@@ -123,7 +123,7 @@ D4. MM-066, weighted conformal (Barber and others 2023): past absolute errors ge
 
 ### 7.5 Growth at risk, quarterly (family E)
 
-Data: real GDP growth as first published (as in 7.3), the NFCI averaged by quarter, and the geopolitical risk index (data_gpr_export.xls, the GPR column) averaged by quarter.
+Data: real GDP growth as first published (as in 7.3), the NFCI averaged by quarter, and the historical geopolitical risk index (data_gpr_export.xls, the GPRH column, see change 1 in section 11) averaged by quarter.
 
 - Target: the mean of first-published annualized growth over the next four quarters.
 - Forecast quarters: 1985Q1 to the last quarter whose four target quarters are published. A pair is used for fitting only when its four target quarters are published. The 2020 rule leaves out forecast quarters 2019Q1 to 2020Q3 from the main score.
@@ -159,6 +159,17 @@ These are in use once coded and self-checked: MM-309 (Brier, log, interval and q
 4. Few crises and recessions fall in the test years, so a real gain can fail the luck check, and a lucky one can pass. The live record after the test is the next check.
 5. Passing makes a method in use as one input to the Desk's odds. It does not make it a trading rule. Information, not instruction.
 
-## 11. Changes after the run
+## 11. Changes
 
-None yet.
+### Made before the run (27 December 2026, after the plan commit, before any method ran)
+
+1. Family E uses the historical geopolitical risk index (the GPRH column, monthly from 1900), not the GPR column. Reason: the GPR column starts in 1985, so E2 would have no fitting data at its first forecast. Both columns come from the same file and the same authors.
+2. Family A leaves out a pair when any year it uses, signal or target, has consumer price inflation above 100 percent. Reason: hyperinflation years (for example Germany in 1923) give stock returns in the billions of percent, which would swamp the least squares fits. Values of zero or below in loans, GDP, prices, household debt or the dividend-price ratio count as missing, because their logs or ratios are not defined.
+3. If a model cannot be fitted at a forecast date, its forecast for that date is its benchmark's simplest form: the base rate for a probit or logit, the fitting data's 5 percent quantile for a quantile regression, and a normal quantile from the fitting data's mean and spread for the GARCH model. The number of such dates is reported with each result.
+4. Three quarters have no first release in the real-time file: 1995Q4 (the first estimate was cancelled in a government shutdown) and 2025Q3 and 2025Q4 (no first, second or third release is listed). For 1995Q4 the earliest published value (the second release) is used as its first published value. Target quarters 2025Q3 and 2025Q4 are left out of families C and D, and survey quarters whose last known quarter has no early release are left out of C3. Reason: the first run stopped with an error at this point. No result had been written or shown, so no signal had been compared with any outcome.
+
+### Made after the run
+
+1. Two descriptive reports were added to family B after the verdicts were seen. They do not change any verdict. First, the Brier gain over the benchmark is split into three groups of months: calm months (no recession in the next year), the months before a recession starts, and the months inside a recession. Second, the highest and mean recession odds each method gave in 2022 and 2023, when the yield curve was inverted and no recession followed. Reason: the NFCI test passed on its score but gave no warning ahead of the 1990 and 2007 recessions, so the reader needs to see whether a gain is early warning or something else.
+2. A third descriptive report was added to family B: each method's mean odds in the 12 months before each recession, next to its benchmark's. Reason: the warning line (twice the base rate) depends on each model's fitting data, and models whose data start in the 1970s began with a base rate of 30 to 47 percent, so the line alone could mislead. The mean odds do not depend on the line.
+3. Every forecast of every trial is saved in engine/methods/forecasts/ (one CSV per trial), so the scores can be recomputed without the raw data files, which are not stored in the repository.

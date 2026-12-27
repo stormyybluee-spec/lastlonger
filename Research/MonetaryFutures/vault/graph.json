@@ -610,7 +610,7 @@
 {
 "id": "REQ-031",
 "type": "request",
-"text": "Plan how the stack can spot a coming break early, with an expert map and a math map. Asks: Plan how the stack can find early signs of a coming break, as a few investors did before the 2008 crisis while most banks and officials did not / Try the Desk's own routes first, then the owner's route: a map of up to 300 experts in prediction and hedge fund math, and a map of the proven math and physics of the last 20 years, judged for working theories / Give the plan first, before any work. Left out: Copies of the film's script are not used, because unofficial copies are not legal open sources. The studio's own copy refused the machine (BLK-032), so the real record is read instead / The BIS credit gap figure, ABX index prices and credit default swap prices: the BIS portal was busy (BLK-035), and the two price series were never free / The texts of fetched papers, because many are publisher copies. Each fetch is kept with its hash so the quotes can be checked again / 91 people who did not meet the entry rule, listed with the reason in engine/EXPERTS.md. Only one self-taught claim could be backed by a source / Six method papers moved from KEEP to DROP because only in-sample evidence or an abstract could be read / Pages that refused the machine: BLK-036 to BLK-043, four of them on the browse list for the owner",
+"text": "Plan how the stack can spot a coming break early, with an expert map and a math map. Asks: Plan how the stack can find early signs of a coming break, as a few investors did before the 2008 crisis while most banks and officials did not / Try the Desk's own routes first, then the owner's route: a map of up to 300 experts in prediction and hedge fund math, and a map of the proven math and physics of the last 20 years, judged for working theories / Give the plan first, before any work. Left out: Copies of the film's script are not used, because unofficial copies are not legal open sources. The studio's own copy refused the machine (BLK-032), so the real record is read instead / The BIS credit gap figure, ABX index prices and credit default swap prices: the BIS portal was busy (BLK-035), and the two price series were never free / The texts of fetched papers, because many are publisher copies. Each fetch is kept with its hash so the quotes can be checked again / 91 people who did not meet the entry rule, listed with the reason in engine/EXPERTS.md. Only one self-taught claim could be backed by a source / Six method papers moved from KEEP to DROP because only in-sample evidence or an abstract could be read / Pages that refused the machine: BLK-036 to BLK-043, four of them on the browse list for the owner / The quarterly BIS credit gap and the debt service ratio: the BIS data service was not tried again in Phase 4 (BLK-035), so the yearly gap from the Macrohistory database stood in for it / 23 of the 51 methods wait for Phase 4 batch 2, because they need daily market prices, more code, settled prediction markets or the BIS data / The UK gilt crisis of 2022 and the US bank failures of 2023 are not yet in the test, because they were not recessions and come after the long history data end in 2020 / The raw data files of the Phase 4 test are not stored in the repository. Their addresses and hashes are, with every forecast the test made",
 "file": "vault/requests/REQ-031.md",
 "date": "2026-12-27",
 "status": "waiting on owner",
@@ -620,7 +620,11 @@
 "The texts of fetched papers, because many are publisher copies. Each fetch is kept with its hash so the quotes can be checked again",
 "91 people who did not meet the entry rule, listed with the reason in engine/EXPERTS.md. Only one self-taught claim could be backed by a source",
 "Six method papers moved from KEEP to DROP because only in-sample evidence or an abstract could be read",
-"Pages that refused the machine: BLK-036 to BLK-043, four of them on the browse list for the owner"
+"Pages that refused the machine: BLK-036 to BLK-043, four of them on the browse list for the owner",
+"The quarterly BIS credit gap and the debt service ratio: the BIS data service was not tried again in Phase 4 (BLK-035), so the yearly gap from the Macrohistory database stood in for it",
+"23 of the 51 methods wait for Phase 4 batch 2, because they need daily market prices, more code, settled prediction markets or the BIS data",
+"The UK gilt crisis of 2022 and the US bank failures of 2023 are not yet in the test, because they were not recessions and come after the long history data end in 2020",
+"The raw data files of the Phase 4 test are not stored in the repository. Their addresses and hashes are, with every forecast the test made"
 ]
 },
 {
@@ -35614,6 +35618,14 @@
 "plan_version": "6.2"
 },
 {
+"id": "D-FL-03",
+"type": "decision",
+"text": "Phase 4 batch 1 of the proposed plan version 7.0 ran on the owner's yes of 27 December 2026 (REQ-031), in the main loop with no helpers. The test was written down and committed before it ran (engine/methods/TRIAL_PLAN.md, commit 7363c35), and every later change is listed there with its reason. 18 methods ran as code on data as known at the time, from 1985, each against a simple benchmark. A method is in use only if it cuts the benchmark's error by at least 2 percent and survives a luck check across all tries (a block bootstrap and the Benjamini-Hochberg rule at 10 percent). 6 are in use (MM-254, MM-263, MM-290, MM-314, MM-315, MM-066), 7 are on trial, and 5 failed (MM-110, MM-268, MM-294, MM-270 and the advice of MM-293). The 10 tools passed their self-checks, and 23 items wait for batch 2. In use means one input to the Desk's odds with its record, never a trading rule. The NFCI is used only as a check on false alarms, because its gain came from calm years and it lowered the odds before each recession. The method library (engine/methods/) and its scorecard (engine/scorecards/METHODS.md) stay in the engine for now, and Phase 6 decides what goes on the site and in the AI pack. Why: The Desk's AI already knows how past crises ended, so a fair test of the past is code on dated data, written down first, with every try counted. The owner's goal is early warning, so a warning signal is also judged on where its gain came from, not only on its total score",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-27",
+"plan_version": "6.2"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -62714,6 +62726,46 @@
 "from": "D-FL-02",
 "rel": "used",
 "to": "D-31-04"
+},
+{
+"from": "D-FL-03",
+"rel": "in",
+"to": "plan-7.0"
+},
+{
+"from": "D-FL-03",
+"rel": "relied_on",
+"to": "R-OPEN-SOURCE-ETHICS"
+},
+{
+"from": "D-FL-03",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-FL-03",
+"rel": "relied_on",
+"to": "R-DEPTH"
+},
+{
+"from": "D-FL-03",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-FL-03",
+"rel": "used",
+"to": "REQ-031"
+},
+{
+"from": "D-FL-03",
+"rel": "used",
+"to": "D-FL-01"
+},
+{
+"from": "D-FL-03",
+"rel": "used",
+"to": "D-FL-02"
 },
 {
 "from": "REQ-008",

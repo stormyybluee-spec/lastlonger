@@ -11,7 +11,7 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 |---|---|
 | blocked_source | 43 |
 | claim | 3478 |
-| decision | 143 |
+| decision | 144 |
 | plan_version | 4 |
 | prediction | 209 |
 | price | 335 |
@@ -20,7 +20,7 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 | round | 41 |
 | rule | 50 |
 | source | 13 |
-| links | 5393 |
+| links | 5401 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
@@ -28,7 +28,7 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 - REQ-006 (2026-12-11, Lioness S1 AI Mode conversation: oil, market plumbing, briefing tiers): Four leads in PLAN 5.8 still to verify: 23/5 US stock trading, relabelled Malaysian crude mirror-data test, supply-shock base rates, off-hours oil volume / No fact from the conversation went to the Desk
 - REQ-008 (2026-12-23, Plain answers, the open items, an X post, and a rule for blocked sites): P5-48 SWIFT yuan share: waiting on owner for the September 2026 tracker file (BLK-001) / Price-diet slimming of 37 older cards: waiting on owner yes or no / Gallery preview picture: waiting on owner yes or no
 - REQ-010 (2026-12-23, Curiosity questions from the whole evidence stack): No question researched yet: the owner chooses which to run / Facts marked memory, to verify in the readers files were not fetched
-- REQ-031 (2026-12-27, Plan how the stack can spot a coming break early, with an expert map and a math map): Copies of the film's script are not used, because unofficial copies are not legal open sources. The studio's own copy refused the machine (BLK-032), so the real record is read instead / The BIS credit gap figure, ABX index prices and credit default swap prices: the BIS portal was busy (BLK-035), and the two price series were never free / The texts of fetched papers, because many are publisher copies. Each fetch is kept with its hash so the quotes can be checked again / 91 people who did not meet the entry rule, listed with the reason in engine/EXPERTS.md. Only one self-taught claim could be backed by a source / Six method papers moved from KEEP to DROP because only in-sample evidence or an abstract could be read / Pages that refused the machine: BLK-036 to BLK-043, four of them on the browse list for the owner
+- REQ-031 (2026-12-27, Plan how the stack can spot a coming break early, with an expert map and a math map): Copies of the film's script are not used, because unofficial copies are not legal open sources. The studio's own copy refused the machine (BLK-032), so the real record is read instead / The BIS credit gap figure, ABX index prices and credit default swap prices: the BIS portal was busy (BLK-035), and the two price series were never free / The texts of fetched papers, because many are publisher copies. Each fetch is kept with its hash so the quotes can be checked again / 91 people who did not meet the entry rule, listed with the reason in engine/EXPERTS.md. Only one self-taught claim could be backed by a source / Six method papers moved from KEEP to DROP because only in-sample evidence or an abstract could be read / Pages that refused the machine: BLK-036 to BLK-043, four of them on the browse list for the owner / The quarterly BIS credit gap and the debt service ratio: the BIS data service was not tried again in Phase 4 (BLK-035), so the yearly gap from the Macrohistory database stood in for it / 23 of the 51 methods wait for Phase 4 batch 2, because they need daily market prices, more code, settled prediction markets or the BIS data / The UK gilt crisis of 2022 and the US bank failures of 2023 are not yet in the test, because they were not recessions and come after the long history data end in 2020 / The raw data files of the Phase 4 test are not stored in the repository. Their addresses and hashes are, with every forecast the test made
 
 ## Waiting on the owner: sources a tool could not open (PLAN 8.7)
 
