@@ -184,8 +184,24 @@ These are in use once coded and checked on known cases: the BSADF statistic and 
 
 ### Made before the run
 
-None yet.
+These were found while checking the code against this plan line by line, after a first run stopped with an error in the gilt check (section 9). That run wrote no results and printed none, so no outcome had been read.
+
+1. F1, the fitting rule. The bracket in section 4 says "forecast quarters up to t-13". The rule in the same sentence (a target known by t, with one quarter of publication delay) gives forecast quarters up to t-12, because the target of forecast quarter t' ends at t'+11 and that quarter is published at the end of t'+12. The code follows the rule.
+2. F1, the 2020 rule. The bracket says forecast quarters 2017Q3 to 2020Q2. The rule in the same sentence (a window that includes 2020Q1 or 2020Q2) also covers 2017Q2, whose window runs from 2017Q2 to 2020Q1. The code follows the rule and leaves out 2017Q2 to 2020Q2.
+3. The gilt check stopped because the Bank of England files before 2005 name the sheet "4. nominal spot curve". The code now finds the sheet by its number and name, and reads the 1979 to 1984 file too, so every measure has its full history at each month end from 1985. No scored test changes.
 
 ### Made after the run
 
-None yet.
+These came after the results were first read. None changed a score, a p value or a verdict. After each one the test was run again and its results were compared field by field with the run before, and only the fields named here changed.
+
+1. MM-248 has two trials, F1 on house prices and F2 on stock prices, and this plan did not say how two verdicts make one status. The library takes the better of the two, on trial from F2, and the card gives each verdict. A reporting rule only.
+2. G6, the rank correlations (described, not scored). The first run ranked the industries by beta and tail beta, not by the forecasts this plan names (section 5, G6). A forecast is the beta times the market's return over the fall, and that return is negative, so the order flips. The code now ranks the forecasts, and the correlations turned from negative to positive. 26 values changed.
+3. Families F and G, two descriptive reports added to explain AUROC values below 0.5: the AUROC of each signal alone (planned only for G3's two trends, section 5, G3), and the correlation across dates between the base rate of the fitting data and the share of events that followed.
+4. F3, the share of months with an LPPLS signal (described, not scored). The first run divided by all months, including the first months before any full window gave a signal, while the card counts the 1174 months with a signal. It now divides by those months: 63.5 percent, not 62.0.
+5. F1, the US line (described, not scored). "First in 2000Q1" only meant the first quarter of the 2000 to 2007 window. The report now reads the forecast log and says the flag's run began with the data for 1999Q2. A wording change only.
+6. I1's forecast log now also keeps the random walk's mean squared error, so its second score can be recomputed from the log, as engine/methods/forecasts/README.md says.
+
+Checks after the run, with no change:
+
+- I1: the Bayesian VAR lost to the four-lag model by 31.8 percent, so its code was checked again. With a very loose prior it gives the same coefficients as an ordinary least squares VAR from the statsmodels library. Its forecasts ran above first-release growth in most of 1990 to 2014, because its growth equation links low bill rates to faster growth.
+- The gilt check: the 12-month rise in the 20-year yield at the end of August 2022 is the second largest of the 438 month ends since 1985, after April 1990. The scorecard says so.

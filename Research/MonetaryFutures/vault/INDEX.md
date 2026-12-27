@@ -6,9 +6,9 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 
 | kind | count |
 |---|---|
-| blocked_source | 43 |
+| blocked_source | 45 |
 | claim | 3478 |
-| decision | 144 |
+| decision | 145 |
 | plan_version | 4 |
 | prediction | 209 |
 | price | 335 |
@@ -17,7 +17,7 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 | round | 41 |
 | rule | 50 |
 | source | 13 |
-| links | 5401 |
+| links | 5410 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
@@ -40,6 +40,7 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 - BLK-038 (waiting on owner): The long-run US stock data (monthly prices, dividends, earnings and consumer prices from 1871) at the data site linked from the Yale data page. Ask: Only if Phase 4 still cannot reach it: download the monthly data file from the Yale page or the data site and share it
 - BLK-041 (waiting on owner): The FDIC chair's speech of 6 March 2023 on unrealized losses at US banks, four days before the first of the 2023 bank failures. Ask: Optional: open the speech in your own browser and copy the paragraph on unrealized losses
 - BLK-042 (waiting on owner): A UK Parliament committee page with a Bank of England letter on liability-driven investment, which may show the risk was flagged before the 2022 gilt crisis. Ask: Optional: open the page in your own browser and copy the passage on when the risk was first flagged
+- BLK-045 (waiting: a fuller, slower pull in a later batch): Kalshi's public list of settled markets, for Fed decisions, CPI and GDP. Ask: None. A slower pull with fewer requests a minute can fix this in a later batch
 
 ## Rule-change sweep: decisions to re-check
 

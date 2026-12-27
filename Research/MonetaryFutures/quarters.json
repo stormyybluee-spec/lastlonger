@@ -314,7 +314,7 @@
      "id": "REQ-031",
      "title": "Plan how the stack can spot a coming break early, with an expert map and a math map",
      "status": "waiting on owner",
-     "landed": "27 December 2026. Version 7.0 is proposed in seven phases in engine/PROPOSAL_2026-12-27_FAULTLINES.md: a 2008 case file from the record, the expert map, the math and physics map, a method library tested on past crises with data as known then, a Fault Line seat, six rules and a pilot. The owner chose Start Phase 1 at 10:49 UTC the same day. Phase 1 is done: engine/CASE_2008.md (who saw the break coming, when and from what, with 17 dated signals and 75 quotes checked against the records) and engine/case2008/ (53 records with checksums, the signal script and transcript word counts). Phases 2 and 3 done the same day, on the owner's yes, with eight helpers: the expert map (137 people with public evidence, private by decision D-FL-02, engine/EXPERTS.md) and the math and physics map of 2006 to 2026 (315 items, 51 KEEP for the Phase 4 test, engine/MATHMAP_2006-2026.md). Phase 4 batch 1 done the same day, on the owner's yes, in the main loop: the test was committed before it ran, and 18 methods ran as code on data as known at the time, from 1985, against simple benchmarks. 6 are in use, 7 on trial and 5 failed, the 10 tools are in use and 23 items wait for batch 2 (engine/methods/, engine/scorecards/METHODS.md). Phase 4 batch 2 comes next, and Phases 5 to 7 wait on the owner"
+     "landed": "27 December 2026. Version 7.0 is proposed in seven phases in engine/PROPOSAL_2026-12-27_FAULTLINES.md: a 2008 case file from the record, the expert map, the math and physics map, a method library tested on past crises with data as known then, a Fault Line seat, six rules and a pilot. The owner chose Start Phase 1 at 10:49 UTC the same day. Phase 1 is done: engine/CASE_2008.md (who saw the break coming, when and from what, with 17 dated signals and 75 quotes checked against the records) and engine/case2008/ (53 records with checksums, the signal script and transcript word counts). Phases 2 and 3 done the same day, on the owner's yes, with eight helpers: the expert map (137 people with public evidence, private by decision D-FL-02, engine/EXPERTS.md) and the math and physics map of 2006 to 2026 (315 items, 51 KEEP for the Phase 4 test, engine/MATHMAP_2006-2026.md). Phase 4 batch 1 done the same day, on the owner's yes, in the main loop: the test was committed before it ran, and 18 methods ran as code on data as known at the time, from 1985, against simple benchmarks. 6 are in use, 7 on trial and 5 failed, the 10 tools are in use and 23 items wait for batch 2 (engine/methods/, engine/scorecards/METHODS.md). Phase 4 batch 2 done the same day, on the owner's yes, in the main loop: its test was committed before it ran, and 12 tries of 11 methods aimed at breaks (bubbles, bank and network stress, tipping points, fat tails, recession depth after credit booms) ran the same way. None passed: 8 failed and 4 are on trial, the 7 new tools passed their self-checks, and 14 items still wait. The house price bubble flag was on before 24 of 34 busts since 1985 but gave 618 false alarms, and the size of a credit boom helped tell how deep the recession after it would be (34 percent less error, on trial). Phases 5 to 7 wait on the owner"
     }
    ],
    "outputs": [
@@ -905,6 +905,16 @@
      "area": "Plan",
      "title": "Plan version 7.0, Phase 4 batch 1: the method library and the time machine test (REQ-031)",
      "summary": "On the owner's yes, the main loop wrote the test down first, committed it, and then ran 18 methods from the math map as code on data as it was known at the time, from 1985, each against a simple benchmark.",
+     "round": null,
+     "link": "#plan"
+    },
+    {
+     "date": "2026-12-27",
+     "end": "2026-12-27",
+     "kind": "Update",
+     "area": "Plan",
+     "title": "Plan version 7.0, Phase 4 batch 2: methods for spotting breaks, in the time machine test (REQ-031)",
+     "summary": "On the owner's yes, the main loop wrote the second test down first, committed it, and then ran 12 tries of 11 methods aimed at breaks: bubble tests, bank and network stress, tipping point signals, fat tails and how deep a recession gets after a credit boom.",
      "round": null,
      "link": "#plan"
     }

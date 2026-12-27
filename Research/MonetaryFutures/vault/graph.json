@@ -35626,6 +35626,14 @@
 "plan_version": "6.2"
 },
 {
+"id": "D-FL-04",
+"type": "decision",
+"text": "Phase 4 batch 2 of the proposed plan version 7.0 ran on the owner's yes of 27 December 2026 (REQ-031), in the main loop with no helpers. The test was written down and committed before it ran (engine/methods/TRIAL_PLAN_2.md, commit 19c2fe2), and every later change is listed there with its reason. 12 tries of 11 methods aimed at breaks ran as code on data known at each forecast date: bubble tests on house and stock prices, the LPPLS bubble model, bank and network stress, tipping point signals, power law tails, daily stock ranges, crash exposure by industry, recession depth after credit booms, a Bayesian VAR on data as first published, and growth at risk against a harder benchmark. The pass rules were those of batch 1, with the luck check across the 12 tries. None passed. 8 failed (MM-248 on house prices, MM-247, MM-282, MM-287, MM-285, MM-314 on daily stock ranges, MM-284 and MM-108) and 4 are on trial (MM-248 on stock prices, MM-280, MM-253 and MM-265). MM-248 takes the better of its two verdicts, and its card gives each. The 7 new tools passed their self-checks, and 14 items still wait. The house price bubble flag was on before 24 of 34 busts since 1985 and before all 9 busts that peaked in 2006 to 2008, but it failed as odds because it was also on in 618 country-quarters with no fall that followed. A failed method stays in the library with its record and is not an input to the Desk's odds. The method library and its scorecard stay in the engine, and Phase 6 decides what goes on the site and in the AI pack. Why: Batch 1 tested the methods the Desk already leaned on. Batch 2 tested the math map's methods for breaks, because the owner's goal is early warning. The same rules and the same luck check apply, so a failure is reported as plainly as a pass, and a gain that could be luck stays on trial",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-27",
+"plan_version": "6.2"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -35968,6 +35976,22 @@
 "file": "vault/blocked.jsonl",
 "status": "closed for these scans: open copies or abstracts used. Phase 5 retries the 503 and 429 pages once",
 "url": "https://www.nature.com/articles/s41567-019-0732-0"
+},
+{
+"id": "BLK-044",
+"type": "blocked_source",
+"text": "The Dallas Fed International House Price Database file (release 2604) and its file of exuberance indicators. The OECD analytical house price indicators for 21 countries were used instead (engine/methods/records/INDEX_2.json)",
+"file": "vault/blocked.jsonl",
+"status": "not needed now: the OECD series answered",
+"url": "https://www.dallasfed.org/research/international/houseprice"
+},
+{
+"id": "BLK-045",
+"type": "blocked_source",
+"text": "Kalshi's public list of settled markets, for Fed decisions, CPI and GDP. None. The three items wait (engine/methods/TRIAL_PLAN_2.md, section 11)",
+"file": "vault/blocked.jsonl",
+"status": "waiting: a fuller, slower pull in a later batch",
+"url": "https://api.elections.kalshi.com/trade-api/v2/markets"
 },
 {
 "id": "plan-5.4",
@@ -62768,6 +62792,41 @@
 "to": "D-FL-02"
 },
 {
+"from": "D-FL-04",
+"rel": "in",
+"to": "plan-7.0"
+},
+{
+"from": "D-FL-04",
+"rel": "relied_on",
+"to": "R-OPEN-SOURCE-ETHICS"
+},
+{
+"from": "D-FL-04",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-FL-04",
+"rel": "relied_on",
+"to": "R-DEPTH"
+},
+{
+"from": "D-FL-04",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-FL-04",
+"rel": "used",
+"to": "REQ-031"
+},
+{
+"from": "D-FL-04",
+"rel": "used",
+"to": "D-FL-03"
+},
+{
 "from": "REQ-008",
 "rel": "waits_on",
 "to": "BLK-001"
@@ -62981,6 +63040,16 @@
 "from": "REQ-031",
 "rel": "waits_on",
 "to": "BLK-043"
+},
+{
+"from": "REQ-031",
+"rel": "waits_on",
+"to": "BLK-044"
+},
+{
+"from": "REQ-031",
+"rel": "waits_on",
+"to": "BLK-045"
 }
 ]
 }

@@ -1,0 +1,233 @@
+[
+ {
+  "name": "kalshi_fed_markets.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXFED&status=settled&limit=5",
+  "final_url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXFED&status=settled&limit=5",
+  "fetched": "2026-12-27T17:06:40Z",
+  "http": 429,
+  "type": "application/json; charset=utf-8",
+  "bytes": 68,
+  "sha256": "48f95fa1fbd68fcc35ed6d2fd91d2b17181b63463a3fc278e40f0b34e6cb5e92",
+  "what": "Kalshi settled Fed decision markets, first page"
+ },
+ {
+  "name": "french_page.html",
+  "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html",
+  "final_url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html",
+  "fetched": "2026-12-27T17:06:40Z",
+  "http": 200,
+  "type": "text/html",
+  "bytes": 246586,
+  "sha256": "94625eb857a0615be01c91a9e96e09be748130b0845e3d28a2640335299947c0",
+  "what": "Kenneth French data library page"
+ },
+ {
+  "name": "boe_yield_page.html",
+  "url": "https://www.bankofengland.co.uk/statistics/yield-curves",
+  "final_url": "https://www.bankofengland.co.uk/statistics/yield-curves",
+  "fetched": "2026-12-27T17:06:40Z",
+  "http": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 112825,
+  "sha256": "d2831fa1846d2a3dbc93d5e1e6d2b7928638151bbc1cedc9c0a392404a3415f8",
+  "what": "Bank of England yield curve page"
+ },
+ {
+  "name": "dallas_ihpd_page.html",
+  "url": "https://www.dallasfed.org/research/international/houseprice",
+  "final_url": "https://www.dallasfed.org/research/international/houseprice",
+  "fetched": "2026-12-27T17:06:41Z",
+  "http": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 96374,
+  "sha256": "c68255ff3ad916969325e7610a4522076aa41affd6dc5e49113a4dff7b2c8f8e",
+  "what": "Dallas Fed International House Price Database page"
+ },
+ {
+  "name": "ff_factors_daily.zip",
+  "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip",
+  "final_url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip",
+  "fetched": "2026-12-27T17:06:53Z",
+  "http": 200,
+  "type": "application/x-zip-compressed",
+  "bytes": 178487,
+  "sha256": "22ddbe90cb8a14084074524f6c5c2b7d64f79ae31c7575143cefc0e68e0199fa",
+  "what": "Fama/French 3 factors, daily (market minus risk-free, risk-free)"
+ },
+ {
+  "name": "ihpd_hp2604.xlsx",
+  "url": "https://www.dallasfed.org/~/media/documents/research/international/houseprice/hp2604.xlsx",
+  "final_url": "https://www.dallasfed.org/~/media/documents/research/international/houseprice/hp2604.xlsx",
+  "fetched": "2026-12-27T17:06:53Z",
+  "http": 404,
+  "type": "text/html; charset=utf-8",
+  "bytes": 30720,
+  "sha256": "5af018c68b28d1d807d9122202946ea72b0343a5fe35b850ff2eee60bca647ae",
+  "what": "Dallas Fed International House Price Database, release 2604"
+ },
+ {
+  "name": "ind49_daily.zip",
+  "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/49_Industry_Portfolios_daily_CSV.zip",
+  "final_url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/49_Industry_Portfolios_daily_CSV.zip",
+  "fetched": "2026-12-27T17:06:54Z",
+  "http": 200,
+  "type": "application/x-zip-compressed",
+  "bytes": 4180758,
+  "sha256": "40f34cf571d1f6ae4aed9474ef4445adfdd06a34f6bd826b5830853d50d68353",
+  "what": "49 industry portfolios, daily returns"
+ },
+ {
+  "name": "boe_glcnominal_daily.zip",
+  "url": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/glcnominalddata.zip",
+  "final_url": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/glcnominalddata.zip",
+  "fetched": "2026-12-27T17:06:54Z",
+  "http": 200,
+  "type": "application/x-zip-compressed",
+  "bytes": 39354051,
+  "sha256": "2b39ef220f22c4e13c826098d96b8a0120fde93e1bc9ecd1781315fcac06f95c",
+  "what": "Bank of England nominal government yield curve, daily"
+ },
+ {
+  "name": "ihpd_hpta2604.xlsx",
+  "url": "https://www.dallasfed.org/~/media/documents/research/international/houseprice/hpta2604.xlsx",
+  "final_url": "https://www.dallasfed.org/~/media/documents/research/international/houseprice/hpta2604.xlsx",
+  "fetched": "2026-12-27T17:06:55Z",
+  "http": 404,
+  "type": "text/html; charset=utf-8",
+  "bytes": 30720,
+  "sha256": "5af018c68b28d1d807d9122202946ea72b0343a5fe35b850ff2eee60bca647ae",
+  "what": "Dallas Fed IHPD exuberance indicators file, release 2604"
+ },
+ {
+  "name": "ihpd_hp2604.xlsx",
+  "url": "https://www.dallasfed.org/-/media/Documents/research/international/houseprice/hp2604.xlsx",
+  "final_url": "https://www.dallasfed.org/-/media/Documents/research/international/houseprice/hp2604.xlsx",
+  "fetched": "2026-12-27T17:07:10Z",
+  "http": 404,
+  "type": "text/html; charset=utf-8",
+  "bytes": 30720,
+  "sha256": "5af018c68b28d1d807d9122202946ea72b0343a5fe35b850ff2eee60bca647ae",
+  "what": "Dallas Fed International House Price Database, release 2604 (fourth quarter 2026, data to 2026Q2)"
+ },
+ {
+  "name": "ihpd_hpta2604.xlsx",
+  "url": "https://www.dallasfed.org/-/media/Documents/research/international/houseprice/hpta2604.xlsx",
+  "final_url": "https://www.dallasfed.org/-/media/Documents/research/international/houseprice/hpta2604.xlsx",
+  "fetched": "2026-12-27T17:07:12Z",
+  "http": 404,
+  "type": "text/html; charset=utf-8",
+  "bytes": 30720,
+  "sha256": "5af018c68b28d1d807d9122202946ea72b0343a5fe35b850ff2eee60bca647ae",
+  "what": "Dallas Fed IHPD exuberance indicators, release 2604"
+ },
+ {
+  "name": "ihpd_hp2603.xlsx",
+  "url": "https://www.dallasfed.org/~/media/documents/research/international/houseprice/hp2603.xlsx",
+  "final_url": "https://www.dallasfed.org/~/media/documents/research/international/houseprice/hp2603.xlsx",
+  "fetched": "2026-12-27T17:07:18Z",
+  "http": 404,
+  "type": "text/html; charset=utf-8",
+  "bytes": 30720,
+  "sha256": "5af018c68b28d1d807d9122202946ea72b0343a5fe35b850ff2eee60bca647ae",
+  "what": "Dallas Fed IHPD, release 2603 (third quarter 2026, data to 2026Q1)"
+ },
+ {
+  "name": "oecd_house_prices.csv",
+  "url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MPD,DSD_AN_HOUSE_PRICES@DF_HOUSE_PRICES,1.0/all?format=csvfilewithlabels",
+  "final_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MPD,DSD_AN_HOUSE_PRICES@DF_HOUSE_PRICES,1.0/all?format=csvfilewithlabels",
+  "fetched": "2026-12-27T17:09:54Z",
+  "http": 200,
+  "type": "application/vnd.sdmx.data+csv; labels=name; charset=utf-8; version=2",
+  "bytes": 16638803,
+  "sha256": "05684a938e47f1bb99c03577fdfaf6c07b473e4da24b78fdec5bf32cf6c3b650",
+  "what": "OECD analytical house price indicators, all countries and measures (SDMX csv)"
+ },
+ {
+  "name": "kalshi_fed_markets.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXFED&status=settled&limit=5",
+  "final_url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXFED&status=settled&limit=5",
+  "fetched": "2026-12-27T17:12:36Z",
+  "http": 200,
+  "type": "application/json",
+  "bytes": 9129,
+  "sha256": "28419e9a52f919c3b9e230173c2e2f3fd54a23d67513054850a60128e02111ee",
+  "what": "Kalshi settled Fed decision markets, first page (second try after a 429)"
+ },
+ {
+  "name": "rtdsm_routput_page.html",
+  "url": "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/routput",
+  "final_url": "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/routput",
+  "fetched": "2026-12-27T17:12:36Z",
+  "http": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 25680,
+  "sha256": "451c4f83d3747cea8d8c480fdf8fd38e57ee72d48acd10a33d3b76afa5c097c0",
+  "what": "RTDSM real output variable page"
+ },
+ {
+  "name": "rtdsm_p_page.html",
+  "url": "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/p",
+  "final_url": "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/p",
+  "fetched": "2026-12-27T17:12:38Z",
+  "http": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 25614,
+  "sha256": "954debbb0b7afdfcb80f15fe67291375f22fec5900c3b6b9a6302e2eb461031e",
+  "what": "RTDSM price index variable page"
+ },
+ {
+  "name": "rtdsm_ROUTPUTQvQd.xlsx",
+  "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/real-time-data/data-files/xlsx/ROUTPUTQvQd.xlsx?sc_lang=en&hash=34FA1C6BF0007996E1885C8C32E3BEF9",
+  "final_url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/real-time-data/data-files/xlsx/ROUTPUTQvQd.xlsx?sc_lang=en&hash=34FA1C6BF0007996E1885C8C32E3BEF9",
+  "fetched": "2026-12-27T17:12:54Z",
+  "http": 200,
+  "type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  "bytes": 244844,
+  "sha256": "f4713b7a4bdf718500b415ca8e0b55b624af1211daeb286a1703b07776003764",
+  "what": "RTDSM real output, quarterly vintages, quarterly observations"
+ },
+ {
+  "name": "rtdsm_PQvQd.xlsx",
+  "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/real-time-data/data-files/xlsx/PQvQd.xlsx?sc_lang=en&hash=FC4C41BE96FDB3474C4A94C9DDFE9A2E",
+  "final_url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/real-time-data/data-files/xlsx/PQvQd.xlsx?sc_lang=en&hash=FC4C41BE96FDB3474C4A94C9DDFE9A2E",
+  "fetched": "2026-12-27T17:12:56Z",
+  "http": 200,
+  "type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  "bytes": 247472,
+  "sha256": "642b1be1c4aa3cca4ec56fb5c8969c75eca6a0986e5ba2313c50dd6aabf3d797",
+  "what": "RTDSM output price index, quarterly vintages"
+ },
+ {
+  "name": "kalshi_test_candles.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXFED/markets/KXFED-26DEC-T4.00/candlesticks?start_ts=1793386800&end_ts=1796842800&period_interval=1440",
+  "final_url": "https://api.elections.kalshi.com/trade-api/v2/series/KXFED/markets/KXFED-26DEC-T4.00/candlesticks?start_ts=1793386800&end_ts=1796842800&period_interval=1440",
+  "fetched": "2026-12-27T17:13:08Z",
+  "http": 200,
+  "type": "application/json; charset=utf-8",
+  "bytes": 18287,
+  "sha256": "d2853e79d0b4f5c8f0d4ea3ac811685d75e0c50eff8c34a324d0cf9202624330",
+  "what": "Kalshi daily candlesticks, one test market"
+ },
+ {
+  "name": "kalshi_markets.jsonl",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker={KXFED,FED,KXCPI,CPI,KXGDP,GDP}&status=settled&limit=1000",
+  "final_url": "",
+  "fetched": "2026-12-27T17:15:35Z",
+  "http": 200,
+  "type": "application/json lines",
+  "bytes": 64734,
+  "sha256": "45070e28b701af2ee41bf1cf7ecaec3865b942055e03508a38c5fd050ce99f65",
+  "what": "Kalshi settled markets for six series: 11 KXFED, 21 KXCPI, none for the other four. 14 requests, 8 answered 429 (too many requests) and were tried again after 15 seconds. Not used in batch 2 (section 11 of the plan)"
+ },
+ {
+  "name": "dallas_ihpd_browser_attempt",
+  "url": "https://www.dallasfed.org/research/international/houseprice",
+  "final_url": "",
+  "fetched": "2026-12-27T17:05:00Z",
+  "http": 200,
+  "type": "text/html",
+  "bytes": 0,
+  "sha256": "",
+  "what": "A real browser (Playwright Chromium) opened the page (http 200) but found no link to hp2604.xlsx, and a second load timed out. The file links answered 404 to the download script. OECD house price indicators used instead"
+ }
+]

@@ -72,7 +72,7 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 
 ## 2026 Q4 (October to December 2026)
 
-Requests in: 31. Rounds and updates out: 59. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
+Requests in: 31. Rounds and updates out: 60. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
 
 ### Inputs
 
@@ -173,6 +173,7 @@ Requests in: 31. Rounds and updates out: 59. Predictions scored: 70, Brier 0.131
 | 2026-12-27 | Update (Plan) | Plan version 7.0, Phase 1: the 2008 case file, who saw the break coming, when and from what (REQ-031) | The owner asked how the stack can spot a coming break early, as a few investors did before 2008 while most banks and officials did not, and asked for a plan first. |
 | 2026-12-27 | Update (Plan) | Plan version 7.0, Phases 2 and 3: the expert map and the math and physics map (REQ-031) | On the owner's yes, eight helpers scanned forecasting, market and crisis experts and the prize and method lists of 2006 to 2026, and the main loop checked every entry against one rule. |
 | 2026-12-27 | Update (Plan) | Plan version 7.0, Phase 4 batch 1: the method library and the time machine test (REQ-031) | On the owner's yes, the main loop wrote the test down first, committed it, and then ran 18 methods from the math map as code on data as it was known at the time, from 1985, each against a simple benchmark. |
+| 2026-12-27 | Update (Plan) | Plan version 7.0, Phase 4 batch 2: methods for spotting breaks, in the time machine test (REQ-031) | On the owner's yes, the main loop wrote the second test down first, committed it, and then ran 12 tries of 11 methods aimed at breaks: bubble tests, bank and network stress, tipping point signals, fat tails and how deep a recession gets after a credit boom. |
 
 ### Predictions due
 

@@ -1139,10 +1139,14 @@ def load_all():
     lib = [json.loads(l) for l in LIBRARY.read_text(encoding="utf-8").splitlines() if l.strip()]
     items = {json.loads(l)["id"]: json.loads(l) for l in ITEMS.read_text(encoding="utf-8").splitlines() if l.strip()}
     res = json.loads(RESULTS.read_text(encoding="utf-8")) if RESULTS.exists() else None
-    return lib, items, res
+    res2 = json.loads((METH / "results_2.json").read_text(encoding="utf-8")) if (METH / "results_2.json").exists() else None
+    return lib, items, res, res2
 
 
-def status_of(e, res):
+def status_of(e, res, res2=None):
+    t2 = [x for x in (trial2(res2, i) for i in e.get("trials2", [])) if x]
+    if e["mm"] == "MM-265" and t2:  # batch 2 plan, section 8: E3 sets the status
+        return t2[0]["verdict"], None
     if e.get("trial"):
         t = next((x for x in res["trials"] if x["id"] == e["trial"]), None) if res else None
         if t is None:
@@ -1150,6 +1154,8 @@ def status_of(e, res):
         if e["mm"] == "MM-293":
             return ("failed" if t["verdict"] == "in use" else "in use"), t
         return t["verdict"], t
+    if t2:  # an item tried twice in batch 2 (MM-248): the better verdict, each use named on its card
+        return min((x["verdict"] for x in t2), key=RANK.get), None
     if e.get("tool"):
         ok = res and res["tools"].get(e["tool"], {}).get("ok")
         return ("in use" if ok else "on trial"), None
@@ -1295,14 +1301,17 @@ def trial_text(e, t):
     return "\n".join(lines)
 
 
-def card(e, items, res):
+def card(e, items, res, res2=None):
     it = items[e["mm"]]
-    st, t = status_of(e, res)
+    st = status_text(e, res, res2)
+    t = batch1_trial(e, res)
     title = f"# {e['id']} {e['name']}"
     srcs = [s for s in it.get("sources", []) if s.get("url")]
     src_lines = "\n".join(f"- {s.get('what', '').strip() or 'source'}: {s['url']}" for s in srcs[:4])
-    if t is not None:
-        test = trial_text(e, t)
+    tests = [trial_text(e, t)] if t is not None else []
+    tests += [trial_text2(e, x, res2) for x in (trial2(res2, i) for i in e.get("trials2", [])) if x]
+    if tests:
+        test = "\n\n".join(tests)
     elif e.get("tool"):
         chk = res["tools"].get(e["tool"]) if res else None
         if chk:
@@ -1311,10 +1320,21 @@ def card(e, items, res):
                                               e1=pct(next(x for x in trs if x["id"] == "E1")["main"]["skill"]))
             test = (f"A tool, in use once coded and self-checked. Its self-check in tools/method_trial.py "
                     f"{'passed' if chk['ok'] else 'did not pass'}: {chk['what']}. {use}")
+            tool2 = TOOL2_OF.get(e["mm"])
+            if res2 and tool2 in res2["tools"]:
+                c2 = res2["tools"][tool2]
+                test += (f" In batch 2, tools/method_trial_b2.py added {TOOL2_CARD[tool2]}, and its self-check "
+                         f"{'passed' if c2['ok'] else 'did not pass'}: {c2['what']}.")
+                if tool2 == "argarch":
+                    e3 = trial2(res2, "E3")
+                    test += (f" In trial E3, growth at risk beat that harder benchmark by {pct(e3['main']['skill'])} in the main score (bootstrap p = "
+                             f"{num(e3['p_boot'])}), but it did not survive the check across the 12 tries of batch 2, so the claim that GARCH does as well "
+                             "is still not overturned.")
         else:
             test = "A tool, not yet coded."
     else:
-        test = f"Not tested yet. Planned for batch 2, because {e['wait']}."
+        test = (f"Not tested in batches 1 and 2, because {e['wait']}. Section 11 of engine/methods/TRIAL_PLAN_2.md lists what still waits."
+                if res2 else f"Not tested yet. Planned for batch 2, because {e['wait']}.")
     body = [title, "", f"Math map item: {e['mm']}. Status: {st}. Job: {JOBS[e['job']]}. Kind: {'forecasting method' if e.get('trial') else ('tool' if e.get('tool') else e.get('kind', 'forecasting method'))}.", "",
             "## What it measures", "", it["result"], "", "## Output", "", e["output"], "",
             "## Evidence before the test", "", f"{it['q3'][0].upper() + it['q3'][1:].rstrip('.')}. {it['reason']}", "",
@@ -1324,18 +1344,374 @@ def card(e, items, res):
     return "\n".join(body)
 
 
+# ----------------------------------------------------------------------------------------------
+# Batch 2 cards and tables (engine/methods/TRIAL_PLAN_2.md, results from tools/method_trial_b2.py)
+
+RESULTS2 = METH / "results_2.json"
+PLAN2_COMMIT = "19c2fe2"
+RANK = {"in use": 0, "on trial": 1, "failed": 2}
+FALL_WORDS = "a fall"
+TARGET2 = {
+    "F1": "whether real house prices fall at least 10 percent below their highest level since the last known quarter, within the next 12 quarters "
+          "(21 OECD countries, forecast each quarter from {first} to {last}, with data up to the quarter before)",
+    "F2": "whether real stock prices fall at least 30 percent below their highest level since the forecast year, within the next 3 years "
+          "(16 countries, forecast each year from {first} to {last})",
+    "F3": "whether the US stock market falls at least 20 percent below its highest level since the forecast date, within the next 12 months "
+          "(252 trading days), forecast at each month end from {first} to {last}",
+    "G4": "the worst 0.1 percent of daily US stock market returns in each year, forecast at the end of the year before (each trading day from {first} to {last})",
+    "G5": "an 80 percent range for each day's US stock market return (each trading day from {first} to {last})",
+    "G6": "the return of each of 49 industries from a market peak to its trough, in each US stock market fall of at least 20 percent with the peak from 1960 ({n} falls)",
+    "H1": "the change in real GDP per person over the five years after a peak (peaks from {first} to {last} in {k} countries, forecast at the end of the year after the peak)",
+    "I1": "US real GDP growth in each of the next four quarters, as first published (forecast each quarter from {first} to {last})",
+    "E3": "the bad-case level of US growth over the next year: the 5 percent quantile (forecast each quarter from {first} to {last})",
+}
+TARGET2["G1"] = TARGET2["G2"] = TARGET2["G3"] = TARGET2["F3"]
+SPAN_COL = {"F1": "forecast_quarter", "F2": "forecast_year", "F3": "forecast_month", "G1": "forecast_month", "G2": "forecast_month",
+            "G3": "forecast_month", "G4": "date", "G5": "date", "H1": "origin_year", "I1": "forecast_quarter", "E3": "forecast_quarter"}
+RULE2020 = {
+    "F1": "forecast quarters {a} to {b}, whose 12 quarters include 2020Q1 or 2020Q2",
+    "F2": "forecast year 2017, whose 3 years end in 2020",
+    "F3": "forecast months whose next 252 trading days include a day from 20 February to 23 March 2020",
+    "G4": "the trading days of 2020",
+    "G5": "the trading days of 2020",
+    "G6": "the fall whose peak came in February 2020",
+    "I1": "origins 2019Q2 to 2020Q4",
+    "E3": "forecast quarters 2019Q1 to 2020Q3, as in E1",
+}
+RULE2020["G1"] = RULE2020["G2"] = RULE2020["G3"] = RULE2020["F3"]
+def prev_quarter(lbl):
+    y, q = int(lbl[:4]), int(lbl[-1])
+    return f"{y}Q{q - 1}" if q > 1 else f"{y - 1}Q4"
+
+
+def us_run_start(col, first):
+    """The data quarter in which the US run of a flag that is on at data quarter `first` began, read from the F1 forecast log.
+    The log is by forecast quarter, and a forecast uses data up to the quarter before."""
+    path = METH / "forecasts" / "F1.csv"
+    if not first or not path.exists():
+        return first
+    u = pd.read_csv(path)
+    u = u[u["iso"] == "USA"].sort_values("forecast_quarter")
+    on = dict(zip(u["forecast_quarter"].map(prev_quarter), u[col].astype(bool)))
+    start = first
+    while on.get(prev_quarter(start)):
+        start = prev_quarter(start)
+    return start
+
+
+def us_line2(us):
+    def first_words(first, col):
+        if not first:
+            return "in none of them"
+        start = us_run_start(col, first)
+        return f"first in {first}" if start == first else f"already on at the start, in a run that began with the data for {start}"
+    return (f"The US from 2000 to 2007 (data quarters): the bubble flag was on in {us['flag_quarters']} of {us['quarters']} quarters, "
+            f"{first_words(us['first_flag'], 'method_flag')}. The 2 standard deviation rule was on in {us['rule_quarters']}, {first_words(us['first_rule'], 'benchmark_flag')}.")
+
+
+TOOL2_CARD = {"argarch": "an AR(1)-GARCH(1,1) fit, which gives this model a moving mean", "leak_daily": "the same check on daily data"}
+SIGNAL_NAMES = {"fm": "the bubble flag", "fb": "the 2 standard deviation rule", "lppls": "the LPPLS share", "dcovar_chg": "the change in Delta CoVaR",
+                "granger": "the share of Granger links", "logvol": "rolling volatility (the benchmark's signal)", "tau_ac": "the trend in autocorrelation",
+                "tau_var": "the trend in variance"}
+TOOL2_OF = {"MM-248": "bsadf", "MM-247": "lppls", "MM-285": "powerlaw", "MM-280": "granger", "MM-108": "bvar",
+            "MM-267": "argarch", "MM-240": "leak_daily"}
+TOOL2_NAMES = {"bsadf": "BSADF statistic and its critical values (MM-248)", "lppls": "LPPLS fit (MM-247)",
+               "powerlaw": "power law fit (MM-285)", "granger": "Granger link test (MM-280)",
+               "argarch": "AR(1)-GARCH(1,1) fit (extends MM-267)", "bvar": "Bayesian VAR with the Minnesota prior (MM-108)",
+               "leak_daily": "leak check on daily data (MM-240)"}
+def yn(x):
+    return "n/a" if x is None else ("yes" if x else "no")
+
+
+def trial2(res2, tid):
+    return next((x for x in res2["trials"] if x["id"] == tid), None) if res2 else None
+
+
+def batch1_trial(e, res):
+    if e.get("trial") and res:
+        return next((x for x in res["trials"] if x["id"] == e["trial"]), None)
+    return None
+
+
+_SPANS = {}
+
+
+def span2(tid):
+    if tid not in _SPANS:
+        f = METH / "forecasts" / f"{tid}.csv"
+        first = last = k = None
+        if f.exists() and tid in SPAN_COL:
+            d = pd.read_csv(f)
+            col = d[SPAN_COL[tid]].astype(str)
+            first, last = col.min(), col.max()
+            if tid == "H1":
+                first, last = str(int(first) - 1), str(int(last) - 1)  # peaks, one year before the origin
+                k = int(d["iso"].nunique())
+        _SPANS[tid] = (first, last, k)
+    return _SPANS[tid]
+
+
+def why2(t):
+    sk = t["main"]["skill"]
+    if t["verdict"] == "in use":
+        return "it cleared the 2 percent margin and the luck check"
+    if t["verdict"] == "failed":
+        return "it did no better than its benchmark"
+    if sk < MARGIN:
+        return "its gain is below the 2 percent margin set in advance"
+    return "its gain could be luck: it did not survive the check across the 12 tries of batch 2"
+
+
+def favours(d):
+    if d["p"] < 0.1:
+        side = "the power law fits better" if d["R"] > 0 else "the other shape fits better"
+    else:
+        side = "the test cannot tell the two apart"
+    return f"likelihood ratio {d['R']:.1f}, p = {d['p']:.3f}, so {side}"
+
+
+def fallback_words(fb):
+    if isinstance(fb, dict):
+        parts = [f"{v} for the {k}" for k, v in fb.items() if v]
+        return ", ".join(parts)
+    return str(fb) if fb else ""
+
+
+def trial_text2(e, t, res2):
+    m, a = t["main"], t["all"]
+    tid = t["id"]
+    first, last, k = span2(tid)
+    lines = [f"Tested in batch 2 as trial {tid}. The plan (engine/methods/TRIAL_PLAN_2.md) was committed before the run, in commit {PLAN2_COMMIT}. "
+             "Its section 13 lists three points settled after a first run stopped with an error, before any result was read.", "",
+             f"- What was forecast: {TARGET2[tid].format(first=first, last=last, k=k, n=len(t.get('episodes', [])))}.",
+             f"- Benchmark: {t['benchmark']}. Score: {t['score']} (lower is better).",
+             f"- Result: {gain_words(m['skill'])}, on {m['n']} forecasts."]
+    if tid in RULE2020:
+        ex = t.get("excluded_quarters", ["", ""])
+        lines.append(f"- The 2020 rule left out {RULE2020[tid].format(a=ex[0], b=ex[1])}. With them kept in: {gain_words(a['skill'])}.")
+    lines.append(f"- Luck check: bootstrap p = {num(t['p_boot'])}. Survives the check across the 12 tries of batch 2 (Benjamini-Hochberg at 10 percent): "
+                 f"{yn(t['bh_pass'])}. Across all 30 tries of both batches, reported only: {yn(res2['joint_bh_30'].get(tid))}.")
+    lines.append(f"- Hindsight in the data: {t['hindsight']}.")
+    if "auroc_method" in t:
+        lines.append(f"- Brier score {num(t['brier_method'], 4)} against {num(t['brier_benchmark'], 4)}. Log score {num(t['log_method'], 3)} against "
+                     f"{num(t['log_benchmark'], 3)}. AUROC {num(t['auroc_method'])} against {num(t['auroc_benchmark'])}. Events in the main score: {t['events']} of {m['n']} forecasts.")
+    if "warnings" in t:
+        w = t["warnings"]
+        txt = (f"- Warnings ({t['warning_rule']}): {w['warnings']}, of which {w['hits']} came before {FALL_WORDS} and {w['false_alarms']} were false alarms.")
+        if "benchmark_warnings" in t:
+            bw = t["benchmark_warnings"]
+            txt += f" The benchmark gave {bw['warnings']}, with {bw['hits']} before {FALL_WORDS} and {bw['false_alarms']} false alarms."
+        lines.append(txt)
+    if tid == "F1":
+        b = t["busts"]
+        lines.append(f"- House price busts with the peak from 1985 (falls of at least 10 percent, found by code): {len(b)}. The bubble flag was on in the 12 quarters "
+                     f"before the peak in {sum(x['flag_before'] for x in b)} of them, the 2 standard deviation rule in {sum(x['rule_before'] for x in b)}.")
+        us = t.get("us_2000_2007")
+        if us:
+            lines.append("- " + us_line2(us))
+    if tid == "F2":
+        f = t["flags"]
+        lines.append(f"- In the main score the bubble flag was on in {f['flagged']} country-years, and {f['flag_hits']} of them were followed by a fall. The 2 standard "
+                     f"deviation rule was on in {f['rule_flagged']}, and {f['rule_hits']} were followed by a fall. Falls in the main score: {f['events']} of {f['n']} country-years.")
+        c = t["crashes"]
+        lines.append(f"- Falls of at least 30 percent with the peak from 1985: {len(c)}. The bubble flag was on in the 3 years before the peak in "
+                     f"{sum(x['flag_in_3_years_before'] for x in c)} of them, the rule in {sum(x['rule_in_3_years_before'] for x in c)}.")
+        lines.append(f"- US years with the bubble flag on: {', '.join(map(str, t['us_flags'])) or 'none'}.")
+    if "auroc_signals" in t:
+        lines.append("- Each signal alone, AUROC: " + ", ".join(f"{SIGNAL_NAMES.get(k, k)} {num(v)}" for k, v in sorted(t["auroc_signals"].items())) +
+                     ". 0.5 is no better than chance, and below 0.5 means falls came more often when the signal was low.")
+    if t.get("auroc_method") is not None and t["auroc_method"] < 0.5:
+        lines.append("- An AUROC below 0.5 means the odds ranked falls below non-falls. Most forecasts differ only by date, and the odds for a date follow the share "
+                     "of falls in the fitting data. That share rose after each wave of falls, when few new falls came: across dates, the base rate of the fitting "
+                     f"data and the share of falls that followed moved in opposite directions (correlation {num(t['base_rate_event_corr'], 2)}).")
+    if "second" in t:
+        lines.append(f"- With {t['second']['against']} as the benchmark instead: {gain_words(t['second']['skill'])}, bootstrap p = {num(t['second']['p_boot'])}.")
+    if tid == "F3":
+        lines.append(f"- Months with at least one of the six windows showing a bubble: {pct(t['signal_on_share'])} of {t['signal_months']} month ends.")
+    if "odds_before" in t:
+        ob = t["odds_before"]
+        up = sum(1 for o in ob if o["mean_method"] > o["mean_benchmark"])
+        lines.append(f"- Mean odds in the 12 months before each fall from 1960 (described, not scored): above the benchmark's before {up} of {len(ob)} falls. "
+                     + ". ".join(f"{o['peak'][:7]}: {pct(o['mean_method'], 0)} against {pct(o['mean_benchmark'], 0)}" for o in ob) + ".")
+    if tid == "G4":
+        bq = t["below_quantile"]
+        lines.append(f"- Share of days below the forecast: {pct(bq['method'], 2)} (benchmark {pct(bq['benchmark'], 2)}). A well-set 0.1 percent quantile has about 0.1 percent.")
+        for label, v in t["vuong"].items():
+            lines.append(f"- Tail shape of daily losses {label}: exponent {v['alpha']:.2f}, tail from a loss of {v['xmin']:.2f} percent, {v['n_tail']} losses in the tail. "
+                         f"Against the lognormal: {favours(v['lognormal'])}. Against the stretched exponential: {favours(v['stretched_exponential'])}.")
+    if tid == "G5":
+        c = t["coverage"]
+        lines.append(f"- Share of days inside the 80 percent range: {pct(c['all']['method'])} (fixed-level range {pct(c['all']['benchmark'])}).")
+        lines.append("- In the hard periods: " + ". ".join(f"{p}: {pct(v['method'], 0)} (fixed-level {pct(v['benchmark'], 0)})" for p, v in c.items() if p != "all") + ".")
+        lines.append(f"- Longest run of days outside the range: {t['longest_miss_run']['method']} (fixed-level {t['longest_miss_run']['benchmark']}). Mean width "
+                     f"{num(t['mean_width']['method'], 2)} percentage points (fixed-level {num(t['mean_width']['benchmark'], 2)}).")
+    if tid == "G6":
+        ep = t["episodes"]
+        lines.append(f"- Rank correlation of each forecast with the industries' realized returns, tail beta against beta: "
+                     + ". ".join(f"{x['peak'][:7]}: {num(x['rank_corr_tail_beta'], 2)} against {num(x['rank_corr_beta'], 2)}" for x in ep) + ".")
+    if tid == "H1":
+        lines.append(f"- Peaks in the test: {t['peaks']}, of which {t['financial_peaks']} had a crisis start from two years before to one year after the peak. "
+                     f"Out-of-sample R squared against the benchmark: {pct(t['r2_oos'])}.")
+    if tid == "I1":
+        lines.append(f"- One quarter ahead: {gain_words(t['horizon_1']['skill'])}. Four quarters ahead: {gain_words(t['horizon_4']['skill'])}. "
+                     f"With the random walk as the benchmark instead: {gain_words(t['against_random_walk']['skill'])}.")
+    if tid == "E3":
+        bq, fb = t["below_quantile"], t["fallbacks"]
+        lines.append(f"- Share of outcomes below the 5 percent quantile: {pct(bq['method'])} (benchmark {pct(bq['benchmark'])}). A well-set quantile has about 5 percent.")
+        lines.append(f"- Fallbacks: the quantile regression could not be fitted at {fb['qr']} dates. The AR-GARCH fit failed at {fb['argarch']} dates, and at "
+                     f"{fb['nonstationary']} dates it gave an AR term of 1 or more or GARCH terms adding up to 1 or more. Those dates used the fallback of the plan's section 3.5.")
+    elif fallback_words(t.get("fallback_dates")):
+        lines.append(f"- Dates where a model could not be fitted and used its fallback: {fallback_words(t['fallback_dates'])}.")
+    tool = TOOL2_OF.get(e["mm"])
+    if tool and res2["tools"].get(tool):
+        chk = res2["tools"][tool]
+        lines.append(f"- The code's self-check {'passed' if chk['ok'] else 'did not pass'}: {chk['what']}.")
+    lines.append(f"- Verdict: {t['verdict']}, because {why2(t)}.")
+    return "\n".join(lines)
+
+
+def status_text(e, res, res2):
+    st, _ = status_of(e, res, res2)
+    t2 = [x for x in (trial2(res2, i) for i in e.get("trials2", [])) if x]
+    if e["mm"] == "MM-248" and len(t2) == 2:
+        return f"{st} (house prices: {t2[0]['verdict']}, stock prices: {t2[1]['verdict']}, and the status is the better of the two)"
+    if e["mm"] == "MM-314" and t2:
+        return f"{st} for growth ranges (batch 1), and {t2[0]['verdict']} for daily stock ranges (batch 2)"
+    if e["mm"] == "MM-265" and t2:
+        return f"{st}, set by batch 2 trial E3 as its plan said"
+    return st
+
+
+def tables2(res2, lib, res):
+    T = res2["trials"]
+    by = {t["id"]: t for t in T}
+    jb = res2["joint_bh_30"]
+    out = ["## Batch 2: verdicts of the 12 trials", "",
+           "| Trial | Method | Benchmark | Scored | Skill | With 2020 | Bootstrap p | Survives BH (12 tries) | Survives BH (30 tries, reported) | t above 3 | Verdict |",
+           "|---|---|---|---|---|---|---|---|---|---|---|"]
+    for t in T:
+        out.append(f"| {t['id']} | {t['mm']} {t['name']} | {t['benchmark']} | {t['main']['n']} | {pct(t['main']['skill'])} | {pct(t['all']['skill'])} | "
+                   f"{num(t['p_boot'])} | {yn(t['bh_pass'])} | {yn(jb.get(t['id']))} | {yn(t['t_above_3'])} | {t['verdict']} |")
+    n30 = sum(1 for v in jb.values() if v)
+    out += ["", f"The batch 2 plan is engine/methods/TRIAL_PLAN_2.md, committed before the run in commit {PLAN2_COMMIT}. The main score follows each family's 2020 rule. "
+            f"Across all 30 tries of both batches, {n30} survive the Benjamini-Hochberg rule at 10 percent. That joint count is reported only, and batch 1 verdicts stay as they were.", "",
+            "## Batch 2: warnings of busts and crashes (odds of yes or no events)", "",
+            "| Trial | Brier (method) | Brier (benchmark) | Log score (method) | Log score (benchmark) | AUROC (method) | AUROC (benchmark) | Events | Warnings: hits, false alarms | Benchmark: hits, false alarms |",
+            "|---|---|---|---|---|---|---|---|---|---|"]
+    for t in T:
+        if "brier_method" in t:
+            w, bw = t["warnings"], t.get("benchmark_warnings")
+            bcell = f"{bw['hits']}, {bw['false_alarms']}" if bw else "n/a"
+            out.append(f"| {t['id']} | {num(t['brier_method'], 4)} | {num(t['brier_benchmark'], 4)} | {num(t['log_method'], 4)} | {num(t['log_benchmark'], 4)} | "
+                       f"{num(t['auroc_method'])} | {num(t['auroc_benchmark'])} | {t['events']} | {w['hits']}, {w['false_alarms']} | {bcell} |")
+    out += ["", "For F1 and F2 a warning is the flag: the bubble flag for the method, the 2 standard deviation rule for the benchmark. For the logits it is a probability "
+            "at least twice the base rate of the fitting data. F3 has the base rate as its benchmark, which never warns.", "",
+            "## Batch 2: US stock market falls of 20 percent or more from 1960, mean odds in the 12 months before each peak (described, not scored)", "",
+            "| Peak | Trough | Fall | F3 LPPLS | G1 Delta CoVaR | G2 Granger network | G3 Early warning |", "|---|---|---|---|---|---|---|"]
+    ob = {tid: {o["peak"]: o for o in by[tid].get("odds_before", [])} for tid in ("F3", "G1", "G2", "G3")}
+    for b in res2["events"]["bear_markets"]:
+        cells = []
+        for tid in ("F3", "G1", "G2", "G3"):
+            o = ob[tid].get(b["peak"])
+            cells.append(f"{pct(o['mean_method'], 0)} against {pct(o['mean_benchmark'], 0)}" if o else "n/a")
+        out.append(f"| {b['peak']} | {b['trough']} | {pct(b['fall'], 0)} | " + " | ".join(cells) + " |")
+    out += ["", "Each cell is the method's mean odds against its benchmark's: F3 against the base rate, G1 to G3 against rolling volatility alone. "
+            "The fall that began in February 2020 is outside the main score. n/a means the fall came before the first forecast month with a full year of odds before it.", "",
+            "## Batch 2: house price busts from 1985 (F1, described, not scored)", "",
+            "A bust is a fall of at least 10 percent in real house prices from a peak, found by code. Flags count in the 12 quarters before the peak, from data known at the time.", "",
+            "| Country | Peak | Trough | Fall | Bubble flag before | First flag, quarters before | Rule before | First rule, quarters before | Mean odds, 4 quarters before | Benchmark |",
+            "|---|---|---|---|---|---|---|---|---|---|"]
+    for b in by["F1"]["busts"]:
+        out.append(f"| {b['iso']} | {b['peak']} | {b['trough']} | {pct(b['fall'], 0)} | {yn(b['flag_before'])} | {b['first_flag_lead_quarters'] if b['first_flag_lead_quarters'] is not None else 'n/a'} | "
+                   f"{yn(b['rule_before'])} | {b['first_rule_lead_quarters'] if b['first_rule_lead_quarters'] is not None else 'n/a'} | "
+                   f"{pct(b['mean_prob_4q_before'], 0)} | {pct(b['mean_prob_benchmark_4q_before'], 0)} |")
+    us = by["F1"].get("us_2000_2007")
+    if us:
+        out += ["", us_line2(us)]
+    out += ["", "## Batch 2: real stock price falls of 30 percent or more from 1985 (F2, described, not scored)", "",
+            "| Country | Peak year | Trough year | Fall | Bubble flag in the 3 years before | Rule in the 3 years before | Odds the year before | Benchmark |", "|---|---|---|---|---|---|---|---|"]
+    for c in by["F2"]["crashes"]:
+        out.append(f"| {c['iso']} | {c['peak']} | {c['trough']} | {pct(c['fall'], 0)} | {yn(c['flag_in_3_years_before'])} | {yn(c['rule_in_3_years_before'])} | "
+                   f"{pct(c['prob_year_before'], 0)} | {pct(c['prob_benchmark_year_before'], 0)} |")
+    g4, g5, g6 = by["G4"], by["G5"], by["G6"]
+    out += ["", "## Batch 2: the tail of daily losses (G4)", "",
+            f"Share of days below the 0.1 percent forecast: power law {pct(g4['below_quantile']['method'], 2)}, history {pct(g4['below_quantile']['benchmark'], 2)}.", "",
+            "| Losses up to | Exponent | Tail from a loss of (percent) | Losses in the tail | Against the lognormal | Against the stretched exponential |", "|---|---|---|---|---|---|"]
+    for label, v in g4["vuong"].items():
+        out.append(f"| {label[3:]} | {v['alpha']:.2f} | {v['xmin']:.2f} | {v['n_tail']} | {favours(v['lognormal'])} | {favours(v['stretched_exponential'])} |")
+    out += ["", "## Batch 2: daily 80 percent ranges for US stocks (G5)", "",
+            "| Period | Days | Inside the adaptive range | Inside the fixed-level range |", "|---|---|---|---|"]
+    for p, v in g5["coverage"].items():
+        out.append(f"| {p} | {v.get('days', g5['all']['n'])} | {pct(v['method'])} | {pct(v['benchmark'])} |")
+    out += ["", f"Longest run of days outside the range: adaptive {g5['longest_miss_run']['method']}, fixed-level {g5['longest_miss_run']['benchmark']}. "
+            f"Mean width: adaptive {num(g5['mean_width']['method'], 2)}, fixed-level {num(g5['mean_width']['benchmark'], 2)} percentage points.", "",
+            "## Batch 2: which industries fall most in a crash (G6)", "",
+            "| Peak | Trough | Market return | Industries | Rank correlation, tail beta | Rank correlation, beta |", "|---|---|---|---|---|---|"]
+    for x in g6["episodes"]:
+        out.append(f"| {x['peak']} | {x['trough']} | {x['market_return']}% | {x['industries']} | {num(x['rank_corr_tail_beta'], 2)} | {num(x['rank_corr_beta'], 2)} |")
+    out += ["", "## Batch 2: number forecasts", "", "| Trial | Error (method) | Error (benchmark) | Extra |", "|---|---|---|---|"]
+    for tid in ("H1", "I1", "E3"):
+        t = by[tid]
+        if tid == "H1":
+            extra = f"R squared out of sample {pct(t['r2_oos'])}, against the plain mean {pct(t['second']['skill'])}"
+        elif tid == "I1":
+            extra = (f"1 quarter ahead {pct(t['horizon_1']['skill'])}, 4 quarters ahead {pct(t['horizon_4']['skill'])}, "
+                     f"against the random walk {pct(t['against_random_walk']['skill'])}")
+        else:
+            extra = f"below the quantile {pct(t['below_quantile']['method'])}, benchmark {pct(t['below_quantile']['benchmark'])}, fallback dates {t['fallback_dates']}"
+        out.append(f"| {tid} | {num(t['main']['loss_method'])} | {num(t['main']['loss_benchmark'])} | {extra} |")
+    ev = res2["events"]
+    bk, gl = ev["banks_2023"], ev["gilts_2022"]
+    out += ["", "## Batch 2 event check: US banks, March 2023 (described, not scored)", "",
+            "Each signal as a percentile of its own history up to that month (1.000 is the highest ever), and the odds of a 20 percent market fall from each model.", "",
+            "| Month end | Delta CoVaR size | Delta CoVaR change | Granger share | Autocorrelation trend | Variance trend | LPPLS share | G1 odds | G2 odds | G3 odds | F3 odds | Any warning |",
+            "|---|---|---|---|---|---|---|---|---|---|---|---|"]
+    for r in bk["months"]:
+        anyw = any(r.get(f"{k}_warn") for k in ("G1", "G2", "G3", "F3"))
+        out.append(f"| {r['month']} | {num(r.get('dcovar_size_pct'))} | {num(r.get('dcovar_chg_pct'))} | {num(r.get('granger_pct'))} | {num(r.get('tau_ac_pct'))} | "
+                   f"{num(r.get('tau_var_pct'))} | {num(r.get('lppls_pct'))} | {pct(r.get('G1_prob'), 0)} | {pct(r.get('G2_prob'), 0)} | {pct(r.get('G3_prob'), 0)} | "
+                   f"{pct(r.get('F3_prob'), 0)} | {yn(anyw)} |")
+    bf = bk["banks_fall"]
+    g2log = METH / "forecasts" / "G2.csv"
+    if g2log.exists():
+        gl2 = pd.read_csv(g2log)
+        shown = gl2[gl2["forecast_month"].isin([r["month"] for r in bk["months"]])]
+        if len(shown) and (shown["granger"] == 0).all():
+            zero = float((gl2["granger"] == 0).mean())
+            out += ["", f"The Granger share was zero (no links) in every month shown, its lowest possible value. {pct(zero, 0)} of all forecast months "
+                    "were also zero, so ties make its percentile read about one half."]
+    out += ["", f"The banks industry fell {pct(-bf['banks'], 0)} from {bf['from']} to {bf['to']}, while the whole market moved {pct(bf['market'], 0)}. "
+            "The test target is a 20 percent fall of the whole market, which did not come, so the event check asks only whether the bank signals moved.", "",
+            "## Batch 2 event check: UK gilts, September 2022 (described, not scored)", "",
+            f"Bank of England 20-year nominal spot yield at {gl['date']}: {gl['yield_20y']} percent. Percentiles are among {gl['month_ends']} month ends from {gl['first_month_end'][:7]}.", "",
+            "| Measure at the end of August 2022 | Value | Percentile |", "|---|---|---|",
+            f"| 63-day volatility of daily changes (basis points) | {gl['vol63_bp']} | {num(gl['vol63_pct'])} |",
+            f"| 12-month change in the yield (percentage points) | {gl['chg12_pp']} | {num(gl['chg12_pct'])} |",
+            f"| Trend in autocorrelation (Kendall tau) | {gl['tau_ac']} | {num(gl['tau_ac_pct'])} |",
+            f"| Trend in variance (Kendall tau) | {gl['tau_var']} | {num(gl['tau_var_pct'])} |",
+            "", "One event, with signals picked after it was known. A price test cannot see the pension funds' leverage that caused the crisis.", "",
+            "## Batch 2: tools and their self-checks", "", "| Tool | Self-check | Result |", "|---|---|---|"]
+    for k, v in res2["tools"].items():
+        out.append(f"| {TOOL2_NAMES.get(k, k)} | {v['what']} | {'passed' if v['ok'] else 'did not pass'} |")
+    return out
+
+
 def cmd_report():
-    lib, items, res = load_all()
+    lib, items, res, res2 = load_all()
+    if res2:
+        NOTES["E1"] = ("The GARCH benchmark here has a constant mean, as the plan set it. Batch 2 trial E3 (below) tested the same method against "
+                       "an AR(1)-GARCH(1,1) model, a harder benchmark, and sets this item's status.")
     for e in lib:
-        (METH / f"{e['id']}.md").write_text(card(e, items, res), encoding="utf-8")
+        (METH / f"{e['id']}.md").write_text(card(e, items, res, res2), encoding="utf-8")
     counts = {}
     rows = []
     for e in lib:
-        st, _ = status_of(e, res)
+        st, _ = status_of(e, res, res2)
         counts[st] = counts.get(st, 0) + 1
         rows.append((e, st))
     tables = ["<!-- tables start: written by tools/method_trial.py report, do not edit by hand -->", "",
-              "## Verdicts of the 18 trials", "",
+              "Tables for batch 1 come first, then the tables for batch 2.", "",
+              "## Batch 1: verdicts of the 18 trials", "",
               "| Trial | Method | Benchmark | Scored | Skill | With 2020 | Bootstrap p | Survives BH | t above 3 | Verdict |",
               "|---|---|---|---|---|---|---|---|---|---|"]
     for t in res["trials"]:
@@ -1397,6 +1773,8 @@ def cmd_report():
         if e.get("tool"):
             chk = res["tools"].get(e["tool"], {})
             tables.append(f"| {e['mm']} | {e['name']} | {chk.get('what', 'n/a')} | {'in use' if chk.get('ok') else 'on trial'} |")
+    if res2:
+        tables += [""] + tables2(res2, lib, res)
     tables += ["", "## All 51 KEEPs by status", "", "| Card | Method | Job | Status |", "|---|---|---|---|"]
     for e, st in rows:
         tables.append(f"| {e['id']} | {e['mm']} {e['name']} | {JOBS[e['job']]} | {st} |")
@@ -1408,14 +1786,14 @@ def cmd_report():
 
 
 def cmd_check():
-    lib, items, res = load_all()
+    lib, items, res, res2 = load_all()
     errs = []
     keeps = sorted(i for i, x in items.items() if x.get("verdict") == "KEEP")
     ids = sorted(e["mm"] for e in lib)
     if ids != keeps:
         errs.append(f"library holds {len(ids)} items, the math map {len(keeps)} KEEPs")
     for e in lib:
-        st, _ = status_of(e, res)
+        st, _ = status_of(e, res, res2)
         if st not in STATUSES:
             errs.append(f"{e['id']}: bad status {st}")
         f = METH / f"{e['id']}.md"
@@ -1428,7 +1806,7 @@ def cmd_check():
                 errs.append(f"{e['id']}: {name}: {s[max(0, m.start() - 30):m.end() + 30]!r}")
         if not s.rstrip().endswith("Information, not instruction."):
             errs.append(f"{e['id']}: card must end with the disclaimer")
-    for f in (SCORECARD, METH / "TRIAL_PLAN.md"):
+    for f in (SCORECARD, METH / "TRIAL_PLAN.md", METH / "TRIAL_PLAN_2.md", METH / "forecasts" / "README.md"):
         if f.exists():
             s = f.read_text(encoding="utf-8")
             for name, rx in (("dash or semicolon", STYLE_BAD), ("gendered pronoun", PRON), ("AI model name", AI_NAMES)):
@@ -1436,7 +1814,14 @@ def cmd_check():
                     errs.append(f"{f.name}: {name}: {s[max(0, m.start() - 30):m.end() + 30]!r}")
     if res and res.get("tries") != 18:
         errs.append("results: expected 18 tries")
-    print(f"method library: {len(lib)} cards, results {'present' if res else 'missing'}")
+    if res2 and (res2.get("tries") != 12 or res2.get("plan_commit") != PLAN2_COMMIT):
+        errs.append("results_2: expected 12 tries under plan commit " + PLAN2_COMMIT)
+    if res2:
+        for e in lib:
+            for tid in e.get("trials2", []):
+                if trial2(res2, tid) is None:
+                    errs.append(f"{e['id']}: batch 2 trial {tid} missing from results_2.json")
+    print(f"method library: {len(lib)} cards, results {'present' if res else 'missing'}, batch 2 results {'present' if res2 else 'missing'}")
     for e in errs[:40]:
         print("problem:", e)
     print("OK" if not errs else f"{len(errs)} problems")
