@@ -2,7 +2,7 @@
 
 Landscape, retail view, part 00 of 12 (00 is the view's intro). Stack: Intelligence (graded, dated findings, told from one seat). Id: ls3-ret-00. Facts as of 2026-12-24. The same twelve themes are told in the government, business and retail views. Each [Desk: id] tag names the evidence card or round that holds the number.
 
-Web page: https://neetmonetary.netlify.app/#ls3-ret-00 . Text built 2026-12-25. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#ls3-ret-00 . Text built 2026-12-27. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *How the quarter looks from a household's seat, and the whole answer in one breath.*
 

@@ -600,9 +600,10 @@
    "Give the plan first, before any work"
   ],
   "rounds": [],
-  "landed": "27 December 2026. Version 7.0 is proposed in seven phases in engine/PROPOSAL_2026-12-27_FAULTLINES.md: a 2008 case file from the record, the expert map, the math and physics map, a method library tested on past crises with data as known then, a Fault Line seat, six rules and a pilot. Waiting on the owner's yes",
+  "landed": "27 December 2026. Version 7.0 is proposed in seven phases in engine/PROPOSAL_2026-12-27_FAULTLINES.md: a 2008 case file from the record, the expert map, the math and physics map, a method library tested on past crises with data as known then, a Fault Line seat, six rules and a pilot. The owner chose Start Phase 1 at 10:49 UTC the same day. Phase 1 is done: engine/CASE_2008.md (who saw the break coming, when and from what, with 17 dated signals and 75 quotes checked against the records) and engine/case2008/ (53 records with checksums, the signal script and transcript word counts). Phases 2 to 7 wait on the owner",
   "left_out": [
-   "Copies of the film's script are not used, because unofficial copies are not legal open sources. The real record is read instead"
+   "Copies of the film's script are not used, because unofficial copies are not legal open sources. The studio's own copy refused the machine (BLK-032), so the real record is read instead",
+   "The BIS credit gap figure, ABX index prices and credit default swap prices: the BIS portal was busy (BLK-035), and the two price series were never free"
   ],
   "status": "waiting on owner"
  }

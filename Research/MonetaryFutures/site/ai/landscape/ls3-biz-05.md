@@ -2,7 +2,7 @@
 
 Landscape, business view, part 05 of 12 (00 is the view's intro). Stack: Intelligence (graded, dated findings, told from one seat). Id: ls3-biz-05. Facts as of 2026-12-24. The same twelve themes are told in the government, business and retail views. Each [Desk: id] tag names the evidence card or round that holds the number.
 
-Web page: https://neetmonetary.netlify.app/#ls3-biz-05 . Text built 2026-12-25. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#ls3-biz-05 . Text built 2026-12-27. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *The US chose private digital dollars by law. That opens a business, with a margin that goes mostly to whoever hands out the coin, and with a duty to freeze that comes with every licence.*
 

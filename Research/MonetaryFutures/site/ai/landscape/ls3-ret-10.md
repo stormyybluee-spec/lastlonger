@@ -2,7 +2,7 @@
 
 Landscape, retail view, part 10 of 12 (00 is the view's intro). Stack: Intelligence (graded, dated findings, told from one seat). Id: ls3-ret-10. Facts as of 2026-12-24. The same twelve themes are told in the government, business and retail views. Each [Desk: id] tag names the evidence card or round that holds the number.
 
-Web page: https://neetmonetary.netlify.app/#ls3-ret-10 . Text built 2026-12-25. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#ls3-ret-10 . Text built 2026-12-27. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *The edges of the money system reach households in three ways: fraud that targets them directly, wars that move fuel prices, and fears of a sudden reset that the record does not support.*
 

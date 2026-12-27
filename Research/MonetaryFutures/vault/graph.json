@@ -242,6 +242,12 @@
 "file": "vault/blocked.jsonl"
 },
 {
+"id": "plan-7.0",
+"type": "plan_version",
+"text": "Plan version 7.0, proposed and not in force: seven phases on spotting a coming break early. Phase 1, the 2008 case file, ran on the owner's yes of 27 December 2026 (REQ-031, PLAN.md round log)",
+"file": "PLAN.md"
+},
+{
 "id": "REQ-001",
 "type": "request",
 "text": "Level 3 chapter 1 read-through notes. Asks: Feedback on Level 3: first three questions answered well, go deeper on the rest. Left out: Pre-vault: the exact follow-ups were tracked only in PLAN.md round log entries for Rounds 12 and 13",
@@ -604,12 +610,13 @@
 {
 "id": "REQ-031",
 "type": "request",
-"text": "Plan how the stack can spot a coming break early, with an expert map and a math map. Asks: Plan how the stack can find early signs of a coming break, as a few investors did before the 2008 crisis while most banks and officials did not / Try the Desk's own routes first, then the owner's route: a map of up to 300 experts in prediction and hedge fund math, and a map of the proven math and physics of the last 20 years, judged for working theories / Give the plan first, before any work. Left out: Copies of the film's script are not used, because unofficial copies are not legal open sources. The real record is read instead",
+"text": "Plan how the stack can spot a coming break early, with an expert map and a math map. Asks: Plan how the stack can find early signs of a coming break, as a few investors did before the 2008 crisis while most banks and officials did not / Try the Desk's own routes first, then the owner's route: a map of up to 300 experts in prediction and hedge fund math, and a map of the proven math and physics of the last 20 years, judged for working theories / Give the plan first, before any work. Left out: Copies of the film's script are not used, because unofficial copies are not legal open sources. The studio's own copy refused the machine (BLK-032), so the real record is read instead / The BIS credit gap figure, ABX index prices and credit default swap prices: the BIS portal was busy (BLK-035), and the two price series were never free",
 "file": "vault/requests/REQ-031.md",
 "date": "2026-12-27",
 "status": "waiting on owner",
 "left_out": [
-"Copies of the film's script are not used, because unofficial copies are not legal open sources. The real record is read instead"
+"Copies of the film's script are not used, because unofficial copies are not legal open sources. The studio's own copy refused the machine (BLK-032), so the real record is read instead",
+"The BIS credit gap figure, ABX index prices and credit default swap prices: the BIS portal was busy (BLK-035), and the two price series were never free"
 ]
 },
 {
@@ -35587,6 +35594,14 @@
 "plan_version": "6.2"
 },
 {
+"id": "D-FL-01",
+"type": "decision",
+"text": "Phase 1 of the proposed plan version 7.0 ran on the owner's yes of 27 December 2026 (REQ-031). The 2008 case file (engine/CASE_2008.md) rests on the inquiry report, the Senate report, 38 policy meeting transcripts, Fed statements, BIS reports and official data files, kept with checksums in engine/case2008/records. People are named only in their working role, and only where an official record names them or they published under their own name. The film is used only as a map of real people, and its script only from the studio's own copy (BLK-032). All 75 quotes in the file were found word for word in the records. Why: The owner asked how a few people saw 2008 coming and asked the Desk to read the film's script. The official record is stronger evidence than a dramatized film, D-31-04 allows names where an official body publishes findings, and unofficial script copies are not legal open sources",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-27",
+"plan_version": "6.2"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -35833,6 +35848,38 @@
 "file": "vault/blocked.jsonl",
 "status": "waiting on owner",
 "url": "https://www.imf.org/en/Publications/ESR"
+},
+{
+"id": "BLK-032",
+"type": "blocked_source",
+"text": "The film's screenplay as posted by the studio itself for the 2015 to 2016 awards season. The case file uses the official record instead. The inquiry report names the real people behind the film's characters, in their own words (FCIC p. 220 to 224)",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://www.paramountguilds.com/pdf/the-big-short.pdf"
+},
+{
+"id": "BLK-033",
+"type": "blocked_source",
+"text": "FRED's data files for 13 series meant for the 2008 case file (house prices, rents, mortgage debt, debt service, VIX, the TED spread, asset-backed commercial paper, Treasury yields and a credit spread). The same kinds of series came from their original publishers the same day: FHFA (house prices), the Federal Reserve (bank delinquency), Cboe (VIX) and the US Treasury (yields), kept in engine/case2008/records",
+"file": "vault/blocked.jsonl",
+"status": "closed: served by the original publishers on 27 Dec 2026 (engine/case2008/records/INDEX.json). Phase 4 tries FRED's vintage pages (ALFRED) once, as after the transport error of 24 December (BLK-023)",
+"url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CSUSHPINSA"
+},
+{
+"id": "BLK-034",
+"type": "blocked_source",
+"text": "Raghuram Rajan, Has Financial Development Made the World Riskier? (Jackson Hole symposium paper, August 2005). The inquiry report summarizes the paper and how it was received (FCIC p. 46)",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://www.kansascityfed.org/documents/3326/PDF-Rajan2005.pdf"
+},
+{
+"id": "BLK-035",
+"type": "blocked_source",
+"text": "The BIS credit to GDP gap for the United States, quarterly. The BIS annual reports of 2005 and 2007 describe the credit and asset price build-up in words (engine/case2008/records/INDEX.json)",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://stats.bis.org/api/v1/data/WS_CREDIT_GAP/Q.US.P.A.C/all?format=csv"
 },
 {
 "id": "plan-5.4",
@@ -62513,6 +62560,41 @@
 "to": "D-BRW-01"
 },
 {
+"from": "D-FL-01",
+"rel": "in",
+"to": "plan-7.0"
+},
+{
+"from": "D-FL-01",
+"rel": "relied_on",
+"to": "R-OPEN-SOURCE-ETHICS"
+},
+{
+"from": "D-FL-01",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-FL-01",
+"rel": "relied_on",
+"to": "R-DEPTH"
+},
+{
+"from": "D-FL-01",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-FL-01",
+"rel": "used",
+"to": "REQ-031"
+},
+{
+"from": "D-FL-01",
+"rel": "used",
+"to": "D-31-04"
+},
+{
 "from": "REQ-008",
 "rel": "waits_on",
 "to": "BLK-001"
@@ -62666,6 +62748,26 @@
 "from": "REQ-030",
 "rel": "waits_on",
 "to": "BLK-031"
+},
+{
+"from": "REQ-031",
+"rel": "waits_on",
+"to": "BLK-032"
+},
+{
+"from": "REQ-031",
+"rel": "waits_on",
+"to": "BLK-033"
+},
+{
+"from": "REQ-031",
+"rel": "waits_on",
+"to": "BLK-034"
+},
+{
+"from": "REQ-031",
+"rel": "waits_on",
+"to": "BLK-035"
 }
 ]
 }

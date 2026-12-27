@@ -61,6 +61,8 @@ for lid, title, rel in (("landscape-2", "Landscape version 2: the whole 2026 Q4 
 node("page-header", "round", "The six header figures at the top of the page, refreshed from the Desk's newest cards and Vault price records", "site/index.html")
 # the Desk browse list: a Sheet a browsing chat fills in with the pages the machine cannot open (REQ-028)
 node("page-browse", "round", "The Desk browse list: a Sheet that a Claude chat with a real browser fills in with the pages the Desk's machine cannot open (PLAN 8.7)", "vault/blocked.jsonl")
+# plan version 7.0 is proposed and not in force (REQ-031). Its phases run one at a time on the owner's yes, so their decisions name it
+node("plan-7.0", "plan_version", "Plan version 7.0, proposed and not in force: seven phases on spotting a coming break early. Phase 1, the 2008 case file, ran on the owner's yes of 27 December 2026 (REQ-031, PLAN.md round log)", "PLAN.md")
 
 # requests
 reqs = json.loads((V / "requests" / "index.json").read_text(encoding="utf-8"))

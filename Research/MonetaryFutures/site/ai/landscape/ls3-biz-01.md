@@ -2,7 +2,7 @@
 
 Landscape, business view, part 01 of 12 (00 is the view's intro). Stack: Intelligence (graded, dated findings, told from one seat). Id: ls3-biz-01. Facts as of 2026-12-24. The same twelve themes are told in the government, business and retail views. Each [Desk: id] tag names the evidence card or round that holds the number.
 
-Web page: https://neetmonetary.netlify.app/#ls3-biz-01 . Text built 2026-12-25. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#ls3-biz-01 . Text built 2026-12-27. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *For a firm, energy is not a new kind of money. It is a cost that can jump in a week, an asset banks will lend against, and the real limit on how fast the AI build can grow.*
 

@@ -1,6 +1,6 @@
 # Quarter log: what came in and what went out, by quarter
 
-Built 2026-12-25 from the Desk's dated records (the Plan log, the request index and the scored predictions). Web page: https://neetmonetary.netlify.app/#quarter . Owner requests are listed by title only.
+Built 2026-12-27 from the Desk's dated records (the Plan log, the request index and the scored predictions). Web page: https://neetmonetary.netlify.app/#quarter . Owner requests are listed by title only.
 
 ## 2027 Q1 (January to March 2027), coming next
 
@@ -72,7 +72,7 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 
 ## 2026 Q4 (October to December 2026)
 
-Requests in: 30. Rounds and updates out: 56. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
+Requests in: 31. Rounds and updates out: 57. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
 
 ### Inputs
 
@@ -108,6 +108,7 @@ Requests in: 30. Rounds and updates out: 56. Predictions scored: 70, Brier 0.131
 | 2026-12-25 | REQ-028 | List the blocked sites and make a browse list for a browsing chat | done |
 | 2026-12-25 | REQ-029 | Show the handoff inside the browse list Sheet | done |
 | 2026-12-25 | REQ-030 | Read back the filled browse list and apply it | done |
+| 2026-12-27 | REQ-031 | Plan how the stack can spot a coming break early, with an expert map and a math map | waiting on owner |
 
 ### Outputs
 
@@ -169,6 +170,7 @@ Requests in: 30. Rounds and updates out: 56. Predictions scored: 70, Brier 0.131
 | 2026-12-25 | Update (Desk) | Header figures refreshed: the six top-panel figures brought up to date from Desk records (REQ-027) | The six figures at the top of the page still showed facts from 26 November, including the Fed funds range from before the 9 December rise. |
 | 2026-12-25 | Update (Desk) | Browse list for blocked pages: one Sheet that a browsing chat fills in and the Desk reads back (REQ-028) | The owner asked which sites refuse the Desk's machine and for one artifact to hand to a Claude chat with a browser. |
 | 2026-12-25 | Update (Plan) | Browse list, pass 1 read back: 12 pages applied through 7 court rulings (REQ-029, REQ-030) | A browsing Claude chat filled the Desk browse list in the owner's browser. |
+| 2026-12-27 | Update (Plan) | Plan version 7.0, Phase 1: the 2008 case file, who saw the break coming, when and from what (REQ-031) | The owner asked how the stack can spot a coming break early, as a few investors did before 2008 while most banks and officials did not, and asked for a plan first. |
 
 ### Predictions due
 

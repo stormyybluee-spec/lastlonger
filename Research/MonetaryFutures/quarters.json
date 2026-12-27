@@ -308,6 +308,13 @@
      "title": "Read back the filled browse list and apply it",
      "status": "done",
      "landed": "25 December 2026. The chat's 15 rows are stored word for word (SRC-030A). 12 pages were read and applied: 11 lane rows rewritten, 3 edited and 6 new, 13 cards updated through 7 court rulings, 13 price rows and 3 belief records. Corrected: Bilderberg's 22 countries and international bodies (not 23 countries), and the yuan's Swift share outside the euro area, 2.08% for October 2026. Pass 2 (4 rows) is on the Sheet with Block 3"
+    },
+    {
+     "date": "2026-12-27",
+     "id": "REQ-031",
+     "title": "Plan how the stack can spot a coming break early, with an expert map and a math map",
+     "status": "waiting on owner",
+     "landed": "27 December 2026. Version 7.0 is proposed in seven phases in engine/PROPOSAL_2026-12-27_FAULTLINES.md: a 2008 case file from the record, the expert map, the math and physics map, a method library tested on past crises with data as known then, a Fault Line seat, six rules and a pilot. The owner chose Start Phase 1 at 10:49 UTC the same day. Phase 1 is done: engine/CASE_2008.md (who saw the break coming, when and from what, with 17 dated signals and 75 quotes checked against the records) and engine/case2008/ (53 records with checksums, the signal script and transcript word counts). Phases 2 to 7 wait on the owner"
     }
    ],
    "outputs": [
@@ -868,6 +875,16 @@
      "area": "Plan",
      "title": "Browse list, pass 1 read back: 12 pages applied through 7 court rulings (REQ-029, REQ-030)",
      "summary": "A browsing Claude chat filled the Desk browse list in the owner's browser.",
+     "round": null,
+     "link": "#plan"
+    },
+    {
+     "date": "2026-12-27",
+     "end": "2026-12-27",
+     "kind": "Update",
+     "area": "Plan",
+     "title": "Plan version 7.0, Phase 1: the 2008 case file, who saw the break coming, when and from what (REQ-031)",
+     "summary": "The owner asked how the stack can spot a coming break early, as a few investors did before 2008 while most banks and officials did not, and asked for a plan first.",
      "round": null,
      "link": "#plan"
     }

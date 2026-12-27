@@ -1,6 +1,6 @@
 # The Vault (Intelligence stack, background store)
 
-Built 2026-12-25. Files: https://neetmonetary.netlify.app/ai/vault/prices.csv (one row per price reading: venue, session, settle or intraday, source), https://neetmonetary.netlify.app/ai/vault/decisions.jsonl (each Desk decision with the rule ids and plan version it relied on), https://neetmonetary.netlify.app/ai/vault/rules.json (each rule with its start date and changes). Owner requests and pasted transcripts are kept in the private repo, not here.
+Built 2026-12-27. Files: https://neetmonetary.netlify.app/ai/vault/prices.csv (one row per price reading: venue, session, settle or intraday, source), https://neetmonetary.netlify.app/ai/vault/decisions.jsonl (each Desk decision with the rule ids and plan version it relied on), https://neetmonetary.netlify.app/ai/vault/rules.json (each rule with its start date and changes). Owner requests and pasted transcripts are kept in the private repo, not here.
 
 
 Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 -I tools/ask_vault.py . "your question"`.
@@ -9,18 +9,18 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 
 | kind | count |
 |---|---|
-| blocked_source | 31 |
+| blocked_source | 35 |
 | claim | 3478 |
-| decision | 141 |
-| plan_version | 3 |
+| decision | 142 |
+| plan_version | 4 |
 | prediction | 209 |
 | price | 335 |
-| request | 30 |
+| request | 31 |
 | review | 185 |
 | round | 41 |
 | rule | 50 |
 | source | 13 |
-| links | 5365 |
+| links | 5376 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
@@ -28,6 +28,7 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 - REQ-006 (2026-12-11, Lioness S1 AI Mode conversation: oil, market plumbing, briefing tiers): Four leads in PLAN 5.8 still to verify: 23/5 US stock trading, relabelled Malaysian crude mirror-data test, supply-shock base rates, off-hours oil volume / No fact from the conversation went to the Desk
 - REQ-008 (2026-12-23, Plain answers, the open items, an X post, and a rule for blocked sites): P5-48 SWIFT yuan share: waiting on owner for the September 2026 tracker file (BLK-001) / Price-diet slimming of 37 older cards: waiting on owner yes or no / Gallery preview picture: waiting on owner yes or no
 - REQ-010 (2026-12-23, Curiosity questions from the whole evidence stack): No question researched yet: the owner chooses which to run / Facts marked memory, to verify in the readers files were not fetched
+- REQ-031 (2026-12-27, Plan how the stack can spot a coming break early, with an expert map and a math map): Copies of the film's script are not used, because unofficial copies are not legal open sources. The studio's own copy refused the machine (BLK-032), so the real record is read instead / The BIS credit gap figure, ABX index prices and credit default swap prices: the BIS portal was busy (BLK-035), and the two price series were never free
 
 ## Waiting on the owner: sources a tool could not open (PLAN 8.7)
 
@@ -35,6 +36,9 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 - BLK-026 (waiting on owner): The Library of Congress scan of the New-York Tribune of 4 December 1921 (Ford's energy currency). Ask: Only if you want the 1921 text: open the page in your browser and send the article
 - BLK-030 (waiting on owner): The IEA Oil Market Report of December 2026: the world supply and demand balance for the first quarter of 2027. Ask: If any news report or free IEA page quotes the December 2026 report's world balance for the first quarter of 2027, send that sentence. The table itself is for subscribers, so do not try to get around it. P20-20 is void if no source shows the figure by 31 January 2027 (D-20-03)
 - BLK-031 (waiting on owner): The IMF External Sector Report 2026 (July 2026), China: the current account gap and the real exchange rate gap for 2025, with their ranges. Ask: Only if you want the IMF's newest number: open the External Sector Report 2026 and send China's table
+- BLK-032 (waiting on owner): The film's screenplay as posted by the studio itself for the 2015 to 2016 awards season. Ask: Optional: open the studio link in your own browser. If the PDF still opens, save it and share it, and the Desk will compare the film's scenes with the record. Do not use copies from other sites
+- BLK-034 (waiting on owner): Raghuram Rajan, Has Financial Development Made the World Riskier? (Jackson Hole symposium paper, August 2005). Ask: For Phase 2: open the Kansas City Fed's copy and send its opening summary and its conclusion
+- BLK-035 (waiting on owner): The BIS credit to GDP gap for the United States, quarterly. Ask: Only if Phase 4 still cannot read it: open the BIS credit to GDP gaps page and download the United States series
 
 ## Rule-change sweep: decisions to re-check
 

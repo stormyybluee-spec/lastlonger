@@ -1,0 +1,61 @@
+{
+ "house_prices": {
+  "first_quarter_yoy_at_or_above_10pct": "2004Q4",
+  "yoy_at_first_10": 10.14,
+  "peak_yoy_quarter": "2005Q3",
+  "peak_yoy_pct": 10.62,
+  "level_peak_quarter": "2007Q1",
+  "first_negative_yoy_quarter": "2007Q3",
+  "yoy_then": -0.51,
+  "trough_quarter": "2011Q2",
+  "peak_to_trough_pct": -21.3
+ },
+ "vix": {
+  "days_2006_to_26feb2007": 288,
+  "days_below_12": 159,
+  "lowest_close": [
+   "2007-01-24",
+   9.89
+  ],
+  "first_close_at_or_above_20_in_2007": [
+   "2007-07-26",
+   20.74
+  ],
+  "first_close_at_or_above_30_after_2006": [
+   "2007-08-15",
+   30.67
+  ],
+  "max_2008": [
+   "2008-11-20",
+   80.86
+  ]
+ },
+ "bank_residential_delinquency": {
+  "trough_quarter": "2004Q4",
+  "trough_pct": 1.41,
+  "first_quarter_trough_plus_0_5pp": "2006Q4",
+  "level_then": 1.92,
+  "2007q2": 2.29,
+  "2008q4": 6.6,
+  "peak": [
+   "2010Q1",
+   11.48
+  ]
+ },
+ "yield_curve_10y_3m": {
+  "first_inverted_day": [
+   "2006-01-17",
+   -0.04
+  ],
+  "first_10_day_inversion_starts": [
+   "2006-07-19",
+   -0.05
+  ],
+  "inverted_days_2006_2007": 243,
+  "deepest": [
+   "2007-02-27",
+   -0.64
+  ],
+  "last_inverted_day_2007": "2007-08-27"
+ }
+}
