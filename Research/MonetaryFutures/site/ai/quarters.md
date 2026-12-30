@@ -1,6 +1,6 @@
 # Quarter log: what came in and what went out, by quarter
 
-Built 2026-12-27 from the Desk's dated records (the Plan log, the request index and the scored predictions). Web page: https://neetmonetary.netlify.app/#quarter . Owner requests are listed by title only.
+Built 2026-12-30 from the Desk's dated records (the Plan log, the request index and the scored predictions). Web page: https://neetmonetary.netlify.app/#quarter . Owner requests are listed by title only.
 
 ## 2027 Q1 (January to March 2027), coming next
 
@@ -72,7 +72,7 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 
 ## 2026 Q4 (October to December 2026)
 
-Requests in: 31. Rounds and updates out: 60. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
+Requests in: 31. Rounds and updates out: 61. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
 
 ### Inputs
 
@@ -174,6 +174,7 @@ Requests in: 31. Rounds and updates out: 60. Predictions scored: 70, Brier 0.131
 | 2026-12-27 | Update (Plan) | Plan version 7.0, Phases 2 and 3: the expert map and the math and physics map (REQ-031) | On the owner's yes, eight helpers scanned forecasting, market and crisis experts and the prize and method lists of 2006 to 2026, and the main loop checked every entry against one rule. |
 | 2026-12-27 | Update (Plan) | Plan version 7.0, Phase 4 batch 1: the method library and the time machine test (REQ-031) | On the owner's yes, the main loop wrote the test down first, committed it, and then ran 18 methods from the math map as code on data as it was known at the time, from 1985, each against a simple benchmark. |
 | 2026-12-27 | Update (Plan) | Plan version 7.0, Phase 4 batch 2: methods for spotting breaks, in the time machine test (REQ-031) | On the owner's yes, the main loop wrote the second test down first, committed it, and then ran 12 tries of 11 methods aimed at breaks: bubble tests, bank and network stress, tipping point signals, fat tails and how deep a recession gets after a credit boom. |
+| 2026-12-30 | Update (Plan) | Plan version 7.0, Phase 5: the Fault Line seat and its first pressure scan (REQ-031) | On the owner's yes, the main loop wrote down the Fault Line seat, which turns the habits of the people who saw 2008 coming into Desk work: read the stretched debts, find the dated trigger, find who takes the loss, then compare with market prices. |
 
 ### Predictions due
 

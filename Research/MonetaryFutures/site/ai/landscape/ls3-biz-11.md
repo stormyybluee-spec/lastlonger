@@ -2,7 +2,7 @@
 
 Landscape, business view, part 11 of 12 (00 is the view's intro). Stack: Intelligence (graded, dated findings, told from one seat). Id: ls3-biz-11. Facts as of 2026-12-24. The same twelve themes are told in the government, business and retail views. Each [Desk: id] tag names the evidence card or round that holds the number.
 
-Web page: https://neetmonetary.netlify.app/#ls3-biz-11 . Text built 2026-12-27. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#ls3-biz-11 . Text built 2026-12-30. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *A firm plans on odds every day, for rates, prices and politics. Here is how the Desk's odds have scored, where markets did better, and which numbers matter most for a business plan.*
 

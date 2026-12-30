@@ -1,5 +1,5 @@
 {
-"built": "2026-12-27",
+"built": "2026-12-30",
 "nodes": [
 {
 "id": "round0",
@@ -35634,6 +35634,14 @@
 "plan_version": "6.2"
 },
 {
+"id": "D-FL-05",
+"type": "decision",
+"text": "Phase 5 of the proposed plan version 7.0 ran on the owner's yes of 30 December 2026 (REQ-031), in the main loop with no helpers. The Fault Line seat is written down in engine/FAULTLINE_SEAT.md: who runs it and when, its work order (board, pipes, clock, other side, gauges, blind numbers, price check, consensus heat, case file checks, output, court), its file and checker, and the six proposed rules, which stay not in force until Phase 6. Three tools were added: tools/fault_scan.py (the gauge board with 18 self-checks, and the readable page of a seat file), tools/hazard.py (odds for each quarter turned into odds over a window, base rates, pooling, scores and the surprisingly popular trial, with 7 self-checks) and tools/check_faultlines.py. The seat's first pressure scan ran as a dry run on data of 30 December 2026 (engine/faultlines/): seven candidate lines, ranked for where a Full round should look first: US Treasury market plumbing, crypto leverage, private credit, Japan rates and the yen, the money behind the AI build-out, commercial property, and China property and local government debt. It wrote no Desk odds and registered no predictions, because the blind numbers come first in a Full round (Phase 7). One slow gauge is on and no fast gauge has crossed, so S4 stays at 15. Building the board found a bug in the Phase 4 test: the curve file's missing value code was read too widely, so real values on 87 days of one curve parameter and 32 days of another were dropped. It was fixed, batch 1 was rerun, and only trial B2 changed (skill 6.2 instead of 8.3 percent, p 0.132 instead of 0.104). B2 stays on trial and the joint luck check is unchanged. The expert map stays private: seat files name dissenters by id only, and the names sit in the ignored engine/experts/ folder. Why: The case file showed that the people who saw 2008 coming read the loan files, knew the reset dates and checked who would take the loss. A seat that does this every round, with a checker that fails a line with no dated trigger and keeps market prices out of the blind numbers, turns that habit into Desk work. A dry run with no odds tests the seat's reach and cost before a Full round puts numbers on it. The B2 correction is reported because a fix that changes a verdict's numbers must be as visible as the verdict",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-30",
+"plan_version": "6.2"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -35974,7 +35982,7 @@
 "type": "blocked_source",
 "text": "Publisher and library pages that refused or were busy during the expert and math scans: Nature and Springer (503), Wiley, Oxford Academic, AEA PDFs, ScienceDirect, PNAS and AMS (403), the Cambridge repository (429), MIT DSpace (405), CORE (403), and bot pages at PubMed, PMC and EconStor. Author copies, abstracts, the Europe PMC API and journal landing pages were used where they opened. Where nothing opened, the entry or item says so",
 "file": "vault/blocked.jsonl",
-"status": "closed for these scans: open copies or abstracts used. Phase 5 retries the 503 and 429 pages once",
+"status": "closed: open copies or abstracts were used, and 8 of the 12 busy pages opened on the Phase 5 retry. The 4 pages still busy are not needed now",
 "url": "https://www.nature.com/articles/s41567-019-0732-0"
 },
 {
@@ -35992,6 +36000,14 @@
 "file": "vault/blocked.jsonl",
 "status": "waiting: a fuller, slower pull in a later batch",
 "url": "https://api.elections.kalshi.com/trade-api/v2/markets"
+},
+{
+"id": "BLK-046",
+"type": "blocked_source",
+"text": "Stooq daily price files for three listed shares read as pressure signs: a bitcoin treasury company (MSTR), a fund of business development companies (BIZD) and an AI cloud company (CRWV). Desk cards and Polymarket prices on the same firms were used in the scan. No share price series was read",
+"file": "vault/blocked.jsonl",
+"status": "waiting: not needed for the pressure scan",
+"url": "https://stooq.com/q/d/l/?s=mstr.us&i=d"
 },
 {
 "id": "plan-5.4",
@@ -62827,6 +62843,51 @@
 "to": "D-FL-03"
 },
 {
+"from": "D-FL-05",
+"rel": "in",
+"to": "plan-7.0"
+},
+{
+"from": "D-FL-05",
+"rel": "relied_on",
+"to": "R-BLIND-FIRST"
+},
+{
+"from": "D-FL-05",
+"rel": "relied_on",
+"to": "R-CHECKER-SEAT"
+},
+{
+"from": "D-FL-05",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-FL-05",
+"rel": "relied_on",
+"to": "R-OPEN-SOURCE-ETHICS"
+},
+{
+"from": "D-FL-05",
+"rel": "relied_on",
+"to": "R-DEPTH"
+},
+{
+"from": "D-FL-05",
+"rel": "used",
+"to": "REQ-031"
+},
+{
+"from": "D-FL-05",
+"rel": "used",
+"to": "D-FL-02"
+},
+{
+"from": "D-FL-05",
+"rel": "used",
+"to": "D-FL-04"
+},
+{
 "from": "REQ-008",
 "rel": "waits_on",
 "to": "BLK-001"
@@ -63050,6 +63111,11 @@
 "from": "REQ-031",
 "rel": "waits_on",
 "to": "BLK-045"
+},
+{
+"from": "REQ-031",
+"rel": "waits_on",
+"to": "BLK-046"
 }
 ]
 }

@@ -1,0 +1,683 @@
+{
+ "date": "2026-12-30",
+ "made_by": "tools/fault_scan.py",
+ "plan": "7.0 Phase 5 (REQ-031)",
+ "self_checks": [
+  {
+   "what": "curve formula against the file's SVENY01 on every day since 1985 (largest gap)",
+   "got": 0.0001,
+   "logged": 0.0,
+   "ok": true
+  },
+  {
+   "what": "curve formula against the file's SVENY02 on every day since 1985 (largest gap)",
+   "got": 0.0001,
+   "logged": 0.0,
+   "ok": true
+  },
+  {
+   "what": "B1 (MM-288) odds for 2023-12",
+   "got": 0.7981,
+   "logged": 0.7981,
+   "ok": true
+  },
+  {
+   "what": "B2 (MM-289) odds for 2023-12",
+   "got": 0.7819,
+   "logged": 0.7819,
+   "ok": true
+  },
+  {
+   "what": "B3 (MM-261) odds for 2023-12",
+   "got": 0.8175,
+   "logged": 0.8175,
+   "ok": true
+  },
+  {
+   "what": "B3 benchmark for 2023-12",
+   "got": 0.8367,
+   "logged": 0.8367,
+   "ok": true
+  },
+  {
+   "what": "B4 (MM-263) odds for 2023-12",
+   "got": 0.801,
+   "logged": 0.801,
+   "ok": true
+  },
+  {
+   "what": "B4 benchmark for 2023-12",
+   "got": 0.8386,
+   "logged": 0.8386,
+   "ok": true
+  },
+  {
+   "what": "C1 (MM-290) extremized odds for 2026Q3",
+   "got": 0.1974,
+   "logged": 0.1974,
+   "ok": true
+  },
+  {
+   "what": "C1 plain mean for 2026Q3",
+   "got": 0.2505,
+   "logged": 0.2505,
+   "ok": true
+  },
+  {
+   "what": "D2 range low for 2026Q3",
+   "got": -0.1162,
+   "logged": -0.1162,
+   "ok": true
+  },
+  {
+   "what": "D2 range high for 2026Q3",
+   "got": 4.5628,
+   "logged": 4.5628,
+   "ok": true
+  },
+  {
+   "what": "D3 range low for 2026Q3",
+   "got": -0.9128,
+   "logged": -0.9128,
+   "ok": true
+  },
+  {
+   "what": "D3 range high for 2026Q3",
+   "got": 5.3594,
+   "logged": 5.3594,
+   "ok": true
+  },
+  {
+   "what": "D4 range low for 2026Q3",
+   "got": -2.0929,
+   "logged": -2.0929,
+   "ok": true
+  },
+  {
+   "what": "D4 range high for 2026Q3",
+   "got": 6.5395,
+   "logged": 6.5395,
+   "ok": true
+  },
+  {
+   "what": "A3 (MM-254) forecast for the US, 2017",
+   "got": 8.2276,
+   "logged": 8.2276,
+   "ok": true
+  },
+  {
+   "what": "A3 benchmark for the US, 2017",
+   "got": 8.0422,
+   "logged": 8.0422,
+   "ok": true
+  }
+ ],
+ "self_checks_ok": true,
+ "data_dates": {
+  "h15_last": "2026-11",
+  "nfci_base_last": "2026-04-24",
+  "gsw_last": "2026-12-18",
+  "ebp_last": "2026-11",
+  "nfci_fresh_last": "2026-12-25",
+  "daily_yields_last": "2026-12-28"
+ },
+ "in_use": [
+  {
+   "id": "MM-263",
+   "kind": "fast",
+   "name": "US recession in the next 12 months: the yield curve with the NFCI",
+   "use": "in use as a check on false alarms next to the yield curve, not as an early warning (METHODS.md, batch 1 point 3)",
+   "reading": {
+    "month": "2026-11",
+    "odds": 0.156,
+    "yield_curve_alone": 0.3253,
+    "base_rate": 0.2378,
+    "spread": 0.85,
+    "nfci": -0.4283,
+    "warning_line": 0.4756,
+    "crossed": false,
+    "partial_month": {
+     "month": "2026-12",
+     "odds": 0.1718,
+     "yield_curve_alone": 0.35,
+     "spread": 0.7032,
+     "nfci": -0.442
+    }
+   }
+  },
+  {
+   "id": "MM-290",
+   "kind": "consensus",
+   "name": "Forecasters' odds that US real GDP falls next quarter, extremized",
+   "use": "in use: the plain mean of the survey's odds, pushed away from 50 by a factor fitted on past quarters",
+   "reading": {
+    "survey": "2026Q4",
+    "target": "2027Q1",
+    "mean": 0.1738,
+    "median": 0.15,
+    "forecasters": 23,
+    "a": 1.3,
+    "extremized": 0.1164,
+    "n_fit": 229
+   }
+  },
+  {
+   "id": "MM-314, MM-315, MM-066",
+   "kind": "ranges",
+   "name": "80 percent ranges for US real GDP growth in 2027Q1 (annual rate, first release)",
+   "use": "in use for growth ranges. In 2007Q4 to 2009Q2 the two narrowest covered 4 and 3 of 7 quarters, and every range missed 3 of the 4 quarters of 2020",
+   "reading": {
+    "survey": "2026Q4",
+    "median_forecast": 2.1433,
+    "MM-314": [
+     -0.047,
+     4.3336
+    ],
+    "MM-315": [
+     -0.6314,
+     4.918
+    ],
+    "MM-066": [
+     -1.0397,
+     5.3263
+    ],
+    "normal_range": [
+     -2.5844,
+     6.871
+    ],
+    "MM-313_on_trial": [
+     -0.5102,
+     4.7968
+    ]
+   }
+  },
+  {
+   "id": "MM-254",
+   "kind": "slow",
+   "name": "US real growth over the next three years, with household debt",
+   "use": "in use: a number, not a flag. The fit uses 18 countries and every year whose three-year outcome ended by 2019",
+   "fit": {
+    "years": "1873 to 2016",
+    "pairs": 1193,
+    "const": 6.0917,
+    "per_point_of_debt": -0.2381,
+    "per_point_of_past_growth": 0.3604
+   },
+   "reading": {
+    "as_of": "2026Q3",
+    "from": "2023Q3",
+    "ratio_now_fa": 66.9552,
+    "change_fa": -4.6737,
+    "scale_test_to_fa": 0.4661,
+    "scale_range": [
+     0.4179,
+     0.5427
+    ],
+    "x1_test_scale": -2.1782,
+    "past_growth_3y": 7.8239,
+    "forecast_3y_growth": 9.4298,
+    "benchmark_3y_growth": 8.3011,
+    "debt_part": 1.1287
+   },
+   "training_share_with_less_debt_growth": 0.0997
+  }
+ ],
+ "on_trial": [
+  {
+   "id": "MM-288",
+   "kind": "slow",
+   "name": "US recession in the next 12 months: the yield curve (10-year minus 3-month)",
+   "reading": {
+    "month": "2026-11",
+    "odds": 0.329,
+    "base_rate": 0.2665,
+    "warning_line": 0.533,
+    "crossed": false,
+    "spread": 0.85
+   }
+  },
+  {
+   "id": "MM-289",
+   "kind": "slow",
+   "name": "US recession in the next 12 months: the near-term forward spread",
+   "reading": {
+    "month": "2026-11",
+    "odds": 0.2505,
+    "base_rate": 0.2307,
+    "warning_line": 0.4613,
+    "crossed": false,
+    "ntfs": 0.6069
+   }
+  },
+  {
+   "id": "MM-261",
+   "kind": "fast",
+   "name": "US recession in the next 12 months: the excess bond premium with the yield curve",
+   "reading": {
+    "month": "2026-11",
+    "odds": 0.222,
+    "base_rate": 0.2455,
+    "warning_line": 0.491,
+    "crossed": false,
+    "spread": 0.85,
+    "ebp": -0.0723
+   }
+  }
+ ],
+ "thresholds": [
+  {
+   "id": "T1",
+   "kind": "slow",
+   "rule": "House prices up 10 percent or more in a year",
+   "now": "1.9 percent in the year to 2026-10",
+   "on": false,
+   "value": 1.9162,
+   "as_of": "2026-10"
+  },
+  {
+   "id": "T2",
+   "kind": "slow",
+   "rule": "Prices 15 percent or more above their long-run ratio to rents",
+   "now": "19.4 percent above the average ratio of 1987-01 to 2026-10",
+   "on": true,
+   "value": 19.4244,
+   "as_of": "2026-10"
+  },
+  {
+   "id": "T3",
+   "kind": "slow",
+   "rule": "10-year Treasury below the 3-month on 10 trading days in a row",
+   "now": "10-year minus 3-month 54 basis points on 2026-12-28. The last run of 10 or more days ended 2025-08-14",
+   "on": false,
+   "value": 54.0,
+   "as_of": "2026-12-28",
+   "last_run_end": "2025-08-14"
+  },
+  {
+   "id": "T4",
+   "kind": "fast",
+   "rule": "Bank mortgage delinquency 0.5 point above its lowest point of the past three years",
+   "now": "1.81 percent in 2026Q3, against a three-year low of 1.70",
+   "on": false,
+   "value": 0.11,
+   "as_of": "2026Q3"
+  },
+  {
+   "id": "T5",
+   "kind": "condition",
+   "rule": "VIX below 12 on more than half the days of a year (a condition only)",
+   "now": "below 12 on 0 percent of the last 252 trading days. Last close 15.55 on 2026-12-29",
+   "on": false,
+   "value": 0.0,
+   "as_of": "2026-12-29"
+  },
+  {
+   "id": "T6",
+   "kind": "slow",
+   "rule": "Credit to GDP gap above 10 points",
+   "now": "not read: the BIS data service is closed to this machine (BLK-035)",
+   "on": null,
+   "value": null,
+   "as_of": null
+  },
+  {
+   "id": "T7",
+   "kind": "fast",
+   "rule": "A net 20 percent or more of banks tightening standards on any household loan type",
+   "now": "credit cards 4.0, auto loans -2.1, other consumer loans 1.9 (net percent, 2026Q4). Mortgages are not in this pull",
+   "on": false,
+   "value": 4.0,
+   "as_of": "2026Q4"
+  },
+  {
+   "id": "T8",
+   "kind": "fast",
+   "rule": "Two or more specialist lenders fail in one quarter",
+   "now": "read by hand from filings and news in each Full round, not by this tool",
+   "on": null,
+   "value": null,
+   "as_of": null
+  }
+ ],
+ "pipes": [
+  {
+   "id": "P-FUND",
+   "kind": "fast",
+   "name": "Repo funding: SOFR minus interest on reserves",
+   "now": "+6 basis points on 2026-12-29, mean of the last 20 days +3.3, highest of the last 60 days +13, days above zero in the last 60: 36",
+   "value": 6.0,
+   "percentile": 0.9682,
+   "history_from": "2021-07-29",
+   "as_of": "2026-12-29"
+  },
+  {
+   "id": "P-CUSHION",
+   "kind": "condition",
+   "name": "Cash cushions: the Fed's overnight reverse repo and bank reserves",
+   "now": "reverse repo 0.7 billion dollars on 2026-12-29, reserves 2950 billion on 2026-12-23",
+   "value": 0.725,
+   "percentile": 0.126,
+   "history_from": "2003-02-07",
+   "as_of": "2026-12-29"
+  },
+  {
+   "id": "P-CREDIT",
+   "kind": "fast",
+   "name": "Company credit: Baa bond yield minus the 10-year Treasury",
+   "now": "1.57 percentage points on 2026-12-24",
+   "value": 1.57,
+   "percentile": 0.1107,
+   "history_from": "1986-01-02",
+   "as_of": "2026-12-24"
+  },
+  {
+   "id": "P-JUNK",
+   "kind": "fast",
+   "name": "High yield bonds: spread over Treasuries",
+   "now": "3.51 percentage points on 2026-12-29. The free file holds only the last three years, so its share of history is not a long-run reading",
+   "value": 3.51,
+   "percentile": 0.9083,
+   "history_from": "2023-12-31",
+   "as_of": "2026-12-29"
+  },
+  {
+   "id": "P-CARDS",
+   "kind": "fast",
+   "name": "Households: credit card delinquency at banks",
+   "now": "2.83 percent in 2026Q3, three-year low 2.83",
+   "value": 2.83,
+   "percentile": 0.3147,
+   "history_from": "1991-01-01",
+   "as_of": "2026Q3"
+  },
+  {
+   "id": "P-CRE",
+   "kind": "fast",
+   "name": "Commercial property: loan delinquency at banks",
+   "now": "1.48 percent in 2026Q3, three-year low 1.16",
+   "value": 1.48,
+   "percentile": 0.3986,
+   "history_from": "1991-01-01",
+   "as_of": "2026Q3"
+  },
+  {
+   "id": "P-HOUSEHOLD",
+   "kind": "slow",
+   "name": "Households: debt as a share of a year's GDP (Financial Accounts)",
+   "now": "67.0 percent in 2026Q3, -4.7 points since 2023Q3",
+   "value": 66.9552,
+   "percentile": null,
+   "history_from": null,
+   "as_of": "2026Q3"
+  }
+ ],
+ "summary": {
+  "slow": {
+   "on": [
+    "T2"
+   ],
+   "off": [
+    "MM-288",
+    "MM-289",
+    "T1",
+    "T3"
+   ]
+  },
+  "fast": {
+   "on": [],
+   "off": [
+    "MM-263",
+    "MM-261",
+    "T4",
+    "T7"
+   ]
+  },
+  "condition": {
+   "on": [],
+   "off": [
+    "T5"
+   ]
+  }
+ },
+ "inputs": [
+  {
+   "name": "JSTdatasetR6.xlsx",
+   "from": "Phase 4 batch 1 download",
+   "sha256": "c1bb91fe56ea50d4f27af5c0fc897d481e89ae38ce41eaecab62134c9354981d",
+   "url": "https://www.macrohistory.net/app/download/9834512569/JSTdatasetR6.xlsx?t=1763503850",
+   "fetched": "2026-12-27T16:07:34Z"
+  },
+  {
+   "name": "SPFmicrodata.xlsx",
+   "from": "Phase 4 batch 1 download",
+   "sha256": "c944045b567ab58e53af3dc7e065356d9befb9da8a57eecce0e767ce464be17a",
+   "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/survey-of-professional-forecasters/historical-data/SPFmicrodata.xlsx?sc_lang=en&hash=FC620719B822510E",
+   "fetched": "2026-12-27T16:07:36Z"
+  },
+  {
+   "name": "ebp.csv",
+   "from": "Phase 4 batch 1 download",
+   "sha256": "99de1986c02484dbe21e2918f358a8d1a1d59ae4973ed4584b952575629f8d71",
+   "url": "https://www.federalreserve.gov/econres/notes/feds-notes/ebp_csv.csv",
+   "fetched": "2026-12-27T16:06:22Z"
+  },
+  {
+   "name": "gsw_feds200628.csv",
+   "from": "Phase 4 batch 1 download",
+   "sha256": "0f99ff4155d398351baed2413037ef511bd54991757fe27657d446f39d7d3614",
+   "url": "https://www.federalreserve.gov/data/yield-curve-tables/feds200628.csv",
+   "fetched": "2026-12-27T16:07:43Z"
+  },
+  {
+   "name": "h15_package.zip",
+   "from": "Phase 4 batch 1 download",
+   "sha256": "bf36784842d2273dc181726a4c51d7d55ca21dd4ffbc8f3e374e90a8c994faf2",
+   "url": "https://www.federalreserve.gov/datadownload/Output.aspx?rel=H15&filetype=zip",
+   "fetched": "2026-12-27T16:07:42Z"
+  },
+  {
+   "name": "medianGrowth.xlsx",
+   "from": "Phase 4 batch 1 download",
+   "sha256": "e832e1a10c4999d21da0c1425406b1338ef6e4cbca9d327491783e91a1705838",
+   "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/survey-of-professional-forecasters/historical-data/medianGrowth.xlsx?sc_lang=en&hash=44EE1B3E0569944F",
+   "fetched": "2026-12-27T16:07:37Z"
+  },
+  {
+   "name": "nber_bcdc.xlsx",
+   "from": "Phase 4 batch 1 download",
+   "sha256": "48cd8ba790b500211d3060bd92263f206ee6c4544840ec02310d93424faebeed",
+   "url": "https://www.nber.org/sites/default/files/2023-03/BCDC_spreadsheet_for_website.xlsx",
+   "fetched": "2026-12-27T16:07:41Z"
+  },
+  {
+   "name": "nfci.csv",
+   "from": "Phase 4 batch 1 download",
+   "sha256": "f55f3b1bb92626e13f02308b278cee15b03dbeb97037d91b0e308a1d6d2e479c",
+   "url": "https://www.chicagofed.org/-/media/publications/nfci/nfci-data-series-csv.csv",
+   "fetched": "2026-12-27T16:07:43Z"
+  },
+  {
+   "name": "routput_fst.xlsx",
+   "from": "Phase 4 batch 1 download",
+   "sha256": "0e93ba6e1d72960bfbe58392f457e6612a06546069527b60838ee31639cf4c92",
+   "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/real-time-data/data-files/xlsx/routput_first_second_third.xlsx?sc_lang=en&hash=AB8BB59BBBF6840DE1448851E90D7A80",
+   "fetched": "2026-12-27T16:07:39Z"
+  },
+  {
+   "name": "fred_NFCI.csv",
+   "from": "fresh download",
+   "sha256": "a9a66b23487b3c271ed077ec3f4b32f8698c755c94eaf0d2c0fd9399b4b19e8d",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI",
+   "fetched": "2026-12-30T14:55:50Z",
+   "http": 200
+  },
+  {
+   "name": "fred_DGS10.csv",
+   "from": "fresh download",
+   "sha256": "d67626cdd7dce9a7f7b1700099c5deec98205014a0ecadd03bae36ef23014d3a",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
+   "fetched": "2026-12-30T14:55:54Z",
+   "http": 200
+  },
+  {
+   "name": "fred_DTB3.csv",
+   "from": "fresh download",
+   "sha256": "e6dde6b7dd5f7eb11a8eac8525db6f15eb304f2f68bc68c6080695637aab7205",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTB3",
+   "fetched": "2026-12-30T14:55:59Z",
+   "http": 200
+  },
+  {
+   "name": "fred_DGS3MO.csv",
+   "from": "fresh download",
+   "sha256": "90b57a5492aed594b2376ea66fda12833a4e559b02066b4dd55be56a40ffc385",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO",
+   "fetched": "2026-12-30T14:56:01Z",
+   "http": 200
+  },
+  {
+   "name": "fred_VIXCLS.csv",
+   "from": "fresh download",
+   "sha256": "1ecaa68073836f3505acd99090f71f740e2f827cda7d6ed47ccd862e3f9c8269",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
+   "fetched": "2026-12-30T14:56:03Z",
+   "http": 200
+  },
+  {
+   "name": "fred_CSUSHPINSA.csv",
+   "from": "fresh download",
+   "sha256": "c4f2808db6618dd572c3850638edfda10a44beba23762e1db35e8fa4254be341",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CSUSHPINSA",
+   "fetched": "2026-12-30T14:56:08Z",
+   "http": 200
+  },
+  {
+   "name": "fred_CUSR0000SEHA.csv",
+   "from": "fresh download",
+   "sha256": "7abd69d1cdce74ccbca954732ce3045f268d0e73d358de156827a396b6c6802f",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUSR0000SEHA",
+   "fetched": "2026-12-30T14:56:12Z",
+   "http": 200
+  },
+  {
+   "name": "fred_DRSFRMACBS.csv",
+   "from": "fresh download",
+   "sha256": "603bb0d27e9022b002318d85d3385747c49d0679b58594ad735e95363b97d286",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRSFRMACBS",
+   "fetched": "2026-12-30T14:56:16Z",
+   "http": 200
+  },
+  {
+   "name": "fred_DRCCLACBS.csv",
+   "from": "fresh download",
+   "sha256": "59567c9a84cfa170bd5c65f58a7cc288ffddfc6d66dfa99df43dcde1abc1d6a6",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRCCLACBS",
+   "fetched": "2026-12-30T14:56:18Z",
+   "http": 200
+  },
+  {
+   "name": "fred_DRCRELEXFACBS.csv",
+   "from": "fresh download",
+   "sha256": "ac9969726b73b3bddc0f0a5b476b98d77993bdb9ca3771dbef823e3619ec8bab",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRCRELEXFACBS",
+   "fetched": "2026-12-30T14:56:23Z",
+   "http": 200
+  },
+  {
+   "name": "fred_DRTSCLCC.csv",
+   "from": "fresh download",
+   "sha256": "ae6adfffe4bff837d92b113aa994249bdecada06fa358c3e5374dbb9623a2c47",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRTSCLCC",
+   "fetched": "2026-12-30T14:56:27Z",
+   "http": 200
+  },
+  {
+   "name": "fred_STDSAUTO.csv",
+   "from": "fresh download",
+   "sha256": "6c90118c4042fa9afbbd9a51df1f20b2718030298dde4e507c8665a3b1476c71",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=STDSAUTO",
+   "fetched": "2026-12-30T14:56:29Z",
+   "http": 200
+  },
+  {
+   "name": "fred_STDSOTHCONS.csv",
+   "from": "fresh download",
+   "sha256": "13504412d5fac4f48990bd8b431c547034dc076f1ae759fe71b525f5fa60d32a",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=STDSOTHCONS",
+   "fetched": "2026-12-30T14:56:33Z",
+   "http": 200
+  },
+  {
+   "name": "fred_CMDEBT.csv",
+   "from": "fresh download",
+   "sha256": "96dd7cd274b86b1c080b5737920b05badd689adf03e99cbbcd1b64dd20271c22",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CMDEBT",
+   "fetched": "2026-12-30T14:56:38Z",
+   "http": 200
+  },
+  {
+   "name": "fred_GDP.csv",
+   "from": "fresh download",
+   "sha256": "e71235da949796e2bc7804b48afaf808e42cd4493e7099c6ae3ba6309b4193f7",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDP",
+   "fetched": "2026-12-30T14:56:41Z",
+   "http": 200
+  },
+  {
+   "name": "fred_GDPC1.csv",
+   "from": "fresh download",
+   "sha256": "f7b5194e63855ae6fa2b9aa7283ada764d3f1437884ab89dbafca4e13f1e0f79",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1",
+   "fetched": "2026-12-30T14:56:44Z",
+   "http": 200
+  },
+  {
+   "name": "fred_BAA10Y.csv",
+   "from": "fresh download",
+   "sha256": "53b948267cd029294edab8fa4f4551ae72f44453f2472de1b8db33328e420645",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAA10Y",
+   "fetched": "2026-12-30T14:56:48Z",
+   "http": 200
+  },
+  {
+   "name": "fred_BAMLH0A0HYM2.csv",
+   "from": "fresh download",
+   "sha256": "bde15718f88c279d1a462f0bcccf0bb33349ac1d537eff4b944b107cf43eddf5",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
+   "fetched": "2026-12-30T14:56:53Z",
+   "http": 200
+  },
+  {
+   "name": "fred_SOFR.csv",
+   "from": "fresh download",
+   "sha256": "20edc24697341270f57dd6de62e5b4eb1c6e6a01e3d4b91d452aa8539b234390",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR",
+   "fetched": "2026-12-30T14:56:56Z",
+   "http": 200
+  },
+  {
+   "name": "fred_IORB.csv",
+   "from": "fresh download",
+   "sha256": "5f9345ac8b80bfc04a573b96e9e5fa55e218f491ad7d73a10697b3d81a7946c0",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB",
+   "fetched": "2026-12-30T14:57:00Z",
+   "http": 200
+  },
+  {
+   "name": "fred_RRPONTSYD.csv",
+   "from": "fresh download",
+   "sha256": "4197ed12cc37eadbb924a65582ffa309e506bd4c04d75e44a36a92e099967b9c",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRPONTSYD",
+   "fetched": "2026-12-30T14:57:04Z",
+   "http": 200
+  },
+  {
+   "name": "fred_WRESBAL.csv",
+   "from": "fresh download",
+   "sha256": "69976b75c1ed93242aba75ea87b6f2c8bbc3c285f0e25bc763d294922e32e660",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WRESBAL",
+   "fetched": "2026-12-30T14:57:08Z",
+   "http": 200
+  }
+ ]
+}

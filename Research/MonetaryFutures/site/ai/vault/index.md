@@ -1,6 +1,6 @@
 # The Vault (Intelligence stack, background store)
 
-Built 2026-12-27. Files: https://neetmonetary.netlify.app/ai/vault/prices.csv (one row per price reading: venue, session, settle or intraday, source), https://neetmonetary.netlify.app/ai/vault/decisions.jsonl (each Desk decision with the rule ids and plan version it relied on), https://neetmonetary.netlify.app/ai/vault/rules.json (each rule with its start date and changes). Owner requests and pasted transcripts are kept in the private repo, not here.
+Built 2026-12-30. Files: https://neetmonetary.netlify.app/ai/vault/prices.csv (one row per price reading: venue, session, settle or intraday, source), https://neetmonetary.netlify.app/ai/vault/decisions.jsonl (each Desk decision with the rule ids and plan version it relied on), https://neetmonetary.netlify.app/ai/vault/rules.json (each rule with its start date and changes). Owner requests and pasted transcripts are kept in the private repo, not here.
 
 
 Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 -I tools/ask_vault.py . "your question"`.
@@ -9,9 +9,9 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 
 | kind | count |
 |---|---|
-| blocked_source | 45 |
+| blocked_source | 46 |
 | claim | 3478 |
-| decision | 145 |
+| decision | 146 |
 | plan_version | 4 |
 | prediction | 209 |
 | price | 335 |
@@ -20,7 +20,7 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 | round | 41 |
 | rule | 50 |
 | source | 13 |
-| links | 5410 |
+| links | 5420 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
@@ -44,6 +44,7 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 - BLK-041 (waiting on owner): The FDIC chair's speech of 6 March 2023 on unrealized losses at US banks, four days before the first of the 2023 bank failures. Ask: Optional: open the speech in your own browser and copy the paragraph on unrealized losses
 - BLK-042 (waiting on owner): A UK Parliament committee page with a Bank of England letter on liability-driven investment, which may show the risk was flagged before the 2022 gilt crisis. Ask: Optional: open the page in your own browser and copy the passage on when the risk was first flagged
 - BLK-045 (waiting: a fuller, slower pull in a later batch): Kalshi's public list of settled markets, for Fed decisions, CPI and GDP. Ask: None. A slower pull with fewer requests a minute can fix this in a later batch
+- BLK-046 (waiting: not needed for the pressure scan): Stooq daily price files for three listed shares read as pressure signs: a bitcoin treasury company (MSTR), a fund of business development companies (BIZD) and an AI cloud company (CRWV). Ask: None needed now. A Full round may want these prices. If so, the owner can download the three daily price files in a browser and share them, or name another open source
 
 ## Rule-change sweep: decisions to re-check
 

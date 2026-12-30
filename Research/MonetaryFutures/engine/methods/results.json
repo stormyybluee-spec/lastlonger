@@ -521,39 +521,39 @@
    "main": {
     "n": 454,
     "periods": 454,
-    "loss_method": 0.13292268155161485,
+    "loss_method": 0.13597644235109554,
     "loss_benchmark": 0.14501825931591963,
-    "skill": 0.0834072745139961
+    "skill": 0.062349506934341714
    },
-   "p_boot": 0.10444777611194403,
-   "dm_t": 0.8127448707489812,
-   "dm_p": 0.20818217460822352,
+   "p_boot": 0.13243378310844578,
+   "dm_t": 0.5575365159991151,
+   "dm_p": 0.28858045863118864,
    "all": {
     "n": 468,
     "periods": 468,
-    "loss_method": 0.136771590217531,
+    "loss_method": 0.13972975641674193,
     "loss_benchmark": 0.15680510133451575,
-    "skill": 0.12776058270098511
+    "skill": 0.10889534060085593
    },
    "fallback_dates": 0,
-   "brier_method": 0.13292268155161485,
+   "brier_method": 0.13597644235109554,
    "brier_benchmark": 0.14501825931591963,
-   "log_method": 0.4221477151836047,
+   "log_method": 0.4310923428478958,
    "log_benchmark": 0.4711782477307403,
-   "auroc_method": 0.7181148520961086,
+   "auroc_method": 0.7089359404527749,
    "auroc_benchmark": 0.41083342975047243,
    "events": 67,
    "reliability": [
     {
      "bin": "0 to 0.05",
-     "n": 29,
-     "mean_forecast": 0.025,
+     "n": 22,
+     "mean_forecast": 0.0329,
      "observed": 0.0
     },
     {
      "bin": "0.05 to 0.1",
      "n": 37,
-     "mean_forecast": 0.0755,
+     "mean_forecast": 0.0754,
      "observed": 0.0
     },
     {
@@ -564,15 +564,15 @@
     },
     {
      "bin": "0.2 to 0.4",
-     "n": 187,
-     "mean_forecast": 0.2823,
-     "observed": 0.1658
+     "n": 192,
+     "mean_forecast": 0.2818,
+     "observed": 0.1615
     },
     {
      "bin": "0.4 to 1",
-     "n": 91,
-     "mean_forecast": 0.5023,
-     "observed": 0.2967
+     "n": 93,
+     "mean_forecast": 0.507,
+     "observed": 0.2903
     }
    ],
    "warnings": {
@@ -602,15 +602,15 @@
       "scored": false
      }
     ],
-    "false_alarm_months": 16,
-    "false_alarm_runs": 3,
-    "warning_months": 29
+    "false_alarm_months": 18,
+    "false_alarm_runs": 2,
+    "warning_months": 31
    },
    "gain_split": {
-    "total_gain": 5.491392304994368,
+    "total_gain": 4.104984902030132,
     "calm": {
      "months": 387,
-     "gain": -2.3553705047310753
+     "gain": -3.7417779076953117
     },
     "before": {
      "months": 33,
@@ -644,16 +644,16 @@
      "scored": true
     },
     "2020": {
-     "method_mean": 0.48739218040138077,
-     "method_max": 0.5885905829623295,
+     "method_mean": 0.4875521509029576,
+     "method_max": 0.5887915237715524,
      "benchmark_mean": 0.2415159914600656,
      "base_rate": 0.243531202435312,
      "scored": false
     }
    },
    "odds_2022_2023": {
-    "max": 0.8571663885934839,
-    "mean": 0.3811630637159949,
+    "max": 0.8557941771501372,
+    "mean": 0.451432365012006,
     "benchmark_mean": 0.23971425592523476,
     "base_rate": 0.24195804195804196,
     "note": "no recession followed these months"
@@ -662,10 +662,10 @@
     "against": "B1's yield curve probit on the same months",
     "n": 454,
     "periods": 454,
-    "loss_method": 0.13292268155161485,
+    "loss_method": 0.13597644235109554,
     "loss_benchmark": 0.1368976972688792,
-    "skill": 0.029036395765350775,
-    "p_boot": 0.49325337331334335
+    "skill": 0.00672951361610008,
+    "p_boot": 0.5307346326836582
    },
    "mm": "MM-289",
    "name": "Near-term forward spread (Engstrom and Sharpe)",

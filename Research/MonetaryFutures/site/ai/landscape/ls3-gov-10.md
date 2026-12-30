@@ -2,7 +2,7 @@
 
 Landscape, government view, part 10 of 12 (00 is the view's intro). Stack: Intelligence (graded, dated findings, told from one seat). Id: ls3-gov-10. Facts as of 2026-12-24. The same twelve themes are told in the government, business and retail views. Each [Desk: id] tag names the evidence card or round that holds the number.
 
-Web page: https://neetmonetary.netlify.app/#ls3-gov-10 . Text built 2026-12-27. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#ls3-gov-10 . Text built 2026-12-30. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *At the edges of the system, money is a weapon and a target. This quarter the US used naval and financial power together.*
 

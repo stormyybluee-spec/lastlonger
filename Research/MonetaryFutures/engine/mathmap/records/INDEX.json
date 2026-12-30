@@ -3694,5 +3694,77 @@
   "bytes": 26729,
   "sha256": "9c1785bb6e4a33fe6be671c82e215801459970cf21bb748c33be0e06e5609ecc",
   "chars": 26729
+ },
+ {
+  "src": "FL5-B07",
+  "url": "https://link.springer.com/content/pdf/10.1007/s00181-018-1527-3.pdf",
+  "final_url": "https://link.springer.com/content/pdf/10.1007/s00181-018-1527-3.pdf",
+  "what": "Phase 5 retry once for BLK-043 of H8-R046: the Empirical Economics 2019 paper on critical slowing down as an early warning for financial crises, open PDF. Final address after redirects not logged.",
+  "fetched": "2026-12-30T15:15:14Z",
+  "http": 200,
+  "type": "pdf",
+  "bytes": 2499130,
+  "sha256": "e3bf9cab5d50ff359129394fffd827a4ae669fe2e8646cc3612d559c8262e1c7",
+  "chars": 78608
+ },
+ {
+  "src": "FL5-B08",
+  "url": "https://www.nature.com/articles/srep00541",
+  "final_url": "https://www.nature.com/articles/srep00541",
+  "what": "Phase 5 retry once for BLK-043 of H8-R051 and H8-R066: the 2012 Scientific Reports paper on DebtRank, open article. Final address after redirects not logged.",
+  "fetched": "2026-12-30T15:15:16Z",
+  "http": 200,
+  "type": "html",
+  "bytes": 301558,
+  "sha256": "96a64c94599919a5a5f45d0aafb12837297a1c7446348cbeab830e1f672a1029",
+  "chars": 42904
+ },
+ {
+  "src": "FL5-B09",
+  "url": "https://www.nature.com/articles/nature21054",
+  "final_url": "https://www.nature.com/articles/nature21054",
+  "what": "Phase 5 retry once for BLK-043 of H7-R031 and H7-R049: the 2017 Nature paper on the single-question crowd wisdom problem (the surprisingly popular method, MM-292), article page. Final address after redirects not logged.",
+  "fetched": "2026-12-30T15:15:19Z",
+  "http": 200,
+  "type": "html",
+  "bytes": 297707,
+  "sha256": "ed602cf0fa08cc7ebe192bf2b46d5899249ffffee6a784958020b14af9db785f",
+  "chars": 15592
+ },
+ {
+  "src": "FL5-B10",
+  "url": "https://cognitiveresearchjournal.springeropen.com/articles/10.1186/s41235-020-00256-z",
+  "final_url": "https://cognitiveresearchjournal.springeropen.com/articles/10.1186/s41235-020-00256-z",
+  "what": "Phase 5 retry once for BLK-043 of H7-R032 and H7-R050: the 2020 Cognitive Research paper testing the surprisingly popular method on forecasts, open article. Final address after redirects not logged.",
+  "fetched": "2026-12-30T15:15:22Z",
+  "http": 200,
+  "type": "html",
+  "bytes": 319034,
+  "sha256": "70d07bccc671e5933b70f2f0219ef25cc3a12b94da7018d81ebf22f700047b69",
+  "chars": 36711
+ },
+ {
+  "src": "FL5-B11",
+  "url": "https://doi.org/10.17863/cam.35985",
+  "final_url": "https://doi.org/10.17863/cam.35985",
+  "what": "Phase 5 retry once for BLK-043 of H8-R050: the 2014 paper on financial networks and contagion, through its doi.org address. Answered 503, still busy, not retried again.",
+  "fetched": "2026-12-30T15:15:25Z",
+  "http": 503,
+  "type": "html",
+  "bytes": 108,
+  "sha256": "212a2d2e355cec068c4c4f041281aa42b663d3defcb647b11974f362712159fc",
+  "chars": 0
+ },
+ {
+  "src": "FL5-B12",
+  "url": "https://www.repository.cam.ac.uk/handle/1810/288725",
+  "final_url": "https://www.repository.cam.ac.uk/handle/1810/288725",
+  "what": "Phase 5 retry once for BLK-043 of H8-R050 and H8-R065: the same paper's record in the Cambridge repository. Answered 503, still busy, not retried again.",
+  "fetched": "2026-12-30T15:15:37Z",
+  "http": 503,
+  "type": "html",
+  "bytes": 108,
+  "sha256": "212a2d2e355cec068c4c4f041281aa42b663d3defcb647b11974f362712159fc",
+  "chars": 0
  }
 ]

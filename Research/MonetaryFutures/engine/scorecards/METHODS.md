@@ -67,7 +67,7 @@ Tables for batch 1 come first, then the tables for batch 2.
 | A3 | MM-254 Household debt and growth (Mian, Sufi and Verner) | past growth alone | 567 | 7.2% | 5.3% | 0.015 | yes | no | in use |
 | A4 | MM-110 Dividend-price ratio and stock returns | each country's historical mean | 479 | -36.2% | -36.2% | 0.957 | no | no | failed |
 | B1 | MM-288 Yield curve (Estrella and Mishkin) | the base rate | 454 | 8.2% | 12.4% | 0.127 | no | no | on trial |
-| B2 | MM-289 Near-term forward spread (Engstrom and Sharpe) | the base rate | 454 | 8.3% | 12.8% | 0.104 | no | no | on trial |
+| B2 | MM-289 Near-term forward spread (Engstrom and Sharpe) | the base rate | 454 | 6.2% | 10.9% | 0.132 | no | no | on trial |
 | B3 | MM-261 Excess bond premium (Gilchrist and Zakrajsek) | the yield curve alone | 454 | 21.4% | 19.0% | 0.084 | no | no | on trial |
 | B4 | MM-263 NFCI (Brave and Butters) | the yield curve alone | 454 | 32.3% | 26.5% | 0.025 | yes | no | in use |
 | B5 | MM-268 Policy uncertainty (Baker, Bloom and Davis) | the yield curve alone | 454 | -16.2% | -13.5% | 0.964 | no | no | failed |
@@ -90,7 +90,7 @@ Skill is the share of error removed against the benchmark on the same forecasts.
 | A1 | 0.0327 | 0.0330 | 0.1447 | 0.1503 | 0.682 | 22 |
 | A2 | 0.0928 | 0.0976 | 0.3238 | 0.3496 | 0.677 | 66 |
 | B1 | 0.1452 | 0.1582 | 0.4585 | 0.5021 | 0.669 | 67 |
-| B2 | 0.1329 | 0.1450 | 0.4221 | 0.4712 | 0.718 | 67 |
+| B2 | 0.1360 | 0.1450 | 0.4311 | 0.4712 | 0.709 | 67 |
 | B3 | 0.1336 | 0.1700 | 0.4297 | 0.5163 | 0.890 | 67 |
 | B4 | 0.1109 | 0.1638 | 0.3459 | 0.5021 | 0.833 | 67 |
 | B5 | 0.1687 | 0.1452 | 0.5099 | 0.4585 | 0.673 | 67 |
@@ -104,7 +104,7 @@ A warning is a probability at least twice the base rate of the fitting data.
 | Trial | 1990 | 2001 | 2007 | 2020 (not scored) | False alarm runs | False alarm months |
 |---|---|---|---|---|---|---|
 | B1 | missed | hit, 7 months ahead | hit, 16 months ahead | hit, 8 months ahead | 2 | 19 |
-| B2 | missed | hit, 6 months ahead | hit, 16 months ahead | hit, 9 months ahead | 3 | 16 |
+| B2 | missed | hit, 6 months ahead | hit, 16 months ahead | hit, 9 months ahead | 2 | 18 |
 | B3 | hit, 18 months ahead | hit, 12 months ahead | hit, 5 months ahead | hit, 14 months ahead | 8 | 38 |
 | B4 | missed | hit, 4 months ahead | missed | missed | 1 | 14 |
 | B5 | missed | hit, 8 months ahead | hit, 16 months ahead | hit, 14 months ahead | 6 | 37 |
@@ -130,7 +130,7 @@ Brier points gained over the benchmark, summed over the months of each group. A 
 | Trial | Calm months | Before a recession | Inside a recession | Total | Odds in 2022 and 2023: mean, highest |
 |---|---|---|---|---|---|
 | B1 | +5.4 | +7.7 | -7.2 | +5.9 | 57%, 86% |
-| B2 | -2.4 | +7.7 | +0.1 | +5.5 | 38%, 86% |
+| B2 | -3.7 | +7.7 | +0.1 | +4.1 | 45%, 86% |
 | B3 | +1.1 | -0.1 | +15.6 | +16.5 | 59%, 97% |
 | B4 | +32.4 | -9.5 | +1.2 | +24.0 | 54%, 90% |
 | B5 | -16.1 | +2.0 | +3.4 | -10.7 | 64%, 92% |

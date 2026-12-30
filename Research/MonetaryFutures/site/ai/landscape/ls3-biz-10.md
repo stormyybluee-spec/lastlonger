@@ -2,7 +2,7 @@
 
 Landscape, business view, part 10 of 12 (00 is the view's intro). Stack: Intelligence (graded, dated findings, told from one seat). Id: ls3-biz-10. Facts as of 2026-12-24. The same twelve themes are told in the government, business and retail views. Each [Desk: id] tag names the evidence card or round that holds the number.
 
-Web page: https://neetmonetary.netlify.app/#ls3-biz-10 . Text built 2026-12-27. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#ls3-biz-10 . Text built 2026-12-30. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *The quarter's risks sat at the edges of the system: blocked sea lanes, oil that moves under new labels, money kept offshore, and fraud that looks like a boss on a video call.*
 

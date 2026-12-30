@@ -547,7 +547,7 @@ def family_b(raw):
     g["Date"] = pd.to_datetime(g["Date"])
     for c in ("BETA0", "BETA1", "BETA2", "BETA3", "TAU1", "TAU2"):
         g[c] = pd.to_numeric(g[c], errors="coerce")
-        g.loc[g[c] <= -999, c] = np.nan
+        g.loc[g[c].round(2) == -999.99, c] = np.nan  # the file's only missing code. Large real values stay (fixed 2026-12-30)
 
     def zy(m):
         f1 = (1 - np.exp(-m / g["TAU1"])) / (m / g["TAU1"])
