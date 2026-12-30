@@ -10,9 +10,9 @@
   "landscape/STORY_2026Q4_RET.md"
  ],
  "stack": {
-  "registered": 209,
+  "registered": 230,
   "scored": 70,
-  "open": 139,
+  "open": 160,
   "brier": 0.131,
   "odds": {
    "H0": {
@@ -2327,7 +2327,7 @@
       },
       {
        "type": "p",
-       "text": "By the latest count the Desk has registered 209 predictions. 70 have been scored and 139 are still open. Its Brier score on the 70 is 0.131. {STACK} The Brier score measures error: 0 is perfect, and 0.25 is what you get by always saying 50%. Lower is better. {R26-1}"
+       "text": "By the latest count the Desk has registered 230 predictions. 70 have been scored and 160 are still open. Its Brier score on the 70 is 0.131. {STACK} The Brier score measures error: 0 is perfect, and 0.25 is what you get by always saying 50%. Lower is better. {R26-1}"
       },
       {
        "type": "p",
@@ -5043,7 +5043,7 @@
       },
       {
        "type": "p",
-       "text": "By the latest count the Desk has registered 209 predictions. 70 have been scored and 139 are still open. Its Brier score on the 70 is 0.131. {STACK}"
+       "text": "By the latest count the Desk has registered 230 predictions. 70 have been scored and 160 are still open. Its Brier score on the 70 is 0.131. {STACK}"
       },
       {
        "type": "p",
@@ -7939,7 +7939,7 @@
       },
       {
        "type": "p",
-       "text": "The latest count is larger. The Desk has registered 209 predictions, 70 of them scored and 139 still open, with a score of 0.131 on the 70. {STACK}"
+       "text": "The latest count is larger. The Desk has registered 230 predictions, 70 of them scored and 160 still open, with a score of 0.131 on the 70. {STACK}"
       },
       {
        "type": "h",

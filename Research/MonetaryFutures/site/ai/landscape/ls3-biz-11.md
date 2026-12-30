@@ -10,7 +10,7 @@ Every reading in this view rests on odds. A firm that hedges its power bill, set
 
 ### The record in one page
 
-By the latest count the Desk has registered 209 predictions. 70 have been scored and 139 are still open. Its Brier score on the 70 is 0.131. [Desk: prediction ledger]
+By the latest count the Desk has registered 230 predictions. 70 have been scored and 160 are still open. Its Brier score on the 70 is 0.131. [Desk: prediction ledger]
 
 The Brier score measures error: 0 is perfect, and 0.25 is what you get by always saying 50%. An audit of the first 58 results showed where the score comes from. On the 27 calls the Desk made near-certain, under 20% or 80% and above, it scored 0.014: all 14 low ones did not happen and all 13 high ones did. On the 31 truly uncertain ones, between 20% and 79%, it scored 0.220, only a little better than a coin. The weakest topics sat closest to the Desk's main idea: reserves and gold at 0.251, and Fed independence at 0.255. [Desk: R26-1]
 

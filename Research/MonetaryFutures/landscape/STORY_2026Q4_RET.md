@@ -979,7 +979,7 @@ The hard questions, the ones people most want answered, are where the Desk's rec
 
 The Desk also shows its own errors. One round's brief said 0.051 for the easy group. The checker found why: one forecast of 1% had been read as 100%. The right figure is 0.014. In the card's words, the Desk shows its own record, errors included: good on easy calls, not yet proven on hard ones. {R26-1}
 
-The latest count is larger. The Desk has registered 209 predictions, 70 of them scored and 139 still open, with a score of 0.131 on the 70. {STACK}
+The latest count is larger. The Desk has registered 230 predictions, 70 of them scored and 160 still open, with a score of 0.131 on the 70. {STACK}
 
 ### Where it was right, and where it was wrong
 

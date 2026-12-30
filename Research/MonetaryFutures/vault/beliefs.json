@@ -611,6 +611,829 @@
     ],
     "next_review": "2027-03-31"
    }
+  },
+  "P35-01": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 40,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 26,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 40,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "CCC spread at 13.35, its 2026 high 14.17 on 25 November",
+     "Software and other weak loans under pressure in private credit"
+    ],
+    "against": [
+     "No day at 15 in the 3-year FRED file",
+     "Spreads eased in December"
+    ],
+    "open": [
+     "Default rates for the lowest rated borrowers in early 2027"
+    ],
+    "next_review": "2027-03-31"
+   }
+  },
+  "P35-02": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 86,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 95,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 95,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [
+    {
+     "date": "2026-12-30",
+     "p": 96,
+     "factor": 1.53,
+     "why": "Pass C2 (CR-35-33): Ares Strategic Income Fund, about 22 billion dollars, prorated in Q4 2026 for the fourth quarter in a row, with 11.9 percent of shares asked. With three large funds asking 9 to 17 percent, all of them falling under 5 percent in one quarter is less likely than the court allowed.",
+     "sources": [
+      "https://stockanalysis.com/news/ares-strategic-income-fund-caps-withdrawals-q4-2026/"
+     ]
+    }
+   ],
+   "state": {
+    "for": [
+     "OCIC expected to accept about 30 percent of Q3 2026 requests",
+     "BCRED's Q4 2026 requests about 9 percent against a 5 percent cap",
+     "Ares Strategic Income Fund prorated in Q4 2026 for the fourth quarter in a row (R35A-11)"
+    ],
+    "against": [
+     "Some funds raised caps to pay all requests in 2026"
+    ],
+    "open": [
+     "Which funds publish Q1 2027 results by 15 May"
+    ],
+    "next_review": "2027-03-31"
+   }
+  },
+  "P35-03": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 25,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 13,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 22,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "Requests far above caps at large funds through 2026",
+     "Leg (d) adds listings and mergers that end repurchases"
+    ],
+    "against": [
+     "Proration, not suspension, has been the answer so far",
+     "CCC spread far below 18"
+    ],
+    "open": [
+     "Net asset value marks at the end of each quarter"
+    ],
+    "next_review": "2027-03-31"
+   }
+  },
+  "P35-04": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 13,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 11,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 20,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "Debt limit deal odds rise through 2027 (Kalshi 38 percent by 1 July, 62 percent by 1 October)",
+     "The 2025 refill after the debt limit rise pushed SOFR 15 basis points or more over IORB on 8 days",
+     "The reverse repo buffer that delayed the 2025 spikes is gone (R35B-12)"
+    ],
+    "against": [
+     "The Fed is buying bills, which adds reserves",
+     "2026 high only 13 basis points"
+    ],
+    "open": [
+     "The date of a debt limit deal",
+     "The pace of Fed bill buying"
+    ],
+    "next_review": "2027-03-31"
+   }
+  },
+  "P35-05": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 17,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 22,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 26,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [
+    {
+     "date": "2026-12-30",
+     "p": 16,
+     "factor": 0.72,
+     "why": "Pass C2 (CR-35-39): in 2026 the Fed's repo took mostly mortgage bonds on its busiest days. On 30 November 2026 Treasuries were 8.2 of 41.7 billion, and Treasuries alone never reached 25 billion in 2026. The rule counts Treasuries only.",
+     "sources": [
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RPONMBSD",
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RPONTSYD"
+     ]
+    }
+   ],
+   "state": {
+    "for": [
+     "Month ends reached 22 to 23 billion in late November 2026",
+     "The window holds the 31 March quarter end"
+    ],
+    "against": [
+     "While the debt limit binds, the Treasury spends its cash and reserves rise",
+     "Only 2 days at 25 or more since 2025",
+     "Treasuries never reached 25 billion dollars in the Fed's repo in 2026, even when the total passed 41 billion (R35B-13)"
+    ],
+    "open": [
+     "The size of the Fed's bill buying in Q1 2027"
+    ],
+    "next_review": "2027-01-31"
+   }
+  },
+  "P35-06": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 7,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 7,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 9,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "Hedge fund leverage at its highest since 2013",
+     "A debt limit fight in 2027"
+    ],
+    "against": [
+     "No day 50 basis points over IORB since 2021",
+     "The Fed has a standing repo facility"
+    ],
+    "open": [
+     "The size of leveraged Treasury trades"
+    ],
+    "next_review": "2027-03-31"
+   }
+  },
+  "P35-07": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 35,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 42,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 22,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "49 percent of 62-day windows since 2023 held a rise this large",
+     "A Bank of Japan rise in March priced at about 72 percent",
+     "37 percent of windows that began after a 62-day fall held such a rise (R35C-13)"
+    ],
+    "against": [
+     "Fourth quarter range 3.867 to 4.168, momentum fading",
+     "Solid demand at the 8 December auction (news report)"
+    ],
+    "open": [
+     "Japan's 2027 budget and bond issue plan"
+    ],
+    "next_review": "2027-01-31"
+   }
+  },
+  "P35-08": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 58,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 58,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 52,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "The yen near 162 per dollar, close to where the Ministry bought yen in 2024 and 2026",
+     "Yen buying in 5 of the last 10 half-years"
+    ],
+    "against": [
+     "No buying from 4 August to 28 December 2026 with the yen near 160 to 164",
+     "Bank of Japan rises may lift the yen"
+    ],
+    "open": [
+     "The yen level that triggers action in 2027",
+     "The 2026 actions came at new highs: a new high above about 164 or a fast move looks like the trigger (R35C-12)"
+    ],
+    "next_review": "2027-03-31"
+   }
+  },
+  "P35-09": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 31,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 29,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 21,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "16 sharp yen rises since 1971, 4 since 2000",
+     "A large carry trade funded in yen"
+    ],
+    "against": [
+     "The 30-year yield has not jumped 0.50 in 20 days since April 2025"
+    ],
+    "open": [
+     "The size of the carry trade"
+    ],
+    "next_review": "2027-03-31"
+   }
+  },
+  "P35-10": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 50,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 43,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 42,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "49 of 70 cities fell in each of the last three months"
+    ],
+    "against": [
+     "The count has stayed just below 50 for three months",
+     "Second-hand prices are weaker than new homes"
+    ],
+    "open": [
+     "The December 2026 table in mid January"
+    ],
+    "next_review": "2027-01-31"
+   }
+  },
+  "P35-11": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 40,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 25,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 45,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "A university expert expects a slight rise in special bonds in 2027",
+     "The December 2026 work conference called for a more active budget"
+    ],
+    "against": [
+     "The quota was flat at 4.4 trillion in 2025 and 2026",
+     "A rating firm's neutral case is 4.4"
+    ],
+    "open": [
+     "The deficit target in March 2027"
+    ],
+    "next_review": "2027-01-31"
+   }
+  },
+  "P35-12": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 8,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 20,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 10,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "The June 2027 deadline to leave the platform list forces weak vehicles out",
+     "Net bond financing of these vehicles was negative in 2026"
+    ],
+    "against": [
+     "Debt swaps lowered the cost of hidden debt",
+     "No public bond failure beyond grace found for 2024 to 2026"
+    ],
+    "open": [
+     "Which vehicles fail to leave the list by June"
+    ],
+    "next_review": "2027-03-31"
+   }
+  },
+  "P35-13": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 9,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 5,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 5,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [
+    {
+     "date": "2026-12-30",
+     "p": 9,
+     "factor": 1.55,
+     "why": "Pass C2 (CR-35-45): after a two-quarter fall, a two-quarter rise of 0.12 or more came in 4 of 28 cases since 2015 (14 percent), all at the 2020 and 2023 shocks. No shock is in the data now, so the court moves only part of the way.",
+     "sources": [
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRCRELEXFACBS"
+     ]
+    }
+   ],
+   "state": {
+    "for": [
+     "Office loans keep maturing in 2027",
+     "After a two-quarter fall, a rise of 0.12 or more came in 4 of 28 cases since 2015 (R35E-09)"
+    ],
+    "against": [
+     "Bank delinquency at 1.48 percent, far from 1.60 in one release"
+    ],
+    "open": [
+     "The 2026 Q4 release"
+    ],
+    "next_review": "2027-03-31"
+   }
+  },
+  "P35-14": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 43,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 43,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 43,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "Office rate 12.33 percent in October 2026, the highest of any property type"
+    ],
+    "against": [
+     "Two readings of 11.87 percent for November",
+     "Cures outpaced new delinquencies in November",
+     "November 2026 office rate 11.87 percent, down 46 basis points (R35E-04)"
+    ],
+    "open": [
+     "The confirmed November and December office rates"
+    ],
+    "next_review": "2027-01-31"
+   }
+  },
+  "P35-15": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 12,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 9,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 7,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "Seven US bank failures in 2026, the largest 5.92 billion dollars"
+    ],
+    "against": [
+     "No failure of 10 billion dollars or more since 2023",
+     "Bank property delinquency half the trigger",
+     "Years with many small failures were not followed by large ones (R35E-08)"
+    ],
+    "open": [
+     "Deposit flows at mid-size banks"
+    ],
+    "next_review": "2027-03-31"
+   }
+  },
+  "P35-16": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 35,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 42,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 42,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "The Nasdaq fell 18 percent from its high by 20 November",
+     "Debt costs of AI builders rose sharply"
+    ],
+    "against": [
+     "It recovered to 24,936 by 29 December",
+     "Needs a fresh 11.5 percent fall"
+    ],
+    "open": [
+     "AI spending plans in early 2027 results"
+    ],
+    "next_review": "2027-03-31"
+   }
+  },
+  "P35-17": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 13,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 8,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 9,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "Bond prices near 79 cents and yields of 15 to 16 percent",
+     "About 11 billion dollars due in 2027 by a secondary reading of the September filing",
+     "Markets at 14 to 18.5 percent"
+    ],
+    "against": [
+     "A new 4.3 billion dollar investment-grade loan in December 2026",
+     "Covenants met at 30 September",
+     "NVIDIA will rent CoreWeave's unused capacity up to 6.3 billion dollars (R35F-10)"
+    ],
+    "open": [
+     "Refinancing of the 2027 debt",
+     "Court ruling on pass C2 (CR-35-40): the event text decides. A rating firm's default call is a source, not an event. A swap of notes for less with no missed payment and no court filing does not count"
+    ],
+    "next_review": "2027-03-31"
+   }
+  },
+  "P35-18": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 26,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 22,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 32,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "The Nasdaq already fell 18 percent once in 2026",
+     "Default markets on several AI borrowers at 12 to 28 percent before 2028"
+    ],
+    "against": [
+     "A 30 percent fall from the high needs a deep bear market"
+    ],
+    "open": [
+     "Whether AI revenue keeps up with spending",
+     "NVIDIA's support for partners, up to 118 billion dollars at most, links its balance sheet to the borrowers, and S&P named it as a path to a further cut (R35F-09, R35F-10)"
+    ],
+    "next_review": "2027-03-31"
+   }
+  },
+  "P35-19": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 45,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 50,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 50,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "Bitcoin fell 46 percent in 2026",
+     "Swings of about 50 percent a year"
+    ],
+    "against": [
+     "It held above 43,000 in December"
+    ],
+    "open": [
+     "Flows after the stablecoin law takes effect"
+    ],
+    "next_review": "2027-01-31"
+   }
+  },
+  "P35-20": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 25,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 9,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 20,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [
+    {
+     "date": "2026-12-30",
+     "p": 19,
+     "factor": 0.83,
+     "why": "Pass C2 (CR-35-36): news reports put the count at 847,363 when buying paused on 29 June 2026 and 847,666 on 28 September, so the 5,226 coins sold in July and August were bought back by the quarter end. The 2026 sales did not lower a quarter-end count the Desk can see. The sale program is still open and the offset was narrow, so the court stays a little above the blind pool.",
+     "sources": [
+      "https://theblock.co/news/business/2026-09-28-even-more-orange-michael-saylor-strategy-bitcoin-416976",
+      "https://www.theblock.co/news/business/2026-06-29-strategy-buys-btc-mstr-strc-collapse-bitcoin-holdings-underwater-406512"
+     ]
+    }
+   ],
+   "state": {
+    "for": [
+     "Its bitcoin is worth less than its average cost",
+     "Strategy sold bitcoin in 2026 under a sale program that is still open (R35G-12)"
+    ],
+    "against": [
+     "A cash reserve of about 4.5 billion dollars to pay dividends and interest",
+     "Count at the end of September 2026 above late June despite 5,226 coins sold (R35G-13)"
+    ],
+    "open": [
+     "Strategy's holdings at 31 December 2026"
+    ],
+    "next_review": "2027-01-31"
+   }
+  },
+  "P35-21": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 8,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 6,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 5,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "Strategy's preferred dividends depend on raising money",
+     "USDT supply fell from 190 to under 172 billion in 2026"
+    ],
+    "against": [
+     "A large cash reserve at Strategy",
+     "USDC and USDT held near 1 dollar through 2026"
+    ],
+    "open": [
+     "Stablecoin reserve reports under the new law"
+    ],
+    "next_review": "2027-03-31"
+   }
   }
  }
 }

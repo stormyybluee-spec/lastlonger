@@ -170,6 +170,12 @@
 "file": "round34"
 },
 {
+"id": "round35",
+"type": "round",
+"text": "Round 35 brief: the Fault Line seat's first Full round. Seven fault lines, odds for each quarter, and a map from methods to the data to dig",
+"file": "round35"
+},
+{
 "id": "round4",
 "type": "round",
 "text": "Round 4 Court (R4X): cross-examination and final rulings",
@@ -625,6 +631,20 @@
 "23 of the 51 methods wait for Phase 4 batch 2, because they need daily market prices, more code, settled prediction markets or the BIS data",
 "The UK gilt crisis of 2022 and the US bank failures of 2023 are not yet in the test, because they were not recessions and come after the long history data end in 2020",
 "The raw data files of the Phase 4 test are not stored in the repository. Their addresses and hashes are, with every forecast the test made"
+]
+},
+{
+"id": "REQ-032",
+"type": "request",
+"text": "Start Phase 7, let the math side tell the digging side what to find, and mark tried items on the browse list. Asks: Start Phase 7 of plan version 7.0: the pilot Full round on the seven fault lines / Make sure the method is general, not only about 2008: the math methods and theories should also give the thesis, the search words and the key data points to dig for, so the Desk can make predictions that get scored / Whenever the Desk needs the browsing chat to search or fetch something, put it on the Desk browse list / Mark items that were already tried and could not be fetched as tried once, so the next run knows. Left out: Phase 6 (the rules, the site panel, PLAN 8.11 and the role card), which waits on a second yes / Sentinel tables: the role is proposed, not created, so the tripwires went to the site's tripwire table and the full seat file (D-35-04) / The SEC's filing pages: the browsing chat stays off them until the owner decides (BLK-050, BLK-051) / The measures that need 30 resolved predictions: resolution, reliability, the score on calls near the edges and false alarms per warning",
+"file": "vault/requests/REQ-032.md",
+"date": "2026-12-30",
+"status": "done",
+"left_out": [
+"Phase 6 (the rules, the site panel, PLAN 8.11 and the role card), which waits on a second yes",
+"Sentinel tables: the role is proposed, not created, so the tripwires went to the site's tripwire table and the full seat file (D-35-04)",
+"The SEC's filing pages: the browsing chat stays off them until the owner decides (BLK-050, BLK-051)",
+"The measures that need 30 resolved predictions: resolution, reliability, the score on calls near the edges and false alarms per warning"
 ]
 },
 {
@@ -20089,6 +20109,646 @@
 "as_of": "2025-12"
 },
 {
+"id": "R35A-01",
+"type": "claim",
+"text": "The CCC and lower US high yield spread (BAMLH0A3HYC) was 13.35 on 29 December 2026. Its 2026 high was 14.17 on 25 November. The FRED file holds 3 years and no day at 15.00 or more",
+"file": "round35/lanes/R35A-private-credit.md",
+"status": "confirmed",
+"as_of": "2026-12-29"
+},
+{
+"id": "R35A-02",
+"type": "claim",
+"text": "The old FL-01 rule missed one path: a fund can end repurchases by listing or by merging into a listed fund, which is not a suspension. The Desk added leg (d) before registration: shares that close 10 percent or more below the last value per share on the first trading day",
+"file": "round35/lanes/R35A-private-credit.md",
+"status": "plausible",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35A-03",
+"type": "claim",
+"text": "Blackstone's BCRED: investors asked to cash out about 9 percent of shares in the Q4 2026 tender, against about 10 percent the quarter before, and the fund buys back 5 percent, so requests were prorated",
+"file": "round35/lanes/R35A-private-credit.md",
+"status": "plausible",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35A-04",
+"type": "claim",
+"text": "Blue Owl's OCIC: Q3 2026 requests of about 3.1 billion dollars, 16.8 percent of shares, against a 5 percent limit, with about 30 percent of tendered shares expected to be accepted pro rata",
+"file": "round35/lanes/R35A-private-credit.md",
+"status": "plausible",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35A-05",
+"type": "claim",
+"text": "OCIC's Q1 2026 requests equalled 21.9 percent of shares, up from 5.2 percent the quarter before, the first quarter of proration across the nontraded BDC group",
+"file": "round35/lanes/R35A-private-credit.md",
+"status": "plausible",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35A-06",
+"type": "claim",
+"text": "OCIC announced on 25 November 2026 a Q4 tender for up to 5 percent of shares, 98,120,924 shares on the 30 September count",
+"file": "round35/lanes/R35A-private-credit.md",
+"status": "plausible",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35A-07",
+"type": "claim",
+"text": "The case against a break: actual payouts are capped at 5 percent of value by design, and perpetual nontraded BDCs paid out 4.8 percent of value on average in Q4 2025, with five funds paying above the cap",
+"file": "round35/lanes/R35A-private-credit.md",
+"status": "plausible",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35A-08",
+"type": "claim",
+"text": "Goldman Sachs Private Credit Corp's Q1 2026 requests were 4.999 percent of shares, just under its cap, up from 3.5 percent in Q4 2025",
+"file": "round35/lanes/R35A-private-credit.md",
+"status": "plausible",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35A-09",
+"type": "claim",
+"text": "US banks' loans to nondepository financial institutions stood at 2,138 billion dollars in the Fed's H.8 release read in Phase 5",
+"file": "round35/lanes/R35A-private-credit.md",
+"status": "confirmed",
+"as_of": "2026-12"
+},
+{
+"id": "R35A-10",
+"type": "claim",
+"text": "The CCC spread was 8.85 on 31 December 2025, so it rose 4.50 points in 2026 to 13.35 on 29 December",
+"file": "round35/lanes/R35A-private-credit.md",
+"status": "confirmed",
+"as_of": "2026-12-29"
+},
+{
+"id": "R35A-11",
+"type": "claim",
+"text": "Ares Strategic Income Fund, with about 22 billion dollars of net assets, received requests for 11.9 percent of its shares (44,305,975 shares) in the Q4 2026 tender that expired on 18 December and will buy 5 percent, about 42.1 percent of each request. It was the fourth quarter in a row of proration",
+"file": "round35/lanes/R35A-private-credit.md",
+"status": "plausible",
+"as_of": "2026-12-18"
+},
+{
+"id": "R35B-01",
+"type": "claim",
+"text": "SOFR was 4.21 percent and the interest on reserve balances rate 4.15 percent on 29 December 2026, a gap of 6 basis points",
+"file": "round35/lanes/R35B-treasury-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-12-29"
+},
+{
+"id": "R35B-02",
+"type": "claim",
+"text": "SOFR stood 15 basis points or more above IORB on 9 days since July 2021: 1 October 2024 and 16, 28 and 31 October, 3, 26 and 28 November, 1 and 31 December 2025. The 2026 high was 13 on 30 November",
+"file": "round35/lanes/R35B-treasury-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-12-29"
+},
+{
+"id": "R35B-03",
+"type": "claim",
+"text": "Debt subject to the limit was about 40,710,947 million dollars against a statutory limit of 41,103,996 million on 28 December 2026, leaving about 393 billion",
+"file": "round35/lanes/R35B-treasury-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-12-28"
+},
+{
+"id": "R35B-04",
+"type": "claim",
+"text": "The Treasury's cash account closed at 947,561 million dollars on 28 December 2026, up from 877,329 million on 24 December",
+"file": "round35/lanes/R35B-treasury-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-12-28"
+},
+{
+"id": "R35B-05",
+"type": "claim",
+"text": "Bank reserves were 2,950,373 million dollars on 23 December 2026 and the Fed's reverse repo held 0.725 billion on 29 December",
+"file": "round35/lanes/R35B-treasury-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-12-29"
+},
+{
+"id": "R35B-06",
+"type": "claim",
+"text": "Treasury repo at the Fed's standing facility reached 22.75 billion dollars on 27 November 2026. It was 25 billion or more on 2 days since 2025: 29.4 billion on 31 October 2025 and 31.5 billion on 31 December 2025",
+"file": "round35/lanes/R35B-treasury-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-12-29"
+},
+{
+"id": "R35B-07",
+"type": "claim",
+"text": "Kalshi prices a law raising the debt limit at 7 to 10 before 1 March 2027, 37 to 40 before 1 July, 60 to 63 before 1 October and 89 to 91 before 1 January 2028 (bid to ask)",
+"file": "round35/lanes/R35B-treasury-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35B-08",
+"type": "claim",
+"text": "A taxpayer group projects the debt limit will be hit in February 2027 and cash will run out in December 2027, or November 2027 with lower receipts",
+"file": "round35/lanes/R35B-treasury-plumbing.md",
+"status": "plausible",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35B-09",
+"type": "claim",
+"text": "The SEC's extension sets the compliance dates for central clearing at 31 December 2026 for eligible cash Treasury trades and 30 June 2027 for eligible repo",
+"file": "round35/lanes/R35B-treasury-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35B-10",
+"type": "claim",
+"text": "Other forecasts put the date cash runs out in a window from August to December 2027, and one bank's analysts in November 2027 with a risk from August",
+"file": "round35/lanes/R35B-treasury-plumbing.md",
+"status": "plausible",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35B-11",
+"type": "claim",
+"text": "SOFR passed IORB by 15 basis points or more on 8 days from 16 October to 31 December 2025, a quarter after the July 2025 rise in the debt limit, which the Desk reads as the cash refill draining reserves",
+"file": "round35/lanes/R35B-treasury-plumbing.md",
+"status": "plausible",
+"as_of": "2025-12-31"
+},
+{
+"id": "R35B-12",
+"type": "claim",
+"text": "In 2025 the Fed's reverse repo held 237.3 billion dollars on 2 July, the week the debt limit rose, and first fell below 50 billion on 14 August, while the Treasury's cash rose from 360 billion to 805 billion by 1 October. The first day with SOFR 15 basis points over IORB came on 16 October. The reverse repo held 0.725 billion on 29 December 2026, so that buffer is gone",
+"file": "round35/lanes/R35B-treasury-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-12-29"
+},
+{
+"id": "R35B-13",
+"type": "claim",
+"text": "Treasuries were only part of the Fed's repo on its busiest days: 31.5 of 74.6 billion dollars on 31 December 2025, and 8.2 of 41.7 billion on 30 November 2026, the busiest day of 2026, when mortgage bonds made up the rest. Treasuries alone never reached 25 billion in 2026",
+"file": "round35/lanes/R35B-treasury-plumbing.md",
+"status": "confirmed",
+"as_of": "2026-12-29"
+},
+{
+"id": "R35C-01",
+"type": "claim",
+"text": "The Ministry bought yen and sold dollars on 30 April (62,787), 4 May (7,802) and 6 May 2026 (46,759), 117,349 hundred million yen in April to June, and on 30 July (79,756), 31 July (55,523) and 3 August (18,714), 153,993 hundred million yen in July to September",
+"file": "round35/lanes/R35C-japan-yen.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R35C-02",
+"type": "claim",
+"text": "The monthly reports show intervention of 0 yen from 29 September to 28 October, 29 October to 26 November and 27 November to 28 December 2026",
+"file": "round35/lanes/R35C-japan-yen.md",
+"status": "confirmed",
+"as_of": "2026-12-28"
+},
+{
+"id": "R35C-03",
+"type": "claim",
+"text": "Yen buying happened in 10 of 71 half-years since April 1991 and in 5 of the last 10 (2022 H2, 2024 H1, 2024 H2, 2026 H1, 2026 H2)",
+"file": "round35/lanes/R35C-japan-yen.md",
+"status": "confirmed",
+"as_of": "2026-12-28"
+},
+{
+"id": "R35C-04",
+"type": "claim",
+"text": "The noon dollar rate in New York was 161.83 yen on 24 December 2026. The 2026 high was 163.86 on 29 July, the day before the July buying",
+"file": "round35/lanes/R35C-japan-yen.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R35C-05",
+"type": "claim",
+"text": "The 30-year JGB yield was 4.032 percent on 25 December 2026. The record close is 4.168 on 6 October 2026. The fourth quarter range was 3.867 to 4.168",
+"file": "round35/lanes/R35C-japan-yen.md",
+"status": "confirmed",
+"as_of": "2026-12-25"
+},
+{
+"id": "R35C-06",
+"type": "claim",
+"text": "Since 2023, 49 percent of 62-business-day windows held a rise of more than 0.268 in the 30-year yield at some point, 65 percent since 2025. A rise of 0.50 within 20 business days happened in 1 of 953 windows (0.509 to 7 April 2025)",
+"file": "round35/lanes/R35C-japan-yen.md",
+"status": "confirmed",
+"as_of": "2026-12-25"
+},
+{
+"id": "R35C-07",
+"type": "claim",
+"text": "The yen rose 7 percent or more against the dollar within 10 business days in 16 episodes since 1971, 4 of them since 2000 (October 2008, February 2016, March 2020, August 2024)",
+"file": "round35/lanes/R35C-japan-yen.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R35C-08",
+"type": "claim",
+"text": "Polymarket priced no Bank of Japan change in January 2027 at 96.5 and a 0.25 point rise in March at 72.5",
+"file": "round35/lanes/R35C-japan-yen.md",
+"status": "confirmed",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35C-09",
+"type": "claim",
+"text": "The 30-year auction on 8 December 2026 drew solid demand, as reported",
+"file": "round35/lanes/R35C-japan-yen.md",
+"status": "plausible",
+"as_of": "2026-12-08"
+},
+{
+"id": "R35C-10",
+"type": "claim",
+"text": "Writers disagree on the size of the carry trade: one puts it near 261 billion dollars, far below claims of trillions, and another expects gradual unwinding with sharp drops at times",
+"file": "round35/lanes/R35C-japan-yen.md",
+"status": "speculative",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35C-11",
+"type": "claim",
+"text": "In 2024 the Ministry bought yen on 29 April, 1 May, 11 July and 12 July, 153,233 hundred million yen in all",
+"file": "round35/lanes/R35C-japan-yen.md",
+"status": "confirmed",
+"as_of": "2024-12-31"
+},
+{
+"id": "R35C-12",
+"type": "claim",
+"text": "From 4 August to 24 December 2026 the dollar was at 160 yen or more on 19 of 99 days with no yen buying. Its high in that time, 162.17 on 16 December, stayed below the July high of 163.86. The 2026 actions came the day after a high (160.23 before 30 April, 163.86 before 30 July) with moves of about 1 percent in 20 days, while each first day of action in 2022 and 2024 followed a rise of 3.1 to 5.7 percent in 20 business days",
+"file": "round35/lanes/R35C-japan-yen.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R35C-13",
+"type": "claim",
+"text": "Since 2023, in 62-day windows that began after a 62-day fall in the 30-year yield, the yield rose more than 0.268 at some point in 63 of 172 windows (37 percent), against 384 of 720 (53 percent) after a rise. The yield fell 0.095 in the 62 business days to 30 November 2026",
+"file": "round35/lanes/R35C-japan-yen.md",
+"status": "confirmed",
+"as_of": "2026-11-30"
+},
+{
+"id": "R35D-01",
+"type": "claim",
+"text": "New-home prices fell month on month in 49 of 70 cities in each of September, October and November 2026. 4, 7 and 8 cities were flat and 17, 14 and 13 rose",
+"file": "round35/lanes/R35D-china-property.md",
+"status": "confirmed",
+"as_of": "2026-11-30"
+},
+{
+"id": "R35D-02",
+"type": "claim",
+"text": "Second-hand home prices fell month on month in 59, 58 and 63 of 70 cities in September, October and November 2026",
+"file": "round35/lanes/R35D-china-property.md",
+"status": "confirmed",
+"as_of": "2026-11-30"
+},
+{
+"id": "R35D-03",
+"type": "claim",
+"text": "New-home prices fell from a year before in 64, 63 and 61 of 70 cities in September, October and November 2026",
+"file": "round35/lanes/R35D-china-property.md",
+"status": "confirmed",
+"as_of": "2026-11-30"
+},
+{
+"id": "R35D-04",
+"type": "claim",
+"text": "The statistics office's reading for October 2026: new homes in the four largest cities flat on the month, second-tier cities down 0.1 percent and third-tier cities down 0.2 percent, with yearly falls narrowing",
+"file": "round35/lanes/R35D-china-property.md",
+"status": "plausible",
+"as_of": "2026-10-31"
+},
+{
+"id": "R35D-05",
+"type": "claim",
+"text": "The 2026 quota for new special local bonds was 4.4 trillion yuan, and more than 70 percent was issued by late September",
+"file": "round35/lanes/R35D-china-property.md",
+"status": "plausible",
+"as_of": "2026-09-27"
+},
+{
+"id": "R35D-06",
+"type": "claim",
+"text": "A university finance expert expects 2027 special local bonds and special treasury bonds to rise slightly. The 2027 early quota is capped at 3.12 trillion yuan of all new local debt (60 percent of 5.2 trillion), with a rating firm's estimate of 2.64 trillion for special bonds",
+"file": "round35/lanes/R35D-china-property.md",
+"status": "speculative",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35D-07",
+"type": "claim",
+"text": "Financing vehicles must leave the platform list by June 2027 under a central bank notice reported as 2024 No. 150. By the end of September 2026 the number left was 92 percent below March 2023, and their operating financial debt was 79 percent lower by the end of June 2026",
+"file": "round35/lanes/R35D-china-property.md",
+"status": "plausible",
+"as_of": "2026-09-30"
+},
+{
+"id": "R35D-08",
+"type": "claim",
+"text": "Net bond financing of the financing vehicles was minus 514.8 billion yuan in 2026 to 25 November, against minus 50.0 billion a year before",
+"file": "round35/lanes/R35D-china-property.md",
+"status": "plausible",
+"as_of": "2026-11-25"
+},
+{
+"id": "R35D-09",
+"type": "claim",
+"text": "Zhuhai Huafa asked at least three banks to extend loans, its listed property arm fell as much as 8.9 percent on 27 October 2026, and Fitch put the group on negative watch. No denial by the group was found",
+"file": "round35/lanes/R35D-china-property.md",
+"status": "plausible",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35D-10",
+"type": "claim",
+"text": "The case that progress is overstated: the fall in hidden debt came mainly from swaps that change the cost and term, not the total, and many vehicles left the list by renaming or merging",
+"file": "round35/lanes/R35D-china-property.md",
+"status": "plausible",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35E-01",
+"type": "claim",
+"text": "The FDIC lists 7 bank failures in 2026, the largest United Fidelity Bank FSB, Evansville, Indiana, on 27 November with 5,915,451 thousand dollars in assets",
+"file": "round35/lanes/R35E-commercial-property.md",
+"status": "confirmed",
+"as_of": "2026-11-27"
+},
+{
+"id": "R35E-02",
+"type": "claim",
+"text": "Among the 15 newest failures in the FDIC list (12 March 2023 to 27 November 2026), the last with 10 billion dollars or more in assets was First Republic Bank on 1 May 2023",
+"file": "round35/lanes/R35E-commercial-property.md",
+"status": "confirmed",
+"as_of": "2026-11-27"
+},
+{
+"id": "R35E-03",
+"type": "claim",
+"text": "The overall delinquency rate on commercial mortgage bonds fell 14 basis points to 7.73 percent in November 2026, its second monthly fall from 8.02 percent in September",
+"file": "round35/lanes/R35E-commercial-property.md",
+"status": "plausible",
+"as_of": "2026-11-30"
+},
+{
+"id": "R35E-04",
+"type": "claim",
+"text": "The office delinquency rate on commercial mortgage bonds was 12.33 percent in October 2026, the highest of any property type, and fell 46 basis points to 11.87 percent in November as cures outweighed new delinquencies, by trade reports in search results. The year of the November figure follows from the October one (12.33 minus 0.46)",
+"file": "round35/lanes/R35E-commercial-property.md",
+"status": "plausible",
+"as_of": "2026-11-30"
+},
+{
+"id": "R35E-05",
+"type": "claim",
+"text": "A rating firm's own measure of 30-day delinquency on rated private-label commercial mortgage bonds edged up 8 basis points to 7.8 percent in November 2026",
+"file": "round35/lanes/R35E-commercial-property.md",
+"status": "plausible",
+"as_of": "2026-11-30"
+},
+{
+"id": "R35E-06",
+"type": "claim",
+"text": "Bank delinquency on commercial property loans (FRED DRCRELEXFACBS) was 1.48 percent in the latest quarter on the Phase 5 board",
+"file": "round35/lanes/R35E-commercial-property.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R35E-07",
+"type": "claim",
+"text": "Polymarket priced a US bank failure of any size by 31 January 2027 at 32",
+"file": "round35/lanes/R35E-commercial-property.md",
+"status": "confirmed",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35E-08",
+"type": "claim",
+"text": "Since 2000 a US bank with 10 billion dollars or more in assets failed in 4 years, 2008, 2009, 2010 and 2023, in two clusters. Years with five or more failures and no large one were 2000, 2002, 2011 to 2017 and 2026. The 2023 failures came after two years with no failure at all",
+"file": "round35/lanes/R35E-commercial-property.md",
+"status": "confirmed",
+"as_of": "2026-11-27"
+},
+{
+"id": "R35E-09",
+"type": "claim",
+"text": "Since 2015, bank delinquency on commercial property loans rose 0.12 or more over two quarters right after a two-quarter fall in 4 of 28 cases (14 percent), all at the shocks of early 2020 and early 2023. It fell for three quarters in a row to 1.48 in the third quarter of 2026",
+"file": "round35/lanes/R35E-commercial-property.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R35F-01",
+"type": "claim",
+"text": "The Nasdaq Composite closed at 24,936.33 on 29 December 2026. Its 12-month high was 27,599.89 on 6 October 2026 and its low after that 22,617.73 on 20 November, 18.1 percent down. 22,079.91 is 80.0 percent of the high, 11.5 percent under the last close",
+"file": "round35/lanes/R35F-ai-buildout.md",
+"status": "confirmed",
+"as_of": "2026-12-29"
+},
+{
+"id": "R35F-02",
+"type": "claim",
+"text": "Polymarket on CoreWeave, 30 December 2026: default before 2028 at 18.5 (bid 18, ask 19), bankruptcy by 31 December 2027 at 14, by the end of 2028 at 26, a downgrade by Moody's or S&P by 31 March 2027 at 11.5 and by 30 June 2027 at 25.5",
+"file": "round35/lanes/R35F-ai-buildout.md",
+"status": "confirmed",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35F-03",
+"type": "claim",
+"text": "Polymarket default before 2028 for other AI borrowers: Nscale 28.5, Lambda 17.5, Applied Digital 16.5, IREN 13.5, Core Scientific 13.5, Crusoe 12.5, Nebius 12.5, Thinking Machines 12.5, OpenAI 7.5, Anthropic 5.5. An Oracle downgrade before 2028 at 71.5",
+"file": "round35/lanes/R35F-ai-buildout.md",
+"status": "confirmed",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35F-04",
+"type": "claim",
+"text": "CoreWeave closed a 4.3 billion dollar investment-grade delayed draw term loan in December 2026, after an 8.5 billion dollar facility with the first investment-grade rating for GPU-backed debt",
+"file": "round35/lanes/R35F-ai-buildout.md",
+"status": "plausible",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35F-05",
+"type": "claim",
+"text": "A secondary reading of CoreWeave's September 2026 quarterly filing puts 2027 debt repayments at 10.974 billion dollars, up from 6.184 billion in the June filing, with all covenants met at 30 September",
+"file": "round35/lanes/R35F-ai-buildout.md",
+"status": "plausible",
+"as_of": "2026-09-30"
+},
+{
+"id": "R35F-06",
+"type": "claim",
+"text": "CoreWeave's unsecured notes due 2031 and 2032 traded at about 76.5 to 81 cents with yields near 15 to 16 percent in October 2026, and its credit default swaps implied about a 60 percent chance of default within five years at their mid-October record",
+"file": "round35/lanes/R35F-ai-buildout.md",
+"status": "plausible",
+"as_of": "2026-10-15"
+},
+{
+"id": "R35F-07",
+"type": "claim",
+"text": "Five-year swap readings for CoreWeave ranged from 368 to above 1,000 basis points across two weeks and two data providers, so no single figure is a consensus",
+"file": "round35/lanes/R35F-ai-buildout.md",
+"status": "plausible",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35F-08",
+"type": "claim",
+"text": "In the same Polymarket event on which AI companies default before 2028, firms with high credit ratings trade at 3.65 (Microsoft), 3.7 (Meta) and 4.5 (Alphabet, NVIDIA). Those prices are a floor, the cost of holding the No side for a year, not a default chance. Net of a floor of about 4 to 5 points, CoreWeave's 18.5 is near 14",
+"file": "round35/lanes/R35F-ai-buildout.md",
+"status": "plausible",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35F-09",
+"type": "claim",
+"text": "S&P cut NVIDIA's long-term rating one notch to AA- from AA with a negative outlook on 22 December 2026, after putting it on CreditWatch negative on 25 November. It cited weak oversight, material weaknesses in financial reporting controls and export investigations, not its finances, and named credit support for partners or customers as a path to a further cut if adjusted debt passes 1.5 times EBITDA. Moody's affirmed Aa1 on 18 November",
+"file": "round35/lanes/R35F-ai-buildout.md",
+"status": "plausible",
+"as_of": "2026-12-22"
+},
+{
+"id": "R35F-10",
+"type": "claim",
+"text": "NVIDIA's maximum gross guarantee exposure was 118 billion dollars at 25 October 2026: 105 billion for one arrangement behind a single campus in Ohio leased to OpenAI, 3.5 billion for land, power and building shells for GPU cloud firms and 9.5 billion of other power and systems support. It is a maximum, not money spent. Separately, its promise to rent CoreWeave's unused capacity is capped at 6.3 billion dollars",
+"file": "round35/lanes/R35F-ai-buildout.md",
+"status": "plausible",
+"as_of": "2026-10-25"
+},
+{
+"id": "R35F-11",
+"type": "claim",
+"text": "Polymarket's two markets on an NVIDIA credit rating downgrade, before 2028 and by 30 June 2027, resolved Yes in the saved record, which fits the S&P cut of 22 December 2026",
+"file": "round35/lanes/R35F-ai-buildout.md",
+"status": "confirmed",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35G-01",
+"type": "claim",
+"text": "Bitcoin closed at 47,982.14 dollars on Coinbase on 29 December 2026, against 87,696.00 on 31 December 2025, a fall of 45.3 percent. The 2026 low close was 43,023.47 on 4 December. 40,000 is 16.6 percent below the last close",
+"file": "round35/lanes/R35G-crypto-leverage.md",
+"status": "confirmed",
+"as_of": "2026-12-29"
+},
+{
+"id": "R35G-02",
+"type": "claim",
+"text": "USDT supply was 169.21 billion dollars against 173.49 billion a month before, and USDC 69.06 billion against 69.36 billion",
+"file": "round35/lanes/R35G-crypto-leverage.md",
+"status": "confirmed",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35G-03",
+"type": "claim",
+"text": "In the DefiLlama daily price file USDT never closed below 0.97, and USDC did once, at 0.9611 on 12 March 2023. The lowest USDC price in CoinGecko's last 365 days was 0.99902",
+"file": "round35/lanes/R35G-crypto-leverage.md",
+"status": "confirmed",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35G-04",
+"type": "claim",
+"text": "Strategy sold bitcoin in 2026: 32 coins from 26 to 31 May to fund preferred dividends, about 216 million dollars of coins in early July, and 1,638 coins announced on 3 August, which left 842,138",
+"file": "round35/lanes/R35G-crypto-leverage.md",
+"status": "plausible",
+"as_of": "2026-08-03"
+},
+{
+"id": "R35G-05",
+"type": "claim",
+"text": "Strategy's 2028 convertible notes: issued 19 September 2024, coupon 0.625 percent, maturity 15 September 2028, holders' put date 15 September 2027, 1,010 million dollars",
+"file": "round35/lanes/R35G-crypto-leverage.md",
+"status": "plausible",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35G-06",
+"type": "claim",
+"text": "Strategy held a US dollar reserve of about 4.5 billion in late November 2026. By board policy the reserve pays preferred dividends and debt interest only, and any other use, such as the principal of the 2028 notes that holders may put on 15 September 2027, needs a board vote",
+"file": "round35/lanes/R35G-crypto-leverage.md",
+"status": "plausible",
+"as_of": "2026-11-30"
+},
+{
+"id": "R35G-07",
+"type": "claim",
+"text": "Tether said its excess reserves stayed above 6 billion dollars on 19 December 2026 and that USDT in circulation fell below 172 billion from a May 2026 peak of 190 billion, as relayed by an exchange blog",
+"file": "round35/lanes/R35G-crypto-leverage.md",
+"status": "speculative",
+"as_of": "2026-12-19"
+},
+{
+"id": "R35G-08",
+"type": "claim",
+"text": "Kalshi priced Bitcoin below 40,000 before 1 January 2027 at about 1, and Polymarket a dip to 40,000 in the week to 3 January at 1.65",
+"file": "round35/lanes/R35G-crypto-leverage.md",
+"status": "confirmed",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35G-09",
+"type": "claim",
+"text": "In November 2025 Strategy's executive chairman said there was no truth to a rumour of a 47,000 coin sale, and the company's count then was 641,692. The 2026 sales came later",
+"file": "round35/lanes/R35G-crypto-leverage.md",
+"status": "plausible",
+"as_of": "2025-11-14"
+},
+{
+"id": "R35G-10",
+"type": "claim",
+"text": "The prices for USDC from CoinGecko over 365 days stayed between 0.99902 and 1.0 or so, with no day near 0.97",
+"file": "round35/lanes/R35G-crypto-leverage.md",
+"status": "confirmed",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35G-11",
+"type": "claim",
+"text": "Polymarket's market on any Strategy bitcoin sale resolved No for 'by 31 May 2026' and Yes for 'by 30 June 2026' and 'by 31 December 2026'. The market counted the sale in June, when the late May sale was announced",
+"file": "round35/lanes/R35G-crypto-leverage.md",
+"status": "confirmed",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35G-12",
+"type": "claim",
+"text": "On 29 June 2026 Strategy paused bitcoin buying with 847,363 coins and started a BTC Monetization Program that allows bitcoin sales to fund up to 1.25 billion dollars of preferred dividends and interest. No report of its end was found",
+"file": "round35/lanes/R35G-crypto-leverage.md",
+"status": "plausible",
+"as_of": "2026-12-30"
+},
+{
+"id": "R35G-13",
+"type": "claim",
+"text": "Strategy bought 4,603 coins in late August (845,050 held), held 847,666 on 28 September and about 848,000 after 334 more by 4 October. So its count at the end of September was above the 847,363 of late June, even after selling 5,226 coins in July and August",
+"file": "round35/lanes/R35G-crypto-leverage.md",
+"status": "plausible",
+"as_of": "2026-10-04"
+},
+{
 "id": "R4A-01",
 "type": "claim",
 "text": "COFER Q2 2026 allocated shares: USD 56.70%, EUR 20.60%, JPY 4.96%, GBP 4.57%, CAD 2.47%, AUD 2.25%, CNY 2.11%, CHF 0.27%, other 6.06%. Total FX reserves $13.2T. USD was 70.8% in 2000",
@@ -30089,6 +30749,174 @@
 "status": "open"
 },
 {
+"id": "P35-01",
+"type": "prediction",
+"text": "The ICE BofA CCC and lower US high yield option-adjusted spread closes at 15.00 percentage points or more on any day from 4 January to 30 June 2027.",
+"file": "round35/prereg.json",
+"date": "2027-06-30",
+"status": "open"
+},
+{
+"id": "P35-02",
+"type": "prediction",
+"text": "Any nontraded business development company or private credit interval or tender offer fund with net assets of 5 billion dollars and up pays out less than investors asked for (proration), or suspends its offer, in a repurchase offer that expires between 1 January and 31 March 2027.",
+"file": "round35/prereg.json",
+"date": "2027-05-15",
+"status": "open"
+},
+{
+"id": "P35-03",
+"type": "prediction",
+"text": "The private credit line breaks in 2027: its break, as defined for FL-01, happens between 1 January and 31 December 2027.",
+"file": "round35/prereg.json",
+"date": "2027-12-31",
+"status": "open"
+},
+{
+"id": "P35-04",
+"type": "prediction",
+"text": "SOFR is 15 basis points or more above the interest rate on reserve balances (IORB) on at least one business day from 1 April to 30 September 2027.",
+"file": "round35/prereg.json",
+"date": "2027-09-30",
+"status": "open"
+},
+{
+"id": "P35-05",
+"type": "prediction",
+"text": "The Federal Reserve's standing repo operations take in 25 billion dollars or more of Treasury collateral on at least one day from 1 January to 31 March 2027.",
+"file": "round35/prereg.json",
+"date": "2027-03-31",
+"status": "open"
+},
+{
+"id": "P35-06",
+"type": "prediction",
+"text": "The Treasury plumbing line breaks in 2027: its break, as defined for FL-02, happens between 1 January and 31 December 2027.",
+"file": "round35/prereg.json",
+"date": "2027-12-31",
+"status": "open"
+},
+{
+"id": "P35-07",
+"type": "prediction",
+"text": "The 30-year Japanese government bond yield closes above 4.30 percent on any business day from 4 January to 31 March 2027.",
+"file": "round35/prereg.json",
+"date": "2027-03-31",
+"status": "open"
+},
+{
+"id": "P35-08",
+"type": "prediction",
+"text": "Japan's Ministry of Finance buys yen in the currency market (yen-buying intervention) on any day from 1 January to 30 June 2027.",
+"file": "round35/prereg.json",
+"date": "2027-07-31",
+"status": "open"
+},
+{
+"id": "P35-09",
+"type": "prediction",
+"text": "The Japan rates and yen line breaks in 2027: its break, as defined for FL-03, happens between 1 January and 31 December 2027.",
+"file": "round35/prereg.json",
+"date": "2027-12-31",
+"status": "open"
+},
+{
+"id": "P35-10",
+"type": "prediction",
+"text": "In China's official data for January 2027, new home prices fall from the month before in 50 or more of the 70 large and midsize cities.",
+"file": "round35/prereg.json",
+"date": "2027-02-28",
+"status": "open"
+},
+{
+"id": "P35-11",
+"type": "prediction",
+"text": "China's 2027 government work report sets the quota of new special local government bonds above 4.4 trillion yuan.",
+"file": "round35/prereg.json",
+"date": "2027-03-31",
+"status": "open"
+},
+{
+"id": "P35-12",
+"type": "prediction",
+"text": "The China property and local government debt line breaks in 2027: its break, as defined for FL-04, happens between 1 January and 31 December 2027.",
+"file": "round35/prereg.json",
+"date": "2027-12-31",
+"status": "open"
+},
+{
+"id": "P35-13",
+"type": "prediction",
+"text": "The delinquency rate on US commercial real estate loans excluding farmland at all commercial banks is 1.60 percent or more for the first quarter of 2027.",
+"file": "round35/prereg.json",
+"date": "2027-06-15",
+"status": "open"
+},
+{
+"id": "P35-14",
+"type": "prediction",
+"text": "Trepp's delinquency rate for office loans in US commercial mortgage bonds (CMBS) is 12.00 percent or more for March 2027.",
+"file": "round35/prereg.json",
+"date": "2027-04-15",
+"status": "open"
+},
+{
+"id": "P35-15",
+"type": "prediction",
+"text": "The commercial property line breaks in 2027: its break, as defined for FL-05, happens between 1 January and 31 December 2027 (for part a, any first release published in 2027).",
+"file": "round35/prereg.json",
+"date": "2027-12-31",
+"status": "open"
+},
+{
+"id": "P35-16",
+"type": "prediction",
+"text": "The Nasdaq Composite closes at 22,079.91 or lower (20 percent below its record close of 27,599.89 on 6 October 2026) on any day from 4 January to 30 June 2027.",
+"file": "round35/prereg.json",
+"date": "2027-06-30",
+"status": "open"
+},
+{
+"id": "P35-17",
+"type": "prediction",
+"text": "CoreWeave files for bankruptcy, or misses a payment of interest or principal on its bonds or loans beyond the grace period, between 1 January and 31 December 2027.",
+"file": "round35/prereg.json",
+"date": "2027-12-31",
+"status": "open"
+},
+{
+"id": "P35-18",
+"type": "prediction",
+"text": "The AI build-out line breaks in 2027: its break, as defined for FL-06, happens between 1 January and 31 December 2027.",
+"file": "round35/prereg.json",
+"date": "2027-12-31",
+"status": "open"
+},
+{
+"id": "P35-19",
+"type": "prediction",
+"text": "Bitcoin closes below 40,000 dollars on any day from 1 January to 31 March 2027.",
+"file": "round35/prereg.json",
+"date": "2027-03-31",
+"status": "open"
+},
+{
+"id": "P35-20",
+"type": "prediction",
+"text": "Strategy Inc. holds fewer bitcoin in its first disclosure of holdings dated on or after 31 March 2027 than in its disclosure for 31 December 2026 (or the last one before that date).",
+"file": "round35/prereg.json",
+"date": "2027-04-10",
+"status": "open"
+},
+{
+"id": "P35-21",
+"type": "prediction",
+"text": "The crypto leverage line breaks in 2027: its break, as defined for FL-07, happens between 1 January and 31 December 2027.",
+"file": "round35/prereg.json",
+"date": "2027-12-31",
+"status": "open"
+},
+{
 "id": "P5-01",
 "type": "prediction",
 "text": "FOMC holds the target range at 3.75% to 4.00%",
@@ -35642,6 +36470,72 @@
 "plan_version": "6.2"
 },
 {
+"id": "D-35-01",
+"type": "decision",
+"text": "The event text decides P35-17 (court ruling on challenge CR-35-40). A rating firm's default call is a source that a named event happened, a court filing or a missed payment beyond the grace period, and not an event of its own. A swap of notes for less with no missed payment and no filing does not count. The blind estimators priced the same text, so the registered 13 stands. Why: The Creative seat asked whether a distressed exchange would count. The markets on the same firm settle on different rules (a default before 2028 against a bankruptcy by the end of 2027), so the Desk's event must be read by its own words, fixed before any market is compared",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-30",
+"plan_version": "6.2"
+},
+{
+"id": "D-35-02",
+"type": "decision",
+"text": "Pass C2 ran after the court had registered its 21 numbers, because the lanes were written after the court. The registered numbers stand and are the ones scored. The court answered all 16 challenges and moved four beliefs in dated rows of the belief record: P35-02 from 94 to 96, P35-05 from 21 to 16, P35-13 from 6 to 9 and P35-20 from 22 to 19. The court's reason for P35-20 is corrected in the record (CR-35-36): the third quarter ended with more coins than late June, despite the sales. Why: R-BELIEF-RECORD forbids editing a registered prediction. A dated row keeps both the first number and the later view, so the scorecard can tell how much the challenge pass helped. The order slip is red team finding RT-01",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-30",
+"plan_version": "6.2"
+},
+{
+"id": "round35/RT-01",
+"type": "review",
+"text": " Plan auditor | CREATIVE_R35.json, PLAN pass C2 | \"The Plan says pass C2 runs before the court. Here it ran after the court registered its 21 numbers, so no challenge could change a registered number.\" | high | The court answered all 16 items (6 upheld, one of them in part, 5 rebutted, one of them in part, 3 tested and found and 2 parked). Four beliefs moved in dated rows of vault/beliefs.json und",
+"file": "round35/REDTEAM_R35.md"
+},
+{
+"id": "D-35-03",
+"type": "decision",
+"text": "S4, a disorderly reset of the money system, stays at 15 for the horizon to 31 December 2028. A line break as Round 35 defines it is a local event, such as a fund that stops payouts, a 7 percent jump in the yen or a 30 percent fall in the Nasdaq, and not a reset of the system. No fast gauge has crossed, and the idea that gauges should move S4 is still untested. Why: If the seven lines were independent there would be about a 71 percent chance that at least one breaks in 2027, so a line break cannot by itself be read as S4. Gauges feed S4 only through the court (Phase 7 text, red team finding RT-09)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-30",
+"plan_version": "6.2"
+},
+{
+"id": "round35/RT-09",
+"type": "review",
+"text": " Monetary economist | S4 ruling, QUESTIONS_R35.md section 4 | \"Seven lines at 7 to 27 percent for a break in 2027 give about 71 percent that at least one breaks, if they were independent. Yet S4 stays at 15.\" | medium | A line break is a local event by definition, such as a bank of 10 billion dollars failing or a fund stopping payouts. S4 is a disorderly reset of the whole money system. Gauges fee",
+"file": "round35/REDTEAM_R35.md"
+},
+{
+"id": "D-35-04",
+"type": "decision",
+"text": "Round 35's tripwires go to the site's tripwire table and to the full seat file, not to Sentinel tables: ten new rows, six calendar dates and a new level for the yen row. No scheduled task was created. Why: The Phase 7 text sends tripwires to the Sentinel tables after the court, but the Sentinel role is proposed, not created, and waits on the owner's approval and funding (PLAN 5.4, engine/ROLES.md). The site's table is the place a reader already checks",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-30",
+"plan_version": "6.2"
+},
+{
+"id": "D-35-05",
+"type": "decision",
+"text": "Where the whole-number odds for each quarter add up to more or less than a line's registered yearly number, the registered yearly number is the one scored. FL-07's quarter path adds up to 6.8 against 6 registered for P35-21. Why: The quarter numbers are rounded for reading. The yearly number was registered first, from the pool of the blind estimators' yearly answers (6.2). Red team finding RT-19",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-30",
+"plan_version": "6.2"
+},
+{
+"id": "round35/RT-19",
+"type": "review",
+"text": " Statistician | QUESTIONS_R35.md section 3, P35-21 | \"The quarter numbers for FL-07 add up to 6.8 percent for 2027, but P35-21 is registered at 6. Which number is the Desk's?\" | low | The yearly number came from pooling the three estimators' yearly answers (6.2), and the quarter numbers are whole numbers, which cannot add up to exactly 6. The gap is under 1 point on every line. A note now says so ",
+"file": "round35/REDTEAM_R35.md"
+},
+{
+"id": "D-FL-06",
+"type": "decision",
+"text": "Phase 7 of the proposed plan version 7.0 ran as Round 35 on the owner's yes of 30 December 2026 (REQ-032): the first Full round with the Fault Line seat and the methods in use, on seven lines. Three blind estimators and the Creative seat ran as helpers on the main loop's model at high effort. The court registered 21 predictions with windows (P35-01 to P35-21) and wrote odds for each quarter of each line. For 2027 the Desk gives the Japan rates and yen line and the AI build-out line 27 each, private credit 22, China property and local government debt 12, commercial property 9, US Treasury market plumbing 8 and crypto leverage 6. Three lines have a dated clock confirmed by a record (FL-02, FL-03, FL-07) and are listed, the other four stay on watch, and six tail gaps were found. The math side now tells the digging side what to find: engine/faultlines/DIGMAP.json links 13 theories to each line's thesis, 39 dig items and the 21 predictions, and tools/dig_map.py scores each theory once they resolve. The Desk browse list gained column M, Tried before, and a third pass of 16 rows. S4 stays at 15. Phase 6 still waits on a second yes. Why: The owner approved Phase 7 and asked that the math side give the thesis, the key words and the data points to dig, so the Desk's predictions can be scored, and that the browse list say what was already tried. A pilot shows whether the seat's rank rule and its two-step idea give numbers that can be scored, before any rule is adopted",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-30",
+"plan_version": "6.2"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -35908,7 +36802,7 @@
 {
 "id": "BLK-034",
 "type": "blocked_source",
-"text": "Raghuram Rajan, Has Financial Development Made the World Riskier? (Jackson Hole symposium paper, August 2005). The inquiry report summarizes the paper and how it was received (FCIC p. 46)",
+"text": "The 2005 Jackson Hole symposium paper Has Financial Development Made the World Riskier? (August 2005), cited by title only under decision D-FL-02. The inquiry report summarizes the paper and how it was received (FCIC p. 46)",
 "file": "vault/blocked.jsonl",
 "status": "waiting on owner",
 "url": "https://www.kansascityfed.org/documents/3326/PDF-Rajan2005.pdf"
@@ -36006,8 +36900,72 @@
 "type": "blocked_source",
 "text": "Stooq daily price files for three listed shares read as pressure signs: a bitcoin treasury company (MSTR), a fund of business development companies (BIZD) and an AI cloud company (CRWV). Desk cards and Polymarket prices on the same firms were used in the scan. No share price series was read",
 "file": "vault/blocked.jsonl",
-"status": "waiting: not needed for the pressure scan",
+"status": "waiting on owner",
 "url": "https://stooq.com/q/d/l/?s=mstr.us&i=d"
+},
+{
+"id": "BLK-047",
+"type": "blocked_source",
+"text": "Strategy's own page of bitcoin purchases and holdings, with the date and size of each purchase or sale. News reports on each weekly disclosure (R35G-04, R35G-12, R35G-13), T4",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://www.strategy.com/purchases"
+},
+{
+"id": "BLK-048",
+"type": "blocked_source",
+"text": "A trade news story on Trepp's report of delinquent loans in commercial mortgage bonds for November 2026, office loans included. Search result summaries: the office rate fell 46 basis points to 11.87 percent in November (D1)",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://www.connectcre.com/stories/cmbs-delinquencies-ease-downward-in-november-as-resolutions-predominate/"
+},
+{
+"id": "BLK-049",
+"type": "blocked_source",
+"text": "The SEC's page on putting central clearing of Treasury trades into effect, with the compliance dates. The Federal Register text of the extension (R35B-09, T1)",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://www.sec.gov/securities-topics/treasury-clearing-implementation"
+},
+{
+"id": "BLK-050",
+"type": "blocked_source",
+"text": "Final results of the fourth quarter 2026 tender offers at large nontraded private credit funds: Blue Owl Credit Income Corp (OCIC), Blue Owl Technology Income Corp (OTIC) and Ares Strategic Income Fund (ASIF). News and search summaries (R35A-03, R35A-04, R35A-11), T4",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://www.blueowl.com/repurchase-offers-ocic"
+},
+{
+"id": "BLK-051",
+"type": "blocked_source",
+"text": "CoreWeave's quarterly report for the quarter ended 30 September 2026: the debt note by facility and the payments due by year. A secondary reading of the filing (R35F-05, T4)",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://www.coreweave.com/"
+},
+{
+"id": "BLK-052",
+"type": "blocked_source",
+"text": "The Mortgage Bankers Association's newsroom note on commercial mortgages maturing in 2027 and 2028. None yet",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://www.mba.org/"
+},
+{
+"id": "BLK-053",
+"type": "blocked_source",
+"text": "The IMF's latest Article IV review of China: its estimates of the debt of local government financing vehicles and of the augmented fiscal deficit. Official Chinese figures and news reports (R35D lane), T2 to T4",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://www.imf.org/en/Countries/CHN"
+},
+{
+"id": "BLK-054",
+"type": "blocked_source",
+"text": "The BIS credit to GDP gap and debt service ratio for China, latest quarters. None yet",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner",
+"url": "https://www.bis.org/statistics/c_gaps.htm"
 },
 {
 "id": "plan-5.4",
@@ -36201,6 +37159,16 @@
 "from": "REQ-030",
 "rel": "fed",
 "to": "round34"
+},
+{
+"from": "REQ-031",
+"rel": "fed",
+"to": "round35"
+},
+{
+"from": "REQ-032",
+"rel": "fed",
+"to": "round35"
 },
 {
 "from": "REQ-004",
@@ -48093,6 +49061,406 @@
 "to": "round34"
 },
 {
+"from": "R35A-01",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35A-02",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35A-03",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35A-04",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35A-05",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35A-06",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35A-07",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35A-08",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35A-09",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35A-10",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35A-11",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35B-01",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35B-02",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35B-03",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35B-04",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35B-05",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35B-06",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35B-07",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35B-08",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35B-09",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35B-10",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35B-11",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35B-12",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35B-13",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35C-01",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35C-02",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35C-03",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35C-04",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35C-05",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35C-06",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35C-07",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35C-08",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35C-09",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35C-10",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35C-11",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35C-12",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35C-13",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35D-01",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35D-02",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35D-03",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35D-04",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35D-05",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35D-06",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35D-07",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35D-08",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35D-09",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35D-10",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35E-01",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35E-02",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35E-03",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35E-04",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35E-05",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35E-06",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35E-07",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35E-08",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35E-09",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35F-01",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35F-02",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35F-03",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35F-04",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35F-05",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35F-06",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35F-07",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35F-08",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35F-09",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35F-10",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35F-11",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35G-01",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35G-02",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35G-03",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35G-04",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35G-05",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35G-06",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35G-07",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35G-08",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35G-09",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35G-10",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35G-11",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35G-12",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35G-13",
+"rel": "in",
+"to": "round35"
+},
+{
 "from": "R4A-01",
 "rel": "in",
 "to": "round4"
@@ -54341,6 +55709,111 @@
 "from": "P34-13",
 "rel": "in",
 "to": "round34"
+},
+{
+"from": "P35-01",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "P35-02",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "P35-03",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "P35-04",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "P35-05",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "P35-06",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "P35-07",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "P35-08",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "P35-09",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "P35-10",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "P35-11",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "P35-12",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "P35-13",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "P35-14",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "P35-15",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "P35-16",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "P35-17",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "P35-18",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "P35-19",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "P35-20",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "P35-21",
+"rel": "in",
+"to": "round35"
 },
 {
 "from": "P5-01",
@@ -62888,6 +64361,251 @@
 "to": "D-FL-04"
 },
 {
+"from": "D-35-01",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "D-35-01",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-35-01",
+"rel": "relied_on",
+"to": "R-BLIND-FIRST"
+},
+{
+"from": "D-35-01",
+"rel": "relied_on",
+"to": "R-LENS-TWO-MARKETS"
+},
+{
+"from": "D-35-01",
+"rel": "used",
+"to": "REQ-032"
+},
+{
+"from": "D-35-01",
+"rel": "used",
+"to": "P35-17"
+},
+{
+"from": "D-35-01",
+"rel": "used",
+"to": "round35"
+},
+{
+"from": "D-35-02",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "D-35-02",
+"rel": "relied_on",
+"to": "R-BELIEF-RECORD"
+},
+{
+"from": "D-35-02",
+"rel": "relied_on",
+"to": "R-CREATIVE-SEAT"
+},
+{
+"from": "D-35-02",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-35-02",
+"rel": "used",
+"to": "REQ-032"
+},
+{
+"from": "round35/RT-01",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "D-35-02",
+"rel": "used",
+"to": "round35/RT-01"
+},
+{
+"from": "D-35-02",
+"rel": "used",
+"to": "P35-02"
+},
+{
+"from": "D-35-02",
+"rel": "used",
+"to": "P35-05"
+},
+{
+"from": "D-35-02",
+"rel": "used",
+"to": "P35-13"
+},
+{
+"from": "D-35-02",
+"rel": "used",
+"to": "P35-20"
+},
+{
+"from": "D-35-03",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "D-35-03",
+"rel": "relied_on",
+"to": "R-STATUS-QUO"
+},
+{
+"from": "D-35-03",
+"rel": "relied_on",
+"to": "R-CALIBRATION"
+},
+{
+"from": "D-35-03",
+"rel": "used",
+"to": "REQ-032"
+},
+{
+"from": "D-35-03",
+"rel": "used",
+"to": "D-FL-05"
+},
+{
+"from": "round35/RT-09",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "D-35-03",
+"rel": "used",
+"to": "round35/RT-09"
+},
+{
+"from": "D-35-04",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "D-35-04",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-35-04",
+"rel": "relied_on",
+"to": "R-CALENDAR"
+},
+{
+"from": "D-35-04",
+"rel": "used",
+"to": "REQ-032"
+},
+{
+"from": "D-35-04",
+"rel": "used",
+"to": "round35"
+},
+{
+"from": "D-35-04",
+"rel": "used",
+"to": "D-FL-05"
+},
+{
+"from": "D-35-05",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "D-35-05",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-35-05",
+"rel": "relied_on",
+"to": "R-DISTRIBUTION"
+},
+{
+"from": "D-35-05",
+"rel": "used",
+"to": "REQ-032"
+},
+{
+"from": "round35/RT-19",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "D-35-05",
+"rel": "used",
+"to": "round35/RT-19"
+},
+{
+"from": "D-FL-06",
+"rel": "in",
+"to": "plan-7.0"
+},
+{
+"from": "D-FL-06",
+"rel": "relied_on",
+"to": "R-BLIND-FIRST"
+},
+{
+"from": "D-FL-06",
+"rel": "relied_on",
+"to": "R-CHECKER-SEAT"
+},
+{
+"from": "D-FL-06",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-FL-06",
+"rel": "relied_on",
+"to": "R-BELIEF-RECORD"
+},
+{
+"from": "D-FL-06",
+"rel": "relied_on",
+"to": "R-CREATIVE-SEAT"
+},
+{
+"from": "D-FL-06",
+"rel": "relied_on",
+"to": "R-CURIOSITY"
+},
+{
+"from": "D-FL-06",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-FL-06",
+"rel": "relied_on",
+"to": "R-ROUND-GATE"
+},
+{
+"from": "D-FL-06",
+"rel": "used",
+"to": "REQ-031"
+},
+{
+"from": "D-FL-06",
+"rel": "used",
+"to": "REQ-032"
+},
+{
+"from": "D-FL-06",
+"rel": "used",
+"to": "D-FL-05"
+},
+{
 "from": "REQ-008",
 "rel": "waits_on",
 "to": "BLK-001"
@@ -63116,6 +64834,46 @@
 "from": "REQ-031",
 "rel": "waits_on",
 "to": "BLK-046"
+},
+{
+"from": "REQ-032",
+"rel": "waits_on",
+"to": "BLK-047"
+},
+{
+"from": "REQ-032",
+"rel": "waits_on",
+"to": "BLK-048"
+},
+{
+"from": "REQ-032",
+"rel": "waits_on",
+"to": "BLK-049"
+},
+{
+"from": "REQ-032",
+"rel": "waits_on",
+"to": "BLK-050"
+},
+{
+"from": "REQ-032",
+"rel": "waits_on",
+"to": "BLK-051"
+},
+{
+"from": "REQ-032",
+"rel": "waits_on",
+"to": "BLK-052"
+},
+{
+"from": "REQ-032",
+"rel": "waits_on",
+"to": "BLK-053"
+},
+{
+"from": "REQ-032",
+"rel": "waits_on",
+"to": "BLK-054"
 }
 ]
 }

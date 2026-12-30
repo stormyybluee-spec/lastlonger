@@ -816,8 +816,8 @@ def md_scan(d):
     lines = sorted(d["lines"], key=lambda x: x["rank"])
     date = dt.date.fromisoformat(d["date"])
     end = d["quarters"][-1]
-    out = [f"# Fault Line {d['kind']}, {date.day} {date.strftime('%B %Y')}", "",
-           f"Seat file: engine/faultlines/FL_{d['date']}.json. Gauge board: {d['board']}. Horizon: the {d['horizon_quarters']} quarters from {d['quarters'][0]} to {end}.", "",
+    out = [f"# Fault Line {'full run' if d['kind'] == 'full' else d['kind']}, {date.day} {date.strftime('%B %Y')}", "",
+           f"Seat file: engine/faultlines/{d.get('file_stem', 'FL_' + d['date'])}.json. Gauge board: {d['board']}. Horizon: the {d['horizon_quarters']} quarters from {d['quarters'][0]} to {end}.", "",
            d["what_this_is"], "", f"How the rank works: {d['rank_rule']}", "",
            "## The lines at a glance", "",
            "| Rank | Line | Nearest confirmed date | Signs for | Heat | Has a confirmed date (R-CLOCK) |",
@@ -882,7 +882,9 @@ def md_scan(d):
 def cmd_page():
     src = pathlib.Path(sys.argv[3])
     d = json.loads(src.read_text(encoding="utf-8"))
-    dst = src.with_name(f"SCAN_{d['date']}.md")
+    # A full run gets its own page so it never overwrites the pressure scan page of the same day.
+    dst = src.with_name(f"{'FULL' if d['kind'] == 'full' else 'SCAN'}_{d['date']}.md")
+    d.setdefault("file_stem", src.stem)
     dst.write_text(md_scan(d), encoding="utf-8")
     print("wrote", dst)
 

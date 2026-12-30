@@ -9,13 +9,18 @@ cells as JSON, and a Claude session sends them with the Claude Docs connector.
 Usage:
   python3 -I tools/browse_rows.py .                     print the cells as JSON
   python3 -I tools/browse_rows.py . --first-row 20      the same, for a later pass that starts at row 20
+  python3 -I tools/browse_rows.py . --pass 3 --first-row 25   only the items of one pass (browse.pass)
   python3 -I tools/browse_rows.py . --check             check the browse fields only
 
 Filled rows stay on the Sheet as the record of what was read. A later pass adds
 its rows below the last pass (decision D-BRW-02).
 
 Each open item ("waiting ...") needs a "browse" field with priority, status,
-read, start (Markdown links) and needed. The style check refuses em-dashes,
+read, start (Markdown links), needed and tried. "tried" fills column M, Tried
+before: who already tried the page, when, and what happened, so a later pass
+does not repeat a try that failed the same way (REQ-032). An open item that
+needs no browser (the Desk's own machine can fetch it later) carries
+"browse_skip" with the reason instead. The style check refuses em-dashes,
 en-dashes and semicolons, because the owner bans them.
 """
 import json, pathlib, re, sys
@@ -24,7 +29,7 @@ SHEET_URL = "https://claude.ai/artifact/RbbJ9XQtpWB4H4RxRHN2KF"
 NOTE = ("Pages the Desk's machine cannot open. Read each one in your own browser and fill the yellow cells: "
         "Status, Figures, Quote, Page address, Page date, Read at and Notes. The rules are on the sheet How to fill this in.")
 HEADER = ["ID", "Priority", "Status", "What to read", "Start page", "Needed for",
-          "Figures", "Quote", "Page address", "Page date", "Read at", "Notes"]
+          "Figures", "Quote", "Page address", "Page date", "Read at", "Notes", "Tried before"]
 STATUS = [("Open", "gray"), ("Done", "green"), ("Could not open", "red"),
           ("Not public", "orange"), ("Not out yet", "blue")]
 RULES = [
@@ -44,13 +49,14 @@ RULES = [
     "12. When you finish, tell the owner: The browse list is filled. Claude Code then reads this Sheet, stores it word for word in the Desk's Vault, closes the items it settles and scores any prediction they decide.",
     "13. Plain English. No em-dashes and no semicolons. This is research, not financial advice.",
     "14. Second pass (from 25 December 2026): rows 4 to 18 are done and already read by the Desk. Work only the rows from row 20 down. For BLK-030, look for a news report or a free IEA page that quotes the December report's figure for the first quarter of 2027.",
+    "15. Third pass (from 30 December 2026): work rows 20 to 23 (pass 2, never worked) and rows 25 to 40 (pass 3). Column M, Tried before, says who already tried each page, when, and what happened. Read it before you open a page, and do not repeat a try that failed the same way. Do not open the SEC's filing pages (EDGAR) unless the owner says so. If a page fails, set Status to Could not open and say what happened in Notes. The Desk then adds it to Tried before.",
 ]
 LINK = re.compile(r"\[[^\]]+\]\((https?://[^)\s]+)\)")
 
 
 def load(root):
     rows = [json.loads(l) for l in (root / "vault" / "blocked.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
-    return [r for r in rows if r["status"].startswith("waiting")]
+    return [r for r in rows if r["status"].startswith("waiting") and not r.get("browse_skip")]
 
 
 def check(items):
@@ -60,11 +66,11 @@ def check(items):
         if not b:
             bad.append(f"{r['id']}: open but has no browse field")
             continue
-        for k in ("priority", "status", "read", "start", "needed"):
+        for k in ("priority", "status", "read", "start", "needed", "tried"):
             if not b.get(k):
                 bad.append(f"{r['id']}: browse.{k} is empty")
         for k, v in b.items():
-            if re.search("[\u2013\u2014;]", v):
+            if isinstance(v, str) and re.search("[\u2013\u2014;]", v):
                 bad.append(f"{r['id']}: browse.{k} has a dash or a semicolon")
         if not LINK.search(b.get("start", "")):
             bad.append(f"{r['id']}: browse.start has no Markdown link")
@@ -79,7 +85,8 @@ def check(items):
 def cells(items, first_row=4):
     items = sorted(items, key=lambda r: (r["browse"]["priority"], r["id"]))
     rows = [[r["id"], r["browse"]["priority"], r["browse"]["status"], r["browse"]["read"],
-             {"markdown": r["browse"]["start"]}, r["browse"]["needed"], None, None, None, None, None, None]
+             {"markdown": r["browse"]["start"]}, r["browse"]["needed"], None, None, None, None, None, None,
+             r["browse"]["tried"]]
             for r in items]
     return {"sheet_url": SHEET_URL, "note": NOTE, "header": HEADER, "rows": rows,
             "first_row": first_row, "last_row": first_row - 1 + len(rows),
@@ -98,6 +105,9 @@ def main():
         print(f"browse list: {len(items)} open items, all with browse fields, style clean")
         return
     first = int(sys.argv[sys.argv.index("--first-row") + 1]) if "--first-row" in sys.argv else 4
+    if "--pass" in sys.argv:
+        n = int(sys.argv[sys.argv.index("--pass") + 1])
+        items = [r for r in items if r["browse"].get("pass") == n]
     print(json.dumps(cells(items, first), ensure_ascii=False, indent=1))
 
 

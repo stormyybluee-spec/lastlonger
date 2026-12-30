@@ -1,0 +1,115 @@
+{
+ "round": 35,
+ "request": "REQ-032",
+ "started": "2026-12-30T15:56:01Z",
+ "gate": "required",
+ "search_budget": 120,
+ "local_languages": [
+  "ja",
+  "zh"
+ ],
+ "resolution_pass": "30 December 2026: tools/early_yes.py read 160 open predictions (including this round's 21), 75 with keyword leads, 24 with leads in this round's files. Each of those 24 leads was read: all are word matches or point the same way as their prediction, and none settles one before its date. P34-04 (bitcoin below 40,000 before 1 January 2027) heads to NO: bitcoin closed at 47,982 dollars on 29 December and Kalshi priced the event at about 1 (R35G-08). It is scored on its date with the other items due 31 December, on 1 January 2027.",
+ "tier": "full",
+ "waivers": [],
+ "ended": "2026-12-30T20:01:29Z",
+ "disagree_none_found": "Only one of the 21 predictions has a live market on the same event: P35-17, where Polymarket prices a CoreWeave default before 2028 at 18.5 against the Desk's 13, a gap of 5.5. The other markets read on 30 December 2026 price different events (a US bank failure of any size by 31 January 2027, a US yen intervention announcement by 31 December 2026, Bitcoin below 40,000 by 1 January 2027, a debt limit law by set dates), so no second reasoned gap of 10 points exists.",
+ "measured": {
+  "at": "2026-12-30T20:06:37Z",
+  "window": [
+   "2026-12-30T15:56:01Z",
+   "2026-12-30T20:01:29Z"
+  ],
+  "searches": 94,
+  "operators": 28,
+  "disconfirming": 15,
+  "non_english": 8,
+  "primary": 17,
+  "reached": 23,
+  "helpers": [
+   {
+    "agent": "Creative seat C1 for Round 35",
+    "same_model_as_main": true,
+    "effort": "high",
+    "steps": 25,
+    "checking": false
+   },
+   {
+    "agent": "Blind estimator C for Round 35",
+    "same_model_as_main": true,
+    "effort": "high",
+    "steps": 47,
+    "checking": true
+   },
+   {
+    "agent": "Blind estimator A for Round 35",
+    "same_model_as_main": true,
+    "effort": "high",
+    "steps": 38,
+    "checking": true
+   },
+   {
+    "agent": "Blind estimator B for Round 35",
+    "same_model_as_main": true,
+    "effort": "high",
+    "steps": 39,
+    "checking": true
+   }
+  ],
+  "effort": [
+   {
+    "main": {
+     "steps": 296,
+     "out": 578879,
+     "thinking": 325300,
+     "in": 606,
+     "read": 78361375,
+     "w1h": 1988002,
+     "w5m": 0,
+     "think_ms": 2900523,
+     "units": 2157815,
+     "by_effort": {
+      "max": 296
+     },
+     "model": "A"
+    },
+    "helpers": {
+     "steps": 149,
+     "out": 192723,
+     "thinking": 92363,
+     "in": 308,
+     "read": 15213296,
+     "w1h": 0,
+     "w5m": 779026,
+     "think_ms": 880755,
+     "units": 539674,
+     "agents": 4,
+     "by_effort": {
+      "high": 149
+     }
+    },
+    "usd": {
+     "main": 43.2,
+     "helpers_upper_bound": 10.8
+    },
+    "shares_pct": {
+     "writing": 29,
+     "re_reading": 35,
+     "cache_writes_1h": 29,
+     "cache_writes_5m": 7,
+     "fresh_input": 0
+    }
+   }
+  ],
+  "effort_lines": [
+   "Effort: main loop max on 296 steps (thinking 9.8 s a step, 56% of 0.58M written tokens were thinking), 4 helpers (4 on the main loop's model, 3 in checking seats). Token cost about 54 dollars at the main model's list rate: writing 29%, re-reading the conversation 35%, cache writes 36%."
+  ]
+ },
+ "gate_result": {
+  "at": "2026-12-30T20:06:37Z",
+  "mode": "required",
+  "passed": 29,
+  "failed": [],
+  "waived": [],
+  "not_applicable": []
+ }
+}

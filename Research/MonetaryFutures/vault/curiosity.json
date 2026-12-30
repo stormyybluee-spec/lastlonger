@@ -455,6 +455,176 @@
      ]
     }
    ]
+  },
+  {
+   "id": "RUN-2026-12-30-R35",
+   "round": 35,
+   "date": "2026-12-30",
+   "by": "The orchestrator, playing the curiosity seat in the main loop at the highest effort, with no helpers",
+   "checkpoints": [
+    {
+     "at": "2026-12-30T17:04:05Z",
+     "stage": "After the court and pass C2, before the cards (tools/curiosity_watch.py --round 35)",
+     "candidates_seen": 160,
+     "top": [
+      {
+       "key": "P33-07",
+       "score": 2,
+       "signals": [
+        "SURPRISE 2"
+       ]
+      },
+      {
+       "key": "P28-01",
+       "score": 1,
+       "signals": [
+        "SURPRISE 1"
+       ]
+      },
+      {
+       "key": "P35-05",
+       "score": 1,
+       "signals": [
+        "SURPRISE 1"
+       ]
+      },
+      {
+       "key": "P35-07",
+       "score": 1,
+       "signals": [
+        "SURPRISE 1"
+       ]
+      },
+      {
+       "key": "P35-18",
+       "score": 0,
+       "signals": [],
+       "seat_score": 2,
+       "seat_signals": [
+        "GAP 1",
+        "FRAGILE 1"
+       ]
+      }
+     ],
+     "woke": [],
+     "not_woken": [
+      {
+       "key": "P33-07",
+       "why": "Score 2, a blind gap only (27 against 45). The ECB's accounts for 2026 come in late February, and the item is not part of this round."
+      },
+      {
+       "key": "P28-01",
+       "why": "Score 1. Already judged in the pilot: the blind number used the wrong measure of room under the debt limit. Round 35 read the limit again (R35B-03), with no change."
+      },
+      {
+       "key": "P35-05",
+       "why": "Score 1. The gap comes from the court's own update after pass C2 (21 to 16), which rests on FRED's split of the Fed's repo by collateral (R35B-13). The January data will test it, and no probe can learn more sooner."
+      },
+      {
+       "key": "P35-07",
+       "why": "Score 1. The Desk sits above the blind pool on purpose: the Ministry's full table shows 37 percent of comparable windows reached the level (R35C-13)."
+      },
+      {
+       "key": "bridge: Financial Futures",
+       "why": "Not a real bridge. It is the name of a CFTC report (Traders in Financial Futures) cited in two lanes, not a shared mechanism, actor or figure. No points."
+      },
+      {
+       "key": "P35-18",
+       "why": "Seat score 2, below the wake score of 3. GAP 1: the saved Polymarket record (poly_coreweave.json) shows both NVIDIA downgrade markets resolved Yes, which points to a rating action the Desk had not read. FRAGILE 1: the floor reading in R35F-08 rests on one market. An unread record with no other strong signal is the collection manager's work, so it was routed."
+      }
+     ],
+     "routed": [
+      {
+       "key": "P35-18",
+       "record": "The rating action behind Polymarket's resolved NVIDIA downgrade markets, and any credit support NVIDIA gives AI computing borrowers",
+       "when": "now, by search",
+       "why": "It bears on leg (b) of the FL-06 break and on the floor reading of the default markets"
+      },
+      {
+       "key": "P35-17",
+       "record": "CoreWeave's quarterly filing table of debt payments by facility",
+       "when": "browse list, before its next quarterly report",
+       "why": "The filing service asks automated clients for contact details, so the browsing chat reads it (CR-35-46)"
+      },
+      {
+       "key": "FL-06",
+       "record": "Which data center and AI computing borrowers owe 5 billion dollars or more (dig item D-06-05)",
+       "when": "next Standard run on FL-06",
+       "why": "Needed to price leg (b) of the break against the default markets (tail gap 2)"
+      }
+     ]
+    },
+    {
+     "at": "2026-12-30T19:43:29Z",
+     "stage": "Round end, after the routed NVIDIA record was read, before the gate",
+     "candidates_seen": 160,
+     "top": [
+      {
+       "key": "P33-07",
+       "score": 2,
+       "signals": [
+        "SURPRISE 2"
+       ]
+      },
+      {
+       "key": "P28-01",
+       "score": 1,
+       "signals": [
+        "SURPRISE 1"
+       ]
+      },
+      {
+       "key": "P35-05",
+       "score": 1,
+       "signals": [
+        "SURPRISE 1"
+       ]
+      },
+      {
+       "key": "P35-07",
+       "score": 1,
+       "signals": [
+        "SURPRISE 1"
+       ]
+      },
+      {
+       "key": "P35-18",
+       "score": 0,
+       "signals": [],
+       "seat_score": 0,
+       "seat_signals": []
+      }
+     ],
+     "woke": [],
+     "not_woken": [
+      {
+       "key": "P33-07",
+       "why": "Score 2, a blind gap only (27 against 45). The ECB's accounts for 2026 come in late February, and the item is not part of this round."
+      },
+      {
+       "key": "P28-01",
+       "why": "Score 1. Already judged in the pilot: the blind number used the wrong measure of room under the debt limit. Round 35 read the limit again (R35B-03), with no change."
+      },
+      {
+       "key": "P35-05",
+       "why": "Score 1. The gap comes from the court's own update after pass C2 (21 to 16), which rests on FRED's split of the Fed's repo by collateral (R35B-13). The January data will test it, and no probe can learn more sooner."
+      },
+      {
+       "key": "P35-07",
+       "why": "Score 1. The Desk sits above the blind pool on purpose: the Ministry's full table shows 37 percent of comparable windows reached the level (R35C-13)."
+      },
+      {
+       "key": "bridge: Financial Futures",
+       "why": "Not a real bridge. It is the name of a CFTC report (Traders in Financial Futures) cited in two lanes, not a shared mechanism, actor or figure. No points."
+      },
+      {
+       "key": "P35-18",
+       "why": "The routed record was read by search: S&P cut NVIDIA to AA- with a negative outlook on 22 December 2026 for governance reasons (R35F-09), its maximum guarantees reached 118 billion dollars in October, mostly for one campus, and its promise to rent CoreWeave's unused capacity is capped at 6.3 billion (R35F-10). Filed as lane claims, belief notes and a card line. No Desk number moves: the cut is not about its finances, and the backstop supports CoreWeave in the near term. Seat score now 0."
+      }
+     ]
+    }
+   ],
+   "probes": []
   }
  ]
 }

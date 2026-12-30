@@ -4,7 +4,7 @@ Built 2026-12-30 from the Desk's dated records (the Plan log, the request index 
 
 ## 2027 Q1 (January to March 2027), coming next
 
-Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the quarter and not yet scored: 59.
+Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the quarter and not yet scored: 64.
 
 ### Predictions due
 
@@ -50,6 +50,7 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 | P21-02 | 2027-02-28 | 80 | BLS first estimate of the Q4 2026 nonfarm business labor share, due 2027-02-04, is below 53.5% |
 | P27-02 | 2027-02-28 | 70 | DOSM's first published full-year figure for Malaysia's 2026 primary income account shows a deficit of RM115.0 billion or more. |
 | P31-07 | 2027-02-28 | 55 | The Bank of Russia's first estimate of the 2026 balance of payments shows the financial account excluding reserve assets above USD 30 billion for the year. |
+| P35-10 | 2027-02-28 | 45 | In China's official data for January 2027, new home prices fall from the month before in 50 or more of the 70 large and midsize cities. |
 | P5-57 | 2027-02-28 | 65 | France's 2027 deficit target stays at or below 5.0% of GDP |
 | P33-08 | 2027-03-05 | 88 | The Bundesbank's result for 2026 is a loss smaller than EUR 8.6 billion, or a profit. |
 | P21-03 | 2027-03-31 | 60 | US corporate profits (BEA's standard measure, including profits earned abroad) are 14.5% of GDP or more in Q4 2026 |
@@ -68,11 +69,15 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 | P29-04 | 2027-03-31 | 90 | In the Fed's Distributional Financial Accounts for 2026 Q4, the top 1% share of US household net worth is 29.5% or less. |
 | P32-05 | 2027-03-31 | 65 | China's 10 year government bond yield is below 1.60% at the close on 31 March 2027. |
 | P32-11 | 2027-03-31 | 30 | The yuan is stronger than 6.60 per US dollar on 31 March 2027 (FRED DEXCHUS). |
+| P35-05 | 2027-03-31 | 21 | The Federal Reserve's standing repo operations take in 25 billion dollars or more of Treasury collateral on at least one day from 1 January to 31 March 2027. |
+| P35-07 | 2027-03-31 | 36 | The 30-year Japanese government bond yield closes above 4.30 percent on any business day from 4 January to 31 March 2027. |
+| P35-11 | 2027-03-31 | 40 | China's 2027 government work report sets the quota of new special local government bonds above 4.4 trillion yuan. |
+| P35-19 | 2027-03-31 | 48 | Bitcoin closes below 40,000 dollars on any day from 1 January to 31 March 2027. |
 | P5-58 | 2027-03-31 | 70 | INSEE's first estimate of the 2026 deficit is at or above 5.3% of GDP |
 
 ## 2026 Q4 (October to December 2026)
 
-Requests in: 31. Rounds and updates out: 61. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
+Requests in: 32. Rounds and updates out: 62. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
 
 ### Inputs
 
@@ -109,6 +114,7 @@ Requests in: 31. Rounds and updates out: 61. Predictions scored: 70, Brier 0.131
 | 2026-12-25 | REQ-029 | Show the handoff inside the browse list Sheet | done |
 | 2026-12-25 | REQ-030 | Read back the filled browse list and apply it | done |
 | 2026-12-27 | REQ-031 | Plan how the stack can spot a coming break early, with an expert map and a math map | waiting on owner |
+| 2026-12-30 | REQ-032 | Start Phase 7, let the math side tell the digging side what to find, and mark tried items on the browse list | done |
 
 ### Outputs
 
@@ -175,6 +181,7 @@ Requests in: 31. Rounds and updates out: 61. Predictions scored: 70, Brier 0.131
 | 2026-12-27 | Update (Plan) | Plan version 7.0, Phase 4 batch 1: the method library and the time machine test (REQ-031) | On the owner's yes, the main loop wrote the test down first, committed it, and then ran 18 methods from the math map as code on data as it was known at the time, from 1985, each against a simple benchmark. |
 | 2026-12-27 | Update (Plan) | Plan version 7.0, Phase 4 batch 2: methods for spotting breaks, in the time machine test (REQ-031) | On the owner's yes, the main loop wrote the second test down first, committed it, and then ran 12 tries of 11 methods aimed at breaks: bubble tests, bank and network stress, tipping point signals, fat tails and how deep a recession gets after a credit boom. |
 | 2026-12-30 | Update (Plan) | Plan version 7.0, Phase 5: the Fault Line seat and its first pressure scan (REQ-031) | On the owner's yes, the main loop wrote down the Fault Line seat, which turns the habits of the people who saw 2008 coming into Desk work: read the stretched debts, find the dated trigger, find who takes the loss, then compare with market prices. |
+| 2026-12-30 | Round (Desk) | Round 35: Seven fault lines, priced: the first Full round of the Fault Line seat (plan version 7.0, Phase 7, Intelligence tab, Desk) | On the owner's yes, the Desk ran Phase 7 of plan version 7.0 as Round 35, the first Full round with the Fault Line seat and the methods in use. |
 
 ### Predictions due
 

@@ -1,0 +1,104 @@
+{
+ "made": "2026-12-30",
+ "by": "blind estimator C, Round 35",
+ "lines": {
+  "FL-01": {
+   "hazards": [
+    6,
+    6,
+    6,
+    6,
+    5,
+    5,
+    5,
+    5
+   ],
+   "base_rate": "No fund of 5 billion dollars or more has suspended all repurchases in the 2026 wave of requests (they prorate at 5 percent instead), and the CCC spread has reached 18 in about 3 of the last 20 years (2008 to 2009, early 2016, March 2020, from memory of the ICE series). Starting from 13.35 on 29 December 2026, a barrier model gives 15 to 25 percent a year for the spread part.",
+   "why": "The CCC spread is 13.35 and rose from 8.4 in January 2026, the Fed raised rates in September and December 2026, and more private credit borrowers pay interest in kind. Funds avoid a full suspension because proration is allowed, so most of the risk is the spread part. Flat hazards, a bit lower in 2028 as spreads tend to fall back after peaks."
+  },
+  "FL-02": {
+   "hazards": [
+    2,
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    3
+   ],
+   "base_rate": "About 2 breaks in the last 20 years (September 2019 repo spike, March 2020 Fed coupon purchases). No note or bond auction has failed to cover in that time. Base rate about 8 to 10 percent a year.",
+   "why": "Reserve management bill purchases were halted for about four months to mid December 2026 and month end pressure is back (SOFR 13 basis points over IORB on 30 November 2026). The Fed has tools (standing repo, restarting bill purchases), so a 50 point gap or coupon purchases needs a real shock. Year end quarters carry slightly more."
+  },
+  "FL-03": {
+   "hazards": [
+    6,
+    6,
+    6,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "base_rate": "Since 1990 the yen rose 7 percent in 10 days in about 11 months, the last in August 2024. The 30 year JGB rose 0.50 in 20 days only in 2003 and May 2025. Base rate about 10 to 20 percent a year.",
+   "why": "Yen near 162 with record joint intervention in July and August 2026 and the Fed and the BOJ both raising rates. A sharp yen rebound after intervention or a carry trade unwind is the main path. 30 year JGB near 4.0 percent with fiscal worries."
+  },
+  "FL-04": {
+   "hazards": [
+    3,
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    3
+   ],
+   "base_rate": "No LGFV has defaulted on a public bond in more than ten years of the asset class. Banks of 500 billion yuan or more were rescued in 2019 (Baoshang, Jinzhou, Hengfeng) and almost none since. Base rate about 3 to 6 percent a year.",
+   "why": "Stress is rising: a Zhuhai state firm (Huafa) missed a trust payment in November 2026 and 108 bond sales were pulled, but officials have strong reasons to stop a public bond default. Q1 and Q4 hold year end and Spring Festival cash needs."
+  },
+  "FL-05": {
+   "hazards": [
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2
+   ],
+   "base_rate": "Failures of US banks of 10 billion dollars or more came in 2008 to 2009 and 2023 only, about 3 of the last 19 years. Bank CRE delinquency peaked near 8.7 percent in 2010 but is only 1.48 percent now, so part (a) is very unlikely in 2027.",
+   "why": "Seven banks failed in 2026, the largest 5.9 billion dollars on 27 November 2026. Rates rising again adds strain on office loans. Part (a) needs a doubling of the delinquency rate, so hazards rest on a large bank failure."
+  },
+  "FL-06": {
+   "hazards": [
+    10,
+    9,
+    9,
+    9,
+    8,
+    8,
+    7,
+    7
+   ],
+   "base_rate": "Nasdaq falls of 30 percent from a 12 month high happened in 2000 to 2002, 2008, and 2022, about 4 of the last 27 years. Starting 9.7 percent below the high with 22 to 31 percent volatility, a barrier model gives 19 to 36 percent within a year. No large AI computing borrower has defaulted yet.",
+   "why": "CoreWeave bonds trade at distressed levels, one neocloud paused a campus for lack of financing in December 2026, and another missed a leasing milestone. Q1 2027 is a little higher because funding stress is fresh. Hazards ease over time as the 12 month high rolls off."
+  },
+  "FL-07": {
+   "hazards": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "base_rate": "USDC closed below 0.97 once (March 2023, bank failure) in about 7 years and USDT has not on a daily close since 2018. Strategy has never deferred a preferred dividend. Base rate about 2 to 4 percent a year.",
+   "why": "Strategy holds about 4.5 to 4.8 billion dollars in cash reserves, enough for preferred dividends for years, and has no large debt maturities in 2027. Holder put dates on its convertible notes start in 2028, so 2028 quarters carry a bit more."
+  }
+ }
+}

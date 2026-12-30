@@ -1,0 +1,861 @@
+{
+ "version": 1,
+ "made": "2026-12-30",
+ "request": "REQ-032",
+ "what_this_is": "The map from the Desk's theories and tested methods to the data the diggers must collect. Each theory names the thesis it tests, the pattern in the data that would show it, the data points and where they live, the search keys and the kind of dated prediction it makes. Each line lists its thesis, the theories that apply, its dig list and its predictions. Every prediction carries the ids of the theories behind it, so tools/dig_map.py score can show which theories earn their place as predictions resolve.",
+ "statuses": {
+  "have": "collected and on record",
+  "need": "can be collected by the Desk's own tools",
+  "browse": "on the Desk browse list for the browsing chat",
+  "blocked": "refused, logged in vault/blocked.jsonl"
+ },
+ "theories": [
+  {
+   "id": "TD-01",
+   "name": "Rollover clock",
+   "idea": "Debt that must be repaid or refinanced on a date gives lenders a chance to say no. A crack becomes a break on such a date.",
+   "basis": [
+    "CASE_2008",
+    "MM-275",
+    "MM-277"
+   ],
+   "tested": "theory, checked on the 2008 case only",
+   "thesis_form": "Line X breaks near date D if the debt due then cannot be refinanced at a price the borrower can pay.",
+   "signature": "A large share of debt due within 12 months, new rates far above the old ones, more extensions and loan changes, deals pulled from the market.",
+   "data": [
+    "maturity schedules by year (company statements, the Mortgage Bankers Association survey, rating firm reports)",
+    "the old coupon against today's yield on the same kind of debt",
+    "counts of extensions, modifications and pulled deals"
+   ],
+   "keys": [
+    "\"maturity wall\" 2027 filetype:pdf",
+    "\"loans maturing in 2027\"",
+    "\"extend and pretend\" 2026",
+    "\"refinancing risk\" site:federalreserve.gov"
+   ],
+   "yields": "Dated questions on delinquency, defaults, ratings and extensions near the maturity dates."
+  },
+  {
+   "id": "TD-02",
+   "name": "Run on promises to pay",
+   "idea": "When holders can ask for cash at full value on short notice while the assets behind them are long or hard to sell, a run can start once enough holders expect others to leave.",
+   "basis": [
+    "MM-275",
+    "MM-277",
+    "L1"
+   ],
+   "tested": "theory, not yet scored by the Desk",
+   "thesis_form": "A vehicle that promises quick cash against slow assets loses holders faster once requests pass its cap.",
+   "signature": "Requests above the withdrawal cap, payouts cut to a share of requests (proration), gates, a market price below the stated value, falling supply.",
+   "data": [
+    "repurchase requests and payouts at the largest funds (fund statements)",
+    "stablecoin supply (DefiLlama)",
+    "money fund assets and bank deposits (Fed H.8)"
+   ],
+   "keys": [
+    "\"repurchase requests\" BDC \"5%\" 2027",
+    "fund \"limits withdrawals\" OR \"gated\" 2027",
+    "\"redemption queue\" private credit"
+   ],
+   "yields": "Questions on proration, suspensions and falls in supply."
+  },
+  {
+   "id": "TD-03",
+   "name": "Leverage and margin spiral",
+   "idea": "When many holders borrow against the same assets, a price fall raises margins, forces sales and lowers prices again.",
+   "basis": [
+    "CASE_2008",
+    "MM-274"
+   ],
+   "tested": "theory, checked on the 2008 case only",
+   "thesis_form": "A crowded, borrowed position breaks when funding costs jump or prices fall past the point where margins bind.",
+   "signature": "High and rising leverage, crowded futures positions, jumps in funding spreads, higher margins, forced liquidations.",
+   "data": [
+    "CFTC positions of leveraged funds (Traders in Financial Futures)",
+    "SOFR minus the rate on reserves (FRED SOFR, IORB)",
+    "use of the Fed's standing repo operations (FRED RPONTSYD)",
+    "hedge fund leverage in the Fed's stability report"
+   ],
+   "keys": [
+    "\"basis trade\" unwind 2027",
+    "\"liquidations\" bitcoin \"margin\" 2027",
+    "SOFR spike \"quarter-end\" site:newyorkfed.org"
+   ],
+   "yields": "Questions on spread spikes, facility use and price falls past a level."
+  },
+  {
+   "id": "TD-04",
+   "name": "Financial cycle",
+   "idea": "Long credit booms and property price run-ups come before banking crises and make the recessions that follow deeper.",
+   "basis": [
+    "MM-257",
+    "MM-252",
+    "MM-259",
+    "MM-253",
+    "MM-254",
+    "L3"
+   ],
+   "tested": "tested in Phase 4: MM-254 in use, the others on trial",
+   "thesis_form": "A country or sector deep in a credit boom breaks when property prices turn and debt service rises.",
+   "signature": "Credit far above its trend against output, debt service above its average, property prices high against rents and incomes, then falling.",
+   "data": [
+    "credit gaps and debt service ratios (BIS, blocked for the Desk's tools, so on the browse list)",
+    "home prices in China's 70 cities (National Bureau of Statistics)",
+    "US home prices against rents (FRED)"
+   ],
+   "keys": [
+    "\"credit-to-GDP gap\" 2026",
+    "70个大中城市 商品住宅 环比 下降",
+    "\"debt service ratio\" site:bis.org"
+   ],
+   "yields": "Questions on home price falls, delinquency and how deep a downturn gets."
+  },
+  {
+   "id": "TD-05",
+   "name": "Bubble test",
+   "idea": "A price that rises faster than any steady growth can explain may be a bubble. Tests see long run-ups well, but not the timing of the fall.",
+   "basis": [
+    "MM-248",
+    "MM-247",
+    "MM-110"
+   ],
+   "tested": "tested in Phase 4: MM-248 on trial for stocks, the others failed",
+   "thesis_form": "A market flagged as explosive falls hard within some years, so the test sets the stakes, not the date.",
+   "signature": "The bubble statistic above its critical value, prices far above their trend.",
+   "data": [
+    "daily and monthly prices (FRED NASDAQCOM, CBBTCUSD)"
+   ],
+   "keys": [
+    "\"explosive\" OR \"bubble test\" Nasdaq 2026",
+    "\"AI bubble\" myth OR \"no evidence\" 2026"
+   ],
+   "yields": "Questions on falls past a level within a window. Low weight on timing."
+  },
+  {
+   "id": "TD-06",
+   "name": "Financial conditions and recession odds",
+   "idea": "Tight financial conditions and an inverted yield curve come before recessions, and recessions break weak borrowers.",
+   "basis": [
+    "MM-263",
+    "MM-288",
+    "MM-289",
+    "MM-261",
+    "MM-265"
+   ],
+   "tested": "tested in Phase 4: MM-263 in use as a check on false alarms, the others on trial",
+   "thesis_form": "Weak borrowers break when conditions tighten and growth falls.",
+   "signature": "An inverted curve, the NFCI above zero, the excess bond premium rising, junk spreads widening.",
+   "data": [
+    "the yield curve (FRED T10Y3M)",
+    "the NFCI (FRED NFCI)",
+    "the excess bond premium (Fed csv)",
+    "junk bond spreads (FRED BAMLH0A0HYM2, BAMLH0A3HYC)"
+   ],
+   "keys": [
+    "\"excess bond premium\" site:federalreserve.gov",
+    "\"recession probability\" \"yield curve\" 2027"
+   ],
+   "yields": "Questions on spread thresholds, recession starts and stock falls."
+  },
+  {
+   "id": "TD-07",
+   "name": "Currency attack and carry unwind",
+   "idea": "When many hold the same borrowed currency position and a policy must change, a small shock can push them all to leave at once.",
+   "basis": [
+    "MM-276",
+    "L4"
+   ],
+   "tested": "theory, not yet scored by the Desk",
+   "thesis_form": "A big carry position unwinds fast when the funding currency jumps or its central bank tightens.",
+   "signature": "A wide rate gap, large short positions in the funding currency, record intervention, fast currency moves, jumps in long yields.",
+   "data": [
+    "yen per dollar (FRED DEXJPUS)",
+    "Japan's daily bond yields and auction results (Ministry of Finance)",
+    "Japan's intervention records (Ministry of Finance)",
+    "CFTC yen positions"
+   ],
+   "keys": [
+    "円キャリートレード 巻き戻し 2027",
+    "為替介入 実績 財務省",
+    "\"yen carry trade\" unwind 2027"
+   ],
+   "yields": "Questions on intervention, yen jumps and yield spikes."
+  },
+  {
+   "id": "TD-08",
+   "name": "Contagion through links",
+   "idea": "Losses spread through loans between institutions and through assets many of them hold.",
+   "basis": [
+    "MM-273",
+    "MM-274",
+    "MM-280",
+    "MM-283"
+   ],
+   "tested": "theory, with one network signal on trial (MM-280)",
+   "thesis_form": "A loss in one line spreads when banks and insurers lend to it or hold the same assets.",
+   "signature": "Bank loans to nonbank lenders, insurer holdings of private loans, bank stocks falling with the line.",
+   "data": [
+    "bank loans to nondepository financial institutions (Fed H.8)",
+    "the Fed's stability report",
+    "the FDIC's failed bank list"
+   ],
+   "keys": [
+    "\"loans to nondepository financial institutions\" H.8",
+    "\"private credit\" banks exposure site:federalreserve.gov"
+   ],
+   "yields": "Questions on bank failures and bank loan pullbacks."
+  },
+  {
+   "id": "TD-09",
+   "name": "Defaults come in clusters",
+   "idea": "One default raises the chance of more soon after, so counts of bad loans tend to rise month after month once they start.",
+   "basis": [
+    "MM-279"
+   ],
+   "tested": "theory, not yet scored by the Desk",
+   "thesis_form": "A rising count of defaults keeps rising for some months.",
+   "signature": "Rising counts of defaults, loans that stop paying interest, and delinquency month after month.",
+   "data": [
+    "Trepp's monthly delinquency report",
+    "rating firm default counts",
+    "loans not paying interest at listed funds"
+   ],
+   "keys": [
+    "\"default rate\" private credit 2026 site:fitchratings.com",
+    "\"non-accrual\" BDC 2026"
+   ],
+   "yields": "Questions on delinquency and default thresholds."
+  },
+  {
+   "id": "TD-10",
+   "name": "Sovereign funding pressure",
+   "idea": "When a government must sell more debt than buyers want at current yields, yields jump, auctions go badly and the central bank is pushed to step in. This is the S4 path.",
+   "basis": [
+    "S4",
+    "CASE_2022_GILTS"
+   ],
+   "tested": "theory and one described case",
+   "thesis_form": "A state's debt market breaks when supply outruns demand at a time it cannot delay.",
+   "signature": "Weak auctions (low bid to cover, a tail), a binding debt limit, large cash refills, long yields at records.",
+   "data": [
+    "Treasury auction results (TreasuryDirect)",
+    "the Daily Treasury Statement",
+    "Japan's auction results (Ministry of Finance)",
+    "China's special bond quotas (government work report)"
+   ],
+   "keys": [
+    "国債 入札結果 応札倍率 30年",
+    "\"auction\" \"tail\" 30-year bond 2027",
+    "专项债 额度 2027 政府工作报告"
+   ],
+   "yields": "Questions on yield thresholds, quotas and facility use."
+  },
+  {
+   "id": "TD-11",
+   "name": "Reflexivity",
+   "idea": "Beliefs change the facts they describe: a rising price lets a firm borrow more to buy more, and a falling price forces the reverse.",
+   "basis": [
+    "L5"
+   ],
+   "tested": "theory, not yet scored by the Desk",
+   "thesis_form": "A firm that borrowed against a rising asset sells or defaults when the asset falls below its cost of funding.",
+   "signature": "A market value close to or below the assets held, shares sold at a discount, debt raised to buy the same asset, circular deals between suppliers and buyers.",
+   "data": [
+    "Strategy's holdings, share count and dividends (company statements)",
+    "GPU cloud firms' debt and contracts (company statements, rating firms)"
+   ],
+   "keys": [
+    "Strategy mNAV 2027",
+    "\"vendor financing\" AI OR \"circular\" deals 2026",
+    "CoreWeave debt maturities filetype:pdf"
+   ],
+   "yields": "Questions on sales of holdings, defaults and rating cuts."
+  },
+  {
+   "id": "TD-12",
+   "name": "The money view: par and the backstop",
+   "idea": "Every promise to pay sits in a hierarchy. Something keeps it at full value, a backstop, and stress shows where that backstop is missing.",
+   "basis": [
+    "L1"
+   ],
+   "tested": "theory, not yet scored by the Desk",
+   "thesis_form": "A promise breaks from full value where no backstop stands behind it on the day it is tested.",
+   "signature": "Depegs, use of the standing repo operations and the discount window, swap lines, intervention.",
+   "data": [
+    "Fed standing repo operations (FRED RPONTSYD)",
+    "the Fed's balance sheet (H.4.1)",
+    "stablecoin prices (CoinGecko)",
+    "Japan's intervention records"
+   ],
+   "keys": [
+    "\"standing repo\" usage record 2027 site:newyorkfed.org",
+    "stablecoin depeg 2027"
+   ],
+   "yields": "Questions on facility use, depegs and intervention."
+  },
+  {
+   "id": "TD-13",
+   "name": "Ranges and tails",
+   "idea": "For a threshold on a number, use the series' own swings to give a central value, a range and the chance past the line.",
+   "basis": [
+    "MM-314",
+    "MM-315",
+    "MM-066"
+   ],
+   "tested": "tested in Phase 4 and in use",
+   "thesis_form": "Not a thesis: the tool that turns a theory into a number for a threshold question.",
+   "signature": "Not a signature: it reads the series itself.",
+   "data": [
+    "the series named in each question"
+   ],
+   "keys": [],
+   "yields": "The distribution behind every threshold question (R-DISTRIBUTION)."
+  }
+ ],
+ "scoring": [
+  {
+   "id": "MM-309",
+   "use": "proper scores for every prediction (Brier)",
+   "status": "in use"
+  },
+  {
+   "id": "MM-310",
+   "use": "calibration checks once 30 predictions resolve",
+   "status": "in use"
+  },
+  {
+   "id": "MM-290",
+   "use": "combine the blind numbers (log odds mean, factor 1 until tested on Desk blinds)",
+   "status": "in use"
+  },
+  {
+   "id": "MM-292",
+   "use": "the surprisingly popular trial: each blind estimator guesses the others' average. Logged only",
+   "status": "on trial"
+  },
+  {
+   "id": "MM-305",
+   "use": "read market prices as odds",
+   "status": "on trial"
+  }
+ ],
+ "lines": {
+  "FL-01": {
+   "thesis": "Private credit funds hold slow loans to midsize firms but promise small investors some cash each quarter. In 2026 requests passed the 5 percent cap at several of the largest funds. If defaults keep rising, the queue grows and a fund may have to stop payouts or mark its loans down, and the banks that lend to these funds feel it.",
+   "methods": [
+    "TD-02",
+    "TD-01",
+    "TD-09",
+    "TD-06",
+    "TD-08"
+   ],
+   "dig": [
+    {
+     "id": "D-01-01",
+     "what": "The spread on the lowest rated US bonds, daily",
+     "where": "FRED BAMLH0A3HYC",
+     "status": "have",
+     "for": [
+      "TD-06",
+      "TD-09"
+     ],
+     "note": "FRED now keeps three years. Longer history goes on the browse list"
+    },
+    {
+     "id": "D-01-02",
+     "what": "Repurchase requests and payouts at the largest nontraded funds, each quarter",
+     "where": "fund statements and filings",
+     "status": "browse",
+     "for": [
+      "TD-02"
+     ],
+     "note": "Q4 2026 numbers came from news (R35A-03, R35A-04, R35A-11). The final tender filings sit on the filing service, which asks for contact details, so the browsing chat reads the funds' own pages (browse list pass 3, BLK-050)"
+    },
+    {
+     "id": "D-01-03",
+     "what": "Bank loans to nondepository financial institutions, weekly",
+     "where": "Fed H.8",
+     "status": "have",
+     "for": [
+      "TD-08"
+     ],
+     "note": ""
+    },
+    {
+     "id": "D-01-04",
+     "what": "Private credit default rate, monthly",
+     "where": "rating firms",
+     "status": "need",
+     "for": [
+      "TD-09"
+     ],
+     "note": ""
+    },
+    {
+     "id": "D-01-05",
+     "what": "Listed fund prices against stated value",
+     "where": "share prices of listed BDCs",
+     "status": "browse",
+     "for": [
+      "TD-02"
+     ],
+     "note": "the price site cut off the Desk (BLK-046), so the browsing chat reads the prices (browse list pass 3)"
+    }
+   ],
+   "predictions": [
+    "P35-01",
+    "P35-02",
+    "P35-03"
+   ]
+  },
+  "FL-02": {
+   "thesis": "The Treasury market runs on borrowed money with almost no spare cash left in the Fed's reverse repo facility. When the debt limit deal comes, the Treasury refills its cash from bank reserves while hedge funds hold large borrowed Treasury trades. A jump in repo rates could force those trades to unwind.",
+   "methods": [
+    "TD-03",
+    "TD-10",
+    "TD-12"
+   ],
+   "dig": [
+    {
+     "id": "D-02-01",
+     "what": "SOFR and the rate on reserves, daily",
+     "where": "FRED SOFR, IORB",
+     "status": "have",
+     "for": [
+      "TD-03",
+      "TD-12"
+     ],
+     "note": ""
+    },
+    {
+     "id": "D-02-02",
+     "what": "Use of the Fed's standing repo operations, daily",
+     "where": "FRED RPONTSYD",
+     "status": "have",
+     "for": [
+      "TD-12"
+     ],
+     "note": ""
+    },
+    {
+     "id": "D-02-03",
+     "what": "Bank reserves and the reverse repo buffer",
+     "where": "FRED WRESBAL, RRPONTSYD",
+     "status": "have",
+     "for": [
+      "TD-12"
+     ],
+     "note": ""
+    },
+    {
+     "id": "D-02-04",
+     "what": "Treasury cash and debt under the limit",
+     "where": "Daily Treasury Statement",
+     "status": "have",
+     "for": [
+      "TD-10"
+     ],
+     "note": ""
+    },
+    {
+     "id": "D-02-05",
+     "what": "Leveraged fund positions in Treasury futures",
+     "where": "CFTC Traders in Financial Futures",
+     "status": "have",
+     "for": [
+      "TD-03"
+     ],
+     "note": ""
+    },
+    {
+     "id": "D-02-06",
+     "what": "Auction results: bid to cover and how far the high yield sat above the market",
+     "where": "TreasuryDirect",
+     "status": "have",
+     "for": [
+      "TD-10"
+     ],
+     "note": "Auction results read from the Treasury's fiscal data service for Round 35 (round35/records)"
+    },
+    {
+     "id": "D-02-07",
+     "what": "Fed repo by collateral type (Treasuries, mortgage bonds, agency debt), daily",
+     "where": "FRED RPONTSYD, RPONMBSD, RPONAGYD",
+     "for": [
+      "TD-02",
+      "TD-12"
+     ],
+     "status": "have",
+     "note": "Read in pass C2 (R35B-13). Only Treasuries count for P35-05"
+    }
+   ],
+   "predictions": [
+    "P35-04",
+    "P35-05",
+    "P35-06"
+   ]
+  },
+  "FL-03": {
+   "thesis": "Japan is raising rates from near zero while its 30-year yield sits near a record and the yen is weak enough to have drawn record intervention in 2026. Money borrowed in yen to buy assets abroad can rush home if the yen jumps or yields spike, as in August 2024.",
+   "methods": [
+    "TD-07",
+    "TD-10",
+    "TD-03",
+    "TD-12"
+   ],
+   "dig": [
+    {
+     "id": "D-03-01",
+     "what": "Japan's government bond yields, daily",
+     "where": "Ministry of Finance jgbcme",
+     "status": "have",
+     "for": [
+      "TD-10",
+      "TD-07"
+     ],
+     "note": ""
+    },
+    {
+     "id": "D-03-02",
+     "what": "Yen per dollar, daily",
+     "where": "FRED DEXJPUS",
+     "status": "have",
+     "for": [
+      "TD-07"
+     ],
+     "note": ""
+    },
+    {
+     "id": "D-03-03",
+     "what": "Intervention records, monthly and daily",
+     "where": "Ministry of Finance",
+     "status": "have",
+     "for": [
+      "TD-07",
+      "TD-12"
+     ],
+     "note": "The Ministry's full intervention table and the three latest monthly reports (round35/records, R35C-01 to R35C-03)"
+    },
+    {
+     "id": "D-03-04",
+     "what": "Bond auction results (bid to cover, tail)",
+     "where": "Ministry of Finance",
+     "status": "need",
+     "for": [
+      "TD-10"
+     ],
+     "note": ""
+    },
+    {
+     "id": "D-03-05",
+     "what": "Yen positions of leveraged funds",
+     "where": "CFTC Traders in Financial Futures",
+     "status": "need",
+     "for": [
+      "TD-03",
+      "TD-07"
+     ],
+     "note": ""
+    },
+    {
+     "id": "D-03-06",
+     "what": "Weekly flows of Japanese money into and out of foreign bonds",
+     "where": "Ministry of Finance",
+     "status": "need",
+     "for": [
+      "TD-07"
+     ],
+     "note": ""
+    }
+   ],
+   "predictions": [
+    "P35-07",
+    "P35-08",
+    "P35-09"
+   ]
+  },
+  "FL-04": {
+   "thesis": "China is moving hidden local government debt onto the state's own books while home prices still fall in most cities. The break would come if a local funding company or a big bank fails before the swap is done.",
+   "methods": [
+    "TD-04",
+    "TD-01",
+    "TD-10",
+    "TD-12"
+   ],
+   "dig": [
+    {
+     "id": "D-04-01",
+     "what": "New and second-hand home prices in 70 cities, monthly",
+     "where": "National Bureau of Statistics",
+     "status": "have",
+     "for": [
+      "TD-04"
+     ],
+     "note": ""
+    },
+    {
+     "id": "D-04-02",
+     "what": "Quota of new special local government bonds",
+     "where": "government work report",
+     "status": "have",
+     "for": [
+      "TD-10",
+      "TD-12"
+     ],
+     "note": ""
+    },
+    {
+     "id": "D-04-03",
+     "what": "Missed or extended payments by local funding companies",
+     "where": "exchange notices, rating firms",
+     "status": "need",
+     "for": [
+      "TD-01"
+     ],
+     "note": ""
+    },
+    {
+     "id": "D-04-04",
+     "what": "Progress of the hidden debt swap",
+     "where": "Ministry of Finance of China",
+     "status": "need",
+     "for": [
+      "TD-12"
+     ],
+     "note": ""
+    },
+    {
+     "id": "D-04-05",
+     "what": "Credit gap and debt service ratio for China",
+     "where": "BIS",
+     "status": "browse",
+     "for": [
+      "TD-04"
+     ],
+     "note": "the BIS data service is closed to the Desk's tools, so the browsing chat reads it (browse list pass 3, BLK-054)"
+    },
+    {
+     "id": "D-04-06",
+     "what": "The IMF's latest review of China",
+     "where": "IMF",
+     "status": "browse",
+     "for": [
+      "TD-04"
+     ],
+     "note": "the IMF site refused the Desk before (BLK-013, BLK-025), so the browsing chat reads it (browse list pass 3, BLK-053)"
+    }
+   ],
+   "predictions": [
+    "P35-10",
+    "P35-11",
+    "P35-12"
+   ]
+  },
+  "FL-05": {
+   "thesis": "Commercial property loans written when rates were low must be refinanced at higher rates. Bank delinquency has eased, but office loans in mortgage bonds are still near their worst. A wave of maturities with values below the loans could hit banks that hold many of them.",
+   "methods": [
+    "TD-01",
+    "TD-09",
+    "TD-08",
+    "TD-04"
+   ],
+   "dig": [
+    {
+     "id": "D-05-01",
+     "what": "Bank delinquency on commercial property loans, quarterly",
+     "where": "FRED DRCRELEXFACBS",
+     "status": "have",
+     "for": [
+      "TD-01"
+     ],
+     "note": ""
+    },
+    {
+     "id": "D-05-02",
+     "what": "Delinquency of office loans in mortgage bonds, monthly",
+     "where": "Trepp",
+     "status": "browse",
+     "for": [
+      "TD-09",
+      "TD-01"
+     ],
+     "note": "October and November 2026 from search results (R35E-04). The trade site refused the Desk (403), so the browsing chat reads Trepp's own report (browse list pass 3, BLK-048)"
+    },
+    {
+     "id": "D-05-03",
+     "what": "Commercial mortgages maturing in 2027 and 2028",
+     "where": "Mortgage Bankers Association",
+     "status": "browse",
+     "for": [
+      "TD-01"
+     ],
+     "note": "the full survey is sold and search showed the public note only in part, so the browsing chat reads the public note (browse list pass 3, BLK-052)"
+    },
+    {
+     "id": "D-05-04",
+     "what": "Failed banks",
+     "where": "FDIC failed bank list",
+     "status": "have",
+     "for": [
+      "TD-08"
+     ],
+     "note": "Every failure from 2000 to 2026 (round35/records, R35E-01, R35E-02, R35E-08)"
+    },
+    {
+     "id": "D-05-05",
+     "what": "FDIC failures by year with total assets, since 2000",
+     "where": "FDIC failed bank list",
+     "for": [
+      "TD-09"
+     ],
+     "status": "have",
+     "note": "Base rate for the 10 billion dollar leg (R35E-08)"
+    }
+   ],
+   "predictions": [
+    "P35-13",
+    "P35-14",
+    "P35-15"
+   ]
+  },
+  "FL-06": {
+   "thesis": "Data centers are paid for more and more with debt, much of it in special companies off the builders' books. GPU cloud firms owe billions due in 2027 while their bonds yield as much as junk. If AI revenue comes in below plan, the weakest borrowers fail and the losses reach bond funds, insurers and private credit.",
+   "methods": [
+    "TD-05",
+    "TD-11",
+    "TD-01",
+    "TD-08",
+    "TD-06"
+   ],
+   "dig": [
+    {
+     "id": "D-06-01",
+     "what": "The Nasdaq Composite, daily",
+     "where": "FRED NASDAQCOM",
+     "status": "have",
+     "for": [
+      "TD-05",
+      "TD-06"
+     ],
+     "note": ""
+    },
+    {
+     "id": "D-06-02",
+     "what": "GPU cloud firms' debt due by year, ratings and bond yields",
+     "where": "company statements, rating firms",
+     "status": "browse",
+     "for": [
+      "TD-01",
+      "TD-11"
+     ],
+     "note": "CoreWeave's 2027 payments come from a secondary reading (R35F-05). Its filing table by facility sits on the filing service, so the browsing chat reads it from the company's own pages (browse list pass 3, BLK-051)"
+    },
+    {
+     "id": "D-06-03",
+     "what": "The large cloud firms' spending plans for 2027",
+     "where": "earnings releases (late January and February 2027)",
+     "status": "need",
+     "for": [
+      "TD-11"
+     ],
+     "note": ""
+    },
+    {
+     "id": "D-06-04",
+     "what": "Debt raised through data center project companies",
+     "where": "rating firm and trade reports",
+     "status": "need",
+     "for": [
+      "TD-08"
+     ],
+     "note": ""
+    },
+    {
+     "id": "D-06-05",
+     "what": "Which data center and AI computing borrowers owe 5 billion dollars or more, and their payments due by year",
+     "where": "company statements, rating firm reports, trade reports",
+     "for": [
+      "TD-01",
+      "TD-09"
+     ],
+     "status": "need",
+     "note": "Needed to price leg (b) of the FL-06 break against the default markets (tail gap 2 in engine/faultlines/FULL_2026-12-30.json)"
+    }
+   ],
+   "predictions": [
+    "P35-16",
+    "P35-17",
+    "P35-18"
+   ]
+  },
+  "FL-07": {
+   "thesis": "The break already started inside crypto: bitcoin fell by about half from its peak. Firms that borrowed to buy bitcoin owe dividends in dollars and have begun to sell coins to pay them. The open question is whether the loss leaves crypto through stablecoins or listed firms.",
+   "methods": [
+    "TD-11",
+    "TD-03",
+    "TD-02",
+    "TD-12"
+   ],
+   "dig": [
+    {
+     "id": "D-07-01",
+     "what": "Bitcoin, daily close",
+     "where": "FRED CBBTCUSD",
+     "status": "have",
+     "for": [
+      "TD-03",
+      "TD-11"
+     ],
+     "note": ""
+    },
+    {
+     "id": "D-07-02",
+     "what": "Stablecoin supply",
+     "where": "DefiLlama",
+     "status": "have",
+     "for": [
+      "TD-02",
+      "TD-12"
+     ],
+     "note": ""
+    },
+    {
+     "id": "D-07-03",
+     "what": "Strategy's holdings, sales and preferred dividends",
+     "where": "company statements",
+     "status": "browse",
+     "for": [
+      "TD-11"
+     ],
+     "note": "Counts and sales came from news (R35G-04, R35G-12, R35G-13). The company's purchase page refused the Desk (403), so the browsing chat reads it (browse list pass 3, BLK-047)"
+    },
+    {
+     "id": "D-07-04",
+     "what": "Daily prices of USDT and USDC",
+     "where": "CoinGecko",
+     "status": "have",
+     "for": [
+      "TD-12"
+     ],
+     "note": "DefiLlama daily prices for both coins and CoinGecko's last 365 days for USDC (R35G-03, R35G-10)"
+    },
+    {
+     "id": "D-07-05",
+     "what": "Share prices of firms that hold bitcoin",
+     "where": "share price sites",
+     "status": "browse",
+     "for": [
+      "TD-11"
+     ],
+     "note": "the price site cut off the Desk (BLK-046), so the browsing chat reads the prices (browse list pass 3)"
+    }
+   ],
+   "predictions": [
+    "P35-19",
+    "P35-20",
+    "P35-21"
+   ]
+  }
+ },
+ "notes": "Theories marked theory have no scored record at the Desk yet. Their weight in the court is small until predictions tagged with them resolve. Information, not instruction."
+}
