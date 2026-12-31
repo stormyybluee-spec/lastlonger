@@ -334,8 +334,8 @@
      "date": "2026-12-31",
      "id": "REQ-034",
      "title": "Read the X evidence capture into the Desk as leads, and keep the X headline timeline apart",
-     "status": "open",
-     "landed": "In progress"
+     "status": "done",
+     "landed": "31 December 2026. The capture's 58 posts, 248 replies and 45 curiosity lines are stored word for word (SRC-034A), with private accounts not named. The 45 lines are leads in vault/leads.jsonl, never evidence (D-XEV-01, PLAN 5.10). The curiosity seat probed three (RUN-2026-12-31-X1): US debt was 40,899.0 billion dollars on 29 December, short of 41 trillion with two days left, the claim of a new quantum deadline traces to early December records that set no date, and the Fed's balance sheet is still growing. Eight Desk items touched by leads went to the collection manager. The capture's path into the Desk was corrected first (Sheet revision 30), and the prompt for the separate X headline timeline was written in the thread"
     }
    ],
    "outputs": [
@@ -966,6 +966,16 @@
      "area": "Plan",
      "title": "Browse list, passes 2 and 3 read back: 13 items closed, two corrections, pass 4 with EDGAR for one row (REQ-033)",
      "summary": "A browsing Claude chat filled passes 2 and 3 of the Desk browse list in the owner's Chrome.",
+     "round": null,
+     "link": "#plan"
+    },
+    {
+     "date": "2026-12-31",
+     "end": "2026-12-31",
+     "kind": "Update",
+     "area": "Plan",
+     "title": "X evidence read in, and a curiosity run on its leads: 45 leads queued, three probed, no number moved (REQ-034)",
+     "summary": "The owner's X evidence capture, a Sheet that a browsing Claude chat filled with 58 posts the owner sent from X, was read into the Vault.",
      "round": null,
      "link": "#plan"
     }

@@ -670,11 +670,14 @@
 {
 "id": "REQ-034",
 "type": "request",
-"text": "Read the X evidence capture into the Desk as leads, and keep the X headline timeline apart. Asks: Build a Sheet like the Desk browse list that captures the posts the owner sends from X to a chat of the owner's, with dates, times and comment sections, and a Curiosity tab that filters them by the Desk's plan (done by a separate chat on 31 December 2026) / Say whether this chat can open pages in the owner's browser, so a separate browsing chat is not needed / Check that the X evidence Sheet fits the project and correct its path into the Desk / Write a prompt for a separate Sheet: a weekly timeline of headlines from six X accounts by quarter, month and day, kept out of the Desk / Add the X evidence to the evidence stack now. Left out: ",
+"text": "Read the X evidence capture into the Desk as leads, and keep the X headline timeline apart. Asks: Build a Sheet like the Desk browse list that captures the posts the owner sends from X to a chat of the owner's, with dates, times and comment sections, and a Curiosity tab that filters them by the Desk's plan (done by a separate chat on 31 December 2026) / Say whether this chat can open pages in the owner's browser, so a separate browsing chat is not needed / Check that the X evidence Sheet fits the project and correct its path into the Desk / Write a prompt for a separate Sheet: a weekly timeline of headlines from six X accounts by quarter, month and day, kept out of the Desk / Add the X evidence to the evidence stack now. Left out: The 24 SIDE leads and the leads that touch no Desk item wait in vault/leads.jsonl / No record was found for a statement by five agencies on 30 December 2026, which a post on X names",
 "file": "vault/requests/REQ-034.md",
 "date": "2026-12-31",
-"status": "open",
-"left_out": []
+"status": "done",
+"left_out": [
+"The 24 SIDE leads and the leads that touch no Desk item wait in vault/leads.jsonl",
+"No record was found for a statement by five agencies on 30 December 2026, which a post on X names"
+]
 },
 {
 "id": "SRC-004A",
@@ -34360,6 +34363,46 @@
 "status": "claim-confirmed"
 },
 {
+"id": "S34-001",
+"type": "price",
+"text": "Total public debt outstanding 40867.3 USD billion, fix, Treasury Debt to the Penny daily, as of 2026-12-24. Read by the curiosity seat (CU-004, RUN-2026-12-31-X1) after a post on X spoke of 41 trillion (lead CQ-033). P33-01 needs 41000",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-24",
+"status": "single"
+},
+{
+"id": "S34-002",
+"type": "price",
+"text": "Total public debt outstanding 40913.9 USD billion, fix, Treasury Debt to the Penny daily, as of 2026-12-28. Read by the curiosity seat (CU-004). The highest reading to 29 Dec",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-28",
+"status": "single"
+},
+{
+"id": "S34-003",
+"type": "price",
+"text": "Total public debt outstanding 40899.0 USD billion, fix, Treasury Debt to the Penny daily, as of 2026-12-29. Read by the curiosity seat (CU-004). P33-01 needs 101.0 more over 30 and 31 Dec",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-29",
+"status": "single"
+},
+{
+"id": "S34-004",
+"type": "price",
+"text": "Fed total assets 6758063 USD million, fix, Federal Reserve H.4.1 Wednesday 23 Dec 2026, as of 2026-12-23. Up 8384 on the week and 176832 on the year. P31-04 counts from 6749679 on 16 Dec. Read by the curiosity seat (CU-006)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
+"id": "S34-005",
+"type": "price",
+"text": "Fed Treasury bills held outright 602.5 USD billion, fix, Federal Reserve H.4.1 Wednesday 23 Dec 2026, as of 2026-12-23. Up 7.2 on the week and 378.4 on the year. Read by the curiosity seat (CU-006)",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-23",
+"status": "single"
+},
+{
 "id": "round22",
 "type": "round",
 "text": "Reserved, not yet run: Level 3 chapter, the lever",
@@ -37222,9 +37265,9 @@
 {
 "id": "CQ-002",
 "type": "lead",
-"text": "Lead, not evidence (OPEN, Pipes, from EV-001 on X): A reply says Warsh has cut \"them\" since taking office while raising rates, which reads as a smaller Fed balance sheet at the same time as higher rates. Question: Is the Fed shrinking its balance sheet and raising rates at once in late 2026? If yes, that is double tightening, which the Pipes lane should show. Record to read: Fed H.4.1 weekly balance sheet. FOMC statements of 2026.",
+"text": "Lead, not evidence (OPEN, Pipes, from EV-001 on X): A reply says Warsh has cut \"them\" since taking office while raising rates, which reads as a smaller Fed balance sheet at the same time as higher rates. Question: Is the Fed shrinking its balance sheet and raising rates at once in late 2026? If yes, that is double tightening, which the Pipes lane should show. Record to read: Fed H.4.1 weekly balance sheet. FOMC statements of 2026. Probed in RUN-2026-12-31-X1 (CU-006): SIDE: the Fed's balance sheet grew in the week to 23 December 2026 (H.4.1), so the reply is not borne out",
 "file": "vault/leads.jsonl",
-"status": "queued",
+"status": "probed",
 "date": "2026-12-31",
 "url": "https://x.com/i/status/2137303778437337536"
 },
@@ -37501,9 +37544,9 @@
 {
 "id": "CQ-033",
 "type": "lead",
-"text": "Lead, not evidence (FIT candidate, Debt, from EV-040 on X): \"$41 trillion debt\": the US must choose 10% mortgage rates or a weaker dollar that ends its reserve role. Replies ask \"When will USD crash?\" and offer a third way (a national sales tax, or control of oil). Question: What is the debt today, and what do markets price for the dollar's path? This is the Desk's S1 versus S4 question, asked by the crowd. Record to read: Treasury Debt to the Penny. Dollar index futures and Kalshi or Polymarket markets on the dollar.",
+"text": "Lead, not evidence (FIT candidate, Debt, from EV-040 on X): \"$41 trillion debt\": the US must choose 10% mortgage rates or a weaker dollar that ends its reserve role. Replies ask \"When will USD crash?\" and offer a third way (a national sales tax, or control of oil). Question: What is the debt today, and what do markets price for the dollar's path? This is the Desk's S1 versus S4 question, asked by the crowd. Record to read: Treasury Debt to the Penny. Dollar index futures and Kalshi or Polymarket markets on the dollar. Probed in RUN-2026-12-31-X1 (CU-004): OPEN: total public debt was 40,899.0 billion dollars on 29 December, not yet 41 trillion. P33-01 is scored from the 30 and 31 December figures",
 "file": "vault/leads.jsonl",
-"status": "queued",
+"status": "probed",
 "date": "2026-12-31",
 "url": "https://x.com/i/status/2137799907138527370"
 },
@@ -37573,9 +37616,9 @@
 {
 "id": "CQ-041",
 "type": "lead",
-"text": "Lead, not evidence (FIT candidate, Rails, from EV-058 on X): Five US agencies issued a joint statement on post-quantum cryptography on 30 December 2026. Per posts: pairing-based crypto and DSA must move now, 256-bit curves (Bitcoin, Ed25519) must move quickly, and a reply says NIST cut the deadline so P-256 and Ed25519 are banned after 31 December 2027. Question: What must Bitcoin and Ethereum do, and by when? What should we see if they act: a BIP or EIP and its vote. This touches the Desk's neutral layer (S2). Record to read: USG Follow-Up Joint Statement on Post-Quantum Cryptography (nsa.gov). NIST IR 8547 update. Bitcoin BIPs and Ethereum EIPs on quantum migration.",
+"text": "Lead, not evidence (FIT candidate, Rails, from EV-058 on X): Five US agencies issued a joint statement on post-quantum cryptography on 30 December 2026. Per posts: pairing-based crypto and DSA must move now, 256-bit curves (Bitcoin, Ed25519) must move quickly, and a reply says NIST cut the deadline so P-256 and Ed25519 are banned after 31 December 2027. Question: What must Bitcoin and Ethereum do, and by when? What should we see if they act: a BIP or EIP and its vote. This touches the Desk's neutral layer (S2). Record to read: USG Follow-Up Joint Statement on Post-Quantum Cryptography (nsa.gov). NIST IR 8547 update. Bitcoin BIPs and Ethereum EIPs on quantum migration. Probed in RUN-2026-12-31-X1 (CU-005): SIDE: the posts' list of methods matches the NSA advisory of 3 December 2026. No record shows a statement by five agencies on 30 December or a NIST ban after 2027",
 "file": "vault/leads.jsonl",
-"status": "queued",
+"status": "probed",
 "date": "2026-12-31",
 "url": "https://x.com/i/status/2138503827057766700"
 },
@@ -58777,6 +58820,31 @@
 "from": "S33-009",
 "rel": "in",
 "to": "round32"
+},
+{
+"from": "S34-001",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "S34-002",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "S34-003",
+"rel": "in",
+"to": "round33"
+},
+{
+"from": "S34-004",
+"rel": "in",
+"to": "round31"
+},
+{
+"from": "S34-005",
+"rel": "in",
+"to": "round28"
 },
 {
 "from": "D-20-01",

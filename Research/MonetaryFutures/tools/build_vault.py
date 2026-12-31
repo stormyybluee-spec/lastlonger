@@ -196,11 +196,12 @@ if (V / "leads.jsonl").exists():
         if q["id"] in nodes:
             errors.append(f"lead id {q['id']} is already used by another node")
         leads.append(q)
-        node(q["id"], "lead", f"Lead, not evidence ({q['sort']}, {q['theme']}, from {q['post']} on X): {q['says']} Question: {q['question']} Record to read: {q['record']}",
+        if q["status"] == "probed" and not (q.get("run") and q.get("probe") and q.get("outcome")):
+            errors.append(f"lead {q['id']}: a probed lead names its run, probe and outcome (vault/curiosity.json)")
+        node(q["id"], "lead", f"Lead, not evidence ({q['sort']}, {q['theme']}, from {q['post']} on X): {q['says']} Question: {q['question']} Record to read: {q['record']}"
+             + (f" Probed in {q['run']} ({q['probe']}): {q['outcome']}" if q.get("probe") else ""),
              "vault/leads.jsonl", status=q["status"], date=q["added"], url=q["post_link"])
         link(q["source"], "contains", q["id"])
-        if q.get("run"):
-            link(q["id"], "probed_in", q["run"])
 
 # plan versions named by requests or decisions
 for e in edges:
@@ -271,7 +272,9 @@ L += ["", "## Leads waiting for a round (vault/leads.jsonl, PLAN 5.10)", "",
 if leads:
     waiting = [q for q in leads if q["status"] == "queued"]
     by = {k: sum(1 for q in waiting if q["sort"] == k) for k in ("FIT candidate", "OPEN", "SIDE")}
-    L.append(f"{len(leads)} leads, {len(waiting)} waiting: {by['FIT candidate']} FIT candidates (sent to the collection manager), {by['OPEN']} OPEN, {by['SIDE']} SIDE. Records the FIT candidates point to:")
+    probed = [q for q in leads if q["status"] == "probed"]
+    L.append(f"{len(leads)} leads, {len(waiting)} waiting: {by['FIT candidate']} FIT candidates (sent to the collection manager), {by['OPEN']} OPEN, {by['SIDE']} SIDE. "
+             f"{len(probed)} probed by the curiosity seat ({', '.join(q['id'] + ' in ' + q['probe'] for q in probed) or 'none'}, see vault/curiosity.json). Records the waiting FIT candidates point to:")
     L.append("")
     L += [f"- {q['id']} ({q['theme']}): {q['record']}" for q in waiting if q["sort"] == "FIT candidate"]
 else:

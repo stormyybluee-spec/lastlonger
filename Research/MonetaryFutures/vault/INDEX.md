@@ -12,13 +12,13 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 | lead | 45 |
 | plan_version | 4 |
 | prediction | 230 |
-| price | 344 |
+| price | 349 |
 | request | 34 |
 | review | 188 |
 | round | 43 |
 | rule | 50 |
 | source | 15 |
-| links | 5702 |
+| links | 5707 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
@@ -43,7 +43,7 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 
 Leads from posts on X, not evidence. Nothing here is a Desk finding. A round reads the record first, and only what the record says can enter the stack.
 
-45 leads, 45 waiting: 14 FIT candidates (sent to the collection manager), 7 OPEN, 24 SIDE. Records the FIT candidates point to:
+45 leads, 42 waiting: 12 FIT candidates (sent to the collection manager), 6 OPEN, 24 SIDE. 3 probed by the curiosity seat (CQ-002 in CU-006, CQ-033 in CU-004, CQ-041 in CU-005, see vault/curiosity.json). Records the waiting FIT candidates point to:
 
 - CQ-001 (Pipes): FRED M1SL, M2SL and GDP. Fed H.6 release note on the 2020 change. BEA nominal GDP for Q3 2026.
 - CQ-009 (Gold): A public mining cost model (for example Cambridge or MacroMicro). Daily fees, transaction count and hash rate from public chain data.
@@ -55,10 +55,8 @@ Leads from posts on X, not evidence. Nothing here is a Desk finding. A round rea
 - CQ-026 (Rails): SNB working papers page, 23 December 2026.
 - CQ-028 (Gold): RBA statement or annual report. IMF IFS gold holdings for Australia. World Gold Council central bank statistics.
 - CQ-029 (Energy): EIA weekly SPR stocks. Department of Energy sale notices. The statute that sets the floor.
-- CQ-033 (Debt): Treasury Debt to the Penny. Dollar index futures and Kalshi or Polymarket markets on the dollar.
 - CQ-038 (Pipes): FDIC Quarterly Banking Profile, Q3 2026, unrealized losses on securities.
 - CQ-039 (Debt): US Treasury daily par yield curve, 31 December 2026.
-- CQ-041 (Rails): USG Follow-Up Joint Statement on Post-Quantum Cryptography (nsa.gov). NIST IR 8547 update. Bitcoin BIPs and Ethereum EIPs on quantum migration.
 
 ## Rule-change sweep: decisions to re-check
 
@@ -141,10 +139,11 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | EPF median savings age 30 to 34 | 15572 MYR | monthly_avg | EPF member data | 2023-12-31 | single | P27-123 |
 | EPF median savings age under 25 | 3372 MYR | monthly_avg | EPF member data | 2023-12-31 | single | P27-122 |
 | Effective federal funds rate | 4.14 percent | fix | Federal Reserve Bank of New York | 2026-12-22 | single | P28-023 |
-| Fed Treasury bills held outright | 598.9 USD billion | fix | Federal Reserve H.4.1 | 2026-12-16 | single | P28-017 |
+| Fed Treasury bills held outright | 602.5 USD billion | fix | Federal Reserve H.4.1 | 2026-12-23 | single | S34-005 |
 | Fed gross Treasury bill purchases in 2026 | 372.3 USD billion | fix | New York Fed operation results | 2026-12-21 | single | P28-018 |
 | Fed overnight reverse repo (domestic ON RRP) | 0.262 USD billion | fix | Federal Reserve Bank of New York via FRED RRPONTSYD | 2026-12-22 | confirmed | P28-014 |
 | Fed reverse repo with foreign official accounts | 330.7 USD billion | fix | Federal Reserve H.4.1 | 2026-12-16 | single | P28-015 |
+| Fed total assets | 6758063 USD million | fix | Federal Reserve H.4.1 | 2026-12-23 | single | S34-004 |
 | Gold LBMA PM price | 3581.75 USD per troy ounce | fix | LBMA | 2026-12-23 | confirmed | S9-011 |
 | Gold futures | 3639.30 USD per troy ounce | intraday | COMEX | 2026-12-21 | single | P26-002 |
 | Gold spot | 3625.57 USD per troy ounce | intraday | OTC spot | 2026-12-21 | single | P26-001 |
@@ -223,7 +222,7 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | Tether US Treasury bills direct and indirect | 132.4 USD billion | assessment | Tether Q3 2026 attestation (BDO) | 2026-09-30 | single | P28-042 |
 | Tether tokens issued | 183.47 USD billion | assessment | Tether Q3 2026 attestation (BDO) | 2026-09-30 | single | P28-041 |
 | Tokenized US Treasury funds | 15.31 USD billion | fix | rwa.xyz | 2026-12-23 | single | P28-043 |
-| Total public debt outstanding | 40866.8 USD billion | fix | Treasury Debt to the Penny | 2026-12-21 | single | P28-008 |
+| Total public debt outstanding | 40899.0 USD billion | fix | Treasury Debt to the Penny | 2026-12-29 | single | S34-003 |
 | Treasury 1 month minus 3 month par yield | 68 basis points | close | US Treasury via FRED DGS1MO and DGS3MO | 2023-05-26 | single | P28-033 |
 | Treasury General Account | 924.4 USD billion | fix | Federal Reserve H.4.1 | 2026-12-16 | single | P28-011 |
 | Treasury General Account closing balance | 916.2 USD billion | fix | Treasury Daily Treasury Statement | 2026-12-21 | single | P28-009 |

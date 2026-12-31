@@ -677,8 +677,11 @@
   "rounds": [
    "page-xev"
   ],
-  "landed": "In progress",
-  "left_out": [],
-  "status": "open"
+  "landed": "31 December 2026. The capture's 58 posts, 248 replies and 45 curiosity lines are stored word for word (SRC-034A), with private accounts not named. The 45 lines are leads in vault/leads.jsonl, never evidence (D-XEV-01, PLAN 5.10). The curiosity seat probed three (RUN-2026-12-31-X1): US debt was 40,899.0 billion dollars on 29 December, short of 41 trillion with two days left, the claim of a new quantum deadline traces to early December records that set no date, and the Fed's balance sheet is still growing. Eight Desk items touched by leads went to the collection manager. The capture's path into the Desk was corrected first (Sheet revision 30), and the prompt for the separate X headline timeline was written in the thread",
+  "left_out": [
+   "The 24 SIDE leads and the leads that touch no Desk item wait in vault/leads.jsonl",
+   "No record was found for a statement by five agencies on 30 December 2026, which a post on X names"
+  ],
+  "status": "done"
  }
 ]

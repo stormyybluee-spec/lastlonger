@@ -3,7 +3,8 @@
 
 Usage: python3 -I tools/check_curiosity.py vault/curiosity.json [--round N] [--root <repo root>]
 
-The log is {"version": 1, "runs": [...]}. A run has id, round (a round number or "pilot"), date, by,
+The log is {"version": 1, "runs": [...]}. A run has id, round (a round number, "pilot", or "desk" for a
+Desk-wide run with no round open, such as one on leads from X, PLAN 8.10.5), date, by,
 checkpoints and probes.
 A checkpoint has at, stage, top (what the watch scored), woke (keys probed), and may have not_woken
 (list of {key, why}) and routed (list of {key, record, when, why}) for plain record reads sent to the
@@ -207,8 +208,8 @@ def main():
     nprobes = 0
     for r in runs:
         w = r.get("id", "?")
-        if not (isinstance(r.get("round"), int) or r.get("round") == "pilot"):
-            fails.append(f"{w}: round should be a round number or \"pilot\"")
+        if not (isinstance(r.get("round"), int) or r.get("round") in ("pilot", "desk")):
+            fails.append(f"{w}: round should be a round number, \"pilot\" or \"desk\"")
         if not is_date(r.get("date", "")):
             fails.append(f"{w}: date is missing")
         if not text(r.get("by"), 4):
