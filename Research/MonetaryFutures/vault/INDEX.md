@@ -8,16 +8,17 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 |---|---|
 | blocked_source | 54 |
 | claim | 3567 |
-| decision | 158 |
+| decision | 159 |
+| lead | 45 |
 | plan_version | 4 |
 | prediction | 230 |
 | price | 344 |
-| request | 33 |
+| request | 34 |
 | review | 188 |
-| round | 42 |
+| round | 43 |
 | rule | 50 |
-| source | 14 |
-| links | 5644 |
+| source | 15 |
+| links | 5702 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
@@ -37,6 +38,27 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 - BLK-048 (waiting on owner: Trepp's own report, and December 2026): A trade news story on Trepp's report of delinquent loans in commercial mortgage bonds for November 2026, office loans included. Ask: None needed now. The browsing chat reads Trepp's own report (browse list, pass 3)
 - BLK-050 (waiting on owner: results after the offers close. EDGAR allowed for this item only (owner, 31 Dec 2026, D-BRW-03)): Final results of the fourth quarter 2026 tender offers at large nontraded private credit funds: Blue Owl Credit Income Corp (OCIC), Blue Owl Technology Income Corp (OTIC) and Ares Strategic Income Fund (ASIF). Ask: Optional: say whether the browsing chat may open the SEC's filing pages (EDGAR) in your browser. Until then it uses the funds' own pages and press releases
 - BLK-051 (waiting on owner: the table by year in Item 2 of the same report): CoreWeave's quarterly report for the quarter ended 30 September 2026: the debt note by facility and the payments due by year. Ask: None needed now. The browsing chat reads the report from the company's own investor pages (browse list, pass 3)
+
+## Leads waiting for a round (vault/leads.jsonl, PLAN 5.10)
+
+Leads from posts on X, not evidence. Nothing here is a Desk finding. A round reads the record first, and only what the record says can enter the stack.
+
+45 leads, 45 waiting: 14 FIT candidates (sent to the collection manager), 7 OPEN, 24 SIDE. Records the FIT candidates point to:
+
+- CQ-001 (Pipes): FRED M1SL, M2SL and GDP. Fed H.6 release note on the 2020 change. BEA nominal GDP for Q3 2026.
+- CQ-009 (Gold): A public mining cost model (for example Cambridge or MacroMicro). Daily fees, transaction count and hash rate from public chain data.
+- CQ-014 (Gold): LBMA gold PM price, daily, 2026. World Gold Council central bank purchases, Q3 2026.
+- CQ-016 (Owners): National Association of Realtors, Profile of Home Buyers and Sellers 2007 and 2025.
+- CQ-018 (Rails): GENIUS Act text, the effective date section. Treasury and OCC final rules in the Federal Register.
+- CQ-022 (Machines): IREN quarterly report. CoreWeave SPV and notes offering documents. The Wells Fargo note if public.
+- CQ-024 (Owners): Full interview video or transcript (host named Sean). Musk's original statement.
+- CQ-026 (Rails): SNB working papers page, 23 December 2026.
+- CQ-028 (Gold): RBA statement or annual report. IMF IFS gold holdings for Australia. World Gold Council central bank statistics.
+- CQ-029 (Energy): EIA weekly SPR stocks. Department of Energy sale notices. The statute that sets the floor.
+- CQ-033 (Debt): Treasury Debt to the Penny. Dollar index futures and Kalshi or Polymarket markets on the dollar.
+- CQ-038 (Pipes): FDIC Quarterly Banking Profile, Q3 2026, unrealized losses on securities.
+- CQ-039 (Debt): US Treasury daily par yield curve, 31 December 2026.
+- CQ-041 (Rails): USG Follow-Up Joint Statement on Post-Quantum Cryptography (nsa.gov). NIST IR 8547 update. Bitcoin BIPs and Ethereum EIPs on quantum migration.
 
 ## Rule-change sweep: decisions to re-check
 

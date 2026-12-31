@@ -77,7 +77,7 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 
 ## 2026 Q4 (October to December 2026)
 
-Requests in: 33. Rounds and updates out: 63. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
+Requests in: 34. Rounds and updates out: 63. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
 
 ### Inputs
 
@@ -116,6 +116,7 @@ Requests in: 33. Rounds and updates out: 63. Predictions scored: 70, Brier 0.131
 | 2026-12-27 | REQ-031 | Plan how the stack can spot a coming break early, with an expert map and a math map | waiting on owner |
 | 2026-12-30 | REQ-032 | Start Phase 7, let the math side tell the digging side what to find, and mark tried items on the browse list | done |
 | 2026-12-31 | REQ-033 | Read back browse list passes 2 and 3, and explain EDGAR | done |
+| 2026-12-31 | REQ-034 | Read the X evidence capture into the Desk as leads, and keep the X headline timeline apart | open |
 
 ### Outputs
 

@@ -138,5 +138,15 @@
   "sha256_16": "cd79a1cbd3fcde07",
   "chars": 42192,
   "file": "vault/sources/SRC-033A.md"
+ },
+ {
+  "id": "SRC-034A",
+  "title": "The X evidence capture as filled by a browsing Claude chat: 58 posts the owner sent from X between 28 and 31 December 2026, 248 replies and 45 curiosity lines (leads, not evidence), with private persons and the owner's accounts not named",
+  "request": "REQ-034",
+  "received": "2026-12-31",
+  "link": "https://claude.ai/artifact/DcoV8FFSmre7gwGATNLhH7 (Sheet revision 30)",
+  "sha256_16": "e93ca8a3cab4b534",
+  "chars": 160873,
+  "file": "vault/sources/SRC-034A.md"
  }
 ]

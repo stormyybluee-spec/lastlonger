@@ -10,6 +10,7 @@ It keeps what the reading pages leave out:
   vault/decisions.jsonl           every court decision with the rules and plan version it relied on
   vault/rules.json                every rule with the version and date it began and each later change
   vault/rechecks.jsonl            re-checks done after a rule change (clears a sweep flag)
+  vault/leads.jsonl               leads from X waiting for a round to read their record (PLAN 5.10). Leads, never evidence
 This script reads those, plus claims.json and every round's prereg.json, and writes:
   vault/graph.json     nodes and typed links between them (tools/ask_vault.py reads this)
   vault/INDEX.md       counts, open carry-over items, the rule-change sweep, the price diet check, latest prices
@@ -61,6 +62,8 @@ for lid, title, rel in (("landscape-2", "Landscape version 2: the whole 2026 Q4 
 node("page-header", "round", "The six header figures at the top of the page, refreshed from the Desk's newest cards and Vault price records", "site/index.html")
 # the Desk browse list: a Sheet a browsing chat fills in with the pages the machine cannot open (REQ-028)
 node("page-browse", "round", "The Desk browse list: a Sheet that a Claude chat with a real browser fills in with the pages the Desk's machine cannot open (PLAN 8.7)", "vault/blocked.jsonl")
+# the X evidence capture: a Sheet a browsing chat fills with posts the owner sends from X. Its curiosity lines are leads (REQ-034)
+node("page-xev", "round", "The X evidence capture: a Sheet that a Claude chat with a real browser fills with posts the owner sends from X. Its curiosity lines are read in as leads, never as evidence (PLAN 5.10)", "vault/leads.jsonl")
 # plan version 7.0 is proposed and not in force (REQ-031). Its phases run one at a time on the owner's yes, so their decisions name it
 node("plan-7.0", "plan_version", "Plan version 7.0, proposed and not in force: seven phases on spotting a coming break early. Phase 1, the 2008 case file, ran on the owner's yes of 27 December 2026 (REQ-031, PLAN.md round log)", "PLAN.md")
 
@@ -174,6 +177,31 @@ if (V / "blocked.jsonl").exists():
             if b.get("request"):
                 link(b["request"], "waits_on", b["id"])
 
+# leads from X (PLAN 5.10, REQ-034): questions to ask a record, never evidence. A round reads the record before anything enters the stack
+LEAD_SORTS = {"FIT candidate", "SIDE", "OPEN"}
+LEAD_STATUS = {"queued", "probed", "read", "closed"}
+LEAD_FIELDS = ("id", "post", "post_link", "signal", "says", "question", "deck", "record", "sort", "theme", "status", "route", "added", "source", "request", "decision")
+leads = []
+if (V / "leads.jsonl").exists():
+    for i, l in enumerate((V / "leads.jsonl").read_text(encoding="utf-8").splitlines(), 1):
+        if not l.strip():
+            continue
+        q = json.loads(l)
+        miss = [k for k in LEAD_FIELDS if not q.get(k)]
+        if miss:
+            errors.append(f"lead line {i} ({q.get('id', '?')}) lacks {', '.join(miss)}")
+            continue
+        if q["sort"] not in LEAD_SORTS or q["status"] not in LEAD_STATUS:
+            errors.append(f"lead {q['id']}: sort must be one of {sorted(LEAD_SORTS)} and status one of {sorted(LEAD_STATUS)}")
+        if q["id"] in nodes:
+            errors.append(f"lead id {q['id']} is already used by another node")
+        leads.append(q)
+        node(q["id"], "lead", f"Lead, not evidence ({q['sort']}, {q['theme']}, from {q['post']} on X): {q['says']} Question: {q['question']} Record to read: {q['record']}",
+             "vault/leads.jsonl", status=q["status"], date=q["added"], url=q["post_link"])
+        link(q["source"], "contains", q["id"])
+        if q.get("run"):
+            link(q["id"], "probed_in", q["run"])
+
 # plan versions named by requests or decisions
 for e in edges:
     for end in (e["from"], e["to"]):
@@ -238,6 +266,16 @@ bf = V / "blocked.jsonl"
 blocked = [json.loads(l) for l in bf.read_text(encoding="utf-8").splitlines() if l.strip()] if bf.exists() else []
 L += ["", "## Waiting on the owner: sources a tool could not open (PLAN 8.7)", ""]
 L += [f"- {b['id']} ({b['status']}): {b['what']}. Ask: {b['ask_owner']}" for b in blocked if b["status"].startswith("waiting")] or ["None."]
+L += ["", "## Leads waiting for a round (vault/leads.jsonl, PLAN 5.10)", "",
+      "Leads from posts on X, not evidence. Nothing here is a Desk finding. A round reads the record first, and only what the record says can enter the stack.", ""]
+if leads:
+    waiting = [q for q in leads if q["status"] == "queued"]
+    by = {k: sum(1 for q in waiting if q["sort"] == k) for k in ("FIT candidate", "OPEN", "SIDE")}
+    L.append(f"{len(leads)} leads, {len(waiting)} waiting: {by['FIT candidate']} FIT candidates (sent to the collection manager), {by['OPEN']} OPEN, {by['SIDE']} SIDE. Records the FIT candidates point to:")
+    L.append("")
+    L += [f"- {q['id']} ({q['theme']}): {q['record']}" for q in waiting if q["sort"] == "FIT candidate"]
+else:
+    L.append("None.")
 L += ["", "## Rule-change sweep: decisions to re-check", "",
       "A flag means a rule this decision relied on has changed since, or a new rule now covers the same ground. "
       "Re-check the decision under today's rules, then add a line to vault/rechecks.jsonl to clear the flag.", ""]

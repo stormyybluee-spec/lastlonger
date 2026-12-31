@@ -662,5 +662,23 @@
    "The long-run US stock data (BLK-038) and the table by year in CoreWeave's report (BLK-051) are on pass 4"
   ],
   "status": "done"
+ },
+ {
+  "id": "REQ-034",
+  "date": "2026-12-31",
+  "title": "Read the X evidence capture into the Desk as leads, and keep the X headline timeline apart",
+  "asks": [
+   "Build a Sheet like the Desk browse list that captures the posts the owner sends from X to a chat of the owner's, with dates, times and comment sections, and a Curiosity tab that filters them by the Desk's plan (done by a separate chat on 31 December 2026)",
+   "Say whether this chat can open pages in the owner's browser, so a separate browsing chat is not needed",
+   "Check that the X evidence Sheet fits the project and correct its path into the Desk",
+   "Write a prompt for a separate Sheet: a weekly timeline of headlines from six X accounts by quarter, month and day, kept out of the Desk",
+   "Add the X evidence to the evidence stack now"
+  ],
+  "rounds": [
+   "page-xev"
+  ],
+  "landed": "In progress",
+  "left_out": [],
+  "status": "open"
  }
 ]

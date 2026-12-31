@@ -329,6 +329,13 @@
      "title": "Read back browse list passes 2 and 3, and explain EDGAR",
      "status": "done",
      "landed": "31 December 2026. The chat's 20 rows are stored word for word (SRC-033A), and rows 4 to 18 were checked unchanged against SRC-030A. 14 rows were done, 13 items closed. Corrected: Strategy sold 6,948 coins in 2026 by its own ledger, not 5,226 in July and August, and CoreWeave's own report shows about 10,572 million dollars of debt due within 12 months of 30 September 2026, with no table by year in its debt note. Confirmed: the SEC's 30 June 2027 repo clearing date, Trepp's 11.87 percent for November (trade report), the IMF's minus 21.3 percent yuan gap for 2025 and Ford's 1921 energy currency. Added: MBA maturities, the IMF and BIS figures for China, three share prices and the US credit gap for test T6 (above 10 points from 2006 Q4). Decisions D-BRW-03, D-20-04, D-35-06, D-32-07, D-34-11 and D-FL-07. Pass 4 (6 rows, 42 to 47) is on the Sheet with Block 5. EDGAR was explained in the thread, and the owner allowed it for BLK-050 only"
+    },
+    {
+     "date": "2026-12-31",
+     "id": "REQ-034",
+     "title": "Read the X evidence capture into the Desk as leads, and keep the X headline timeline apart",
+     "status": "open",
+     "landed": "In progress"
     }
    ],
    "outputs": [
