@@ -83,3 +83,7 @@ A browsing Claude chat read the blocked pages in the owner's browser. The answer
 - Q4 and the scoreboard: the video's 2.8% is right. The IMF's October 2025 table projected China's current account at 3.3% of GDP for 2025 and 2.8% for 2026 (R32A-17). One match (luxury goods) still rests on search summaries.
 - Q7: the IMF's own last estimate put the yuan 8.5% too cheap in 2024, in a range of 3.8% to 13.1% (R32C-24). The analysts' 21% is for 2025 and 2026.
 - Q10 and B4: the car cap of 1.68 million is confirmed from the Japanese foreign ministry's own file (R32C-15).
+
+## Update, 31 December 2026 (REQ-033, SRC-033A, D-32-07)
+
+- Q7: the IMF's External Sector Report 2026 puts the yuan 21.3% too cheap in 2025, in a range of 17.3% to 25.3% (R32C-25). So the analysts' 21% for 2025 matches the IMF's own estimate.

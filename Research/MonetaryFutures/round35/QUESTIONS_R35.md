@@ -132,3 +132,15 @@ Correction on P35-20 (CR-35-36): the court moved P35-20 above the blind pool bec
 - After 30 resolve, the Desk will measure resolution (target above 0.125), reliability (near 0.012), the share of calls near the edges, and false alarms per warning.
 
 Information, not instruction.
+
+## Update, 31 December 2026 (REQ-033, SRC-033A, D-35-06)
+
+A browsing Claude chat read pass 3 of the browse list in the owner's browser. The answers above are kept as written on 30 December. What changed:
+- FL-07, crypto leverage: Strategy's own ledger shows 6,948 coins sold in 2026, 6,916 of them from 30 June to 10 August, not 5,226 in July and August (R35G-04). The quarter-end count still rose, so P35-20's reasoning stands. The ledger showed 855,000 coins at its 21 December entry, and the baseline for P35-20 is fixed after Strategy's first disclosure of 2027 (R35G-14). Strategy's shares fell 59.89 percent in 52 weeks (R35G-15).
+- FL-06, the AI build-out: CoreWeave's own report shows about 10,572 million dollars of debt due within 12 months of 30 September 2026. Its debt note has no table by year, so the secondary 10.974 billion for 2027 is not confirmed (R35F-05). P35-17 stays at 13.
+- FL-05, commercial property: the trade report itself gives Trepp's office rate of 11.87 percent for November (R35E-04). MBA puts 2027 maturities at 652 billion dollars (R35E-10).
+- FL-04, China: the IMF puts the debt of financing vehicles at 50.9 percent of GDP in 2025 (R35D-11). The BIS credit gap is minus 7.685 in mid 2026, and the debt service ratio rose to 19.0 (R35D-12).
+- FL-02, Treasury plumbing: the SEC's own page keeps 30 June 2027 for repo clearing (R35B-09).
+- FL-01, private credit: OCIC's and OTIC's fourth quarter offers close on 31 December 2026 and pay on 29 January 2027 (R35A-12). Their results are on pass 4, where the owner allowed EDGAR for this row only (D-BRW-03).
+
+Information, not instruction.

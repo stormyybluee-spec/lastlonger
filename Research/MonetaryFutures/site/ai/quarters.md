@@ -1,6 +1,6 @@
 # Quarter log: what came in and what went out, by quarter
 
-Built 2026-12-30 from the Desk's dated records (the Plan log, the request index and the scored predictions). Web page: https://neetmonetary.netlify.app/#quarter . Owner requests are listed by title only.
+Built 2026-12-31 from the Desk's dated records (the Plan log, the request index and the scored predictions). Web page: https://neetmonetary.netlify.app/#quarter . Owner requests are listed by title only.
 
 ## 2027 Q1 (January to March 2027), coming next
 
@@ -77,7 +77,7 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 
 ## 2026 Q4 (October to December 2026)
 
-Requests in: 32. Rounds and updates out: 62. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
+Requests in: 33. Rounds and updates out: 63. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
 
 ### Inputs
 
@@ -115,6 +115,7 @@ Requests in: 32. Rounds and updates out: 62. Predictions scored: 70, Brier 0.131
 | 2026-12-25 | REQ-030 | Read back the filled browse list and apply it | done |
 | 2026-12-27 | REQ-031 | Plan how the stack can spot a coming break early, with an expert map and a math map | waiting on owner |
 | 2026-12-30 | REQ-032 | Start Phase 7, let the math side tell the digging side what to find, and mark tried items on the browse list | done |
+| 2026-12-31 | REQ-033 | Read back browse list passes 2 and 3, and explain EDGAR | done |
 
 ### Outputs
 
@@ -182,6 +183,7 @@ Requests in: 32. Rounds and updates out: 62. Predictions scored: 70, Brier 0.131
 | 2026-12-27 | Update (Plan) | Plan version 7.0, Phase 4 batch 2: methods for spotting breaks, in the time machine test (REQ-031) | On the owner's yes, the main loop wrote the second test down first, committed it, and then ran 12 tries of 11 methods aimed at breaks: bubble tests, bank and network stress, tipping point signals, fat tails and how deep a recession gets after a credit boom. |
 | 2026-12-30 | Update (Plan) | Plan version 7.0, Phase 5: the Fault Line seat and its first pressure scan (REQ-031) | On the owner's yes, the main loop wrote down the Fault Line seat, which turns the habits of the people who saw 2008 coming into Desk work: read the stretched debts, find the dated trigger, find who takes the loss, then compare with market prices. |
 | 2026-12-30 | Round (Desk) | Round 35: Seven fault lines, priced: the first Full round of the Fault Line seat (plan version 7.0, Phase 7, Intelligence tab, Desk) | On the owner's yes, the Desk ran Phase 7 of plan version 7.0 as Round 35, the first Full round with the Fault Line seat and the methods in use. |
+| 2026-12-31 | Update (Plan) | Browse list, passes 2 and 3 read back: 13 items closed, two corrections, pass 4 with EDGAR for one row (REQ-033) | A browsing Claude chat filled passes 2 and 3 of the Desk browse list in the owner's Chrome. |
 
 ### Predictions due
 

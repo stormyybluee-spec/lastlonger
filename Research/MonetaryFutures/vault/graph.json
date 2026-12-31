@@ -1,5 +1,5 @@
 {
-"built": "2026-12-30",
+"built": "2026-12-31",
 "nodes": [
 {
 "id": "round0",
@@ -648,6 +648,20 @@
 ]
 },
 {
+"id": "REQ-033",
+"type": "request",
+"text": "Read back browse list passes 2 and 3, and explain EDGAR. Asks: Check the Desk browse list that the browsing chat filled in the owner's Chrome (passes 2 and 3), and apply it to the Desk as Block 2 of the handoff describes / Explain what EDGAR is / Decide on the card: the browsing chat may use EDGAR for BLK-050 only. Left out: P20-20 is not scored: no source shows the IEA's 1Q27 figure, and it is void on 31 January 2027 unless one does (D-20-04) / P35-20's baseline waits for Strategy's first disclosure of 2027 (BLK-047, pass 4) / The FDIC and Bank of England warnings (BLK-041, BLK-042) wait for the private expert map file, which is kept outside git / The long-run US stock data (BLK-038) and the table by year in CoreWeave's report (BLK-051) are on pass 4",
+"file": "vault/requests/REQ-033.md",
+"date": "2026-12-31",
+"status": "done",
+"left_out": [
+"P20-20 is not scored: no source shows the IEA's 1Q27 figure, and it is void on 31 January 2027 unless one does (D-20-04)",
+"P35-20's baseline waits for Strategy's first disclosure of 2027 (BLK-047, pass 4)",
+"The FDIC and Bank of England warnings (BLK-041, BLK-042) wait for the private expert map file, which is kept outside git",
+"The long-run US stock data (BLK-038) and the table by year in CoreWeave's report (BLK-051) are on pass 4"
+]
+},
+{
 "id": "SRC-004A",
 "type": "source",
 "text": "YouTube video transcript, \"the real fourth sector\" https://www.youtube.com/watch?v=LMiadHKsf64&list=PLgImx0ljoCnaMY68IrUegAX7gqf0kFEsM&index=38",
@@ -737,6 +751,13 @@
 "text": "The Desk browse list as filled by a browsing Claude chat: IEA, Euroclear, Swift, Bilderberg, IMF, Japan's foreign ministry, the World Economic Forum, the Bank of Russia, EIA, the EU Council, EUR-Lex, the St. Louis Fed and loc.gov, read in the owner's browser https://claude.ai/artifact/RbbJ9XQtpWB4H4RxRHN2KF (Sheet revision 13)",
 "file": "vault/sources/SRC-030A.md",
 "date": "2026-12-25"
+},
+{
+"id": "SRC-033A",
+"type": "source",
+"text": "The Desk browse list as filled by a browsing Claude chat, passes 2 and 3: IEA, loc.gov, IMF, Strategy, Stooq, Trepp via Connect CRE, the SEC, Blue Owl, CoreWeave, MBA, BIS, the Kansas City Fed, Wiley, the FDIC and the UK Parliament, read in the owner's browser https://claude.ai/artifact/RbbJ9XQtpWB4H4RxRHN2KF (Sheet revision 20)",
+"file": "vault/sources/SRC-033A.md",
+"date": "2026-12-31"
 },
 {
 "id": "R-LADDER",
@@ -18815,10 +18836,18 @@
 {
 "id": "R32C-24",
 "type": "claim",
-"text": "The IMF's own estimate of how cheap the yuan was in 2024 (External Sector Report, July 2025, read in the owner's browser on 25 December 2026, SRC-030A): the real exchange rate gap is -8.5% at the midpoint, in a range of -3.8% to -13.1%, so the yuan was about 8.5% cheaper than the IMF's estimate of its fair value. The current account gap is 1.2% of GDP (range 0.5 to 1.8). The analysts' 21% (R32C-04) is for 2025 and 2026, when the surplus was larger. The IMF's 2026 report, on 2025, is not yet read (BLK-031)",
+"text": "The IMF's own estimate of how cheap the yuan was in 2024 (External Sector Report, July 2025, read in the owner's browser on 25 December 2026, SRC-030A): the real exchange rate gap is -8.5% at the midpoint, in a range of -3.8% to -13.1%, so the yuan was about 8.5% cheaper than the IMF's estimate of its fair value. The current account gap is 1.2% of GDP (range 0.5 to 1.8). The analysts' 21% (R32C-04) is for 2025 and 2026, when the surplus was larger. The IMF's 2026 report, on 2025, is in R32C-25",
 "file": "round32/lanes/R32C-exits.md",
 "status": "confirmed",
 "as_of": "2024"
+},
+{
+"id": "R32C-25",
+"type": "claim",
+"text": "The IMF's own estimate of how cheap the yuan was in 2025 (External Sector Report 2026, 30 July 2026, Chapter 2, China's table, read in the owner's browser on 31 December 2026, SRC-033A): staff put the real exchange rate gap at minus 17.3 to minus 25.3 percent, midpoint minus 21.3 percent, and the current account gap at 3.0 percent of GDP (range 2.4 to 3.6), with a current account of 3.8 percent of GDP. So the analysts' 21% for 2025 (R32C-04) matches the IMF's own midpoint. The real exchange rate rose 4.8 percent from July 2025 to March 2026 and was still 11.8 percent weaker than its 2021 level in March 2026",
+"file": "round32/lanes/R32C-exits.md",
+"status": "confirmed",
+"as_of": "2025"
 },
 {
 "id": "R32D-01",
@@ -19951,10 +19980,10 @@
 {
 "id": "R34C-06",
 "type": "claim",
-"text": "Henry Ford proposed an \"energy currency\" in December 1921 to replace gold, tied to power from the Muscle Shoals dam (reported in the New-York Tribune of 4 December 1921). Thomas Edison backed paying for the dam with currency instead of bonds. Ford withdrew his Muscle Shoals offer in 1924 and the currency was never issued (search results, the Library of Congress pages showed a challenge page)",
+"text": "Henry Ford proposed an \"energy currency\" to replace gold, tied to power from the Muscle Shoals dam. The New-York Tribune of 4 December 1921, page 1, read on the Library of Congress site in the owner's browser on 31 December 2026 (SRC-033A), carries the headline \"Ford Would Replace Gold With Energy Currency and Stop Wars\". In it Ford proposes that the United States issue currency of 30,000,000 dollars to pay for the dam, with \"a certain amount of energy exerted for one hour that would be equal to one dollar\" as the standard. Thomas Edison backed paying for the dam with currency instead of bonds, and Ford withdrew the Muscle Shoals offer in 1924, so the currency was never issued (these two points from search results). The quotes come from the Library's machine-read text, which has typos",
 "file": "round34/lanes/R34C-energy.md",
-"status": "plausible",
-"as_of": "2026-12-24"
+"status": "confirmed (the 1921 report), plausible (Edison, 1924)",
+"as_of": "2026-12-31"
 },
 {
 "id": "R34C-07",
@@ -20197,6 +20226,22 @@
 "as_of": "2026-12-18"
 },
 {
+"id": "R35A-12",
+"type": "claim",
+"text": "Blue Owl's OCIC and OTIC fourth quarter 2026 repurchase offers were still open when read: each began on 2 December 2026 and expires on 31 December 2026 at 7:00 PM New York time, with payment expected on 29 January 2027 and the price still to be set. Final results were not out (the funds' own offer pages, read in the owner's browser on 31 December 2026, SRC-033A)",
+"file": "round35/lanes/R35A-private-credit.md",
+"status": "confirmed",
+"as_of": "2026-12-31"
+},
+{
+"id": "R35A-13",
+"type": "claim",
+"text": "The VanEck BDC Income ETF (BIZD), a fund of business development companies, closed at 11.68 on 30 December 2026, 6.71 percent lower than 52 weeks before, against a 52-week range of 10.8928 to 12.9662 (Stooq quote page, read in the owner's browser on 31 December 2026, SRC-033A). Stooq does not say whether the range uses closes or prices during the day",
+"file": "round35/lanes/R35A-private-credit.md",
+"status": "confirmed",
+"as_of": "2026-12-30"
+},
+{
 "id": "R35B-01",
 "type": "claim",
 "text": "SOFR was 4.21 percent and the interest on reserve balances rate 4.15 percent on 29 December 2026, a gap of 6 basis points",
@@ -20263,10 +20308,10 @@
 {
 "id": "R35B-09",
 "type": "claim",
-"text": "The SEC's extension sets the compliance dates for central clearing at 31 December 2026 for eligible cash Treasury trades and 30 June 2027 for eligible repo",
+"text": "The SEC's extension sets the compliance dates for central clearing at 31 December 2026 for eligible cash Treasury trades and 30 June 2027 for eligible repo. The SEC's own page on the rules, last updated 2 December 2026 and read in the owner's browser on 31 December 2026 (SRC-033A), gives the same dates and shows no newer change",
 "file": "round35/lanes/R35B-treasury-plumbing.md",
 "status": "confirmed",
-"as_of": "2026-12-30"
+"as_of": "2026-12-31"
 },
 {
 "id": "R35B-10",
@@ -20485,6 +20530,22 @@
 "as_of": "2026-12-30"
 },
 {
+"id": "R35D-11",
+"type": "claim",
+"text": "The IMF's 2025 Article IV review of China (Country Report 2026/044, 18 February 2026, Table 2) puts the debt of local government financing vehicles at 66,282 billion yuan in 2024 (49.1 percent of GDP), 71,399 billion in 2025 (a staff estimate, 50.9 percent) and 76,673 billion in 2026 (a projection, 52.7 percent). Its augmented debt, which adds these vehicles and other off-budget funds to government debt, is 126.6 percent of GDP in 2025, and its augmented deficit is 14.3 percent of GDP in 2025 and 13.7 percent in 2027 (read in the owner's browser on 31 December 2026, SRC-033A). The browsing chat read the years from the table header and the units from the revenue line, so the Desk checks one figure against the PDF before any card leans on a single year",
+"file": "round35/lanes/R35D-china-property.md",
+"status": "confirmed (table values), plausible (the year and unit reading)",
+"as_of": "2025"
+},
+{
+"id": "R35D-12",
+"type": "claim",
+"text": "The BIS credit to GDP gap for China's private non-financial sector was minus 7.685 points in the second quarter of 2026, the newest quarter, and below zero in every quarter from 2024 (from minus 4.491 to minus 7.727). The same sector's debt service ratio rose from 18.4 percent at the end of 2024 to 19.1 in the first quarter of 2026 and 19.0 in the second (BIS data portal, series Q.CN.P.A.C and Q.CN.P, read in the owner's browser on 31 December 2026, SRC-033A). So credit sits below its long-run trend while the cost of carrying it still creeps up",
+"file": "round35/lanes/R35D-china-property.md",
+"status": "confirmed",
+"as_of": "2026-06-30"
+},
+{
 "id": "R35E-01",
 "type": "claim",
 "text": "The FDIC lists 7 bank failures in 2026, the largest United Fidelity Bank FSB, Evansville, Indiana, on 27 November with 5,915,451 thousand dollars in assets",
@@ -20511,9 +20572,9 @@
 {
 "id": "R35E-04",
 "type": "claim",
-"text": "The office delinquency rate on commercial mortgage bonds was 12.33 percent in October 2026, the highest of any property type, and fell 46 basis points to 11.87 percent in November as cures outweighed new delinquencies, by trade reports in search results. The year of the November figure follows from the October one (12.33 minus 0.46)",
+"text": "The office delinquency rate on commercial mortgage bonds was 12.33 percent in October 2026, the highest of any property type, and fell 46 basis points to 11.87 percent in November as cures outweighed new delinquencies, by the trade report itself (Connect CRE, 2 December 2026, read in the owner's browser on 31 December 2026, SRC-033A). The overall rate fell 14 basis points to 7.73 percent, after a peak of 8.02 percent in September 2026. Trepp's own page is not yet read (BLK-048). The year of the November figure follows from the October one (12.33 minus 0.46)",
 "file": "round35/lanes/R35E-commercial-property.md",
-"status": "plausible",
+"status": "confirmed (the trade report's figures), Trepp's own page not read",
 "as_of": "2026-11-30"
 },
 {
@@ -20557,6 +20618,14 @@
 "as_of": "2026-09-30"
 },
 {
+"id": "R35E-10",
+"type": "claim",
+"text": "The Mortgage Bankers Association's survey of loan maturity volumes (released 9 February 2026, balances at 31 December 2025) puts commercial and multifamily mortgages scheduled to mature in 2026 at 875 billion dollars, 17 percent of 5.0 trillion outstanding and 9 percent less than in 2025, and in 2027 at 652 billion dollars. Banks and other depositories hold 396 billion of the 2026 maturities, 21 percent of their balance. The public note gives no bank figure for 2027, and the full survey is sold (MBA NewsLink, read in the owner's browser on 31 December 2026, SRC-033A)",
+"file": "round35/lanes/R35E-commercial-property.md",
+"status": "confirmed",
+"as_of": "2025-12-31"
+},
+{
 "id": "R35F-01",
 "type": "claim",
 "text": "The Nasdaq Composite closed at 24,936.33 on 29 December 2026. Its 12-month high was 27,599.89 on 6 October 2026 and its low after that 22,617.73 on 20 November, 18.1 percent down. 22,079.91 is 80.0 percent of the high, 11.5 percent under the last close",
@@ -20591,9 +20660,9 @@
 {
 "id": "R35F-05",
 "type": "claim",
-"text": "A secondary reading of CoreWeave's September 2026 quarterly filing puts 2027 debt repayments at 10.974 billion dollars, up from 6.184 billion in the June filing, with all covenants met at 30 September",
+"text": "CoreWeave's own report for the quarter ended 30 September 2026 (note 10, read from the company's investor pages in the owner's browser on 31 December 2026, SRC-033A) shows recourse debt of 41,600 million dollars net, of which 9,183 million is current, and non-recourse debt of 5,273 million, of which 1,389 million is current. So about 10,572 million dollars was due within 12 months of 30 September 2026. Note 10 has no table of payments by year, so a secondary reading's 10.974 billion dollars for 2027 (up from 6.184 billion in the June filing, with all covenants met at 30 September) is not confirmed. A table by year may be in Item 2 of the same report, not yet read (BLK-051)",
 "file": "round35/lanes/R35F-ai-buildout.md",
-"status": "plausible",
+"status": "confirmed (the note 10 totals), plausible (the 2027 figure)",
 "as_of": "2026-09-30"
 },
 {
@@ -20645,6 +20714,14 @@
 "as_of": "2026-12-30"
 },
 {
+"id": "R35F-12",
+"type": "claim",
+"text": "CoreWeave (CRWV) closed at 53.82 on 30 December 2026, 27.17 percent lower than 52 weeks before, against a 52-week range of 37.40 to 138.25 (Stooq quote page, read in the owner's browser on 31 December 2026, SRC-033A)",
+"file": "round35/lanes/R35F-ai-buildout.md",
+"status": "confirmed",
+"as_of": "2026-12-30"
+},
+{
 "id": "R35G-01",
 "type": "claim",
 "text": "Bitcoin closed at 47,982.14 dollars on Coinbase on 29 December 2026, against 87,696.00 on 31 December 2025, a fall of 45.3 percent. The 2026 low close was 43,023.47 on 4 December. 40,000 is 16.6 percent below the last close",
@@ -20671,10 +20748,10 @@
 {
 "id": "R35G-04",
 "type": "claim",
-"text": "Strategy sold bitcoin in 2026: 32 coins from 26 to 31 May to fund preferred dividends, about 216 million dollars of coins in early July, and 1,638 coins announced on 3 August, which left 842,138",
+"text": "Strategy sold bitcoin in 2026. Its own ledger, read in the owner's browser on 31 December 2026 (SRC-033A), shows five sales, in entries dated 1 June (32 coins), 30 June (1,363), 6 July (2,225), 3 August (1,638) and 10 August (1,690), 6,948 coins in all. News reports had 842,138 left after the 3 August sale. The figure of 5,226 coins used earlier in this round is the sum of the 30 June, 6 July and 3 August entries and leaves out the 10 August sale",
 "file": "round35/lanes/R35G-crypto-leverage.md",
-"status": "plausible",
-"as_of": "2026-08-03"
+"status": "confirmed",
+"as_of": "2026-12-31"
 },
 {
 "id": "R35G-05",
@@ -20747,6 +20824,22 @@
 "file": "round35/lanes/R35G-crypto-leverage.md",
 "status": "plausible",
 "as_of": "2026-10-04"
+},
+{
+"id": "R35G-14",
+"type": "claim",
+"text": "Strategy's ledger showed 855,000 bitcoin at its newest entry, dated 21 December 2026 (1,500 bought that week), and 672,500 at 31 December 2025. No entry dated after 21 December showed when the page was read again at about 09:00 New York time on 31 December 2026 (SRC-033A). The baseline for P35-20 is fixed only after Strategy's first disclosure of 2027 (D-35-06)",
+"file": "round35/lanes/R35G-crypto-leverage.md",
+"status": "confirmed",
+"as_of": "2026-12-21"
+},
+{
+"id": "R35G-15",
+"type": "claim",
+"text": "Strategy's shares (MSTR) closed at 62.42 on 30 December 2026, 59.89 percent lower than 52 weeks before, against a 52-week range of 51.65 to 197.00 (Stooq quote page, read in the owner's browser on 31 December 2026, SRC-033A)",
+"file": "round35/lanes/R35G-crypto-leverage.md",
+"status": "confirmed",
+"as_of": "2026-12-30"
 },
 {
 "id": "R4A-01",
@@ -34173,6 +34266,78 @@
 "status": "claim-confirmed"
 },
 {
+"id": "S33-001",
+"type": "price",
+"text": "Strategy Inc. (MSTR), share price 62.42 USD per share, close, Nasdaq (Stooq quote page) 30 Dec 2026, as of 2026-12-30. 52-week range 51.65 to 197.00, down 59.89% over 52 weeks. Read in the owner's browser on 31 Dec 2026. Source: SRC-033A",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-30",
+"status": "single"
+},
+{
+"id": "S33-002",
+"type": "price",
+"text": "VanEck BDC Income ETF (BIZD), share price 11.68 USD per share, close, NYSE Arca (Stooq quote page) 30 Dec 2026, as of 2026-12-30. 52-week range 10.8928 to 12.9662, down 6.71% over 52 weeks. Read in the owner's browser on 31 Dec 2026. Source: SRC-033A",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-30",
+"status": "single"
+},
+{
+"id": "S33-003",
+"type": "price",
+"text": "CoreWeave (CRWV), share price 53.82 USD per share, close, Nasdaq (Stooq quote page) 30 Dec 2026, as of 2026-12-30. 52-week range 37.40 to 138.25, down 27.17% over 52 weeks. Read in the owner's browser on 31 Dec 2026. Source: SRC-033A",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-12-30",
+"status": "single"
+},
+{
+"id": "S33-004",
+"type": "price",
+"text": "Trepp CMBS delinquency rate, office loans, November 2026 11.87 percent, claim, Trepp monthly CMBS delinquency report , as of 2026-11-30. Down 46 basis points. Trade report quoting Trepp. Trepp's own page not read (BLK-048). Read in the owner's browser on 31 Dec 2026. Source: SRC-033A",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-11-30",
+"status": "claim-unverified"
+},
+{
+"id": "S33-005",
+"type": "price",
+"text": "Trepp CMBS delinquency rate, all loans, November 2026 7.73 percent, claim, Trepp monthly CMBS delinquency report , as of 2026-11-30. Down 14 basis points. Peak this cycle 8.02 in September 2026. Read in the owner's browser on 31 Dec 2026. Source: SRC-033A",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-11-30",
+"status": "claim-unverified"
+},
+{
+"id": "S33-006",
+"type": "price",
+"text": "BIS credit to GDP gap, China, private non-financial sector, 2026 Q2 -7.685 percentage points of GDP, claim, BIS data portal , as of 2026-06-30. Negative in every quarter from 2024. Read in the owner's browser on 31 Dec 2026. Source: SRC-033A",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-06-30",
+"status": "claim-confirmed"
+},
+{
+"id": "S33-007",
+"type": "price",
+"text": "BIS debt service ratio, China, private non-financial sector, 2026 Q2 19.0 percent, claim, BIS data portal , as of 2026-06-30. 18.4 at end 2024, 19.1 in 2026 Q1. Read in the owner's browser on 31 Dec 2026. Source: SRC-033A",
+"file": "vault/prices/observations.csv",
+"as_of": "2026-06-30",
+"status": "claim-confirmed"
+},
+{
+"id": "S33-008",
+"type": "price",
+"text": "BIS credit to GDP gap, United States, private non-financial sector, 2006 Q4 10.108 percentage points of GDP, claim, BIS data portal , as of 2006-12-31. For test T6 of the 2008 case file. First quarter above 10. Peak 11.638 in 2007 Q3. Today's vintage, revised since 2007. Read in the owner's browser on 31 Dec 2026. Source: SRC-033A",
+"file": "vault/prices/observations.csv",
+"as_of": "2006-12-31",
+"status": "claim-confirmed"
+},
+{
+"id": "S33-009",
+"type": "price",
+"text": "IMF staff estimate of the yuan's real exchange rate gap, 2025 (External Sector Report 2026) -21.3 percent, claim, IMF External Sector Report , as of 2025-12-31. Range -17.3 to -25.3. The 2024 figure was -8.5 (S30-012). Read in the owner's browser on 31 Dec 2026. Source: SRC-033A",
+"file": "vault/prices/observations.csv",
+"as_of": "2025-12-31",
+"status": "claim-confirmed"
+},
+{
 "id": "round22",
 "type": "round",
 "text": "Reserved, not yet run: Level 3 chapter, the lever",
@@ -36536,6 +36701,54 @@
 "plan_version": "6.2"
 },
 {
+"id": "D-BRW-03",
+"type": "decision",
+"text": "Passes 2 and 3 of the Desk browse list were read back on 31 December 2026 (REQ-033, SRC-033A). Of 20 rows, 14 were done, 2 not public (BLK-030, BLK-036), 2 could not be opened (BLK-032, BLK-038) and 2 not out yet (BLK-009, BLK-050). 13 items are closed. Pass 4 adds 6 rows below the others (rows 42 to 47): Strategy's first count of 2027, Trepp's own December report, the private credit tender results, the table by year in CoreWeave's report, the long-run US stock data and China customs for December. BLK-030 is not on pass 4 because no new route is left. The owner allowed the SEC's filing pages (EDGAR) for BLK-050 only, on a decision card at 14:07 UTC on 31 December 2026. Every other row stays off EDGAR, and a new row needs the owner's yes again. Why: The chat's cells are the record of what was read, so the Desk does not write over them (D-BRW-02). Each fact enters the Desk through a lane row, a card update and a decision. The funds' final tender results are filed as amendments on the SEC's filing service, and a person's browser visiting public filings needs no contact details, so the reason the Desk's machine stays off EDGAR does not apply to the browsing chat",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-31",
+"plan_version": "6.2"
+},
+{
+"id": "D-20-04",
+"type": "decision",
+"text": "The browsing chat's second try did not find the December report's figure for the first quarter of 2027. The free pages and three news reports give only the full year (a surplus of about 2.5 million barrels a day in 2027) and the words 'surplus for both 4Q26 and 2027'. That does not show the quarter, so D-20-03 stands: P20-20 stays open and is void on 31 January 2027 unless a source shows the 1Q27 figure by then. Why: The rule names the 1Q27 balance in the December report. A surplus for the year can sit beside a near balance in its first quarter, and a news report has stocks rebuilding only from about mid-2027 (D-20-03). A Reuters story on a first-quarter surplus was about 2026, not 2027 (SRC-033A, row 20)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-31",
+"plan_version": "6.2"
+},
+{
+"id": "D-35-06",
+"type": "decision",
+"text": "Round 35 rows and cards updated from pages read in the owner's browser (SRC-033A). Corrected: Strategy sold 6,948 coins in 2026 by its own ledger, 6,916 of them from 30 June to 10 August, not 5,226 in July and August (R35G-04, card R35-7). CoreWeave's own report shows about 10,572 million dollars of debt due within 12 months of 30 September 2026, and its debt note has no table by year, so the secondary reading of 10.974 billion for 2027 is not confirmed (R35F-05, card R35-2). Confirmed: the SEC's 30 June 2027 repo clearing date (R35B-09) and Trepp's 11.87 percent for November by the trade report itself (R35E-04, card R35-5). Added: the funds' open fourth quarter offers (R35A-12), MBA maturities of 652 billion dollars in 2027 (R35E-10), the IMF's figures for China's financing vehicles (R35D-11), the BIS gap and debt service ratio for China (R35D-12, card R35-4) and three share prices (R35A-13, R35F-12, R35G-15). P35-20's baseline is not fixed yet: Strategy's ledger showed 855,000 coins at its 21 December entry, and the count for 31 December is read after Strategy's first disclosure of 2027 (BLK-047, pass 4). No registered number or belief changes. Why: The ledger entries add up to 6,948, and 5,226 is the sum of three of the four summer entries. The corrected count does not change the court's reason for P35-20, because the count at the end of September (847,666) was still above late June (847,363). CoreWeave's 10.6 billion is close to the secondary 11 billion, so P35-17 stays at 13. The registered event text of P35-17 is not edited (R-BELIEF-RECORD)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-31",
+"plan_version": "6.2"
+},
+{
+"id": "D-32-07",
+"type": "decision",
+"text": "Card R32-9 updated: the IMF's External Sector Report 2026, read in the owner's browser (SRC-033A), puts the yuan's real exchange rate gap for 2025 at minus 21.3 percent at the midpoint (range minus 17.3 to minus 25.3). So the analysts' 21 percent quoted in the video matches the IMF's own estimate, not only the analysts' reading of its model (R32C-25). Why: BLK-031 asked for this table. The IMF's 2024 estimate was minus 8.5 (R32C-24), when the surplus was much smaller",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-31",
+"plan_version": "6.2"
+},
+{
+"id": "D-34-11",
+"type": "decision",
+"text": "Card R34-9 updated: the New-York Tribune of 4 December 1921 was read on the Library of Congress site in the owner's browser (SRC-033A). It confirms that Ford proposed an energy currency to replace gold, with one hour of energy as the standard for one dollar and 30,000,000 dollars of currency to pay for the Muscle Shoals dam (R34C-06). Edison's backing and the 1924 withdrawal still rest on search results. Why: BLK-026 asked for this page. The same article carries a claim by Ford that blames a group of financiers for war. The Desk does not repeat it, by the rule on blame (R-NEUTRAL), and quotes only the currency plan",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-31",
+"plan_version": "6.2"
+},
+{
+"id": "D-FL-07",
+"type": "decision",
+"text": "The 2008 case file gains an update from pages read in the owner's browser (SRC-033A). Rajan's 2005 paper is read in the author's own words (BLK-034). Test T6 is answered from the BIS: the US credit to GDP gap first passed 10 points in 2006 Q4, about eight months before the August 2007 break, on today's revised data (BLK-035). Two dated public warnings for the private expert map are found: the FDIC chair on 6 March 2023 (about 620 billion dollars of unrealized losses, BLK-041) and the Bank of England's 2018 assessment of pension fund leverage, cited in its letter of 7 October 2022 (BLK-042). They wait for the expert map file, which is kept outside git. The screenplay is closed as not reachable (BLK-032), and Predictable Financial Crises stays DROP because only its abstract is free (BLK-036). Why: Phase 1 to 3 items that waited on a browser. The BIS series is today's vintage, so the T6 answer is not data as known in 2006 and is labelled so",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-31",
+"plan_version": "6.2"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -36740,7 +36953,7 @@
 "type": "blocked_source",
 "text": "The Library of Congress scan of the New-York Tribune of 4 December 1921 (Ford's energy currency). Search results and later retellings",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-033A). The New-York Tribune of 4 December 1921, page 1 and its continued page: Ford's energy currency, with one hour of energy as the standard for one dollar and 30,000,000 dollars of currency for the dam. Applied to R34C-06 and card R34-9 (D-34-11)",
 "url": "https://chroniclingamerica.loc.gov/lccn/sn83030214/1921-12-04/ed-1/seq-1/ocr.txt"
 },
 {
@@ -36772,7 +36985,7 @@
 "type": "blocked_source",
 "text": "The IEA Oil Market Report of December 2026: the world supply and demand balance for the first quarter of 2027. News of 11 December 2026 reports a surplus in Q4 2026 and in 2027 (2.5 mb/d), with stocks rebuilding only from around mid-2027. Not used to score P20-20, whose rule names the IEA table. The report's public pages (SRC-030A): surplus for both 4Q26 and 2027, 2027 supply 106.9 and demand 104.4 mb/d",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "waiting on the 31 January 2027 deadline (D-20-03, D-20-04)",
 "url": "https://www.iea.org/topics/oil-market-report"
 },
 {
@@ -36780,7 +36993,7 @@
 "type": "blocked_source",
 "text": "The IMF External Sector Report 2026 (July 2026), China: the current account gap and the real exchange rate gap for 2025, with their ranges. The 2025 report (on 2024) was read in the owner's browser (SRC-030A): a gap of -8.5% at the midpoint. Analysts give about 21% for 2025 (search summaries, R32C-04)",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-033A). External Sector Report 2026, China, 2025: real exchange rate gap -17.3 to -25.3 percent, midpoint -21.3, current account gap 3.0 percent of GDP. Applied to R32C-25 and card R32-9 (D-32-07)",
 "url": "https://www.imf.org/en/Publications/ESR"
 },
 {
@@ -36788,7 +37001,7 @@
 "type": "blocked_source",
 "text": "The film's screenplay as posted by the studio itself for the 2015 to 2016 awards season. The case file uses the official record instead. The inquiry report names the real people behind the film's characters, in their own words (FCIC p. 220 to 224)",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: not reachable. In the owner's browser too, the studio's link sends the tab to its home page and no PDF opens (31 Dec 2026, SRC-033A). The case file keeps using the record, not the film (D-FL-07)",
 "url": "https://www.paramountguilds.com/pdf/the-big-short.pdf"
 },
 {
@@ -36804,7 +37017,7 @@
 "type": "blocked_source",
 "text": "The 2005 Jackson Hole symposium paper Has Financial Development Made the World Riskier? (August 2005), cited by title only under decision D-FL-02. The inquiry report summarizes the paper and how it was received (FCIC p. 46)",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-033A). Kansas City Fed copy, printed pages 313 to 369: the warning of 'a greater (albeit still small) probability of a catastrophic meltdown' (p. 318). Applied to the case file update (D-FL-07)",
 "url": "https://www.kansascityfed.org/documents/3326/PDF-Rajan2005.pdf"
 },
 {
@@ -36812,7 +37025,7 @@
 "type": "blocked_source",
 "text": "The BIS credit to GDP gap for the United States, quarterly. The BIS annual reports of 2005 and 2007 describe the credit and asset price build-up in words (engine/case2008/records/INDEX.json)",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-033A). BIS data portal, United States: the credit to GDP gap first passed 10 points in 2006 Q4 (10.108) and stayed above 10 from 2007 Q2 to 2008 Q1. Today's vintage, revised since. Test T6 crossed before the 2007 break. Price row S33-008, case file update (D-FL-07)",
 "url": "https://stats.bis.org/api/v1/data/WS_CREDIT_GAP/Q.US.P.A.C/all?format=csv"
 },
 {
@@ -36820,7 +37033,7 @@
 "type": "blocked_source",
 "text": "The full text of Predictable Financial Crises (Journal of Finance, 2022), which tests whether fast credit and asset price growth predict banking crises. The abstract on a Harvard Kennedy School page: about a 40 percent chance of a crisis within three years after joint credit and asset price booms, against about 7 percent in normal times. It reports historical odds only",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: not public. Only the abstract is free on the publisher's page (31 Dec 2026, SRC-033A). The math map item stays DROP until a free copy of the full text is found (D-FL-07)",
 "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jofi.13105"
 },
 {
@@ -36860,7 +37073,7 @@
 "type": "blocked_source",
 "text": "The FDIC chair's speech of 6 March 2023 on unrealized losses at US banks, four days before the first of the 2023 bank failures. None",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-033A), at https://www.fdic.gov/news/speeches/2023/spmar0623.html because the old address gives Page not found. About 620 billion dollars of unrealized losses at year end 2022, four days before the first failure. For the private expert map, kept outside git (D-FL-07)",
 "url": "https://www.fdic.gov/news/speeches/2023/remarks-fdic-chairman-martin-j-gruenberg-institute-international-bankers"
 },
 {
@@ -36868,7 +37081,7 @@
 "type": "blocked_source",
 "text": "A UK Parliament committee page with a Bank of England letter on liability-driven investment, which may show the risk was flagged before the 2022 gilt crisis. None. The Bank of England's October 2018 policy record that opened does not mention liability-driven investment",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-033A). Bank of England letter of 7 October 2022: the FPC assessed leverage in non-bank finance, pension funds included, in 2018, with a 100 basis point shock. For the private expert map, kept outside git (D-FL-07)",
 "url": "https://committees.parliament.uk/publications/30163/documents/174845/default/"
 },
 {
@@ -36900,7 +37113,7 @@
 "type": "blocked_source",
 "text": "Stooq daily price files for three listed shares read as pressure signs: a bitcoin treasury company (MSTR), a fund of business development companies (BIZD) and an AI cloud company (CRWV). Desk cards and Polymarket prices on the same firms were used in the scan. No share price series was read",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-033A). Stooq quote pages, closes on 30 December 2026: MSTR 62.42, BIZD 11.68, CRWV 53.82, with 52-week ranges. The daily price file needs a sign-in (Access denied), so no daily series was read. Applied to R35A-13, R35F-12 and R35G-15, price rows S33-001 to S33-003",
 "url": "https://stooq.com/q/d/l/?s=mstr.us&i=d"
 },
 {
@@ -36908,7 +37121,7 @@
 "type": "blocked_source",
 "text": "Strategy's own page of bitcoin purchases and holdings, with the date and size of each purchase or sale. News reports on each weekly disclosure (R35G-04, R35G-12, R35G-13), T4",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "waiting on owner: read again after Strategy's first disclosure of 2027",
 "url": "https://www.strategy.com/purchases"
 },
 {
@@ -36916,7 +37129,7 @@
 "type": "blocked_source",
 "text": "A trade news story on Trepp's report of delinquent loans in commercial mortgage bonds for November 2026, office loans included. Search result summaries: the office rate fell 46 basis points to 11.87 percent in November (D1)",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "waiting on owner: Trepp's own report, and December 2026",
 "url": "https://www.connectcre.com/stories/cmbs-delinquencies-ease-downward-in-november-as-resolutions-predominate/"
 },
 {
@@ -36924,7 +37137,7 @@
 "type": "blocked_source",
 "text": "The SEC's page on putting central clearing of Treasury trades into effect, with the compliance dates. The Federal Register text of the extension (R35B-09, T1)",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-033A). The SEC's page, last updated 2 December 2026, keeps 31 December 2026 for cash trades and 30 June 2027 for repo, with no newer change. Applied to R35B-09 (D-35-06)",
 "url": "https://www.sec.gov/securities-topics/treasury-clearing-implementation"
 },
 {
@@ -36932,7 +37145,7 @@
 "type": "blocked_source",
 "text": "Final results of the fourth quarter 2026 tender offers at large nontraded private credit funds: Blue Owl Credit Income Corp (OCIC), Blue Owl Technology Income Corp (OTIC) and Ares Strategic Income Fund (ASIF). News and search summaries (R35A-03, R35A-04, R35A-11), T4",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "waiting on owner: results after the offers close. EDGAR allowed for this item only (owner, 31 Dec 2026, D-BRW-03)",
 "url": "https://www.blueowl.com/repurchase-offers-ocic"
 },
 {
@@ -36940,7 +37153,7 @@
 "type": "blocked_source",
 "text": "CoreWeave's quarterly report for the quarter ended 30 September 2026: the debt note by facility and the payments due by year. A secondary reading of the filing (R35F-05, T4)",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "waiting on owner: the table by year in Item 2 of the same report",
 "url": "https://www.coreweave.com/"
 },
 {
@@ -36948,7 +37161,7 @@
 "type": "blocked_source",
 "text": "The Mortgage Bankers Association's newsroom note on commercial mortgages maturing in 2027 and 2028. None yet",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-033A), from MBA NewsLink because mba.org showed a Cloudflare block. Maturities 875 billion dollars in 2026 and 652 billion in 2027. The 2027 split by lender is in the paid survey. Applied to R35E-10 and card R35-5 (D-35-06)",
 "url": "https://www.mba.org/"
 },
 {
@@ -36956,7 +37169,7 @@
 "type": "blocked_source",
 "text": "The IMF's latest Article IV review of China: its estimates of the debt of local government financing vehicles and of the augmented fiscal deficit. Official Chinese figures and news reports (R35D lane), T2 to T4",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-033A). IMF Country Report 2026/044 (2025 Article IV), Table 2: debt of financing vehicles 71,399 billion yuan in 2025 (50.9 percent of GDP), augmented deficit 14.3 percent of GDP in 2025. Applied to R35D-11 and card R35-4 (D-35-06). P33-13 and P35-12 are not settled by it",
 "url": "https://www.imf.org/en/Countries/CHN"
 },
 {
@@ -36964,7 +37177,7 @@
 "type": "blocked_source",
 "text": "The BIS credit to GDP gap and debt service ratio for China, latest quarters. None yet",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner",
+"status": "closed: read in the owner's browser (SRC-033A). BIS data portal, China private non-financial sector: credit gap -7.685 in 2026 Q2, debt service ratio 19.0. Applied to R35D-12 and card R35-4, price rows S33-006 and S33-007 (D-35-06)",
 "url": "https://www.bis.org/statistics/c_gaps.htm"
 },
 {
@@ -37171,6 +37384,26 @@
 "to": "round35"
 },
 {
+"from": "REQ-033",
+"rel": "fed",
+"to": "round20"
+},
+{
+"from": "REQ-033",
+"rel": "fed",
+"to": "round32"
+},
+{
+"from": "REQ-033",
+"rel": "fed",
+"to": "round34"
+},
+{
+"from": "REQ-033",
+"rel": "fed",
+"to": "round35"
+},
+{
 "from": "REQ-004",
 "rel": "contains",
 "to": "SRC-004A"
@@ -37234,6 +37467,11 @@
 "from": "REQ-030",
 "rel": "contains",
 "to": "SRC-030A"
+},
+{
+"from": "REQ-033",
+"rel": "contains",
+"to": "SRC-033A"
 },
 {
 "from": "L1-01",
@@ -48256,6 +48494,11 @@
 "to": "round32"
 },
 {
+"from": "R32C-25",
+"rel": "in",
+"to": "round32"
+},
+{
 "from": "R32D-01",
 "rel": "in",
 "to": "round32"
@@ -49116,6 +49359,16 @@
 "to": "round35"
 },
 {
+"from": "R35A-12",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35A-13",
+"rel": "in",
+"to": "round35"
+},
+{
 "from": "R35B-01",
 "rel": "in",
 "to": "round35"
@@ -49296,6 +49549,16 @@
 "to": "round35"
 },
 {
+"from": "R35D-11",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35D-12",
+"rel": "in",
+"to": "round35"
+},
+{
 "from": "R35E-01",
 "rel": "in",
 "to": "round35"
@@ -49337,6 +49600,11 @@
 },
 {
 "from": "R35E-09",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35E-10",
 "rel": "in",
 "to": "round35"
 },
@@ -49392,6 +49660,11 @@
 },
 {
 "from": "R35F-11",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35F-12",
 "rel": "in",
 "to": "round35"
 },
@@ -49457,6 +49730,16 @@
 },
 {
 "from": "R35G-13",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35G-14",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "R35G-15",
 "rel": "in",
 "to": "round35"
 },
@@ -58006,6 +58289,51 @@
 "to": "round34"
 },
 {
+"from": "S33-001",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "S33-002",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "S33-003",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "S33-004",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "S33-005",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "S33-006",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "S33-007",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "S33-008",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "S33-009",
+"rel": "in",
+"to": "round32"
+},
+{
 "from": "D-20-01",
 "rel": "in",
 "to": "round20"
@@ -64604,6 +64932,211 @@
 "from": "D-FL-06",
 "rel": "used",
 "to": "D-FL-05"
+},
+{
+"from": "D-BRW-03",
+"rel": "in",
+"to": "page-browse"
+},
+{
+"from": "D-BRW-03",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-BRW-03",
+"rel": "relied_on",
+"to": "R-VERBATIM"
+},
+{
+"from": "D-BRW-03",
+"rel": "used",
+"to": "REQ-033"
+},
+{
+"from": "D-BRW-03",
+"rel": "used",
+"to": "D-BRW-02"
+},
+{
+"from": "D-BRW-03",
+"rel": "used",
+"to": "BLK-050"
+},
+{
+"from": "D-20-04",
+"rel": "in",
+"to": "round20"
+},
+{
+"from": "D-20-04",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-20-04",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-20-04",
+"rel": "relied_on",
+"to": "R-DEPTH"
+},
+{
+"from": "D-20-04",
+"rel": "used",
+"to": "REQ-033"
+},
+{
+"from": "D-20-04",
+"rel": "used",
+"to": "BLK-030"
+},
+{
+"from": "D-20-04",
+"rel": "used",
+"to": "D-20-03"
+},
+{
+"from": "D-35-06",
+"rel": "in",
+"to": "round35"
+},
+{
+"from": "D-35-06",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-35-06",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-35-06",
+"rel": "relied_on",
+"to": "R-DEPTH"
+},
+{
+"from": "D-35-06",
+"rel": "relied_on",
+"to": "R-BELIEF-RECORD"
+},
+{
+"from": "D-35-06",
+"rel": "used",
+"to": "REQ-033"
+},
+{
+"from": "D-35-06",
+"rel": "used",
+"to": "P35-17"
+},
+{
+"from": "D-35-06",
+"rel": "used",
+"to": "P35-20"
+},
+{
+"from": "D-35-06",
+"rel": "used",
+"to": "round35"
+},
+{
+"from": "D-32-07",
+"rel": "in",
+"to": "round32"
+},
+{
+"from": "D-32-07",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-32-07",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-32-07",
+"rel": "relied_on",
+"to": "R-DEPTH"
+},
+{
+"from": "D-32-07",
+"rel": "used",
+"to": "REQ-033"
+},
+{
+"from": "D-32-07",
+"rel": "used",
+"to": "BLK-031"
+},
+{
+"from": "D-34-11",
+"rel": "in",
+"to": "round34"
+},
+{
+"from": "D-34-11",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-34-11",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-34-11",
+"rel": "relied_on",
+"to": "R-DEPTH"
+},
+{
+"from": "D-34-11",
+"rel": "relied_on",
+"to": "R-NEUTRAL"
+},
+{
+"from": "D-34-11",
+"rel": "used",
+"to": "REQ-033"
+},
+{
+"from": "D-34-11",
+"rel": "used",
+"to": "BLK-026"
+},
+{
+"from": "D-FL-07",
+"rel": "in",
+"to": "plan-7.0"
+},
+{
+"from": "D-FL-07",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-FL-07",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-FL-07",
+"rel": "relied_on",
+"to": "R-DEPTH"
+},
+{
+"from": "D-FL-07",
+"rel": "used",
+"to": "REQ-033"
+},
+{
+"from": "D-FL-07",
+"rel": "used",
+"to": "REQ-031"
 },
 {
 "from": "REQ-008",

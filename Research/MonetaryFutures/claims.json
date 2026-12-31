@@ -1,9 +1,9 @@
 {
- "built": "2026-12-30",
- "count": 3558,
+ "built": "2026-12-31",
+ "count": 3567,
  "by_status": {
-  "confirmed": 2001,
-  "plausible": 989,
+  "confirmed": 2011,
+  "plausible": 988,
   "speculative": 95,
   "refuted": 29,
   "unverified": 95,
@@ -24245,13 +24245,24 @@
   },
   {
    "id": "R32C-24",
-   "claim": "The IMF's own estimate of how cheap the yuan was in 2024 (External Sector Report, July 2025, read in the owner's browser on 25 December 2026, SRC-030A): the real exchange rate gap is -8.5% at the midpoint, in a range of -3.8% to -13.1%, so the yuan was about 8.5% cheaper than the IMF's estimate of its fair value. The current account gap is 1.2% of GDP (range 0.5 to 1.8). The analysts' 21% (R32C-04) is for 2025 and 2026, when the surplus was larger. The IMF's 2026 report, on 2025, is not yet read (BLK-031)",
+   "claim": "The IMF's own estimate of how cheap the yuan was in 2024 (External Sector Report, July 2025, read in the owner's browser on 25 December 2026, SRC-030A): the real exchange rate gap is -8.5% at the midpoint, in a range of -3.8% to -13.1%, so the yuan was about 8.5% cheaper than the IMF's estimate of its fair value. The current account gap is 1.2% of GDP (range 0.5 to 1.8). The analysts' 21% (R32C-04) is for 2025 and 2026, when the surplus was larger. The IMF's 2026 report, on 2025, is in R32C-25",
    "tier": "T2",
    "status": "confirmed",
    "source": "https://www.imf.org/-/media/files/publications/esr/2025/english/ch3.pdf",
    "source_date": "2025-07",
    "as_of": "2024",
    "falsifier": "The IMF's 2026 report revises the 2024 gap",
+   "file": "round32/lanes/R32C-exits.md"
+  },
+  {
+   "id": "R32C-25",
+   "claim": "The IMF's own estimate of how cheap the yuan was in 2025 (External Sector Report 2026, 30 July 2026, Chapter 2, China's table, read in the owner's browser on 31 December 2026, SRC-033A): staff put the real exchange rate gap at minus 17.3 to minus 25.3 percent, midpoint minus 21.3 percent, and the current account gap at 3.0 percent of GDP (range 2.4 to 3.6), with a current account of 3.8 percent of GDP. So the analysts' 21% for 2025 (R32C-04) matches the IMF's own midpoint. The real exchange rate rose 4.8 percent from July 2025 to March 2026 and was still 11.8 percent weaker than its 2021 level in March 2026",
+   "tier": "T2",
+   "status": "confirmed",
+   "source": "https://www.imf.org/-/media/files/publications/esr/2026/english/ch2.pdf",
+   "source_date": "2026-07-30",
+   "as_of": "2025",
+   "falsifier": "The IMF's 2027 report revises the 2025 gap",
    "file": "round32/lanes/R32C-exits.md"
   },
   {
@@ -25807,13 +25818,13 @@
   },
   {
    "id": "R34C-06",
-   "claim": "Henry Ford proposed an \"energy currency\" in December 1921 to replace gold, tied to power from the Muscle Shoals dam (reported in the New-York Tribune of 4 December 1921). Thomas Edison backed paying for the dam with currency instead of bonds. Ford withdrew his Muscle Shoals offer in 1924 and the currency was never issued (search results, the Library of Congress pages showed a challenge page)",
-   "tier": "T5",
-   "status": "plausible",
-   "source": "https://www.mintstategold.com/investor-education/cat/news/post/100-years-ago-henry-ford-proposed-energy-currency-to-replace-gold/ (search result, BLK-026)",
-   "source_date": "2021",
-   "as_of": "2026-12-24",
-   "falsifier": "The 1921 newspaper page read directly",
+   "claim": "Henry Ford proposed an \"energy currency\" to replace gold, tied to power from the Muscle Shoals dam. The New-York Tribune of 4 December 1921, page 1, read on the Library of Congress site in the owner's browser on 31 December 2026 (SRC-033A), carries the headline \"Ford Would Replace Gold With Energy Currency and Stop Wars\". In it Ford proposes that the United States issue currency of 30,000,000 dollars to pay for the dam, with \"a certain amount of energy exerted for one hour that would be equal to one dollar\" as the standard. Thomas Edison backed paying for the dam with currency instead of bonds, and Ford withdrew the Muscle Shoals offer in 1924, so the currency was never issued (these two points from search results). The quotes come from the Library's machine-read text, which has typos",
+   "tier": "T4",
+   "status": "confirmed (the 1921 report), plausible (Edison, 1924)",
+   "source": "https://www.loc.gov/resource/sn83030214/1921-12-04/ed-1/?sp=1 and https://www.loc.gov/resource/sn83030214/1921-12-04/ed-1/?sp=6",
+   "source_date": "1921-12-04",
+   "as_of": "2026-12-31",
+   "falsifier": "A clearer scan with other wording",
    "file": "round34/lanes/R34C-energy.md"
   },
   {
@@ -26147,6 +26158,28 @@
    "file": "round35/lanes/R35A-private-credit.md"
   },
   {
+   "id": "R35A-12",
+   "claim": "Blue Owl's OCIC and OTIC fourth quarter 2026 repurchase offers were still open when read: each began on 2 December 2026 and expires on 31 December 2026 at 7:00 PM New York time, with payment expected on 29 January 2027 and the price still to be set. Final results were not out (the funds' own offer pages, read in the owner's browser on 31 December 2026, SRC-033A)",
+   "tier": "T2",
+   "status": "confirmed",
+   "source": "https://www.blueowl.com/repurchase-offers-ocic, https://www.blueowl.com/repurchase-offers-otic",
+   "source_date": "2026-12",
+   "as_of": "2026-12-31",
+   "falsifier": "The final results with other dates",
+   "file": "round35/lanes/R35A-private-credit.md"
+  },
+  {
+   "id": "R35A-13",
+   "claim": "The VanEck BDC Income ETF (BIZD), a fund of business development companies, closed at 11.68 on 30 December 2026, 6.71 percent lower than 52 weeks before, against a 52-week range of 10.8928 to 12.9662 (Stooq quote page, read in the owner's browser on 31 December 2026, SRC-033A). Stooq does not say whether the range uses closes or prices during the day",
+   "tier": "T3",
+   "status": "confirmed",
+   "source": "https://stooq.com/q/?s=bizd.us",
+   "source_date": "2026-12-30",
+   "as_of": "2026-12-30",
+   "falsifier": "Another price source with a different close",
+   "file": "round35/lanes/R35A-private-credit.md"
+  },
+  {
    "id": "R35B-01",
    "claim": "SOFR was 4.21 percent and the interest on reserve balances rate 4.15 percent on 29 December 2026, a gap of 6 basis points",
    "tier": "T3",
@@ -26236,12 +26269,12 @@
   },
   {
    "id": "R35B-09",
-   "claim": "The SEC's extension sets the compliance dates for central clearing at 31 December 2026 for eligible cash Treasury trades and 30 June 2027 for eligible repo",
+   "claim": "The SEC's extension sets the compliance dates for central clearing at 31 December 2026 for eligible cash Treasury trades and 30 June 2027 for eligible repo. The SEC's own page on the rules, last updated 2 December 2026 and read in the owner's browser on 31 December 2026 (SRC-033A), gives the same dates and shows no newer change",
    "tier": "T1",
    "status": "confirmed",
-   "source": "https://www.federalregister.gov/api/v1/documents/2025-03351.json?fields[]=dates&fields[]=title&fields[]=effective_on&fields[]=abstract&fields[]=html_url",
+   "source": "https://www.federalregister.gov/api/v1/documents/2025-03351.json?fields[]=dates&fields[]=title&fields[]=effective_on&fields[]=abstract&fields[]=html_url and https://www.sec.gov/featured-topics/treasury-clearing-implementation",
    "source_date": "2025-02",
-   "as_of": "2026-12-30",
+   "as_of": "2026-12-31",
    "falsifier": "A later extension in the Federal Register",
    "file": "round35/lanes/R35B-treasury-plumbing.md"
   },
@@ -26543,6 +26576,28 @@
    "file": "round35/lanes/R35D-china-property.md"
   },
   {
+   "id": "R35D-11",
+   "claim": "The IMF's 2025 Article IV review of China (Country Report 2026/044, 18 February 2026, Table 2) puts the debt of local government financing vehicles at 66,282 billion yuan in 2024 (49.1 percent of GDP), 71,399 billion in 2025 (a staff estimate, 50.9 percent) and 76,673 billion in 2026 (a projection, 52.7 percent). Its augmented debt, which adds these vehicles and other off-budget funds to government debt, is 126.6 percent of GDP in 2025, and its augmented deficit is 14.3 percent of GDP in 2025 and 13.7 percent in 2027 (read in the owner's browser on 31 December 2026, SRC-033A). The browsing chat read the years from the table header and the units from the revenue line, so the Desk checks one figure against the PDF before any card leans on a single year",
+   "tier": "T2",
+   "status": "confirmed (table values), plausible (the year and unit reading)",
+   "source": "https://www.imf.org/-/media/files/publications/cr/2026/english/1chnea2026001-source-pdf.pdf",
+   "source_date": "2026-02-18",
+   "as_of": "2025",
+   "falsifier": "The IMF's next Article IV with other figures",
+   "file": "round35/lanes/R35D-china-property.md"
+  },
+  {
+   "id": "R35D-12",
+   "claim": "The BIS credit to GDP gap for China's private non-financial sector was minus 7.685 points in the second quarter of 2026, the newest quarter, and below zero in every quarter from 2024 (from minus 4.491 to minus 7.727). The same sector's debt service ratio rose from 18.4 percent at the end of 2024 to 19.1 in the first quarter of 2026 and 19.0 in the second (BIS data portal, series Q.CN.P.A.C and Q.CN.P, read in the owner's browser on 31 December 2026, SRC-033A). So credit sits below its long-run trend while the cost of carrying it still creeps up",
+   "tier": "T3",
+   "status": "confirmed",
+   "source": "https://data.bis.org/topics/CREDIT_GAPS/BIS,WS_CREDIT_GAP,1.0/Q.CN.P.A.C, https://data.bis.org/topics/DSR/BIS,WS_DSR,1.0/Q.CN.P",
+   "source_date": "2026",
+   "as_of": "2026-06-30",
+   "falsifier": "A BIS revision of the series",
+   "file": "round35/lanes/R35D-china-property.md"
+  },
+  {
    "id": "R35E-01",
    "claim": "The FDIC lists 7 bank failures in 2026, the largest United Fidelity Bank FSB, Evansville, Indiana, on 27 November with 5,915,451 thousand dollars in assets",
    "tier": "T0",
@@ -26577,11 +26632,11 @@
   },
   {
    "id": "R35E-04",
-   "claim": "The office delinquency rate on commercial mortgage bonds was 12.33 percent in October 2026, the highest of any property type, and fell 46 basis points to 11.87 percent in November as cures outweighed new delinquencies, by trade reports in search results. The year of the November figure follows from the October one (12.33 minus 0.46)",
+   "claim": "The office delinquency rate on commercial mortgage bonds was 12.33 percent in October 2026, the highest of any property type, and fell 46 basis points to 11.87 percent in November as cures outweighed new delinquencies, by the trade report itself (Connect CRE, 2 December 2026, read in the owner's browser on 31 December 2026, SRC-033A). The overall rate fell 14 basis points to 7.73 percent, after a peak of 8.02 percent in September 2026. Trepp's own page is not yet read (BLK-048). The year of the November figure follows from the October one (12.33 minus 0.46)",
    "tier": "T4",
-   "status": "plausible",
-   "source": "https://www.connectcre.com/stories/office-leads-as-cmbs-delinquencies-resume-upward-climb-in-october/, https://www.connectcre.com/stories/cmbs-delinquencies-ease-downward-in-november-as-resolutions-predominate/ (search results, the site refused the Desk's fetch)",
-   "source_date": "2026-12",
+   "status": "confirmed (the trade report's figures), Trepp's own page not read",
+   "source": "https://www.connectcre.com/stories/office-leads-as-cmbs-delinquencies-resume-upward-climb-in-october/, https://www.connectcre.com/stories/cmbs-delinquencies-ease-downward-in-november-as-resolutions-predominate/ (the November story read in the owner's browser on 31 December 2026, SRC-033A)",
+   "source_date": "2026-12-02",
    "as_of": "2026-11-30",
    "falsifier": "The data firm's report with another figure",
    "file": "round35/lanes/R35E-commercial-property.md"
@@ -26642,6 +26697,17 @@
    "file": "round35/lanes/R35E-commercial-property.md"
   },
   {
+   "id": "R35E-10",
+   "claim": "The Mortgage Bankers Association's survey of loan maturity volumes (released 9 February 2026, balances at 31 December 2025) puts commercial and multifamily mortgages scheduled to mature in 2026 at 875 billion dollars, 17 percent of 5.0 trillion outstanding and 9 percent less than in 2025, and in 2027 at 652 billion dollars. Banks and other depositories hold 396 billion of the 2026 maturities, 21 percent of their balance. The public note gives no bank figure for 2027, and the full survey is sold (MBA NewsLink, read in the owner's browser on 31 December 2026, SRC-033A)",
+   "tier": "T4",
+   "status": "confirmed",
+   "source": "https://newslink.mba.org/mba-newslinks/2026/february/mba-newslink-tuesday-feb-10-2026/17-of-commercial-and-multifamily-mortgage-balances-to-mature-in-2026/",
+   "source_date": "2026-02-09",
+   "as_of": "2025-12-31",
+   "falsifier": "MBA's next survey with other figures",
+   "file": "round35/lanes/R35E-commercial-property.md"
+  },
+  {
    "id": "R35F-01",
    "claim": "The Nasdaq Composite closed at 24,936.33 on 29 December 2026. Its 12-month high was 27,599.89 on 6 October 2026 and its low after that 22,617.73 on 20 November, 18.1 percent down. 22,079.91 is 80.0 percent of the high, 11.5 percent under the last close",
    "tier": "T3",
@@ -26687,13 +26753,13 @@
   },
   {
    "id": "R35F-05",
-   "claim": "A secondary reading of CoreWeave's September 2026 quarterly filing puts 2027 debt repayments at 10.974 billion dollars, up from 6.184 billion in the June filing, with all covenants met at 30 September",
-   "tier": "T4",
-   "status": "plausible",
-   "source": "https://fourweekmba.com/ai-coreweaves-2027-debt-payments-jump-77-to-11b-10-q-shows/",
+   "claim": "CoreWeave's own report for the quarter ended 30 September 2026 (note 10, read from the company's investor pages in the owner's browser on 31 December 2026, SRC-033A) shows recourse debt of 41,600 million dollars net, of which 9,183 million is current, and non-recourse debt of 5,273 million, of which 1,389 million is current. So about 10,572 million dollars was due within 12 months of 30 September 2026. Note 10 has no table of payments by year, so a secondary reading's 10.974 billion dollars for 2027 (up from 6.184 billion in the June filing, with all covenants met at 30 September) is not confirmed. A table by year may be in Item 2 of the same report, not yet read (BLK-051)",
+   "tier": "T2",
+   "status": "confirmed (the note 10 totals), plausible (the 2027 figure)",
+   "source": "https://s205.q4cdn.com/133937190/files/doc_financials/2026/q3/CoreWeave-Inc-10-Q-Q3-2026.pdf (and https://fourweekmba.com/ai-coreweaves-2027-debt-payments-jump-77-to-11b-10-q-shows/ for the secondary reading)",
    "source_date": "2026-11",
    "as_of": "2026-09-30",
-   "falsifier": "The filing's own maturity table",
+   "falsifier": "The report's own table of payments by year",
    "file": "round35/lanes/R35F-ai-buildout.md"
   },
   {
@@ -26763,6 +26829,17 @@
    "file": "round35/lanes/R35F-ai-buildout.md"
   },
   {
+   "id": "R35F-12",
+   "claim": "CoreWeave (CRWV) closed at 53.82 on 30 December 2026, 27.17 percent lower than 52 weeks before, against a 52-week range of 37.40 to 138.25 (Stooq quote page, read in the owner's browser on 31 December 2026, SRC-033A)",
+   "tier": "T3",
+   "status": "confirmed",
+   "source": "https://stooq.com/q/?s=crwv.us",
+   "source_date": "2026-12-30",
+   "as_of": "2026-12-30",
+   "falsifier": "Another price source with a different close",
+   "file": "round35/lanes/R35F-ai-buildout.md"
+  },
+  {
    "id": "R35G-01",
    "claim": "Bitcoin closed at 47,982.14 dollars on Coinbase on 29 December 2026, against 87,696.00 on 31 December 2025, a fall of 45.3 percent. The 2026 low close was 43,023.47 on 4 December. 40,000 is 16.6 percent below the last close",
    "tier": "T3",
@@ -26797,13 +26874,13 @@
   },
   {
    "id": "R35G-04",
-   "claim": "Strategy sold bitcoin in 2026: 32 coins from 26 to 31 May to fund preferred dividends, about 216 million dollars of coins in early July, and 1,638 coins announced on 3 August, which left 842,138",
-   "tier": "T4",
-   "status": "plausible",
-   "source": "https://finance.yahoo.com/markets/crypto/articles/strategy-bitcoin-news-saylor-discloses-134319292.html, https://fortune.com/2026/07/06/michael-saylor-strategy-216-million-bitcoin-sale-largest-ever/",
-   "source_date": "2026-08-03",
-   "as_of": "2026-08-03",
-   "falsifier": "Strategy's filings showing other counts",
+   "claim": "Strategy sold bitcoin in 2026. Its own ledger, read in the owner's browser on 31 December 2026 (SRC-033A), shows five sales, in entries dated 1 June (32 coins), 30 June (1,363), 6 July (2,225), 3 August (1,638) and 10 August (1,690), 6,948 coins in all. News reports had 842,138 left after the 3 August sale. The figure of 5,226 coins used earlier in this round is the sum of the 30 June, 6 July and 3 August entries and leaves out the 10 August sale",
+   "tier": "T2",
+   "status": "confirmed",
+   "source": "https://www.strategy.com/purchases (redirects to https://www.strategy.com/ledger)",
+   "source_date": "2026-12-30",
+   "as_of": "2026-12-31",
+   "falsifier": "A restated ledger",
    "file": "round35/lanes/R35G-crypto-leverage.md"
   },
   {
@@ -26903,6 +26980,28 @@
    "source_date": "2026-10-05",
    "as_of": "2026-10-04",
    "falsifier": "Strategy's 10-Q with another count at 30 September",
+   "file": "round35/lanes/R35G-crypto-leverage.md"
+  },
+  {
+   "id": "R35G-14",
+   "claim": "Strategy's ledger showed 855,000 bitcoin at its newest entry, dated 21 December 2026 (1,500 bought that week), and 672,500 at 31 December 2025. No entry dated after 21 December showed when the page was read again at about 09:00 New York time on 31 December 2026 (SRC-033A). The baseline for P35-20 is fixed only after Strategy's first disclosure of 2027 (D-35-06)",
+   "tier": "T2",
+   "status": "confirmed",
+   "source": "https://www.strategy.com/purchases",
+   "source_date": "2026-12-31",
+   "as_of": "2026-12-21",
+   "falsifier": "An entry dated 22 to 31 December 2026",
+   "file": "round35/lanes/R35G-crypto-leverage.md"
+  },
+  {
+   "id": "R35G-15",
+   "claim": "Strategy's shares (MSTR) closed at 62.42 on 30 December 2026, 59.89 percent lower than 52 weeks before, against a 52-week range of 51.65 to 197.00 (Stooq quote page, read in the owner's browser on 31 December 2026, SRC-033A)",
+   "tier": "T3",
+   "status": "confirmed",
+   "source": "https://stooq.com/q/?s=mstr.us",
+   "source_date": "2026-12-30",
+   "as_of": "2026-12-30",
+   "falsifier": "Another price source with a different close",
    "file": "round35/lanes/R35G-crypto-leverage.md"
   },
   {

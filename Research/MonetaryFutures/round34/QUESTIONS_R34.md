@@ -84,3 +84,7 @@ A browsing Claude chat read the blocked pages in the owner's browser. The answer
 - Q9: US homes paid 18.64 US cents per kWh in October 2026 (R34C-11). The 1921 newspaper page could not be read, because the Library of Congress site was down (BLK-026).
 - Q12: data centres used 415 TWh in 2024 (IEA, R34C-12), about three times Bitcoin's 138 TWh.
 - Q14: the St. Louis Fed's 0.47 is confirmed (R34D-08), and its June 2026 note on young workers is added (R34D-13).
+
+## Update, 31 December 2026 (REQ-033, SRC-033A, D-34-11)
+
+- Q9: the New-York Tribune of 4 December 1921 is now read on the Library of Congress site. It confirms Ford's energy currency plan, with one hour of energy as the standard for one dollar (R34C-06).

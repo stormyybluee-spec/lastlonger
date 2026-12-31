@@ -638,5 +638,29 @@
    "The measures that need 30 resolved predictions: resolution, reliability, the score on calls near the edges and false alarms per warning"
   ],
   "status": "done"
+ },
+ {
+  "id": "REQ-033",
+  "date": "2026-12-31",
+  "title": "Read back browse list passes 2 and 3, and explain EDGAR",
+  "asks": [
+   "Check the Desk browse list that the browsing chat filled in the owner's Chrome (passes 2 and 3), and apply it to the Desk as Block 2 of the handoff describes",
+   "Explain what EDGAR is",
+   "Decide on the card: the browsing chat may use EDGAR for BLK-050 only"
+  ],
+  "rounds": [
+   "round20",
+   "round32",
+   "round34",
+   "round35"
+  ],
+  "landed": "31 December 2026. The chat's 20 rows are stored word for word (SRC-033A), and rows 4 to 18 were checked unchanged against SRC-030A. 14 rows were done, 13 items closed. Corrected: Strategy sold 6,948 coins in 2026 by its own ledger, not 5,226 in July and August, and CoreWeave's own report shows about 10,572 million dollars of debt due within 12 months of 30 September 2026, with no table by year in its debt note. Confirmed: the SEC's 30 June 2027 repo clearing date, Trepp's 11.87 percent for November (trade report), the IMF's minus 21.3 percent yuan gap for 2025 and Ford's 1921 energy currency. Added: MBA maturities, the IMF and BIS figures for China, three share prices and the US credit gap for test T6 (above 10 points from 2006 Q4). Decisions D-BRW-03, D-20-04, D-35-06, D-32-07, D-34-11 and D-FL-07. Pass 4 (6 rows, 42 to 47) is on the Sheet with Block 5. EDGAR was explained in the thread, and the owner allowed it for BLK-050 only",
+  "left_out": [
+   "P20-20 is not scored: no source shows the IEA's 1Q27 figure, and it is void on 31 January 2027 unless one does (D-20-04)",
+   "P35-20's baseline waits for Strategy's first disclosure of 2027 (BLK-047, pass 4)",
+   "The FDIC and Bank of England warnings (BLK-041, BLK-042) wait for the private expert map file, which is kept outside git",
+   "The long-run US stock data (BLK-038) and the table by year in CoreWeave's report (BLK-051) are on pass 4"
+  ],
+  "status": "done"
  }
 ]

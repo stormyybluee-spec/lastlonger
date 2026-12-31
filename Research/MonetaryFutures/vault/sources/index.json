@@ -128,5 +128,15 @@
   "sha256_16": "f1dbf157fcb564ee",
   "chars": 37018,
   "file": "vault/sources/SRC-030A.md"
+ },
+ {
+  "id": "SRC-033A",
+  "title": "The Desk browse list as filled by a browsing Claude chat, passes 2 and 3: IEA, loc.gov, IMF, Strategy, Stooq, Trepp via Connect CRE, the SEC, Blue Owl, CoreWeave, MBA, BIS, the Kansas City Fed, Wiley, the FDIC and the UK Parliament, read in the owner's browser",
+  "request": "REQ-033",
+  "received": "2026-12-31",
+  "link": "https://claude.ai/artifact/RbbJ9XQtpWB4H4RxRHN2KF (Sheet revision 20)",
+  "sha256_16": "cd79a1cbd3fcde07",
+  "chars": 42192,
+  "file": "vault/sources/SRC-033A.md"
  }
 ]

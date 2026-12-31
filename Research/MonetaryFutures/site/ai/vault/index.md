@@ -1,6 +1,6 @@
 # The Vault (Intelligence stack, background store)
 
-Built 2026-12-30. Files: https://neetmonetary.netlify.app/ai/vault/prices.csv (one row per price reading: venue, session, settle or intraday, source), https://neetmonetary.netlify.app/ai/vault/decisions.jsonl (each Desk decision with the rule ids and plan version it relied on), https://neetmonetary.netlify.app/ai/vault/rules.json (each rule with its start date and changes). Owner requests and pasted transcripts are kept in the private repo, not here.
+Built 2026-12-31. Files: https://neetmonetary.netlify.app/ai/vault/prices.csv (one row per price reading: venue, session, settle or intraday, source), https://neetmonetary.netlify.app/ai/vault/decisions.jsonl (each Desk decision with the rule ids and plan version it relied on), https://neetmonetary.netlify.app/ai/vault/rules.json (each rule with its start date and changes). Owner requests and pasted transcripts are kept in the private repo, not here.
 
 
 Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 -I tools/ask_vault.py . "your question"`.
@@ -10,17 +10,17 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 | kind | count |
 |---|---|
 | blocked_source | 54 |
-| claim | 3558 |
-| decision | 152 |
+| claim | 3567 |
+| decision | 158 |
 | plan_version | 4 |
 | prediction | 230 |
-| price | 335 |
-| request | 32 |
+| price | 344 |
+| request | 33 |
 | review | 188 |
 | round | 42 |
 | rule | 50 |
-| source | 13 |
-| links | 5580 |
+| source | 14 |
+| links | 5644 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
@@ -33,26 +33,13 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 ## Waiting on the owner: sources a tool could not open (PLAN 8.7)
 
 - BLK-009 (waiting on owner): China's original customs figures for crude oil from Malaysia (the ASNB part was read on 24 Dec 2026, SRC-009). Ask: After about 20 January 2027, open China customs (english.customs.gov.cn or stats.customs.gov.cn in a browser without an ad blocker) and send crude oil imports from Malaysia for December 2026, in tonnes
-- BLK-026 (waiting on owner): The Library of Congress scan of the New-York Tribune of 4 December 1921 (Ford's energy currency). Ask: Only if you want the 1921 text: open the page in your browser and send the article
-- BLK-030 (waiting on owner): The IEA Oil Market Report of December 2026: the world supply and demand balance for the first quarter of 2027. Ask: If any news report or free IEA page quotes the December 2026 report's world balance for the first quarter of 2027, send that sentence. The table itself is for subscribers, so do not try to get around it. P20-20 is void if no source shows the figure by 31 January 2027 (D-20-03)
-- BLK-031 (waiting on owner): The IMF External Sector Report 2026 (July 2026), China: the current account gap and the real exchange rate gap for 2025, with their ranges. Ask: Only if you want the IMF's newest number: open the External Sector Report 2026 and send China's table
-- BLK-032 (waiting on owner): The film's screenplay as posted by the studio itself for the 2015 to 2016 awards season. Ask: Optional: open the studio link in your own browser. If the PDF still opens, save it and share it, and the Desk will compare the film's scenes with the record. Do not use copies from other sites
-- BLK-034 (waiting on owner): The 2005 Jackson Hole symposium paper Has Financial Development Made the World Riskier? (August 2005), cited by title only under decision D-FL-02. Ask: For Phase 2: open the Kansas City Fed's copy and send its opening summary and its conclusion
-- BLK-035 (waiting on owner): The BIS credit to GDP gap for the United States, quarterly. Ask: Only if Phase 4 still cannot read it: open the BIS credit to GDP gaps page and download the United States series
-- BLK-036 (waiting on owner): The full text of Predictable Financial Crises (Journal of Finance, 2022), which tests whether fast credit and asset price growth predict banking crises. Ask: Optional: open the paper from an author's page in your own browser and save the PDF for the Desk
+- BLK-030 (waiting on the 31 January 2027 deadline (D-20-03, D-20-04)): The IEA Oil Market Report of December 2026: the world supply and demand balance for the first quarter of 2027. Ask: If any news report or free IEA page quotes the December 2026 report's world balance for the first quarter of 2027, send that sentence. The table itself is for subscribers, so do not try to get around it. P20-20 is void if no source shows the figure by 31 January 2027 (D-20-03)
 - BLK-038 (waiting on owner): The long-run US stock data (monthly prices, dividends, earnings and consumer prices from 1871) at the data site linked from the Yale data page. Ask: Only if Phase 4 still cannot reach it: download the monthly data file from the Yale page or the data site and share it
-- BLK-041 (waiting on owner): The FDIC chair's speech of 6 March 2023 on unrealized losses at US banks, four days before the first of the 2023 bank failures. Ask: Optional: open the speech in your own browser and copy the paragraph on unrealized losses
-- BLK-042 (waiting on owner): A UK Parliament committee page with a Bank of England letter on liability-driven investment, which may show the risk was flagged before the 2022 gilt crisis. Ask: Optional: open the page in your own browser and copy the passage on when the risk was first flagged
 - BLK-045 (waiting: a fuller, slower pull in a later batch): Kalshi's public list of settled markets, for Fed decisions, CPI and GDP. Ask: None. A slower pull with fewer requests a minute can fix this in a later batch
-- BLK-046 (waiting on owner): Stooq daily price files for three listed shares read as pressure signs: a bitcoin treasury company (MSTR), a fund of business development companies (BIZD) and an AI cloud company (CRWV). Ask: None needed now. A Full round may want these prices. If so, the owner can download the three daily price files in a browser and share them, or name another open source
-- BLK-047 (waiting on owner): Strategy's own page of bitcoin purchases and holdings, with the date and size of each purchase or sale. Ask: None needed now. The browsing chat reads the page (browse list, pass 3)
-- BLK-048 (waiting on owner): A trade news story on Trepp's report of delinquent loans in commercial mortgage bonds for November 2026, office loans included. Ask: None needed now. The browsing chat reads Trepp's own report (browse list, pass 3)
-- BLK-049 (waiting on owner): The SEC's page on putting central clearing of Treasury trades into effect, with the compliance dates. Ask: None needed now. The browsing chat reads the page (browse list, pass 3)
-- BLK-050 (waiting on owner): Final results of the fourth quarter 2026 tender offers at large nontraded private credit funds: Blue Owl Credit Income Corp (OCIC), Blue Owl Technology Income Corp (OTIC) and Ares Strategic Income Fund (ASIF). Ask: Optional: say whether the browsing chat may open the SEC's filing pages (EDGAR) in your browser. Until then it uses the funds' own pages and press releases
-- BLK-051 (waiting on owner): CoreWeave's quarterly report for the quarter ended 30 September 2026: the debt note by facility and the payments due by year. Ask: None needed now. The browsing chat reads the report from the company's own investor pages (browse list, pass 3)
-- BLK-052 (waiting on owner): The Mortgage Bankers Association's newsroom note on commercial mortgages maturing in 2027 and 2028. Ask: None needed now. The browsing chat reads the public note (browse list, pass 3)
-- BLK-053 (waiting on owner): The IMF's latest Article IV review of China: its estimates of the debt of local government financing vehicles and of the augmented fiscal deficit. Ask: None needed now. The browsing chat reads the IMF's pages (browse list, pass 3)
-- BLK-054 (waiting on owner): The BIS credit to GDP gap and debt service ratio for China, latest quarters. Ask: None needed now. The browsing chat reads the BIS pages (browse list, pass 3)
+- BLK-047 (waiting on owner: read again after Strategy's first disclosure of 2027): Strategy's own page of bitcoin purchases and holdings, with the date and size of each purchase or sale. Ask: None needed now. The browsing chat reads the page (browse list, pass 3)
+- BLK-048 (waiting on owner: Trepp's own report, and December 2026): A trade news story on Trepp's report of delinquent loans in commercial mortgage bonds for November 2026, office loans included. Ask: None needed now. The browsing chat reads Trepp's own report (browse list, pass 3)
+- BLK-050 (waiting on owner: results after the offers close. EDGAR allowed for this item only (owner, 31 Dec 2026, D-BRW-03)): Final results of the fourth quarter 2026 tender offers at large nontraded private credit funds: Blue Owl Credit Income Corp (OCIC), Blue Owl Technology Income Corp (OTIC) and Ares Strategic Income Fund (ASIF). Ask: Optional: say whether the browsing chat may open the SEC's filing pages (EDGAR) in your browser. Until then it uses the funds' own pages and press releases
+- BLK-051 (waiting on owner: the table by year in Item 2 of the same report): CoreWeave's quarterly report for the quarter ended 30 September 2026: the debt note by facility and the payments due by year. Ask: None needed now. The browsing chat reads the report from the company's own investor pages (browse list, pass 3)
 
 ## Rule-change sweep: decisions to re-check
 
@@ -117,6 +104,7 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | Brent spot monthly average | 95.66 USD/bbl | monthly_avg | EIA spot price via FRED | 2026-11 | single | P24-021 |
 | China customs imports of crude oil (HS 2709) from Malaysia (partner code 122), November 2026, value | 255617191 USD | monthly_avg | China General Administration of Customs, statistics query platform | 2026-11-30 | confirmed | S9-014 |
 | China customs imports of crude oil (HS 27090000) from Malaysia (partner code 122), November 2026, quantity | 0.3044 million tonnes | monthly_avg | China General Administration of Customs, statistics query platform | 2026-11-30 | confirmed | S9-015 |
+| CoreWeave (CRWV), share price | 53.82 USD per share | close | Nasdaq (Stooq quote page) | 2026-12-30 | single | S33-003 |
 | Data-centre power tariff Indonesia | 60 USD per MWh | assessment | Wood Mackenzie assessment | 2025 | single | P25-024 |
 | Data-centre power tariff Malaysia | 133 USD per MWh | assessment | Wood Mackenzie assessment | 2025 | single | P25-022 |
 | Data-centre power tariff Philippines | 154 USD per MWh | assessment | Wood Mackenzie assessment | 2025 | single | P25-027 |
@@ -205,6 +193,7 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | SWIFT yuan share of global payments by value, August 2026 | 3.26 percent | monthly_avg | SWIFT Global Currency Tracker, September 2026 edition | 2026-08-31 | single | S9-008 |
 | Standing repo facility rate | 4.25 percent | fix | Federal Reserve FOMC directive | 2026-12-22 | single | P28-025 |
 | Standing repo facility use | 22.354 USD billion | fix | Federal Reserve Bank of New York via FRED RPONTSYD | 2026-12-01 | single | P28-103 |
+| Strategy Inc. (MSTR), share price | 62.42 USD per share | close | Nasdaq (Stooq quote page) | 2026-12-30 | single | S33-001 |
 | Swift share of payments outside the euro area, Chinese yuan, October 2026 | 2.08 percent | monthly_avg | Swift Global Currency Tracker (November 2026 edition) | 2026-10-31 | single | S30-004 |
 | Swift share of payments outside the euro area, US dollar, October 2026 | 60.64 percent | monthly_avg | Swift Global Currency Tracker (November 2026 edition) | 2026-10-31 | single | S30-003 |
 | Swift share of world payments by value, Chinese yuan, October 2026 | 2.95 percent | monthly_avg | Swift Global Currency Tracker (November 2026 edition) | 2026-10-31 | single | S30-002 |
@@ -237,6 +226,7 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | USDT price | 0.99897 USD | close | CoinGecko aggregate | 2026-12-23 | single | P28-039 |
 | USDT supply | 169.7 USD billion | fix | DefiLlama stablecoins | 2026-12-23 | single | P28-037 |
 | Utah average residential electricity price, October 2026 (preliminary) | 12.78 US cents per kWh | retail_avg | EIA Electric Power Monthly, Table 5.6.A | 2026-10-31 | single | S30-007 |
+| VanEck BDC Income ETF (BIZD), share price | 11.68 USD per share | close | NYSE Arca (Stooq quote page) | 2026-12-30 | single | S33-002 |
 | WTI crude | 83.21 USD per barrel | close | NYMEX | 2026-11-20 | confirmed | P20-006 |
 | WTI futures | 81.48 USD/bbl | intraday | NYMEX (CME Group) | 2026-12-23 | single | P24-055 |
 | WTI spot (Cushing) | 79.19 USD/bbl | assessment | EIA spot price via FRED | 2026-12-14 | single | P24-034 |

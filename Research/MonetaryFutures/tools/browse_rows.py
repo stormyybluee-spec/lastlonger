@@ -50,6 +50,7 @@ RULES = [
     "13. Plain English. No em-dashes and no semicolons. This is research, not financial advice.",
     "14. Second pass (from 25 December 2026): rows 4 to 18 are done and already read by the Desk. Work only the rows from row 20 down. For BLK-030, look for a news report or a free IEA page that quotes the December report's figure for the first quarter of 2027.",
     "15. Third pass (from 30 December 2026): work rows 20 to 23 (pass 2, never worked) and rows 25 to 40 (pass 3). Column M, Tried before, says who already tried each page, when, and what happened. Read it before you open a page, and do not repeat a try that failed the same way. Do not open the SEC's filing pages (EDGAR) unless the owner says so. If a page fails, set Status to Could not open and say what happened in Notes. The Desk then adds it to Tried before.",
+    "16. Fourth pass (from 31 December 2026): rows 4 to 40 are done and read by the Desk. Work only rows 42 to 47 (pass 4), each when the date in its Priority has come. Read column M, Tried before, first. The owner allowed the SEC's filing pages (EDGAR) for BLK-050 only, on 31 December 2026, for the funds' tender result filings. Every other row stays off EDGAR.",
 ]
 LINK = re.compile(r"\[[^\]]+\]\((https?://[^)\s]+)\)")
 

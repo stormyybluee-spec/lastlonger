@@ -369,7 +369,7 @@
      "for": [
       "TD-02"
      ],
-     "note": "Q4 2026 numbers came from news (R35A-03, R35A-04, R35A-11). The final tender filings sit on the filing service, which asks for contact details, so the browsing chat reads the funds' own pages (browse list pass 3, BLK-050)"
+     "note": "Q4 2026 numbers came from news (R35A-03, R35A-04, R35A-11). OCIC's and OTIC's offers closed on 31 December 2026 (R35A-12). The final results are on browse list pass 4 (BLK-050), where the owner allowed EDGAR for this row only (D-BRW-03)"
     },
     {
      "id": "D-01-03",
@@ -395,11 +395,11 @@
      "id": "D-01-05",
      "what": "Listed fund prices against stated value",
      "where": "share prices of listed BDCs",
-     "status": "browse",
+     "status": "have",
      "for": [
       "TD-02"
      ],
-     "note": "the price site cut off the Desk (BLK-046), so the browsing chat reads the prices (browse list pass 3)"
+     "note": "BIZD closed at 11.68 on 30 December 2026, 6.71 percent lower over 52 weeks (R35A-13, read in the owner's browser, browse list pass 3). The gap to stated value was not read"
     }
    ],
    "predictions": [
@@ -628,21 +628,21 @@
      "id": "D-04-05",
      "what": "Credit gap and debt service ratio for China",
      "where": "BIS",
-     "status": "browse",
+     "status": "have",
      "for": [
       "TD-04"
      ],
-     "note": "the BIS data service is closed to the Desk's tools, so the browsing chat reads it (browse list pass 3, BLK-054)"
+     "note": "Read in the owner's browser (browse list pass 3, BLK-054): credit gap minus 7.685 in 2026 Q2, debt service ratio 19.0 (R35D-12)"
     },
     {
      "id": "D-04-06",
      "what": "The IMF's latest review of China",
      "where": "IMF",
-     "status": "browse",
+     "status": "have",
      "for": [
       "TD-04"
      ],
-     "note": "the IMF site refused the Desk before (BLK-013, BLK-025), so the browsing chat reads it (browse list pass 3, BLK-053)"
+     "note": "Read in the owner's browser (browse list pass 3, BLK-053): IMF 2025 Article IV, debt of financing vehicles 50.9 percent of GDP in 2025 (R35D-11)"
     }
    ],
    "predictions": [
@@ -679,17 +679,17 @@
       "TD-09",
       "TD-01"
      ],
-     "note": "October and November 2026 from search results (R35E-04). The trade site refused the Desk (403), so the browsing chat reads Trepp's own report (browse list pass 3, BLK-048)"
+     "note": "November 2026 11.87 percent from the trade report itself (R35E-04). Trepp's own page and the December report are on browse list pass 4 (BLK-048)"
     },
     {
      "id": "D-05-03",
      "what": "Commercial mortgages maturing in 2027 and 2028",
      "where": "Mortgage Bankers Association",
-     "status": "browse",
+     "status": "have",
      "for": [
       "TD-01"
      ],
-     "note": "the full survey is sold and search showed the public note only in part, so the browsing chat reads the public note (browse list pass 3, BLK-052)"
+     "note": "Read in the owner's browser (browse list pass 3, BLK-052): 652 billion dollars maturing in 2027. The split by lender for 2027 is in the paid survey (R35E-10)"
     },
     {
      "id": "D-05-04",
@@ -748,7 +748,7 @@
       "TD-01",
       "TD-11"
      ],
-     "note": "CoreWeave's 2027 payments come from a secondary reading (R35F-05). Its filing table by facility sits on the filing service, so the browsing chat reads it from the company's own pages (browse list pass 3, BLK-051)"
+     "note": "CoreWeave's own report shows about 10,572 million dollars due within 12 months of 30 September 2026 (R35F-05). Its table by year, if any, is in Item 2 of the same report, on browse list pass 4 (BLK-051)"
     },
     {
      "id": "D-06-03",
@@ -823,11 +823,11 @@
      "id": "D-07-03",
      "what": "Strategy's holdings, sales and preferred dividends",
      "where": "company statements",
-     "status": "browse",
+     "status": "have",
      "for": [
       "TD-11"
      ],
-     "note": "Counts and sales came from news (R35G-04, R35G-12, R35G-13). The company's purchase page refused the Desk (403), so the browsing chat reads it (browse list pass 3, BLK-047)"
+     "note": "Strategy's own ledger read in the owner's browser (browse list pass 3, BLK-047): 6,948 coins sold in 2026, 855,000 held at 21 December (R35G-04, R35G-14). The first count of 2027 is on pass 4"
     },
     {
      "id": "D-07-04",
@@ -843,11 +843,11 @@
      "id": "D-07-05",
      "what": "Share prices of firms that hold bitcoin",
      "where": "share price sites",
-     "status": "browse",
+     "status": "have",
      "for": [
       "TD-11"
      ],
-     "note": "the price site cut off the Desk (BLK-046), so the browsing chat reads the prices (browse list pass 3)"
+     "note": "MSTR closed at 62.42 on 30 December 2026, 59.89 percent lower over 52 weeks (R35G-15, read in the owner's browser, browse list pass 3)"
     }
    ],
    "predictions": [
