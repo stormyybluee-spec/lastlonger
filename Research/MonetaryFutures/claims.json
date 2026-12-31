@@ -27094,7 +27094,7 @@
   },
   {
    "id": "R36A-09",
-   "claim": "A reply under post EV-058 says NIST moved its deadline so that P-256 and Ed25519 are banned after 2027. NIST's final report on the move to post-quantum cryptography (NIST IR 8547, October 2026) keeps the dates of its 2024 draft: quantum-vulnerable signatures and key exchange are deprecated after 2030 and disallowed after 2035, with no earlier date for DSA or pairing-based methods. On 3 December 2026 NIST said it will soon publish a faster timeline. No new NIST date was found in the records read",
+   "claim": "A reply under post EV-058 says NIST moved its deadline so that P-256 and Ed25519 are banned after 2027. NIST's final report on the move to post-quantum cryptography (NIST IR 8547, October 2026) keeps the dates of its 2024 draft: quantum-vulnerable signatures and key exchange are deprecated after 2030 and disallowed after 2035, with no earlier date for DSA or pairing-based methods. On 3 December 2026 NIST said it will soon publish a faster timeline. The specialist site of R36A-08 says NIST set new dates on 30 December. No new NIST date was found in the NIST records read",
    "tier": "T2",
    "status": "unverified",
    "source": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf",

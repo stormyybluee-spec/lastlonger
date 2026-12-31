@@ -32,7 +32,8 @@ Ready after fixes. Every quote is in a saved record and every number recomputes 
 | RT-20 | Methodologist | All lanes | One claim per post may skip the claim that matters most. | medium | The main claim is the post's headline claim. Side claims that a record could test are on the cards (EV-008, EV-013, EV-018, EV-032) | kept |
 | RT-21 | Owner-rule checker | R36A-14 to R36A-16 | Every fact must be dated, but the Fed, Bank of England and ECB pages carry no date. | low | The claim tables mark them undated and give the read date as the as-of date | kept |
 | RT-22 | Consistency checker | Lead paragraph, QUESTIONS_R36, D-36-01 | After the EV-054 change, the counts must agree everywhere. | medium | The lead, the questions file and the decision were rebuilt from the same tally: 11, 15, 5, 3, 2, 10 and 12 | fixed |
+| RT-23 | Fairness-to-poster reviewer | R36A-09, card R36-2 | The specialist site that reports the 30 December statement also says NIST set new dates that day. Leaving that out makes the reply look weaker than its best source. | medium | The claim row and the card now say so, and keep the verdict unverified because no NIST record read shows the dates | fixed |
 
 ## Voices used
 
-Central banker, Consistency checker, Crypto supporter, Energy analyst, Fairness-to-poster reviewer, Foreign-policy neutrality reviewer, Lawyer, Methodologist, Owner-rule checker, Plain-language editor, Privacy officer, Security engineer, Source critic, Statistician. 14 voices, 22 findings, all answered.
+Central banker, Consistency checker, Crypto supporter, Energy analyst, Fairness-to-poster reviewer, Foreign-policy neutrality reviewer, Lawyer, Methodologist, Owner-rule checker, Plain-language editor, Privacy officer, Security engineer, Source critic, Statistician. 14 voices, 23 findings, all answered.
