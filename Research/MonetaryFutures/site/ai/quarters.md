@@ -77,7 +77,7 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 
 ## 2026 Q4 (October to December 2026)
 
-Requests in: 34. Rounds and updates out: 64. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
+Requests in: 35. Rounds and updates out: 65. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
 
 ### Inputs
 
@@ -117,6 +117,7 @@ Requests in: 34. Rounds and updates out: 64. Predictions scored: 70, Brier 0.131
 | 2026-12-30 | REQ-032 | Start Phase 7, let the math side tell the digging side what to find, and mark tried items on the browse list | done |
 | 2026-12-31 | REQ-033 | Read back browse list passes 2 and 3, and explain EDGAR | done |
 | 2026-12-31 | REQ-034 | Read the X evidence capture into the Desk as leads, and keep the X headline timeline apart | done |
+| 2026-12-31 | REQ-035 | Check the X evidence posts claim by claim, and add to the Desk only what the records confirm | done |
 
 ### Outputs
 
@@ -186,6 +187,7 @@ Requests in: 34. Rounds and updates out: 64. Predictions scored: 70, Brier 0.131
 | 2026-12-30 | Round (Desk) | Round 35: Seven fault lines, priced: the first Full round of the Fault Line seat (plan version 7.0, Phase 7, Intelligence tab, Desk) | On the owner's yes, the Desk ran Phase 7 of plan version 7.0 as Round 35, the first Full round with the Fault Line seat and the methods in use. |
 | 2026-12-31 | Update (Plan) | Browse list, passes 2 and 3 read back: 13 items closed, two corrections, pass 4 with EDGAR for one row (REQ-033) | A browsing Claude chat filled passes 2 and 3 of the Desk browse list in the owner's Chrome. |
 | 2026-12-31 | Update (Plan) | X evidence read in, and a curiosity run on its leads: 45 leads queued, three probed, no number moved (REQ-034) | The owner's X evidence capture, a Sheet that a browsing Claude chat filled with 58 posts the owner sent from X, was read into the Vault. |
+| 2026-12-31 | Round (Desk) | Round 36: The X evidence, checked post by post: 58 posts against their records (REQ-035, Intelligence tab, Desk) | The owner asked why the 58 posts of the X evidence capture were not on the Desk, and said every post must be checked before it goes in, while the separate X headline timeline needs no check. |
 
 ### Predictions due
 

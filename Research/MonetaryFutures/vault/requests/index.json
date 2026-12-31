@@ -677,11 +677,32 @@
   "rounds": [
    "page-xev"
   ],
-  "landed": "31 December 2026. The capture's 58 posts, 248 replies and 45 curiosity lines are stored word for word (SRC-034A), with private accounts not named. The 45 lines are leads in vault/leads.jsonl, never evidence (D-XEV-01, PLAN 5.10). The curiosity seat probed three (RUN-2026-12-31-X1): US debt was 40,899.0 billion dollars on 29 December, short of 41 trillion with two days left, the claim of a new quantum deadline traces to early December records that set no date, and the Fed's balance sheet is still growing. Eight Desk items touched by leads went to the collection manager. The capture's path into the Desk was corrected first (Sheet revision 30), and the prompt for the separate X headline timeline was written in the thread",
+  "landed": "31 December 2026. The capture's 58 posts, 248 replies and 45 curiosity lines are stored word for word (SRC-034A), with private accounts not named. The 45 lines are leads in vault/leads.jsonl, never evidence (D-XEV-01, PLAN 5.10). The curiosity seat probed three (RUN-2026-12-31-X1): US debt was 40,899.0 billion dollars on 29 December, short of 41 trillion with two days left, no record read sets the new quantum deadline the posts claim (corrected in Round 36: a statement of 30 December is reported but not yet read), and the Fed's balance sheet is still growing. Eight Desk items touched by leads went to the collection manager. The capture's path into the Desk was corrected first (Sheet revision 30), and the prompt for the separate X headline timeline was written in the thread",
   "left_out": [
    "The 24 SIDE leads and the leads that touch no Desk item wait in vault/leads.jsonl",
-   "No record was found for a statement by five agencies on 30 December 2026, which a post on X names"
+   "The statement by five agencies of 30 December 2026, which posts on X name and a specialist site reports, could not be read on the agencies' pages (Round 36, R36A-08, D-36-02)"
   ],
   "status": "done"
+ },
+ {
+  "id": "REQ-035",
+  "date": "2026-12-31",
+  "title": "Check the X evidence posts claim by claim, and add to the Desk only what the records confirm",
+  "asks": [
+   "Add the 58 posts of the X evidence capture (SRC-034A) to the Desk, not only their 45 curiosity leads",
+   "Check each post before it enters the Desk. The separate X headline timeline needs no checking and stays out of the Desk"
+  ],
+  "rounds": [
+   "round36"
+  ],
+  "status": "done",
+  "landed": "31 December 2026, Round 36. One main claim was taken from each of the 58 posts and checked against its record, with 37 records saved and checksummed: 11 confirmed, 15 partly confirmed, 5 refuted, 3 unverified, 2 not found, 10 opinions and 12 not checked (videos, links, ideas, private claims and one analysis with no figures). The Desk shows 28 cards in three groups (banks and rails, debt and gold and history, power and machines) and a table of all 58 posts with their results. 51 claim rows in three lane files, every quote found in a saved record and every number recomputed (VERIFY_R36.md). The red team raised 22 findings from 14 voices, and the court made decisions D-36-01 to D-36-05. Curiosity probe CU-005 was reopened, because its note that no record shows a statement of 30 December went too far. Sixteen leads whose record was read are now marked read",
+  "left_out": [
+   "The 248 replies were not checked one by one. Replies that named a record were used only as pointers",
+   "Druckenmiller's holdings sit on EDGAR, which the owner allows for one browse list row only",
+   "The statement of 30 December 2026 on post-quantum cryptography could not be read on the agencies' pages, so it stays unverified (CU-005 is open)",
+   "Claims with no source found: the Harvard journals story, the count of 234 banks, a Saylor quote and words of Treasury Secretary Bessent",
+   "The X headline timeline is not part of the round and needs no checking"
+  ]
  }
 ]

@@ -10,18 +10,18 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 | kind | count |
 |---|---|
 | blocked_source | 54 |
-| claim | 3567 |
-| decision | 159 |
+| claim | 3618 |
+| decision | 164 |
 | lead | 45 |
 | plan_version | 4 |
 | prediction | 230 |
 | price | 349 |
-| request | 34 |
+| request | 35 |
 | review | 188 |
-| round | 43 |
+| round | 44 |
 | rule | 50 |
 | source | 15 |
-| links | 5707 |
+| links | 5796 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
@@ -46,19 +46,13 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 
 Leads from posts on X, not evidence. Nothing here is a Desk finding. A round reads the record first, and only what the record says can enter the stack.
 
-45 leads, 42 waiting: 12 FIT candidates (sent to the collection manager), 6 OPEN, 24 SIDE. 3 probed by the curiosity seat (CQ-002 in CU-006, CQ-033 in CU-004, CQ-041 in CU-005, see vault/curiosity.json). Records the waiting FIT candidates point to:
+45 leads, 26 waiting: 6 FIT candidates (sent to the collection manager), 5 OPEN, 15 SIDE. 3 probed by the curiosity seat (CQ-002 in CU-006, CQ-033 in CU-004, CQ-041 in CU-005, see vault/curiosity.json). Records the waiting FIT candidates point to:
 
 - CQ-001 (Pipes): FRED M1SL, M2SL and GDP. Fed H.6 release note on the 2020 change. BEA nominal GDP for Q3 2026.
 - CQ-009 (Gold): A public mining cost model (for example Cambridge or MacroMicro). Daily fees, transaction count and hash rate from public chain data.
-- CQ-014 (Gold): LBMA gold PM price, daily, 2026. World Gold Council central bank purchases, Q3 2026.
 - CQ-016 (Owners): National Association of Realtors, Profile of Home Buyers and Sellers 2007 and 2025.
 - CQ-018 (Rails): GENIUS Act text, the effective date section. Treasury and OCC final rules in the Federal Register.
-- CQ-022 (Machines): IREN quarterly report. CoreWeave SPV and notes offering documents. The Wells Fargo note if public.
 - CQ-024 (Owners): Full interview video or transcript (host named Sean). Musk's original statement.
-- CQ-026 (Rails): SNB working papers page, 23 December 2026.
-- CQ-028 (Gold): RBA statement or annual report. IMF IFS gold holdings for Australia. World Gold Council central bank statistics.
-- CQ-029 (Energy): EIA weekly SPR stocks. Department of Energy sale notices. The statute that sets the floor.
-- CQ-038 (Pipes): FDIC Quarterly Banking Profile, Q3 2026, unrealized losses on securities.
 - CQ-039 (Debt): US Treasury daily par yield curve, 31 December 2026.
 
 ## Rule-change sweep: decisions to re-check

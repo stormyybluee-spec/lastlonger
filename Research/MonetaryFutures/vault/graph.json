@@ -176,6 +176,12 @@
 "file": "round35"
 },
 {
+"id": "round36",
+"type": "round",
+"text": "Round 36: the X evidence, checked post by post (REQ-035)",
+"file": "round36"
+},
+{
 "id": "round4",
 "type": "round",
 "text": "Round 4 Court (R4X): cross-examination and final rulings",
@@ -670,13 +676,28 @@
 {
 "id": "REQ-034",
 "type": "request",
-"text": "Read the X evidence capture into the Desk as leads, and keep the X headline timeline apart. Asks: Build a Sheet like the Desk browse list that captures the posts the owner sends from X to a chat of the owner's, with dates, times and comment sections, and a Curiosity tab that filters them by the Desk's plan (done by a separate chat on 31 December 2026) / Say whether this chat can open pages in the owner's browser, so a separate browsing chat is not needed / Check that the X evidence Sheet fits the project and correct its path into the Desk / Write a prompt for a separate Sheet: a weekly timeline of headlines from six X accounts by quarter, month and day, kept out of the Desk / Add the X evidence to the evidence stack now. Left out: The 24 SIDE leads and the leads that touch no Desk item wait in vault/leads.jsonl / No record was found for a statement by five agencies on 30 December 2026, which a post on X names",
+"text": "Read the X evidence capture into the Desk as leads, and keep the X headline timeline apart. Asks: Build a Sheet like the Desk browse list that captures the posts the owner sends from X to a chat of the owner's, with dates, times and comment sections, and a Curiosity tab that filters them by the Desk's plan (done by a separate chat on 31 December 2026) / Say whether this chat can open pages in the owner's browser, so a separate browsing chat is not needed / Check that the X evidence Sheet fits the project and correct its path into the Desk / Write a prompt for a separate Sheet: a weekly timeline of headlines from six X accounts by quarter, month and day, kept out of the Desk / Add the X evidence to the evidence stack now. Left out: The 24 SIDE leads and the leads that touch no Desk item wait in vault/leads.jsonl / The statement by five agencies of 30 December 2026, which posts on X name and a specialist site reports, could not be read on the agencies' pages (Round 36, R36A-08, D-36-02)",
 "file": "vault/requests/REQ-034.md",
 "date": "2026-12-31",
 "status": "done",
 "left_out": [
 "The 24 SIDE leads and the leads that touch no Desk item wait in vault/leads.jsonl",
-"No record was found for a statement by five agencies on 30 December 2026, which a post on X names"
+"The statement by five agencies of 30 December 2026, which posts on X name and a specialist site reports, could not be read on the agencies' pages (Round 36, R36A-08, D-36-02)"
+]
+},
+{
+"id": "REQ-035",
+"type": "request",
+"text": "Check the X evidence posts claim by claim, and add to the Desk only what the records confirm. Asks: Add the 58 posts of the X evidence capture (SRC-034A) to the Desk, not only their 45 curiosity leads / Check each post before it enters the Desk. The separate X headline timeline needs no checking and stays out of the Desk. Left out: The 248 replies were not checked one by one. Replies that named a record were used only as pointers / Druckenmiller's holdings sit on EDGAR, which the owner allows for one browse list row only / The statement of 30 December 2026 on post-quantum cryptography could not be read on the agencies' pages, so it stays unverified (CU-005 is open) / Claims with no source found: the Harvard journals story, the count of 234 banks, a Saylor quote and words of Treasury Secretary Bessent / The X headline timeline is not part of the round and needs no checking",
+"file": "vault/requests/REQ-035.md",
+"date": "2026-12-31",
+"status": "done",
+"left_out": [
+"The 248 replies were not checked one by one. Replies that named a record were used only as pointers",
+"Druckenmiller's holdings sit on EDGAR, which the owner allows for one browse list row only",
+"The statement of 30 December 2026 on post-quantum cryptography could not be read on the agencies' pages, so it stays unverified (CU-005 is open)",
+"Claims with no source found: the Harvard journals story, the count of 234 banks, a Saylor quote and words of Treasury Secretary Bessent",
+"The X headline timeline is not part of the round and needs no checking"
 ]
 },
 {
@@ -20867,6 +20888,414 @@
 "as_of": "2026-12-30"
 },
 {
+"id": "R36A-01",
+"type": "claim",
+"text": "Post EV-007: Maybank Singapore lost S$227,000 from 138 customers, with about 1,160 affected. Reports of 28 to 30 December 2026 give the same three numbers, say the bank will repay the 138 customers, and say Singapore's central bank (MAS) alerted other banks",
+"file": "round36/lanes/R36A-banks-rails.md",
+"status": "confirmed",
+"as_of": "2026-12-28"
+},
+{
+"id": "R36A-02",
+"type": "claim",
+"text": "Post EV-018: Bank of Cyprus halted web banking and its apps after a suspected cyberattack. Reports of 27 December 2026 say the bank suspended web banking and other services over a suspected attack, and a report of 29 December says services were restored",
+"file": "round36/lanes/R36A-banks-rails.md",
+"status": "confirmed",
+"as_of": "2026-12-29"
+},
+{
+"id": "R36A-03",
+"type": "claim",
+"text": "Post EV-035: Dutch banks NIBC, BNG and Ayvens Bank reported cyber incidents, and NIBC shut its savings platform for a time. Headlines of 29 December 2026 say Ayvens Bank and NIBC switched off logins, leaving savings accounts out of reach for a time, and speak of three Dutch banks. BNG's name was not in the headlines the Desk read",
+"file": "round36/lanes/R36A-banks-rails.md",
+"status": "partly confirmed",
+"as_of": "2026-12-29"
+},
+{
+"id": "R36A-04",
+"type": "claim",
+"text": "Post EV-018: Standard Chartered pulled online and mobile banking in parts of Asia, Africa and the Middle East as a precaution, and 28 banks in Bangladesh restricted digital services. Reports say Standard Chartered had two outages in December 2026 and that the bank denies a cyberattack caused the latest one. Bangladeshi papers report over two dozen banks suspending or limiting digital services amid cyber threat fears, and Bangladesh Bank says 13 of 14 attacked institutions had servers down",
+"file": "round36/lanes/R36A-banks-rails.md",
+"status": "partly confirmed",
+"as_of": "2026-12-28"
+},
+{
+"id": "R36A-05",
+"type": "claim",
+"text": "The NSA's list of cybersecurity advisories, read on 31 December 2026, shows as its newest item an advisory of 2 December 2026, \"CSA: Immediate Actions to Push Toward Post-Quantum\". No item is dated 29, 30 or 31 December",
+"file": "round36/lanes/R36A-banks-rails.md",
+"status": "confirmed",
+"as_of": "2026-12-31"
+},
+{
+"id": "R36A-06",
+"type": "claim",
+"text": "Posts EV-054 and EV-058 name DSA, pairing-based cryptography, old Diffie-Hellman groups and elliptic curves other than P-384 and P-521. The NSA advisory of 2 December 2026 lists the same kinds of methods to find and replace in national security systems: DSA, elliptic curves other than P-384 or P-521, EdDSA, deprecated Diffie-Hellman groups and pairing-based cryptography (as two specialist and trade sources describe it, CSO Online and PostQuantum.com)",
+"file": "round36/lanes/R36A-banks-rails.md",
+"status": "confirmed",
+"as_of": "2026-12-31"
+},
+{
+"id": "R36A-07",
+"type": "claim",
+"text": "The joint statement of 2 December 2026 by the Office of the National Cyber Director, the NSA and CISA says that American companies, which it calls \"SI companies\", disclosed discoveries that affect the security of some cryptography in use, and that recent advances do not present an immediate and widespread threat",
+"file": "round36/lanes/R36A-banks-rails.md",
+"status": "confirmed",
+"as_of": "2026-12-31"
+},
+{
+"id": "R36A-08",
+"type": "claim",
+"text": "Posts EV-054 and EV-058 say five US government offices issued a new statement on 30 December 2026 that ranks what to replace first (DSA and pairing-based cryptography at once, 256-bit curves such as P-256 and Ed25519 quickly). A specialist site, updated on 31 December, reports a statement by the NSA and four other US offices, and a reply under one post linked a page titled \"USG Follow-Up Joint Statement on Post-Quantum Cryptography\" on nsa.gov. The Desk could not find or open that page on 31 December 2026",
+"file": "round36/lanes/R36A-banks-rails.md",
+"status": "unverified",
+"as_of": "2026-12-31"
+},
+{
+"id": "R36A-09",
+"type": "claim",
+"text": "A reply under post EV-058 says NIST moved its deadline so that P-256 and Ed25519 are banned after 2027. NIST's final report on the move to post-quantum cryptography (NIST IR 8547, October 2026) keeps the dates of its 2024 draft: quantum-vulnerable signatures and key exchange are deprecated after 2030 and disallowed after 2035, with no earlier date for DSA or pairing-based methods. On 3 December 2026 NIST said it will soon publish a faster timeline. No new NIST date was found in the records read",
+"file": "round36/lanes/R36A-banks-rails.md",
+"status": "unverified",
+"as_of": "2026-12-31"
+},
+{
+"id": "R36A-10",
+"type": "claim",
+"text": "The Five Eyes cyber agencies (of Australia, Canada, New Zealand and the United Kingdom, with the NSA and CISA) said on 22 June 2026 that frontier AI models were expected to exceed industry expectations, and that the timeline for this \"is not years, it is months\"",
+"file": "round36/lanes/R36A-banks-rails.md",
+"status": "confirmed",
+"as_of": "2026-12-31"
+},
+{
+"id": "R36A-11",
+"type": "claim",
+"text": "Post EV-029: the Swiss National Bank published a study on central bank quantum money on 23 December. The SNB's working paper 2026-15, \"Beyond post-quantum cryptography: How to issue central bank quantum currency (CBQC)\", by Esther Hänggi and Thomas Moser (an alternate member of the SNB's Governing Board), is dated 28 December 2026 on the SNB's pages. It proposes the central bank as the only issuer and checker of quantum tokens handed out through commercial banks. It is a research paper, not a plan of the SNB",
+"file": "round36/lanes/R36A-banks-rails.md",
+"status": "confirmed",
+"as_of": "2026-12-31"
+},
+{
+"id": "R36A-12",
+"type": "claim",
+"text": "Post EV-043: every crypto ATM in Minnesota must be removed from public places by 31 December. Minnesota's 2026 law (chapter 65) bans virtual currency kiosks from 1 August 2026, and operators have until 31 December 2026 to remove them from any place the public can see or reach",
+"file": "round36/lanes/R36A-banks-rails.md",
+"status": "confirmed",
+"as_of": "2026-12-31"
+},
+{
+"id": "R36A-13",
+"type": "claim",
+"text": "Post EV-053: Canada's Real-Time Rail, launched in November 2026, is a central bank digital currency under another name. Reports of November 2026 say Payments Canada launched the Real-Time Rail as a 24/7 instant payment system between banks. The Bank of Canada says it is scaling down its work on a retail central bank digital currency. A system that moves bank deposits is not money issued by the central bank to the public",
+"file": "round36/lanes/R36A-banks-rails.md",
+"status": "refuted",
+"as_of": "2026-12-28"
+},
+{
+"id": "R36A-14",
+"type": "claim",
+"text": "Post EV-004: the dollar is never cancelled, so anyone can hold old notes safely. The Federal Reserve says all US currency remains legal tender whatever its date of issue",
+"file": "round36/lanes/R36A-banks-rails.md",
+"status": "confirmed",
+"as_of": "2026-12-27"
+},
+{
+"id": "R36A-15",
+"type": "claim",
+"text": "Post EV-004: Britain cancels old notes, so a note from 30 years ago must be taken to the bank. The Bank of England withdraws old designs from use in shops, but it exchanges them with no deadline. So old notes cannot be spent but keep their value at the Bank",
+"file": "round36/lanes/R36A-banks-rails.md",
+"status": "partly confirmed",
+"as_of": "2026-12-30"
+},
+{
+"id": "R36A-16",
+"type": "claim",
+"text": "Post EV-004: the ECB's president says old euros will not be cancelled. The ECB says first series euro notes are legal tender and keep their value for good. The post's forecast that old euros will go once a digital euro arrives is an opinion",
+"file": "round36/lanes/R36A-banks-rails.md",
+"status": "confirmed",
+"as_of": "2026-10-26"
+},
+{
+"id": "R36B-01",
+"type": "claim",
+"text": "Post EV-040: US debt is 41 trillion dollars. Treasury's Debt to the Penny gives 40,899.0 billion dollars on 29 December 2026, the latest day out when read, so the 41 trillion mark had not been passed. Prediction P33-01 asks whether it is passed by 31 December 2026. The post's two options (higher mortgage rates or a weaker dollar) are opinion",
+"file": "round36/lanes/R36B-money-history.md",
+"status": "partly confirmed",
+"as_of": "2026-12-29"
+},
+{
+"id": "R36B-02",
+"type": "claim",
+"text": "FDIC: unrealized losses on banks' securities were 337.1 billion dollars at the end of September 2025 and 306.1 billion at the end of 2025",
+"file": "round36/lanes/R36B-money-history.md",
+"status": "confirmed",
+"as_of": "2025-12-31"
+},
+{
+"id": "R36B-03",
+"type": "claim",
+"text": "Post EV-051: unrealized losses were 65 billion dollars in 2008 and are 486 billion now. The FDIC's release for the third quarter of 2026 says the losses rose in the quarter but remain well below the 2023 peak, with no total on that page. A trade paper says they rose almost 45% on a year. 486 / 337.1 = 1.442, a rise of 44.2%, so 486 billion fits. The 2008 figure was not read",
+"file": "round36/lanes/R36B-money-history.md",
+"status": "partly confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R36B-04",
+"type": "claim",
+"text": "Post EV-022 (US side): US M2 leaves out time deposits of 100,000 dollars or more. The Federal Reserve's H.6 release says M2 is M1 plus small time deposits (under 100,000 dollars) and retail money market funds, less retirement accounts",
+"file": "round36/lanes/R36B-money-history.md",
+"status": "confirmed",
+"as_of": "2026-12-24"
+},
+{
+"id": "R36B-05",
+"type": "claim",
+"text": "Post EV-022 (China side): China counts M2 another way. China's statistics bureau defines M2 as M1 plus organisations' time deposits, personal deposits and other deposits, with no size limit",
+"file": "round36/lanes/R36B-money-history.md",
+"status": "confirmed",
+"as_of": "2026-12-20"
+},
+{
+"id": "R36B-06",
+"type": "claim",
+"text": "Post EV-011: gambling and rent are about half of US GDP. In 2025 spending on housing and utilities (including the rent owners are counted as paying themselves) was 3,813.968 billion dollars, 12.4% of GDP of 30,861.292 billion. Gambling is one small line of spending, not read here. Half is far too high",
+"file": "round36/lanes/R36B-money-history.md",
+"status": "refuted",
+"as_of": "2025"
+},
+{
+"id": "R36B-07",
+"type": "claim",
+"text": "Post EV-057: a carpenter would need about 365 dollars an hour to live like a carpenter in 1965. Construction production workers earned 3.31 dollars an hour in December 1965. Prices rose 10.587 times to November 2026, so that wage equals 35.04 dollars today, against an actual 39.84 dollars in November 2026. On this measure pay kept up. The post gives no method, and the data cover all construction workers, not carpenters alone",
+"file": "round36/lanes/R36B-money-history.md",
+"status": "refuted",
+"as_of": "2026-11"
+},
+{
+"id": "R36B-08",
+"type": "claim",
+"text": "Post EV-015: the median home buyer was born in 1968 in both 2007 and 2025. NAR's 2025 Profile (buyers from July 2024 to June 2025) gives a median age of 59 for all buyers, so born about 1966, not 1968. The 2007 figure was not read",
+"file": "round36/lanes/R36B-money-history.md",
+"status": "partly confirmed",
+"as_of": "2025-06-30"
+},
+{
+"id": "R36B-09",
+"type": "claim",
+"text": "Post EV-036: the Bank of England was created in 1694 because King William III ran out of money fighting France, to lend 1.2 million pounds in exchange for the right to issue notes. The Bank's own history: set up by Royal Charter on 27 July 1694 while the king was trying to raise funds for wars against France, with 1,268 members of the public lending the 1.2 million pounds in 11 days at 8% interest. The page does not say the loan was made for the right to issue notes. The Bank was nationalised in 1946 and is wholly owned by the UK government, so the model has changed",
+"file": "round36/lanes/R36B-money-history.md",
+"status": "partly confirmed",
+"as_of": "2026-12-30"
+},
+{
+"id": "R36B-10",
+"type": "claim",
+"text": "Post EV-032 (1997): the Reserve Bank of Australia sold two thirds of its gold in July 1997 because Australia has large gold reserves in the ground. The RBA's release of 3 July 1997 says it sold 167 tonnes, from 247 to 80 tonnes, for that reason",
+"file": "round36/lanes/R36B-money-history.md",
+"status": "confirmed",
+"as_of": "1997-07-03"
+},
+{
+"id": "R36B-11",
+"type": "claim",
+"text": "Post EV-032 (2026): the RBA sold 36 tonnes this autumn. The RBA says it sold around 36 tonnes in recent months, after almost 30 years at 80 tonnes, to set gold at 10% of its foreign currency and gold holdings. The post's 300 tonnes a year of Australian mine output was not checked",
+"file": "round36/lanes/R36B-money-history.md",
+"status": "confirmed",
+"as_of": "2026-12-30"
+},
+{
+"id": "R36B-12",
+"type": "claim",
+"text": "The RBA's reserve table values its gold at 15,369 million Australian dollars in September, 14,272 million in October and 14,120 million in November 2026. Tonnes are not given",
+"file": "round36/lanes/R36B-money-history.md",
+"status": "confirmed",
+"as_of": "2026-11-30"
+},
+{
+"id": "R36B-13",
+"type": "claim",
+"text": "Post EV-045: a leaked 1985 IRS letter shows the 16th Amendment was never ratified, so income tax since 1913 was stolen. The IRS's legal guide says the amendment was ratified by 40 states and lists court cases that rejected the argument (for example Miller v. United States, 1989, and United States v. Stahl, 1986). A fact check of February 2024 found that an image of a 1985 memo from the IRS Commissioner is not authentic",
+"file": "round36/lanes/R36B-money-history.md",
+"status": "refuted",
+"as_of": "2026-12-31"
+},
+{
+"id": "R36B-14",
+"type": "claim",
+"text": "Post EV-047: state and local governments put billions of tax dollars into Israeli junk bonds they cannot sell. ICIJ reported in July 2024 that US states and cities had bought more than 1.7 billion dollars of these bonds since October 2023, that they are not traded on the open market, and that Israel's bonds were still in investment grade territory after downgrades. So billions and hard to sell fit, junk does not (as of July 2024). Ratings after July 2024 were not read",
+"file": "round36/lanes/R36B-money-history.md",
+"status": "partly confirmed",
+"as_of": "2024-07-25"
+},
+{
+"id": "R36B-15",
+"type": "claim",
+"text": "Post EV-012: central banks are pushing gold down to 2,000 dollars an ounce. The World Gold Council's count for the third quarter of 2026: central banks bought 321 tonnes net, 42% more than a year before, and 675 tonnes from January to September. China's central bank bought 63 tonnes and Poland's 40. Russia's fall of 19 tonnes was the only large sale in the quarter, and the RBA later sold about 36 tonnes. The data show buying, not selling",
+"file": "round36/lanes/R36B-money-history.md",
+"status": "refuted",
+"as_of": "2026-09-30"
+},
+{
+"id": "R36B-16",
+"type": "claim",
+"text": "Post EV-019: Japan's retail sales and output missed badly. METI's preliminary figures, out on 28 December 2026: retail sales in November 2026 were 13.645 trillion yen, up 2.2% on a year but down 0.9% on the month after seasonal adjustment. A news report says output rose 0.2%, below forecasts. Forecasts were not read, so the size of the miss is not checked",
+"file": "round36/lanes/R36B-money-history.md",
+"status": "partly confirmed",
+"as_of": "2026-11-30"
+},
+{
+"id": "R36B-17",
+"type": "claim",
+"text": "Post EV-006: mining costs about 75,500 dollars a coin and 450 coins are made a day. A cash cost of 75,500 dollars a coin for the second quarter of 2026 is reported (JPMorgan's estimate is about 77,000). The reward is 3.125 coins a block since block 840,000 in 2024, at about 144 blocks a day, so 450 coins a day, and 450 x 75,500 = 33.975 million dollars a day, as the post says. The fee of 42 dollars a payment rests on a payment count the Desk did not read",
+"file": "round36/lanes/R36B-money-history.md",
+"status": "confirmed",
+"as_of": "2026-06-30"
+},
+{
+"id": "R36C-01",
+"type": "claim",
+"text": "Post EV-002: Democrats take power in the House and the Senate on 3 January. NPR reported on 3 and 4 November 2026 that Democrats won control of both chambers in the 2026 midterm elections. The new Congress meets on 3 January 2027. The rest of the post (what may happen in Cuba before then) is opinion",
+"file": "round36/lanes/R36C-power-energy-machines.md",
+"status": "confirmed",
+"as_of": "2026-11-04"
+},
+{
+"id": "R36C-02",
+"type": "claim",
+"text": "Posts EV-005 and EV-008 refer to US action on Cuba. On 28 December 2026 the United States struck a Cuban military site in Havana's Regla district. A US general said four F-35A jets dropped small bombs at 1:57 a.m. Eastern time. Trump said the target was Cuba's drone and missile program. Cuba denies having one, and its president said Cuba has never been a threat to the United States",
+"file": "round36/lanes/R36C-power-energy-machines.md",
+"status": "confirmed",
+"as_of": "2026-12-28"
+},
+{
+"id": "R36C-03",
+"type": "claim",
+"text": "Post EV-003: Trump said before the weekend that the bill would be signed, then said the opposite. On 24 December Trump said \"I'll sign it\" about the Export Controls Modernization Act of 2026 (S. 6088). In a post on Sunday 27 December Trump wrote of letting the bill move forward without a signature. The Senate passed it on 20 December by unanimous consent and the House on 21 December, 331 to 0. Reports expect it to become law without a signature in early January 2027. The claim of market manipulation is opinion",
+"file": "round36/lanes/R36C-power-energy-machines.md",
+"status": "confirmed",
+"as_of": "2026-12-28"
+},
+{
+"id": "R36C-04",
+"type": "claim",
+"text": "Post EV-013: Congress just passed a bill to cap how many AI chips China gets. The bill as reported requires a chip security mechanism so the government can check whether chips were diverted, and raises some fines from 300,000 to 1.2 million dollars. No cap on the number of chips is described",
+"file": "round36/lanes/R36C-power-energy-machines.md",
+"status": "partly confirmed",
+"as_of": "2026-12-28"
+},
+{
+"id": "R36C-05",
+"type": "claim",
+"text": "Posts EV-013 and EV-024: Cuba has the world's fifth largest cobalt reserves. USGS (Mineral Commodity Summaries 2026) puts Cuba's reserves at 500,000 tonnes, fifth after Congo (Kinshasa), Australia, Russia and Indonesia",
+"file": "round36/lanes/R36C-power-energy-machines.md",
+"status": "confirmed",
+"as_of": "2025"
+},
+{
+"id": "R36C-06",
+"type": "claim",
+"text": "Post EV-024: Cuba's share of world cobalt output is about 1% (1.1% in 2024), from about 3,800 tonnes in 2024 and about 2,000 in 2025. USGS gives 3,450 tonnes of 302,000 in 2024 (1.14%) and an estimated 2,000 of 310,000 in 2025 (0.65%). The share fits, but this edition gives 3,450 tonnes for 2024, not 3,800. The motive the post discusses is opinion",
+"file": "round36/lanes/R36C-power-energy-machines.md",
+"status": "partly confirmed",
+"as_of": "2025"
+},
+{
+"id": "R36C-07",
+"type": "claim",
+"text": "Post EV-024: fuel and power shortages and sanctions shut down the Moa nickel and cobalt venture. Reports say the Canadian partner Sherritt paused or reduced its Cuban operations because of fuel shortages. The post's figure of zero refined output in the third quarter of 2026 was not checked",
+"file": "round36/lanes/R36C-power-energy-machines.md",
+"status": "confirmed",
+"as_of": "2026"
+},
+{
+"id": "R36C-08",
+"type": "claim",
+"text": "Post EV-033: the SPR is near a limit of 252.4 million barrels set by Congress. The law sets a floor of 252,400,000 barrels for limited drawdowns under subsection (h), changed from 340,000,000 in 2021. It does not bind a full emergency drawdown under subsection (d), so it is a limit on one kind of sale, not on the reserve",
+"file": "round36/lanes/R36C-power-energy-machines.md",
+"status": "partly confirmed",
+"as_of": "2026-12-29"
+},
+{
+"id": "R36C-09",
+"type": "claim",
+"text": "EIA weekly data: the SPR held 282.7 million barrels in the week to 16 October 2026, down from 285.0 million in the week to 11 September 2026 and 411.9 million in the week to 5 December 2025",
+"file": "round36/lanes/R36C-power-energy-machines.md",
+"status": "confirmed",
+"as_of": "2026-10-16"
+},
+{
+"id": "R36C-10",
+"type": "claim",
+"text": "Posts EV-008 and EV-033: the SPR is at record lows, 3.3 million barrels above 252.4 million. News reports of December 2026 give 255.7 million barrels, the lowest since the early 1980s, and 255.7 minus 252.4 is 3.3. EIA's own December figure was not read. The post's claim that the drawdown was done on purpose to push people onto the power grid is opinion",
+"file": "round36/lanes/R36C-power-energy-machines.md",
+"status": "confirmed",
+"as_of": "2026-12"
+},
+{
+"id": "R36C-11",
+"type": "claim",
+"text": "Post EV-034: Germany has lost about 406,000 industrial jobs since 2019, and 140,200 between September 2025 and September 2026. An EY analysis of federal statistics office data, reported on 26 December 2026, gives the same numbers (a fall of 7.1%) and about 143,500 car industry jobs (17.2%). The BDI's December 2026 report sees industrial production in 2026 falling 1.5% in Germany and 0.5% in the EU and rising 2.5% worldwide",
+"file": "round36/lanes/R36C-power-energy-machines.md",
+"status": "confirmed",
+"as_of": "2026-09-30"
+},
+{
+"id": "R36C-12",
+"type": "claim",
+"text": "Post EV-039: SpaceX filed with the FCC on 28 December for Lunarlink, 605 satellites for the Moon. Many reports of 29 and 30 December 2026 say SpaceX asked the FCC to approve a 605-satellite Lunarlink network. The filing itself was not read, so the split of 288 and 317 satellites is not checked",
+"file": "round36/lanes/R36C-power-energy-machines.md",
+"status": "confirmed",
+"as_of": "2026-12-28"
+},
+{
+"id": "R36C-13",
+"type": "claim",
+"text": "Post EV-013 (Greenland): a deal means sensitive investments in Greenland need US approval. The United States, Denmark and Greenland signed a security deal on 22 September 2026 under which all three must approve investments in sensitive sectors such as mining and infrastructure by states outside NATO, its partners and the EU",
+"file": "round36/lanes/R36C-power-energy-machines.md",
+"status": "confirmed",
+"as_of": "2026-09-22"
+},
+{
+"id": "R36C-14",
+"type": "claim",
+"text": "Post EV-013 (jobs): India's biggest IT firms were suspended from the green card programme. Reports of 9 October 2026 say the US suspended eight firms from the employment-based green card process. Headlines name Infosys, TCS, Wipro, HCL, Cognizant and Capgemini, and others name Microsoft and Adobe",
+"file": "round36/lanes/R36C-power-energy-machines.md",
+"status": "confirmed",
+"as_of": "2026-10-09"
+},
+{
+"id": "R36C-15",
+"type": "claim",
+"text": "Post EV-013 (Venezuela): the US took Maduro and now controls 65 billion barrels of oil. Reports say US forces captured Nicolas Maduro on 3 January 2026 and flew him to New York, and a later report says a deal gives the US control of 65 billion barrels of Venezuela's oil reserves. The deal's terms were not read",
+"file": "round36/lanes/R36C-power-energy-machines.md",
+"status": "confirmed",
+"as_of": "2026"
+},
+{
+"id": "R36C-16",
+"type": "claim",
+"text": "Post EV-017: Paul Tudor Jones said on CNBC that US stocks face their worst capital flows since 2002 and that 2027 will be very hard, and Druckenmiller cut US stocks to near zero. Reports of 14 to 24 October 2026 carry the Jones warnings, so they are about two months old. Druckenmiller's holdings sit in a filing on EDGAR, which the owner has not allowed for this check",
+"file": "round36/lanes/R36C-power-energy-machines.md",
+"status": "partly confirmed",
+"as_of": "2026-10-14"
+},
+{
+"id": "R36C-17",
+"type": "claim",
+"text": "Post EV-025: Treasury Secretary Bessent answered Musk's prediction that money will not matter by 2036. Musk's remark is reported (an interview with The Economist). No record was found of Bessent answering it with the words in the post. In March 2026 Bessent disagreed with Musk about work becoming optional",
+"file": "round36/lanes/R36C-power-energy-machines.md",
+"status": "unverified",
+"as_of": "2026-12-31"
+},
+{
+"id": "R36C-18",
+"type": "claim",
+"text": "Post EV-023: a data centre firm (IREN) signed a five-year contract at about 22 million dollars a year per IT megawatt, with the customer prepaying 90% of the GPU cost. IREN's results release of 5 November 2026 says it signed a five-year contract at about 22 million dollars per megawatt with 90% of the GPU capex prepaid. The lines read do not say whether 22 million is per year. The Wells Fargo chart in the post is not public",
+"file": "round36/lanes/R36C-power-energy-machines.md",
+"status": "partly confirmed",
+"as_of": "2026-11-05"
+},
+{
 "id": "R4A-01",
 "type": "claim",
 "text": "COFER Q2 2026 allocated shares: USD 56.70%, EUR 20.60%, JPY 4.96%, GBP 4.57%, CAD 2.47%, AUD 2.25%, CNY 2.11%, CHF 0.27%, other 6.06%. Total FX reserves $13.2T. USD was 70.8% in 2000",
@@ -36822,6 +37251,46 @@
 "plan_version": "6.2"
 },
 {
+"id": "D-36-01",
+"type": "decision",
+"text": "Every post in the X evidence capture is checked before it enters the Desk (REQ-035). Round 36 took one main claim from each of the 58 posts and checked it against its record: 11 confirmed, 15 partly confirmed, 5 refuted, 3 unverified, 2 not found, 10 opinions and 12 not checked (videos, links, ideas, private claims and one analysis with no figures). The Desk shows every post in a register table, and its 28 cards show only what the records confirm, refute or leave open, with the record beside each. PLAN 5.10 now says how a checked post reaches a card. The X headline timeline stays out of the round and needs no checking. Why: The owner asked for the X evidence to enter the Desk and for each post to be checked first. A post is a claim, not a fact, until a record backs it (R-SPEECH-CLAIM). A register keeps all 58 posts in view without turning unchecked claims into Desk findings",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-31",
+"plan_version": "6.2"
+},
+{
+"id": "D-36-02",
+"type": "decision",
+"text": "The statement of 30 December 2026 on post-quantum cryptography, which posts name and a specialist site reports, stays unverified (R36A-08). Curiosity probe CU-005 is reopened as OPEN: its SIDE ending said that no record shows such a statement, which went beyond what the Desk had read. Its early December findings stay as a side note, with the advisory dated 2 December as on the NSA's list. P34-02 and P34-09 do not move, because the NIST dates in the records read are unchanged (R36A-09). Why: Not finding a page is not proof that it does not exist. A specialist site and a reply give a title and a date that the agency page can confirm or refute, so the honest ending is OPEN with the next read named",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-31",
+"plan_version": "6.2"
+},
+{
+"id": "D-36-03",
+"type": "decision",
+"text": "No X account is named in Round 36. Public office holders, public figures in their public roles and companies are named. A post that calls an unnamed company's shares a scam is described in neutral words (EV-038), an AI chatbot's list is called that and its maker is not named, and posts on Cuba, Venezuela, Israel and the US parties are checked in neutral words, with both sides' statements where the records give them. Why: The repository and the Desk are public, and the private persons who wrote the posts did not ask to be named (D-XEV-01). R-NEUTRAL asks for neutral words on every leader, people and faith",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-31",
+"plan_version": "6.2"
+},
+{
+"id": "D-36-04",
+"type": "decision",
+"text": "Round 36 registers no predictions, under a waiver in its ROUND.json. Its claims are about the past and present. The one live number among them, US debt passing 41 trillion dollars by 31 December 2026, is already prediction P33-01, scored from the Treasury's 31 December figure when it is out on 2 January 2027. Why: A checking round tests claims against records. Writing a new number for a question already registered would create a second, later forecast of the same event (R-PREREG)",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-31",
+"plan_version": "6.2"
+},
+{
+"id": "D-36-05",
+"type": "decision",
+"text": "Sixteen leads whose named record Round 36 read move from queued to read, with the round and the claim rows named: CQ-005, CQ-007, CQ-011, CQ-013, CQ-014, CQ-021, CQ-022, CQ-023, CQ-026, CQ-028, CQ-029, CQ-031, CQ-034, CQ-035, CQ-038 and CQ-040. Leads checked only through news reports, or whose record was not found, stay queued, because the record may still appear. Why: PLAN 5.10 lets a lead change status only when a round reads the record it names. A news report about a record is not the record",
+"file": "vault/decisions.jsonl",
+"date": "2026-12-31",
+"plan_version": "6.2"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -37294,7 +37763,7 @@
 "type": "lead",
 "text": "Lead, not evidence (SIDE, Machines, from EV-005 on X): Replies name Cuba's nickel and cobalt as the real motive. Cobalt ties to batteries and data centres, which is the Desk's Machines theme. Question: How much cobalt and nickel does Cuba mine and hold, as a share of the world? Record to read: USGS Mineral Commodity Summaries 2026, cobalt and nickel tables.",
 "file": "vault/leads.jsonl",
-"status": "queued",
+"status": "read",
 "date": "2026-12-31",
 "url": "https://x.com/i/status/2137278316474495321"
 },
@@ -37312,7 +37781,7 @@
 "type": "lead",
 "text": "Lead, not evidence (SIDE, Rails, from EV-004 on X): The post says the dollar is the reserve currency partly because old notes are never cancelled, while Europe cancels. Replies push back: the Bank of England honours every genuine old note, the US took gold coins in 1933 (Order 6102), and banks in Romania take only dollar notes from 2004 on. Question: What do the central banks themselves say about old notes? Is this a real difference or a myth the Rulebook should correct? Record to read: Bank of England page on exchanging withdrawn notes. Federal Reserve page on legal tender of all US notes. ECB page on the first euro series.",
 "file": "vault/leads.jsonl",
-"status": "queued",
+"status": "read",
 "date": "2026-12-31",
 "url": "https://x.com/i/status/2137283791236284543"
 },
@@ -37348,7 +37817,7 @@
 "type": "lead",
 "text": "Lead, not evidence (OPEN, Energy, from EV-008 on X): The post says the Strategic Petroleum Reserve was drained to record lows over the last five years on purpose. Question: What is the SPR level now against its record low, and what were the sales and buybacks since 2021? Record to read: EIA weekly SPR stocks. Department of Energy SPR sales and purchase notices.",
 "file": "vault/leads.jsonl",
-"status": "queued",
+"status": "read",
 "date": "2026-12-31",
 "url": "https://x.com/i/status/2137287690970132739"
 },
@@ -37366,7 +37835,7 @@
 "type": "lead",
 "text": "Lead, not evidence (SIDE, Method, from EV-011 on X): Readers ask why rent and gambling count in GDP and say services are half of it. They do not know how GDP treats housing (owners' imputed rent) or health spending. Question: How is GDP made: what share is housing services, health care and finance, and has that share grown since 2000? Record to read: BEA NIPA table 2.4.5 (spending by type). BEA notes on imputed rent.",
 "file": "vault/leads.jsonl",
-"status": "queued",
+"status": "read",
 "date": "2026-12-31",
 "url": "https://x.com/i/status/2137214270672609528"
 },
@@ -37375,7 +37844,7 @@
 "type": "lead",
 "text": "Lead, not evidence (FIT candidate, Gold, from EV-012 on X): A Turkish post says central banks are driving gold down to 2,000 USD an ounce, and a reply says the price \"has dropped to 2000\". Another blames high US bond yields. Question: What is the gold price on 31 December 2026 against its 2026 high? If it really fell toward 2,000, the Desk's Gold cards and the neutral gold layer odds (S2) need a look. Record to read: LBMA gold PM price, daily, 2026. World Gold Council central bank purchases, Q3 2026.",
 "file": "vault/leads.jsonl",
-"status": "queued",
+"status": "read",
 "date": "2026-12-31",
 "url": "https://x.com/i/status/2137278717235753178"
 },
@@ -37438,7 +37907,7 @@
 "type": "lead",
 "text": "Lead, not evidence (SIDE, Pipes, from EV-022 on X): China's broad money is 361.04 trillion yuan (November), but a reply warns China and the US define M2 differently. Same theme as CQ-001. Question: How is each M2 made, and what is a like-for-like comparison? Record to read: PBoC money supply release, November 2026. Fed H.6 definitions.",
 "file": "vault/leads.jsonl",
-"status": "queued",
+"status": "read",
 "date": "2026-12-31",
 "url": "https://x.com/i/status/2137659716654551136"
 },
@@ -37447,7 +37916,7 @@
 "type": "lead",
 "text": "Lead, not evidence (FIT candidate, Machines, from EV-023 on X): Wells Fargo sees US compute demand above installed supply by 86% in Q3 2027. IREN signed a 5-year deal at about 22 million USD per IT megawatt a year, with the client prepaying 90% of GPU costs. A reply: CoreWeave's Meta-backed SPV paid about 7.4% while its own unsecured notes paid about 15.6% four days later. Question: The 820 point gap prices who stands behind the contract. What does that spread say about the chance that compute becomes money-like collateral (S3)? Record to read: IREN quarterly report. CoreWeave SPV and notes offering documents. The Wells Fargo note if public.",
 "file": "vault/leads.jsonl",
-"status": "queued",
+"status": "read",
 "date": "2026-12-31",
 "url": "https://x.com/i/status/2137522226941374529"
 },
@@ -37456,7 +37925,7 @@
 "type": "lead",
 "text": "Lead, not evidence (SIDE, Machines, from EV-024 on X): A reply to the Cuba posts says Cuba's cobalt is about 1% of world supply: about 3,800 tonnes in 2024 (number 5, per USGS), about 2,000 in 2025, and the Moa mine shut in 2026 with zero refined output in Q3. Answers CQ-005 in part. Question: Do USGS and Sherritt's own reports confirm these figures? Record to read: USGS Mineral Commodity Summaries 2026, cobalt. Sherritt International Q3 2026 report.",
 "file": "vault/leads.jsonl",
-"status": "queued",
+"status": "read",
 "date": "2026-12-31",
 "url": "https://x.com/i/status/2137562010380583352"
 },
@@ -37483,7 +37952,7 @@
 "type": "lead",
 "text": "Lead, not evidence (FIT candidate, Rails, from EV-029 on X): The Swiss National Bank published a paper on 23 December 2026 proposing a Central Bank Quantum Currency: issued only by the central bank, every payment checked by it, no offline payments. Replies object to central checking of every payment. Question: What does the SNB paper actually propose, and is it staff research or policy? It bears on how rails may change after the quantum warnings (CQ-041). Record to read: SNB working papers page, 23 December 2026.",
 "file": "vault/leads.jsonl",
-"status": "queued",
+"status": "read",
 "date": "2026-12-31",
 "url": "https://x.com/i/status/2137468359453151274"
 },
@@ -37501,7 +37970,7 @@
 "type": "lead",
 "text": "Lead, not evidence (FIT candidate, Gold, from EV-032 on X): The post says the Reserve Bank of Australia sold 36 tonnes of gold this autumn, about six weeks of Australian mine output. Question: Did the RBA sell 36 tonnes in 2026? A central bank seller in 2026 would cut against the Desk's central-bank gold buying story. Record to read: RBA statement or annual report. IMF IFS gold holdings for Australia. World Gold Council central bank statistics.",
 "file": "vault/leads.jsonl",
-"status": "queued",
+"status": "read",
 "date": "2026-12-31",
 "url": "https://x.com/i/status/2137511378290360530"
 },
@@ -37510,7 +37979,7 @@
 "type": "lead",
 "text": "Lead, not evidence (FIT candidate, Energy, from EV-033 on X): The Strategic Petroleum Reserve is 3.3 million barrels above a \"Congressional limit\" of 252.4 million. Replies say draws go to 243 or 241 million, and many ask what the limit means and what happens when it is reached. Bridge with CQ-011. Question: Which law sets 252.4 million, and what must happen before a draw goes below it? Record to read: EIA weekly SPR stocks. Department of Energy sale notices. The statute that sets the floor.",
 "file": "vault/leads.jsonl",
-"status": "queued",
+"status": "read",
 "date": "2026-12-31",
 "url": "https://x.com/i/status/2137987622006112472"
 },
@@ -37528,7 +37997,7 @@
 "type": "lead",
 "text": "Lead, not evidence (SIDE, Debt, from EV-036 on X): The Bank of England began in 1694 as a 1.2 million pound loan to the king for war, at 8%, paid from new ship-tonnage and liquor taxes. Question: Is the 8% and the tax backing right? This is a clean story for the Rulebook on how central banks and war debt began. Record to read: Bank of England history pages. The Tonnage Act 1694.",
 "file": "vault/leads.jsonl",
-"status": "queued",
+"status": "read",
 "date": "2026-12-31",
 "url": "https://x.com/i/status/2137805818636669214"
 },
@@ -37555,7 +38024,7 @@
 "type": "lead",
 "text": "Lead, not evidence (SIDE, Rails, from EV-043 on X): Minnesota must remove every crypto ATM from public places by 31 December 2026. Question: Which law does this, and is it a ban or a move indoors? Record to read: Minnesota statute or Commerce Department notice, 2026.",
 "file": "vault/leads.jsonl",
-"status": "queued",
+"status": "read",
 "date": "2026-12-31",
 "url": "https://x.com/i/status/2138278432509489257"
 },
@@ -37564,7 +38033,7 @@
 "type": "lead",
 "text": "Lead, not evidence (SIDE, Debt, from EV-045 on X): A viral post says a 1985 IRS letter proves the 16th Amendment was never ratified. Replies say it is a long-debunked fake, and others ask \"why are we still paying taxes?\" Question: What do the courts and the IRS say? A short Rulebook note could stop readers falling for it. Record to read: IRS page on frivolous tax arguments. US v. Thomas (7th Cir. 1986) on ratification.",
 "file": "vault/leads.jsonl",
-"status": "queued",
+"status": "read",
 "date": "2026-12-31",
 "url": "https://x.com/i/status/2138254397285060896"
 },
@@ -37591,7 +38060,7 @@
 "type": "lead",
 "text": "Lead, not evidence (FIT candidate, Pipes, from EV-051 on X): US banks' unrealized losses: 65 billion USD in 2008, 486 billion now. Replies say it only tracks rates, matters only if deposits flee, and should be shown as a share of assets. Question: What does the FDIC show for Q3 2026, as a share of bank capital? This ties to CQ-017: losses matter if cyber fears move deposits. Record to read: FDIC Quarterly Banking Profile, Q3 2026, unrealized losses on securities.",
 "file": "vault/leads.jsonl",
-"status": "queued",
+"status": "read",
 "date": "2026-12-31",
 "url": "https://x.com/i/status/2138358643699392785"
 },
@@ -37609,14 +38078,14 @@
 "type": "lead",
 "text": "Lead, not evidence (SIDE, Rails, from EV-053 on X): A post calls Canada's Real-Time Rail (launched November 2026) a CBDC. Replies say the Bank of Canada shelved its retail CBDC in September 2024 and RTR is an interbank payment rail. Question: What is RTR in the official record, and who can use it in 2027? Record to read: Payments Canada RTR pages. Bank of Canada statement, September 2024.",
 "file": "vault/leads.jsonl",
-"status": "queued",
+"status": "read",
 "date": "2026-12-31",
 "url": "https://x.com/i/status/2138284915938464183"
 },
 {
 "id": "CQ-041",
 "type": "lead",
-"text": "Lead, not evidence (FIT candidate, Rails, from EV-058 on X): Five US agencies issued a joint statement on post-quantum cryptography on 30 December 2026. Per posts: pairing-based crypto and DSA must move now, 256-bit curves (Bitcoin, Ed25519) must move quickly, and a reply says NIST cut the deadline so P-256 and Ed25519 are banned after 31 December 2027. Question: What must Bitcoin and Ethereum do, and by when? What should we see if they act: a BIP or EIP and its vote. This touches the Desk's neutral layer (S2). Record to read: USG Follow-Up Joint Statement on Post-Quantum Cryptography (nsa.gov). NIST IR 8547 update. Bitcoin BIPs and Ethereum EIPs on quantum migration. Probed in RUN-2026-12-31-X1 (CU-005): SIDE: the posts' list of methods matches the NSA advisory of 3 December 2026. No record shows a statement by five agencies on 30 December or a NIST ban after 2027",
+"text": "Lead, not evidence (FIT candidate, Rails, from EV-058 on X): Five US agencies issued a joint statement on post-quantum cryptography on 30 December 2026. Per posts: pairing-based crypto and DSA must move now, 256-bit curves (Bitcoin, Ed25519) must move quickly, and a reply says NIST cut the deadline so P-256 and Ed25519 are banned after 31 December 2027. Question: What must Bitcoin and Ethereum do, and by when? What should we see if they act: a BIP or EIP and its vote. This touches the Desk's neutral layer (S2). Record to read: USG Follow-Up Joint Statement on Post-Quantum Cryptography (nsa.gov). NIST IR 8547 update. Bitcoin BIPs and Ethereum EIPs on quantum migration. Probed in RUN-2026-12-31-X1 (CU-005): OPEN (corrected in Round 36): the posts' list of methods matches the NSA advisory of 2 December 2026. A statement of 30 December by five agencies is reported by a specialist site but was not found on the agencies' pages, and no NIST record read shows a ban after 2027 (R36A-08, R36A-09, D-36-02)",
 "file": "vault/leads.jsonl",
 "status": "probed",
 "date": "2026-12-31",
@@ -37885,6 +38354,11 @@
 "from": "REQ-034",
 "rel": "fed",
 "to": "page-xev"
+},
+{
+"from": "REQ-035",
+"rel": "fed",
+"to": "round36"
 },
 {
 "from": "REQ-004",
@@ -50230,6 +50704,261 @@
 "from": "R35G-15",
 "rel": "in",
 "to": "round35"
+},
+{
+"from": "R36A-01",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36A-02",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36A-03",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36A-04",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36A-05",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36A-06",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36A-07",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36A-08",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36A-09",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36A-10",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36A-11",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36A-12",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36A-13",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36A-14",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36A-15",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36A-16",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36B-01",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36B-02",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36B-03",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36B-04",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36B-05",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36B-06",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36B-07",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36B-08",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36B-09",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36B-10",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36B-11",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36B-12",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36B-13",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36B-14",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36B-15",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36B-16",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36B-17",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36C-01",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36C-02",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36C-03",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36C-04",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36C-05",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36C-06",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36C-07",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36C-08",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36C-09",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36C-10",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36C-11",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36C-12",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36C-13",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36C-14",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36C-15",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36C-16",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36C-17",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "R36C-18",
+"rel": "in",
+"to": "round36"
 },
 {
 "from": "R4A-01",
@@ -65705,6 +66434,191 @@
 "from": "D-XEV-01",
 "rel": "used",
 "to": "SRC-034A"
+},
+{
+"from": "D-36-01",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "D-36-01",
+"rel": "relied_on",
+"to": "R-SPEECH-CLAIM"
+},
+{
+"from": "D-36-01",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-36-01",
+"rel": "relied_on",
+"to": "R-DEPTH"
+},
+{
+"from": "D-36-01",
+"rel": "relied_on",
+"to": "R-VERBATIM"
+},
+{
+"from": "D-36-01",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-36-01",
+"rel": "used",
+"to": "REQ-035"
+},
+{
+"from": "D-36-01",
+"rel": "used",
+"to": "SRC-034A"
+},
+{
+"from": "D-36-01",
+"rel": "used",
+"to": "round36"
+},
+{
+"from": "D-36-02",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "D-36-02",
+"rel": "relied_on",
+"to": "R-SPEECH-CLAIM"
+},
+{
+"from": "D-36-02",
+"rel": "relied_on",
+"to": "R-CURIOSITY"
+},
+{
+"from": "D-36-02",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-36-02",
+"rel": "relied_on",
+"to": "R-BELIEF-RECORD"
+},
+{
+"from": "D-36-02",
+"rel": "used",
+"to": "REQ-034"
+},
+{
+"from": "D-36-02",
+"rel": "used",
+"to": "REQ-035"
+},
+{
+"from": "D-36-02",
+"rel": "used",
+"to": "CQ-041"
+},
+{
+"from": "D-36-02",
+"rel": "used",
+"to": "R36A-08"
+},
+{
+"from": "D-36-02",
+"rel": "used",
+"to": "R36A-09"
+},
+{
+"from": "D-36-03",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "D-36-03",
+"rel": "relied_on",
+"to": "R-NEUTRAL"
+},
+{
+"from": "D-36-03",
+"rel": "relied_on",
+"to": "R-OPEN-SOURCE-ETHICS"
+},
+{
+"from": "D-36-03",
+"rel": "relied_on",
+"to": "R-PLAIN"
+},
+{
+"from": "D-36-03",
+"rel": "used",
+"to": "REQ-035"
+},
+{
+"from": "D-36-03",
+"rel": "used",
+"to": "D-XEV-01"
+},
+{
+"from": "D-36-04",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "D-36-04",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-36-04",
+"rel": "relied_on",
+"to": "R-ROUND-GATE"
+},
+{
+"from": "D-36-04",
+"rel": "used",
+"to": "REQ-035"
+},
+{
+"from": "D-36-04",
+"rel": "used",
+"to": "P33-01"
+},
+{
+"from": "D-36-04",
+"rel": "used",
+"to": "round36"
+},
+{
+"from": "D-36-05",
+"rel": "in",
+"to": "round36"
+},
+{
+"from": "D-36-05",
+"rel": "relied_on",
+"to": "R-VAULT-FIRST"
+},
+{
+"from": "D-36-05",
+"rel": "relied_on",
+"to": "R-SPEECH-CLAIM"
+},
+{
+"from": "D-36-05",
+"rel": "relied_on",
+"to": "R-DEPTH"
+},
+{
+"from": "D-36-05",
+"rel": "used",
+"to": "REQ-035"
+},
+{
+"from": "D-36-05",
+"rel": "used",
+"to": "round36"
 },
 {
 "from": "REQ-008",

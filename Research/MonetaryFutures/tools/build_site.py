@@ -46,6 +46,7 @@ blocks = [
     ("ROUND33_DATA", "R33", load("round33/r33_data.json")),
     ("ROUND34_DATA", "R34", load("round34/r34_data.json")),
     ("ROUND35_DATA", "R35", load("round35/r35_data.json")),
+    ("ROUND36_DATA", "R36", load("round36/r36_data.json")),
     ("LEARN_DATA", "LEARN", merged(["site/learn101.json", "site/r3_learn.json", "site/dc_learn.json", "site/r4_learn.json", "site/r5_learn.json"])),
     # every site/*_odds.json is merged, so a new round only adds its own file (the round gate checks plausible cards have one)
     ("ODDS_DATA", "ODDS", merged(sorted(str(p.relative_to(root)) for p in (root / "site").glob("*_odds.json")))),

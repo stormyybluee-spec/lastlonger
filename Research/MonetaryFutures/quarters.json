@@ -335,7 +335,14 @@
      "id": "REQ-034",
      "title": "Read the X evidence capture into the Desk as leads, and keep the X headline timeline apart",
      "status": "done",
-     "landed": "31 December 2026. The capture's 58 posts, 248 replies and 45 curiosity lines are stored word for word (SRC-034A), with private accounts not named. The 45 lines are leads in vault/leads.jsonl, never evidence (D-XEV-01, PLAN 5.10). The curiosity seat probed three (RUN-2026-12-31-X1): US debt was 40,899.0 billion dollars on 29 December, short of 41 trillion with two days left, the claim of a new quantum deadline traces to early December records that set no date, and the Fed's balance sheet is still growing. Eight Desk items touched by leads went to the collection manager. The capture's path into the Desk was corrected first (Sheet revision 30), and the prompt for the separate X headline timeline was written in the thread"
+     "landed": "31 December 2026. The capture's 58 posts, 248 replies and 45 curiosity lines are stored word for word (SRC-034A), with private accounts not named. The 45 lines are leads in vault/leads.jsonl, never evidence (D-XEV-01, PLAN 5.10). The curiosity seat probed three (RUN-2026-12-31-X1): US debt was 40,899.0 billion dollars on 29 December, short of 41 trillion with two days left, no record read sets the new quantum deadline the posts claim (corrected in Round 36: a statement of 30 December is reported but not yet read), and the Fed's balance sheet is still growing. Eight Desk items touched by leads went to the collection manager. The capture's path into the Desk was corrected first (Sheet revision 30), and the prompt for the separate X headline timeline was written in the thread"
+    },
+    {
+     "date": "2026-12-31",
+     "id": "REQ-035",
+     "title": "Check the X evidence posts claim by claim, and add to the Desk only what the records confirm",
+     "status": "done",
+     "landed": "31 December 2026, Round 36. One main claim was taken from each of the 58 posts and checked against its record, with 37 records saved and checksummed: 11 confirmed, 15 partly confirmed, 5 refuted, 3 unverified, 2 not found, 10 opinions and 12 not checked (videos, links, ideas, private claims and one analysis with no figures). The Desk shows 28 cards in three groups (banks and rails, debt and gold and history, power and machines) and a table of all 58 posts with their results. 51 claim rows in three lane files, every quote found in a saved record and every number recomputed (VERIFY_R36.md). The red team raised 22 findings from 14 voices, and the court made decisions D-36-01 to D-36-05. Curiosity probe CU-005 was reopened, because its note that no record shows a statement of 30 December went too far. Sixteen leads whose record was read are now marked read"
     }
    ],
    "outputs": [
@@ -978,6 +985,16 @@
      "summary": "The owner's X evidence capture, a Sheet that a browsing Claude chat filled with 58 posts the owner sent from X, was read into the Vault.",
      "round": null,
      "link": "#plan"
+    },
+    {
+     "date": "2026-12-31",
+     "end": "2026-12-31",
+     "kind": "Round",
+     "area": "Desk",
+     "title": "Round 36: The X evidence, checked post by post: 58 posts against their records (REQ-035, Intelligence tab, Desk)",
+     "summary": "The owner asked why the 58 posts of the X evidence capture were not on the Desk, and said every post must be checked before it goes in, while the separate X headline timeline needs no check.",
+     "round": 36,
+     "link": "#r36host"
     }
    ],
    "rounds": [
@@ -1014,7 +1031,8 @@
     32,
     33,
     34,
-    35
+    35,
+    36
    ],
    "scored": {
     "n": 70,

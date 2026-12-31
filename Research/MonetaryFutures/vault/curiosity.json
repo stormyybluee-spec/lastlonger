@@ -1011,14 +1011,19 @@
       }
      ],
      "stop": "budget",
-     "ending": "SIDE",
-     "finding": "The posts mix two records of early December with claims no record shows. On 2 December 2026 the National Cyber Director, the NSA and CISA said that \"American SI companies have disclosed discoveries that impact the security of some cryptography currently in use\", that these advances \"do not present an immediate and widespread threat to that cryptography\", and that the move to post-quantum methods should speed up under Executive Order 14412. The statement names no method and no date. The NSA's advisory of 3 December asks owners of national security systems to list and flag DSA, EdDSA, pairing-based cryptography and elliptic curves other than P-384 and P-521, a list that covers every 256-bit curve, including the one Bitcoin uses, though it names no cryptocurrency and sets no date. No record shows a statement by five agencies on 30 December or a NIST ban on P-256 and Ed25519 after 2027. The 2027 date in the news is the CNSA 2.0 buying rule for national security systems, and CNSA 2.0 still aims at 2035.",
-     "sources": [
-      "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
-      "https://aha.org/cybersecurity-government-intelligence-reports/2026-12-03-national-security-agency-cybersecurity-advisory-immediate-actions-push",
-      "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html"
-     ],
-     "why_not_stack": "The official dates behind the R34 card (NIST's 2030 and 2035) have not changed, and the agencies say there is no immediate and widespread threat, so P34-02 and P34-09 do not move. The new channel, weaknesses found with the help of AI rather than by a quantum machine, is kept for the next round on Rails or Gold, with the Swiss National Bank's paper on a central bank currency built for a quantum world (lead CQ-026)."
+     "ending": "OPEN",
+     "next": "Read the 'USG Follow-Up Joint Statement on Post-Quantum Cryptography' of 30 December 2026 on nsa.gov, which a specialist site reports and a reply on X names, and NIST's revised deprecation timeline when it is out, then look at P34-02 again. Round 36 could not find either on 31 December 2026 (R36A-08, R36A-09). Corrected in Round 36: this probe first ended SIDE and said that no record shows a statement by five agencies on 30 December, which went beyond what the Desk had read (D-36-02)",
+     "side_notes": [
+      {
+       "finding": "The posts draw on two records of early December. On 2 December 2026 the National Cyber Director, the NSA and CISA said that \"American SI companies have disclosed discoveries that impact the security of some cryptography currently in use\", that these advances \"do not present an immediate and widespread threat to that cryptography\", and that the move to post-quantum methods should speed up under Executive Order 14412. The statement names no method and no date. The NSA's advisory of 2 December (dated so on the NSA's list, and posted by the American Hospital Association on 3 December) asks owners of national security systems to list and flag DSA, EdDSA, pairing-based cryptography and elliptic curves other than P-384 and P-521, a list that covers every 256-bit curve, including the one Bitcoin uses, though it names no cryptocurrency and sets no date. No NIST record read shows a ban on P-256 and Ed25519 after 2027. The 2027 date in the news is the CNSA 2.0 buying rule for national security systems, and CNSA 2.0 still aims at 2035.",
+       "sources": [
+        "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+        "https://aha.org/cybersecurity-government-intelligence-reports/2026-12-03-national-security-agency-cybersecurity-advisory-immediate-actions-push",
+        "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html"
+       ],
+       "why_not_stack": "The official dates behind the R34 card (NIST's 2030 and 2035) have not changed, and the agencies say there is no immediate and widespread threat, so P34-02 and P34-09 do not move. The new channel, weaknesses found with the help of AI rather than by a quantum machine, is kept for the next round on Rails or Gold, with the Swiss National Bank's paper on a central bank currency built for a quantum world (lead CQ-026)."
+      }
+     ]
     },
     {
      "id": "CU-006",

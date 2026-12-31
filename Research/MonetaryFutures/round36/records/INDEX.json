@@ -1,0 +1,335 @@
+[
+ {
+  "file": "nsa_guidance_list_2026-12-31.md",
+  "bytes": 1098,
+  "sha256": "c3786f1a8fed299dcd9aec73ab1a8405b8eba96b9146b8bcaaec6fb9892251fd",
+  "origin": "NSA, Cybersecurity Advisories and Guidance list, page 1 (newest first)",
+  "url": "https://www.nsa.gov/cybersecurity-guidance",
+  "read": "2026-12-31",
+  "how": "reader"
+ },
+ {
+  "file": "nsa_press_tags_2026-12-31.md",
+  "bytes": 1824,
+  "sha256": "1b98c23f5905bd63a8e6cce558e3d345c4799739a54b273c444a8b964b0c57c1",
+  "origin": "NSA press room: the quantum tag, the frontier models tag, the Five Eyes statement of 22 June 2026, and the post-quantum resources page",
+  "url": "https://www.nsa.gov/Press-Room/News-Highlights/Tag/323065/frontier-models/",
+  "read": "2026-12-31",
+  "how": "reader"
+ },
+ {
+  "file": "oncd_nsa_cisa_joint_statement_2026-12-02.md",
+  "bytes": 1332,
+  "sha256": "9c99d272ba7a5fe24e0299cbb4be18240cf1b5e1aebefe8d492ec2e0683bfc6a",
+  "origin": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities (ONCD, NSA and CISA), 2 December 2026",
+  "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+  "read": "2026-12-31",
+  "how": "reader"
+ },
+ {
+  "file": "nist_ir8547_final.md",
+  "bytes": 1072,
+  "sha256": "20b92186faef5b9ebeb869b40cd2023f527f5cc75dd534996cedde8405b45f0e",
+  "origin": "NIST IR 8547, Transition to Post-Quantum Cryptography Standards (final, October 2026)",
+  "url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf",
+  "read": "2026-12-31",
+  "how": "reader"
+ },
+ {
+  "file": "postquantum_nsa_advisory_page.md",
+  "bytes": 1360,
+  "sha256": "2bc9501eca08d7731389c4b57f746d16ba0cd5073a61ba5a7c4668d0aa1c7ed5",
+  "origin": "PostQuantum.com, page on the NSA post-quantum advisory (published 3 December 2026, notes updates of 23 and 31 December 2026)",
+  "url": "https://postquantum.com/security-pqc/nsa-post-quantum-advisory/",
+  "read": "2026-12-31",
+  "how": "reader"
+ },
+ {
+  "file": "search_nsa_dec30.md",
+  "bytes": 1067,
+  "sha256": "88a56cf6d3a1d602a834ed0b8b749a5dfed320aeab1d6b59c98cccd4bf195780",
+  "origin": "Searches for an NSA or multi-agency statement dated 30 December 2026",
+  "url": "https://www.nsa.gov/cybersecurity-guidance",
+  "read": "2026-12-31",
+  "how": "search"
+ },
+ {
+  "file": "snb_wp_2026_15.md",
+  "bytes": 1455,
+  "sha256": "695eea622cc76971dd802cfa64991467472ff92e500f22f6bdbd11346f2f9d69",
+  "origin": "Swiss National Bank, Working Paper 2026-15: Beyond post-quantum cryptography: How to issue central bank quantum currency (CBQC)",
+  "url": "https://www.snb.ch/en/publications/research/working-papers/2026/working_paper_2026_15",
+  "read": "2026-12-31",
+  "how": "reader"
+ },
+ {
+  "file": "mn_house_newlaws_2026_5739.md",
+  "bytes": 1041,
+  "sha256": "5f0215c1c4102fed8d02b34bb9e18a573c72c1a05a24f11561952bf6740c9f34",
+  "origin": "Minnesota House of Representatives, New Laws 2026: ban on virtual currency kiosks (HF3642/SF3868, chapter 65)",
+  "url": "https://www.house.mn.gov/NewLaws/story/2026/5739",
+  "read": "2026-12-31",
+  "how": "reader"
+ },
+ {
+  "file": "search_bank_incidents_dec2026.md",
+  "bytes": 3242,
+  "sha256": "50962717ec8707db0816472ec9ad6a7f47f859b179dbccf1cba3e0a06cc09497",
+  "origin": "Search results on bank cyber incidents and outages, December 2026 (Maybank Singapore, Bank of Cyprus, Dutch banks, Standard Chartered, Bangladesh, the count of 234 banks)",
+  "url": "https://www.businesstoday.com.my/2026/12/28/maybank-singapore-hit-by-cybersecurity-incident-that-saw-unauthorised-transfers/",
+  "read": "2026-12-31",
+  "how": "search"
+ },
+ {
+  "file": "search_spr_dec2026.md",
+  "bytes": 1160,
+  "sha256": "f84116d367dca9860309c6c188fb371d6c2dfd38c5a76c77782c241f8b1f9b45",
+  "origin": "Search results on the US Strategic Petroleum Reserve level and the 252.4 million barrel limit, December 2026",
+  "url": "https://stockanalysis.com/news/strategic-petroleum-reserve-record-low-december-2026/",
+  "read": "2026-12-31",
+  "how": "search"
+ },
+ {
+  "file": "search_lunarlink.md",
+  "bytes": 1015,
+  "sha256": "a12b867a13e259cb4f079fe26d06ccdd6ba535086ddbe1510f29324b2bd8bbeb",
+  "origin": "Search results on SpaceX's Lunarlink filing with the FCC",
+  "url": "https://thenextweb.com/news/spacex-lunarlink-moon-satellite-network-605-fcc",
+  "read": "2026-12-31",
+  "how": "search"
+ },
+ {
+  "file": "aljazeera_chip_bill_2026-12-28.md",
+  "bytes": 1720,
+  "sha256": "ad49438d2ea9490ae87f861502759b998ac6db9a998fc762df96c6080df9cf18",
+  "origin": "Al Jazeera, 'Trump refuses to sign US Congress's effort to restrict chip sales to China', 28 December 2026",
+  "url": "https://aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+  "read": "2026-12-31",
+  "how": "reader"
+ },
+ {
+  "file": "search_congress_2027.md",
+  "bytes": 958,
+  "sha256": "798002b6077df36216dd4f778012de2d3db46fc3437a44d3b446708b85c43dda",
+  "origin": "Search results on the 2026 US midterm elections and control of the 120th Congress",
+  "url": "https://www.opb.org/article/2026/11/04/2026-midterms-democrats-win-the-senate/",
+  "read": "2026-12-31",
+  "how": "search"
+ },
+ {
+  "file": "search_ptj_bessent.md",
+  "bytes": 1850,
+  "sha256": "3eb71d5f47ae09935b3e733b1b4eddc7ed2987bece30b4d949b95086957bab64",
+  "origin": "Search results on Paul Tudor Jones's 2027 warning, Druckenmiller's holdings, and Bessent on Musk",
+  "url": "https://247wallst.com/investing/2026/10/17/billionaire-paul-tudor-jones-warns-2027-could-be-the-worst-year-for-stocks-in-25-years/",
+  "read": "2026-12-31",
+  "how": "search"
+ },
+ {
+  "file": "nar_2025_profile_release.md",
+  "bytes": 863,
+  "sha256": "f8b7115be2c6f885e0b0abba0012afc29984374abd61b13c6badac948ddf4079",
+  "origin": "National Association of Realtors, release on the 2025 Profile of Home Buyers and Sellers, 4 November 2025",
+  "url": "https://www.nar.realtor/newsroom/first-time-home-buyer-share-falls-to-historic-low-of-21-median-age-rises-to-40",
+  "read": "2026-12-31",
+  "how": "reader"
+ },
+ {
+  "file": "echo24_germany_industry_jobs_2026-12-26.md",
+  "bytes": 1235,
+  "sha256": "1c4719df4a2bd6cba121770b267a9f91b70b0ff5ca1d2c7242b8637bb74455bd",
+  "origin": "echo24, 'Deutschland hat 406.000 Industriejobs verloren', 26 December 2026 (EY analysis of Destatis data, BDI industry report of December 2026)",
+  "url": "https://www.echo24.de/welt/industrie-deutschland-krise-400000-jobs-verloren-zr-94654431.html",
+  "read": "2026-12-31",
+  "how": "reader"
+ },
+ {
+  "file": "nbs_money_supply_definitions.md",
+  "bytes": 1171,
+  "sha256": "9a10c004393d7e5aa50d723beb41f74b667c3a6c7217e94f816deaed84feba22",
+  "origin": "National Bureau of Statistics of China, explanation of the money supply indicators (M0, M1, M2)",
+  "url": "https://www.stats.gov.cn/zs/tjws/zytjzbqs/hbgyl/202409/t20240910_1956348.html",
+  "read": "2026-12-31",
+  "how": "reader"
+ },
+ {
+  "file": "meti_retail_nov2026.md",
+  "bytes": 982,
+  "sha256": "e43628a9f85f175341bcee1bf97b0de24dbabe3227a092b05cba239faeb634cf",
+  "origin": "METI Commerce Dynamics Statistics (preliminary) for November 2026, as reported on 29 December 2026, and search results on Japan's industrial production",
+  "url": "https://kyodonewsprwire.jp/corp/shioj/13774",
+  "read": "2026-12-31",
+  "how": "reader"
+ },
+ {
+  "file": "search_cuba_cobalt_rba_canada_misc.md",
+  "bytes": 3341,
+  "sha256": "37523cca40063375c6156ab9fa6b32088a7250f95d56c37a6d64106ec7c8f28d",
+  "origin": "Search results on Cuba's cobalt, the RBA's 2026 gold sale, Payments Canada's Real-Time Rail, the Bank of Canada, Harvard journals, bitcoin mining cost, Saylor, Musk's 2036 remark and Israel Bonds",
+  "url": "https://gvwire.com/2026/12/28/cuba-holds-worlds-fifth-largest-cobalt-reserves-as-mining-production-plunges/",
+  "read": "2026-12-31",
+  "how": "search"
+ },
+ {
+  "file": "usgs_mcs2026_cobalt.md",
+  "bytes": 1270,
+  "sha256": "aee362f5349677fb35af613b97418d4bf1d8739d599b75e204cbe5c39cd9d436",
+  "origin": "USGS Mineral Commodity Summaries 2026, Cobalt (world mine production and reserves table)",
+  "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cobalt.pdf",
+  "read": "2026-12-31",
+  "how": "reader"
+ },
+ {
+  "file": "rba_gold_1997_and_2026.md",
+  "bytes": 1632,
+  "sha256": "f0780676ffc47df6b1b9d15e2b673090297cc72effafd4713f766ead62be147b",
+  "origin": "Reserve Bank of Australia: media release 'Official Sales of Gold' (3 July 1997), the page 'Questions and Answers About Our Gold Holdings', and the official reserve assets table",
+  "url": "https://www.rba.gov.au/media-releases/1997/mr-97-13.html",
+  "read": "2026-12-31",
+  "how": "reader"
+ },
+ {
+  "file": "boe_founding_and_ownership.md",
+  "bytes": 1376,
+  "sha256": "b2e56c20d4455c0838f82cf38ffa6a8cd31d08f5357e29e279e4d5627ffc6cb5",
+  "origin": "Bank of England: 'Why was the Bank of England founded?' (museum blog, 19 February 2021) and 'Who owns the Bank of England?' (explainer)",
+  "url": "https://www.bankofengland.co.uk/museum/online-collections/blog/why-was-the-bank-of-england-founded",
+  "read": "2026-12-31",
+  "how": "reader"
+ },
+ {
+  "file": "irs_truth_frivolous_2022.md",
+  "bytes": 1336,
+  "sha256": "82f089514de7a7b8d0cd5285a57c2b7d62b29f9d9c174df413a941982c14b89c",
+  "origin": "IRS Office of Chief Counsel, 'The Truth About Frivolous Tax Arguments' (March 2022), section on the Sixteenth Amendment",
+  "url": "https://www.irs.gov/pub/irs-counsel/2022-the-truth-about-frivolous-tax-arguments.pdf",
+  "read": "2026-12-31",
+  "how": "reader"
+ },
+ {
+  "file": "fdic_unrealized_losses.md",
+  "bytes": 1620,
+  "sha256": "6bf0fcdc21aa419e29dc33cafb5d748eacfd65e214272ed3d54dd32c75926e46",
+  "origin": "FDIC Quarterly Banking Profile: third quarter 2025, fourth quarter 2025, and the third quarter 2026 release (24 November 2026)",
+  "url": "https://www.fdic.gov/media/185631",
+  "read": "2026-12-31",
+  "how": "reader"
+ },
+ {
+  "file": "icij_israel_bonds_2024.md",
+  "bytes": 1085,
+  "sha256": "ea8d50ca3bebd7a9c0ad6fef8d31255b927ca5a4eefe95b6285daded2d49ab7a",
+  "origin": "ICIJ, 'Inside the sophisticated sales operation funneling billions from US state and local governments to Israel' (25 July 2024)",
+  "url": "https://www.icij.org/news/2024/07/inside-the-sophisticated-sales-operation-funneling-billions-from-us-state-and-local-governments-to-israel/",
+  "read": "2026-12-31",
+  "how": "reader"
+ },
+ {
+  "file": "cuba_strike_2026-12-28.md",
+  "bytes": 1628,
+  "sha256": "f1f241a77b89a6521a51e679769927c0ea50b7b40af8594eaa26dc64e320bdaf",
+  "origin": "WLRN live updates, 'Cuba, US strikes, drones', 28 December 2026",
+  "url": "https://www.wlrn.org/light/americas/2026-12-28/live-updates-cuba-us-strikes-drones-trump-havana",
+  "read": "2026-12-31",
+  "how": "reader"
+ },
+ {
+  "file": "eia_spr_weekly_and_law.md",
+  "bytes": 1379,
+  "sha256": "566d03b8838f821ea69cae71f8d96177ac06d1a75c2c8db37410543747417bfe",
+  "origin": "EIA weekly US crude oil stocks (SPR row), and 42 U.S. Code 6241 (drawdown and sale of petroleum products)",
+  "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_NUS_W.htm",
+  "read": "2026-12-31",
+  "how": "reader"
+ },
+ {
+  "file": "notes_legal_tender_fed_boe_ecb.md",
+  "bytes": 1358,
+  "sha256": "2cf3dd8de8fbc8c024f79fbc85d9bcf861b100383a6aed3596726e308e5f53b6",
+  "origin": "Federal Reserve FAQ on old-design notes, Bank of England page on exchanging old banknotes, ECB page on current euro banknotes",
+  "url": "https://www.federalreserve.gov/faqs/currency_12768.htm",
+  "read": "2026-12-31",
+  "how": "reader"
+ },
+ {
+  "file": "wgc_central_banks_q3_2026.md",
+  "bytes": 991,
+  "sha256": "a85e700b1a47a7fac683c18fc8df608fe0715bc3de3ffe69584be2dc3f37df4f",
+  "origin": "World Gold Council, Gold Demand Trends Q3 2026, central banks (3 November 2026)",
+  "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/central-banks",
+  "read": "2026-12-31",
+  "how": "reader"
+ },
+ {
+  "file": "fred_housing_gdp_2025.md",
+  "bytes": 1015,
+  "sha256": "ebbdc46e07bffb829b0e3b5e5624990857f64a79448c5883384739550d5abd9f",
+  "origin": "FRED (BEA data): personal consumption expenditures on housing and utilities (DHUTRC1A027NBEA) and gross domestic product (GDPA), annual",
+  "url": "https://fred.stlouisfed.org/data/DHUTRC1A027NBEA",
+  "read": "2026-12-31",
+  "how": "reader"
+ },
+ {
+  "file": "fred_construction_wages_cpi.md",
+  "bytes": 1196,
+  "sha256": "d1edda1f392a5ccf1032f5171824909587035cd24e94c64555c340c67ea63d1d",
+  "origin": "FRED (BLS data): average hourly earnings of production and nonsupervisory employees, construction (AHECONS), and the consumer price index for all urban consumers (CPIAUCSL), monthly",
+  "url": "https://fred.stlouisfed.org/data/AHECONS",
+  "read": "2026-12-31",
+  "how": "reader"
+ },
+ {
+  "file": "search_greencard_greenland_venezuela_iren.md",
+  "bytes": 2360,
+  "sha256": "a141546dd312cb6529025b5068ae4e6ea44defa01202f3c3062256001707f4f0",
+  "origin": "Search results and pages on the green card suspension of IT firms, the Greenland deal, Venezuela's oil and IREN's contract",
+  "url": "https://www.atlanticcouncil.org/dispatches/three-things-to-know-about-trumps-greenland-deal/",
+  "read": "2026-12-31",
+  "how": "reader"
+ },
+ {
+  "file": "search_hoax_checks.md",
+  "bytes": 1142,
+  "sha256": "f496e18485452df94e602a7cb289c5c15eeb02a56d93c2f45379eb2c5c3bc57a",
+  "origin": "Searches looking for denials or fact checks: the 1985 IRS letter and a 30 December NSA statement",
+  "url": "https://leadstories.com/hoax-alert/2024/02/fact-check-image-does-not-show-authentic-1985-memo-from-irs-commissioner-roscoe-egger-stating-that-all-taxes-since-1913-should-be-refunded.html",
+  "read": "2026-12-31",
+  "how": "search"
+ },
+ {
+  "file": "nist_statement_2026-12-03.md",
+  "bytes": 1570,
+  "sha256": "f3a730c9b851960c832f98e0f27fe2f27df490230bb02fe5b8424d691e2f49da",
+  "origin": "NIST, 'NIST Statement on Implications of Recent Research on Cryptographic Security' (3 December 2026)",
+  "url": "https://nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+  "read": "2026-12-31",
+  "how": "reader"
+ },
+ {
+  "file": "debt_to_the_penny_dec2026.md",
+  "bytes": 870,
+  "sha256": "09d0bd50ecc63917c1fc6026f47b3499e8323c113f9b612c666ed39480b77dd7",
+  "origin": "US Treasury, Debt to the Penny, total public debt outstanding, 24, 28 and 29 December 2026 (copied from the Vault's price rows S34-001 to S34-003, read by the curiosity seat on 31 December 2026)",
+  "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny",
+  "read": "2026-12-31",
+  "how": "computed"
+ },
+ {
+  "file": "bitcoin_issuance_computed.md",
+  "bytes": 909,
+  "sha256": "ca7533afcb2fbefca714a802544a5c6c4b8c31dfaec87503a7437648ca24bcf0",
+  "origin": "Bitcoin's issuance per day, computed from the block reward (Round 34's saved block 840,000 record) and the mining cost estimate in the post",
+  "url": "https://blockstream.info/api/block-height/840000",
+  "read": "2026-12-31",
+  "how": "computed"
+ },
+ {
+  "file": "boc_digital_dollar_page.md",
+  "bytes": 1234,
+  "sha256": "12e0f1b4af73769175c1f9a2e746861f5b483cd1fbc61af97e4b59fc98eb82b9",
+  "origin": "Bank of Canada, 'Digital Canadian Dollar' page",
+  "url": "https://www.bankofcanada.ca/digitaldollar/",
+  "read": "2026-12-31",
+  "how": "reader"
+ }
+]
