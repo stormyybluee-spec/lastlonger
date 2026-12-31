@@ -37261,7 +37261,7 @@
 {
 "id": "D-36-02",
 "type": "decision",
-"text": "The statement of 30 December 2026 on post-quantum cryptography, which posts name and a specialist site reports, stays unverified (R36A-08). Curiosity probe CU-005 is reopened as OPEN: its SIDE ending said that no record shows such a statement, which went beyond what the Desk had read. Its early December findings stay as a side note, with the advisory dated 2 December as on the NSA's list. P34-02 and P34-09 do not move, because the NIST dates in the records read are unchanged (R36A-09). Why: Not finding a page is not proof that it does not exist. A specialist site and a reply give a title and a date that the agency page can confirm or refute, so the honest ending is OPEN with the next read named",
+"text": "The statement of 30 December 2026 on post-quantum cryptography, which posts name and a specialist site reports, stays unverified (R36A-08). Curiosity probe CU-005 is reopened as OPEN: its SIDE ending said that no record shows such a statement, which went beyond what the Desk had read. Its early December findings stay as a side note, with the advisory dated 2 December as on the NSA's list. P34-02 and P34-09 do not move, because no NIST record read shows new dates (R36A-09), though the specialist site of R36A-08 says NIST set some on 30 December. Why: Not finding a page is not proof that it does not exist. A specialist site and a reply give a title and a date that the agency page can confirm or refute, so the honest ending is OPEN with the next read named",
 "file": "vault/decisions.jsonl",
 "date": "2026-12-31",
 "plan_version": "6.2"

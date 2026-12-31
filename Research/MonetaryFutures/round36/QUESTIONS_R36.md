@@ -84,7 +84,7 @@ Posted dates are Malaysia time, as in the capture. Claim ids point to the tables
 | EV-055 | 2026-12-31 | Owners | Credit without prior saving causes booms and busts | Opinion | An economics argument | none |
 | EV-056 | 2026-12-31 | Owners | A new wage index shows affordability is worse than inflation figures say | Not checked | The author's own index | none |
 | EV-057 | 2026-12-30 | Owners | A carpenter would need 365 dollars an hour to live like a carpenter in 1965 | Refuted | On the price index measure the 1965 wage is about 35 dollars today, and construction pay is about 40 | R36B-07 |
-| EV-058 | 2026-12-31 | Rails | A new NSA statement of 30 December ranks DSA and pairing-based methods as most urgent and 256-bit curves next | Unverified | See EV-054. NIST's dates are unchanged in the records read | R36A-08, R36A-09 |
+| EV-058 | 2026-12-31 | Rails | A new NSA statement of 30 December ranks DSA and pairing-based methods as most urgent and 256-bit curves next | Unverified | See EV-054. A specialist site says NIST set new dates on 30 December, but no NIST record read shows them | R36A-08, R36A-09 |
 
 ## What the round did not do
 
