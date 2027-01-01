@@ -708,16 +708,19 @@
  {
   "id": "REQ-036",
   "date": "2027-01-01",
-  "title": "Decide whether forecasts need their own stack, and plan a one-voice outlook for the next 3 and 6 months",
+  "title": "Plan a storyline forecast for the next 6 and 12 months, built on the Desk rather than as a second stack",
   "asks": [
-   "Add a pure prediction section under the quarter page's Prediction view: forecasts for the next 3 months and the next 6 months, written like the Landscape but in one voice, with no government, business or retail views, made at each quarter's end, starting now (January 2027)",
-   "Use the X headline timeline as a dated record of what news accounts reported and how the mood moved, and forecast with game theory and a reputation at stake for every call, anticipating more than rate moves",
+   "Add a prediction section on the quarter page, under its Prediction view, written like the Landscape but in one voice, with no government, business or retail views, made at each quarter's end, starting now (January 2027)",
+   "Horizons: what the next 6 months and the next 12 months will look like (the first message said 3 and 6 months)",
+   "At each quarter's end, absorb the Evidence Desk, the Landscape and the X headline timeline, and narrate the twelve industries and geopolitical tension like a film's storyline, with a round of niche experts",
+   "Explain the chain of logic and its layers behind every bold call, so each one shows the unconnected dots it rests on. The owner's example: US moves on Greenland, Iran, Venezuela and Cuba, and China's position, read as a contest over bargaining chips",
+   "Entertaining on the surface, but with money down the line: a reputation at stake on every call, with game theory, anticipating more than rate moves",
    "Cover twelve industries and geopolitics: financial services and insurance, retail and e-commerce, healthcare and medicine, construction and real estate, energy, cars and mobility, IT and AI, food and farming, manufacturing and heavy industry, telecoms, logistics and shipping, travel and tourism",
-   "Aim for original insights that connect dots others miss, could build an audience on X and improve over time, drawing on niche experts and advanced math and physics",
-   "Say honestly whether the current stack is enough, or whether forecasts need a separate stack or agent logic"
+   "Aim for original insights that could build an audience on X and improve over time, drawing on niche experts and advanced math and physics",
+   "Say honestly whether the current stack is enough, and what the Desk would do at its best to make this work"
   ],
   "rounds": [],
-  "landed": "2 January 2027 (Malaysia time). Answered in the Desk's chat: the engine is enough but the stack is not, and one forecasting layer is proposed instead of a second stack, in engine/PROPOSAL_2027-01-02_FORECAST.md: an outlook page for 31 March and 30 June 2027, thirteen themes, a signal seat for the X timeline, a game seat, linked calls, stricter scoring and a replay test on 2026 Q4. Nothing is in force until the owner decides",
+  "landed": "2 January 2027 (Malaysia time). Answered in the Desk's chat: the engine is enough but the stack is not. The owner agreed in words to build on the Desk, not as a second stack. The storyline forecast is proposed in engine/PROPOSAL_2027-01-02_FORECAST.md: 6 and 12 month storylines on the quarter view, story on top and registered calls underneath, chain math on every bold call, a main storyline with two other endings, monthly waypoints, a leverage map, a dot-finder on the Vault graph, seven lenses run blind, a court, a red team and stricter scoring. Nothing is in force until the owner says go",
   "left_out": [],
   "status": "waiting on owner"
  }
