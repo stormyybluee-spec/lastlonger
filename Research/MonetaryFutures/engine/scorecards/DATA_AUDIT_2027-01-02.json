@@ -9,8 +9,9 @@
    "status": "second-hand",
    "record_links": 0,
    "record_files": [],
-   "name_files": 3,
+   "name_files": 4,
    "name_examples": [
+    "quarters.json",
     "round1/debates/Da-energy-money.md",
     "round10/FRAME_R10.md",
     "round11/lanes/R11B-arguments.md"
@@ -21,7 +22,9 @@
     "engine/faultlines/FL_2026-12-30.json",
     "engine/faultlines/FULL_2026-12-30.json"
    ],
-   "reach_tested": true
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-02",
@@ -31,14 +34,14 @@
    "status": "second-hand",
    "record_links": 0,
    "record_files": [],
-   "name_files": 7,
+   "name_files": 8,
    "name_examples": [
+    "quarters.json",
     "round10/FRAME_R10.md",
     "round10/PATHFINDER_A.md",
     "round10/lanes/R10A-data-footprints.md",
     "round26/curiosity/C-A.md",
-    "round35/lanes/R35B-treasury-plumbing.md",
-    "round35/lanes/R35C-japan-yen.md"
+    "round35/lanes/R35B-treasury-plumbing.md"
    ],
    "plan_files": [
     "engine/faultlines/DIGMAP.json",
@@ -48,7 +51,9 @@
     "engine/faultlines/FULL_2026-12-30.md",
     "engine/faultlines/SCAN_2026-12-30.md"
    ],
-   "reach_tested": true
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-03",
@@ -61,7 +66,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-04",
@@ -74,7 +81,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-05",
@@ -87,7 +96,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-06",
@@ -105,7 +116,9 @@
     "round1/lanes/L5-geo-reserves.md"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-07",
@@ -136,7 +149,9 @@
     "engine/faultlines/FULL_2026-12-30.json",
     "engine/test_bank_keys.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-08",
@@ -155,7 +170,9 @@
     "round26/curiosity/C-A.md"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-09",
@@ -182,7 +199,9 @@
     "engine/faultlines/SCAN_2026-12-30.md",
     "engine/pilots/2026-12-25/CREATIVE_P1.json"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-10",
@@ -212,7 +231,9 @@
     "engine/faultlines/FULL_2026-12-30.json",
     "engine/pilots/2026-12-25/CREATIVE_P1.json"
    ],
-   "reach_tested": true
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-11",
@@ -241,7 +262,9 @@
     "round1/lanes/L6-expert-transcripts.md"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-12",
@@ -260,7 +283,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-13",
@@ -286,7 +311,9 @@
     "engine/faultlines/FULL_2026-12-30.json",
     "engine/faultlines/FULL_2026-12-30.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-14",
@@ -304,7 +331,9 @@
     "round10/lanes/R10A-data-footprints.md"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-15",
@@ -321,7 +350,9 @@
    "plan_files": [
     "engine/pilots/2026-12-25/CREATIVE_P1.json"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-16",
@@ -344,7 +375,9 @@
     "round9/DRAFT_R9c.md"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-17",
@@ -361,7 +394,9 @@
     "engine/mathmap/items.jsonl",
     "engine/methods/M-108.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-18",
@@ -383,7 +418,9 @@
    "plan_files": [
     "PLAN.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-19",
@@ -400,7 +437,9 @@
    "plan_files": [
     "PLAN.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-20",
@@ -422,7 +461,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-21",
@@ -439,7 +480,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-22",
@@ -454,7 +497,9 @@
     "round35/CREATIVE_R35.json"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-23",
@@ -467,7 +512,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-24",
@@ -484,7 +531,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-25",
@@ -504,7 +553,9 @@
     "round12/lanes/R12B-law-access.md"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-26",
@@ -517,7 +568,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-27",
@@ -534,7 +587,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-28",
@@ -563,7 +618,9 @@
     "engine/faultlines/FULL_2026-12-30.md",
     "engine/faultlines/SCAN_2026-12-30.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-29",
@@ -583,7 +640,9 @@
     "round6/REDTEAM_R6.md"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-30",
@@ -615,7 +674,9 @@
     "engine/faultlines/FL_2026-12-30.json",
     "engine/faultlines/FULL_2026-12-30.json"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-31",
@@ -628,7 +689,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-32",
@@ -643,7 +706,9 @@
     "round35/CREATIVE_R35.json"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-33",
@@ -660,7 +725,9 @@
     "round5/lanes/R5E-memory-audit.md"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-34",
@@ -681,7 +748,9 @@
     "round3/decode/WIF-whatif.md"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-35",
@@ -700,7 +769,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-36",
@@ -717,7 +788,9 @@
     "round3/wif_group.json"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-37",
@@ -739,7 +812,9 @@
    "plan_files": [
     "PLAN.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-38",
@@ -758,7 +833,9 @@
     "round4/lanes/R4A-succession.md"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-39",
@@ -776,7 +853,9 @@
    "plan_files": [
     "PLAN.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-40",
@@ -792,7 +871,9 @@
     "round2/lanes/R2E-rivals-intime.md"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FIN-41",
@@ -818,7 +899,9 @@
     "engine/faultlines/FULL_2026-12-30.md",
     "engine/faultlines/SCAN_2026-12-30.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "RET-01",
@@ -843,7 +926,9 @@
     "engine/PROPOSAL_2027-01-02_FORECAST.md",
     "engine/mathmap/items.jsonl"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "RET-02",
@@ -856,7 +941,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "RET-03",
@@ -871,7 +958,9 @@
     "round1/lanes/L6-expert-transcripts.md"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "RET-04",
@@ -887,7 +976,9 @@
     "round21/lanes/R21A-claims.md"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "RET-05",
@@ -910,7 +1001,9 @@
     "PLAN.md",
     "engine/test_bank_keys.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "RET-06",
@@ -925,7 +1018,9 @@
     "round8/FRAME_R8.md"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "RET-07",
@@ -945,7 +1040,9 @@
     "round5/lanes/R5D-households-spread.md"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "RET-08",
@@ -965,7 +1062,9 @@
     "round12/DRAFT_R12b.md"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "RET-09",
@@ -980,7 +1079,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "HEA-01",
@@ -1000,7 +1101,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "HEA-02",
@@ -1015,7 +1118,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "HEA-03",
@@ -1033,7 +1138,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "HEA-04",
@@ -1057,7 +1164,9 @@
     "round21/r21_build_draft.py"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "HEA-05",
@@ -1074,7 +1183,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "HEA-06",
@@ -1089,7 +1200,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "HEA-07",
@@ -1106,7 +1219,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "HEA-08",
@@ -1119,7 +1234,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "HEA-09",
@@ -1132,7 +1249,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "HEA-10",
@@ -1145,7 +1264,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "HEA-11",
@@ -1167,7 +1288,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "CRE-01",
@@ -1182,7 +1305,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "CRE-02",
@@ -1211,7 +1336,9 @@
     "engine/faultlines/FULL_2026-12-30.json",
     "engine/faultlines/FULL_2026-12-30.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "CRE-03",
@@ -1247,7 +1374,9 @@
     "engine/faultlines/FULL_2026-12-30.json",
     "engine/faultlines/FULL_2026-12-30.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "CRE-04",
@@ -1260,7 +1389,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "CRE-05",
@@ -1278,7 +1409,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "ENE-01",
@@ -1291,7 +1424,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "ENE-02",
@@ -1304,7 +1439,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "ENE-03",
@@ -1317,7 +1454,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "ENE-04",
@@ -1343,7 +1482,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "ENE-05",
@@ -1363,7 +1504,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "ENE-06",
@@ -1378,7 +1521,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "ENE-07",
@@ -1400,7 +1545,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "ENE-08",
@@ -1422,7 +1569,9 @@
    "plan_files": [
     "PLAN.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "ENE-09",
@@ -1452,7 +1601,9 @@
     "engine/PROPOSAL_2027-01-02_FORECAST.md",
     "engine/pilots/2026-12-25/CREATIVE_BRIEF.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "ENE-10",
@@ -1467,7 +1618,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "ENE-11",
@@ -1499,7 +1652,9 @@
     "engine/pilots/2026-12-25/CREATIVE_BRIEF.md",
     "engine/pilots/2026-12-25/CREATIVE_P1.json"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "ENE-12",
@@ -1512,7 +1667,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "ENE-13",
@@ -1547,7 +1704,9 @@
     "engine/pilots/2026-12-25/BLIND_P1.json",
     "engine/pilots/2026-12-25/CREATIVE_P1.json"
    ],
-   "reach_tested": true
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "ENE-14",
@@ -1562,7 +1721,9 @@
     "round1/lanes/L5-geo-reserves.md"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "ENE-15",
@@ -1580,7 +1741,9 @@
     "vault/sources/SRC-007B.md"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "ENE-16",
@@ -1595,7 +1758,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "CAR-01",
@@ -1617,7 +1782,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "CAR-02",
@@ -1632,7 +1799,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "CAR-03",
@@ -1647,7 +1816,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "CAR-04",
@@ -1664,7 +1835,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "CAR-05",
@@ -1693,7 +1866,9 @@
    "plan_files": [
     "engine/pilots/2026-12-25/BLIND_P1.json"
    ],
-   "reach_tested": true
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "CAR-06",
@@ -1708,7 +1883,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "CAR-07",
@@ -1737,7 +1914,9 @@
     "engine/faultlines/FL_2026-12-30.json",
     "engine/faultlines/FULL_2026-12-30.json"
    ],
-   "reach_tested": true
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "ITA-01",
@@ -1750,7 +1929,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "ITA-02",
@@ -1763,7 +1944,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "ITA-03",
@@ -1781,7 +1964,9 @@
     "round23/r23_data.json"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "ITA-04",
@@ -1796,7 +1981,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "ITA-05",
@@ -1809,7 +1996,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "ITA-06",
@@ -1843,7 +2032,9 @@
     "engine/faultlines/FL_2026-12-30.json",
     "engine/faultlines/FULL_2026-12-30.json"
    ],
-   "reach_tested": true
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "ITA-07",
@@ -1867,7 +2058,9 @@
     "engine/pilots/2026-12-25/BLIND_BRIEF.md",
     "engine/pilots/2026-12-25/BLIND_P1.json"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "ITA-08",
@@ -1899,7 +2092,9 @@
     "PLAN.md",
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "ITA-09",
@@ -1918,7 +2113,9 @@
     "vault/sources/SRC-007A.md"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "ITA-10",
@@ -1944,7 +2141,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "TEL-01",
@@ -1959,7 +2158,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "TEL-02",
@@ -1974,7 +2175,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "TEL-03",
@@ -1987,7 +2190,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "TEL-04",
@@ -2009,7 +2214,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "LOG-01",
@@ -2025,7 +2232,9 @@
     "round26/lanes/R26B-forks.md"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "LOG-02",
@@ -2040,7 +2249,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "LOG-03",
@@ -2060,7 +2271,9 @@
     "round24/REDTEAM_R24.md"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "LOG-04",
@@ -2077,7 +2290,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "LOG-05",
@@ -2105,7 +2320,9 @@
     "engine/PROPOSAL_2027-01-02_FORECAST.md",
     "engine/pilots/2026-12-25/BLIND_P1.json"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "LOG-06",
@@ -2126,7 +2343,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "LOG-07",
@@ -2149,7 +2368,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "LOG-08",
@@ -2162,7 +2383,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "TRV-01",
@@ -2177,7 +2400,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "TRV-02",
@@ -2192,7 +2417,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "TRV-03",
@@ -2210,7 +2437,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "TRV-04",
@@ -2227,7 +2456,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "TRV-05",
@@ -2242,7 +2473,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FOO-01",
@@ -2257,7 +2490,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FOO-02",
@@ -2276,7 +2511,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FOO-03",
@@ -2291,7 +2528,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FOO-04",
@@ -2304,7 +2543,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FOO-05",
@@ -2319,7 +2560,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FOO-06",
@@ -2334,7 +2577,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FOO-07",
@@ -2349,7 +2594,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FOO-08",
@@ -2364,7 +2611,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FOO-09",
@@ -2379,7 +2628,9 @@
     "round14/lanes/R14A-data.md"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "FOO-10",
@@ -2401,7 +2652,9 @@
    "plan_files": [
     "PLAN.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "MFG-01",
@@ -2429,7 +2682,9 @@
     "engine/mathmap/items.jsonl",
     "engine/methods/M-283.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "MFG-02",
@@ -2451,7 +2706,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "MFG-03",
@@ -2464,7 +2721,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "MFG-04",
@@ -2491,7 +2750,9 @@
     "engine/methods/M-066.md",
     "engine/methods/M-108.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "MFG-05",
@@ -2518,7 +2779,9 @@
    "plan_files": [
     "PLAN.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "MFG-06",
@@ -2551,7 +2814,9 @@
     "engine/faultlines/FL_2026-12-30.json",
     "engine/faultlines/FULL_2026-12-30.json"
    ],
-   "reach_tested": true
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "MFG-07",
@@ -2576,7 +2841,9 @@
     "round2/lanes/R2E-rivals-intime.md"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "MFG-08",
@@ -2599,7 +2866,9 @@
     "PLAN.md",
     "engine/BASE_RATES.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "MFG-09",
@@ -2621,7 +2890,9 @@
    "plan_files": [
     "PLAN.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "MFG-10",
@@ -2649,7 +2920,9 @@
     "PLAN.md",
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "MFG-11",
@@ -2664,7 +2937,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "MFG-12",
@@ -2677,7 +2952,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "GEO-01",
@@ -2711,7 +2988,9 @@
     "engine/pilots/2026-12-25/BLIND_BRIEF.md",
     "engine/pilots/2026-12-25/BLIND_P1.json"
    ],
-   "reach_tested": true
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "GEO-02",
@@ -2724,7 +3003,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "GEO-03",
@@ -2737,7 +3018,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "GEO-04",
@@ -2750,7 +3033,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "GEO-05",
@@ -2763,7 +3048,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "GEO-06",
@@ -2776,7 +3063,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "GEO-07",
@@ -2800,7 +3089,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "GEO-08",
@@ -2816,7 +3107,9 @@
     "vault/sources/SRC-034A.md"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "GEO-09",
@@ -2849,7 +3142,9 @@
     "engine/pilots/2026-12-25/BLIND_P1.json",
     "engine/pilots/2026-12-25/CREATIVE_P1.json"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "GEO-10",
@@ -2879,7 +3174,9 @@
     "engine/pilots/2026-12-25/BLIND_BRIEF.md",
     "engine/pilots/2026-12-25/BLIND_P1.json"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "GEO-11",
@@ -2896,7 +3193,9 @@
     "round1/lanes/L1-fed-treasury.md"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "GEO-12",
@@ -2930,7 +3229,9 @@
     "engine/pilots/2026-12-25/BLIND_P1.json",
     "engine/scorecards/RESOLUTION_2026-12-24.md"
    ],
-   "reach_tested": true
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "GEO-13",
@@ -2957,7 +3258,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "GEO-14",
@@ -2979,7 +3282,9 @@
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "RUL-01",
@@ -3008,7 +3313,9 @@
     "engine/PROPOSAL_2027-01-02_FORECAST.md",
     "engine/pilots/2026-12-25/CREATIVE_BRIEF.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "RUL-02",
@@ -3026,7 +3333,9 @@
    "plan_files": [
     "PLAN.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "RUL-03",
@@ -3050,7 +3359,9 @@
    "plan_files": [
     "PLAN.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "RUL-04",
@@ -3069,7 +3380,9 @@
    "plan_files": [
     "PLAN.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "RUL-05",
@@ -3084,7 +3397,9 @@
    "plan_files": [
     "engine/methods/forecasts/G5.csv"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "RUL-06",
@@ -3114,7 +3429,9 @@
     "engine/BASE_RATES.md",
     "engine/mathmap/items.jsonl"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "RUL-07",
@@ -3136,7 +3453,9 @@
    "plan_files": [
     "PLAN.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "RUL-08",
@@ -3149,7 +3468,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "RUL-09",
@@ -3171,7 +3492,9 @@
     "engine/MATHMAP_2006-2026.md",
     "engine/mathmap/items.jsonl"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "RUL-10",
@@ -3199,7 +3522,9 @@
     "engine/ROLES.md",
     "engine/pilots/2026-12-25/CREATIVE_P1.json"
    ],
-   "reach_tested": true
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "RUL-11",
@@ -3212,7 +3537,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "LAB-01",
@@ -3228,7 +3555,9 @@
     "round1/lanes/L4-labor-ai-uhi.md"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "LAB-02",
@@ -3241,7 +3570,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "LAB-03",
@@ -3257,7 +3588,9 @@
     "round5/lanes/R5C-europe-followups.md"
    ],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "LAB-04",
@@ -3270,7 +3603,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "LAB-05",
@@ -3283,7 +3618,9 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "LAB-06",
@@ -3306,7 +3643,9 @@
     "engine/ROLES.md",
     "engine/STUDY_2026-12-25.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "LAB-07",
@@ -3329,7 +3668,9 @@
     "PLAN.md",
     "engine/methods/TRIAL_PLAN.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "LAB-08",
@@ -3355,7 +3696,9 @@
     "engine/mathmap/items.jsonl",
     "engine/methods/M-287.md"
    ],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
   },
   {
    "id": "LAB-09",
@@ -3368,7 +3711,988 @@
    "name_files": 0,
    "name_examples": [],
    "plan_files": [],
-   "reach_tested": false
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "RUL-12",
+   "theme": "RUL",
+   "tier": 1,
+   "name": "Federal Register public inspection (documents shown before they are published)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "RUL-13",
+   "theme": "RUL",
+   "tier": 2,
+   "name": "National emergency declarations and yearly continuations",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 5,
+   "name_examples": [
+    "round10/holes/H4-04.json",
+    "round23/DEBATE_R23.md",
+    "round23/DRAFT_R23.md",
+    "round23/r23_build_draft.py",
+    "round23/r23_data.json"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider"
+   ]
+  },
+  {
+   "id": "GEO-15",
+   "theme": "GEO",
+   "tier": 2,
+   "name": "War Powers reports to Congress (48-hour letters and the June and December consolidated reports)",
+   "status": "record",
+   "record_links": 14,
+   "record_files": [
+    "claims.json",
+    "round30/lanes/R30A-power.md",
+    "round30/lanes/R30B-cryptolaw.md",
+    "round30/records/INDEX.json"
+   ],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "GEO-16",
+   "theme": "GEO",
+   "tier": 1,
+   "name": "State Department designation lists and reward offers (terrorist organisations, state sponsors of terrorism, Cuba Restricted List, Rewards for Justice and narcotics rewards)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "FIN-42",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "FinCEN special measures (section 311 and the FEND Off Fentanyl Act orders)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 7,
+   "name_examples": [
+    "round1/debates/Db-us-strategy-reserves.json",
+    "round1/debates/Db-us-strategy-reserves.md",
+    "round1/lanes/L2-law-regulation.md",
+    "round3/DECODE_PANEL.md",
+    "round3/dc_data.json",
+    "round3/decode/DCC-reset-cbdc.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider"
+   ]
+  },
+  {
+   "id": "LOG-09",
+   "theme": "LOG",
+   "tier": 1,
+   "name": "CBP Cargo Systems Messaging Service (CSMS) and the tariff schedule's chapter 99 codes",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 9,
+   "name_examples": [
+    "claims.json",
+    "round23/DEBATE_R23.md",
+    "round23/DRAFT_R23.md",
+    "round23/VERIFY_R23.md",
+    "round23/lanes/R23B-trade.md",
+    "round23/prereg.json"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "ITA-11",
+   "theme": "ITA",
+   "tier": 1,
+   "name": "Pentagon Section 1260H list of Chinese military companies",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "LOG-10",
+   "theme": "LOG",
+   "tier": 2,
+   "name": "UFLPA Entity List (forced labour import bans)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider"
+   ]
+  },
+  {
+   "id": "MFG-13",
+   "theme": "MFG",
+   "tier": 2,
+   "name": "Pentagon budget justification books and reprogramming actions",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "MFG-14",
+   "theme": "MFG",
+   "tier": 2,
+   "name": "Contract notices before awards (SAM.gov pre-solicitations, sources sought, special notices)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "MFG-15",
+   "theme": "MFG",
+   "tier": 2,
+   "name": "National Defense Stockpile plans (DLA Strategic Materials Annual Materials Plan)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "GEO-17",
+   "theme": "GEO",
+   "tier": 1,
+   "name": "Navy carrier and amphibious group positions (USNI News Fleet and Marine Tracker, Navy releases)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "ENE-17",
+   "theme": "ENE",
+   "tier": 2,
+   "name": "DOE emergency orders that keep power plants running (Federal Power Act section 202(c))",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider"
+   ]
+  },
+  {
+   "id": "ENE-18",
+   "theme": "ENE",
+   "tier": 2,
+   "name": "State lenders' commitments (DOE Loan Programs Office, EXIM, DFC)",
+   "status": "record",
+   "record_links": 2,
+   "record_files": [
+    "claims.json",
+    "round29/lanes/R29A-fence.md"
+   ],
+   "name_files": 1,
+   "name_examples": [
+    "round16/lanes/R16B-record.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "FOO-11",
+   "theme": "FOO",
+   "tier": 1,
+   "name": "China customs registrations for US food exporters (GACC)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 16,
+   "name_examples": [
+    "claims.json",
+    "round1/lanes/L5-geo-reserves.md",
+    "round10/FRAME_R10.md",
+    "round26/curiosity/C-C.md",
+    "round27/DEBATE_R27.md",
+    "round27/DRAFT_R27_FINAL.md"
+   ],
+   "plan_files": [
+    "engine/pilots/2026-12-25/BLIND_P1.json",
+    "engine/pilots/2026-12-25/CREATIVE_P1.json"
+   ],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "FOO-12",
+   "theme": "FOO",
+   "tier": 2,
+   "name": "China state reserve purchases and auctions (Sinograin, National Food and Strategic Reserves Administration)",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "FIN-43",
+   "theme": "FIN",
+   "tier": 1,
+   "name": "PBoC daily yuan fixing against market estimates (CFETS)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 1,
+   "name_examples": [
+    "round3/decode/WIF-whatif.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain",
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-44",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "China government bond quotas, issuance and land sale income (Ministry of Finance)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 3,
+   "name_examples": [
+    "claims.json",
+    "round35/blind/BLIND_R35_A.json",
+    "round35/lanes/R35D-china-property.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider"
+   ]
+  },
+  {
+   "id": "ITA-12",
+   "theme": "ITA",
+   "tier": 2,
+   "name": "China's quiet tools against single firms (Cyberspace Administration summons, security reviews, customs checks)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "FIN-45",
+   "theme": "FIN",
+   "tier": 1,
+   "name": "BoJ Summary of Opinions",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-46",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "GPIF (Japan's public pension fund) allocation and results",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "ENE-19",
+   "theme": "ENE",
+   "tier": 1,
+   "name": "Saudi Aramco official selling prices and OPEC+ compensation plans",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 2,
+   "name_examples": [
+    "round24/lanes/R24B-money.md",
+    "vault/blocked.jsonl"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-47",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "RBI intervention and forward book (RBI Bulletin)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-48",
+   "theme": "FIN",
+   "tier": 1,
+   "name": "Taiwan dollar flows: central bank intervention disclosures and life insurers' hedging",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 1,
+   "name_examples": [
+    "round0/calibration.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-49",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "Bank of Korea intervention disclosures and National Pension Service currency hedging",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-50",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "SNB intervention totals and weekly sight deposits",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "GEO-18",
+   "theme": "GEO",
+   "tier": 2,
+   "name": "Cuba's power and visitor gauges (Union Electrica daily shortfall notes, ONEI visitor arrivals)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "GEO-19",
+   "theme": "GEO",
+   "tier": 2,
+   "name": "Greenland and Denmark records (mineral licences, Greenland government decisions, Danish Arctic defence packages)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "GEO-20",
+   "theme": "GEO",
+   "tier": 2,
+   "name": "UN Security Council documents and sanctions committee lists",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "MFG-16",
+   "theme": "MFG",
+   "tier": 1,
+   "name": "Mineral export quotas and bans in producer countries (DRC cobalt, Indonesia nickel, Zimbabwe lithium)",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "RUL-14",
+   "theme": "RUL",
+   "tier": 2,
+   "name": "Section 232 inclusion requests (adding steel and aluminium products to the tariff list)",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider"
+   ]
+  },
+  {
+   "id": "HEA-12",
+   "theme": "HEA",
+   "tier": 2,
+   "name": "Medicare Advantage Star Ratings and risk adjustment audits (RADV)",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider"
+   ]
+  },
+  {
+   "id": "ENE-20",
+   "theme": "ENE",
+   "tier": 2,
+   "name": "Retail power prices and utility rate cases (EIA Electric Power Monthly, state utility commissions)",
+   "status": "record",
+   "record_links": 9,
+   "record_files": [
+    "claims.json",
+    "round34/lanes/R34C-energy.md",
+    "vault/blocked.jsonl",
+    "vault/prices/observations.csv",
+    "vault/sources/SRC-030A.md"
+   ],
+   "name_files": 8,
+   "name_examples": [
+    "claims.json",
+    "round1/debates/Da-energy-money.md",
+    "round1/lanes/L3-energy-money.md",
+    "round34/lanes/R34C-energy.md",
+    "vault/INDEX.md",
+    "vault/blocked.jsonl"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider"
+   ]
+  },
+  {
+   "id": "ENE-21",
+   "theme": "ENE",
+   "tier": 2,
+   "name": "EIA company-level crude imports",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "chain"
+   ]
+  },
+  {
+   "id": "LOG-11",
+   "theme": "LOG",
+   "tier": 2,
+   "name": "Mirror trade checks (both sides of the same trade)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 8,
+   "name_examples": [
+    "round10/FRAME_R10.md",
+    "round10/PATHFINDER_B.md",
+    "round10/holes/H4-04.json",
+    "round10/lanes/R10A-data-footprints.md",
+    "vault/leads.jsonl",
+    "vault/rechecks.jsonl"
+   ],
+   "plan_files": [
+    "PLAN.md",
+    "engine/AI_BRIEF.md",
+    "engine/ROLES.md",
+    "engine/STUDY_2026-12-25_CURIOSITY.md"
+   ],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "chain",
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-51",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "Gold moving between countries (Swiss customs gold trade by country, Hong Kong gold exports to China)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "chain",
+    "desks"
+   ]
+  },
+  {
+   "id": "GEO-21",
+   "theme": "GEO",
+   "tier": 2,
+   "name": "Tanker and airlift flights (public flight-tracking data)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 2,
+   "name_examples": [
+    "round6/APPLIED_R6.md",
+    "round6/DEBATE_R6.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "chain"
+   ]
+  },
+  {
+   "id": "LOG-12",
+   "theme": "LOG",
+   "tier": 2,
+   "name": "War-risk insurance listed areas (Lloyd's Market Association Joint War Committee)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 4,
+   "name_examples": [
+    "claims.json",
+    "round2/DEBATE_R2.md",
+    "round2/lanes/R2D-founders-goods-logistics.md",
+    "round2/r2_data.json"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "chain",
+    "desks"
+   ]
+  },
+  {
+   "id": "GEO-22",
+   "theme": "GEO",
+   "tier": 2,
+   "name": "Night lights from space (NASA Black Marble)",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "PLAN.md"
+   ],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "chain",
+    "desks"
+   ]
+  },
+  {
+   "id": "ITA-13",
+   "theme": "ITA",
+   "tier": 2,
+   "name": "Chipmaking tool and chip trade by origin (HS 8486 and 8542)",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/methods/forecasts/D1.csv",
+    "engine/methods/forecasts/G5.csv"
+   ],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "chain",
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-52",
+   "theme": "FIN",
+   "tier": 1,
+   "name": "Swap and option trade prints (DTCC public price dissemination)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-53",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "ICE Futures Europe Commitments of Traders and EU weekly position reports",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-54",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "FICC sponsored repo volumes (DTCC)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 5,
+   "name_examples": [
+    "claims.json",
+    "round10/PATHFINDER_A.md",
+    "round26/curiosity/C-A.md",
+    "round6/lanes/R6B-bonds-money.md",
+    "vault/sources/SRC-033A.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "desks"
+   ]
+  },
+  {
+   "id": "FOO-13",
+   "theme": "FOO",
+   "tier": 2,
+   "name": "USDA attache reports (GAIN)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "desks"
+   ]
+  },
+  {
+   "id": "ITA-14",
+   "theme": "ITA",
+   "tier": 2,
+   "name": "Southeast Asia server and chip trade (Malaysia, Thailand, Vietnam)",
+   "status": "record",
+   "record_links": 101,
+   "record_files": [
+    "claims.json",
+    "round17/lanes/R17B-present.md",
+    "round20/lanes/R20C-energy.md",
+    "round21/REDTEAM_R21.md",
+    "round21/VERIFY_R21.md",
+    "round21/lanes/R21A-claims.md",
+    "round21/lanes/R21B-panel.md",
+    "round24/lanes/R24B-money.md"
+   ],
+   "name_files": 71,
+   "name_examples": [
+    "claims.json",
+    "quarters.json",
+    "round11/DEBATE_R11.md",
+    "round11/FRAME_R11.md",
+    "round11/REDTEAM_R11.md",
+    "round11/lanes/R11A-history-data.md"
+   ],
+   "plan_files": [
+    "engine/pilots/2026-12-25/CREATIVE_BRIEF.md",
+    "engine/pilots/2026-12-25/CREATIVE_P1.json"
+   ],
+   "reach_tested": true,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "desks"
+   ]
+  },
+  {
+   "id": "TEL-05",
+   "theme": "TEL",
+   "tier": 3,
+   "name": "Device filings before launch (FCC equipment authorisations and experimental licences, USPTO trademarks)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-55",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "Senior Loan Officer Opinion Survey (SLOOS)",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/CASE_2008.md",
+    "engine/PROPOSAL_2027-01-02_FORECAST.md",
+    "engine/case2008/records/INDEX.json"
+   ],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "desks"
+   ]
+  },
+  {
+   "id": "ENE-22",
+   "theme": "ENE",
+   "tier": 2,
+   "name": "EIA Weekly Petroleum Status Report",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "desks"
+   ]
   }
  ]
 }

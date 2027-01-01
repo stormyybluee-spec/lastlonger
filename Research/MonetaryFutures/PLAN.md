@@ -1134,6 +1134,7 @@ The steps, in order. Stop at the first that works.
 1. The fetch tool. If it answers 403, a login wall, a bot check or an empty page, go to step 2.
 2. The real browser in the machine the session runs on (Chromium with Playwright is installed in cloud sessions). Try once. A cloud address is often blocked too.
 3. A browser on the owner's computer. In the Claude desktop app this is the built-in browser. A cloud session can use it only when the owner has linked their computer (Remote Control). If it is linked, open the page there and read it, or download the PDF and read it. If not, go to step 4. Do not wait or loop.
+3b. Google's AI (Gemini) in the owner's browser (added 2 January 2027, REQ-038, D-BRW-04). When the owner's browser cannot open the page, or the data cannot be found, ask Gemini where the record lives: the agency, the exact title, the date, the table or page, and the link. Write the prompt the way an expert in that field would (the expert prompts in section 15 of engine/PROPOSAL_2027-01-02_FORECAST.md show the style), and prompt again with new wording as many times as needed, because the free version often answers badly on the first try. Every Gemini answer is a lead, never a source, until it passes three checks: (1) it names a specific record (agency, title, date, link or table), (2) that record, or an official copy of it, is opened and shows the exact words or cell value, (3) a second independent source, or the same number in another official release, agrees. An answer that fails a check stays a lead (T5, depth D0), is logged with the prompt and the date, and never scores a prediction. Gemini is for finding records, never for getting past a login, a paywall, a bot check or a site's terms, and prompts carry no private data.
 4. Ask the owner. Name the exact address, what to look for (for example "the yuan share in the September 2026 edition"), and what it is needed for. The owner opens it and attaches the file or pastes the text. Store what they send in `vault/sources/` like any other source.
 Meanwhile, log the item in `vault/blocked.jsonl` (address, what, needed for, tries, status, what to ask). `tools/build_vault.py` lists open items in `vault/INDEX.md` under "Waiting on the owner", so the next round sees them first.
 
@@ -1143,11 +1144,14 @@ Update (25 December 2026, REQ-030, decision D-BRW-02): the first pass came back 
 
 Update (31 December 2026, REQ-033, decision D-BRW-03): passes 2 and 3 came back together (vault/sources/SRC-033A.md). The SEC's filing service (EDGAR) asks automated tools for contact details, so the Desk's machine stays off it. A browsing chat in the owner's browser needs none, but it opens EDGAR only for a row the owner names: on 31 December 2026 the owner allowed BLK-050 alone. An item with no new route to try leaves the list with a `browse_skip` reason (BLK-030).
 
+Update (2 January 2027, REQ-038, decision D-BRW-04): the owner added Google's AI (Gemini), used in the owner's browser, as step 3b above. Gemini draws on Google search, so it can often say where a record lives when a page will not open. Its answers are checked three ways before the Desk uses them.
+
 Rules:
 - Never guess what a blocked page says. A search summary or a third-party dashboard that quotes a blocked file is a lower-tier source. Use it only if labelled as such, and never to score a prediction whose rule names the original.
 - Do not use tricks to get around a site's block (mirror sites, scraping services, faked identities) unless the owner says so for that site. A browser the owner controls is not a trick.
 - If a figure is not public at all (sold only by a price agency, for example), say so and close the item as "not public", with the reason.
 - A blocked item that matters for a prediction keeps the prediction open, never scored on a guess.
+- An AI chat answer (Gemini or any other) is a lead until the three checks of step 3b pass. A fluent answer with no record behind it is logged as a lead, not used.
 
 ## 8.8 Deep collection: how agents find, check and prove information (version 6.0, 2026-12-24)
 Why (the owner's request of 2026-12-24, REQ-015, kept whole in `vault/requests/REQ-015.md`): the owner asked the engine to study how the best information hunters work, to review how the Desk's own agents performed, and to upgrade the stack so it digs layers deeper, with the old stack and the new one both listed so the change can be seen.

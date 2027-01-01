@@ -1,5 +1,5 @@
 {
- "_about": "Critical official and market datasets checked against the Desk's corpus by tools/data_audit.py (REQ-037). Tier 1 = changes forecasts most. names_rx and urls_rx are case-insensitive regular expressions used only for the coverage scan. Fill 'access' from the reach map, never by guessing.",
+ "_about": "Critical official and market datasets checked against the Desk's corpus by tools/data_audit.py (REQ-037). Tier 1 = changes forecasts most. names_rx and urls_rx are case-insensitive regular expressions used only for the coverage scan. Fill 'access' from the reach map, never by guessing. Entries with an 'added' field came from the second pass of 2 January 2027 (REQ-038): 'found_by' lists the passes that surfaced each one (decider = the official traces each decider leaves, chain = the owner's Greenland, Iran, Venezuela and Cuba example against China's position, desks = what professional macro and intelligence desks read), and 'edge' says why it is ahead of the headlines.",
  "updated": "2027-01-02",
  "datasets": [
   {
@@ -2237,6 +2237,901 @@
    "names_rx": "supply chain pressure|\\bGSCPI\\b",
    "urls_rx": "newyorkfed\\.org/research/policy/gscpi",
    "access": "cloud page, host must be allowed"
+  },
+  {
+   "id": "RUL-12",
+   "theme": "RUL",
+   "tier": 1,
+   "name": "Federal Register public inspection (documents shown before they are published)",
+   "publisher": "Office of the Federal Register",
+   "cadence": "every business day",
+   "shows": "Executive orders, proclamations, tariff and sanctions notices and agency rules are filed here for public view before their official publication date, usually the business day before and sometimes several days before.",
+   "edge": "The full text is public before the publication day. Watching it turns a surprise into a head start of a day or more.",
+   "use": "Deciders' calendars, waypoints, rule price",
+   "names_rx": "public inspection",
+   "urls_rx": "public-inspection\\.federalregister\\.gov|federalregister\\.gov/public-inspection",
+   "access": "public page and API, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "RUL-13",
+   "theme": "RUL",
+   "tier": 2,
+   "name": "National emergency declarations and yearly continuations",
+   "publisher": "White House, through the Federal Register",
+   "cadence": "when declared, and each year before the anniversary",
+   "shows": "Every new national emergency and each yearly notice that keeps an old one in force. Most US sanctions programmes rest on one.",
+   "edge": "The legal base appears before, or together with, the first order that uses it, and it names the country or problem.",
+   "use": "Escalation ladders, rule price",
+   "names_rx": "national emergenc(y|ies)",
+   "urls_rx": "federalregister\\.gov/documents/.*(national-emergency|continuation-of-the-national)|whitehouse\\.gov/presidential-actions/.*(emergency|continuation)",
+   "access": "public pages, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider"
+   ]
+  },
+  {
+   "id": "GEO-15",
+   "theme": "GEO",
+   "tier": 2,
+   "name": "War Powers reports to Congress (48-hour letters and the June and December consolidated reports)",
+   "publisher": "White House, printed as House Documents on govinfo",
+   "cadence": "within 48 hours of sending forces into hostilities, and a consolidated report every six months",
+   "shows": "The President's letter after sending forces into hostilities, with the legal basis, place and scope, plus consolidated reports that list where US forces are deployed. The letter of 5 January 2026 reported the strikes in Venezuela on 3 January 2026 (House Document 119-124).",
+   "edge": "A dated, signed record of each escalation step and of where forces sit, in the government's own words.",
+   "use": "Escalation ladders, footprints",
+   "names_rx": "war powers (report|letter)s?|consistent with the war powers|consolidated report",
+   "urls_rx": "govinfo\\.gov/(content/pkg|app/details)/CDOC-",
+   "access": "public page (govinfo.gov), opened through the web reader on 2 January 2027",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "GEO-16",
+   "theme": "GEO",
+   "tier": 1,
+   "name": "State Department designation lists and reward offers (terrorist organisations, state sponsors of terrorism, Cuba Restricted List, Rewards for Justice and narcotics rewards)",
+   "publisher": "State Department and Justice Department, with Federal Register notices",
+   "cadence": "when changed",
+   "shows": "Who the US formally brands as a terrorist group or sponsor, and how much it offers for an arrest. The reward for Maduro was doubled to 50 million dollars on 7 August 2025 (Al Jazeera, 8 August 2025), and the Cartel de los Soles designation took effect on 24 November 2025 (Federal Register), both before the operation of 3 January 2026.",
+   "edge": "Each label opens new legal tools for the military and Treasury, so it is a written step up the ladder that comes before action.",
+   "use": "Escalation ladders, decider maps, rule price",
+   "names_rx": "foreign terrorist organi[sz]ations?|(?-i:\\bFTO\\b)|state sponsors? of terrorism|Cuba Restricted List|Rewards for Justice|narcotics rewards? program",
+   "urls_rx": "state\\.gov/(foreign-terrorist-organizations|state-sponsors-of-terrorism|cuba-restricted-list|.*narcotics-rewards)|rewardsforjustice\\.net|federalregister\\.gov/documents/.*(foreign-terrorist-organization|terrorist-designation)",
+   "access": "public pages, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "FIN-42",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "FinCEN special measures (section 311 and the FEND Off Fentanyl Act orders)",
+   "publisher": "Treasury, Financial Crimes Enforcement Network",
+   "cadence": "when issued",
+   "shows": "Orders that cut named foreign banks off from US dollar payments. In June 2025 FinCEN named three Mexican institutions (CIBanco, Intercam and Vector) under its new fentanyl power, the first use of that power (FinCEN and Treasury releases).",
+   "edge": "It hits a country's banks without a tariff or a vote, so it shows how far Washington will push a government it is pressing.",
+   "use": "Escalation ladders, rule price",
+   "names_rx": "(?-i:\\bFinCEN\\b)|section 311|2313a|primary money laundering concern|FEND Off Fentanyl",
+   "urls_rx": "fincen\\.gov",
+   "access": "public pages, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider"
+   ]
+  },
+  {
+   "id": "LOG-09",
+   "theme": "LOG",
+   "tier": 1,
+   "name": "CBP Cargo Systems Messaging Service (CSMS) and the tariff schedule's chapter 99 codes",
+   "publisher": "US Customs and Border Protection, US International Trade Commission",
+   "cadence": "several a week when tariffs change",
+   "shows": "The exact customs instructions that put a tariff into force: which product codes, which start date, which exemptions and how importers claim refunds. The chapter 99 codes carry every special duty.",
+   "edge": "Headlines give the rate. CSMS gives the codes, dates and carve-outs that decide what is actually paid and collected.",
+   "use": "Rule price, waypoints, customs revenue checks with the Daily Treasury Statement",
+   "names_rx": "(?-i:\\bCSMS\\b)|cargo systems messaging|chapter 99|(?-i:\\b9903\\.\\d\\d)",
+   "urls_rx": "content\\.govdelivery\\.com/(accounts/USDHSCBP|bulletins/gd/USDHSCBP)|hts\\.usitc\\.gov",
+   "access": "public pages, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "ITA-11",
+   "theme": "ITA",
+   "tier": 1,
+   "name": "Pentagon Section 1260H list of Chinese military companies",
+   "publisher": "Department of Defense (Department of War), with a Federal Register notice",
+   "cadence": "yearly, with additions and removals",
+   "shows": "Firms the Pentagon says work with China's military. The June 2026 update added 65 entities, including Alibaba, Baidu and BYD (WilmerHale, 11 June 2026, TechCrunch, 8 June 2026), and law firms counted 188 listed companies after the 2026 updates (HSF Kramer). A ban on direct Pentagon contracts with listed firms took effect on 30 June 2026 (Federal News Network, July 2026).",
+   "edge": "Being listed costs a firm US defence work and can scare off US partners, so the list moves Chinese tech and car stocks and shapes Beijing's counter-moves.",
+   "use": "Leverage map, decider maps, consequences",
+   "names_rx": "1260H|Chinese military compan(y|ies)",
+   "urls_rx": "(defense|war)\\.gov/.*1260H|federalregister\\.gov/documents/.*chinese-military-compan",
+   "access": "public pages, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "LOG-10",
+   "theme": "LOG",
+   "tier": 2,
+   "name": "UFLPA Entity List (forced labour import bans)",
+   "publisher": "Department of Homeland Security, Forced Labor Enforcement Task Force",
+   "cadence": "when updated",
+   "shows": "Companies whose goods are presumed made with forced labour and are stopped at the US border. Additions often hit Chinese suppliers of batteries, solar parts, aluminium, textiles and food.",
+   "edge": "One line on the list can cut a supplier out of US trade with no tariff and no trial.",
+   "use": "Rule price, consequences",
+   "names_rx": "(?-i:\\bUFLPA\\b)|Uyghur Forced Labor|forced labou?r entity list",
+   "urls_rx": "dhs\\.gov/uflpa",
+   "access": "public pages, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider"
+   ]
+  },
+  {
+   "id": "MFG-13",
+   "theme": "MFG",
+   "tier": 2,
+   "name": "Pentagon budget justification books and reprogramming actions",
+   "publisher": "Department of Defense Comptroller",
+   "cadence": "yearly with the budget, reprogrammings during the year",
+   "shows": "The line-by-line budget, including how many missiles, shells, ships and aircraft each service plans to buy each year, and the requests to move money between accounts during the year.",
+   "edge": "A jump in munitions quantities or an urgent money transfer is a costly written signal of what the military expects to need.",
+   "use": "Footprints, capability ceilings, defence industry calls",
+   "names_rx": "justification books?|(?-i:\\bJ-books?\\b)|reprogramming (action|request)s?",
+   "urls_rx": "comptroller\\.(defense|war)\\.gov",
+   "access": "public pages, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "MFG-14",
+   "theme": "MFG",
+   "tier": 2,
+   "name": "Contract notices before awards (SAM.gov pre-solicitations, sources sought, special notices)",
+   "publisher": "US federal contracting system (GSA)",
+   "cadence": "daily",
+   "shows": "What agencies plan to buy before they buy it: market research notices, draft requirements and notices of intent to award without competition.",
+   "edge": "Plans show up months before a contract announcement, for example for munitions, border work or energy.",
+   "use": "Footprints, waypoints",
+   "names_rx": "sources sought|pre-?solicitations?|(?-i:\\bSAM\\.gov\\b)",
+   "urls_rx": "sam\\.gov/(opp|workspace)",
+   "access": "public pages and API, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "MFG-15",
+   "theme": "MFG",
+   "tier": 2,
+   "name": "National Defense Stockpile plans (DLA Strategic Materials Annual Materials Plan)",
+   "publisher": "Defense Logistics Agency",
+   "cadence": "each fiscal year",
+   "shows": "Which materials the US plans to buy into, or sell from, its strategic stockpile each fiscal year, with maximum quantities.",
+   "edge": "A new buy line for a metal China controls is a written sign of a supply fear before any crisis.",
+   "use": "Chokepoints, capability ceilings, critical minerals",
+   "names_rx": "Annual Materials Plan|National Defense Stockpile|(?-i:DLA Strategic Materials)",
+   "urls_rx": "dla\\.mil/.*Strategic-?Materials|strategicmaterials\\.dla\\.mil",
+   "access": "public pages, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "GEO-17",
+   "theme": "GEO",
+   "tier": 1,
+   "name": "Navy carrier and amphibious group positions (USNI News Fleet and Marine Tracker, Navy releases)",
+   "publisher": "USNI News, from Navy releases and public sources",
+   "cadence": "weekly",
+   "shows": "Where each aircraft carrier and amphibious group is, week by week. The Pentagon ordered the USS Gerald R. Ford to US Southern Command on 24 October 2025 (USNI News), about ten weeks before the operation of 3 January 2026.",
+   "edge": "Moving a carrier takes it from other missions and costs money, so it is a costly signal that is hard to fake.",
+   "use": "Footprints, escalation ladders",
+   "names_rx": "fleet (and marine )?tracker|carrier strike group|amphibious ready group",
+   "urls_rx": "news\\.usni\\.org/(.*fleet-and-marine-tracker|category/fleet-tracker)",
+   "access": "public page, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "ENE-17",
+   "theme": "ENE",
+   "tier": 2,
+   "name": "DOE emergency orders that keep power plants running (Federal Power Act section 202(c))",
+   "publisher": "Department of Energy",
+   "cadence": "every 90 days per plant when renewed",
+   "shows": "Orders that force power plants, mostly coal, to keep running past their planned closing date. DOE has renewed its order for the Campbell coal plant in Michigan again and again, into 2026 (order 202-26-16).",
+   "edge": "Each order shows how tight the grid is in the government's own view, and who may end up paying.",
+   "use": "Physical limits, rule price, AI power demand",
+   "names_rx": "202 ?\\(c\\)|Federal Power Act emergency",
+   "urls_rx": "energy\\.gov/.*(202-?c|order-no-202|Order%20No\\.?%20202)",
+   "access": "public pages, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider"
+   ]
+  },
+  {
+   "id": "ENE-18",
+   "theme": "ENE",
+   "tier": 2,
+   "name": "State lenders' commitments (DOE Loan Programs Office, EXIM, DFC)",
+   "publisher": "Department of Energy, Export-Import Bank of the United States, US International Development Finance Corporation",
+   "cadence": "when announced, with board minutes and yearly reports",
+   "shows": "Loans, guarantees and letters of interest for mines, plants and grids at home and abroad. EXIM sent a letter of interest for up to 120 million dollars for the Tanbreez rare earth project in Greenland (Reuters and the company's release, June 2025).",
+   "edge": "Where Washington puts its own money shows which projects and countries it is backing before the deals are final.",
+   "use": "Decider maps, Greenland and critical minerals",
+   "names_rx": "Loan Programs Office|Export-Import Bank|(?-i:\\bEXIM\\b)|Development Finance Corporation|letters? of interest",
+   "urls_rx": "energy\\.gov/lpo|exim\\.gov|dfc\\.gov",
+   "access": "public pages, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "FOO-11",
+   "theme": "FOO",
+   "tier": 1,
+   "name": "China customs registrations for US food exporters (GACC)",
+   "publisher": "General Administration of Customs of China",
+   "cadence": "when changed",
+   "shows": "Whether a US meat, dairy or seafood plant may ship to China. China let registrations for most US beef plants lapse in March 2025, and US beef sales to China fell (USDA FAS alert, Reuters, March 2025).",
+   "edge": "A quiet lapse or renewal is a bargaining move that needs no announcement, and it shows up in this list first.",
+   "use": "Leverage map (China's chips), consequences for farm states",
+   "names_rx": "(?-i:\\bGACC\\b)|(?-i:\\bCIFER\\b)|(plant|establishment|facility) registrations?",
+   "urls_rx": "cifer\\.singlewindow\\.cn|fas\\.usda\\.gov/data/china-exporter-alert",
+   "access": "public page in China, test in the owner's browser",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "FOO-12",
+   "theme": "FOO",
+   "tier": 2,
+   "name": "China state reserve purchases and auctions (Sinograin, National Food and Strategic Reserves Administration)",
+   "publisher": "Sinograin, National Food and Strategic Reserves Administration",
+   "cadence": "when announced",
+   "shows": "When Beijing's reserves buy or sell soybeans, corn, wheat, pork or metals.",
+   "edge": "Reserve buying of US soybeans, or sales that make room for them, shows whether China is keeping a trade deal before the monthly customs data.",
+   "use": "Leverage map, farm exports, waypoints",
+   "names_rx": "Sinograin|state reserves? (auctions?|purchases?|sales?)|National Food and Strategic Reserves",
+   "urls_rx": "lswz\\.gov\\.cn|sinograin\\.com\\.cn",
+   "access": "public pages in China, test in the owner's browser",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "FIN-43",
+   "theme": "FIN",
+   "tier": 1,
+   "name": "PBoC daily yuan fixing against market estimates (CFETS)",
+   "publisher": "People's Bank of China, China Foreign Exchange Trade System",
+   "cadence": "daily, 9:15 Beijing time",
+   "shows": "The central rate the PBoC sets each morning. When the fixing is stronger or weaker than traders' model estimates (Reuters polls), Beijing is steering the yuan on purpose.",
+   "edge": "The gap between the fixing and the estimate is Beijing's daily message on the currency, often around trade talks.",
+   "use": "Decider maps (China), crowd lens",
+   "names_rx": "(?-i:\\bCFETS\\b)|yuan (mid-?point|fixing)|central parity|(?-i:\\bCNY\\b) fix",
+   "urls_rx": "chinamoney\\.com\\.cn|cfets\\.org\\.cn",
+   "access": "public page in China, test in the owner's browser",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain",
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-44",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "China government bond quotas, issuance and land sale income (Ministry of Finance)",
+   "publisher": "China Ministry of Finance, National People's Congress",
+   "cadence": "quotas each March, issuance and fiscal data monthly",
+   "shows": "How much Beijing lets itself and local governments borrow (special treasury bonds and local special bonds), how fast they issue, and the land sale income that pays for local governments.",
+   "edge": "Faster issuance is the first hard sign of stimulus, weeks before the growth data.",
+   "use": "China fiscal push, waypoints",
+   "names_rx": "special (treasury|purpose) bonds?|local (government )?special bonds?|land sales? (income|revenue)",
+   "urls_rx": "mof\\.gov\\.cn",
+   "access": "public pages in China, test in the owner's browser",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider"
+   ]
+  },
+  {
+   "id": "ITA-12",
+   "theme": "ITA",
+   "tier": 2,
+   "name": "China's quiet tools against single firms (Cyberspace Administration summons, security reviews, customs checks)",
+   "publisher": "Cyberspace Administration of China, customs and other regulators",
+   "cadence": "when announced",
+   "shows": "Security interviews, reviews and customs checks aimed at named foreign firms. The Cyberspace Administration summoned Nvidia on 31 July 2025 over its H20 chip (People's Daily, 31 July 2025).",
+   "edge": "These moves need no law or list, so they are Beijing's fastest and cheapest bargaining chips.",
+   "use": "Leverage map, consequences",
+   "names_rx": "Cyberspace Administration|(?-i:\\bCAC\\b) (summon|review)",
+   "urls_rx": "cac\\.gov\\.cn",
+   "access": "public page in China, test in the owner's browser",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "FIN-45",
+   "theme": "FIN",
+   "tier": 1,
+   "name": "BoJ Summary of Opinions",
+   "publisher": "Bank of Japan",
+   "cadence": "about a week after each policy meeting",
+   "shows": "Unnamed views from each board member, published about a week after the meeting. It shows how many members lean toward the next hike before the vote.",
+   "edge": "Counting hawkish and dovish lines gives the likely vote split at the next meeting, which moves the yen and JGB yields.",
+   "use": "Decider maps (Japan), waypoints",
+   "names_rx": "Summary of Opinions",
+   "urls_rx": "boj\\.or\\.jp/(en/)?mopo/mpmsche_minu/opinion",
+   "access": "public page, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-46",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "GPIF (Japan's public pension fund) allocation and results",
+   "publisher": "Government Pension Investment Fund, Japan",
+   "cadence": "quarterly results, target mix reviewed every five years",
+   "shows": "How the world's largest pension fund splits money between Japanese and foreign bonds and stocks, and how close it is to its targets.",
+   "edge": "A change in its target mix, or a large rebalance, moves yen and foreign bond demand for years.",
+   "use": "Flows, yen",
+   "names_rx": "(?-i:\\bGPIF\\b)|Government Pension Investment Fund",
+   "urls_rx": "gpif\\.go\\.jp",
+   "access": "public page, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "ENE-19",
+   "theme": "ENE",
+   "tier": 1,
+   "name": "Saudi Aramco official selling prices and OPEC+ compensation plans",
+   "publisher": "Saudi Aramco (through news wires), OPEC Secretariat",
+   "cadence": "monthly, early each month",
+   "shows": "Aramco's price for each crude grade and region for the next month, and the OPEC+ tables of extra cuts owed by members that pumped too much.",
+   "edge": "The price change for Asia is Riyadh's own read of demand. The compensation tables show which members must cut and when, so real supply can be checked against the headline quota.",
+   "use": "Decider maps (Saudi Arabia), physical limits, oil calls",
+   "names_rx": "official selling prices?|(?-i:\\bOSPs?\\b)|OPEC\\+?.{0,40}compensation",
+   "urls_rx": "opec\\.org/.*(press_room|compensation)|aramco\\.com/.*(pricing|osp)",
+   "access": "OPEC pages (host in the asked list), Aramco prices through news wires",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-47",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "RBI intervention and forward book (RBI Bulletin)",
+   "publisher": "Reserve Bank of India",
+   "cadence": "monthly, with a lag of about two months",
+   "shows": "How many dollars the RBI bought or sold in spot and forward markets each month, and its outstanding forward position.",
+   "edge": "A large short forward book is future pressure on the rupee and on India's reserves that the headline reserve number hides.",
+   "use": "Balance sheets, emerging market currencies",
+   "names_rx": "forward book|net forward (position|sales|purchases)|(?-i:\\bRBI\\b).{0,40}intervention",
+   "urls_rx": "rbi\\.org\\.in/.*(Bulletin|BS_ViewBulletin)",
+   "access": "public page, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-48",
+   "theme": "FIN",
+   "tier": 1,
+   "name": "Taiwan dollar flows: central bank intervention disclosures and life insurers' hedging",
+   "publisher": "Central Bank of the Republic of China (Taiwan), Financial Supervisory Commission",
+   "cadence": "intervention totals after the fact, insurer data monthly",
+   "shows": "The central bank reported net dollar purchases of 7.69 billion dollars for 2025 (Focus Taiwan, 28 March 2026). Taiwan's life insurers hold large foreign bond portfolios, and Bloomberg reported on 27 January 2026 that they had cut their currency hedging to the lowest level since at least 2020.",
+   "edge": "When these insurers hedge, sell or bring money home, the Taiwan dollar and US credit markets move, and the US Treasury watches Taiwan's intervention in its currency report.",
+   "use": "Balance sheets, flows, Taiwan",
+   "names_rx": "hedg(e|ing) ratio|Taiwan(ese)? (life )?insurers|lifers|(?-i:\\bCBC\\b).{0,40}(intervention|net purchases)",
+   "urls_rx": "cbc\\.gov\\.tw|fsc\\.gov\\.tw|ib\\.gov\\.tw",
+   "access": "public pages, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-49",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "Bank of Korea intervention disclosures and National Pension Service currency hedging",
+   "publisher": "Bank of Korea, National Pension Service",
+   "cadence": "intervention totals after the fact, NPS decisions when announced",
+   "shows": "The Bank of Korea publishes its net dollar buying or selling after the fact. The National Pension Service decides how much of its foreign assets to hedge and uses a currency swap line with the central bank.",
+   "edge": "Pension hedging and the swap line decide how many dollars leave Korea at a time, which sets the won.",
+   "use": "Balance sheets, flows",
+   "names_rx": "National Pension Service|(?-i:\\bNPS\\b).{0,40}(hedg|swap)|(?-i:\\bBoK\\b).{0,40}intervention",
+   "urls_rx": "bok\\.or\\.kr/eng/.*(foreign-exchange|fx|intervention)|fund\\.nps\\.or\\.kr",
+   "access": "public pages, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-50",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "SNB intervention totals and weekly sight deposits",
+   "publisher": "Swiss National Bank",
+   "cadence": "interventions each quarter after the fact, sight deposits weekly",
+   "shows": "The Swiss National Bank's currency purchases or sales each quarter, and weekly sight deposits that hint at intervention in between.",
+   "edge": "They show how hard the SNB leans against a strong franc, a safe-haven gauge.",
+   "use": "Crowd lens, safe-haven flows",
+   "names_rx": "sight deposits|(?-i:\\bSNB\\b).{0,40}intervention",
+   "urls_rx": "snb\\.ch/.*(interventions|sight)|data\\.snb\\.ch",
+   "access": "public pages, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "GEO-18",
+   "theme": "GEO",
+   "tier": 2,
+   "name": "Cuba's power and visitor gauges (Union Electrica daily shortfall notes, ONEI visitor arrivals)",
+   "publisher": "Union Electrica (state power company), Oficina Nacional de Estadistica e Informacion",
+   "cadence": "power notes daily, visitors monthly",
+   "shows": "The state power company posts the expected gap between power demand and supply each day, and the statistics office reports visitor arrivals each month.",
+   "edge": "Together they measure the pressure on Cuba's economy, which decides how much a deal, or more pressure, is worth to each side.",
+   "use": "Politics of survival, leverage map (Cuba)",
+   "names_rx": "(?-i:Uni[oó]n El[eé]ctrica)|(?-i:\\bONEI\\b)|Cuba.{0,40}(blackouts?|power (deficit|shortfall))",
+   "urls_rx": "onei\\.gob\\.cu|unionelectrica\\.cu",
+   "access": "public pages, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "GEO-19",
+   "theme": "GEO",
+   "tier": 2,
+   "name": "Greenland and Denmark records (mineral licences, Greenland government decisions, Danish Arctic defence packages)",
+   "publisher": "Government of Greenland (Naalakkersuisut), Mineral Licence and Safety Authority, Danish Ministry of Defence",
+   "cadence": "when changed",
+   "shows": "Who holds licences for rare earths, uranium and other metals in Greenland, the Greenland government's decisions, and Denmark's Arctic defence spending packages.",
+   "edge": "Licences, vetoes and defence money are the real moves behind the Greenland headlines, and each is dated and public.",
+   "use": "Leverage map (Greenland), decider maps",
+   "names_rx": "Naalakkersuisut|Mineral Licen[cs]e and Safety Authority|Greenland.{0,60}(licen[cs]es?|exploration permits?)|Arctic (defen[cs]e|security) (package|agreement)s?",
+   "urls_rx": "naalakkersuisut\\.gl|govmin\\.gl|fmn\\.dk",
+   "access": "public pages, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "GEO-20",
+   "theme": "GEO",
+   "tier": 2,
+   "name": "UN Security Council documents and sanctions committee lists",
+   "publisher": "United Nations",
+   "cadence": "documents daily, lists when changed",
+   "shows": "Letters, draft resolutions, vetoes, sanctions lists and expert panel reports. UN sanctions on Iran returned through the snapback process on 28 September 2025 (NPR, 28 September 2025).",
+   "edge": "Letters to the Council often state a government's legal case before it acts, and sanctions lists bind every UN member, China included.",
+   "use": "Escalation ladders, Iran",
+   "names_rx": "snapback|Security Council (resolution|document|letter)s?|sanctions committee",
+   "urls_rx": "undocs\\.org|documents\\.un\\.org|un\\.org/securitycouncil",
+   "access": "public pages, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "MFG-16",
+   "theme": "MFG",
+   "tier": 1,
+   "name": "Mineral export quotas and bans in producer countries (DRC cobalt, Indonesia nickel, Zimbabwe lithium)",
+   "publisher": "ARECOMS (DRC), Indonesia Ministry of Energy and Mineral Resources, Government of Zimbabwe",
+   "cadence": "yearly quotas, changes when announced",
+   "shows": "Producer countries now ration their minerals. The DRC replaced its cobalt export ban with quotas in October 2025 (ARECOMS Decision 004/2025, IEA policy database). Indonesia said it would cut its 2026 nickel ore quota to about 250 million tonnes, and late approvals halted some mining in January 2026 (Argus, Jakarta Post, 4 January 2026). Zimbabwe brought its ban on lithium concentrate exports forward to February 2026 (Al Jazeera, 25 February 2026).",
+   "edge": "These decisions set cobalt, nickel and lithium prices and China's input costs months before trade data shows it.",
+   "use": "Chokepoints, physical limits, critical minerals",
+   "names_rx": "cobalt (export )?quotas?|export quotas?|(?-i:\\bRKAB\\b)|(?-i:\\bARECOMS\\b)|lithium (concentrate )?export ban",
+   "urls_rx": "arecoms\\.gouv\\.cd|esdm\\.go\\.id|iea\\.org/policies/\\d+-.*(cobalt|nickel|lithium)",
+   "access": "public pages, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "RUL-14",
+   "theme": "RUL",
+   "tier": 2,
+   "name": "Section 232 inclusion requests (adding steel and aluminium products to the tariff list)",
+   "publisher": "Commerce Department, Bureau of Industry and Security",
+   "cadence": "request windows during the year (the first two opened in May and September 2025)",
+   "shows": "Firms ask Commerce to add products that contain steel or aluminium to the Section 232 tariffs. Each window can end with a new list of taxed products (Federal Register, 2 May and 17 September 2025).",
+   "edge": "The requests are public before the decision, so the next products to be taxed can be seen in advance.",
+   "use": "Rule price, waypoints",
+   "names_rx": "inclusions? (process|requests?|windows?)|derivative (steel|alumin(i)?um) products?",
+   "urls_rx": "bis\\.gov/.*232-inclusions|federalregister\\.gov/documents/.*(inclusion|derivative).*(steel|alumin)",
+   "access": "public pages, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider"
+   ]
+  },
+  {
+   "id": "HEA-12",
+   "theme": "HEA",
+   "tier": 2,
+   "name": "Medicare Advantage Star Ratings and risk adjustment audits (RADV)",
+   "publisher": "CMS",
+   "cadence": "Star Ratings each October, audits yearly",
+   "shows": "Star Ratings decide bonus payments to health insurers. CMS said on 21 May 2025 that it would audit every eligible Medicare Advantage contract each payment year (CMS press release).",
+   "edge": "Both move insurer profits more than most headlines, and their dates are known in advance.",
+   "use": "Deciders' calendars, healthcare calls",
+   "names_rx": "Star Ratings|(?-i:\\bRADV\\b)|risk adjustment data validation",
+   "urls_rx": "cms\\.gov/.*(star-ratings|radv|PerformanceData|medicare-advantage-audits)",
+   "access": "public pages, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider"
+   ]
+  },
+  {
+   "id": "ENE-20",
+   "theme": "ENE",
+   "tier": 2,
+   "name": "Retail power prices and utility rate cases (EIA Electric Power Monthly, state utility commissions)",
+   "publisher": "EIA, state public utility commissions",
+   "cadence": "prices monthly, rate cases when filed",
+   "shows": "What households and firms pay for electricity by state, and the price rises utilities ask regulators for, months before bills change.",
+   "edge": "Data centre demand reaches household bills through rate cases and capacity charges, so power prices can become a political issue before official inflation data shows it.",
+   "use": "Households, politics of survival, AI power demand",
+   "names_rx": "rate cases?|Electric Power Monthly|retail (electricity|power) prices?",
+   "urls_rx": "eia\\.gov/electricity/(monthly|data/browser)",
+   "access": "EIA pages, api.eia.gov is in the asked host list",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider"
+   ]
+  },
+  {
+   "id": "ENE-21",
+   "theme": "ENE",
+   "tier": 2,
+   "name": "EIA company-level crude imports",
+   "publisher": "Energy Information Administration",
+   "cadence": "monthly",
+   "shows": "Which US refiner imported which crude from which country each month.",
+   "edge": "It shows, for example, when Venezuelan crude reaches US refineries under licence, and which firms change suppliers after tariffs or sanctions.",
+   "use": "Flows, Venezuela, sanctions checks",
+   "names_rx": "company.level (crude )?imports",
+   "urls_rx": "eia\\.gov/petroleum/imports/companylevel",
+   "access": "EIA page, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "chain"
+   ]
+  },
+  {
+   "id": "LOG-11",
+   "theme": "LOG",
+   "tier": 2,
+   "name": "Mirror trade checks (both sides of the same trade)",
+   "publisher": "UN Comtrade and national customs agencies",
+   "cadence": "monthly, national data first",
+   "shows": "What one country says it exported compared with what the partner says it imported. Traders told Reuters in November 2025 that surging Chinese imports labelled as Indonesian crude were rebranded Iranian oil (Reuters via Pakistan Today, 21 November 2025), a gap that mirror checks can test.",
+   "edge": "Gaps reveal rerouting and relabelling without any leak.",
+   "use": "Flows, sanctions, tariff rerouting",
+   "names_rx": "mirror (trade|data|statistics)|(?-i:\\bComtrade\\b)",
+   "urls_rx": "comtradeplus\\.un\\.org|comtrade\\.un\\.org",
+   "access": "public pages and API, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "chain",
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-51",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "Gold moving between countries (Swiss customs gold trade by country, Hong Kong gold exports to China)",
+   "publisher": "Swiss Federal Office for Customs and Border Security (BAZG), Hong Kong Census and Statistics Department",
+   "cadence": "monthly",
+   "shows": "Where gold bars go each month from the world's main refining hub. Swiss gold exports to the US fell 99 percent in August 2025 after the tariff shock, while exports to China rose 353 percent (Kitco, 19 September 2025).",
+   "edge": "The flows show who is really buying gold, and in which country, weeks before the quarterly demand reports.",
+   "use": "Flows, crowd lens, China's reserves",
+   "names_rx": "Swiss gold (exports|imports)|(?-i:\\bBAZG\\b)|Swiss customs.{0,30}gold|Hong Kong.{0,40}gold (exports|imports)",
+   "urls_rx": "bazg\\.admin\\.ch|ezv\\.admin\\.ch|censtatd\\.gov\\.hk",
+   "access": "public pages, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "chain",
+    "desks"
+   ]
+  },
+  {
+   "id": "GEO-21",
+   "theme": "GEO",
+   "tier": 2,
+   "name": "Tanker and airlift flights (public flight-tracking data)",
+   "publisher": "Public ADS-B flight-tracking sites",
+   "cadence": "live",
+   "shows": "Air refuelling tankers and heavy transport planes broadcast their positions, and public sites map them.",
+   "edge": "A surge of tankers or transport planes toward a region is a costly move that is hard to hide.",
+   "use": "Footprints",
+   "names_rx": "(?-i:\\bADS-B\\b)|tanker (surge|flights?|aircraft)|(?-i:\\bKC-(135|46)\\b)|(?-i:\\bC-17s?\\b)",
+   "urls_rx": "adsbexchange\\.com|flightradar24\\.com",
+   "access": "public sites, read only, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "chain"
+   ]
+  },
+  {
+   "id": "LOG-12",
+   "theme": "LOG",
+   "tier": 2,
+   "name": "War-risk insurance listed areas (Lloyd's Market Association Joint War Committee)",
+   "publisher": "Lloyd's Market Association, Joint War Committee",
+   "cadence": "when changed",
+   "shows": "The list of sea areas where ships need extra war-risk cover.",
+   "edge": "Insurers change it only when they see real risk, so each change is a dated, costly signal that raises shipping costs on that route.",
+   "use": "Chokepoints, footprints",
+   "names_rx": "Joint War Committee|(?-i:\\bJWC\\b)|listed areas|war.risk (premiums?|cover|insurance)",
+   "urls_rx": "lmalloyds\\.com",
+   "access": "public page, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "chain",
+    "desks"
+   ]
+  },
+  {
+   "id": "GEO-22",
+   "theme": "GEO",
+   "tier": 2,
+   "name": "Night lights from space (NASA Black Marble)",
+   "publisher": "NASA",
+   "cadence": "daily",
+   "shows": "Night light levels over cities, ports and factories, from satellite.",
+   "edge": "It checks blackouts, for example in Cuba, and activity where official numbers are missing or late.",
+   "use": "Footprints, physical limits",
+   "names_rx": "Black Marble|night ?lights|(?-i:\\bVIIRS\\b)",
+   "urls_rx": "blackmarble\\.gsfc\\.nasa\\.gov|ladsweb\\.modaps\\.eosdis\\.nasa\\.gov",
+   "access": "public pages and files, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "chain",
+    "desks"
+   ]
+  },
+  {
+   "id": "ITA-13",
+   "theme": "ITA",
+   "tier": 2,
+   "name": "Chipmaking tool and chip trade by origin (HS 8486 and 8542)",
+   "publisher": "China customs, Statistics Netherlands (CBS), Japan Ministry of Finance trade statistics",
+   "cadence": "monthly",
+   "shows": "How many chipmaking machines China imports from the Netherlands and Japan each month, and its chip imports.",
+   "edge": "Buying surges come before new export controls, and the Dutch and Japanese mirror data still work when China's customs site is hard to reach.",
+   "use": "AI and chips, leverage map",
+   "names_rx": "(?-i:\\b8486\\b)|chipmaking (tools?|equipment|machines?) (imports?|exports?)|lithography (imports?|exports?)",
+   "urls_rx": "opendata\\.cbs\\.nl|customs\\.go\\.jp/toukei|e-stat\\.go\\.jp",
+   "access": "public pages, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "chain",
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-52",
+   "theme": "FIN",
+   "tier": 1,
+   "name": "Swap and option trade prints (DTCC public price dissemination)",
+   "publisher": "DTCC swap data repository, under CFTC rules",
+   "cadence": "shortly after each trade, with large blocks delayed",
+   "shows": "Large swap and over-the-counter option trades in rates, currencies, credit and commodities are printed publicly without names.",
+   "edge": "Big blocks, such as large oil or Treasury options, show what large players pay to bet or protect, before it shows up in positioning reports.",
+   "use": "Crowd lens, leverage map",
+   "names_rx": "(?-i:\\bDTCC\\b)|swap data repositor(y|ies)|public price dissemination",
+   "urls_rx": "pddata\\.dtcc\\.com|rtdata\\.dtcc\\.com|dtcc\\.com/repository",
+   "access": "public dashboard, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-53",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "ICE Futures Europe Commitments of Traders and EU weekly position reports",
+   "publisher": "ICE Futures Europe, EU trading venues under MiFID II",
+   "cadence": "weekly",
+   "shows": "Who holds Brent, gasoil, European gas (TTF) and other European contracts, split much like the CFTC report.",
+   "edge": "Brent is the world's main oil price, so the US report alone misses much of the oil bet.",
+   "use": "Crowd lens, oil and gas calls",
+   "names_rx": "ICE (Futures Europe )?(COT|commitments)|MiFID (II )?(position|commitment)s?|weekly position reports?",
+   "urls_rx": "ice\\.com/.*(cot|commitments)|registers\\.esma\\.europa\\.eu",
+   "access": "public pages, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-54",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "FICC sponsored repo volumes (DTCC)",
+   "publisher": "DTCC, Fixed Income Clearing Corporation",
+   "cadence": "daily",
+   "shows": "How much repo flows through FICC's sponsored service, the pipe many hedge funds use for Treasury trades. The SEC's clearing rule applies to cash Treasury trades from 31 December 2026 and to repo from 30 June 2027 (SEC page, reviewed 2 December 2026).",
+   "edge": "A sudden fall in sponsored volumes can be an early sign that hedge funds are cutting leveraged Treasury trades.",
+   "use": "Balance sheets, plumbing stress",
+   "names_rx": "(?-i:\\bFICC\\b)|sponsored (repo|service|DVP|GC)",
+   "urls_rx": "dtcc\\.com/(charts|.*sponsored)",
+   "access": "public pages, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "desks"
+   ]
+  },
+  {
+   "id": "FOO-13",
+   "theme": "FOO",
+   "tier": 2,
+   "name": "USDA attache reports (GAIN)",
+   "publisher": "USDA Foreign Agricultural Service",
+   "cadence": "several a day worldwide",
+   "shows": "Reports from US agricultural staff in embassies on crops, stocks, rules and trade, often with local numbers not published in English elsewhere.",
+   "edge": "Reports from China, Brazil and India often show a policy or crop change before the official data.",
+   "use": "Farm and food calls, China's purchases",
+   "names_rx": "(?-i:\\bGAIN\\b) reports?|attach[eé] reports?|Global Agricultural Information Network",
+   "urls_rx": "apps\\.fas\\.usda\\.gov/newgainapi|gain\\.fas\\.usda\\.gov",
+   "access": "apps.fas.usda.gov refused from this machine on 2 January 2027, try the owner's browser",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "desks"
+   ]
+  },
+  {
+   "id": "ITA-14",
+   "theme": "ITA",
+   "tier": 2,
+   "name": "Southeast Asia server and chip trade (Malaysia, Thailand, Vietnam)",
+   "publisher": "Department of Statistics Malaysia and other national statistics offices",
+   "cadence": "monthly",
+   "shows": "Monthly trade in servers (HS 8471) and chips (HS 8542) from the countries that now assemble many AI servers.",
+   "edge": "It shows where AI hardware is going and can reveal unusual routes before US data does.",
+   "use": "AI and chips, export controls",
+   "names_rx": "(?-i:\\bDOSM\\b)|Malaysia.{0,40}(exports?|imports?).{0,20}(servers?|chips?|semiconductors?)",
+   "urls_rx": "dosm\\.gov\\.my",
+   "access": "public pages, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "desks"
+   ]
+  },
+  {
+   "id": "TEL-05",
+   "theme": "TEL",
+   "tier": 3,
+   "name": "Device filings before launch (FCC equipment authorisations and experimental licences, USPTO trademarks)",
+   "publisher": "FCC, US Patent and Trademark Office",
+   "cadence": "daily",
+   "shows": "New phones, chips, satellites and radios need FCC approval before sale, firms test under experimental licences, and trademark filings often name a product before launch.",
+   "edge": "Product plans show up in filings weeks or months before launch events.",
+   "use": "Company calls",
+   "names_rx": "(?-i:\\bFCC ID\\b)|equipment authori[sz]ations?|experimental licen[cs]es?|trademark (filings?|applications?)",
+   "urls_rx": "apps\\.fcc\\.gov/oetcf|fcc\\.gov/(oet|engineering-technology)|tsdr\\.uspto\\.gov|tmsearch\\.uspto\\.gov",
+   "access": "public pages, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-55",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "Senior Loan Officer Opinion Survey (SLOOS)",
+   "publisher": "Federal Reserve Board",
+   "cadence": "quarterly",
+   "shows": "Whether banks are tightening or easing loan standards, and seeing more or less loan demand, by loan type.",
+   "edge": "Tighter lending standards usually come before slower borrowing and hiring.",
+   "use": "Balance sheets, waypoints",
+   "names_rx": "(?-i:\\bSLOOS\\b)|Senior Loan Officer",
+   "urls_rx": "federalreserve\\.gov/data/sloos",
+   "access": "public page, not tested from this machine",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "desks"
+   ]
+  },
+  {
+   "id": "ENE-22",
+   "theme": "ENE",
+   "tier": 2,
+   "name": "EIA Weekly Petroleum Status Report",
+   "publisher": "Energy Information Administration",
+   "cadence": "weekly, usually Wednesday",
+   "shows": "US crude and fuel stocks, refinery runs, imports, exports and implied demand.",
+   "edge": "It is the fastest official read on US oil balances.",
+   "use": "Physical limits, oil calls, waypoints",
+   "names_rx": "Weekly Petroleum Status|(?-i:\\bWPSR\\b)|crude (oil )?inventor(y|ies)",
+   "urls_rx": "eia\\.gov/petroleum/supply/weekly",
+   "access": "EIA pages, api.eia.gov is in the asked host list",
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "desks"
+   ]
   }
  ]
 }

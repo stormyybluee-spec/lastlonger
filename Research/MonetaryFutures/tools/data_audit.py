@@ -4,7 +4,7 @@
 Usage: python3 -I tools/data_audit.py <research_root> [--out engine/scorecards/DATA_AUDIT_<date>.json]
 (keep DATA_AUDIT in the output name: the scan skips those files, so a saved result never counts as a mention)
 
-Reads engine/data_catalog.json (REQ-037). For each dataset it scans the Desk's own files:
+Reads engine/data_catalog.json (REQ-037, second pass REQ-038). For each dataset it scans the Desk's own files:
   work files   rounds, claims.json, landscape, vault (not graph.json, not the owner's requests), REPORT, HANDOFF
   plan files   PLAN.md and engine/ (not the catalog, the reach map or the audit itself)
   reach map    engine/reach_targets.json and vault/reach.json
@@ -58,7 +58,8 @@ for d in cat:
     status = "record" if url_hits else "second-hand" if name_files else "plans only" if plan_files else "never"
     rows.append({"id": d["id"], "theme": d["theme"], "tier": d["tier"], "name": d["name"], "status": status,
                  "record_links": url_hits, "record_files": url_files[:8], "name_files": len(name_files),
-                 "name_examples": name_files[:6], "plan_files": plan_files[:6], "reach_tested": in_reach})
+                 "name_examples": name_files[:6], "plan_files": plan_files[:6], "reach_tested": in_reach,
+                 "added": d.get("added", ""), "found_by": d.get("found_by", [])})
 order = {"record": 0, "second-hand": 1, "plans only": 2, "never": 3}
 from collections import Counter
 print("status by tier")
@@ -69,6 +70,11 @@ print("status by theme")
 for th in sorted({r["theme"] for r in rows}):
     c = Counter(r["status"] for r in rows if r["theme"] == th)
     print(f"  {th}: " + ", ".join(f"{k} {c.get(k, 0)}" for k in order))
+if any(r["added"] for r in rows):
+    print("second pass (entries with an 'added' field)")
+    for tier in (1, 2, 3):
+        c = Counter(r["status"] for r in rows if r["tier"] == tier and r["added"])
+        print(f"  tier {tier}: " + ", ".join(f"{k} {c.get(k, 0)}" for k in order))
 for r in sorted(rows, key=lambda r: (r["tier"], order[r["status"]], r["id"])):
     print(f'{r["id"]:7} t{r["tier"]} {r["status"]:11} links={r["record_links"]:<4} namefiles={r["name_files"]:<4} reach={"y" if r["reach_tested"] else "-"} {r["name"][:70]}')
 if out:

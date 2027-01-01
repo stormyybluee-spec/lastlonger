@@ -719,6 +719,15 @@
 "left_out": []
 },
 {
+"id": "REQ-038",
+"type": "request",
+"text": "Three or more competing explanations, an AI chat fallback for the browser, and a deeper check of the data audit. Asks: In the storyline proposal, the competing hypotheses step lists at least three explanations, or more, for any contested move, scores the evidence against each, and keeps the one with the least evidence against it / When a remote browser cannot get a page or data, Google's AI (Gemini) may be prompted with expert prompts, re-prompted many times because the free version is often faulty, and its answers triple checked, since its backend is linked to Google search. Update the rules wherever needed / Triple check the data audit one last time for data points that are more discreet, more advanced and more important than those listed. Left out: ",
+"file": "vault/requests/REQ-038.md",
+"date": "2027-01-01",
+"status": "done",
+"left_out": []
+},
+{
 "id": "SRC-004A",
 "type": "source",
 "text": "YouTube video transcript, \"the real fourth sector\" https://www.youtube.com/watch?v=LMiadHKsf64&list=PLgImx0ljoCnaMY68IrUegAX7gqf0kFEsM&index=38",
@@ -979,7 +988,7 @@
 {
 "id": "R-SRC-AISUMMARY",
 "type": "rule",
-"text": "An AI search summary is T5 until each claim is checked against the page it cites",
+"text": "An AI search summary is T5 until each claim is checked against the page it cites. Changed: 6.2 2027-01-02: Covers AI chat answers too, such as Gemini (REQ-038): T5 and depth D0 until the three checks of PLAN 8.7 step 3b pass",
 "file": "engine/SOURCES.md",
 "since": "2026-12-11",
 "version": "5.2",
@@ -1042,8 +1051,8 @@
 {
 "id": "R-BLOCKED-SOURCE",
 "type": "rule",
-"text": "Blocked sources: when a site or PDF refuses an AI tool, try a real browser, then a browser on the owner's computer, then ask the owner for the file. Never guess the content, never treat a summary of a blocked file as the file, and never use tricks to get around a site's block. Log it in vault/blocked.jsonl",
-"file": "PLAN.md section 8.7, engine/ROLES.md, engine/SOURCES.md",
+"text": "Blocked sources: when a site or PDF refuses an AI tool, try a real browser, then a browser on the owner's computer, then ask the owner for the file. Never guess the content, never treat a summary of a blocked file as the file, and never use tricks to get around a site's block. Log it in vault/blocked.jsonl. Changed: 6.2 2027-01-02: Step 3b added at the owner's request (REQ-038): when the owner's browser cannot open a page or the data cannot be found, Gemini in the owner's browser may be prompted as an expert, as many times as needed, to find where the record lives. Its answers are leads until three checks pass (a named record, the record opened with the exact words or cell, a second independent source). It is never used to get past a login, paywall, bot check or terms",
+"file": "PLAN.md section 8.7 (step 3b added 2027-01-02), engine/ROLES.md, engine/SOURCES.md",
 "since": "2026-12-23",
 "version": "5.4",
 "status": "active"
@@ -37309,6 +37318,14 @@
 "plan_version": "6.2"
 },
 {
+"id": "D-BRW-04",
+"type": "decision",
+"text": "Google's AI (Gemini), used in the owner's browser, becomes step 3b of the blocked-sources ladder (PLAN 8.7). It is prompted as an expert in the field and prompted again as many times as needed. Each answer stays a lead until three checks pass: a named record, that record opened with the exact words or cell value, and a second independent source. Why: The owner asked for it on 2 January 2027 (REQ-038). Gemini draws on Google search, so it can often say where a record lives when a page will not open, but the free version is often wrong on the first try, so no answer is used unchecked",
+"file": "vault/decisions.jsonl",
+"date": "2027-01-02",
+"plan_version": "6.2"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -66637,6 +66654,36 @@
 "from": "D-36-05",
 "rel": "used",
 "to": "round36"
+},
+{
+"from": "D-BRW-04",
+"rel": "in",
+"to": "page-browse"
+},
+{
+"from": "D-BRW-04",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-BRW-04",
+"rel": "relied_on",
+"to": "R-SRC-AISUMMARY"
+},
+{
+"from": "D-BRW-04",
+"rel": "relied_on",
+"to": "R-VERBATIM"
+},
+{
+"from": "D-BRW-04",
+"rel": "used",
+"to": "REQ-038"
+},
+{
+"from": "D-BRW-04",
+"rel": "used",
+"to": "D-BRW-03"
 },
 {
 "from": "REQ-008",
