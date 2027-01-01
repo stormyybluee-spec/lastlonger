@@ -14,6 +14,7 @@ Nothing here is in force yet. The owner agreed in words to build on the Desk rat
 - The owner's example: US moves on Greenland, Iran, Venezuela and Cuba, and China's position, read as a contest over bargaining chips that many people misread.
 - Twelve industries plus geopolitics: financial services and insurance, retail and e-commerce, healthcare and medicine, construction and real estate, energy, cars and mobility, IT and AI, food and farming, manufacturing and heavy industry, telecoms, logistics and shipping, travel and tourism.
 - Original insights that could build an audience on X, and get better each quarter.
+- The owner's steer (third message): forecast the deciders, not consensus opinion. Many economists lack the information a president has, the safe consensus route would have missed moves such as Greenland and Venezuela, and most of the twelve industries are decided by businesses and governments rather than by voters or retail choices.
 
 ## 2. Where the stack stands, from its own record
 
@@ -41,7 +42,7 @@ The engine works and is honest about itself. It has no record yet at 6 or 12 mon
 
 A second stack would repeat the records, the checking, the round gate, registration, blind numbers, market comparison, scoring, the method library and the seats. It would also make two records. A reputation lives in one scored record. Two records can disagree, and a reader can then pick whichever looked right.
 
-## 4. Four ideas that turn a story into a forecast
+## 4. Five ideas that turn a story into a forecast
 
 ### 4.1 Story on top, ledger underneath (R-STORY-REG)
 
@@ -58,6 +59,15 @@ The future has no single plot. Each section gives a main storyline and two other
 ### 4.4 Waypoints, so the score builds every month
 
 A 12-month call is scored once a year, which is too slow to build a name. So each storyline sets waypoints: "if this story is right, by 31 March we should see this". Waypoints are registered and scored as they fall due. The storyline's record builds every month, and a story whose waypoints miss is revised in public.
+
+### 4.5 Forecast the deciders, and score the consequences apart
+
+Two questions hide inside every contested move. "What will they do next?" and "Will it work, and what will it cost?" Expert opinion on whether a move is wise is weak evidence about whether it will happen, and most of the thirteen themes are decided within a year by a small number of governments, regulators, central banks and large firms. So:
+- Moves are forecast from the deciders: their aims, their chips, their deadlines and their own record (Step 2).
+- Consequences (prices, allies' responses, what a legislature does, markets) are separate calls. The reading that the move builds leverage and the reading that it costs more than it gains both get registered there, and the score decides.
+- Each call is tagged decider-driven (a government, regulator or firm decides) or crowd-driven (voters, consumers or markets decide), so the scorecard shows where the Desk is better.
+
+Insiders may hold information the Desk cannot see. The Desk cannot read that information, only the moves it produces, so costly moves are read as signals (Step 2) and no move is assumed to succeed because its maker knows more.
 
 ## 5. The quarter-end run, step by step
 
@@ -86,7 +96,12 @@ Public frameworks the seat works from:
 - Chokepoints in networks: a state that sits on a hub (a currency's clearing system, a shipping lane, a processing step) can squeeze everyone who passes through it.
 - The politics of survival: leaders choose what keeps their coalition loyal, so a move that looks irrational to outsiders may be rational for the people a leader depends on.
 
-The seat predicts moves from chips and deadlines, not from speeches. This builds on the decoded intent panel (PLAN 4.1b): politicians rarely state the plan.
+Three more tools, for the deciders (4.5):
+- A decider map for each theme: who actually decides in the next 12 months, what each wants, how much each cares, and how much power each has to get it.
+- The decider's own record as the first base rate. For example, a table of every aim or threat a government has stated since January 2025, whether it became action, and how fast. The next threat starts from that follow-through rate, not from a history-book average. A stated aim that was public for years (Greenland was raised in 2019, and in January 2025 force was not ruled out) is a signpost, not bluster, until the record says otherwise.
+- Costly moves count more than words. A strike, a blockade or a deal that costs its maker something shows resolve, and often information the Desk cannot see.
+
+The seat predicts moves from chips, deadlines and records, not from speeches. This builds on the decoded intent panel (PLAN 4.1b): politicians rarely state the plan.
 
 ### Step 3. The dot-finder
 
@@ -120,7 +135,7 @@ The court merges the lenses into one main storyline and two other endings for ea
 ### Step 6. The red team
 
 - A pre-mortem: "Twelve months on, this was wrong. Why?"
-- Fairness: neutral words on every leader, country, people and faith. Each contested move gets its strongest supporting reading and its strongest critical reading.
+- Fairness: neutral words on every leader, country, people and faith. A move is forecast from its deciders (4.5). Its consequences get the strongest supporting reading and the strongest critical reading, each registered as a call.
 - Hindsight: nothing dated after the freeze.
 - "Story too good": any chain of four or more links presented as likely is sent back.
 - The usual checks: plain English, no em dashes or semicolons, the price diet, every fact dated and sourced, not financial advice.
@@ -165,7 +180,7 @@ The chips already sit in Desk records:
 | The cost side | Brent near 94 dollars on 22 December 2026, and Hormuz war-risk cover at 3.5 to 7.5% of a ship's value per transit (a 2026 figure) | R24B-8, R2D-25 |
 | A new limit | Democrats control both chambers of Congress from 3 January 2027 | R36C-01 (confirmed) |
 
-What the storyline would do with them: write the leverage map for the US and China (and the players around them), find the deadlines in the next 12 months where either side must move, and turn the main storyline into a chain of dated calls, with the chain math shown. It would give the leverage reading (the moves gather chips before the next bargaining round) and the cost reading (oil prices, allies' trust, legal limits and a Congress that can now push back) each in its strongest form, and let the score decide.
+What the storyline would do with them: write the decider map and the leverage map for the US and China (and the players around them), build the follow-through table of stated aims since January 2025, find the deadlines in the next 12 months where either side must move, and turn the main storyline into a chain of dated calls, with the chain math shown. The next moves are forecast from the deciders (4.5). The consequences are separate calls, with the leverage reading (the moves gather chips before the next bargaining round) and the cost reading (oil prices, allies' trust, legal limits and a Congress that can now push back) both registered, so the score shows which reading saw further.
 
 ## 8. The signal seat (the X timeline)
 
@@ -189,7 +204,7 @@ The Desk drafts posts from the storyline. The owner posts them. The Desk only re
 
 | Step | What | Size |
 |---|---|---|
-| A | Freeze the inputs, build the 12-month calendar, the leverage maps and the dot-finder | 1 session |
+| A | Freeze the inputs, build the 12-month calendar, the decider and leverage maps, the follow-through tables and the dot-finder | 1 session |
 | B | Seven lenses, the court, the red team, registration | 2 sessions |
 | C | Build the page on the quarter view, the scoreboard and the gate checks | 1 session |
 | D | Monthly waypoint scoring (short), and a new issue at each quarter end | 1 short session a month, 1 session a quarter |
