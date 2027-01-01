@@ -240,7 +240,7 @@ The Desk drafts posts from the storyline. The owner posts them. The Desk only re
 
 | Step | What | Size |
 |---|---|---|
-| A | Freeze the inputs, build the 12-month calendar, the decider and leverage maps, the follow-through tables, the escalation ladders with ceilings and rule prices, and the dot-finder | 1 to 2 sessions (the far steps need a larger search budget) |
+| A | Freeze the inputs (with a data sweep of the Tier 1 datasets in the data audit, engine/DATA_AUDIT_2027-01-02.md), build the 12-month calendar, the decider and leverage maps, the follow-through tables, the escalation ladders with ceilings and rule prices, and the dot-finder | 1 to 2 sessions (the far steps need a larger search budget) |
 | B | Seven lenses and the thirteen theme experts (prompts in section 15), the court, the red team, registration | 2 sessions |
 | C | Build the page on the quarter view, the scoreboard and the gate checks | 1 session |
 | D | Monthly waypoint scoring (short), and a new issue at each quarter end | 1 short session a month, 1 session a quarter |

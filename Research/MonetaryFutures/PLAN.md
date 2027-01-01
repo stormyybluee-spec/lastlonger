@@ -67,6 +67,7 @@ This file is the backend. It is written so that any future AI (or human) can pic
 | `tools/score_prereg.py` | Lists due predictions, records outcomes and reports Brier scores: `python3 -I tools/score_prereg.py .` |
 | `tools/early_yes.py` | Early-score sweep (version 6.0): lists open predictions that later rounds already settled: `python3 -I tools/early_yes.py .` |
 | `tools/reach_test.py`, `engine/reach_targets.json`, `vault/reach.json` | Reach map (version 6.0, section 8.8.4): which primary data sources open directly from the machine: `python3 -I tools/reach_test.py .` |
+| `tools/data_audit.py`, `engine/data_catalog.json`, `engine/DATA_AUDIT_2027-01-02.md` | Data audit (REQ-037): 172 critical official datasets, and whether the Desk reads each from its own source, sees it second-hand, names it only in plans or never touched it. Run it each quarter with the reach test: `python3 -I tools/data_audit.py . --out engine/scorecards/DATA_AUDIT_<date>.json` |
 | `tools/agent_scorecard.py` | Agent scorecard (version 6.0): how agents searched, read and cited, for a time window: `python3 -I tools/agent_scorecard.py . <session log folder> --since <time>` |
 | `engine/scorecards/` | Agent scorecards and resolution passes (version 6.0) |
 | `tools/apply_court_edits.py` | Applies a court's edit list to one chapter and verifies every new text landed: `python3 -I tools/apply_court_edits.py <site json> <out json> <DEBATE file> <chapter id>`. Replaces the Editor agent when the edit list is regular |

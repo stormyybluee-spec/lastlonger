@@ -710,6 +710,15 @@
 "left_out": []
 },
 {
+"id": "REQ-037",
+"type": "request",
+"text": "Audit the official data the Desk has not used yet, such as the Commitments of Traders report. Asks: While the X headline timeline finishes, move the storyline proposal forward / Say whether the Desk has uncovered all the data points it needs, beyond the FRED series and the reports it already records / Find the critical official data the Desk has overlooked, at the highest level, with the Commitments of Traders report (CFTC) as the example of the kind meant. Left out: ",
+"file": "vault/requests/REQ-037.md",
+"date": "2027-01-01",
+"status": "waiting on owner",
+"left_out": []
+},
+{
 "id": "SRC-004A",
 "type": "source",
 "text": "YouTube video transcript, \"the real fourth sector\" https://www.youtube.com/watch?v=LMiadHKsf64&list=PLgImx0ljoCnaMY68IrUegAX7gqf0kFEsM&index=38",

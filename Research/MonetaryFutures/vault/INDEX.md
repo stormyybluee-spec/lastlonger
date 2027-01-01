@@ -13,7 +13,7 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 | plan_version | 4 |
 | prediction | 230 |
 | price | 349 |
-| request | 36 |
+| request | 37 |
 | review | 188 |
 | round | 44 |
 | rule | 50 |
