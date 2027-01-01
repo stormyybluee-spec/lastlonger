@@ -15,6 +15,7 @@ Nothing here is in force yet. The owner agreed in words to build on the Desk rat
 - Twelve industries plus geopolitics: financial services and insurance, retail and e-commerce, healthcare and medicine, construction and real estate, energy, cars and mobility, IT and AI, food and farming, manufacturing and heavy industry, telecoms, logistics and shipping, travel and tourism.
 - Original insights that could build an audience on X, and get better each quarter.
 - The owner's steer (third message): forecast the deciders, not consensus opinion. Many economists lack the information a president has, the safe consensus route would have missed moves such as Greenland and Venezuela, and most of the twelve industries are decided by businesses and governments rather than by voters or retail choices.
+- The owner's fourth message: push each question to the extreme edge of what is possible, step by step, so the stack must search wider. For governments and large firms some rules are a cost rather than a limit (they can pay fines, fight in court, lobby and reach the media), and some rules are set among themselves out of public view. The experts need intelligence-grade reasoning and creative thinking to build each case.
 
 ## 2. Where the stack stands, from its own record
 
@@ -42,7 +43,7 @@ The engine works and is honest about itself. It has no record yet at 6 or 12 mon
 
 A second stack would repeat the records, the checking, the round gate, registration, blind numbers, market comparison, scoring, the method library and the seats. It would also make two records. A reputation lives in one scored record. Two records can disagree, and a reader can then pick whichever looked right.
 
-## 4. Five ideas that turn a story into a forecast
+## 4. Six ideas that turn a story into a forecast
 
 ### 4.1 Story on top, ledger underneath (R-STORY-REG)
 
@@ -50,7 +51,7 @@ The page reads like a film. Underneath, every bold line is a chain of registered
 
 ### 4.2 Show the chain math (R-CHAIN)
 
-A story feels more likely the more detail it has, but every extra link is one more thing that must go right. So each bold claim lists its links with the odds of each, and the page multiplies them. Three links at 70, 60 and 50 in 100 make about 21 in 100. A chain whose product is under 50 may not be called likely, however good the story sounds. Where links are not independent, the court writes the odds of each link given the one before it.
+A story feels more likely the more detail it has, but every extra link is one more thing that must go right. So each bold claim lists its links with the odds of each, and the page multiplies them. This is the chain arithmetic Unseen mode already uses (PLAN 4.7), carried over to forecasts. Three links at 70, 60 and 50 in 100 make about 21 in 100. A chain whose product is under 50 may not be called likely, however good the story sounds. Where links are not independent, the court writes the odds of each link given the one before it.
 
 ### 4.3 One main storyline and two other endings
 
@@ -68,6 +69,17 @@ Two questions hide inside every contested move. "What will they do next?" and "W
 - Each call is tagged decider-driven (a government, regulator or firm decides) or crowd-driven (voters, consumers or markets decide), so the scorecard shows where the Desk is better.
 
 Insiders may hold information the Desk cannot see. The Desk cannot read that information, only the moves it produces, so costly moves are read as signals (Step 2) and no move is assumed to succeed because its maker knows more.
+
+### 4.6 Push to the edge of the possible, then price every step
+
+A consensus view starts from what is normal. This pass starts from what is possible.
+- **Escalation ladders.** For each decider and each big question, write every step from the mildest move to the most extreme one the decider could carry out within 12 months. For each step: what it needs, what it costs, what would trigger it, and its odds. The far steps force the search to find data it would otherwise skip.
+- **Capability ceilings.** The outer edge comes from data, not from norms: ships, barrels, money, troops, factories, build times, and the legal powers a decider already holds, such as emergency powers. Unseen mode's first duty applies: bound it.
+- **Rule price.** For a large government or firm, a rule can be a price rather than a wall. The price is the chance the rule is enforced, times the penalty, shrunk by the years a court takes, set against the gain. Inputs are public: past fines against revenue, how long such cases ran, who enforces and whether they have, lobbying disclosures and media reach. A move finished before a court rules is a fact on the ground.
+- **Hidden deals go through Unseen mode (PLAN 4.7).** Footprints in money, paper, the physical world, people, prices and silence. Each inferred link is graded on the inference ladder (a structural link starts capped at 60 in 100, a conjecture at 30), no more than two inferred links in a row, and every hole ends in a finding, a dated test, a dead end or a question.
+- **Public intelligence methods.** The lenses and the court use the structured techniques that intelligence analysts publish for their own work: analysis of competing hypotheses (which purpose best fits all the evidence for a move), a key assumptions check, "what if" analysis (start from the extreme outcome and work back to the path that gets there), high-impact and low-probability analysis, and Team A against Team B.
+- **Extremes get odds, not headlines.** A proper score punishes a confident miss hardest on a long shot, so the Desk cannot simply shout extremes. Long shots (under 20 in 100) are scored as their own group. The win is a real chance given to a move that the market or the consensus put near zero, and the move happening.
+- **Fair to named people.** The page never says a named person or firm broke a law unless a court or the record says so. It says what a step would cost and how likely it is.
 
 ## 5. The quarter-end run, step by step
 
@@ -96,7 +108,7 @@ Public frameworks the seat works from:
 - Chokepoints in networks: a state that sits on a hub (a currency's clearing system, a shipping lane, a processing step) can squeeze everyone who passes through it.
 - The politics of survival: leaders choose what keeps their coalition loyal, so a move that looks irrational to outsiders may be rational for the people a leader depends on.
 
-Three more tools, for the deciders (4.5):
+Three more tools, for the deciders (4.5), then the ladders, ceilings and rule prices of 4.6:
 - A decider map for each theme: who actually decides in the next 12 months, what each wants, how much each cares, and how much power each has to get it.
 - The decider's own record as the first base rate. For example, a table of every aim or threat a government has stated since January 2025, whether it became action, and how fast. The next threat starts from that follow-through rate, not from a history-book average. A stated aim that was public for years (Greenland was raised in 2019, and in January 2025 force was not ruled out) is a signpost, not bluster, until the record says otherwise.
 - Costly moves count more than words. A strike, a blockade or a deal that costs its maker something shows resolve, and often information the Desk cannot see.
@@ -204,7 +216,7 @@ The Desk drafts posts from the storyline. The owner posts them. The Desk only re
 
 | Step | What | Size |
 |---|---|---|
-| A | Freeze the inputs, build the 12-month calendar, the decider and leverage maps, the follow-through tables and the dot-finder | 1 session |
+| A | Freeze the inputs, build the 12-month calendar, the decider and leverage maps, the follow-through tables, the escalation ladders with ceilings and rule prices, and the dot-finder | 1 to 2 sessions (the far steps need a larger search budget) |
 | B | Seven lenses, the court, the red team, registration | 2 sessions |
 | C | Build the page on the quarter view, the scoreboard and the gate checks | 1 session |
 | D | Monthly waypoint scoring (short), and a new issue at each quarter end | 1 short session a month, 1 session a quarter |
@@ -220,6 +232,8 @@ New gate checks for a storyline round: every forward line has a prediction id, e
 - Fancy math does not beat base rates by itself. Every method still has to pass the method test.
 - Niche experts will beat the Desk inside their niche. The Desk's possible edge is breadth, speed, honest scoring and the links between themes.
 - Thirteen themes at two horizons means many calls. The scorecard will show if quality drops.
+- The search for the far steps is the costliest part. Each theme gets its own budget, and the gate records what was searched.
+- Rule prices rest on past enforcement. A decider who changes the enforcers changes the price, so the red team checks that assumption first.
 
 ## 13. What the owner decides
 
