@@ -1161,8 +1161,16 @@
    "key": "2027-Q1",
    "label": "2027 Q1",
    "span": "January to March 2027",
-   "coming": true,
-   "inputs": [],
+   "coming": false,
+   "inputs": [
+    {
+     "date": "2027-01-01",
+     "id": "REQ-036",
+     "title": "Decide whether forecasts need their own stack, and plan a one-voice outlook for the next 3 and 6 months",
+     "status": "waiting on owner",
+     "landed": "2 January 2027 (Malaysia time). Answered in the Desk's chat: the engine is enough but the stack is not, and one forecasting layer is proposed instead of a second stack, in engine/PROPOSAL_2027-01-02_FORECAST.md: an outlook page for 31 March and 30 June 2027, thirteen themes, a signal seat for the X timeline, a game seat, linked calls, stricter scoring and a replay test on 2026 Q4. Nothing is in force until the owner decides"
+    }
+   ],
    "outputs": [],
    "rounds": [],
    "scored": {
@@ -1557,6 +1565,197 @@
     }
    ],
    "due_next": 29
+  },
+  {
+   "key": "2027-Q2",
+   "label": "2027 Q2",
+   "span": "April to June 2027",
+   "coming": true,
+   "inputs": [],
+   "outputs": [],
+   "rounds": [],
+   "scored": {
+    "n": 0,
+    "brier": null,
+    "yes": 0
+   },
+   "open_in_quarter": [
+    {
+     "id": "P35-20",
+     "date": "2027-04-10",
+     "desk": 22,
+     "event": "Strategy Inc. holds fewer bitcoin in its first disclosure of holdings dated on or after 31 March 2027 than in its disclosure for 31 December 2026 (or the last one before that date)."
+    },
+    {
+     "id": "P25-02",
+     "date": "2027-04-15",
+     "desk": 55,
+     "event": "Broadcom's AI semiconductor revenue for its first quarter of fiscal 2027 (ending about 1 February 2027) is at least 21.0% of Nvidia's Data Center revenue for its fourth quarter of fiscal 2027 (ending in late January 2027)."
+    },
+    {
+     "id": "P35-14",
+     "date": "2027-04-15",
+     "desk": 43,
+     "event": "Trepp's delinquency rate for office loans in US commercial mortgage bonds (CMBS) is 12.00 percent or more for March 2027."
+    },
+    {
+     "id": "P23-12",
+     "date": "2027-04-20",
+     "desk": 92,
+     "event": "Malaysia's exports to the US in January to March 2027 are above January to March 2026 in ringgit"
+    },
+    {
+     "id": "P25-01",
+     "date": "2027-04-30",
+     "desk": 55,
+     "event": "Nvidia's earnings materials for the fourth quarter of fiscal 2027 (the quarter ending in late January 2027) show \"Data Center\" revenue above 125.0 billion dollars."
+    },
+    {
+     "id": "P31-05",
+     "date": "2027-04-30",
+     "desk": 75,
+     "event": "Forbes' 2027 World's Billionaires list counts more than 3,428 billionaires."
+    },
+    {
+     "id": "P31-08",
+     "date": "2027-04-30",
+     "desk": 60,
+     "event": "China's net errors and omissions for the whole of 2026 are positive in SAFE's balance of payments."
+    },
+    {
+     "id": "P32-14",
+     "date": "2027-04-30",
+     "desk": 55,
+     "event": "The IMF's April 2027 World Economic Outlook projects China's 2027 current account surplus at 4.0% of GDP or more."
+    },
+    {
+     "id": "P35-02",
+     "date": "2027-05-15",
+     "desk": 94,
+     "event": "Any nontraded business development company or private credit interval or tender offer fund with net assets of 5 billion dollars and up pays out less than investors asked for (proration), or suspends its offer, in a repurchase offer that expires between 1 January and 31 March 2027."
+    },
+    {
+     "id": "P34-08",
+     "date": "2027-05-31",
+     "desk": 40,
+     "event": "Eurostat's EU household electricity price for the second half of 2026 (nrg_pc_204, 2,500 to 4,999 kWh, all taxes) is below 0.2896 euros per kWh, the value for the second half of 2025."
+    },
+    {
+     "id": "P24-05",
+     "date": "2027-06-15",
+     "desk": 30,
+     "event": "A G7 or EU government blames an attack using AI tools for an outage of a critical public service lasting 24 hours or more"
+    },
+    {
+     "id": "P35-13",
+     "date": "2027-06-15",
+     "desk": 6,
+     "event": "The delinquency rate on US commercial real estate loans excluding farmland at all commercial banks is 1.60 percent or more for the first quarter of 2027."
+    },
+    {
+     "id": "P23-06",
+     "date": "2027-06-30",
+     "desk": 5,
+     "event": "China, Russia and the US sign or adopt a written text on nuclear weapons by 2027-06-30"
+    },
+    {
+     "id": "P23-08",
+     "date": "2027-06-30",
+     "desk": 60,
+     "event": "A final US Section 301 overcapacity tariff on Malaysian goods takes effect by 2027-06-30"
+    },
+    {
+     "id": "P23-09",
+     "date": "2027-06-30",
+     "desk": 80,
+     "event": "The combined general Section 301 rate on Malaysian goods is 19% or less on 2027-06-30"
+    },
+    {
+     "id": "P23-11",
+     "date": "2027-06-30",
+     "desk": 20,
+     "event": "Any SWIFT Global Currency Tracker edition shows the yuan at 3.5% or more of world payments"
+    },
+    {
+     "id": "P24-04",
+     "date": "2027-06-30",
+     "desk": 25,
+     "event": "The US certifies to Congress that Turkiye no longer has the S-400"
+    },
+    {
+     "id": "P25-03",
+     "date": "2027-06-30",
+     "desk": 35,
+     "event": "The Digital Infrastructure (Data Center) Bill, or another bill that requires data centres in Malaysia to report their power use or the AI chips they import, gets its first reading in the Dewan Rakyat between 24 December 2026 and 30 June 2027."
+    },
+    {
+     "id": "P28-03",
+     "date": "2027-06-30",
+     "desk": 40,
+     "event": "A law that raises, suspends or repeals the statutory debt limit, or lets the Treasury suspend it, is signed between 1 January and 30 June 2027."
+    },
+    {
+     "id": "P29-05",
+     "date": "2027-06-30",
+     "desk": 30,
+     "event": "By 30 June 2027, at least 14 of the 27 EU member states have a European Digital Identity Wallet available to the public."
+    },
+    {
+     "id": "P30-03",
+     "date": "2027-06-30",
+     "desk": 70,
+     "event": "The full Senate Banking Committee holds at least one hearing between 3 January and 30 June 2027 whose title contains crypto, digital asset, stablecoin, tokenized or World Liberty."
+    },
+    {
+     "id": "P30-04",
+     "date": "2027-06-30",
+     "desk": 10,
+     "event": "The Senate Banking Committee issues a subpoena about crypto or World Liberty Financial between 3 January and 30 June 2027."
+    },
+    {
+     "id": "P30-06",
+     "date": "2027-06-30",
+     "desk": 20,
+     "event": "A bill with 'Digital Asset Anti-Money Laundering' in its title is introduced in the 120th Congress on or before 30 June 2027."
+    },
+    {
+     "id": "P32-10",
+     "date": "2027-06-30",
+     "desk": 45,
+     "event": "By 30 June 2027 METR publishes a 50% time horizon estimate of 100 hours or more for any AI model (its standard estimate, any of its task suites)."
+    },
+    {
+     "id": "P33-12",
+     "date": "2027-06-30",
+     "desk": 96,
+     "event": "Russia's central bank assets frozen in the EU stay immobilised up to 30 June 2027 (no EU decision releases them)."
+    },
+    {
+     "id": "P35-01",
+     "date": "2027-06-30",
+     "desk": 35,
+     "event": "The ICE BofA CCC and lower US high yield option-adjusted spread closes at 15.00 percentage points or more on any day from 4 January to 30 June 2027."
+    },
+    {
+     "id": "P35-16",
+     "date": "2027-06-30",
+     "desk": 40,
+     "event": "The Nasdaq Composite closes at 22,079.91 or lower (20 percent below its record close of 27,599.89 on 6 October 2026) on any day from 4 January to 30 June 2027."
+    },
+    {
+     "id": "P5-50",
+     "date": "2027-06-30",
+     "desk": 20,
+     "event": "Final MOFCOM No. 48 includes a solar facilitation clause for Global South partners"
+    },
+    {
+     "id": "P5-71",
+     "date": "2027-06-30",
+     "desk": 15,
+     "event": "Federal AI dividend bill with an assignment, garnishment or programmability clause introduced"
+    }
+   ],
+   "due_next": 10
   }
  ]
 }

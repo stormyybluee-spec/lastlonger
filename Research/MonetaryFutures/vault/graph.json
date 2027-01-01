@@ -1,5 +1,5 @@
 {
-"built": "2026-12-31",
+"built": "2027-01-01",
 "nodes": [
 {
 "id": "round0",
@@ -699,6 +699,15 @@
 "Claims with no source found: the Harvard journals story, the count of 234 banks, a Saylor quote and words of Treasury Secretary Bessent",
 "The X headline timeline is not part of the round and needs no checking"
 ]
+},
+{
+"id": "REQ-036",
+"type": "request",
+"text": "Decide whether forecasts need their own stack, and plan a one-voice outlook for the next 3 and 6 months. Asks: Add a pure prediction section under the quarter page's Prediction view: forecasts for the next 3 months and the next 6 months, written like the Landscape but in one voice, with no government, business or retail views, made at each quarter's end, starting now (January 2027) / Use the X headline timeline as a dated record of what news accounts reported and how the mood moved, and forecast with game theory and a reputation at stake for every call, anticipating more than rate moves / Cover twelve industries and geopolitics: financial services and insurance, retail and e-commerce, healthcare and medicine, construction and real estate, energy, cars and mobility, IT and AI, food and farming, manufacturing and heavy industry, telecoms, logistics and shipping, travel and tourism / Aim for original insights that connect dots others miss, could build an audience on X and improve over time, drawing on niche experts and advanced math and physics / Say honestly whether the current stack is enough, or whether forecasts need a separate stack or agent logic. Left out: ",
+"file": "vault/requests/REQ-036.md",
+"date": "2027-01-01",
+"status": "waiting on owner",
+"left_out": []
 },
 {
 "id": "SRC-004A",

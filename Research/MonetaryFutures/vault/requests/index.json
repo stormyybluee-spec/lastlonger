@@ -704,5 +704,21 @@
    "Claims with no source found: the Harvard journals story, the count of 234 banks, a Saylor quote and words of Treasury Secretary Bessent",
    "The X headline timeline is not part of the round and needs no checking"
   ]
+ },
+ {
+  "id": "REQ-036",
+  "date": "2027-01-01",
+  "title": "Decide whether forecasts need their own stack, and plan a one-voice outlook for the next 3 and 6 months",
+  "asks": [
+   "Add a pure prediction section under the quarter page's Prediction view: forecasts for the next 3 months and the next 6 months, written like the Landscape but in one voice, with no government, business or retail views, made at each quarter's end, starting now (January 2027)",
+   "Use the X headline timeline as a dated record of what news accounts reported and how the mood moved, and forecast with game theory and a reputation at stake for every call, anticipating more than rate moves",
+   "Cover twelve industries and geopolitics: financial services and insurance, retail and e-commerce, healthcare and medicine, construction and real estate, energy, cars and mobility, IT and AI, food and farming, manufacturing and heavy industry, telecoms, logistics and shipping, travel and tourism",
+   "Aim for original insights that connect dots others miss, could build an audience on X and improve over time, drawing on niche experts and advanced math and physics",
+   "Say honestly whether the current stack is enough, or whether forecasts need a separate stack or agent logic"
+  ],
+  "rounds": [],
+  "landed": "2 January 2027 (Malaysia time). Answered in the Desk's chat: the engine is enough but the stack is not, and one forecasting layer is proposed instead of a second stack, in engine/PROPOSAL_2027-01-02_FORECAST.md: an outlook page for 31 March and 30 June 2027, thirteen themes, a signal seat for the X timeline, a game seat, linked calls, stricter scoring and a replay test on 2026 Q4. Nothing is in force until the owner decides",
+  "left_out": [],
+  "status": "waiting on owner"
  }
 ]

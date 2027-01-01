@@ -102,9 +102,9 @@ for k in keys:
     lab, span = qlabel(k)
     o = [x for x in outs if qkey(x["date"]) == k]
     i = [x for x in ins if qkey(x["date"]) == k]
-    # a prediction scored early (before its date) counts in the quarter it was scored, taken as today
+    # a prediction scored early (before its date) counts in the quarter it was scored (scored_on, or today if missing)
     today = datetime.date.today().isoformat()
-    scored = [p for p in preds if p.get("outcome") is not None and p.get("date") and qkey(min(p["date"][:10], today)) == k]
+    scored = [p for p in preds if p.get("outcome") is not None and p.get("date") and qkey(min(p["date"][:10], (p.get("scored_on") or today)[:10])) == k]
     due = [p for p in preds if p.get("outcome") is None and p.get("status") != "void" and p.get("date") and qkey(p["date"][:10]) == next_q(k)]
     due_here = [p for p in preds if p.get("outcome") is None and p.get("status") != "void" and p.get("date") and qkey(p["date"][:10]) == k]
     Q.append({
