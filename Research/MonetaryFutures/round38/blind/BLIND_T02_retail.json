@@ -1,0 +1,396 @@
+{
+ "made": "2027-01-02",
+ "by": "theme expert T02, Round 38",
+ "items": [
+  {
+   "id": "P38-201",
+   "p": 72,
+   "comparison_class": "Scheduled federal bench trials about three months out, in this case, whose date already moved twice",
+   "base_rate": "The trial date moved 2 times before (October 2026, then February 2027, now 29 March 2027), and a later Amazon bid to delay was rejected. No wider count of trials opening on schedule was gathered, so the start of 80 in 100 for a trial three months out is my judgment.",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "The date has already moved twice",
+     "factor": 0.75
+    },
+    {
+     "why": "This FTC and Amazon settled the Prime case in 2025, so a deal before trial is possible",
+     "factor": 0.85
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "A settlement or consent order is filed before the trial opens",
+     "chance": 10
+    },
+    {
+     "path": "The judge moves the trial past 31 March, even by a few days",
+     "chance": 14
+    },
+    {
+     "path": "A stay, a dismissal or a federal funding lapse halts the case",
+     "chance": 4
+    }
+   ],
+   "against": "The date has already moved twice, and Amazon settled the Prime case with the FTC in 2025. A deal, a new date, or a slip of even a few days past 29 March makes this NO.",
+   "moves_it": [
+    {
+     "what": "A new trial date or a settlement notice on the docket",
+     "when": "January to March 2027"
+    },
+    {
+     "what": "The judge's ruling on the FTC's motion to strike Amazon's customer-trust defense",
+     "when": "before 29 March 2027"
+    },
+    {
+     "what": "The opening of California's trial against Amazon",
+     "when": "26 January 2027"
+    }
+   ],
+   "sources": [
+    "https://www.geekwire.com/2026/ftc-asks-judge-to-throw-out-amazons-customer-trust-defense-before-antitrust-trial/",
+    "https://www.ftc.gov/legal-library/browse/cases-proceedings/1910129-1910130-amazoncom-inc-amazon-ecommerce"
+   ],
+   "exposure": "The private headline digest showed a market-implied percentage chance of a December 2026 Fed rate hike, company stock market values, and news posts from a prediction market's account with no price for this question. The dot-finder file showed the Desk's numbers for two questions outside retail (P35-12 and P35-18). Nothing seen bears on this question. No prediction market, betting site or Desk number for this question was opened or seen."
+  },
+  {
+   "id": "P38-202",
+   "p": 58,
+   "comparison_class": "Tariff plans announced by this administration after the Supreme Court ruling of 20 February 2026",
+   "base_rate": "2 of 2 took effect: Section 122 at 10 percent in 4 days, and Section 301 on 60 economies 134 days after its start. With one case added for each outcome, (2 plus 1) over (2 plus 2) gives 75 in 100 as a start.",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "No hard deadline forces USTR, unlike the Section 122 expiry that forced the July 2026 action",
+     "factor": 0.6
+    },
+    {
+     "why": "The notice names a 20 percent deal rate, and a deal with Vietnam could be set through another instrument or lead to a suspension",
+     "factor": 0.77
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "The final action slips past 30 June 2027",
+     "chance": 22
+    },
+    {
+     "path": "A deal with Vietnam is set through another instrument, or the action is suspended",
+     "chance": 12
+    },
+    {
+     "path": "A broad pause for inflation politics or a wider China deal",
+     "chance": 5
+    },
+    {
+     "path": "A court blocks the duty before it takes effect",
+     "chance": 3
+    }
+   ],
+   "against": "No deadline forces USTR this time, unlike the Section 122 expiry that forced the July 2026 action. The notice itself names a 20 percent deal rate, and a deal could be set outside this action.",
+   "moves_it": [
+    {
+     "what": "The US and China truce date",
+     "when": "10 January 2027"
+    },
+    {
+     "what": "Talk of a 20 percent deal rate for Vietnam at the hearings",
+     "when": "from 25 January 2027"
+    },
+    {
+     "what": "A USTR final determination with an effective date",
+     "when": "spring 2027"
+    }
+   ],
+   "sources": [
+    "https://www.federalregister.gov/documents/2026/12/03/2026-24545/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+    "https://hklaw.com/en/insights/publications/2026/11/ustr-proposes-tariffs-following-14-section-301",
+    "https://www.morganlewis.com/pubs/2026/07/us-administration-rebuilds-global-tariff-program-under-section-301"
+   ],
+   "exposure": "The private headline digest showed a market-implied percentage chance of a December 2026 Fed rate hike, company stock market values, and news posts from a prediction market's account with no price for this question. The dot-finder file showed the Desk's numbers for two questions outside retail (P35-12 and P35-18). Nothing seen bears on this question. No prediction market, betting site or Desk number for this question was opened or seen."
+  },
+  {
+   "id": "P38-203",
+   "p": 57,
+   "comparison_class": "Two-quarter changes in the Census e-commerce share of total retail sales, seasonally adjusted",
+   "base_rate": "Gains of 0.4 points or more in 27 of 56 two-quarter windows since 2010 (pandemic windows left out) and in 10 of 15 since mid-2022. The average gain over the last 12 quarters was 0.19 points a quarter.",
+   "distribution": {
+    "central": 18.3,
+    "spread": 0.28,
+    "threshold": 18.25,
+    "chance": 57,
+    "method": "Two quarters at the 12-quarter trend of 0.19 points from 17.9 gives 18.28, raised to 18.30 for Walmart's record online growth (my judgment). Spread 0.28 is the two-quarter standard deviation of 0.22 from the last 12 quarters, widened for revisions. A printed 18.3 needs 18.25 or more. Chance = 1 minus Phi((18.25 minus 18.30) divided by 0.28) = 1 minus Phi(minus 0.18) = 0.57."
+   },
+   "adjustments": [],
+   "failure_paths": [
+    {
+     "path": "Gains stall at 0.1 point a quarter, as in Q2 and Q3 2026",
+     "chance": 30
+    },
+    {
+     "path": "A revision lowers the level",
+     "chance": 8
+    },
+    {
+     "path": "Spending shifts back to stores",
+     "chance": 5
+    }
+   ],
+   "against": "The share rose only 0.1 point in each of Q2 and Q3 2026. Two more such quarters give 18.1, a NO.",
+   "moves_it": [
+    {
+     "what": "The Census Q4 2026 e-commerce share (18.1 or more keeps the call on track)",
+     "when": "February 2027"
+    },
+    {
+     "what": "Monthly nonstore retail sales",
+     "when": "January to May 2027"
+    }
+   ],
+   "sources": [
+    "https://www.census.gov/retail/ecommerce.html",
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECOMPCTSA,ECOMSA",
+    "https://corporate.walmart.com/news/2026/11/walmart-releases-q3-fy27-earnings"
+   ],
+   "exposure": "The private headline digest showed a market-implied percentage chance of a December 2026 Fed rate hike, company stock market values, and news posts from a prediction market's account with no price for this question. The dot-finder file showed the Desk's numbers for two questions outside retail (P35-12 and P35-18). Nothing seen bears on this question. No prediction market, betting site or Desk number for this question was opened or seen."
+  },
+  {
+   "id": "P38-204",
+   "p": 43,
+   "comparison_class": "12-month changes in the BLS import price index for China since the series began in December 2003",
+   "base_rate": "0 of 262 months at 6.0 percent or more. The record is 5.18 percent (July 2008). November 2026 was 4.94 percent, the third highest reading, after minus 3.39 percent in August 2025.",
+   "distribution": {
+    "central": 5.7,
+    "spread": 1.6,
+    "threshold": 6.0,
+    "chance": 43,
+    "method": "The measure is the highest 12-month rise from January to November 2027. The index was 101.9 in November 2026. A pace of 0.30 percent a month, between the first-half 2026 pace of 0.25 and the July to November pace of 0.69, gives 103.44 in April 2027 against 97.7 a year earlier, a rise of 5.9 percent in the peak month. Central cut to 5.7 for exporters absorbing part of the new US tariffs. Spread 1.6 reflects the 8-point swing in the 15 months to November 2026. Chance = 1 minus Phi((6.0 minus 5.7) divided by 1.6) = 1 minus Phi(0.19) = 0.43."
+   },
+   "adjustments": [
+    {
+     "why": "Exporters may absorb part of the new US tariffs, and any fall in oil prices would cut their input costs (my judgment), so the pace-based figure near 47 is cut",
+     "factor": 0.85
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "China's factory-gate inflation fades as oil and metals fall",
+     "chance": 22
+    },
+    {
+     "path": "The yuan falls 3 percent or more against the dollar",
+     "chance": 14
+    },
+    {
+     "path": "Chinese exporters cut dollar prices to absorb the new US tariffs",
+     "chance": 16
+    },
+    {
+     "path": "The index keeps rising but peaks between 5 and 6 percent",
+     "chance": 5
+    }
+   ],
+   "against": "The index has never risen 6 percent in a year. New US tariffs of up to 20 percent net on China give Chinese exporters a reason to cut dollar prices, and any fall in oil prices would cut their input costs.",
+   "moves_it": [
+    {
+     "what": "BLS import prices from China for December 2026 and January 2027 (a monthly rise of 0.4 percent or more keeps the path)",
+     "when": "January and February 2027"
+    },
+    {
+     "what": "China's factory-gate prices (NBS PPI)",
+     "when": "monthly"
+    },
+    {
+     "what": "The yuan against the dollar",
+     "when": "daily"
+    }
+   ],
+   "sources": [
+    "https://fred.stlouisfed.org/series/CHNTOT",
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUUR0000SACL1E",
+    "https://www.federalregister.gov/documents/2026/12/03/2026-24545/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+    "https://hklaw.com/en/insights/publications/2026/11/ustr-proposes-tariffs-following-14-section-301"
+   ],
+   "exposure": "The private headline digest showed a market-implied percentage chance of a December 2026 Fed rate hike, company stock market values, and news posts from a prediction market's account with no price for this question. The dot-finder file showed the Desk's numbers for two questions outside retail (P35-12 and P35-18). Nothing seen bears on this question. No prediction market, betting site or Desk number for this question was opened or seen."
+  },
+  {
+   "id": "P38-205",
+   "p": 66,
+   "comparison_class": "US CPI core goods (commodities less food and energy commodities) 12-month change, 12 months after a reading between 0.2 and 1.2 percent, since 1995",
+   "base_rate": "Below 1.45 percent a year later in 102 of 113 cases (90 percent), 1.45 to 2.45 percent in 8, and 2.45 percent or more in 3, all from 2020 starts. It was 0.69 percent in November 2026.",
+   "distribution": {
+    "central": 1.3,
+    "spread": 0.8,
+    "threshold": 1.45,
+    "chance": 66,
+    "method": "Inside view: 0.69 now, plus 0.3 as the 2026 tariff cut drops out of the 12-month window, plus 0.3 from factory and import prices, minus 0.4 for soft demand and possibly lower fuel costs (my judgment), gives 0.9 without new tariffs. New tariffs add about 0.6 by November 2027 if in force by mid-year (the 2025 shock of 1.6 points scaled down for a smaller rise in rates, my judgment), times a 0.7 chance, about 0.4. Central 1.3, spread 0.8 (normal). Inside P(below 1.45) = Phi(0.19) = 0.574, P(2.45 or more) = 1 minus Phi(1.44) = 0.075, middle 0.350. Outside view from 113 cases: 0.903, 0.071, 0.027. Blend 75 percent inside and 25 percent outside: A = 0.656, B = 0.280, C = 0.063. Rounded to 66, 28 and 6 so the three add to 100."
+   },
+   "adjustments": [
+    {
+     "why": "New tariff proposals on 14 economies, up to 35 percent on Vietnam",
+     "factor": 0.45
+    },
+    {
+     "why": "Factory and import prices rising fastest in years (China import prices up 4.94 percent, producer prices for consumer goods up 3.93 percent)",
+     "factor": 0.46
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "Tariffs in force by mid-year near the ceilings and passed on, as in 2025",
+     "chance": 16
+    },
+    {
+     "path": "Refund cash runs out and chains rebuild margins",
+     "chance": 10
+    },
+    {
+     "path": "Factory and import prices surge and pass through (the twist comes true)",
+     "chance": 5
+    },
+    {
+     "path": "Demand proves stronger than expected",
+     "chance": 3
+    }
+   ],
+   "against": "A new tariff shock is coming while factory and import prices rise faster than in years. In 2025 a tariff shock lifted core goods inflation by 1.6 points in five months.",
+   "moves_it": [
+    {
+     "what": "Final Section 301 notices and their effective dates",
+     "when": "spring 2027"
+    },
+    {
+     "what": "The core goods CPI 12-month change",
+     "when": "each mid-month CPI release"
+    },
+    {
+     "what": "Retailers' gross margins and price comments",
+     "when": "February, May and August 2027"
+    }
+   ],
+   "sources": [
+    "https://www.bls.gov/news.release/cpi.nr0.htm",
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUUR0000SACL1E",
+    "https://www.federalregister.gov/documents/2026/12/03/2026-24545/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+    "https://hklaw.com/en/insights/publications/2026/11/ustr-proposes-tariffs-following-14-section-301",
+    "https://corporate.walmart.com/news/2026/11/walmart-releases-q3-fy27-earnings",
+    "https://www.cato.org/blog/ieepa-refunds-update-good-progress-still-ways-go"
+   ],
+   "exposure": "The private headline digest showed a market-implied percentage chance of a December 2026 Fed rate hike, company stock market values, and news posts from a prediction market's account with no price for this question. The dot-finder file showed the Desk's numbers for two questions outside retail (P35-12 and P35-18). Nothing seen bears on this question. No prediction market, betting site or Desk number for this question was opened or seen."
+  },
+  {
+   "id": "P38-206",
+   "p": 28,
+   "comparison_class": "US CPI core goods (commodities less food and energy commodities) 12-month change, 12 months after a reading between 0.2 and 1.2 percent, since 1995",
+   "base_rate": "From a start between 0.2 and 1.2 percent, 8 of 113 cases since 1995 landed from 1.45 to 2.45 percent a year later (7 percent). The 2025 tariff shock peaked at 1.54 percent.",
+   "distribution": {
+    "central": 1.3,
+    "spread": 0.8,
+    "threshold": "1.45 to 2.45",
+    "chance": 28,
+    "method": "Same model as P38-205. Inside P(1.45 to 2.45) = Phi(1.44) minus Phi(0.19) = 0.925 minus 0.574 = 0.350. Outside 0.071. Blend 0.75 x 0.350 plus 0.25 x 0.071 = 0.280. Rounded to 28."
+   },
+   "adjustments": [
+    {
+     "why": "New tariff proposals and rising factory prices raise the odds of this bin from the outside view of 7 percent",
+     "factor": 5.1
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "The shelf holds at 1.4 percent or less (ending A)",
+     "chance": 66
+    },
+    {
+     "path": "A second wave of 2.5 percent or more (ending C)",
+     "chance": 6
+    }
+   ],
+   "against": "The outside view: from a start near 0.7 percent, only 8 of 113 cases since 1995 landed in this bin a year later. Soft demand (my judgment, with the labour share at a record low, R32D-04) and the giants' ad income let chains absorb.",
+   "moves_it": [
+    {
+     "what": "Final Section 301 notices and their effective dates",
+     "when": "spring 2027"
+    },
+    {
+     "what": "The core goods CPI 12-month change",
+     "when": "each mid-month CPI release"
+    },
+    {
+     "what": "Retailers' gross margins and price comments",
+     "when": "February, May and August 2027"
+    }
+   ],
+   "sources": [
+    "https://www.bls.gov/news.release/cpi.nr0.htm",
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUUR0000SACL1E",
+    "https://www.federalregister.gov/documents/2026/12/03/2026-24545/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+    "https://hklaw.com/en/insights/publications/2026/11/ustr-proposes-tariffs-following-14-section-301",
+    "https://corporate.walmart.com/news/2026/11/walmart-releases-q3-fy27-earnings",
+    "https://www.cato.org/blog/ieepa-refunds-update-good-progress-still-ways-go"
+   ],
+   "exposure": "The private headline digest showed a market-implied percentage chance of a December 2026 Fed rate hike, company stock market values, and news posts from a prediction market's account with no price for this question. The dot-finder file showed the Desk's numbers for two questions outside retail (P35-12 and P35-18). Nothing seen bears on this question. No prediction market, betting site or Desk number for this question was opened or seen."
+  },
+  {
+   "id": "P38-207",
+   "p": 6,
+   "comparison_class": "US CPI core goods (commodities less food and energy commodities) 12-month change, 12 months after a reading between 0.2 and 1.2 percent, since 1995",
+   "base_rate": "From a start between 0.2 and 1.2 percent, 3 of 113 cases since 1995 reached 2.45 percent or more a year later, all from starts in August to October 2020. The last month at 2.5 percent or more was November 2022.",
+   "distribution": {
+    "central": 1.3,
+    "spread": 0.8,
+    "threshold": 2.45,
+    "chance": 6,
+    "method": "Same model as P38-205. Inside P(2.45 or more) = 1 minus Phi(1.44) = 0.075. Outside 0.027. Blend 0.75 x 0.075 plus 0.25 x 0.027 = 0.063. Rounded down to 6 so the three endings add to 100."
+   },
+   "adjustments": [
+    {
+     "why": "Tariff ceilings up to 35 percent and a possible China escalation to 40 percent raise the odds from the outside view of 3 percent",
+     "factor": 2.3
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "The 14-economy duties are delayed, cut by deals or set well below the ceilings",
+     "chance": 30
+    },
+    {
+     "path": "Chains absorb with refunds, ads and supplier pressure while demand is weak",
+     "chance": 35
+    },
+    {
+     "path": "Factory and import prices cool as oil falls or the yuan weakens",
+     "chance": 19
+    },
+    {
+     "path": "Other goods such as used cars pull the index down, or a data problem",
+     "chance": 10
+    }
+   ],
+   "against": "It needs full ceilings or a China escalation plus fast pass-through in a weak economy. Only 3 of 113 similar starts since 1995 got there, all in the 2021 supply shock.",
+   "moves_it": [
+    {
+     "what": "The US and China truce date, and any move to the 40 percent China rate",
+     "when": "from 10 January 2027"
+    },
+    {
+     "what": "Final Section 301 rates at the ceilings",
+     "when": "spring 2027"
+    },
+    {
+     "what": "Import prices from China at 6 percent or more on a year",
+     "when": "monthly"
+    }
+   ],
+   "sources": [
+    "https://www.bls.gov/news.release/cpi.nr0.htm",
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUUR0000SACL1E",
+    "https://www.federalregister.gov/documents/2026/12/03/2026-24545/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+    "https://hklaw.com/en/insights/publications/2026/11/ustr-proposes-tariffs-following-14-section-301",
+    "https://corporate.walmart.com/news/2026/11/walmart-releases-q3-fy27-earnings",
+    "https://www.cato.org/blog/ieepa-refunds-update-good-progress-still-ways-go"
+   ],
+   "exposure": "The private headline digest showed a market-implied percentage chance of a December 2026 Fed rate hike, company stock market values, and news posts from a prediction market's account with no price for this question. The dot-finder file showed the Desk's numbers for two questions outside retail (P35-12 and P35-18). Nothing seen bears on this question. No prediction market, betting site or Desk number for this question was opened or seen."
+  }
+ ]
+}

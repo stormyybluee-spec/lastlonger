@@ -27,6 +27,17 @@ DIR = Path(args[args.index("--dir") + 1]) if "--dir" in args else Path("/mnt/pro
 T = json.loads((root / "engine/storyline_themes.json").read_text(encoding="utf-8"))["themes"]
 
 
+ODDS = re.compile(r"\b\d{1,3} in 100\b|\bodds\b|\bchance\b|\bchances\b|\bprobabilit|\bKalshi\b|\bPolymarket\b|\bprediction market|"
+                  r"\bmarkets? (price|prices|priced|put|gave|give)\b|\bpriced (at|for) (about |around )?\d|\bBrier\b|"
+                  r"\bDesk (says|said|thinks|expects|estimates|put|gave|gives|puts|sets|rates|keeps|moves|cuts|raises)\b|\bP\d{1,2}-\d{2,4}\b", re.I)
+
+
+def noodds(text):
+    """Drop every sentence that carries a Desk number, a market price or odds, so the dots stay blind."""
+    sents = re.split(r"(?<=[.!?])\s+", " ".join(str(text).split()))
+    return " ".join(x for x in sents if not ODDS.search(x)).strip()
+
+
 def rx(words):
     caps = sorted({re.escape(w) for w in words if w.isupper() and len(w) <= 4}, key=len, reverse=True)
     rest = sorted({re.escape(w) for w in words if not (w.isupper() and len(w) <= 4)}, key=len, reverse=True)
@@ -114,7 +125,7 @@ for s, it in bridges:
     if key in seen:
         continue
     seen.add(key)
-    top_bridges.append({"id": it["id"], "round": it["round"], "themes": sorted(it["themes"]), "score": s, "text": " ".join(it["text"].split())[:300]})
+    top_bridges.append({"id": it["id"], "round": it["round"], "themes": sorted(it["themes"]), "score": s, "text": noodds(it["text"])[:300]})
     if len(top_bridges) >= 15:
         break
 
@@ -158,8 +169,8 @@ for k in set(rec) | set(hl):
                    "ids": sorted({it["id"] for it in recent if k in it["kw"]})[-6:]})
     if hl[k] >= 60 and rec[k] <= 2:
         le.append({"keyword": k, "records": rec[k], "headlines": hl[k]})
-qr.sort(key=lambda x: -x["records"])
-le.sort(key=lambda x: -x["headlines"])
+qr.sort(key=lambda x: (-x["records"], x["keyword"]))
+le.sort(key=lambda x: (-x["headlines"], x["keyword"]))
 res = {"round": N, "freeze": FREEZE, "records_read": len(items), "headline_rows": nrows,
        "note": "Leads, not findings. Built from the Desk's records. The X headline timeline is counted only (R-NARRATIVE-BASELINE).",
        "bridges": top_bridges, "shared_inputs": shared_out, "quiet_but_real": qr[:12], "loud_but_empty": le[:12]}

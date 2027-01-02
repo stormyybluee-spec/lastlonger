@@ -180,6 +180,8 @@ for t in T:
     v = res["themes"][str(t["t"])]
     print(t["t"], t["slug"], v["rows"], "first4", v["first4"], "last4", v["last4"], "jumps", v["jumps"], "spread", v["spread_events"])
 
+NOODDS = re.compile(r"\bodds\b|\bchances?\b|\bprobabilit|\bKalshi\b|\bPolymarket\b|\bprediction market|\bimplied\b|\bpriced (in|at|for)\b|"
+                    r"\bbet(s|ting)?\b|\btraders (see|put|now see|price)\b|\b\d{1,3} ?% (chance|likely|odds)\b", re.I)
 dg = opt("--digest")
 if dg:
     dgp = Path(dg)
@@ -187,9 +189,11 @@ if dg:
     for t in T:
         tn = t["t"]
         hits = [r for r in rows if tn in r["themes"]]
+        # the digest stays blind: no rows from a betting venue's own account and no row that quotes odds or a price for an outcome
+        blind = [r for r in hits if "kalshi" not in r["acct"].lower() and not NOODDS.search(r["text"])]
         # rank by how many theme keywords a row carries, then spread across the weeks
         per_week = defaultdict(list)
-        for r in hits:
+        for r in blind:
             per_week[r["week"]].append(r)
         pick = []
         for w in weeks:

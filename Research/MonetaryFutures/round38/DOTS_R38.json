@@ -50,7 +50,7 @@
     13
    ],
    "score": 2.145,
-   "text": "Could China's property and local government debt break in 2027? The Desk says 12 percent (P35-12). A break means a local government financing vehicle (a company that borrows for a city or province) fails to pay a public bond within its grace period, or a mainland bank with total assets of 500 billio"
+   "text": "Could China's property and local government debt break in 2027? A break means a local government financing vehicle (a company that borrows for a city or province) fails to pay a public bond within its grace period, or a mainland bank with total assets of 500 billion yuan or more is taken over, merge"
   },
   {
    "id": "R32-16",
@@ -83,7 +83,7 @@
     7
    ],
    "score": 1.814,
-   "text": "Could the money behind AI data centers break in 2027? The Desk says about 27 percent (P35-18). A break means the Nasdaq Composite closes 30 percent or more below its highest close of the past 12 months, or a company that borrowed USD 5 billion or more to build data centers or AI computing (a GPU clo"
+   "text": "Could the money behind AI data centers break in 2027? A break means the Nasdaq Composite closes 30 percent or more below its highest close of the past 12 months, or a company that borrowed USD 5 billion or more to build data centers or AI computing (a GPU cloud firm or a data center project company)"
   },
   {
    "id": "R20-2",
@@ -629,6 +629,20 @@
    ]
   },
   {
+   "keyword": "deposits",
+   "records": 17,
+   "headlines": 57,
+   "ratio": 9.9,
+   "ids": [
+    "R33C-18",
+    "R34-7",
+    "R34B-13",
+    "R36-9",
+    "R36B-04",
+    "R36B-05"
+   ]
+  },
+  {
    "keyword": "repo",
    "records": 17,
    "headlines": 21,
@@ -640,20 +654,6 @@
     "R37A-23",
     "R37A-26",
     "R37A-30"
-   ]
-  },
-  {
-   "keyword": "ships",
-   "records": 17,
-   "headlines": 34,
-   "ratio": 16.7,
-   "ids": [
-    "R37C-16",
-    "R37C-17",
-    "R37C-18",
-    "R37C-19",
-    "R37C-20",
-    "R37C-23"
    ]
   }
  ],

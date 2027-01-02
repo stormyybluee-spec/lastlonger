@@ -1,0 +1,377 @@
+{
+ "made": "2027-01-02",
+ "by": "theme expert T04, Round 38",
+ "items": [
+  {
+   "id": "P38-401",
+   "p": 72,
+   "comparison_class": "Three-month moves in the FHFA 12-month rate after a large monthly fall, in a market with falling sales and rising new-home supply",
+   "base_rate": "The 12-month rate was +1.5 percent in October 2026. It changes by the new monthly changes minus the monthly changes a year earlier. Years since 1991 with a 12-month rate under +0.5 percent: about 5 of 35, all 2007 to 2011 (judgment, series not read this round).",
+   "distribution": {
+    "central": 0.0,
+    "spread": 0.75,
+    "threshold": 0.45,
+    "chance": 73,
+    "method": "January 2027 rate = 1.5 (October 2026) + new months November to January - the same months a year earlier. New months at -0.2 each (judgment after -0.6 in October and 10.1 months of new-home supply) = -0.6. Months a year earlier at +0.3 each (judgment, not read) = +0.9. Central 1.5 - 0.6 - 0.9 = 0.0. Spread 0.75 from monthly noise of about 0.3 a month plus revisions. YES needs +0.4 or lower, so the line is 0.45. Normal chance below (0.45 - 0.0) / 0.75 = 0.60 standard deviations = 73 percent, shaded to 72 for the risk that revisions lift October."
+   },
+   "adjustments": [
+    {
+     "why": "October's -0.6 may be partly revised away, as September was revised up from 0.0 to 0.1",
+     "factor": 0.99
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "October's fall is revised away and November to January show small gains, as owners with cheap loans keep supply tight",
+     "chance": 18
+    },
+    {
+     "path": "The months a year earlier were weaker than assumed, so less drops out of the 12-month window",
+     "chance": 7
+    },
+    {
+     "path": "The release schedule shifts and the last release by 31 March carries December 2026 data, when the rate is still higher",
+     "chance": 3
+    }
+   ],
+   "against": "In 2022 to 2023 the largest rate shock in 40 years never pushed this index below zero on a year, because owners with cheap loans did not sell. The October fall could be one noisy month.",
+   "moves_it": [
+    {
+     "what": "FHFA report with November 2026 data",
+     "when": "2027-01-26"
+    },
+    {
+     "what": "Fed decision",
+     "when": "2027-01-27"
+    },
+    {
+     "what": "FHFA report with December 2026 data, expected",
+     "when": "2027-02-23"
+    }
+   ],
+   "sources": [
+    "https://www.fhfa.gov/news/news-release/fhfa-house-price-index-down-0.6-percent-in-october-up-1.5-percent-from-last-year",
+    "https://www.census.gov/construction/nrs/current/index.html?newTab=1",
+    "https://freddiemac.com/pmms?os=fuzzscan3wotr"
+   ],
+   "exposure": "None for this call. Seen elsewhere in the round's inputs: the dot-finder file showed Desk numbers for two other questions (12 percent for P35-12, about 27 percent for P35-18), and a news page's GSE share prices and broker odds were withheld by the web reader and not seen. No market was looked at."
+  },
+  {
+   "id": "P38-402",
+   "p": 70,
+   "comparison_class": "Rent Guidelines Board one-year lease votes in years when the sitting Mayor had pledged a freeze and appoints the board",
+   "base_rate": "One-year freezes in 4 of 12 votes from 2015 to 2026. After a freeze, the next vote froze again in 1 of 2 past cases (2016 after 2015), with a part-year freeze in 2021 after 2020 (judgment for 2015 to 2025, record for 2026).",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "The Mayor pledged a freeze, appoints the board and delivered a freeze within about six months of taking office",
+     "factor": 1.3
+    },
+    {
+     "why": "Fuel, insurance and tax costs rose in 2026 with oil near 94 dollars, which lifts the board's cost index and gives owners a case for increases",
+     "factor": 0.85
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "The board sets a small or split-year increase on one-year leases, citing building costs",
+     "chance": 20
+    },
+    {
+     "path": "A court order, state action or board vacancies change or delay the vote",
+     "chance": 6
+    },
+    {
+     "path": "The final vote slips past 30 June 2027",
+     "chance": 4
+    }
+   ],
+   "against": "The last Mayor's board froze twice in a row once and then raised rents. The 2026 to 2027 cost rise from the oil shock is larger than in 2015 to 2016, and lenders to rent-stabilized buildings will press the board.",
+   "moves_it": [
+    {
+     "what": "The board's cost index report, usually in spring (judgment)",
+     "when": "2027-04-30"
+    },
+    {
+     "what": "Preliminary vote (usual timing, judgment)",
+     "when": "2027-05-15"
+    },
+    {
+     "what": "Final vote",
+     "when": "2027-06-30"
+    }
+   ],
+   "sources": [
+    "https://www.nyc.gov/mayors-office/news/2026/06/mayor-mamdani-s-statement-on-the-rent-guidelines-board-s-final-v.html"
+   ],
+   "exposure": "None for this call. Seen elsewhere in the round's inputs: the dot-finder file showed Desk numbers for two other questions (12 percent for P35-12, about 27 percent for P35-18), and a news page's GSE share prices and broker odds were withheld by the web reader and not seen. No market was looked at."
+  },
+  {
+   "id": "P38-403",
+   "p": 67,
+   "comparison_class": "Monthly first estimates of US single-family starts when new-home supply is 9 months or more and permits are falling",
+   "base_rate": "Single-family starts were 786,000 in November 2026 and 841,000 in October, with single-family permits at 743,000 and 777,000. Starts ran 5.8 and 8.2 percent above permits in those two months.",
+   "distribution": {
+    "central": 775000,
+    "spread": 55000,
+    "threshold": 800000,
+    "chance": 67,
+    "method": "Starts have run about 6 to 8 percent above single-family permits (786/743 and 841/777). Permits of 720,000 to 740,000 in spring 2027 (judgment: drifting down from 743,000 with 10.1 months of supply and a Fed that raised rates) give starts of about 765,000 to 800,000. Central 775,000. Spread 55,000 from the monthly sampling error (the November 90 percent interval was plus or minus 10.2 percent, about 80,000, so about 49,000 for one standard deviation) plus trend risk. YES needs 799,000 or lower: (799,500 - 775,000) / 55,000 = 0.45 standard deviations, normal chance 67 percent."
+   },
+   "adjustments": [],
+   "failure_paths": [
+    {
+     "path": "Spring demand and builders' rate buydowns lift starts to 800,000 or more",
+     "chance": 20
+    },
+    {
+     "path": "Sampling noise alone puts the first estimate at 800,000 or more",
+     "chance": 13
+    }
+   ],
+   "against": "Starts were 841,000 only a month before the last reading, and spring often brings a bounce. One month's first estimate is noisy, plus or minus about 10 percent.",
+   "moves_it": [
+    {
+     "what": "Census release of December 2026 starts, expected mid-January (judgment)",
+     "when": "2027-01-20"
+    },
+    {
+     "what": "Fed decision",
+     "when": "2027-01-27"
+    },
+    {
+     "what": "Census release of May 2027 starts, expected (judgment)",
+     "when": "2027-06-16"
+    }
+   ],
+   "sources": [
+    "https://www.census.gov/construction/nrc/pdf/newresconst_202611.pdf",
+    "https://www.census.gov/construction/nrs/current/index.html?newTab=1",
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?newTab=1"
+   ],
+   "exposure": "None for this call. Seen elsewhere in the round's inputs: the dot-finder file showed Desk numbers for two other questions (12 percent for P35-12, about 27 percent for P35-18), and a news page's GSE share prices and broker odds were withheld by the web reader and not seen. No market was looked at."
+  },
+  {
+   "id": "P38-404",
+   "p": 55,
+   "comparison_class": "12-month price indexes after a year of large monthly falls, once monthly moves go flat (the base effect), in cities whose monthly prices are near flat",
+   "base_rate": "In November 2026, 2 of the 4 top cities (Shanghai 103.3, Shenzhen 100.4) and 2 of 70 cities in all had resale prices at or above a year earlier. Beijing rose from 97.5 to 99.4 and Guangzhou from 97.1 to 99.1 in two months as falls of about 1 percent a month in late 2025 dropped out.",
+   "distribution": {
+    "central": 100.1,
+    "spread": 0.5,
+    "threshold": 100.0,
+    "chance": 57,
+    "method": "The binding cities are Beijing and Guangzhou. Guangzhou's yearly index for January 2027 = 99.1 (November 2026) x (December 2026 monthly / December 2025 monthly) x (January 2027 / January 2026). With December 2025 at 99.1 (tier-one resale -0.9, NBS), January 2026 at about 99.4 (judgment, not read) and new months at 99.8 (the November 2026 print), this gives 99.1 x 99.8/99.1 x 99.8/99.4 = 100.2. Beijing gives 99.4 x 99.6/99.1 x 99.6/99.4 = 100.1. Spread 0.5 for each from monthly noise. Both at 100.0 or more in one month, with several months to try and the two cities moving together: about 57. Matched to the chain (51.5) plus later paths, taken as 55."
+   },
+   "adjustments": [
+    {
+     "why": "Resale falls widened nationally in November 2026 (63 of 70 cities, from 58), so the top cities could relapse too",
+     "factor": 0.9
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "Top-city resale prices fall about 1 percent a month again in the winter, as in late 2025",
+     "chance": 25
+    },
+    {
+     "path": "Beijing or Guangzhou stalls at 99.6 to 99.9 while the other crosses, and the window closes when the spring 2026 months drop out",
+     "chance": 17
+    },
+    {
+     "path": "NBS changes or stops the city table",
+     "chance": 3
+    }
+   ],
+   "against": "Monthly resale prices turned down again in November 2026 in Beijing, Guangzhou and Shenzhen, and 63 of 70 cities fell. If that goes on, one city can stall just below 100 while the yearly gains of the others fade.",
+   "moves_it": [
+    {
+     "what": "NBS release with December 2026 prices, expected",
+     "when": "2027-01-15"
+    },
+    {
+     "what": "NBS release with January 2027 prices, expected",
+     "when": "2027-02-15"
+    },
+    {
+     "what": "NPC work report",
+     "when": "2027-03-05"
+    },
+    {
+     "what": "NBS release with February 2027 prices, expected",
+     "when": "2027-03-16"
+    }
+   ],
+   "sources": [
+    "https://www.stats.gov.cn/sj/sjjd/202601/t20260119_1962317.html",
+    "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966077.html",
+    "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965836.html",
+    "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965609.html"
+   ],
+   "exposure": "The dot-finder file showed the Desk's 12 percent for P35-12 (a China property and local debt break in 2027), a related but different event. It did not move this number. No market was looked at, and I know of none that prices this event."
+  },
+  {
+   "id": "P38-405",
+   "p": 61,
+   "comparison_class": "The FHFA 12-month rate one year after it slows to about +1.5 percent with a large monthly fall, under a Fed that is still raising",
+   "base_rate": "Since 1991, a 12-month fall in about 5 of 35 years and a fall of 4 percent or more in about 4 (2008 to 2011), judgment from the public series. Start point +1.5 percent in October 2026.",
+   "distribution": {
+    "central": -1.0,
+    "spread": 2.0,
+    "threshold": "-3.95 to -0.05",
+    "chance": 61,
+    "method": "October 2027 12-month change = sum of the twelve monthly changes from November 2026. Central: -0.2 a month to March 2027 (-1.0) and about 0.0 from April to October as rates stop rising (judgment), so -1.0. Spread 2.0 covers a thaw (oil falls, the Fed cuts) and a recession. P(A) = chance between -1.475 and +0.475 standard deviations = 0.683 - 0.070 = 61 percent."
+   },
+   "adjustments": [],
+   "failure_paths": [
+    {
+     "path": "A thaw: oil falls, the Fed cuts and prices end flat or up (ending B)",
+     "chance": 32
+    },
+    {
+     "path": "A break: recession and forced sales (ending C)",
+     "chance": 7
+    }
+   ],
+   "against": "In 2022 to 2023 this index never fell on a year despite 7 percent rates, because owners with cheap loans did not sell. The same lock-in could hold prices flat.",
+   "moves_it": [
+    {
+     "what": "FHFA report with November 2026 data",
+     "when": "2027-01-26"
+    },
+    {
+     "what": "Fed decision",
+     "when": "2027-01-27"
+    },
+    {
+     "what": "FHFA report with January 2027 data, expected",
+     "when": "2027-03-30"
+    },
+    {
+     "what": "FHFA report with October 2027 data, expected",
+     "when": "2027-12-28"
+    }
+   ],
+   "sources": [
+    "https://www.fhfa.gov/news/news-release/fhfa-house-price-index-down-0.6-percent-in-october-up-1.5-percent-from-last-year",
+    "https://freddiemac.com/pmms?os=fuzzscan3wotr",
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?newTab=1",
+    "https://www.census.gov/construction/nrs/current/index.html?newTab=1"
+   ],
+   "exposure": "None for this call. Seen elsewhere in the round's inputs: the dot-finder file showed Desk numbers for two other questions (12 percent for P35-12, about 27 percent for P35-18), and a news page's GSE share prices and broker odds were withheld by the web reader and not seen. No market was looked at."
+  },
+  {
+   "id": "P38-406",
+   "p": 32,
+   "comparison_class": "The FHFA 12-month rate one year after it slows to about +1.5 percent with a large monthly fall, under a Fed that is still raising",
+   "base_rate": "Since 1991, a 12-month fall in about 5 of 35 years and a fall of 4 percent or more in about 4 (2008 to 2011), judgment from the public series. Start point +1.5 percent in October 2026.",
+   "distribution": {
+    "central": -1.0,
+    "spread": 2.0,
+    "threshold": -0.05,
+    "chance": 32,
+    "method": "October 2027 12-month change = sum of the twelve monthly changes from November 2026. Central: -0.2 a month to March 2027 (-1.0) and about 0.0 from April to October as rates stop rising (judgment), so -1.0. Spread 2.0 covers a thaw (oil falls, the Fed cuts) and a recession. P(B) = 1 - chance below +0.475 standard deviations = 1 - 0.683 = 32 percent."
+   },
+   "adjustments": [],
+   "failure_paths": [
+    {
+     "path": "Rates stay above 6.75 percent most of the year and prices drift down (ending A)",
+     "chance": 61
+    },
+    {
+     "path": "Recession and forced sales (ending C)",
+     "chance": 7
+    }
+   ],
+   "against": "The Fed raised rates in December 2026 and says inflation remains elevated. New-home supply is 10.1 months, and the South is already falling (West South Central down 2.2 percent in October 2026).",
+   "moves_it": [
+    {
+     "what": "FHFA report with November 2026 data",
+     "when": "2027-01-26"
+    },
+    {
+     "what": "Fed decision",
+     "when": "2027-01-27"
+    },
+    {
+     "what": "FHFA report with January 2027 data, expected",
+     "when": "2027-03-30"
+    },
+    {
+     "what": "FHFA report with October 2027 data, expected",
+     "when": "2027-12-28"
+    }
+   ],
+   "sources": [
+    "https://www.fhfa.gov/news/news-release/fhfa-house-price-index-down-0.6-percent-in-october-up-1.5-percent-from-last-year",
+    "https://freddiemac.com/pmms?os=fuzzscan3wotr",
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?newTab=1",
+    "https://www.census.gov/construction/nrs/current/index.html?newTab=1"
+   ],
+   "exposure": "None for this call. Seen elsewhere in the round's inputs: the dot-finder file showed Desk numbers for two other questions (12 percent for P35-12, about 27 percent for P35-18), and a news page's GSE share prices and broker odds were withheld by the web reader and not seen. No market was looked at."
+  },
+  {
+   "id": "P38-407",
+   "p": 7,
+   "comparison_class": "The FHFA 12-month rate one year after it slows to about +1.5 percent with a large monthly fall, under a Fed that is still raising",
+   "base_rate": "Since 1991, a 12-month fall in about 5 of 35 years and a fall of 4 percent or more in about 4 (2008 to 2011), judgment from the public series. Start point +1.5 percent in October 2026.",
+   "distribution": {
+    "central": -1.0,
+    "spread": 2.0,
+    "threshold": -3.95,
+    "chance": 7,
+    "method": "October 2027 12-month change = sum of the twelve monthly changes from November 2026. Central: -0.2 a month to March 2027 (-1.0) and about 0.0 from April to October as rates stop rising (judgment), so -1.0. Spread 2.0 covers a thaw (oil falls, the Fed cuts) and a recession. P(C) = chance below -1.475 standard deviations = 7 percent."
+   },
+   "adjustments": [],
+   "failure_paths": [
+    {
+     "path": "Forced sales stay low because most owners have cheap fixed loans and jobs hold",
+     "chance": 55
+    },
+    {
+     "path": "Rates ease in the second half of 2027 as oil falls",
+     "chance": 25
+    },
+    {
+     "path": "GSE bond buying and fee cuts cushion prices",
+     "chance": 8
+    },
+    {
+     "path": "Falls in the South are offset by rises in the Northeast and Midwest, so the national index misses the line",
+     "chance": 5
+    }
+   ],
+   "against": "Forced selling needs job losses, and the Fed's statement says job gains have kept pace with the workforce. About half of all mortgages carry 4 percent or less.",
+   "moves_it": [
+    {
+     "what": "New York Fed household debt report for 2026 Q4, about February (judgment on the date)",
+     "when": "2027-02-15"
+    },
+    {
+     "what": "FHFA report with November 2026 data",
+     "when": "2027-01-26"
+    },
+    {
+     "what": "Fed decision",
+     "when": "2027-01-27"
+    },
+    {
+     "what": "FHFA report with January 2027 data, expected",
+     "when": "2027-03-30"
+    },
+    {
+     "what": "FHFA report with October 2027 data, expected",
+     "when": "2027-12-28"
+    }
+   ],
+   "sources": [
+    "https://www.fhfa.gov/news/news-release/fhfa-house-price-index-down-0.6-percent-in-october-up-1.5-percent-from-last-year",
+    "https://freddiemac.com/pmms?os=fuzzscan3wotr",
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?newTab=1",
+    "https://www.census.gov/construction/nrs/current/index.html?newTab=1",
+    "https://www.newyorkfed.org/newsevents/news/research/2026/20261110"
+   ],
+   "exposure": "None for this call. Seen elsewhere in the round's inputs: the dot-finder file showed Desk numbers for two other questions (12 percent for P35-12, about 27 percent for P35-18), and a news page's GSE share prices and broker odds were withheld by the web reader and not seen. No market was looked at."
+  }
+ ]
+}
