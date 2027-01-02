@@ -1,0 +1,263 @@
+{
+ "theme": 5,
+ "calls": [
+  {
+   "id": "P38-501",
+   "slot": 1,
+   "kind": "waypoint",
+   "event": "The US Strategic Petroleum Reserve's crude stock in EIA's weekly data for the week ending 19 March 2027 is higher than the lowest weekly SPR stock EIA reports for any week ending from 1 January to 26 February 2027.",
+   "resolution_rule": "Source: EIA weekly series WCSSTUS1 (Weekly U.S. Ending Stocks of Crude Oil in SPR, thousand barrels), read on 31 March 2027. YES if the value for the week ending 19 March 2027 is greater than the smallest of the nine weekly values for the weeks ending 1 January to 26 February 2027. NO if it is equal or lower, or if the 19 March 2027 week is not published by 31 March 2027.",
+   "resolution_source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCSSTUS1&f=W",
+   "date": "2027-03-31",
+   "driver": "decider",
+   "ladder_rung": "Ladder 1, rung U2: the US stops lending reserve oil and starts collecting the 216 million barrels owed",
+   "calendar": [
+    "2027-01-06 first EIA weekly report of 2027, for the week ending 1 January (the date may move for the holiday)",
+    "2027-02-28 end of the IEA emergency stock release plan, about 37 million barrels from the US reserve from 13 November 2026",
+    "2027-03-24 EIA weekly report for the week ending 19 March 2027"
+   ],
+   "base_rate": "In the one exchange case in the GAO record, 29.5 of 32 million barrels stored in the SPR from 2020 came back within about a year (about 92%).",
+   "chain": [],
+   "chain_product": null,
+   "ending": "",
+   "original": null
+  },
+  {
+   "id": "P38-502",
+   "slot": 2,
+   "kind": "h6",
+   "event": "Between 1 January and 30 June 2027, OPEC publishes a press release in which the OPEC and non-OPEC Ministerial Meeting, or the OPEC+ countries with voluntary adjustments, decide an increase in required crude production taking effect in any month of 2027.",
+   "resolution_rule": "Source: press releases on opec.org dated 1 January to 30 June 2027. YES if any release announces an upward production adjustment or an increase in required production for the OPEC+ group, or for the countries with voluntary adjustments (Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria and Oman, with or without others), taking effect in any month of 2027. New 2027 baselines or required production levels count as YES only if the release says the group's total required production rises. NO if every release in the window only maintains, pauses, defers or cuts.",
+   "resolution_source_url": "https://www.opec.org/",
+   "date": "2027-06-30",
+   "driver": "decider",
+   "ladder_rung": "Ladder 2, rungs O2 and O3: small monthly increases or higher 2027 baselines",
+   "calendar": [
+    "2027-03-31 end of OPEC+ talks with the independent consultants on capacity numbers (MSC)",
+    "2027-06-06 43rd OPEC and non-OPEC Ministerial Meeting, which is to decide required production levels"
+   ],
+   "base_rate": "9 of 12 monthly decisions of the voluntary-cut group from April 2025 to March 2026 were increases (Desk background, not re-read), but the last 3 decisions I can see, for October to December 2026, were holds and the 29 November 2026 ministerial meeting deferred its 2027 decision.",
+   "chain": [],
+   "chain_product": null,
+   "ending": "",
+   "original": null
+  },
+  {
+   "id": "P38-503",
+   "slot": 3,
+   "kind": "h6",
+   "event": "By 30 June 2027, FERC issues an order accepting or approving, in whole or in part and with or without conditions, a PJM tariff filing that sets up a Reliability Backstop Procurement of capacity outside PJM's Base Residual Auction.",
+   "resolution_rule": "Source: FERC eLibrary and PJM's list of FERC filings and orders. YES if FERC issues such an order dated 1 January to 30 June 2027, or if FERC's record shows such a PJM filing accepted by operation of law in that window. A rejection followed by a new filing that is accepted in the window is YES. NO if PJM files nothing, if FERC rejects the only filing, or if FERC has not acted by 30 June 2027.",
+   "resolution_source_url": "https://elibrary.ferc.gov/eLibrary/search",
+   "date": "2027-06-30",
+   "driver": "decider",
+   "ladder_rung": "Ladder 3, rung P2: a backstop purchase of new capacity",
+   "calendar": [
+    "2027-03-01 the start PJM proposed for the Reliability Backstop Procurement, contingent on FERC approval (PJM, 22 December 2026)"
+   ],
+   "base_rate": "About 4 of 5 large PJM capacity and reliability filings of 2024 and 2025 were accepted by FERC in whole or in part within about 60 to 90 days (Desk background, not re-read).",
+   "chain": [],
+   "chain_product": null,
+   "ending": "",
+   "original": null
+  },
+  {
+   "id": "P38-504",
+   "slot": 4,
+   "kind": "twist",
+   "event": "The US Strategic Petroleum Reserve holds 300.0 million barrels or more in EIA's weekly data for the week ending 24 December 2027, against 255.7 million barrels for the week ending 25 December 2026.",
+   "resolution_rule": "Source: EIA weekly series WCSSTUS1 (thousand barrels). YES if the value for the week ending 24 December 2027 is 300,000 or more. If that week is not published by 31 December 2027, use the latest week published by then. NO otherwise.",
+   "resolution_source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCSSTUS1&f=W",
+   "date": "2027-12-31",
+   "driver": "decider",
+   "ladder_rung": "Ladder 1, rung U2: collecting the 216 million barrels owed to the reserve",
+   "calendar": [
+    "2027-02-28 end of the IEA emergency stock release plan",
+    "2027-03-24 EIA weekly report for the week ending 19 March 2027, the waypoint P38-501",
+    "2027-04-30 the last date by which returns must start in link 2 of the chain",
+    "2027-12-29 EIA weekly report for the week ending 24 December 2027"
+   ],
+   "base_rate": "The last SPR refill, after the 2022 sale, averaged about 2.2 million barrels a month over about 29 months (from about 347 million in 2023, Desk background, to 411.9 million in December 2025, R36C-09), against GAO's fill capability of about 13 million barrels a month, and 1 of 1 exchange in the GAO record came back within about a year.",
+   "chain": [
+    {
+     "link": "The US releases in the IEA plan end by about 28 February 2027, and no new US emergency release of 10 million barrels or more comes in 2027",
+     "p": 85
+    },
+    {
+     "link": "Given that, DOE starts taking return barrels from the 216 million owed by 30 April 2027",
+     "p": 85
+    },
+    {
+     "link": "Given that, DOE takes about 62 million barrels or more of returns by the week ending 24 December 2027 with no large deferral, about half of GAO's fill capability",
+     "p": 60
+    }
+   ],
+   "chain_product": 43.4,
+   "ending": "",
+   "original": {
+    "x_hits": 0,
+    "months": "none: 0 of 28,516 timeline rows up to 2026-12-31 carry the return side (22 rows mention the reserve at all, 2026-10: 11, 2026-11: 5, 2026-12: 6, and 3 rows carry the lending side, all 2026-10)",
+    "records": [
+     "t05_doe_spr_exchange_2026-03-13.md",
+     "t05_doe_spr_continues_2026-09-29.md",
+     "t05_doe_spr_awards_2026-10-29.md",
+     "t05_gao_spr_2026-05-29.md",
+     "t05_hp_iea_release_2026-11-13.md",
+     "R37C-02",
+     "R36C-08",
+     "R36C-09",
+     "R37A-19 with round37/records/cftc_disagg_2024_2026.json"
+    ],
+    "gap_claim": "I expect a consensus near 15: no market or published forecast was seen for this (I did not look at markets, and EIA's STEO page did not open), and the public story keeps stressing that the reserve is at a record low and says nothing of returns, so its reader would expect 240 to 260 million barrels through 2027. Mine is 44, 29 points higher, because DOE's own pages put 216 million barrels on a return path that starts early in 2027 and GAO shows the sites can take about 0.44 million barrels a day."
+   }
+  },
+  {
+   "id": "P38-505",
+   "slot": 5,
+   "kind": "ending",
+   "event": "Ending A, the long unwind: the average of EIA's daily Brent spot price over December 2027 is at least 65.00 and under 90.00 dollars a barrel.",
+   "resolution_rule": "Source: EIA's daily Europe Brent spot price FOB (series RBRTE), as shown in FRED series DCOILBRENTEU, read on or after 15 January 2028. Take the simple average of every daily value dated 1 to 31 December 2027. Endings A, B and C use this one number: A is YES if it is at least 65.00 and under 90.00, B is YES if it is under 65.00, C is YES if it is 90.00 or more, so exactly one is YES. This call is YES if A is YES.",
+   "resolution_source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+   "date": "2027-12-31",
+   "driver": "crowd",
+   "ladder_rung": "",
+   "calendar": [
+    "2027-02-28 end of the IEA emergency stock release plan",
+    "2027-03-31 end of OPEC+ talks with the consultants on capacity numbers",
+    "2027-06-06 43rd OPEC and non-OPEC Ministerial Meeting",
+    "2027-07-15 about this date, the EU review of the Russian crude price cap starts (mid-July, R23-13)",
+    "2027-12-31 last trading day of the December 2027 average"
+   ],
+   "base_rate": "In 4 of 6 war or revolution oil shocks since 1973 (1990, 2003, 2011 and 2022, but not 1973 or 1979) the benchmark was within about 15% of its pre-shock level 12 to 15 months after the peak (Desk background, not re-read), and Brent was 71.32 dollars before this war (R24B-6), so that band is about 61 to 82 dollars.",
+   "chain": [],
+   "chain_product": null,
+   "ending": "A",
+   "original": null
+  },
+  {
+   "id": "P38-506",
+   "slot": 6,
+   "kind": "ending",
+   "event": "Ending B, the glut: the average of EIA's daily Brent spot price over December 2027 is under 65.00 dollars a barrel.",
+   "resolution_rule": "Source: EIA's daily Europe Brent spot price FOB (series RBRTE), as shown in FRED series DCOILBRENTEU, read on or after 15 January 2028. Take the simple average of every daily value dated 1 to 31 December 2027. Endings A, B and C use this one number: A is YES if it is at least 65.00 and under 90.00, B is YES if it is under 65.00, C is YES if it is 90.00 or more, so exactly one is YES. This call is YES if B is YES.",
+   "resolution_source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+   "date": "2027-12-31",
+   "driver": "crowd",
+   "ladder_rung": "Ladder 2, rungs O4 and O5: large increases or a price war after the strait reopens",
+   "calendar": [
+    "2027-02-28 end of the IEA emergency stock release plan",
+    "2027-03-31 end of OPEC+ talks with the consultants on capacity numbers",
+    "2027-06-06 43rd OPEC and non-OPEC Ministerial Meeting",
+    "2027-07-15 about this date, the EU review of the Russian crude price cap starts (mid-July, R23-13)",
+    "2027-12-31 last trading day of the December 2027 average"
+   ],
+   "base_rate": "In 4 of 6 war or revolution oil shocks since 1973 (1990, 2003, 2011 and 2022, but not 1973 or 1979) the benchmark was within about 15% of its pre-shock level 12 to 15 months after the peak (Desk background, not re-read), and Brent was 71.32 dollars before this war (R24B-6), so that band is about 61 to 82 dollars.",
+   "chain": [],
+   "chain_product": null,
+   "ending": "B",
+   "original": null
+  },
+  {
+   "id": "P38-507",
+   "slot": 7,
+   "kind": "ending",
+   "event": "Ending C, the relapse: the average of EIA's daily Brent spot price over December 2027 is 90.00 dollars a barrel or more.",
+   "resolution_rule": "Source: EIA's daily Europe Brent spot price FOB (series RBRTE), as shown in FRED series DCOILBRENTEU, read on or after 15 January 2028. Take the simple average of every daily value dated 1 to 31 December 2027. Endings A, B and C use this one number: A is YES if it is at least 65.00 and under 90.00, B is YES if it is under 65.00, C is YES if it is 90.00 or more, so exactly one is YES. This call is YES if C is YES.",
+   "resolution_source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+   "date": "2027-12-31",
+   "driver": "crowd",
+   "ladder_rung": "Ladder 1, rungs I4 to I6: strikes on export terminals or a second closure",
+   "calendar": [
+    "2027-02-28 end of the IEA emergency stock release plan",
+    "2027-03-31 end of OPEC+ talks with the consultants on capacity numbers",
+    "2027-06-06 43rd OPEC and non-OPEC Ministerial Meeting",
+    "2027-07-15 about this date, the EU review of the Russian crude price cap starts (mid-July, R23-13)",
+    "2027-12-31 last trading day of the December 2027 average"
+   ],
+   "base_rate": "In 4 of 6 war or revolution oil shocks since 1973 (1990, 2003, 2011 and 2022, but not 1973 or 1979) the benchmark was within about 15% of its pre-shock level 12 to 15 months after the peak (Desk background, not re-read), and Brent was 71.32 dollars before this war (R24B-6), so that band is about 61 to 82 dollars.",
+   "chain": [],
+   "chain_product": null,
+   "ending": "C",
+   "original": null
+  }
+ ],
+ "records": [
+  {
+   "file": "t05_doe_spr_exchange_2026-03-13.md",
+   "origin": "US Department of Energy",
+   "url": "https://www.energy.gov/hgeo/articles/energy-department-initiates-strategic-petroleum-reserve-emergency-exchange-stabilize",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t05_doe_spr_continues_2026-09-29.md",
+   "origin": "US Department of Energy",
+   "url": "https://www.energy.gov/articles/united-states-energy-department-continues-execution-strategic-reserve-release-commitments",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t05_doe_spr_awards_2026-10-29.md",
+   "origin": "US Department of Energy",
+   "url": "https://www.energy.gov/hgeo/opr/articles/energy-department-awards-contracts-strategic-petroleum-reserve-part-president",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t05_gao_spr_2026-05-29.md",
+   "origin": "US Government Accountability Office",
+   "url": "https://files.gao.gov/reports/GAO-26-106918/index.html",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t05_iea_collective_update_2026-03-15.md",
+   "origin": "International Energy Agency",
+   "url": "https://www.iea.org/news/update-on-iea-collective-action-decision-of-11-march-2026",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t05_hp_iea_release_2026-11-13.md",
+   "origin": "Hydrocarbon Processing (Reuters copy)",
+   "url": "https://hydrocarbonprocessing.com/news/2026/11/oil-releases-from-iea-emergency-stocks-to-pick-up-through-february/",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t05_opec_42nd_onomm_2026-11-29.md",
+   "origin": "OPEC",
+   "url": "https://opec.org/pr-detail/2063628-29-november-2026.html",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t05_opec_v7_2026-11-01.md",
+   "origin": "OPEC",
+   "url": "https://www.opec.org/pr-detail/2033620-1-november-2026.html",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t05_uae_exit_thenational_2026-04-28.md",
+   "origin": "The National (Abu Dhabi)",
+   "url": "https://www.thenationalnews.com/business/energy/2026/04/28/uae-announces-it-will-leave-opec/",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t05_pjm_bra_2029-30_2026-12-22.md",
+   "origin": "PJM Interconnection",
+   "url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t05_ogj_qatar_lng_2026-12-15.md",
+   "origin": "Oil & Gas Journal",
+   "url": "https://www.ogj.com/general-interest/economics-markets/news/55425289/qatar-lng-recovery-strong-european-imports-improve-gas-supply-outlook",
+   "read": "2027-01-02",
+   "how": "reader"
+  }
+ ]
+}

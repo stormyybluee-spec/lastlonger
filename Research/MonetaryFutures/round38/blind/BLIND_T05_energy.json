@@ -1,0 +1,410 @@
+{
+ "made": "2027-01-02",
+ "by": "theme expert T05, Round 38",
+ "items": [
+  {
+   "id": "P38-501",
+   "p": 55,
+   "comparison_class": "Returns of lent SPR barrels after a DOE exchange, and the turn of the reserve once a large release ends",
+   "base_rate": "1 of 1 exchange case in the GAO record came back within about a year (29.5 of 32 million barrels). DOE said on 29 October 2026 that returns of more than 216 million barrels begin early in 2027.",
+   "distribution": {
+    "central": "+2 million barrels (week ending 19 March 2027 less the January to February low)",
+    "spread": "about 7 million barrels",
+    "threshold": "more than 0",
+    "chance": 55,
+    "method": "Two branches. Branch 1, weight 0.70: the US barrels in the IEA plan are done by late February and returns have started, change centred on +5 million barrels with spread 6, so more than 0 has a chance of about 0.80. Branch 2, weight 0.30: deliveries run into March or returns start later, centred on -5 with spread 4, chance about 0.11. Total 0.70 x 0.80 + 0.30 x 0.11 = 0.59, shaded to 55 (see adjustments)."
+   },
+   "adjustments": [
+    {
+     "why": "DOE has published no return schedule by month, only the words early next year",
+     "factor": 0.93
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "The last US deliveries of the IEA plan slip into March",
+     "chance": 15
+    },
+    {
+     "path": "Returns start only in the second quarter",
+     "chance": 25
+    },
+    {
+     "path": "A new US emergency release after a Gulf flare-up",
+     "chance": 5
+    }
+   ],
+   "against": "The words early next year are a statement, not a schedule, and borrowers in a market where later barrels are cheaper will push to return late. If the January to February low falls in the last week of February, the reserve has only three weeks to turn.",
+   "moves_it": [
+    {
+     "what": "EIA weekly SPR data, the first week-on-week rise",
+     "when": "each Wednesday from 2027-01-06"
+    },
+    {
+     "what": "A DOE page or notice giving the return schedule",
+     "when": "by 2027-03-31"
+    },
+    {
+     "what": "A new IEA collective action or US emergency release",
+     "when": "by 2027-02-28"
+    }
+   ],
+   "sources": [
+    "https://www.energy.gov/hgeo/opr/articles/energy-department-awards-contracts-strategic-petroleum-reserve-part-president",
+    "https://www.energy.gov/articles/united-states-energy-department-continues-execution-strategic-reserve-release-commitments",
+    "https://www.energy.gov/hgeo/articles/energy-department-initiates-strategic-petroleum-reserve-emergency-exchange-stabilize",
+    "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCSSTUS1&f=W",
+    "https://hydrocarbonprocessing.com/news/2026/11/oil-releases-from-iea-emergency-stocks-to-pick-up-through-february/",
+    "https://files.gao.gov/reports/GAO-26-106918/index.html"
+   ],
+   "exposure": "No market price and no Desk number on any of these seven questions was seen. Seen by accident, on other questions only: the calendar file gives a market-implied chance of about 72 percent for a Bank of Japan rise in March 2027, and the pack and dot-finder quote Desk numbers on dollar and credit questions (R26-5, R23-16, P35-12, P35-18). Oil, gas and CFTC position data in the pack and in the Round 37 records were used as facts, not as odds. No prediction market or odds tool was opened."
+  },
+  {
+   "id": "P38-502",
+   "p": 55,
+   "comparison_class": "Monthly and ministerial production decisions of OPEC+ and its voluntary-cut group since April 2025",
+   "base_rate": "9 increases in 12 monthly decisions from April 2025 to March 2026 (Desk background, not re-read), then holds for October, November and December 2026 and a deferral of 2027 levels on 29 November 2026 (records): 9 of 15 known decisions, about 60, were increases.",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "The group is in a hold regime: three holds in a row and a deferral",
+     "factor": 0.8
+    },
+    {
+     "why": "OPEC's own report puts 2027 demand for OPEC+ crude 2.45 million barrels a day above November output, and the 6 June meeting must set levels",
+     "factor": 1.15
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "The 6 June meeting defers again over capacity numbers",
+     "chance": 25
+    },
+    {
+     "path": "The strait reopens, prices fall and the group holds or cuts",
+     "chance": 15
+    },
+    {
+     "path": "New baselines come with voluntary cuts, so the total does not rise",
+     "chance": 5
+    }
+   ],
+   "against": "Quotas do not bind while the strait limits Gulf exports, so the group has little reason to change them, and if the strait reopens the IEA's surplus argues for a hold or a cut. The group has already deferred once.",
+   "moves_it": [
+    {
+     "what": "Monthly meetings of the seven and their press releases",
+     "when": "each month to 2027-06-06"
+    },
+    {
+     "what": "End of the capacity talks with the consultants",
+     "when": "2027-03-31"
+    },
+    {
+     "what": "The 43rd OPEC and non-OPEC Ministerial Meeting",
+     "when": "2027-06-06"
+    },
+    {
+     "what": "A deal that lifts the blockade of Iran's ports",
+     "when": "any time to 2027-06-30"
+    }
+   ],
+   "sources": [
+    "https://opec.org/pr-detail/2063628-29-november-2026.html",
+    "https://www.opec.org/pr-detail/2033620-1-november-2026.html",
+    "https://publications.opec.org/momr/chapter/164/3073",
+    "https://www.thenationalnews.com/business/energy/2026/04/28/uae-announces-it-will-leave-opec/"
+   ],
+   "exposure": "No market price and no Desk number on any of these seven questions was seen. Seen by accident, on other questions only: the calendar file gives a market-implied chance of about 72 percent for a Bank of Japan rise in March 2027, and the pack and dot-finder quote Desk numbers on dollar and credit questions (R26-5, R23-16, P35-12, P35-18). Oil, gas and CFTC position data in the pack and in the Round 37 records were used as facts, not as odds. No prediction market or odds tool was opened."
+  },
+  {
+   "id": "P38-503",
+   "p": 62,
+   "comparison_class": "FERC orders on large PJM capacity and reliability tariff filings, 2024 and 2025",
+   "base_rate": "About 4 of 5 were accepted in whole or in part within about 60 to 90 days (Desk background, not re-read). The cap and floor used for four PJM auctions was federally approved (PJM, 22 December 2026).",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "PJM must still file, and its March start implies a filing early in 2027",
+     "factor": 0.8
+    },
+    {
+     "why": "A fight between states, consumer advocates and data center buyers over who pays",
+     "factor": 0.97
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "PJM files after about mid-April, so FERC's 60 days run past 30 June",
+     "chance": 18
+    },
+    {
+     "path": "FERC rejects the design or its cost allocation",
+     "chance": 12
+    },
+    {
+     "path": "PJM drops or reworks the plan after pushback",
+     "chance": 8
+    }
+   ],
+   "against": "The backstop moves billions of dollars of cost, and the parties will fight over who pays. FERC may reject and ask for a new design, which would push any order past June.",
+   "moves_it": [
+    {
+     "what": "PJM's filing at FERC and its docket number",
+     "when": "by 2027-03-01"
+    },
+    {
+     "what": "Protests and comments in the docket",
+     "when": "about 21 days after the filing"
+    },
+    {
+     "what": "FERC's monthly open meetings",
+     "when": "monthly to 2027-06-30"
+    }
+   ],
+   "sources": [
+    "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf",
+    "https://elibrary.ferc.gov/eLibrary/search"
+   ],
+   "exposure": "No market price and no Desk number on any of these seven questions was seen. Seen by accident, on other questions only: the calendar file gives a market-implied chance of about 72 percent for a Bank of Japan rise in March 2027, and the pack and dot-finder quote Desk numbers on dollar and credit questions (R26-5, R23-16, P35-12, P35-18). Oil, gas and CFTC position data in the pack and in the Round 37 records were used as facts, not as odds. No prediction market or odds tool was opened."
+  },
+  {
+   "id": "P38-504",
+   "p": 44,
+   "comparison_class": "Refills of the SPR after large releases, and returns of lent SPR barrels",
+   "base_rate": "After the 2022 sale the SPR refilled at about 2.2 million barrels a month (from a 2023 low of about 347 million, Desk background, to 411.9 million in December 2025, R36C-09). In the GAO exchange case 29.5 of 32 million barrels came back within about a year.",
+   "distribution": {
+    "central": 296,
+    "spread": 28,
+    "threshold": 300,
+    "chance": 44,
+    "method": "Million barrels in the week ending 24 December 2027. Trough about 238 in late February: 255.7 on 25 December 2026 less the 16 to 19 million barrels left of the 37 million US share in the IEA plan of 13 November (17.7 million were drawn from 20 November to 25 December). Branch 1, weight 0.85: returns run at about half of GAO's fill capability, 0.22 million barrels a day over about 300 days, about 65 million, so centre 303 with spread 24 and a chance of 300 or more of about 0.55. Branch 2, weight 0.15: deferral or a new release, centre 255 with spread 15, chance about 0. Total 0.85 x 0.55 = 0.47, then the adjustment below gives 44, close to the chain product of 43.4."
+   },
+   "adjustments": [
+    {
+     "why": "A lower trough if a later IEA or DOE step, not in my records, added US barrels to the plan",
+     "factor": 0.94
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "DOE defers returns to hold down fuel prices",
+     "chance": 20
+    },
+    {
+     "path": "Returns run, but slower than about 6 million barrels a month",
+     "chance": 22
+    },
+    {
+     "path": "A new US emergency release after a Gulf flare-up",
+     "chance": 9
+    },
+    {
+     "path": "The trough is well below 238 because more US barrels were released",
+     "chance": 5
+    }
+   ],
+   "against": "Borrowers in a backwardated market want to return late, DOE's schedule is designed to protect commercial markets, and the only refill pace on record after 2022 was about 2.2 million barrels a month, which would leave the reserve near 260 million at the end of 2027. Big Hill, one of the two sites that lent the oil, has no fill capability because of construction (GAO).",
+   "moves_it": [
+    {
+     "what": "The waypoint P38-501: has the reserve turned up",
+     "when": "2027-03-24"
+    },
+    {
+     "what": "A DOE page or notice with the return schedule",
+     "when": "by 2027-06-30"
+    },
+    {
+     "what": "CFTC producer and merchant net long in WTI falling as hedges are lifted",
+     "when": "weekly from 2027-01-08"
+    },
+    {
+     "what": "EIA weekly SPR stock above 270 million barrels",
+     "when": "by 2027-06-30"
+    }
+   ],
+   "sources": [
+    "https://www.energy.gov/hgeo/opr/articles/energy-department-awards-contracts-strategic-petroleum-reserve-part-president",
+    "https://www.energy.gov/articles/united-states-energy-department-continues-execution-strategic-reserve-release-commitments",
+    "https://www.energy.gov/hgeo/articles/energy-department-initiates-strategic-petroleum-reserve-emergency-exchange-stabilize",
+    "https://files.gao.gov/reports/GAO-26-106918/index.html",
+    "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCSSTUS1&f=W",
+    "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+    "https://hydrocarbonprocessing.com/news/2026/11/oil-releases-from-iea-emergency-stocks-to-pick-up-through-february/",
+    "https://publicreporting.cftc.gov/resource/72hh-3qpy.json"
+   ],
+   "exposure": "No market price and no Desk number on any of these seven questions was seen. Seen by accident, on other questions only: the calendar file gives a market-implied chance of about 72 percent for a Bank of Japan rise in March 2027, and the pack and dot-finder quote Desk numbers on dollar and credit questions (R26-5, R23-16, P35-12, P35-18). Oil, gas and CFTC position data in the pack and in the Round 37 records were used as facts, not as odds. No prediction market or odds tool was opened."
+  },
+  {
+   "id": "P38-505",
+   "p": 55,
+   "comparison_class": "Oil prices 12 to 15 months after a war-driven spike: six war or revolution supply shocks since 1973",
+   "base_rate": "4 of 6 shocks (1990, 2003, 2011, 2022) saw the benchmark within about 15% of its pre-shock level 12 to 15 months after the peak, 2 of 6 (1973, 1979) did not (Desk background, not re-read). Brent was 71.32 dollars before this war (R24B-6), so the band is about 61 to 82.",
+   "distribution": {
+    "central": 76,
+    "spread": "a three-branch mixture, see method",
+    "threshold": "at least 65.00 and under 90.00",
+    "chance": 55,
+    "method": "Mixture of three branches for the December 2027 average of EIA's daily Brent spot price. Strait open by mid-2027 and a glut: weight 0.44, centre 63, spread 7. Slow unwind under convoys: weight 0.40, centre 80, spread 8. Relapse after a new shock: weight 0.16, centre 101, spread 13. Normal curves in each branch give under 65 about 28, 65 to under 90 about 55, 90 or more about 17. I move one point from B to C for the fat right tail of a second closure: A 55, B 27, C 18. Overall centre about 76 dollars."
+   },
+   "adjustments": [],
+   "failure_paths": [
+    {
+     "path": "Ending B: a deal and a fight for share push the December average under 65",
+     "chance": 27
+    },
+    {
+     "path": "Ending C: a second closure or strikes on export terminals push it to 90 or more",
+     "chance": 18
+    }
+   ],
+   "against": "The IEA sees a surplus of 2.5 million barrels a day in 2027 even with the strait narrow, which on past form means Brent in the low 60s or lower, while OPEC sees demand for its crude well above its output. Either agency being right could break the middle band.",
+   "moves_it": [
+    {
+     "what": "JMIC Hormuz threat level cut below SEVERE, or non-facilitated crossings above 20 a day",
+     "when": "JMIC updates, about weekly through 2027"
+    },
+    {
+     "what": "The IEA plan ends on time, or a new collective action is announced",
+     "when": "2027-02-28"
+    },
+    {
+     "what": "OPEC+ ministerial decision on 2027 levels",
+     "when": "2027-06-06"
+    },
+    {
+     "what": "Iran's output above 2.5 million barrels a day or UAE output near 4.85 million in OPEC's monthly report",
+     "when": "mid-month each month"
+    },
+    {
+     "what": "Ten or more vessels struck in a month, or a strike that stops a Gulf or Red Sea export terminal",
+     "when": "any time in 2027"
+    }
+   ],
+   "sources": [
+    "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+    "https://www.eia.gov/outlooks/steo/",
+    "https://www.ogj.com/general-interest/economics-markets/news/55424614/iea-cuts-2027-oil-supply-forecast-as-disruptions-intensify",
+    "https://publications.opec.org/momr/chapter/164/3073",
+    "https://www.ukmto.org/partner-products/jmic-products"
+   ],
+   "exposure": "No market price and no Desk number on any of these seven questions was seen. Seen by accident, on other questions only: the calendar file gives a market-implied chance of about 72 percent for a Bank of Japan rise in March 2027, and the pack and dot-finder quote Desk numbers on dollar and credit questions (R26-5, R23-16, P35-12, P35-18). Oil, gas and CFTC position data in the pack and in the Round 37 records were used as facts, not as odds. No prediction market or odds tool was opened."
+  },
+  {
+   "id": "P38-506",
+   "p": 27,
+   "comparison_class": "Oil prices 12 to 15 months after a war-driven spike: six war or revolution supply shocks since 1973",
+   "base_rate": "4 of 6 shocks (1990, 2003, 2011, 2022) saw the benchmark within about 15% of its pre-shock level 12 to 15 months after the peak, 2 of 6 (1973, 1979) did not (Desk background, not re-read). Brent was 71.32 dollars before this war (R24B-6), so the band is about 61 to 82.",
+   "distribution": {
+    "central": 76,
+    "spread": "a three-branch mixture, see method",
+    "threshold": "under 65.00",
+    "chance": 27,
+    "method": "Mixture of three branches for the December 2027 average of EIA's daily Brent spot price. Strait open by mid-2027 and a glut: weight 0.44, centre 63, spread 7. Slow unwind under convoys: weight 0.40, centre 80, spread 8. Relapse after a new shock: weight 0.16, centre 101, spread 13. Normal curves in each branch give under 65 about 28, 65 to under 90 about 55, 90 or more about 17. I move one point from B to C for the fat right tail of a second closure: A 55, B 27, C 18. Overall centre about 76 dollars."
+   },
+   "adjustments": [],
+   "failure_paths": [
+    {
+     "path": "The convoy regime lingers into the second half and Iran's oil stays out",
+     "chance": 40
+    },
+    {
+     "path": "OPEC+ cuts to defend the price",
+     "chance": 15
+    },
+    {
+     "path": "Stock rebuilding by the US reserve, Europe and China soaks up the surplus",
+     "chance": 18
+    }
+   ],
+   "against": "Even with the strait open, the 216 million barrels owed to the US reserve, European stocks to refill and Chinese buying add demand, and OPEC+ has cut before when prices fell toward 60.",
+   "moves_it": [
+    {
+     "what": "JMIC Hormuz threat level cut below SEVERE, or non-facilitated crossings above 20 a day",
+     "when": "JMIC updates, about weekly through 2027"
+    },
+    {
+     "what": "The IEA plan ends on time, or a new collective action is announced",
+     "when": "2027-02-28"
+    },
+    {
+     "what": "OPEC+ ministerial decision on 2027 levels",
+     "when": "2027-06-06"
+    },
+    {
+     "what": "Iran's output above 2.5 million barrels a day or UAE output near 4.85 million in OPEC's monthly report",
+     "when": "mid-month each month"
+    },
+    {
+     "what": "Ten or more vessels struck in a month, or a strike that stops a Gulf or Red Sea export terminal",
+     "when": "any time in 2027"
+    }
+   ],
+   "sources": [
+    "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+    "https://www.eia.gov/outlooks/steo/",
+    "https://www.ogj.com/general-interest/economics-markets/news/55424614/iea-cuts-2027-oil-supply-forecast-as-disruptions-intensify",
+    "https://publications.opec.org/momr/chapter/164/3073",
+    "https://www.energy.gov/hgeo/opr/articles/energy-department-awards-contracts-strategic-petroleum-reserve-part-president"
+   ],
+   "exposure": "No market price and no Desk number on any of these seven questions was seen. Seen by accident, on other questions only: the calendar file gives a market-implied chance of about 72 percent for a Bank of Japan rise in March 2027, and the pack and dot-finder quote Desk numbers on dollar and credit questions (R26-5, R23-16, P35-12, P35-18). Oil, gas and CFTC position data in the pack and in the Round 37 records were used as facts, not as odds. No prediction market or odds tool was opened."
+  },
+  {
+   "id": "P38-507",
+   "p": 18,
+   "comparison_class": "Oil prices 12 to 15 months after a war-driven spike: six war or revolution supply shocks since 1973",
+   "base_rate": "4 of 6 shocks (1990, 2003, 2011, 2022) saw the benchmark within about 15% of its pre-shock level 12 to 15 months after the peak, 2 of 6 (1973, 1979) did not (Desk background, not re-read). Brent was 71.32 dollars before this war (R24B-6), so the band is about 61 to 82.",
+   "distribution": {
+    "central": 76,
+    "spread": "a three-branch mixture, see method",
+    "threshold": "90.00 or more",
+    "chance": 18,
+    "method": "Mixture of three branches for the December 2027 average of EIA's daily Brent spot price. Strait open by mid-2027 and a glut: weight 0.44, centre 63, spread 7. Slow unwind under convoys: weight 0.40, centre 80, spread 8. Relapse after a new shock: weight 0.16, centre 101, spread 13. Normal curves in each branch give under 65 about 28, 65 to under 90 about 55, 90 or more about 17. I move one point from B to C for the fat right tail of a second closure: A 55, B 27, C 18. Overall centre about 76 dollars."
+   },
+   "adjustments": [],
+   "failure_paths": [
+    {
+     "path": "The convoys hold and attacks stay near the December 2026 level",
+     "chance": 40
+    },
+    {
+     "path": "A deal in the first half reopens the strait",
+     "chance": 30
+    },
+    {
+     "path": "Demand stays weak and the IEA surplus is real",
+     "chance": 12
+    }
+   ],
+   "against": "Brent fell from an October 2026 average of 123.93 dollars to 95.66 in November once convoys ran, and the IEA sees a surplus, so averaging 90 in December 2027 needs a new shock, not the present one.",
+   "moves_it": [
+    {
+     "what": "JMIC Hormuz threat level cut below SEVERE, or non-facilitated crossings above 20 a day",
+     "when": "JMIC updates, about weekly through 2027"
+    },
+    {
+     "what": "The IEA plan ends on time, or a new collective action is announced",
+     "when": "2027-02-28"
+    },
+    {
+     "what": "OPEC+ ministerial decision on 2027 levels",
+     "when": "2027-06-06"
+    },
+    {
+     "what": "Iran's output above 2.5 million barrels a day or UAE output near 4.85 million in OPEC's monthly report",
+     "when": "mid-month each month"
+    },
+    {
+     "what": "Ten or more vessels struck in a month, or a strike that stops a Gulf or Red Sea export terminal",
+     "when": "any time in 2027"
+    }
+   ],
+   "sources": [
+    "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+    "https://www.ukmto.org/partner-products/jmic-products",
+    "https://publications.opec.org/momr/chapter/164/3073",
+    "https://www.ogj.com/general-interest/economics-markets/news/55424614/iea-cuts-2027-oil-supply-forecast-as-disruptions-intensify"
+   ],
+   "exposure": "No market price and no Desk number on any of these seven questions was seen. Seen by accident, on other questions only: the calendar file gives a market-implied chance of about 72 percent for a Bank of Japan rise in March 2027, and the pack and dot-finder quote Desk numbers on dollar and credit questions (R26-5, R23-16, P35-12, P35-18). Oil, gas and CFTC position data in the pack and in the Round 37 records were used as facts, not as odds. No prediction market or odds tool was opened."
+  }
+ ]
+}

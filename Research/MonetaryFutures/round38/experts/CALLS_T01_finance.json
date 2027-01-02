@@ -1,0 +1,252 @@
+{
+ "theme": 1,
+ "calls": [
+  {
+   "id": "P38-101",
+   "slot": 1,
+   "kind": "waypoint",
+   "event": "The top of the US Federal Reserve's target range for the federal funds rate is 4.50% or higher on 31 March 2027, after the FOMC meetings of 26 and 27 January and 16 and 17 March 2027 (it was 4.25% from 10 December 2026).",
+   "resolution_rule": "Read the FOMC statements and implementation notes of 27 January and 17 March 2027 and any unscheduled FOMC action up to 31 March 2027 on federalreserve.gov. YES if the target range in force at the end of 31 March 2027 has an upper limit of 4.50% or more. NO if the upper limit is 4.25% or less.",
+   "resolution_source_url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+   "date": "2027-03-31",
+   "driver": "decider",
+   "ladder_rung": "",
+   "calendar": [
+    "2027-01-27 FOMC decision",
+    "2027-03-17 FOMC decision"
+   ],
+   "base_rate": "In the 2004 to 2006, 2015 to 2018 and 2022 to 2023 hiking cycles, 32 of 37 Fed hikes were followed by another hike within the next two meetings (16 of 17, 6 of 9, 10 of 11, my count from public history), about 86 in 100.",
+   "chain": [],
+   "chain_product": null,
+   "ending": "",
+   "original": null
+  },
+  {
+   "id": "P38-102",
+   "slot": 2,
+   "kind": "h6",
+   "event": "The FDIC's Quarterly Banking Profile for the first quarter of 2027, published on or before 30 June 2027, reports total unrealized losses on US insured banks' investment securities (available for sale plus held to maturity) of 400 billion dollars or more at 31 March 2027.",
+   "resolution_rule": "Read the FDIC's Quarterly Banking Profile for Q1 2027 (press release or the QBP document on fdic.gov). YES if total unrealized losses on securities at the end of March 2027 are 400.0 billion dollars or more. If only the available for sale and held to maturity parts are given, add them. NO if the total is under 400.0 billion, or if the FDIC has not published the Q1 2027 profile by 30 June 2027.",
+   "resolution_source_url": "https://www.fdic.gov/quarterly-banking-profile",
+   "date": "2027-06-30",
+   "driver": "crowd",
+   "ladder_rung": "Ladder 1, rung 1 (the paper losses that forbearance carries)",
+   "calendar": [
+    "2027-01-27 FOMC decision",
+    "2027-03-17 FOMC decision",
+    "2027-03-31 quarter end, the date the losses are measured",
+    "2027-05-31 usual end of the window for the Q1 profile release (judgment)"
+   ],
+   "base_rate": "Of the 3 FDIC readings in the Desk's records (337.1 billion at end-September 2025, 306.1 billion at end-2025, 486 billion at end-September 2026), 1 of 3 was 400 billion dollars or more (R36B-02, t01_protos_unrealized_losses_2026-12-01).",
+   "chain": [],
+   "chain_product": null,
+   "ending": "",
+   "original": null
+  },
+  {
+   "id": "P38-103",
+   "slot": 3,
+   "kind": "h6",
+   "event": "The FDIC's Quarterly Banking Profile for the first quarter of 2027, published on or before 30 June 2027, shows fewer than 47 banks on the FDIC Problem Bank List at 31 March 2027 (the list held 39 after the third quarter of 2026).",
+   "resolution_rule": "Read the FDIC's Quarterly Banking Profile for Q1 2027 on fdic.gov. YES if the number of banks on the Problem Bank List is 46 or fewer. NO if it is 47 or more, or if the FDIC has not published the Q1 2027 profile by 30 June 2027.",
+   "resolution_source_url": "https://www.fdic.gov/quarterly-banking-profile",
+   "date": "2027-06-30",
+   "driver": "decider",
+   "ladder_rung": "Ladder 1, rung 1 (supervisory forbearance)",
+   "calendar": [
+    "2027-02-28 usual end of the window for the Q4 2026 profile (judgment)",
+    "2027-03-31 quarter end",
+    "2027-05-31 usual end of the window for the Q1 2027 profile (judgment)"
+   ],
+   "base_rate": "The list moved from 47 to 39 banks in one quarter of 2026 (t01_protos_unrealized_losses_2026-12-01), so a NO needs a rise of 8 or more banks in two quarters, a move the Desk's 2 readings have not shown.",
+   "chain": [],
+   "chain_product": null,
+   "ending": "",
+   "original": null
+  },
+  {
+   "id": "P38-104",
+   "slot": 4,
+   "kind": "twist",
+   "event": "SOFR averaged over all US business days of May 2027 (3 to 28 May) is below the Fed's interest rate on reserve balances (IORB) averaged over the same days, as the Treasury spends its cash under the debt limit (SOFR was 5 basis points above IORB on 30 December 2026).",
+   "resolution_rule": "For each business day from 3 May to 28 May 2027, take SOFR as first published by the New York Fed for that day and the IORB rate in force that day from the Fed's implementation notes. YES if the average of SOFR minus IORB over these days is below 0.00 percentage points. NO if it is 0.00 or above.",
+   "resolution_source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
+   "date": "2027-06-01",
+   "driver": "crowd",
+   "ladder_rung": "Ladder 2, rung 2 (the Treasury's cash drains into bank reserves)",
+   "calendar": [
+    "2027-01-27 FOMC decision (IORB can move)",
+    "2027-03-17 FOMC decision",
+    "2027-03-31 end of the window of the Desk's question on extraordinary measures (P28-01)",
+    "2027-04-15 individual tax date, cash flows back to the Treasury",
+    "2027-04-28 FOMC decision",
+    "2027-05-26 the H.4.1 Wednesday used in link 2"
+   ],
+   "base_rate": "In the 2025 debt-limit year, 0 of the 8 days with SOFR 15 basis points or more above IORB came while the limit was binding, all came after the refill began (R35B-11, R35B-12).",
+   "chain": [
+    {
+     "link": "The debt limit binds and the Treasury starts extraordinary measures by 30 April 2027 (builds on P28-01)",
+     "p": 88
+    },
+    {
+     "link": "Given that, the Treasury general account on the Fed's H.4.1 for Wednesday 26 May 2027 is at least 250 billion dollars below its level for Wednesday 27 January 2027",
+     "p": 65
+    },
+    {
+     "link": "Given that, bank reserves rise enough that SOFR averages below IORB over the business days of May 2027",
+     "p": 60
+    }
+   ],
+   "chain_product": 34.3,
+   "ending": "",
+   "original": {
+    "x_hits": 8,
+    "months": "2026-10: 1, 2026-11: 6, 2026-12: 1 (none states the claim on checking)",
+    "records": [
+     "R35B-05",
+     "R35B-11",
+     "R35B-12",
+     "R37A-20",
+     "R28-1",
+     "R35-6",
+     "t01_fed_implementation_note_2026-12-09.md"
+    ],
+    "gap_claim": "The December 2026 narrative framed the overnight market as a cash crunch, so I expect a consensus reader to put SOFR below IORB in May 2027 near 20 in 100. Mine is 40, a gap of 20, because in 2025 the squeeze came after the deal and none came during the drawdown. A SOFR futures market may price part of this. I did not look, so the court must check it."
+   }
+  },
+  {
+   "id": "P38-105",
+   "slot": 5,
+   "kind": "ending",
+   "event": "Ending A, the long squeeze: no break event happens in 2027 and the top of the Fed's target range on 31 December 2027 is 4.25% or higher. Here a break event is any of these, each between 1 January and 31 December 2027: (1) an FDIC-insured bank with total assets of 50 billion dollars or more at its last call report fails (it appears on the FDIC failed bank list), or gets FDIC assistance while open, or the FDIC, the Fed Board and the Treasury invoke the systemic risk exception for a bank or bank holding company with 50 billion dollars or more of assets, (2) the Fed Board announces a new lending facility or program under section 13(3) of the Federal Reserve Act (changes to an existing facility, the discount window and the standing repo facility do not count), (3) the Treasury does not pay principal or interest on a marketable Treasury security on its due date.",
+   "resolution_rule": "On 31 December 2027, check the FDIC failed bank list and FDIC press releases, the Fed Board's press releases on 13(3) facilities, and Treasury payment records for the break events. Then read the target range in force at the end of 31 December 2027 on the Fed's open market operations page. YES if no break event happened and the upper limit is 4.25% or more. Otherwise NO. Exactly one of P38-105, P38-106 and P38-107 is YES.",
+   "resolution_source_url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+   "date": "2027-12-31",
+   "driver": "decider",
+   "ladder_rung": "",
+   "calendar": [
+    "2027-01-27 FOMC decision",
+    "2027-03-17 FOMC decision",
+    "2027-04-28 FOMC decision",
+    "2027-06-09 FOMC decision",
+    "2027-07-28 FOMC decision",
+    "2027-09-15 FOMC decision",
+    "2027-10-27 FOMC decision",
+    "2027-12-08 FOMC decision",
+    "2027-10-01 start of fiscal year 2028, the funding deadline"
+   ],
+   "base_rate": "In 4 of the 7 US hiking cycles since 1984 the first cut came 7 months or more after the last hike (my count from public history), and 15 of the 19 years from 2008 to 2026 had no break event (my count).",
+   "chain": [],
+   "chain_product": null,
+   "ending": "A",
+   "original": null
+  },
+  {
+   "id": "P38-106",
+   "slot": 6,
+   "kind": "ending",
+   "event": "Ending B, the break: at least one break event happens in 2027. Here a break event is any of these, each between 1 January and 31 December 2027: (1) an FDIC-insured bank with total assets of 50 billion dollars or more at its last call report fails (it appears on the FDIC failed bank list), or gets FDIC assistance while open, or the FDIC, the Fed Board and the Treasury invoke the systemic risk exception for a bank or bank holding company with 50 billion dollars or more of assets, (2) the Fed Board announces a new lending facility or program under section 13(3) of the Federal Reserve Act (changes to an existing facility, the discount window and the standing repo facility do not count), (3) the Treasury does not pay principal or interest on a marketable Treasury security on its due date.",
+   "resolution_rule": "On 31 December 2027, check the FDIC failed bank list and FDIC press releases, the Fed Board's press releases on 13(3) facilities, and Treasury payment records. YES if at least one break event happened between 1 January and 31 December 2027. Otherwise NO. Exactly one of P38-105, P38-106 and P38-107 is YES.",
+   "resolution_source_url": "https://www.fdic.gov/bank-failures/failed-bank-list",
+   "date": "2027-12-31",
+   "driver": "decider",
+   "ladder_rung": "Ladder 1, rungs 5 and 6, and ladder 2, rung 7",
+   "calendar": [
+    "2027-02-28 usual end of the window for the Q4 2026 profile (judgment)",
+    "2027-05-31 usual end of the window for the Q1 2027 profile (judgment)",
+    "2027-10-01 start of fiscal year 2028, the funding deadline",
+    "2027-12-08 FOMC decision"
+   ],
+   "base_rate": "4 of the 19 years from 2008 to 2026 had a break event (2008, 2009, 2020, 2023, my count from public history), about 21 in 100, and 0 of 8 debt-limit episodes since 2011 ended in a missed Treasury payment.",
+   "chain": [],
+   "chain_product": null,
+   "ending": "B",
+   "original": null
+  },
+  {
+   "id": "P38-107",
+   "slot": 7,
+   "kind": "ending",
+   "event": "Ending C, the relief: no break event happens in 2027 and the top of the Fed's target range on 31 December 2027 is below 4.25%. Here a break event is any of these, each between 1 January and 31 December 2027: (1) an FDIC-insured bank with total assets of 50 billion dollars or more at its last call report fails (it appears on the FDIC failed bank list), or gets FDIC assistance while open, or the FDIC, the Fed Board and the Treasury invoke the systemic risk exception for a bank or bank holding company with 50 billion dollars or more of assets, (2) the Fed Board announces a new lending facility or program under section 13(3) of the Federal Reserve Act (changes to an existing facility, the discount window and the standing repo facility do not count), (3) the Treasury does not pay principal or interest on a marketable Treasury security on its due date.",
+   "resolution_rule": "On 31 December 2027, check the break events as for P38-105 and P38-106, then read the target range in force at the end of 31 December 2027 on the Fed's open market operations page. YES if no break event happened and the upper limit is under 4.25%. Otherwise NO. Exactly one of P38-105, P38-106 and P38-107 is YES.",
+   "resolution_source_url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+   "date": "2027-12-31",
+   "driver": "decider",
+   "ladder_rung": "",
+   "calendar": [
+    "2027-01-27 FOMC decision",
+    "2027-03-17 FOMC decision",
+    "2027-04-28 FOMC decision",
+    "2027-06-09 FOMC decision",
+    "2027-07-28 FOMC decision",
+    "2027-09-15 FOMC decision",
+    "2027-10-27 FOMC decision",
+    "2027-12-08 FOMC decision",
+    "2027-10-01 start of fiscal year 2028, the funding deadline"
+   ],
+   "base_rate": "In 3 of the 7 US hiking cycles since 1984 the first cut came within 5 months of the last hike (1984, 1989, 1995, my count from public history).",
+   "chain": [],
+   "chain_product": null,
+   "ending": "C",
+   "original": null
+  }
+ ],
+ "records": [
+  {
+   "file": "t01_fdic_qbp_q3_2026.md",
+   "origin": "FDIC (GovDelivery bulletin)",
+   "url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/4333b7d",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t01_protos_unrealized_losses_2026-12-01.md",
+   "origin": "Protos",
+   "url": "https://protos.com/us-banks-face-486-billion-in-unrealized-losses/",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t01_search_fdic_q3_2026.md",
+   "origin": "American Banker and Bloomberg Government (search titles)",
+   "url": "https://www.americanbanker.com/news/bank-earnings-dip-as-unrealized-losses-rise-by-48-in-q3",
+   "read": "2027-01-02",
+   "how": "search titles"
+  },
+  {
+   "file": "t01_insurancebusiness_tria_2026-12-09.md",
+   "origin": "Insurance Business (US)",
+   "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/congress-passes-tria-extension-more-than-a-year-before-expiry-600441.aspx",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t01_fed_capital_rules_2026-12-10.md",
+   "origin": "Federal Reserve Board, FDIC and OCC",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t01_search_capital_rules_2026-12.md",
+   "origin": "Bloomberg Government, The Paypers, National Mortgage News (search titles)",
+   "url": "https://news.bgov.com/banking-law/fed-to-finalize-big-bank-capital-changes-in-win-for-wall-street",
+   "read": "2027-01-02",
+   "how": "search titles"
+  },
+  {
+   "file": "t01_fed_implementation_note_2026-12-09.md",
+   "origin": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t01_fed_fomc_schedule_2027.md",
+   "origin": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250905a.htm",
+   "read": "2027-01-02",
+   "how": "reader"
+  }
+ ]
+}

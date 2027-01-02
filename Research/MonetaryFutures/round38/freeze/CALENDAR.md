@@ -15,7 +15,7 @@ Each item is a date written into a registered Desk question's calendar. Experts 
 
 - 2027-03-05: the Premier's work report and the budget at the National People's Congress (themes 13)
 - 2027-03-15: tax and coupon settlement date (themes none)
-- 2027-03-18: Bank of Japan decision (a rise priced at about 72 percent) (themes 1, 13)
+- 2027-03-18: Bank of Japan decision (themes 1, 13)
 - 2027-03-31: quarter end (themes none)
 - 2027-03-31: end of window (themes none)
 

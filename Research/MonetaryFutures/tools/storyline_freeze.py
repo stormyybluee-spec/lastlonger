@@ -30,7 +30,8 @@ T = json.loads((root / "engine/storyline_themes.json").read_text(encoding="utf-8
 ODDS = re.compile(r"\b\d{1,3} in 100\b|\bodds\b|\bchance\b|\bchances\b|\bprobabilit|\bDesk (gives|puts|sets|rates|keeps|moves|cuts|raises)\b|"
                   r"\bKalshi\b|\bPolymarket\b|\bprediction market|\bmarkets? (price|prices|priced|put|gave|give)\b|\bbet\b|\bbetting\b|"
                   r"\blikely \(\d|\b\d{1,2} ?(percent|%) (likely|chance)|\bS[1-4] (at|to|from) \d|\bforecast record\b|\bBrier\b|"
-                  r"\bDesk (says|said|thinks|expects|estimates|put|gave)\b|\bP\d{1,2}-\d{2,4}\b|\bscenario odds\b", re.I)
+                  r"\bDesk (says|said|thinks|expects|estimates|put|gave)\b|\bP\d{1,2}-\d{2,4}\b|\bscenario odds\b|"
+                  r"\bpriced (at|in at|for) (about |around |roughly )?\d|\b\d{1,3} ?(percent|%) (priced|implied)\b", re.I)
 
 
 def rx(words):
@@ -145,7 +146,10 @@ for f in sorted(root.glob("round*/prereg.json")):
             mm = re.match(r"\s*(\d{4}-\d\d-\d\d)\s+(.+)", str(c))
             if mm and FREEZE < mm.group(1) <= "2027-12-31":
                 key = (mm.group(1), " ".join(mm.group(2).lower().split()))
-                cal.setdefault(key, {"date": mm.group(1), "what": mm.group(2).strip(), "from": []})["from"].append(p["id"])
+                what = re.sub(r"\s*\([^)]*\)", lambda g: "" if ODDS.search(g.group(0)) else g.group(0), mm.group(2).strip())
+                if ODDS.search(what):
+                    what = re.split(r"[,(]", what)[0].strip()
+                cal.setdefault(key, {"date": mm.group(1), "what": what, "from": []})["from"].append(p["id"])
 
 # ---------- Landscape paragraphs
 land = []

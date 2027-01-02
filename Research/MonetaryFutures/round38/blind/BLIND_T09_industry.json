@@ -1,0 +1,350 @@
+{
+ "made": "2027-01-02",
+ "by": "theme expert T09, Round 38",
+ "items": [
+  {
+   "id": "P38-901",
+   "p": 60,
+   "comparison_class": "Large US Section 301 cases with the 12-month legal clock since 2017: China 2018, France 2020 and six digital taxes 2021 (3 cases)",
+   "base_rate": "USTR met the clock in 3 of 3 cases. Duties went into force at once in 1 of 3 and were suspended for talks in 2 of 3 (Desk memory, not re-read). Base for duties not suspended: about 33.",
+   "distribution": {
+    "central": "14 of 14 economies if a final notice comes by 31 March 2027, 0 if none comes",
+    "spread": "Suspensions for deal partners could cut the count to 9 or fewer, since the EU, Japan, Korea, Switzerland and Taiwan are 5 of the 14",
+    "threshold": "10 or more of the 14 economies with duties not suspended",
+    "chance": 60,
+    "method": "P(a final notice by 31 March) 77 = P(a decision by the 11 March deadline) 85 x P(published by 31 March, given a decision) 90. P(duties not suspended for 10 or more, given a notice) 78. 77 x 78 / 100 = 60."
+   },
+   "adjustments": [
+    {
+     "why": "This action rebuilds a wall that lost its legal basis on 20 February 2026, and the proposed rates match the deal rates partners accepted in 2025, so the pull to impose at once is much stronger than in the digital tax cases",
+     "factor": 1.8
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "USTR decides by 11 March but suspends duties for deal partners, leaving fewer than 10",
+     "chance": 18
+    },
+    {
+     "path": "The final notice slips past 31 March 2027",
+     "chance": 17
+    },
+    {
+     "path": "USTR closes or narrows the probes after deals",
+     "chance": 5
+    }
+   ],
+   "against": "USTR suspended duties for talks in 2 of the 3 past cases the Desk recalls, and 5 of the 14 are deal partners who may ask for the same.",
+   "moves_it": [
+    {
+     "what": "Hearings that run long, or new deals announced with partners",
+     "when": "2027-01-25"
+    },
+    {
+     "what": "USTR's final notices, or a statement that decisions are delayed",
+     "when": "2027-03-11"
+    }
+   ],
+   "sources": [
+    "https://ustr.gov/trade-topics/enforcement/section-301-investigations/section-301-structural-excess-capacity-and-production-manufacturing-sectors",
+    "https://www.thompsonhinesmartrade.com/2026/12/ustr-issues-section-301-determinations-and-proposed-actions-against-14-economies-for-structural-excess-capacity-and-production-in-manufacturing-sectors/",
+    "https://www.law.cornell.edu/uscode/text/19/2414"
+   ],
+   "exposure": "Seen by accident, not on this question: in round38/freeze/CALENDAR.md a market figure of about 72 percent for a Bank of Japan rise on 18 March 2027, and in round38/DOTS_R38.md the Desk numbers 12 for P35-12 and about 27 for P35-18. No market price or Desk number on this question was seen. A text search of the round32 folder for the export figure of R32-1 listed round32/prereg.json by file name only. Its content was not shown and no number from it was seen."
+  },
+  {
+   "id": "P38-902",
+   "p": 72,
+   "comparison_class": "Change on a year earlier in China's crude steel output, NBS, by year and for January to November",
+   "base_rate": "Lower in 4 of the 5 years from 2021 to 2025 (Desk memory, not re-read), and down 3.1% in January to November 2026 with November down 2.9% (NBS, 15 December 2026). Base: about 80.",
+   "distribution": {
+    "central": "-2.0% change on a year earlier for January to May 2027",
+    "spread": "3.0 points, one standard deviation",
+    "threshold": "below 0%",
+    "chance": 75,
+    "method": "Normal with mean -2.0 and standard deviation 3.0. P(change below 0) = P(Z below 0.67) = 75. Then times 0.96 for the chance that Beijing lets mills produce more as prices and profits rise: 75 x 0.96 = 72."
+   },
+   "adjustments": [
+    {
+     "why": "Factory-gate prices up 5.3% (R32B-11) and profits up 16.0% (R32B-21) give mills a reason to produce more if the caps loosen",
+     "factor": 0.96
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "A stimulus at the People's Congress in March lifts building and steel demand",
+     "chance": 12
+    },
+    {
+     "path": "The caps are eased as margins recover",
+     "chance": 10
+    },
+    {
+     "path": "A low base in January to May 2026 makes a flat year show growth",
+     "chance": 6
+    }
+   ],
+   "against": "Steel margins are the best in years, prices are rising, and demand from machines, ships and power grids is strong, so mills may push output if Beijing eases.",
+   "moves_it": [
+    {
+     "what": "Steel output targets or policy in the government work report",
+     "when": "2027-03-05"
+    },
+    {
+     "what": "NBS output for January and February 2027",
+     "when": "2027-03-16"
+    }
+   ],
+   "sources": [
+    "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202612/t20261215_1966083.html",
+    "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html"
+   ],
+   "exposure": "Seen by accident, not on this question: in round38/freeze/CALENDAR.md a market figure of about 72 percent for a Bank of Japan rise on 18 March 2027, and in round38/DOTS_R38.md the Desk numbers 12 for P35-12 and about 27 for P35-18. No market price or Desk number on this question was seen. A text search of the round32 folder for the export figure of R32-1 listed round32/prereg.json by file name only. Its content was not shown and no number from it was seen."
+  },
+  {
+   "id": "P38-903",
+   "p": 12,
+   "comparison_class": "New Chinese mineral item export controls per stretch of time, in open fights and in truces, December 2023 to December 2026",
+   "base_rate": "About 6 new item controls in the 23 months of open fights (December 2023 to October 2025) and 0 in the 14 months of truce (November 2025 to December 2026), Desk memory for 2023 to 2025 and records for 2026. Base for 6 months of truce: about 8 (judgment).",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "USTR's final Section 301 action, with China among the 14 and a higher rate of up to 40% on offer, falls inside the window",
+     "factor": 1.5
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "USTR sets China's duty at the higher rate and China answers with minerals",
+     "chance": 4
+    },
+    {
+     "path": "A new US chip export rule or new listings of Chinese firms, and China answers with minerals",
+     "chance": 5
+    },
+    {
+     "path": "China adds a control for all buyers for its own supply reasons",
+     "chance": 2
+    },
+    {
+     "path": "A US Section 232 duty on Chinese machines before July",
+     "chance": 1
+    }
+   ],
+   "against": "China escalated in bursts several times during the fights of 2024 and 2025, and a US chip law or a 40% duty could restart that within weeks.",
+   "moves_it": [
+    {
+     "what": "USTR's final rate for China",
+     "when": "2027-03-11"
+    },
+    {
+     "what": "Any new US chip export rule or firm listing",
+     "when": "2027-06-30"
+    }
+   ],
+   "sources": [
+    "https://m.thepaper.cn/newsDetail_forward_34776819",
+    "https://cms.law/en/int/legal-updates/china-expands-reporting-regime-for-export-control-and-adds-14-eu-entities-to-control-list",
+    "https://cna.com.tw/news/acn/202611090261.aspx"
+   ],
+   "exposure": "Seen by accident, not on this question: in round38/freeze/CALENDAR.md a market figure of about 72 percent for a Bank of Japan rise on 18 March 2027, and in round38/DOTS_R38.md the Desk numbers 12 for P35-12 and about 27 for P35-18. No market price or Desk number on this question was seen. A text search of the round32 folder for the export figure of R32-1 listed round32/prereg.json by file name only. Its content was not shown and no number from it was seen."
+  },
+  {
+   "id": "P38-904",
+   "p": 72,
+   "comparison_class": "Section 232 cases where a President found a threat but chose talks first (cars 2019, titanium sponge 2020), weighed against this administration's named Section 232 targets in 2025 and 2026",
+   "base_rate": "0 of 2 talks-first cases became duties within a year. 5 of 7 targets of this administration became duties. Weighted toward the talks-first class: about 30 for a duty, so about 70 for no duty. The chain in the calls file gives 59.5 on its main path, and paths outside it (talks fail but no duty follows) add about 12.",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "The June 2026 cuts on equipment duties and the copper stall of September 2026 show a price motive that runs against a machine duty",
+     "factor": 1.05
+    },
+    {
+     "why": "The China arrangement ends on 10 July 2027, which leaves a path to a duty on Chinese machines",
+     "factor": 0.98
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "Talks fail at the 180-day mark and the President sets a duty on one or more countries",
+     "chance": 14
+    },
+    {
+     "path": "A duty of about 15% is set for deal partners inside new deals",
+     "chance": 8
+    },
+    {
+     "path": "A break with China after 10 July 2027 brings a duty on Chinese machines",
+     "chance": 6
+    }
+   ],
+   "against": "This administration turned 5 of its 7 named Section 232 targets into duties within about a year, and it stated the machine finding as a threat to national security.",
+   "moves_it": [
+    {
+     "what": "The update on talks due 180 days after 28 October 2026",
+     "when": "2027-04-26"
+    },
+    {
+     "what": "The China arrangement ends or is extended",
+     "when": "2027-07-10"
+    },
+    {
+     "what": "Whether the equipment reliefs are extended",
+     "when": "2027-12-31"
+    }
+   ],
+   "sources": [
+    "https://www.whitehouse.gov/presidential-actions/2026/10/adjusting-imports-of-robotics-industrial-machinery-and-their-parts-and-components-into-the-united-states/",
+    "https://www.whitehouse.gov/fact-sheets/2026/06/fact-sheet-president-donald-j-trump-updates-tariffs-on-steel-aluminum-and-copper-imports/",
+    "https://www.kitco.com/news/off-the-wire/2026-09-10/white-house-copper-tariff-plan-stalls-amid-affordability-concerns",
+    "https://www.census.gov/construction/c30/pdf/totsa.pdf"
+   ],
+   "exposure": "Seen by accident, not on this question: in round38/freeze/CALENDAR.md a market figure of about 72 percent for a Bank of Japan rise on 18 March 2027, and in round38/DOTS_R38.md the Desk numbers 12 for P35-12 and about 27 for P35-18. No market price or Desk number on this question was seen. A text search of the round32 folder for the export figure of R32-1 listed round32/prereg.json by file name only. Its content was not shown and no number from it was seen."
+  },
+  {
+   "id": "P38-905",
+   "p": 58,
+   "comparison_class": "Years of China's dollar exports from 2000 to 2026, and the life of past US Section 301 duties",
+   "base_rate": "China's dollar exports rose in 23 of 27 years, about 85 (Desk memory, 2026 from R32-1). The 2018 Section 301 duties on China stayed in effect every year since (Desk memory).",
+   "distribution": {
+    "central": "F1: 12 to 14 economies with duties in effect. F2: January to November 2027 exports about 6% above 2026 in dollars",
+    "spread": "F2: 7 points, one standard deviation",
+    "threshold": "F1: 10 or more of the 14. F2: above 0%",
+    "chance": 58,
+    "method": "P(F1) 74 = P(a final action in 2027) 85 x P(in effect for 10 or more on 31 December 2027, given an action) 87 / 100. P(F2) from a normal with mean 6 and standard deviation 7: P(above 0) = 80, less 1 given F1 = 79. A = 74 x 79 / 100 = 58.5, shown as 58."
+   },
+   "adjustments": [
+    {
+     "why": "The F2 base rate of 85 is cut for the high base after the 2026 boom and for new US duties",
+     "factor": 0.93
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "Ending C: duties suspended or delayed for most of the 14",
+     "chance": 26
+    },
+    {
+     "path": "Ending B: China's dollar exports fall",
+     "chance": 16
+    }
+   ],
+   "against": "USTR may suspend duties for deal partners as it did in 2021, and China's 2026 boom may turn if AI spending slows.",
+   "moves_it": [
+    {
+     "what": "China's customs data for January and February 2027",
+     "when": "2027-03-07"
+    },
+    {
+     "what": "USTR's final notices",
+     "when": "2027-03-11"
+    },
+    {
+     "what": "The China arrangement ends or is extended",
+     "when": "2027-07-10"
+    }
+   ],
+   "sources": [
+    "https://ustr.gov/trade-topics/enforcement/section-301-investigations/section-301-structural-excess-capacity-and-production-manufacturing-sectors",
+    "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html",
+    "https://www.thompsonhinesmartrade.com/2026/12/ustr-issues-section-301-determinations-and-proposed-actions-against-14-economies-for-structural-excess-capacity-and-production-in-manufacturing-sectors/"
+   ],
+   "exposure": "Seen by accident, not on this question: in round38/freeze/CALENDAR.md a market figure of about 72 percent for a Bank of Japan rise on 18 March 2027, and in round38/DOTS_R38.md the Desk numbers 12 for P35-12 and about 27 for P35-18. No market price or Desk number on this question was seen. A text search of the round32 folder for the export figure of R32-1 listed round32/prereg.json by file name only. Its content was not shown and no number from it was seen."
+  },
+  {
+   "id": "P38-906",
+   "p": 16,
+   "comparison_class": "Years of China's dollar exports from 2000 to 2026, and the life of past US Section 301 duties",
+   "base_rate": "China's dollar exports fell in 4 of 27 years, about 15 (Desk memory, 2026 from R32-1).",
+   "distribution": {
+    "central": "F1: 12 to 14 economies with duties in effect. F2: January to November 2027 exports about 6% above 2026 in dollars",
+    "spread": "F2: 7 points, one standard deviation",
+    "threshold": "F1: 10 or more of the 14. F2: 0% or below",
+    "chance": 16,
+    "method": "P(F1) 74 = P(a final action in 2027) 85 x P(in effect for 10 or more on 31 December 2027, given an action) 87 / 100. P(F2 no, given F1) 21. B = 74 x 21 / 100 = 15.5, shown as 16."
+   },
+   "adjustments": [
+    {
+     "why": "The base rate of 15 for a fall is raised for the high base after the 2026 boom and for new US duties",
+     "factor": 1.4
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "A cut in AI spending lowers demand for Chinese electronics and machines",
+     "chance": 7
+    },
+    {
+     "path": "A wider slowdown from the oil shock",
+     "chance": 5
+    },
+    {
+     "path": "US and partner duties bite while the yuan falls sharply",
+     "chance": 4
+    }
+   ],
+   "against": "China's exports ended 2026 growing faster than their average for the year (23.4% in November against 18.1% for January to November, in yuan, R32-1), so a flat monthly pace in 2027 would likely keep January to November above 2026.",
+   "moves_it": [
+    {
+     "what": "China's customs data for January and February 2027",
+     "when": "2027-03-07"
+    },
+    {
+     "what": "USTR's final notices",
+     "when": "2027-03-11"
+    },
+    {
+     "what": "The China arrangement ends or is extended",
+     "when": "2027-07-10"
+    }
+   ],
+   "sources": [
+    "https://ustr.gov/trade-topics/enforcement/section-301-investigations/section-301-structural-excess-capacity-and-production-manufacturing-sectors",
+    "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html"
+   ],
+   "exposure": "Seen by accident, not on this question: in round38/freeze/CALENDAR.md a market figure of about 72 percent for a Bank of Japan rise on 18 March 2027, and in round38/DOTS_R38.md the Desk numbers 12 for P35-12 and about 27 for P35-18. No market price or Desk number on this question was seen. A text search of the round32 folder for the export figure of R32-1 listed round32/prereg.json by file name only. Its content was not shown and no number from it was seen."
+  },
+  {
+   "id": "P38-907",
+   "p": 26,
+   "comparison_class": "Large US Section 301 cases since 2017, and whether their duties were in effect a year after the decision",
+   "base_rate": "Duties from the 2018 China case were in effect a year later. Duties in the 2020 and 2021 digital tax cases were never collected, as talks ended them (Desk memory, not re-read). No duties a year later in 2 of 3, about 67.",
+   "distribution": {
+    "central": "12 to 14 economies with duties in effect",
+    "spread": "0 if USTR suspends all, 9 or fewer if deal partners are spared",
+    "threshold": "fewer than 10 of the 14",
+    "chance": 26,
+    "method": "C = 100 - P(F1) = 100 - 74 = 26. P(F1) 74 = P(a final action in 2027) 85 x P(in effect for 10 or more on 31 December 2027, given an action) 87 / 100."
+   },
+   "adjustments": [
+    {
+     "why": "The base of about 67 is cut hard because this action rebuilds revenue and leverage lost in February 2026, and partners already accepted these rates in 2025",
+     "factor": 0.39
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "USTR puts duties on 10 or more of the 14 and keeps them all year",
+     "chance": 74
+    }
+   ],
+   "against": "USTR suspended duties for talks in 2 of the 3 past cases, and deals with 5 partners could spare them.",
+   "moves_it": [
+    {
+     "what": "USTR's final notices",
+     "when": "2027-03-11"
+    },
+    {
+     "what": "Any court order to stop collection",
+     "when": "2027-12-31"
+    }
+   ],
+   "sources": [
+    "https://ustr.gov/trade-topics/enforcement/section-301-investigations/section-301-structural-excess-capacity-and-production-manufacturing-sectors",
+    "https://www.thompsonhinesmartrade.com/2026/12/ustr-issues-section-301-determinations-and-proposed-actions-against-14-economies-for-structural-excess-capacity-and-production-in-manufacturing-sectors/"
+   ],
+   "exposure": "Seen by accident, not on this question: in round38/freeze/CALENDAR.md a market figure of about 72 percent for a Bank of Japan rise on 18 March 2027, and in round38/DOTS_R38.md the Desk numbers 12 for P35-12 and about 27 for P35-18. No market price or Desk number on this question was seen. A text search of the round32 folder for the export figure of R32-1 listed round32/prereg.json by file name only. Its content was not shown and no number from it was seen."
+  }
+ ]
+}

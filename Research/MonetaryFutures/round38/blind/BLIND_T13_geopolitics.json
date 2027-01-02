@@ -1,0 +1,274 @@
+{
+  "made": "2027-01-02",
+  "by": "theme expert T13, Round 38",
+  "items": [
+    {
+      "id": "P38-1301",
+      "p": 55,
+      "comparison_class": "Joint war powers resolutions in a Congress where the President's opponents control one or both chambers (the 116th Congress, 2019 and 2020)",
+      "base_rate": "1 of 2 passed both chambers within 87 days of a session's start (Iran 2020 on day 68, Yemen 2019 on day 91), and 2 of 2 passed both chambers within the session. About 50 in 100.",
+      "distribution": null,
+      "adjustments": [
+        {
+          "why": "Democrats control both chambers from 3 January 2027, a new strike on Cuba came on 28 December 2026, and Democrats vowed on 29 December to move fast. War powers votes are privileged after 10 days",
+          "factor": 1.3
+        },
+        {
+          "why": "The Iran war was called effectively over in November 2026 and the Cuba strike was one raid, so the push may fade, and the budget fight before 19 March competes for floor time",
+          "factor": 0.85
+        }
+      ],
+      "against": "The two chambers may pass different texts, or leaders may choose a funding limit in the March budget instead of a war powers vote. A narrow Senate majority could lose a few votes on Cuba.",
+      "moves_it": [
+        {
+          "what": "A joint resolution on Cuba or Iran filed in the Senate in the first days of the new Congress",
+          "when": "2027-01-03 to 2027-01-10"
+        },
+        {
+          "what": "A Senate vote once the resolution can be called up, 10 days after filing",
+          "when": "late January 2027"
+        },
+        {
+          "what": "The budget deal before funding ends",
+          "when": "2027-03-19"
+        }
+      ],
+      "sources": [
+        "https://www.congress.gov/",
+        "https://aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans",
+        "https://www.kaine.senate.gov/press-releases/kaine-schiff-and-gallego-introduce-war-powers-resolution-for-cuba",
+        "https://www.hawaiinewsnow.com/2026/12/29/democrats-vow-quickly-restrain-trump-cuba-once-they-take-power-congress/",
+        "https://www.appropriations.senate.gov/imo/media/doc/further_continuing_appropriations_act_2027_section_by_section.pdf"
+      ],
+      "exposure": "Seen by accident while reading the pack and Desk files, not used: a Desk number of 7 percent for the registered question P23-03 (card R23-17), Desk confidence numbers 65, 70 and 55 on card R23-16, a note that a prediction market settled a question on the truce extension (claim R32C-10, no price shown), a market-implied number of about 72 percent for the Bank of Japan decision of 18 March 2027 in the calendar, and Desk numbers of 12 and 27 percent for P35-12 and P35-18 in the dot-finder file. Prediction-market rows in the headline digest and timeline were hidden and not viewed. A Foreign Policy page (address dated 29 December 2026) mentioned an event of 1 January 2027 and was not used. None of these bears on this call."
+    },
+    {
+      "id": "P38-1302",
+      "p": 40,
+      "comparison_class": "US strikes on Iranian land during the ceasefire period, 7 April to 31 December 2026",
+      "base_rate": "1 known strike (2 November 2026, near Qeshm Island) in 268 days, so about 49 in 100 for a window of 181 days at the same rate.",
+      "distribution": null,
+      "adjustments": [
+        {
+          "why": "Talks go on through Qatar and Pakistan, and the President said in November 2026 that a settlement could happen",
+          "factor": 0.88
+        },
+        {
+          "why": "The new Congress and the midterm loss, which the President and the Vice President tied to the war and energy prices, raise the political cost of strikes",
+          "factor": 0.85
+        },
+        {
+          "why": "Attacks on shipping go on (22 vessels struck in December 2026) and a task force created on 7 November 2026 targets smuggling networks",
+          "factor": 1.1
+        }
+      ],
+      "against": "Iran's leaders may avoid attacks on US forces to protect the talks, and US action may stay at sea, which does not count.",
+      "moves_it": [
+        {
+          "what": "An Iranian attack on a US ship or aircraft",
+          "when": "any time from January to June 2027"
+        },
+        {
+          "what": "A deal through the Doha or Islamabad channel",
+          "when": "first half of 2027"
+        },
+        {
+          "what": "A budget limit on funds for hostilities with Iran",
+          "when": "2027-03-19"
+        }
+      ],
+      "sources": [
+        "https://www.centcom.mil/MEDIA/PRESS-RELEASES/",
+        "https://www.business-standard.com/world-news/trump-says-iran-war-is-effectively-over-how-the-conflict-unfolded-126111000144_1.html",
+        "https://www.dawn.com/news/2041754",
+        "https://www.ukmto.org/partner-products/jmic-products"
+      ],
+      "exposure": "Seen by accident while reading the pack and Desk files, not used: a Desk number of 7 percent for the registered question P23-03 (card R23-17), Desk confidence numbers 65, 70 and 55 on card R23-16, a note that a prediction market settled a question on the truce extension (claim R32C-10, no price shown), a market-implied number of about 72 percent for the Bank of Japan decision of 18 March 2027 in the calendar, and Desk numbers of 12 and 27 percent for P35-12 and P35-18 in the dot-finder file. Prediction-market rows in the headline digest and timeline were hidden and not viewed. A Foreign Policy page (address dated 29 December 2026) mentioned an event of 1 January 2027 and was not used. None of these bears on this call."
+    },
+    {
+      "id": "P38-1303",
+      "p": 30,
+      "comparison_class": "A second US strike on a state within 6 months of a first, mixing one-off punitive strikes and campaigns",
+      "base_rate": "0 of 3 one-off strikes since 2017 (Syria 2017, Syria 2018, Iran 2025) had a second within 6 months. Inside the Venezuela campaign of 2025 strikes came nearly every week. A mix of 60 in 100 one-off at 8 and 40 in 100 campaign at 65 gives about 31.",
+      "distribution": null,
+      "adjustments": [
+        {
+          "why": "Democrats in Congress vowed to restrain action on Cuba and may use the budget",
+          "factor": 0.97
+        }
+      ],
+      "against": "The strike may have been a single signal before the new Congress, as the one-off strikes on Syria in 2017 and 2018 were. Cuba's travel advisory went to Level 3, not Level 4.",
+      "moves_it": [
+        {
+          "what": "Statements naming Cuba's government as a target, or a Level 4 travel advisory",
+          "when": "January to June 2027"
+        },
+        {
+          "what": "More US forces at Guantanamo Bay or in the Florida Straits",
+          "when": "January to June 2027"
+        },
+        {
+          "what": "A war powers or budget vote on Cuba",
+          "when": "2027-01-03 to 2027-03-31"
+        }
+      ],
+      "sources": [
+        "https://www.defense.gov/News/Releases/",
+        "https://www.wlrn.org/light/americas/2026-12-28/live-updates-cuba-us-strikes-drones-trump-havana",
+        "https://travel.state.gov/traveladvisories/advisory/",
+        "https://www.hawaiinewsnow.com/2026/12/29/democrats-vow-quickly-restrain-trump-cuba-once-they-take-power-congress/",
+        "https://www.npr.org/2025/09/02/nx-s1-5525984/venezuela-trump-drugs-caribbean"
+      ],
+      "exposure": "Seen by accident while reading the pack and Desk files, not used: a Desk number of 7 percent for the registered question P23-03 (card R23-17), Desk confidence numbers 65, 70 and 55 on card R23-16, a note that a prediction market settled a question on the truce extension (claim R32C-10, no price shown), a market-implied number of about 72 percent for the Bank of Japan decision of 18 March 2027 in the calendar, and Desk numbers of 12 and 27 percent for P35-12 and P35-18 in the dot-finder file. Prediction-market rows in the headline digest and timeline were hidden and not viewed. A Foreign Policy page (address dated 29 December 2026) mentioned an event of 1 January 2027 and was not used. None of these bears on this call."
+    },
+    {
+      "id": "P38-1304",
+      "p": 48,
+      "comparison_class": "Calendar years 2022 to 2026, with or without a code-named or zone-declared PLA joint exercise around Taiwan",
+      "base_rate": "4 of 5 years had one (none found in 2026), so about 20 in 100 for a year with none.",
+      "distribution": null,
+      "adjustments": [
+        {
+          "why": "Detente: four leader meetings in 2026, the truce extended to 10 July 2027, three Chinese firms taken off the 1260H list, and a Party Congress year in Beijing, so the triggers of past drills are rarer",
+          "factor": 1.6
+        },
+        {
+          "why": "The 2026 pattern: no named exercise found in three searches, PLA aircraft near Taiwan down 52% from January to August, no 2026 US arms sale found",
+          "factor": 1.5
+        }
+      ],
+      "against": "Every year from 2022 to 2025 had a named drill. A US arms package or a transit by Taiwan's President can come at any time, and the PLA's 100th anniversary on 1 August 2027 could bring a show of force. The reading of 2026 rests on searches, not on a full list.",
+      "moves_it": [
+        {
+          "what": "A US arms sale to Taiwan notified by DSCA",
+          "when": "any time in 2027"
+        },
+        {
+          "what": "A transit by Taiwan's President through the US",
+          "when": "any time in 2027"
+        },
+        {
+          "what": "The China and US truce date",
+          "when": "2027-07-10"
+        },
+        {
+          "what": "The PLA's 100th anniversary",
+          "when": "2027-08-01"
+        }
+      ],
+      "sources": [
+        "http://eng.mod.gov.cn/",
+        "https://www.mnd.gov.tw/",
+        "https://www.globalmilitary.net/news/pla-air-activity-around-taiwan-halved-in-2026/",
+        "https://m.thepaper.cn/newsDetail_forward_34776819",
+        "https://www.dawn.com/news/1963903",
+        "https://www.dsca.mil/Press-Media/Major-Arms-Sales"
+      ],
+      "exposure": "Seen by accident while reading the pack and Desk files, not used: a Desk number of 7 percent for the registered question P23-03 (card R23-17), Desk confidence numbers 65, 70 and 55 on card R23-16, a note that a prediction market settled a question on the truce extension (claim R32C-10, no price shown), a market-implied number of about 72 percent for the Bank of Japan decision of 18 March 2027 in the calendar, and Desk numbers of 12 and 27 percent for P35-12 and P35-18 in the dot-finder file. Prediction-market rows in the headline digest and timeline were hidden and not viewed. A Foreign Policy page (address dated 29 December 2026) mentioned an event of 1 January 2027 and was not used. None of these bears on this call."
+    },
+    {
+      "id": "P38-1305",
+      "p": 48,
+      "comparison_class": "Joint outcomes over 12 months of the US and China truce (4 of 4 deadlines met) and the US blockade of Iran (0 of 1 lifts held)",
+      "base_rate": "Truce about 90 in 100 per deadline, so about 83 in 100 in force at the end of 2027. Blockade in force on about 233 to 236 of the 262 days in 2026. A = 83 x 58 = 48.",
+      "distribution": null,
+      "adjustments": [],
+      "against": "A uranium deal could come early and hold, which turns A into B. A chip law or tariff fight could end the truce, which turns A into C.",
+      "moves_it": [
+        {
+          "what": "Section 301 hearings",
+          "when": "2027-01-25"
+        },
+        {
+          "what": "The China and US truce date",
+          "when": "2027-07-10"
+        },
+        {
+          "what": "IAEA Board meetings",
+          "when": "March, June, September and November 2027"
+        }
+      ],
+      "sources": [
+        "https://www.ukmto.org/partner-products/jmic-products",
+        "https://www.mofcom.gov.cn/",
+        "https://m.thepaper.cn/newsDetail_forward_34776819",
+        "https://www.centcom.mil/MEDIA/PRESS-RELEASES/"
+      ],
+      "exposure": "Seen by accident while reading the pack and Desk files, not used: a Desk number of 7 percent for the registered question P23-03 (card R23-17), Desk confidence numbers 65, 70 and 55 on card R23-16, a note that a prediction market settled a question on the truce extension (claim R32C-10, no price shown), a market-implied number of about 72 percent for the Bank of Japan decision of 18 March 2027 in the calendar, and Desk numbers of 12 and 27 percent for P35-12 and P35-18 in the dot-finder file. Prediction-market rows in the headline digest and timeline were hidden and not viewed. A Foreign Policy page (address dated 29 December 2026) mentioned an event of 1 January 2027 and was not used. None of these bears on this call."
+    },
+    {
+      "id": "P38-1306",
+      "p": 35,
+      "comparison_class": "Same tree as P38-1305: the truce holds and a blockade lift holds to the end of the year",
+      "base_rate": "Truce about 83 in 100 in force at the end of 2027. A blockade lift that holds given the truce holds, about 42 in 100 (judgment: 0 of 1 lifts held, three near deals in 2026, strong pressure from energy prices and the new Congress). B = 83 x 42 = 35.",
+      "distribution": null,
+      "adjustments": [],
+      "against": "The June 2026 lift lasted 24 days before US ships were attacked, and Iran's offer of September 2026 left the uranium out.",
+      "moves_it": [
+        {
+          "what": "Renewed IAEA access to Iran's uranium",
+          "when": "2027"
+        },
+        {
+          "what": "A signed US and Iran text",
+          "when": "2027"
+        },
+        {
+          "what": "US-facilitated Hormuz transits climbing toward about 138 a day in JMIC updates",
+          "when": "weekly in 2027"
+        }
+      ],
+      "sources": [
+        "https://www.ukmto.org/partner-products/jmic-products",
+        "https://www.mofcom.gov.cn/",
+        "https://www.dawn.com/news/2041754",
+        "https://www.iranwatch.org/sites/default/files/iaea-gov-2026-63.pdf"
+      ],
+      "exposure": "Seen by accident while reading the pack and Desk files, not used: a Desk number of 7 percent for the registered question P23-03 (card R23-17), Desk confidence numbers 65, 70 and 55 on card R23-16, a note that a prediction market settled a question on the truce extension (claim R32C-10, no price shown), a market-implied number of about 72 percent for the Bank of Japan decision of 18 March 2027 in the calendar, and Desk numbers of 12 and 27 percent for P35-12 and P35-18 in the dot-finder file. Prediction-market rows in the headline digest and timeline were hidden and not viewed. A Foreign Policy page (address dated 29 December 2026) mentioned an event of 1 January 2027 and was not used. None of these bears on this call."
+    },
+    {
+      "id": "P38-1307",
+      "p": 17,
+      "comparison_class": "Breaks of the US and China truce at a deadline since May 2025",
+      "base_rate": "0 of 4 deadlines ended in a lapse. One near break, in October 2025, was mended in 21 days. About 10 in 100 per deadline (judgment), so about 17 in 100 for 2027.",
+      "distribution": null,
+      "adjustments": [],
+      "failure_paths": [
+        {
+          "path": "The arrangement is extended at or before 10 July 2027 to 31 December 2027 or later",
+          "chance": 70
+        },
+        {
+          "path": "A signed trade agreement replaces it",
+          "chance": 8
+        },
+        {
+          "path": "A short lapse is mended by 31 December 2027",
+          "chance": 5
+        }
+      ],
+      "against": "Both sides extended the truce at every deadline since May 2025, and China keeps its replies easy to reverse.",
+      "moves_it": [
+        {
+          "what": "China's reply to the chip export law",
+          "when": "January 2027"
+        },
+        {
+          "what": "Final Section 301 rates for China",
+          "when": "after 2027-01-25"
+        },
+        {
+          "what": "The China and US truce date",
+          "when": "2027-07-10"
+        }
+      ],
+      "sources": [
+        "https://www.mofcom.gov.cn/",
+        "https://m.thepaper.cn/newsDetail_forward_34776819",
+        "https://aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+        "https://www.hklaw.com/en/insights/publications/2026/11/ustr-proposes-tariffs-following-14-section-301"
+      ],
+      "exposure": "Seen by accident while reading the pack and Desk files, not used: a Desk number of 7 percent for the registered question P23-03 (card R23-17), Desk confidence numbers 65, 70 and 55 on card R23-16, a note that a prediction market settled a question on the truce extension (claim R32C-10, no price shown), a market-implied number of about 72 percent for the Bank of Japan decision of 18 March 2027 in the calendar, and Desk numbers of 12 and 27 percent for P35-12 and P35-18 in the dot-finder file. Prediction-market rows in the headline digest and timeline were hidden and not viewed. A Foreign Policy page (address dated 29 December 2026) mentioned an event of 1 January 2027 and was not used. None of these bears on this call."
+    }
+  ]
+}

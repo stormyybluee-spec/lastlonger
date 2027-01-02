@@ -1,0 +1,353 @@
+{
+  "theme": 13,
+  "calls": [
+    {
+      "id": "P38-1301",
+      "slot": 1,
+      "kind": "waypoint",
+      "event": "Between 3 January and 31 March 2027, the House and the Senate of the 120th Congress both pass the same joint resolution invoking the War Powers Resolution to remove US forces from, or bar them from, hostilities against Iran, Cuba or Venezuela.",
+      "resolution_rule": "YES if congress.gov shows one H.J.Res. or S.J.Res. of the 120th Congress that directs the removal of US armed forces from hostilities against Iran, Cuba or Venezuela, or bars such hostilities, with a House passage vote and a Senate passage vote both dated from 3 January to 31 March 2027. A veto or a signature does not matter. Concurrent resolutions, simple resolutions, amendments to other bills and a vote in one chamber only do not count. NO otherwise.",
+      "resolution_source_url": "https://www.congress.gov/",
+      "date": "2027-03-31",
+      "driver": "decider",
+      "ladder_rung": "Ladder 1, the rule price on R2 (war powers votes)",
+      "calendar": [
+        "2027-01-03 the 120th Congress meets",
+        "2027-03-19 US government funding ends",
+        "2027-03-31 the window closes"
+      ],
+      "base_rate": "In the 116th Congress 2 joint war powers resolutions passed both chambers (Yemen on 4 April 2019, day 91, and Iran on 11 March 2020, day 68), so 1 of 2 within the 87 days of this window. In 2026 the House passed 4 of 7 Iran measures, all concurrent.",
+      "chain": [],
+      "chain_product": null,
+      "ending": "",
+      "original": null
+    },
+    {
+      "id": "P38-1302",
+      "slot": 2,
+      "kind": "h6",
+      "event": "US forces strike a target on Iran's land territory, islands included, between 1 January and 30 June 2027, as stated by the Pentagon, CENTCOM or the White House.",
+      "resolution_rule": "YES if the Defense Department, CENTCOM or the White House states, or AP or Reuters reports citing a US official, that US forces struck a target on Iranian land (the mainland, its islands, or a port facility on land) on a date from 1 January to 30 June 2027. Strikes on ships or boats at sea, and strikes by Israel alone, do not count. NO otherwise.",
+      "resolution_source_url": "https://www.centcom.mil/MEDIA/PRESS-RELEASES/",
+      "date": "2027-06-30",
+      "driver": "decider",
+      "ladder_rung": "Ladder 1, R3 limited strikes on Iranian land",
+      "calendar": [
+        "2027-01-03 the 120th Congress meets",
+        "2027-03-19 US government funding ends",
+        "2027-06-30 the window closes"
+      ],
+      "base_rate": "One known US strike on Iranian land (2 November 2026, near Qeshm Island) in the 268 days from the ceasefire of 7 April to 31 December 2026, a rate that gives about 49 in 100 for a window of 181 days.",
+      "chain": [],
+      "chain_product": null,
+      "ending": "",
+      "original": null
+    },
+    {
+      "id": "P38-1303",
+      "slot": 3,
+      "kind": "h6",
+      "event": "US forces strike a target in Cuba, on land or in its territorial sea, between 1 January and 30 June 2027, after the strike of 28 December 2026.",
+      "resolution_rule": "YES if the Defense Department, the White House or US Southern Command states, or AP or Reuters reports citing a US official, that US forces struck a target in Cuba (its land, or a vessel or site in its territorial sea) on a date from 1 January to 30 June 2027. Defensive action inside the Guantanamo Bay base does not count. NO otherwise.",
+      "resolution_source_url": "https://www.defense.gov/News/Releases/",
+      "date": "2027-06-30",
+      "driver": "decider",
+      "ladder_rung": "",
+      "calendar": [
+        "2027-01-03 the 120th Congress meets",
+        "2027-03-19 US government funding ends",
+        "2027-06-30 the window closes"
+      ],
+      "base_rate": "0 of 3 one-off punitive US strikes on a state since 2017 (Syria 2017, Syria 2018, Iran 2025) had a second within 6 months, while inside the Venezuela campaign strikes came nearly every week from 2 September 2025.",
+      "chain": [],
+      "chain_product": null,
+      "ending": "",
+      "original": null
+    },
+    {
+      "id": "P38-1304",
+      "slot": 4,
+      "kind": "twist",
+      "event": "The PLA Eastern Theater Command announces zero code-named joint exercises around Taiwan from 1 January to 31 December 2027.",
+      "resolution_rule": "YES if, from 1 January to 31 December 2027, neither the PLA Eastern Theater Command nor China's Ministry of National Defense announces a joint exercise around Taiwan with a code name (as Joint Sword, Strait Thunder and Justice Mission had) or with declared sea and air zones around the island. Routine joint combat readiness patrols, single-service live fire near the mainland coast and maritime safety notices alone do not count. Reports of Taiwan's Ministry of National Defense serve as a check. NO if such an exercise is announced.",
+      "resolution_source_url": "http://eng.mod.gov.cn/",
+      "date": "2027-12-31",
+      "driver": "decider",
+      "ladder_rung": "Ladder 2, Taiwan rung T2 (the named joint exercise, which the twist says does not come)",
+      "calendar": [
+        "2027-07-10 China and US truce date",
+        "2027-08-01 the PLA's 100th anniversary (general knowledge)",
+        "2027-12-31 the window closes"
+      ],
+      "base_rate": "Six code-named or zone-declared PLA drills around Taiwan from August 2022 to December 2025, in 4 of the 5 years 2022 to 2026 (none found in 2026), so about 20 in 100 for a year with none.",
+      "chain": [
+        {
+          "link": "The US and China channel holds all year: the truce is extended at the 10 July 2027 date and does not break",
+          "p": 83
+        },
+        {
+          "link": "Given that, Washington and Taipei avoid the triggers of past drills: no multi-billion US arms package, no transit of Taiwan's President through the US mainland with senior meetings, no visit by the Speaker",
+          "p": 55
+        },
+        {
+          "link": "Given both, Beijing keeps up pressure with patrols and the coast guard and holds no named drill in its Party Congress year",
+          "p": 90
+        }
+      ],
+      "chain_product": 41.1,
+      "ending": "",
+      "original": {
+        "x_hits": 0,
+        "months": "none (the headline timeline covers October to December 2026)",
+        "records": [
+          "t13_globalmilitary_pla_air_halved_2026-08-10.md",
+          "t13_search_taiwan_drills_2026.md",
+          "t13_search_taiwan_arms_sales_2026.md",
+          "t13_thepaper_mofcom_truce_extension_2026-12-24.md",
+          "t13_dawn_justice_mission_2025.md",
+          "Desk D37-047 (7 PLA sorties on 28 to 29 December 2026)",
+          "Desk D37-048 (the no-entry task of 27 December 2026 was in the Bohai Strait)",
+          "Desk D37-061 to D37-063 (three 1260H removals)",
+          "Desk D37-089 (Taiwan Strait traffic 218.7 ships a day)"
+        ],
+        "gap_claim": "The outside view gives about 20 in 100 for a year with no named drill, since 4 of 5 years had one. No market number was seen. The blind number is 48, a gap of 28 points, because the triggers of past drills are rarer in a detente year, before the Party Congress and before Taiwan's election of January 2028."
+      }
+    },
+    {
+      "id": "P38-1305",
+      "slot": 5,
+      "kind": "ending",
+      "event": "On 31 December 2027 the China and US Kuala Lumpur trade arrangement is in force and the US naval blockade of Iran's ports is still in place.",
+      "resolution_rule": "YES if both tests pass on 31 December 2027. Test 1: the arrangement counts as in force if the end date last published by China's Commerce Ministry (MOFCOM) or the White House for the China and US Kuala Lumpur arrangement, or for China's suspension of its export controls of 9 October 2025, is 31 December 2027 or later, or a signed trade agreement has replaced it, and no statement by either government by 31 December 2027 ends or suspends it. Test 2: the blockade counts as still in place if the last JMIC advisory issued on or before 31 December 2027 describes a US naval blockade of Iranian ports as in force (weapons interdiction alone is not a blockade). If JMIC issued no advisory in December 2027, the latest CENTCOM statement decides. NO otherwise. Exactly one of P38-1305, P38-1306 and P38-1307 is YES.",
+      "resolution_source_url": "https://www.ukmto.org/partner-products/jmic-products",
+      "date": "2027-12-31",
+      "driver": "decider",
+      "ladder_rung": "Ladder 2, R1 (truce rolls) with Ladder 1, R2 (blockade)",
+      "calendar": [
+        "2027-01-25 Section 301 hearings begin",
+        "2027-03-19 US government funding ends",
+        "2027-07-10 China and US truce date",
+        "2027-12-31 the ending is read"
+      ],
+      "base_rate": "Truce: 4 of 4 deadlines met since May 2025. Blockade: in force on about 233 to 236 of the 262 days from 13 April to 31 December 2026, and 0 of 1 lifts held.",
+      "chain": [],
+      "chain_product": null,
+      "ending": "A",
+      "original": null
+    },
+    {
+      "id": "P38-1306",
+      "slot": 6,
+      "kind": "ending",
+      "event": "On 31 December 2027 the China and US Kuala Lumpur trade arrangement is in force and the US naval blockade of Iran's ports has ended.",
+      "resolution_rule": "YES if test 1 passes and test 2 fails on 31 December 2027. Test 1: the arrangement counts as in force if the end date last published by China's Commerce Ministry (MOFCOM) or the White House for the China and US Kuala Lumpur arrangement, or for China's suspension of its export controls of 9 October 2025, is 31 December 2027 or later, or a signed trade agreement has replaced it, and no statement by either government by 31 December 2027 ends or suspends it. Test 2: the blockade counts as still in place if the last JMIC advisory issued on or before 31 December 2027 describes a US naval blockade of Iranian ports as in force (weapons interdiction alone is not a blockade). If JMIC issued no advisory in December 2027, the latest CENTCOM statement decides. NO otherwise. Exactly one of P38-1305, P38-1306 and P38-1307 is YES.",
+      "resolution_source_url": "https://www.ukmto.org/partner-products/jmic-products",
+      "date": "2027-12-31",
+      "driver": "decider",
+      "ladder_rung": "Ladder 2, R1 (truce rolls) with Ladder 1, R0 (deal)",
+      "calendar": [
+        "2027-01-25 Section 301 hearings begin",
+        "2027-03-19 US government funding ends",
+        "2027-07-10 China and US truce date",
+        "2027-12-31 the ending is read"
+      ],
+      "base_rate": "Truce: 4 of 4 deadlines met since May 2025. Blockade: lifted once in 2026, after the deal of 14 June, and back 29 days later, so 0 of 1 lifts held.",
+      "chain": [],
+      "chain_product": null,
+      "ending": "B",
+      "original": null
+    },
+    {
+      "id": "P38-1307",
+      "slot": 7,
+      "kind": "ending",
+      "event": "On 31 December 2027 the China and US Kuala Lumpur trade arrangement has lapsed or been ended, whatever the state of the US blockade of Iran.",
+      "resolution_rule": "YES if test 1 fails on 31 December 2027, whatever the blockade. Test 1: the arrangement counts as in force if the end date last published by China's Commerce Ministry (MOFCOM) or the White House for the China and US Kuala Lumpur arrangement, or for China's suspension of its export controls of 9 October 2025, is 31 December 2027 or later, or a signed trade agreement has replaced it, and no statement by either government by 31 December 2027 ends or suspends it. NO if test 1 passes. Exactly one of P38-1305, P38-1306 and P38-1307 is YES.",
+      "resolution_source_url": "https://www.mofcom.gov.cn/",
+      "date": "2027-12-31",
+      "driver": "decider",
+      "ladder_rung": "Ladder 2, R3 (export controls and China's reply)",
+      "calendar": [
+        "2027-01-25 Section 301 hearings begin",
+        "2027-03-19 US government funding ends",
+        "2027-07-10 China and US truce date",
+        "2027-12-31 the ending is read"
+      ],
+      "base_rate": "4 of 4 truce deadlines met since May 2025, with one near break in October 2025 mended in 21 days.",
+      "chain": [],
+      "chain_product": null,
+      "ending": "C",
+      "original": null
+    }
+  ],
+  "records": [
+    {
+      "file": "t13_thepaper_mofcom_truce_extension_2026-12-24.md",
+      "origin": "The Paper (MOFCOM reply)",
+      "url": "https://m.thepaper.cn/newsDetail_forward_34776819",
+      "read": "2027-01-02",
+      "how": "reader"
+    },
+    {
+      "file": "t13_kaine_cuba_wpr_2026-03-13.md",
+      "origin": "Office of Senator Tim Kaine",
+      "url": "https://www.kaine.senate.gov/press-releases/kaine-schiff-and-gallego-introduce-war-powers-resolution-for-cuba",
+      "read": "2027-01-02",
+      "how": "reader"
+    },
+    {
+      "file": "t13_senate_approps_further_cr_2027.md",
+      "origin": "US Senate Committee on Appropriations",
+      "url": "https://www.appropriations.senate.gov/imo/media/doc/further_continuing_appropriations_act_2027_section_by_section.pdf",
+      "read": "2027-01-02",
+      "how": "reader"
+    },
+    {
+      "file": "t13_aljazeera_house_iran_wpr_2026-12-11.md",
+      "origin": "Al Jazeera",
+      "url": "https://aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans",
+      "read": "2027-01-02",
+      "how": "reader"
+    },
+    {
+      "file": "t13_cbs_house_hconres86_2026-06-03.md",
+      "origin": "CBS News",
+      "url": "https://www.cbsnews.com/news/house-iran-war-powers-4th-vote-trump/",
+      "read": "2027-01-02",
+      "how": "reader"
+    },
+    {
+      "file": "t13_business_standard_iran_timeline_2026-11-10.md",
+      "origin": "Business Standard",
+      "url": "https://www.business-standard.com/world-news/trump-says-iran-war-is-effectively-over-how-the-conflict-unfolded-126111000144_1.html",
+      "read": "2027-01-02",
+      "how": "reader"
+    },
+    {
+      "file": "t13_aljazeera_us_iran_timeline_2026-06-16.md",
+      "origin": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/6/16/from-jcpoa-exit-to-the-2026-deal-how-us-iran-ties-soured-under-trump",
+      "read": "2027-01-02",
+      "how": "reader"
+    },
+    {
+      "file": "t13_dawn_iran_doha_talks_2026-11-03.md",
+      "origin": "Dawn",
+      "url": "https://www.dawn.com/news/2041754",
+      "read": "2027-01-02",
+      "how": "reader"
+    },
+    {
+      "file": "t13_dawn_justice_mission_2025.md",
+      "origin": "Dawn (Reuters)",
+      "url": "https://www.dawn.com/news/1963903",
+      "read": "2027-01-02",
+      "how": "reader"
+    },
+    {
+      "file": "t13_globalmilitary_pla_air_halved_2026-08-10.md",
+      "origin": "GlobalMilitary.net",
+      "url": "https://www.globalmilitary.net/news/pla-air-activity-around-taiwan-halved-in-2026/",
+      "read": "2027-01-02",
+      "how": "reader"
+    },
+    {
+      "file": "t13_piie_tariff_reversals_2026-10-27.md",
+      "origin": "PIIE",
+      "url": "https://www.piie.com/blogs/realtime-economics/2026/understanding-trumps-tariff-reversals",
+      "read": "2027-01-02",
+      "how": "reader"
+    },
+    {
+      "file": "t13_search_taiwan_drills_2026.md",
+      "origin": "Web search lists and bdnews24",
+      "url": "https://bdnews24.com/world/76890d6e1620",
+      "read": "2027-01-02",
+      "how": "search"
+    },
+    {
+      "file": "t13_search_taiwan_arms_sales_2026.md",
+      "origin": "Web search list",
+      "url": "https://www.dsca.mil/Press-Media/Major-Arms-Sales/Article-Display/Article/4363162/taipei-economic-and-cultural-representative-office-in-the-united-states-altius",
+      "read": "2027-01-02",
+      "how": "search"
+    },
+    {
+      "file": "t13_search_china_japan_measures_2025-2026.md",
+      "origin": "Web search list",
+      "url": "https://www.aljazeera.com/news/2026/1/7/china-bans-export-of-dual-use-items-to-japan-amid-tensions-over-taiwan",
+      "read": "2027-01-02",
+      "how": "search"
+    },
+    {
+      "file": "t13_search_cuba_congress_2026-12.md",
+      "origin": "Web search list",
+      "url": "https://www.hawaiinewsnow.com/2026/12/29/democrats-vow-quickly-restrain-trump-cuba-once-they-take-power-congress/",
+      "read": "2027-01-02",
+      "how": "search"
+    },
+    {
+      "file": "t13_search_greenland_panama_words_2025-01-07.md",
+      "origin": "Web search list",
+      "url": "https://opb.org/article/2025/01/07/trump-refuses-to-rule-out-use-of-military-force-to-take-control-of-greenland-and-the-panama-canal",
+      "read": "2027-01-02",
+      "how": "search"
+    },
+    {
+      "file": "t13_search_greenland_deal_use_2026.md",
+      "origin": "Web search list",
+      "url": "https://www.miningweekly.com/article/rare-earths-developer-in-greenland-says-security-agreement-with-us-denmark-shows-regions-strategic-importance-2026-09-21",
+      "read": "2027-01-02",
+      "how": "search"
+    },
+    {
+      "file": "t13_search_panama_ports_2026.md",
+      "origin": "Web search list",
+      "url": "https://www.aljazeera.com/news/2026/1/30/panama-court-rules-chinese-control-of-canal-ports-unconstitutional",
+      "read": "2027-01-02",
+      "how": "search"
+    },
+    {
+      "file": "t13_search_nato_hague_2025-06-25.md",
+      "origin": "Web search list",
+      "url": "https://www.aljazeera.com/news/2025/6/25/nato-commits-to-major-defence-spending-hike-sought-by-trump",
+      "read": "2027-01-02",
+      "how": "search"
+    },
+    {
+      "file": "t13_search_new_start_2026.md",
+      "origin": "Web search list",
+      "url": "https://www.aljazeera.com/news/2026/2/11/russia-says-it-will-stick-to-limits-of-expired-nuclear-treaty-if-us",
+      "read": "2027-01-02",
+      "how": "search"
+    },
+    {
+      "file": "t13_search_party_congress_2027.md",
+      "origin": "Web search list",
+      "url": "https://scmp.com/news/china/politics/article/3362363/china-says-key-plenum-will-be-held-october",
+      "read": "2027-01-02",
+      "how": "search"
+    },
+    {
+      "file": "t13_search_scotus_cook_2026-06-29.md",
+      "origin": "Web search list",
+      "url": "https://www.aljazeera.com/economy/2026/6/29/supreme-court-blocks-trumps-bid-to-fire-us-federal-reserves-lisa-cook",
+      "read": "2027-01-02",
+      "how": "search"
+    },
+    {
+      "file": "t13_search_treasury_rosneft_lukoil_2025-10-22.md",
+      "origin": "Web search list",
+      "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/3f8422d",
+      "read": "2027-01-02",
+      "how": "search"
+    },
+    {
+      "file": "t13_search_venezuela_boat_strike_2025-09-02.md",
+      "origin": "Web search list",
+      "url": "https://www.npr.org/2025/09/02/nx-s1-5525984/venezuela-trump-drugs-caribbean",
+      "read": "2027-01-02",
+      "how": "search"
+    }
+  ]
+}

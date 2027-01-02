@@ -209,4 +209,4 @@ These are already registered. Do not repeat one as a new call. You may build on 
 - 2027-01-22: Bank of Japan decision (from P35-07)
 - 2027-01-22: and 2027-03-18 Bank of Japan decisions (from P35-08)
 - 2027-03-05: the Premier's work report and the budget at the National People's Congress (from P35-11)
-- 2027-03-18: Bank of Japan decision (a rise priced at about 72 percent) (from P35-07)
+- 2027-03-18: Bank of Japan decision (from P35-07)

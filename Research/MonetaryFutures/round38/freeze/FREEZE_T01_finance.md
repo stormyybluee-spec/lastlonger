@@ -186,6 +186,6 @@ These are already registered. Do not repeat one as a new call. You may build on 
 - 2027-01-22: Bank of Japan decision (from P35-07)
 - 2027-01-22: and 2027-03-18 Bank of Japan decisions (from P35-08)
 - 2027-01-27: Fed decision (from P35-01)
-- 2027-03-18: Bank of Japan decision (a rise priced at about 72 percent) (from P35-07)
+- 2027-03-18: Bank of Japan decision (from P35-07)
 - 2027-06-30: quarter end and Treasury repo clearing deadline (from P35-03, P35-04)
 - 2027-06-30: Treasury repo clearing deadline (from P35-06)

@@ -1,0 +1,348 @@
+{
+ "made": "2027-01-02",
+ "by": "theme expert T01, Round 38",
+ "items": [
+  {
+   "id": "P38-101",
+   "p": 82,
+   "comparison_class": "Fed hikes in the 2004 to 2006, 2015 to 2018 and 2022 to 2023 hiking cycles, and whether another hike came within the next two meetings",
+   "base_rate": "32 of 37 hikes were followed by another within two meetings (16 of 17, 6 of 9, 10 of 11, my count from public history), about 86 in 100.",
+   "distribution": {
+    "central": "4.50% top of range on 31 March 2027",
+    "spread": "one quarter point step either way",
+    "threshold": "4.50% or higher",
+    "chance": 82,
+    "method": "Judgment: no hike by 31 March 18, one hike to 4.50% 52, two or more hikes to 4.75% or more 30. 52 plus 30 = 82, which is the base rate of 86 times the adjustment of 0.95."
+   },
+   "adjustments": [
+    {
+     "why": "Bank stress and falling share prices make a pause more likely than in the reference cycles (the Bank of Japan's December opinions cite a risk of stalling US AI investment and falling stock prices, R37E-04)",
+     "factor": 0.95
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "Price data cool in January and February and the FOMC holds at both meetings",
+     "chance": 11
+    },
+    {
+     "path": "A bank, credit or market shock makes the FOMC hold or cut",
+     "chance": 5
+    },
+    {
+     "path": "The FOMC tightens through IORB or the balance sheet and leaves the range at 4 to 4.25%",
+     "chance": 1
+    },
+    {
+     "path": "Political pressure on the Chair leads to a hold",
+     "chance": 1
+    }
+   ],
+   "against": "The FOMC already raised twice in the autumn of 2026 (R30C-13), and the 10-year yield rose 85 basis points in one quarter (t01_protos_unrealized_losses_2026-12-01), which tightens money without another hike. A committee that held in October with only 2 votes for a hike (R20-2) could hold again.",
+   "moves_it": [
+    {
+     "what": "FOMC decision",
+     "when": "2027-01-27"
+    },
+    {
+     "what": "FOMC decision",
+     "when": "2027-03-17"
+    }
+   ],
+   "sources": [
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250905a.htm",
+    "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
+   ],
+   "exposure": "Saw by accident in the private headline digest a market-implied chance of about 88% for a Fed hike in January 2027 (headline of 28 December 2026) and headline odds of about 47% for an October 2026 hike. The pack calendar showed a Bank of Japan rise for March 2027 priced at about 72 percent. I set my number from the base rate first, but I cannot rule out anchoring."
+  },
+  {
+   "id": "P38-102",
+   "p": 58,
+   "comparison_class": "FDIC quarter-end totals of unrealized losses on bank securities, read against the 10-year Treasury yield",
+   "base_rate": "Of the 3 FDIC readings in the Desk's records (337.1 billion at end-September 2025, 306.1 billion at end-2025, 486 billion at end-September 2026), 1 of 3 was 400 billion dollars or more.",
+   "distribution": {
+    "central": 423,
+    "spread": 115,
+    "threshold": 400,
+    "chance": 58,
+    "method": "Losses in billions = 486 + 1.86 x (10-year yield on 31 March 2027 minus 5.29%, in basis points) minus 28. The 1.86 per basis point is the Q3 2026 rise of about 158 billion (486 minus about 328, where 328 = 486 divided by 1.48) over the 85 basis point rise in the 10-year yield (t01_protos_unrealized_losses_2026-12-01, t01_search_fdic_q3_2026). The 28 is two quarters of bonds drifting toward their face value, about 14 a quarter (judgment). A central 10-year yield of 5.10% (judgment) gives 486 minus 35 minus 28 = 423. A spread of 0.60 point in the yield over six months (judgment) gives 112, plus 25 for model error, about 115. P(400 or more) = P(z at or above minus 0.20) = 0.58."
+   },
+   "adjustments": [],
+   "against": "Yields can fall fast if growth weakens or if the Fed's hikes bite. A fall of 40 basis points from 5.29% plus two quarters of drift toward face value puts the total under 400 billion. The 48% figure behind the sensitivity comes from a search title, not the FDIC's own table.",
+   "moves_it": [
+    {
+     "what": "FDIC Quarterly Banking Profile for Q4 2026",
+     "when": "2027-02-28"
+    },
+    {
+     "what": "10-year Treasury yield at the quarter end",
+     "when": "2027-03-31"
+    },
+    {
+     "what": "FDIC Quarterly Banking Profile for Q1 2027",
+     "when": "2027-05-31"
+    }
+   ],
+   "sources": [
+    "https://protos.com/us-banks-face-486-billion-in-unrealized-losses/",
+    "https://content.govdelivery.com/accounts/USFDIC/bulletins/4333b7d",
+    "https://www.fdic.gov/media/187651"
+   ],
+   "exposure": "No market price on this question was seen. The private headline digest showed Treasury yields in October and November 2026 (the 10-year above 5%), which may have shaped my central yield of 5.10%."
+  },
+  {
+   "id": "P38-103",
+   "p": 80,
+   "comparison_class": "Quarter to quarter moves in the FDIC Problem Bank List while the supervisors are easing rules",
+   "base_rate": "The list moved from 47 to 39 banks in one quarter of 2026 (t01_protos_unrealized_losses_2026-12-01), so a NO needs a rise of 8 or more in two quarters, which the Desk's 2 readings have not shown.",
+   "distribution": {
+    "central": 41,
+    "spread": 6,
+    "threshold": 47,
+    "chance": 80,
+    "method": "Normal with central 41 banks and spread 6 (judgment). P(46 or fewer) = P(z at or below (46.5 minus 41) divided by 6 = 0.92) = 0.82, times 0.98 for the adjustment, about 80."
+   },
+   "adjustments": [
+    {
+     "why": "Democratic oversight from 3 January 2027 (R36C-01) may push examiners to rate more strictly",
+     "factor": 0.98
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "Property and bond losses lead examiners to downgrade many small banks at once",
+     "chance": 10
+    },
+    {
+     "path": "Supervisors tighten ratings under hearings by the new Congress",
+     "chance": 5
+    },
+    {
+     "path": "The FDIC changes how it counts or reports the list",
+     "chance": 2
+    },
+    {
+     "path": "The Q1 2027 profile is published after 30 June 2027",
+     "chance": 3
+    }
+   ],
+   "against": "Seven failures in 2026 (R35E-01) and paper losses of 486 billion point to more weak banks, and ratings usually lag losses, so the list could climb back quickly.",
+   "moves_it": [
+    {
+     "what": "FDIC Quarterly Banking Profile for Q4 2026, problem list count",
+     "when": "2027-02-28"
+    },
+    {
+     "what": "FDIC Quarterly Banking Profile for Q1 2027",
+     "when": "2027-05-31"
+    }
+   ],
+   "sources": [
+    "https://protos.com/us-banks-face-486-billion-in-unrealized-losses/",
+    "https://content.govdelivery.com/accounts/USFDIC/bulletins/4333b7d"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P38-104",
+   "p": 40,
+   "comparison_class": "Months in which the Treasury's cash at the Fed was being run down under a binding debt limit, with SOFR read against IORB",
+   "base_rate": "In the 2025 debt-limit year, 0 of the 8 days with SOFR 15 basis points or more above IORB came while the limit was binding, all came after the refill began (R35B-11, R35B-12).",
+   "distribution": {
+    "central": "SOFR minus IORB of about plus 1 basis point (the middle of the mixture)",
+    "spread": "about 6 basis points",
+    "threshold": "below 0.00",
+    "chance": 40,
+    "method": "Mixture. If the cap binds and the Treasury's cash falls 250 billion or more by 26 May (chance 0.88 x 0.65 = 0.57), SOFR minus IORB is about minus 1.3 with spread 5, so P(below 0) = 0.60. Otherwise (0.43) it is about plus 5 with spread 4.3, as on 30 December 2026 (SOFR 4.20%, IORB 4.15%, R37A-20, t01_fed_implementation_note_2026-12-09), so P(below 0) = 0.12. Total = 0.57 x 0.60 + 0.43 x 0.12 = 0.34 + 0.05 = 0.39, about 40."
+   },
+   "adjustments": [],
+   "against": "Repo demand keeps growing (hedge fund repo of 3.246 trillion, R37A-26) and the reverse repo cushion is empty (R35B-05), so added reserves may be soaked up before SOFR falls. Congress may also raise the cap early, which stops the drawdown, and April tax receipts refill the Treasury's cash for a few weeks.",
+   "moves_it": [
+    {
+     "what": "Treasury notice of extraordinary measures (P28-01)",
+     "when": "2027-03-31"
+    },
+    {
+     "what": "Individual tax date refills the Treasury's cash",
+     "when": "2027-04-15"
+    },
+    {
+     "what": "FOMC decision (IORB can move)",
+     "when": "2027-04-28"
+    },
+    {
+     "what": "H.4.1 Treasury general account and reserves",
+     "when": "2027-05-26"
+    }
+   ],
+   "sources": [
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR",
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WRESBAL",
+    "https://www.newyorkfed.org/markets/reference-rates/sofr"
+   ],
+   "exposure": "I did not look at SOFR futures or any market on this question. The private headline digest showed a headline of 29 December 2026 that called the funding market a cash crunch, with SOFR at 4.22%."
+  },
+  {
+   "id": "P38-105",
+   "p": 66,
+   "comparison_class": "Years that start inside a Fed hiking cycle with bank stress, and whether they end with no break and the policy rate at or above its start",
+   "base_rate": "In 4 of the 7 hiking cycles since 1984 the first cut came 7 months or more after the last hike, and 15 of the 19 years from 2008 to 2026 had no break event (my counts from public history).",
+   "distribution": {
+    "central": "4.50% top of range on 31 December 2027",
+    "spread": "about 0.40 point, in quarter point bins",
+    "threshold": "4.25% or higher and no break event",
+    "chance": 66,
+    "method": "Judgment bins for the top of the range on 31 December 2027: 5.00% or more 12, 4.75% 18, 4.50% 24, 4.25% 16, 4.00% 12, 3.75% or less 18, so P(4.25% or more) = 70 and P(below 4.25%) = 30. Break events (P38-106) have chance 14, and 70 in 100 of break paths end with the top rate below 4.25%. A = 70 minus 0.3 x 14 = 65.8, about 66. C = 30 minus 0.7 x 14 = 20.2, about 20. B = 14. They add to 100."
+   },
+   "adjustments": [],
+   "against": "A Chair picked by the President, a Democratic Congress worried about jobs and large bank paper losses all push toward cuts once the oil shock fades, and markets break more often when rates stay high for long.",
+   "moves_it": [
+    {
+     "what": "FOMC decision",
+     "when": "2027-03-17"
+    },
+    {
+     "what": "Treasury's first X-date estimate (P28-02)",
+     "when": "2027-08-31"
+    },
+    {
+     "what": "Start of fiscal 2028 funding",
+     "when": "2027-10-01"
+    },
+    {
+     "what": "FOMC decision",
+     "when": "2027-12-08"
+    }
+   ],
+   "sources": [
+    "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250905a.htm",
+    "https://banks.data.fdic.gov/api/failures?sort_by=FAILDATE&sort_order=DESC&limit=15&format=json"
+   ],
+   "exposure": "Saw by accident in the private headline digest a market-implied chance of about 88% for a Fed hike in January 2027 (headline of 28 December 2026) and headline odds of about 47% for an October 2026 hike. The pack calendar showed a Bank of Japan rise for March 2027 priced at about 72 percent. I set my number from the base rate first, but I cannot rule out anchoring. Saw Desk numbers by accident for other questions: 12 percent for the China debt line (P35-12) and about 27 percent for the AI build-out line (P35-18) in the dot-finder file, and 27 percent as the largest single fault line in card R35-9. None is a number on this question, but they could anchor a break number."
+  },
+  {
+   "id": "P38-106",
+   "p": 14,
+   "comparison_class": "Calendar years 2008 to 2026 with a break event: failure or rescue of a US bank of 50 billion dollars or more, a new 13(3) program, or a missed Treasury payment",
+   "base_rate": "4 of 19 years (2008, 2009, 2020, 2023, my count from public history), about 21 in 100, with 0 missed Treasury payments.",
+   "distribution": {
+    "central": 0.15,
+    "spread": "Poisson count of break events",
+    "threshold": "1 or more break events",
+    "chance": 14,
+    "method": "Break events as a Poisson count with mean 0.15 a year, from the class rate of 21 in 100 times 0.6 and 1.1 (the adjustments). P(1 or more) = 1 minus e to the power minus 0.15 = 0.139, about 14."
+   },
+   "adjustments": [
+    {
+     "why": "Post-2023 tools, such as the standing repo facility with no total limit (R28-2, Landscape), and collateral already placed at the Fed lower the chance that paper losses become a run",
+     "factor": 0.6
+    },
+    {
+     "why": "Paper losses of 486 billion and seven failures in 2026 (t01_protos_unrealized_losses_2026-12-01, R35E-01) raise the risk above the class average",
+     "factor": 1.1
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "A run on a regional bank of 50 billion or more with large bond losses ends in receivership or a systemic risk exception",
+     "chance": 6
+    },
+    {
+     "path": "A non-bank shock, such as a repo squeeze after the debt-limit refill or a run on a private credit fund, makes the Fed open a 13(3) program",
+     "chance": 5
+    },
+    {
+     "path": "The X-date passes with no law and a Treasury payment is missed",
+     "chance": 1.5
+    },
+    {
+     "path": "A cyber or operational failure at a large bank needs FDIC help",
+     "chance": 1.5
+    }
+   ],
+   "against": "Paper losses are near three quarters of the 2023 extreme, rates are still rising, and the autumn refill after a debt-limit deal meets an empty reverse repo cushion, the same mix that broke banks in 2023 and repo in 2019, so 14 may be too low.",
+   "moves_it": [
+    {
+     "what": "FDIC Quarterly Banking Profile for Q4 2026",
+     "when": "2027-02-28"
+    },
+    {
+     "what": "Treasury's first X-date estimate (P28-02)",
+     "when": "2027-08-31"
+    },
+    {
+     "what": "Start of fiscal 2028 funding",
+     "when": "2027-10-01"
+    },
+    {
+     "what": "FOMC decision",
+     "when": "2027-12-08"
+    }
+   ],
+   "sources": [
+    "https://banks.data.fdic.gov/api/failures?sort_by=FAILDATE&sort_order=DESC&limit=15&format=json",
+    "https://protos.com/us-banks-face-486-billion-in-unrealized-losses/",
+    "https://content.govdelivery.com/accounts/USFDIC/bulletins/4333b7d",
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRPONTSYD"
+   ],
+   "exposure": "Saw Desk numbers by accident for other questions: 12 percent for the China debt line (P35-12) and about 27 percent for the AI build-out line (P35-18) in the dot-finder file, and 27 percent as the largest single fault line in card R35-9. None is a number on this question, but they could anchor a break number."
+  },
+  {
+   "id": "P38-107",
+   "p": 20,
+   "comparison_class": "Years that start inside a Fed hiking cycle and end with the policy rate below its start and no break",
+   "base_rate": "In 3 of the 7 US hiking cycles since 1984 the first cut came within 5 months of the last hike (1984, 1989, 1995, my count from public history).",
+   "distribution": {
+    "central": "4.50% top of range on 31 December 2027",
+    "spread": "about 0.40 point, in quarter point bins",
+    "threshold": "below 4.25% and no break event",
+    "chance": 20,
+    "method": "Judgment bins for the top of the range on 31 December 2027: 5.00% or more 12, 4.75% 18, 4.50% 24, 4.25% 16, 4.00% 12, 3.75% or less 18, so P(4.25% or more) = 70 and P(below 4.25%) = 30. Break events (P38-106) have chance 14, and 70 in 100 of break paths end with the top rate below 4.25%. A = 70 minus 0.3 x 14 = 65.8, about 66. C = 30 minus 0.7 x 14 = 20.2, about 20. B = 14. They add to 100."
+   },
+   "adjustments": [],
+   "failure_paths": [
+    {
+     "path": "The Iran conflict eases, oil falls, prices cool and the FOMC cuts two or more times from July",
+     "chance": 9
+    },
+    {
+     "path": "A growth scare with no bank break, such as a stall in AI investment and falling shares, leads to cuts",
+     "chance": 7
+    },
+    {
+     "path": "The FOMC makes no more hikes and cuts once or twice in the second half",
+     "chance": 4
+    }
+   ],
+   "against": "The Chair was picked by a President who wants lower rates, and the median gap of about 7 months from the last hike to the first cut leaves room for two cuts by 8 December if the last hike comes in March, so 20 may be too low.",
+   "moves_it": [
+    {
+     "what": "FOMC decision",
+     "when": "2027-01-27"
+    },
+    {
+     "what": "FOMC decision",
+     "when": "2027-06-09"
+    },
+    {
+     "what": "FOMC decision",
+     "when": "2027-09-15"
+    },
+    {
+     "what": "FOMC decision",
+     "when": "2027-12-08"
+    }
+   ],
+   "sources": [
+    "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250905a.htm",
+    "https://www.opb.org/article/2026/11/04/2026-midterms-democrats-win-the-senate/"
+   ],
+   "exposure": "Saw by accident in the private headline digest a market-implied chance of about 88% for a Fed hike in January 2027 (headline of 28 December 2026) and headline odds of about 47% for an October 2026 hike. The pack calendar showed a Bank of Japan rise for March 2027 priced at about 72 percent. I set my number from the base rate first, but I cannot rule out anchoring."
+  }
+ ]
+}
