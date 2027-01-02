@@ -736,15 +736,15 @@
 {
 "id": "REQ-039",
 "type": "request",
-"text": "The first data sweep of the audit's gaps. Asks: Do what the data audit calls for: search and read the data it found missing, starting with the first data sweep (clusters A to D, then B, E, F, G and the new cluster I), now that the X headline timeline is done. Left out: The EIA and Census APIs need free keys, which are the owner's own sign-up / Hosts this machine's network still does not open: Taiwan's defense ministry, Korea's trade ministry and customs, and the Census business survey. The other seven asked for were allowed on 2 January 2027 and read in the second pass / MOPS, OPEC's report, Aramco's own prices, UKMTO's alert data and China's customs register refused the machine, are not on its list, or run through scripts the Desk does not work around, so they go to the owner's browser as browse list pass 5 (BLK-055 to BLK-059) / 10 datasets are read only through reports so far, and three Tier 1 datasets are still untouched (ITA-05, RUL-08, LAB-02)",
+"text": "The first data sweep of the audit's gaps. Asks: Do what the data audit calls for: search and read the data it found missing, starting with the first data sweep (clusters A to D, then B, E, F, G and the new cluster I), now that the X headline timeline is done. Left out: The EIA and Census APIs need free keys, which are the owner's own sign-up / Hosts this machine's network still does not open: Taiwan's defense ministry, Korea's trade ministry and customs, and the Census business survey. The other seven asked for were allowed on 2 January 2027 and read in the second pass / Aramco posts no public price table, so its prices are read through Argaam and stay second-hand. The JMIC and OPEC PDFs and the customs register's row list are kept in the project's private folder, not in the public repo, because of the publishers' terms / 7 datasets are read only through reports so far, and three Tier 1 datasets are still untouched (ITA-05, RUL-08, LAB-02)",
 "file": "vault/requests/REQ-039.md",
 "date": "2027-01-02",
 "status": "done",
 "left_out": [
 "The EIA and Census APIs need free keys, which are the owner's own sign-up",
 "Hosts this machine's network still does not open: Taiwan's defense ministry, Korea's trade ministry and customs, and the Census business survey. The other seven asked for were allowed on 2 January 2027 and read in the second pass",
-"MOPS, OPEC's report, Aramco's own prices, UKMTO's alert data and China's customs register refused the machine, are not on its list, or run through scripts the Desk does not work around, so they go to the owner's browser as browse list pass 5 (BLK-055 to BLK-059)",
-"10 datasets are read only through reports so far, and three Tier 1 datasets are still untouched (ITA-05, RUL-08, LAB-02)"
+"Aramco posts no public price table, so its prices are read through Argaam and stay second-hand. The JMIC and OPEC PDFs and the customs register's row list are kept in the project's private folder, not in the public repo, because of the publishers' terms",
+"7 datasets are read only through reports so far, and three Tier 1 datasets are still untouched (ITA-05, RUL-08, LAB-02)"
 ]
 },
 {
@@ -37265,6 +37265,294 @@
 "url": "https://www.chinamoney.com.cn/ags/ms/cm-u-bk-ccpr/CcprHisNew"
 },
 {
+"id": "D37-095",
+"type": "reading",
+"text": "JMIC threat level for the Strait of Hormuz: severe threat level (JMIC scale: low, moderate, substantial, severe, critical), for 2026-12-31 (JMIC (Joint Maritime Information Center), published by UKMTO, released 2026-12-31, read, T2 D3). Update 127, ICOD 31 December 2026 06:00 UTC. Regional threat level severe. Arabian Gulf, Gulf of Oman and Gulf of Aden substantial. Arabian Sea, Somali coast and northern Red Sea moderate. Eastern Mediterranean low. The same level as the 27 December advisory in the Gulf News report (D37-046)",
+"file": "vault/data/readings.csv",
+"date": "2026-12-31",
+"status": "read",
+"url": "https://www.ukmto.org/partner-products/jmic-products"
+},
+{
+"id": "D37-096",
+"type": "reading",
+"text": "JMIC threat level for Bab el-Mandeb and the southern Red Sea: substantial threat level (JMIC scale: low, moderate, substantial, severe, critical), for 2026-12-31 (JMIC (Joint Maritime Information Center), published by UKMTO, released 2026-12-31, read, T2 D3). Northern Red Sea and Suez Canal moderate",
+"file": "vault/data/readings.csv",
+"date": "2026-12-31",
+"status": "read",
+"url": "https://www.ukmto.org/partner-products/jmic-products"
+},
+{
+"id": "D37-097",
+"type": "reading",
+"text": "Vessels struck in the Strait of Hormuz since 1 December 2026: 22 vessels, for 2026-12-01 to 2026-12-31 (JMIC (Joint Maritime Information Center), published by UKMTO, released 2026-12-31, read, T2 D3). Six attacks in the period of this update (five on tankers, one on a bulk carrier). 262 confirmed vessel incidents in the region since 1 March 2026, 11 of them since the last update (page 7). Gulf News gave 251 for the 27 December advisory (D37-046)",
+"file": "vault/data/readings.csv",
+"date": "2026-12-31",
+"status": "read",
+"url": "https://www.ukmto.org/partner-products/jmic-products"
+},
+{
+"id": "D37-098",
+"type": "reading",
+"text": "US-facilitated transits of the Strait of Hormuz, 27 to 30 December 2026: 157 transits (about 39 a day), for 2026-12-27 to 2026-12-30 (JMIC, citing US NCAGS data, released 2026-12-31, read, T0 D2). 35 a day on average from 24 to 26 December. JMIC counts these from US NCAGS data, not from ship location signals (AIS). PortWatch's AIS count for 1 to 27 December was 3.0 a day (D37-082)",
+"file": "vault/data/readings.csv",
+"date": "2026-12-31",
+"status": "read",
+"url": "https://www.ukmto.org/partner-products/jmic-products"
+},
+{
+"id": "D37-099",
+"type": "reading",
+"text": "Strait of Hormuz historical average transits, JMIC's 2025 baseline: 138 vessels a day (about), for 2025 (JMIC (Joint Maritime Information Center), published by UKMTO, released 2026-12-31, read, T0 D2). PortWatch's own 2025 average from ship location signals is 85.5 a day (computed from pw_chokepoints_daily_2025-01-01_2026-12-27.json), so each source's fall is measured against its own baseline",
+"file": "vault/data/readings.csv",
+"date": "2026-12-31",
+"status": "read",
+"url": "https://www.ukmto.org/partner-products/jmic-products"
+},
+{
+"id": "D37-100",
+"type": "reading",
+"text": "US-facilitated Hormuz transits against JMIC's 2025 baseline, 27 to 30 December 2026: -71.6 percent (157 over 4 days is 39.25 a day, against about 138), for 2026-12-27 to 2026-12-30 (JMIC (computed by the Desk), released 2026-12-31, computed, T0 D2). PortWatch's AIS count fell 96.5% (3.0 a day for 1 to 27 December 2026 against 85.5 a day in 2025). UKMTO gave about 80% below pre-war levels for 10 to 16 December (VF-33). The three measures count different ships",
+"file": "vault/data/readings.csv",
+"date": "2026-12-31",
+"status": "computed",
+"url": "https://www.ukmto.org/partner-products/jmic-products"
+},
+{
+"id": "D37-101",
+"type": "reading",
+"text": "Non-facilitated cargo vessels above 1,000 deadweight tons through the Strait of Hormuz, 24 to 30 December 2026: 0 transits on each of the 7 days, for 2026-12-24 to 2026-12-30 (JMIC, citing S&P Maritime/SeaVision, released 2026-12-31, read, T0 D2). Tankers of all types: 1 on 24 December, then 0 each day to 30 December. Vessels calling at Iranian ports next to the strait are left out of these counts",
+"file": "vault/data/readings.csv",
+"date": "2026-12-31",
+"status": "read",
+"url": "https://www.ukmto.org/partner-products/jmic-products"
+},
+{
+"id": "D37-102",
+"type": "reading",
+"text": "Commercial vessels at anchor east of the Strait of Hormuz (Fujairah, Khor Fakkan, Sohar and Musandam), 31 December 2026: 184 vessels (about), for 2026-12-31 (JMIC (Joint Maritime Information Center), published by UKMTO, released 2026-12-31, read, T0 D2). ",
+"file": "vault/data/readings.csv",
+"date": "2026-12-31",
+"status": "read",
+"url": "https://www.ukmto.org/partner-products/jmic-products"
+},
+{
+"id": "D37-103",
+"type": "reading",
+"text": "Bab el-Mandeb vessel transits, 27 to 30 December 2026: 97 transits (about 24 a day, cargo-carrying vessels above 1,000 deadweight tons), for 2026-12-27 to 2026-12-30 (JMIC, citing S&P Maritime, released 2026-12-31, read, T0 D2). JMIC's historical average is about 61 a day (2023 baseline), so about 60% below. In the annex, cargo vessels (62) and tankers (35) add up to 97. About 24 a day from 24 to 26 December too. PortWatch's AIS count for 1 to 27 December was 27.9 a day (D37-085)",
+"file": "vault/data/readings.csv",
+"date": "2026-12-31",
+"status": "read",
+"url": "https://www.ukmto.org/partner-products/jmic-products"
+},
+{
+"id": "D37-104",
+"type": "reading",
+"text": "Commercial vessels redirected by the US naval blockade, CENTCOM figures of 22 December 2026 as given by JMIC: 175 vessels, for 2026-12-22 (JMIC, citing CENTCOM, released 2026-12-31, read, T2 D2). Eight merchant ships disabled in blockade enforcement, 122 humanitarian transits permitted (updated 20 December) and two vessels boarded",
+"file": "vault/data/readings.csv",
+"date": "2026-12-31",
+"status": "read",
+"url": "https://www.ukmto.org/partner-products/jmic-products"
+},
+{
+"id": "D37-105",
+"type": "reading",
+"text": "OPEC crude oil production, secondary sources: 27.663 million barrels a day (up 0.447 on October), for 2026-11 (OPEC Monthly Oil Market Report, December 2026, released 2026-12-14, read, T0 D3). 2025 average 27.628. Second quarter of 2026 19.993, the lowest quarter of the year. The same figure as the Saudi Gazette report (D37-055)",
+"file": "vault/data/readings.csv",
+"date": "2026-12-14",
+"status": "read",
+"url": "https://publications.opec.org/momr/chapter/164/3073"
+},
+{
+"id": "D37-106",
+"type": "reading",
+"text": "Saudi Arabia crude oil production, secondary sources: 9.502 million barrels a day (up 0.308 on October), for 2026-11 (OPEC Monthly Oil Market Report, December 2026, released 2026-12-14, read, T0 D3). Saudi Arabia's own report (direct communication): supply to the market 9.534, production 9.300. 2025 average 9.471",
+"file": "vault/data/readings.csv",
+"date": "2026-12-14",
+"status": "read",
+"url": "https://publications.opec.org/momr/chapter/164/3073"
+},
+{
+"id": "D37-107",
+"type": "reading",
+"text": "Iran crude oil production, secondary sources: 1.869 million barrels a day (down 0.038 on October), for 2026-11 (OPEC Monthly Oil Market Report, December 2026, released 2026-12-14, read, T0 D3). 2025 average 3.263, so 42.7% lower. Iran gives no figure of its own (Table 5 - 8 shows '..')",
+"file": "vault/data/readings.csv",
+"date": "2026-12-14",
+"status": "read",
+"url": "https://publications.opec.org/momr/chapter/164/3073"
+},
+{
+"id": "D37-108",
+"type": "reading",
+"text": "Iraq crude oil production, secondary sources: 4.638 million barrels a day (up 0.090 on October), for 2026-11 (OPEC Monthly Oil Market Report, December 2026, released 2026-12-14, read, T0 D3). 2025 average 4.027, so 15.2% higher. Second quarter of 2026 1.628. Iraq's own report 4.892",
+"file": "vault/data/readings.csv",
+"date": "2026-12-14",
+"status": "read",
+"url": "https://publications.opec.org/momr/chapter/164/3073"
+},
+{
+"id": "D37-109",
+"type": "reading",
+"text": "Kuwait crude oil production, secondary sources: 2.061 million barrels a day (up 0.062 on October), for 2026-11 (OPEC Monthly Oil Market Report, December 2026, released 2026-12-14, read, T0 D3). 2025 average 2.475, so 16.7% lower. Second quarter of 2026 0.859. Kuwait's own report 2.150",
+"file": "vault/data/readings.csv",
+"date": "2026-12-14",
+"status": "read",
+"url": "https://publications.opec.org/momr/chapter/164/3073"
+},
+{
+"id": "D37-110",
+"type": "reading",
+"text": "UAE crude oil production, secondary sources: 4.029 million barrels a day (up 0.021 on October), for 2026-11 (OPEC Monthly Oil Market Report, December 2026, released 2026-12-14, read, T0 D3). 2025 average 3.167, so 27.2% higher. The UAE has given no figure of its own since the third quarter of 2026",
+"file": "vault/data/readings.csv",
+"date": "2026-12-14",
+"status": "read",
+"url": "https://publications.opec.org/momr/chapter/164/3073"
+},
+{
+"id": "D37-111",
+"type": "reading",
+"text": "DoC crude oil production (OPEC and its ten partners), secondary sources: 41.450 million barrels a day (up 0.115 on October), for 2026-11 (OPEC Monthly Oil Market Report, December 2026, released 2026-12-14, read, T0 D3). Partners 13.787 (down 0.332), with Russia 8.488 (down 0.218) and Kazakhstan 1.768 (down 0.121). The same DoC figure as the Saudi Gazette report (D37-055)",
+"file": "vault/data/readings.csv",
+"date": "2026-12-14",
+"status": "read",
+"url": "https://publications.opec.org/momr/chapter/164/3073"
+},
+{
+"id": "D37-112",
+"type": "reading",
+"text": "Demand for DoC crude in 2027, OPEC's forecast: 43.9 million barrels a day (up 1.8 on 2026), for 2027 (OPEC Monthly Oil Market Report, December 2026, released 2026-12-14, read, T2 D3). World oil demand 108.2 minus non-DoC liquids and DoC NGLs 64.3. 2026: 42.1 (down 0.6). The 2027 figure is 2.45 above November's DoC crude output of 41.45 (D37-111). DoC output was below this demand in each quarter of 2026 with data (balance -3.0, -5.3 and -3.8)",
+"file": "vault/data/readings.csv",
+"date": "2026-12-14",
+"status": "read",
+"url": "https://publications.opec.org/momr/chapter/164/3073"
+},
+{
+"id": "D37-113",
+"type": "reading",
+"text": "Aramco Arab Light official selling price to Asia, January 2027 loadings: -8.00 dollars a barrel against the Oman/Dubai average, for 2027-01 (Saudi Aramco, as published by Argaam, released 2026-12-05, second-hand, T3 D1). Down 1.00 from December (D37-114). Other grades to Asia: Super Light -6.35, Extra Light -7.50, Medium -9.00, Heavy -10.35. Arab Light to Northwest Europe -1.15 and to the Mediterranean -1.35 against ICE Brent, to North America +4.60 against ASCI. Aramco posts no price table on its public site. The same figure as the lead D37-056",
+"file": "vault/data/readings.csv",
+"date": "2026-12-05",
+"status": "second-hand",
+"url": "https://www.argaam.com/en/article/articledetail/id/1958932"
+},
+{
+"id": "D37-114",
+"type": "reading",
+"text": "Aramco Arab Light official selling price to Asia, December 2026 loadings: -7.00 dollars a barrel against the Oman/Dubai average, for 2026-12 (Saudi Aramco, as published by Argaam, released 2026-11-05, second-hand, T3 D1). Up 2.00 from November (so -9.00 for November). Northwest Europe -0.15, Mediterranean -0.35, North America +4.60. The page prints the Super Light and Extra Light heads in the other order from January's (see the record)",
+"file": "vault/data/readings.csv",
+"date": "2026-11-05",
+"status": "second-hand",
+"url": "https://www.argaam.com/en/article/articledetail/id/1951139"
+},
+{
+"id": "D37-115",
+"type": "reading",
+"text": "Hon Hai (2317) consolidated revenue, November 2026: 1260.80 billion New Taiwan dollars (up 49.33% on a year, down 3.41% on October), for 2026-11 (Hon Hai, filed on the Taiwan Stock Exchange's MOPS, released by 2027-01-02, read, T0 D3). January to November 10,235.89 billion, up 41.43%",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html"
+},
+{
+"id": "D37-116",
+"type": "reading",
+"text": "Quanta (2382) consolidated revenue, November 2026: 370.24 billion New Taiwan dollars (up 91.88% on a year, up 4.81% on October), for 2026-11 (Quanta, filed on the Taiwan Stock Exchange's MOPS, released by 2027-01-02, read, T0 D3). January to November 3,684.85 billion, up 99.05%. Company note: 產品組合變更 (change in product mix)",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html"
+},
+{
+"id": "D37-117",
+"type": "reading",
+"text": "Wistron (3231) consolidated revenue, November 2026: 560.87 billion New Taiwan dollars (up 99.86% on a year, up 39.30% on October), for 2026-11 (Wistron, filed on the Taiwan Stock Exchange's MOPS, released by 2027-01-02, read, T0 D3). January to November 3,854.32 billion, up 99.57%. Company note: 主係客戶需求增加 (mainly higher customer demand)",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html"
+},
+{
+"id": "D37-118",
+"type": "reading",
+"text": "Wiwynn (6669) consolidated revenue, November 2026: 171.57 billion New Taiwan dollars (up 77.08% on a year, up 3.89% on October), for 2026-11 (Wiwynn, filed on the Taiwan Stock Exchange's MOPS, released by 2027-01-02, read, T0 D3). January to November 1,325.98 billion, up 56.66%. Company note: 主要係客戶需求強勁 (strong customer demand)",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html"
+},
+{
+"id": "D37-119",
+"type": "reading",
+"text": "MediaTek (2454) consolidated revenue, November 2026: 71.51 billion New Taiwan dollars (up 52.47% on a year, up 29.94% on October), for 2026-11 (MediaTek, filed on the Taiwan Stock Exchange's MOPS, released by 2027-01-02, read, T0 D3). January to November 595.92 billion, up 9.40%. Company note: 主要因資料中心AI加速器ASIC營收首度大幅放量 (mainly because revenue from data center AI accelerator chips rose sharply for the first time)",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html"
+},
+{
+"id": "D37-120",
+"type": "reading",
+"text": "ASE Technology (3711) consolidated revenue, November 2026: 95.03 billion New Taiwan dollars (up 61.56% on a year, up 7.23% on October), for 2026-11 (ASE Technology, filed on the Taiwan Stock Exchange's MOPS, released by 2027-01-02, read, T0 D3). January to November 792.53 billion, up 35.12%. Company note: 市場需求遠超供給，產能持續滿載 (demand far above supply, plants running full)",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html"
+},
+{
+"id": "D37-121",
+"type": "reading",
+"text": "TSMC (2330) consolidated revenue, November 2026, as filed on MOPS: 561.91 billion New Taiwan dollars (up 63.52% on a year, down 4.25% on October), for 2026-11 (TSMC, filed on the Taiwan Stock Exchange's MOPS, released by 2027-01-02, read, T0 D3). The same as TSMC's own release (D37-064). January to November 5,047.52 billion, up 45.29%",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html"
+},
+{
+"id": "D37-122",
+"type": "reading",
+"text": "Combined November 2026 revenue of the six firms on the browse list (Hon Hai, Quanta, Wistron, Wiwynn, MediaTek, ASE): 2530.01 billion New Taiwan dollars (up 66.4% on a year), for 2026-11 (computed by the Desk from MOPS, released by 2027-01-02, computed, T0 D3). November 2025: 1,520.45 billion. With TSMC the seven firms made 3,091.91 billion (up 65.9%)",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "computed",
+"url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html"
+},
+{
+"id": "D37-123",
+"type": "reading",
+"text": "US beef plant registrations in China's register of overseas food makers, state valid: 702 registrations (category 0101 beef products, country USA), for as searched 2027-01-02 (GACC (China customs), register of overseas food makers, released 2027-01-02 (searched), read, T1 D3). 744 rows in all states: 702 valid, 41 with imports suspended and 1 cancelled",
+"file": "vault/data/readings.csv",
+"date": "2027-01-02 (searched)",
+"status": "read",
+"url": "https://ciferquery.singlewindow.cn/"
+},
+{
+"id": "D37-124",
+"type": "reading",
+"text": "US beef plant registrations with imports suspended (暂停进口): 41 registrations, for as searched 2027-01-02 (GACC (China customs), register of overseas food makers, released 2027-01-02 (searched), read, T1 D3). Registered from 2019-12-25 to 2024-06-11. The list does not show the date each suspension began",
+"file": "vault/data/readings.csv",
+"date": "2027-01-02 (searched)",
+"status": "read",
+"url": "https://ciferquery.singlewindow.cn/"
+},
+{
+"id": "D37-125",
+"type": "reading",
+"text": "Earliest expiry date among valid US beef plant registrations: 2027-01-10 date (2 registrations), for as searched 2027-01-02 (GACC (China customs), register of overseas food makers, released 2027-01-02 (searched), computed, T1 D3). The latest is 2031-12-13. 40 valid registrations expire in 2027 (2 in January, 6 in March, 10 in May, 1 in July, 2 in September, 10 in October, 7 in November and 2 in December) and 27 in 2028",
+"file": "vault/data/readings.csv",
+"date": "2027-01-02 (searched)",
+"status": "computed",
+"url": "https://ciferquery.singlewindow.cn/"
+},
+{
+"id": "D37-126",
+"type": "reading",
+"text": "US beef plant registrations dated 15 May 2026: 77 registrations (all valid, expiring 2031-05-15), for 2026-05-15 (GACC (China customs), register of overseas food makers, released 2027-01-02 (searched), computed, T1 D3). The same as the 77 new registrations in the AgWeb report (D37-080). 15 more were registered later in 2026 and none in 2025. 554 registrations now run about ten years from their registration date (522 valid, 32 suspended). The register shows no extension dates, so the report's 425 extensions cannot be checked",
+"file": "vault/data/readings.csv",
+"date": "2027-01-02 (searched)",
+"status": "computed",
+"url": "https://ciferquery.singlewindow.cn/"
+},
+{
 "id": "round22",
 "type": "round",
 "text": "Reserved, not yet run: Level 3 chapter, the lever",
@@ -39772,6 +40060,14 @@
 "plan_version": "6.2"
 },
 {
+"id": "D-37-06",
+"type": "decision",
+"text": "Browse list pass 5 was read in the owner's browser the same day (the owner: use the remote browser): JMIC's advisory of 31 December 2026 through UKMTO, OPEC's December report on its public report pages, Aramco's selling prices through Argaam, MOPS's November revenue table on the exchange's archive host, and China's customs register through its own search form. Tiering: JMIC's threat levels and statements T2 at D3, JMIC's traffic counts (from US NCAGS and S&P) T0 at D2, OPEC's output tables T0 at D3 and its demand forecast T2 at D3, Aramco's prices through Argaam T3 at D1 and second-hand, MOPS revenue T0 at D3, the customs register's states T1 at D3. The JMIC and OPEC PDFs and the register's row list stay out of the public repo for the publishers' terms. The records keep figures, short phrases and checksums, and the files sit in the project's private folder. An AI chat answer the owner shared on the same firms was checked against MOPS and not used (VF-55). Why: Reading the record beats a news report of it (R-LADDER). No sign-in, terms or check was worked around: OPEC's report pages and the register's form are public, the owner's own download of OPEC's PDF served only as a second copy, and the register was read through its own buttons (PLAN 8.7)",
+"file": "vault/decisions.jsonl",
+"date": "2027-01-02",
+"plan_version": "6.2"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -40208,7 +40504,7 @@
 "type": "blocked_source",
 "text": "Taiwan's Market Observation Post System (MOPS): listed companies' monthly revenue for November 2026. TSMC's own release for November 2026 (R37D-05). The other companies were not read",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner: a browser pass",
+"status": "closed: read in the owner's browser (browse list pass 5, 2 January 2027) on the exchange's MOPS archive host, the old address now giving 404. November 2026 revenue: Hon Hai 1,260.80 billion New Taiwan dollars (up 49.33% on a year), Quanta 370.24 (up 91.88%), Wistron 560.87 (up 99.86%), Wiwynn 171.57 (up 77.08%), MediaTek 71.51 (up 52.47%), ASE 95.03 (up 61.56%). D37-115 to D37-122",
 "url": "https://mops.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html"
 },
 {
@@ -40216,7 +40512,7 @@
 "type": "blocked_source",
 "text": "OPEC's Monthly Oil Market Report of December 2026: crude oil production by secondary sources for November 2026, and the call on OPEC crude for 2027. Saudi Gazette's report of 14 December 2026 (R37C-06, T4)",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner: a browser pass",
+"status": "closed: read in the owner's browser (browse list pass 5, 2 January 2027) on OPEC's public report pages (publications.opec.org), checked against the PDF the owner uploaded. November 2026 crude output by secondary sources: OPEC 27,663 thousand barrels a day (up 447), Saudi Arabia 9,502, Iran 1,869, Iraq 4,638, DoC 41,450. Demand for DoC crude 2027: 43.9 million barrels a day. D37-105 to D37-112",
 "url": "https://www.opec.org/monthly-oil-market-report.html"
 },
 {
@@ -40224,7 +40520,7 @@
 "type": "blocked_source",
 "text": "Saudi Aramco's official selling prices for January 2027 loadings (Arab Light and the other grades, to Asia). A report citing Argaam (R37C-07, lead) and Argaam's October 2026 table (R37C-08)",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner: a browser pass",
+"status": "closed: Aramco's site shows no public price table, so Argaam's January and December 2026 articles were read in the owner's browser (browse list pass 5, 2 January 2027). Arab Light to Asia: minus 8.00 for January 2027, minus 7.00 for December 2026. Second-hand until Aramco's own table is read. D37-113, D37-114",
 "url": "https://www.aramco.com/"
 },
 {
@@ -40232,7 +40528,7 @@
 "type": "blocked_source",
 "text": "The latest JMIC weekly dashboard or advisory note for the Strait of Hormuz and the Red Sea (late December 2026): the threat level, the count of incidents and any traffic figure, as published on UKMTO's site. Gulf News on the JMIC warning of 27 December 2026 (R37B-07, T4)",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner: a browser pass",
+"status": "closed: read in the owner's browser (browse list pass 5, 2 January 2027): JMIC's Update 127 of 31 December 2026, the same file the owner uploaded. Strait of Hormuz severe, Bab el-Mandeb and the southern Red Sea substantial, 22 vessels struck in December, 157 US-facilitated Hormuz transits over 27 to 30 December against a 2025 baseline of about 138 a day. D37-095 to D37-104",
 "url": "https://www.ukmto.org/partner-products/jmic-products"
 },
 {
@@ -40240,7 +40536,7 @@
 "type": "blocked_source",
 "text": "China customs (GACC) register of overseas food makers (CIFER): the number of US beef plants with a valid registration and their expiry dates. AgWeb, citing USMEF, on the May 2026 extensions (R37E-12, T4)",
 "file": "vault/blocked.jsonl",
-"status": "waiting on owner: a browser pass",
+"status": "closed: searched in the owner's browser (browse list pass 5, 2 January 2027) with the register's own form. US beef products: 744 rows, 702 valid, 41 with imports suspended, 1 cancelled. Valid expiry dates run from 2027-01-10 to 2031-12-13, 40 of them in 2027. No addresses copied. D37-123 to D37-126",
 "url": "https://ciferquery.singlewindow.cn/"
 },
 {
@@ -63042,6 +63338,326 @@
 "to": "round37"
 },
 {
+"from": "D37-095",
+"rel": "reads",
+"to": "LOG-03"
+},
+{
+"from": "D37-095",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-096",
+"rel": "reads",
+"to": "LOG-03"
+},
+{
+"from": "D37-096",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-097",
+"rel": "reads",
+"to": "LOG-03"
+},
+{
+"from": "D37-097",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-098",
+"rel": "reads",
+"to": "LOG-03"
+},
+{
+"from": "D37-098",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-099",
+"rel": "reads",
+"to": "LOG-03"
+},
+{
+"from": "D37-099",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-100",
+"rel": "reads",
+"to": "LOG-03"
+},
+{
+"from": "D37-100",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-101",
+"rel": "reads",
+"to": "LOG-03"
+},
+{
+"from": "D37-101",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-102",
+"rel": "reads",
+"to": "LOG-03"
+},
+{
+"from": "D37-102",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-103",
+"rel": "reads",
+"to": "LOG-03"
+},
+{
+"from": "D37-103",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-104",
+"rel": "reads",
+"to": "LOG-03"
+},
+{
+"from": "D37-104",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-105",
+"rel": "reads",
+"to": "ENE-08"
+},
+{
+"from": "D37-105",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-106",
+"rel": "reads",
+"to": "ENE-08"
+},
+{
+"from": "D37-106",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-107",
+"rel": "reads",
+"to": "ENE-08"
+},
+{
+"from": "D37-107",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-108",
+"rel": "reads",
+"to": "ENE-08"
+},
+{
+"from": "D37-108",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-109",
+"rel": "reads",
+"to": "ENE-08"
+},
+{
+"from": "D37-109",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-110",
+"rel": "reads",
+"to": "ENE-08"
+},
+{
+"from": "D37-110",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-111",
+"rel": "reads",
+"to": "ENE-08"
+},
+{
+"from": "D37-111",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-112",
+"rel": "reads",
+"to": "ENE-08"
+},
+{
+"from": "D37-112",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-113",
+"rel": "reads",
+"to": "ENE-19"
+},
+{
+"from": "D37-113",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-114",
+"rel": "reads",
+"to": "ENE-19"
+},
+{
+"from": "D37-114",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-115",
+"rel": "reads",
+"to": "ITA-01"
+},
+{
+"from": "D37-115",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-116",
+"rel": "reads",
+"to": "ITA-01"
+},
+{
+"from": "D37-116",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-117",
+"rel": "reads",
+"to": "ITA-01"
+},
+{
+"from": "D37-117",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-118",
+"rel": "reads",
+"to": "ITA-01"
+},
+{
+"from": "D37-118",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-119",
+"rel": "reads",
+"to": "ITA-01"
+},
+{
+"from": "D37-119",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-120",
+"rel": "reads",
+"to": "ITA-01"
+},
+{
+"from": "D37-120",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-121",
+"rel": "reads",
+"to": "ITA-01"
+},
+{
+"from": "D37-121",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-122",
+"rel": "reads",
+"to": "ITA-01"
+},
+{
+"from": "D37-122",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-123",
+"rel": "reads",
+"to": "FOO-11"
+},
+{
+"from": "D37-123",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-124",
+"rel": "reads",
+"to": "FOO-11"
+},
+{
+"from": "D37-124",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-125",
+"rel": "reads",
+"to": "FOO-11"
+},
+{
+"from": "D37-125",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-126",
+"rel": "reads",
+"to": "FOO-11"
+},
+{
+"from": "D37-126",
+"rel": "in",
+"to": "round37"
+},
+{
 "from": "D-20-01",
 "rel": "in",
 "to": "round20"
@@ -70275,6 +70891,51 @@
 "from": "D-37-05",
 "rel": "used",
 "to": "D-37-03"
+},
+{
+"from": "D-37-06",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D-37-06",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-37-06",
+"rel": "relied_on",
+"to": "R-DEPTH"
+},
+{
+"from": "D-37-06",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-37-06",
+"rel": "relied_on",
+"to": "R-OPEN-SOURCE-ETHICS"
+},
+{
+"from": "D-37-06",
+"rel": "used",
+"to": "round37"
+},
+{
+"from": "D-37-06",
+"rel": "used",
+"to": "D-37-02"
+},
+{
+"from": "D-37-06",
+"rel": "used",
+"to": "D-37-05"
+},
+{
+"from": "D-37-06",
+"rel": "used",
+"to": "D-BRW-04"
 },
 {
 "from": "REQ-008",

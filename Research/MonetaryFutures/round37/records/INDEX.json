@@ -520,5 +520,50 @@
   "url": "https://news.usni.org/2026/12/28/usni-news-fleet-and-marine-tracker-dec-28-2026",
   "read": "2027-01-02",
   "how": "reader"
+ },
+ {
+  "file": "jmic_update127_2026-12-31_browser.md",
+  "bytes": 4307,
+  "sha256": "0bcad9f94d3e3ea404dbda5b3bbcab597ab37cce5b67c74d5a61454abac7b593",
+  "origin": "JMIC Update 127 to the JMIC Advisory Note (ICOD 31 December 2026 06:00 UTC), read in the owner's browser: figures, threat levels and short phrases with page numbers, and the PDF's checksum. The PDF itself (Crown copyright) is kept privately, not in the repo",
+  "url": "https://www.ukmto.org/partner-products/jmic-products",
+  "read": "2027-01-02",
+  "how": "browser"
+ },
+ {
+  "file": "opec_momr_2026-12_browser.md",
+  "bytes": 5966,
+  "sha256": "e0ff67634689a94390304f832c6e6d9aa613842aaa09a04042729787f78c45c5",
+  "origin": "OPEC Monthly Oil Market Report, December 2026: Tables 5 - 7, 5 - 8, 10 - 1 and 10 - 2, read on OPEC's public report pages in the owner's browser and checked against the report's PDF and appendix (checksums given). The PDF itself is kept privately, not in the repo",
+  "url": "https://publications.opec.org/momr/chapter/164/3073",
+  "read": "2027-01-02",
+  "how": "browser"
+ },
+ {
+  "file": "aramco_osp_argaam_2026-12_2027-01_browser.md",
+  "bytes": 2891,
+  "sha256": "1461029e1a8a800d80c37d1355c9cc5a7aea0d51e074bc8bba9e9dd9cb07a3e1",
+  "origin": "Aramco official selling prices for December 2026 and January 2027 loadings, the tables as published by Argaam (second-hand), read in the owner's browser",
+  "url": "https://www.argaam.com/en/article/articledetail/id/1958932",
+  "read": "2027-01-02",
+  "how": "browser"
+ },
+ {
+  "file": "mops_t21sc03_115_11_browser.md",
+  "bytes": 3170,
+  "sha256": "c8cc95e6db2d705efc01aa0bd23ab207650c6c128c6a0b1d7e8d996ddc731f61",
+  "origin": "Taiwan MOPS monthly revenue table for November 2026 (listed companies), seven rows as read in the owner's browser, with the page file's checksum",
+  "url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+  "read": "2027-01-02",
+  "how": "browser"
+ },
+ {
+  "file": "cifer_us_beef_2027-01-02_browser.md",
+  "bytes": 3573,
+  "sha256": "947a5097cbe9ed1cba455dcd506ea11296ae02d15404a31a4a0f9f91ca20e8aa",
+  "origin": "China customs (GACC) register of overseas food makers, US beef products: the page's counts by state and the Desk's counts of expiry and registration dates from the 744 rows, searched in the owner's browser. The row list itself is kept privately, not in the repo",
+  "url": "https://ciferquery.singlewindow.cn/",
+  "read": "2027-01-02",
+  "how": "browser"
  }
 ]

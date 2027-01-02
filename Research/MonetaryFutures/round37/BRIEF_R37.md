@@ -10,6 +10,7 @@ Written 2027-01-02 by the Desk. The data audit of 2 January 2027 (engine/DATA_AU
 4. Recomputed every number from its record a second time (VERIFY_R37.md, 30 checks) and attacked the round from 11 points of view (REDTEAM_R37.md, 23 findings).
 5. Scored one old prediction whose record is now out (P5-42, No) and re-checked the 40 older decisions that the new browser fallback rule had flagged (all hold).
 6. Second pass, the same day: tested the seven hosts the owner then allowed and read four records from them (13 more readings, section below).
+7. Browse pass, the same day: read the five pages of browse list pass 5 in the owner's browser (32 more readings, section below).
 
 ## What the records show (selected, each with its date)
 
@@ -62,23 +63,40 @@ Plain words: a chokepoint is a narrow sea passage that many ships must use. AIS 
 
 Not read in the second pass: UKMTO's alerts and weekly reports load through scripts that a Cloudflare check refuses, and China's customs register runs its search through scrambled code. Both go to the owner's browser (BLK-058, BLK-059). PortWatch's own search page timed out in the reach test, but its data service opened.
 
+## Browse pass: five pages in the owner's browser (2 January 2027)
+
+After the second pass, the owner asked the Desk to use their browser for the pages this machine cannot read. The Desk read all five rows of browse list pass 5 in the owner's Chrome the same morning and added 32 readings (D37-095 to D37-126) from 5 records, so the round now holds 126 readings from 63 records (D-37-06). No sign-in, payment or new terms were used.
+
+- Hormuz and the Red Sea (JMIC's advisory of 31 December 2026, published by UKMTO). JMIC rates the Strait of Hormuz severe, the second highest of its five levels, and Bab el-Mandeb and the southern Red Sea substantial. It counts 22 vessels struck in the strait in December and 262 confirmed incidents in the region since 1 March. US-facilitated transits were 157 over 27 to 30 December, about 39 a day, against JMIC's 2025 baseline of about 138 a day, so about 72 percent fewer. S&P's count of other cargo ships above 1,000 deadweight tons was zero on each day from 24 to 30 December, and about 184 commercial ships waited at anchor east of the strait on 31 December. Bab el-Mandeb had 97 transits over the same four days, about 24 a day against a 2023 baseline of about 61.
+- Three Hormuz measures side by side: JMIC's escorted count (about 72 percent below its baseline), PortWatch's signal-based count (96.5 percent below its own 2025 average of 85.5 a day) and UKMTO's "about 80 percent" for 10 to 16 December. They count other ships against other baselines, so the Desk shows all three and does not pick one (VF-45).
+- OPEC's own tables (December report, 14 December 2026). OPEC's crude output by secondary sources was 27.663 million barrels a day in November 2026, up 0.447 on October, after a low of 19.993 in the second quarter. Saudi Arabia (9.502), Iraq (4.638) and the UAE (4.029) produced more than their 2025 averages, while Iran (1.869, 43 percent below 2025) and Kuwait (2.061) produced less. OPEC and its partners (the DoC) produced 41.45. OPEC's forecast of the demand for their crude in 2027 is 43.9, which is 2.45 more than November's output. The news report behind R37C-06 had the same November figures (VF-49).
+- Aramco's selling prices (through Argaam, second-hand). Aramco set Arab Light to Asia at 8.00 dollars below the Oman/Dubai average for January 2027 loadings, 1.00 lower than for December, and cut every Asia grade by the same 1.00. Aramco posts no public price table, so the reading stays second-hand.
+- Taiwan's AI hardware firms (MOPS, November 2026). Revenue rose on a year at all six firms on the list: Wistron up 99.9 percent, Quanta 91.9, Wiwynn 77.1, ASE 61.6, MediaTek 52.5 and Hon Hai 49.3. Together they made 2,530 billion New Taiwan dollars, up 66.4 percent. MediaTek's note says its revenue from data center AI chips rose sharply for the first time. TSMC's row on MOPS matches TSMC's own release.
+- China's register of US beef plants (GACC, searched 2 January 2027). 702 US beef registrations are valid, 41 have imports suspended and 1 is cancelled. The first valid ones expire on 10 January 2027, and 40 expire during 2027. 77 were registered on 15 May 2026, the same number as in the news report behind R37E-12, and none in 2025. The register shows no extension dates, so the report's 425 extensions cannot be checked.
+- An AI chat answer that the owner shared on the same Taiwanese firms had 3 wrong figures when checked against MOPS (VF-55). The Desk uses the record.
+
+Plain words: JMIC is the Joint Maritime Information Center, a naval information office that rates threats to shipping. NCAGS is the US Navy's naval cooperation and guidance for shipping, which counts the ships it helps through. Deadweight tons measure how much a ship can carry. The DoC is the Declaration of Cooperation, OPEC's 12 members plus 10 partners such as Russia. An official selling price is the price Aramco sets each month for its crude, written as a gap to a benchmark price.
+
+Kept private: the JMIC and OPEC PDFs and the register's row list sit in the project's private folder, not in the public repo, because of the publishers' terms (RT-34, RT-38).
+
 ## What could not be read, and why
 
-- Refused by the site: MOPS, Taiwan's filing system (a security refusal page), www.opec.org (HTTP 403) and a bot check on www.cftc.gov (the CFTC's data API was used). These go to the owner's browser as browse list pass 5 (BLK-055 to BLK-057).
+- Refused by the site: MOPS, Taiwan's filing system (a security refusal page), www.opec.org (HTTP 403) and a bot check on www.cftc.gov (the CFTC's data API was used). MOPS and OPEC's report were then read in the owner's browser (browse pass above). Aramco posts no public price table, so its prices come through Argaam and stay second-hand.
 - Needs a free key: the EIA API and the Census trade API. A key would be the owner's own sign-up (D-37-03). The EIA data used here came from EIA's own pages.
 - Not on this machine's allowed list: Taiwan's defense ministry, Korea's trade ministry and customs service, and the Census Bureau's business survey. The Federal Reserve Board, PortWatch's data, Taiwan's central bank, UKMTO, the yuan fixing page and China's customs register were allowed later on 2 January 2027 (second pass above).
-- Open but not readable from this machine: UKMTO's alert data (a Cloudflare check on its scripts) and China's customs register (a search run through scrambled code). These go to the owner's browser (BLK-058, BLK-059).
+- Open but not readable from this machine: UKMTO's alert data (a Cloudflare check on its scripts) and China's customs register (a search run through scrambled code). Both were read in the owner's browser (browse pass above).
 - Stale copies rejected: the DSCA arms sales list (newest item January 2026) and the FAA's Venezuela notice (expired February 2026).
 
 ## Where everything is
 
-- vault/data/readings.csv: the 94 readings (81 from the first pass, 13 from the second). vault/INDEX.md lists them.
-- round37/lanes: five claim tables (R37A positioning 39 rows, R37B footprints 10, R37C chokepoints and energy 20, R37D AI and chips 9, R37E rules, calendars, households and China's quiet levers 16).
-- round37/records and INDEX.json: 58 records with checksums. tools/sweep_compute.py recomputes every derived number.
-- VERIFY_R37.md (40 checks), REDTEAM_R37.md (33 findings), decisions D-37-01 to D-37-05, and 40 re-check lines in vault/rechecks.jsonl.
+- vault/data/readings.csv: the 126 readings (81 from the first pass, 13 from the second, 32 from the browse pass). vault/INDEX.md lists them.
+- round37/lanes: five claim tables (R37A positioning 39 rows, R37B footprints 14, R37C chokepoints and energy 36, R37D AI and chips 17, R37E rules, calendars, households and China's quiet levers 20).
+- round37/records and INDEX.json: 63 records with checksums. tools/sweep_compute.py recomputes every derived number.
+- VERIFY_R37.md (59 checks), REDTEAM_R37.md (42 findings), decisions D-37-01 to D-37-06, and 40 re-check lines in vault/rechecks.jsonl.
 
 ## Next sweep
 
-- Read the records behind the 15 second-hand readings once their hosts open or in the owner's browser.
+- Read the records behind the 17 second-hand readings and leads once their hosts open or in the owner's browser. Aramco's prices stay second-hand unless Aramco publishes its own table.
+- JMIC's next update, for Hormuz and Bab el-Mandeb counts after 30 December, and whether the two valid US beef registrations that expire on 10 January 2027 are renewed.
 - PortWatch's next weekly update, a week after 29 December, will show the first days of China's Bohai Strait warning and whether Hormuz traffic moved.
 - Dates that matter next: the EIA weekly report on 6 January 2027, the CFTC reports each week, China's customs data for December in mid-January (P32-01, P32-02, P32-13), the Bank of Japan on 22 January (P33-02), and the Ministry of Finance's intervention release at the end of January (P5-41).

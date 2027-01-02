@@ -57,7 +57,7 @@ Requests in: 4. Rounds and updates out: 1. Predictions scored: 0. Due in the qua
 
 | Date | Kind | Title | Summary |
 |---|---|---|---|
-| 2027-01-02 | Round (Desk) | Round 37: The first data sweep of the audit's gaps: 94 readings from 58 records (REQ-039, Vault) | The data audit of 2 January listed the official datasets the Desk had never read from the record. |
+| 2027-01-02 | Round (Desk) | Round 37: The first data sweep of the audit's gaps: 126 readings from 63 records (REQ-039, Vault) | The data audit of 2 January listed the official datasets the Desk had never read from the record. |
 
 ### Predictions due
 

@@ -55,6 +55,31 @@
    "check": "cbc page file matches the reader's quarterly figures",
    "ok": true,
    "detail": "{'2026 Q2': -44.46, '2026 Q1': -125.93, '2025 Q4': -68.48, '2025 Q3': 12.87}, mismatches: none"
+  },
+  {
+   "check": "jmic annex and traffic figures match readings",
+   "ok": true,
+   "detail": "Bab el-Mandeb 27 to 30 Dec 97 (24.25 a day), 24 to 26 Dec 24.0 a day, Hormuz cargo [0, 0, 0, 0, 0, 0, 0], facilitated against baseline -71.6%, PortWatch 2025 Hormuz 85.5 a day and its fall -96.5%"
+  },
+  {
+   "check": "opec tables add up and match readings",
+   "ok": true,
+   "detail": "members and partners add to the totals within 2 thousand b/d in all 9 columns: True. (a)-(b) within 0.1 in both balance tables: True. 2027 demand for DoC crude 43.9. Mismatches: none"
+  },
+  {
+   "check": "aramco tables match readings, every Asia grade down 1.00",
+   "ok": true,
+   "detail": "Asia changes [-1.0, -1.0, -1.0, -1.0, -1.0], Arab Light Europe, Mediterranean and North America changes [-1.0, -1.0, 0.0]"
+  },
+  {
+   "check": "mops rows: percents recomputed, readings and TSMC's release match",
+   "ok": true,
+   "detail": "7 rows, six-firm total 2530.01 billion against 1520.45, mismatches: none"
+  },
+  {
+   "check": "cifer counts add up and match readings",
+   "ok": true,
+   "detail": "{'有效 (valid)': 702, '暂停进口 (import suspended)': 41, '注销 (cancelled)': 1, 'All': 744}, expiry years ['40', '27', '132', '390', '113', '702'], registration years ['114', '390', '23', '38', '25', '20', '0', '92', '702'], private row list checked (same checksum)"
   }
  ],
  "cot_disaggregated": {
@@ -1838,6 +1863,121 @@
   "2026 Q1": -125.93,
   "2025 Q4": -68.48,
   "2025 Q3": 12.87
+ },
+ "jmic": {
+  "annex": {
+   "Cargo vessels, Strait of Hormuz total": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "Cargo vessels, Bab el-Mandeb total": [
+    18,
+    12,
+    21,
+    12,
+    20,
+    15,
+    15
+   ],
+   "Tankers (all types), Strait of Hormuz total": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "Tankers (all types), Bab el-Mandeb total": [
+    4,
+    10,
+    7,
+    5,
+    13,
+    9,
+    8
+   ]
+  },
+  "bam_27_30": 97,
+  "facilitated_vs_baseline_pct": -71.6
+ },
+ "opec": {
+  "nov26_tbd": {
+   "Algeria": 1003,
+   "Congo": 268,
+   "Equatorial Guinea": 51,
+   "Gabon": 222,
+   "IR Iran": 1869,
+   "Iraq": 4638,
+   "Kuwait": 2061,
+   "Libya": 1308,
+   "Nigeria": 1565,
+   "Saudi Arabia": 9502,
+   "UAE": 4029,
+   "Venezuela": 1148,
+   "Total OPEC": 27663,
+   "Azerbaijan": 452,
+   "Bahrain": 161,
+   "Brunei": 88,
+   "Kazakhstan": 1768,
+   "Malaysia": 306,
+   "Mexico": 1435,
+   "Oman": 933,
+   "Russia": 8488,
+   "Sudan": 21,
+   "South Sudan": 135,
+   "Total Non-OPEC DoC": 13787,
+   "Total DoC": 41450
+  },
+  "demand_doc_crude_2027_mbd": 43.9
+ },
+ "aramco": {
+  "asia_jan2027": [
+   "- 6.35",
+   "- 7.50",
+   "- 8.00",
+   "- 9.00",
+   "- 10.35"
+  ],
+  "asia_dec2026": [
+   "-5.35",
+   "-6.50",
+   "-7.00",
+   "-8.00",
+   "-9.35"
+  ],
+  "asia_change": [
+   -1.0,
+   -1.0,
+   -1.0,
+   -1.0,
+   -1.0
+  ]
+ },
+ "mops": {
+  "six_firms_nov2026_bn": 2530.01,
+  "six_firms_nov2025_bn": 1520.45
+ },
+ "cifer": {
+  "counts": {
+   "有效 (valid)": 702,
+   "暂停进口 (import suspended)": 41,
+   "注销 (cancelled)": 1,
+   "All": 744
+  },
+  "valid_expiry_years": [
+   "40",
+   "27",
+   "132",
+   "390",
+   "113",
+   "702"
+  ]
  },
  "fred": {
   "CHNTOT": {

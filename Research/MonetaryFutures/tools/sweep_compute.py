@@ -30,6 +30,16 @@ What it computes
   h41      Fed H.4.1 release of 31 December 2026: repo with foreign official accounts (FIMA) is 0 for the
            week ended 30 December, the same as the FRED series used to score P5-42 (D-37-04).
   cbc      Taiwan central bank page file: the four quarterly net purchases match D37-035 to D37-038.
+  Browse pass (2 January 2027, the owner's browser, records kept as notes of figures):
+  jmic     JMIC annex: Bab el-Mandeb cargo vessels and tankers add up to 97 for 27 to 30 December, no Hormuz
+           cargo transit, and the facilitated count against the baseline and PortWatch's 2025 average (D37-099 to D37-103).
+  opec     OPEC Table 5 - 7: members and partners add up to the totals within rounding, the November rows
+           match D37-105 to D37-111, and (a)-(b) in Tables 10 - 1 and 10 - 2 gives the demand for DoC crude (D37-112).
+  aramco   Argaam's two tables: Arab Light to Asia -8.00 and -7.00 (D37-113, D37-114), every Asia grade down 1.00.
+  mops     MOPS rows: each printed percent recomputed from the revenue columns (MOPS cuts percents to two
+           decimals rather than rounding them), D37-115 to D37-122, and the TSMC row equals D37-064.
+  cifer    Register counts add up (744 = 702 + 41 + 1) and match D37-123 to D37-126. When the private row list
+           is on this machine, its checksum and counts are checked too.
 """
 import csv, io, json, re, sys
 from collections import defaultdict
@@ -231,6 +241,128 @@ if cbc.exists():
     bad = [i for i, q in rows_.items() if i not in RD or got.get(q) != float(RD[i]["value"])]
     check("cbc page file matches the reader's quarterly figures", not bad and len(got) == 4, f"{got}, mismatches: {', '.join(bad) or 'none'}")
     out["cbc"] = got
+
+# ---------- browse pass (2 January 2027, the owner's browser): records kept as notes of figures
+def md_tables(p):
+    out, cur = [], None
+    for l in p.read_text(encoding="utf-8").splitlines():
+        if l.startswith("|"):
+            cells = [c.strip() for c in l.strip().strip("|").split("|")]
+            if cur is None:
+                cur = [cells, []]
+            elif not set("".join(cells)) <= set("-: "):
+                cur[1].append(cells)
+        elif cur is not None:
+            out.append(cur)
+            cur = None
+    if cur is not None:
+        out.append(cur)
+    return out
+num = lambda s: float(s.replace(",", "").replace("+ ", "+").replace("- ", "-"))
+rv = lambda i: RD[i]["value"] if i in RD else None
+
+jm = R / "jmic_update127_2026-12-31_browser.md"
+if jm.exists():
+    ann = {r[0]: [int(x) for x in r[1:]] for h, rows in md_tables(jm) if h[0] == "December 2026" for r in rows}
+    bam = sum(ann["Cargo vessels, Bab el-Mandeb total"][3:]) + sum(ann["Tankers (all types), Bab el-Mandeb total"][3:])
+    bam_early = (sum(ann["Cargo vessels, Bab el-Mandeb total"][:3]) + sum(ann["Tankers (all types), Bab el-Mandeb total"][:3])) / 3
+    soh_cargo = ann["Cargo vessels, Strait of Hormuz total"]
+    fac = round(100 * (157 / 4 / 138 - 1), 1)
+    ok = bam == int(rv("D37-103")) and round(bam / 4) == 24 and round(bam_early) == 24 and set(soh_cargo) == {0} and rv("D37-101") == "0" \
+        and ann["Tankers (all types), Strait of Hormuz total"] == [1, 0, 0, 0, 0, 0, 0] and float(rv("D37-100")) == fac
+    msg = f"Bab el-Mandeb 27 to 30 Dec {bam} ({bam / 4} a day), 24 to 26 Dec {bam_early:.1f} a day, Hormuz cargo {soh_cargo}, facilitated against baseline {fac}%"
+    if pwf.exists():
+        pw25 = pmean("chokepoint6", "2025-01-01", "2025-12-31")
+        pwfall = round(100 * (pmean("chokepoint6", *DEC) / pw25 - 1), 1)
+        ok = ok and f"{pw25} a day" in RD["D37-099"]["note"] and f"fell {abs(pwfall)}%" in RD["D37-100"]["note"] \
+            and f"about {round(-100 * (bam / 4 / 61 - 1) / 10) * 10}% below" in RD["D37-103"]["note"]
+        msg += f", PortWatch 2025 Hormuz {pw25} a day and its fall {pwfall}%"
+    check("jmic annex and traffic figures match readings", ok, msg)
+    out["jmic"] = {"annex": ann, "bam_27_30": bam, "facilitated_vs_baseline_pct": fac}
+
+op = R / "opec_momr_2026-12_browser.md"
+if op.exists():
+    tabs = md_tables(op)
+    t57 = next(rows for h, rows in tabs if h[0] == "Secondary sources")
+    T = {r[0]: [int(x.replace(",", "")) for x in r[1:]] for r in t57}
+    mem = ["Algeria", "Congo", "Equatorial Guinea", "Gabon", "IR Iran", "Iraq", "Kuwait", "Libya", "Nigeria", "Saudi Arabia", "UAE", "Venezuela"]
+    par = ["Azerbaijan", "Bahrain", "Brunei", "Kazakhstan", "Malaysia", "Mexico", "Oman", "Russia", "Sudan", "South Sudan"]
+    rnd = all(abs(sum(T[m][j] for m in mem) - T["Total OPEC"][j]) <= 2 and abs(sum(T[m][j] for m in par) - T["Total Non-OPEC DoC"][j]) <= 2
+              and abs(T["Total OPEC"][j] + T["Total Non-OPEC DoC"][j] - T["Total DoC"][j]) <= 2 for j in range(9))
+    want = {"D37-105": "Total OPEC", "D37-106": "Saudi Arabia", "D37-107": "IR Iran", "D37-108": "Iraq", "D37-109": "Kuwait", "D37-110": "UAE", "D37-111": "Total DoC"}
+    bad = [i for i, k in want.items() if i not in RD or float(RD[i]["value"]) != T[k][7] / 1000
+           or f"{'up' if T[k][8] >= 0 else 'down'} {abs(T[k][8]) / 1000:.3f} on October" not in RD[i]["unit"]]
+    for i, k in (("D37-107", "IR Iran"), ("D37-108", "Iraq"), ("D37-109", "Kuwait"), ("D37-110", "UAE")):
+        pct = round(100 * (T[k][7] / T[k][1] - 1), 1)
+        if i in RD and f"{abs(pct)}% {'higher' if pct > 0 else 'lower'}" not in RD[i]["note"]:
+            bad.append(i + " note")
+    bal = [(h, rows) for h, rows in tabs if h[0] == "Row"]
+    diffs_ok = all(abs(float(a) - float(b) - float(d)) <= 0.11 for h, rows in bal
+                   for a, b, d in zip(rows[0][1:], rows[1][1:], rows[2][1:]))
+    y27 = float(bal[1][1][2][6])
+    ok = rnd and not bad and diffs_ok and y27 == float(rv("D37-112")) and f"{round(y27 - T['Total DoC'][7] / 1000, 2)} above" in RD["D37-112"]["note"]
+    check("opec tables add up and match readings", ok,
+          f"members and partners add to the totals within 2 thousand b/d in all 9 columns: {rnd}. (a)-(b) within 0.1 in both balance tables: {diffs_ok}. 2027 demand for DoC crude {y27}. Mismatches: {', '.join(bad) or 'none'}")
+    out["opec"] = {"nov26_tbd": {k: v[7] for k, v in T.items()}, "demand_doc_crude_2027_mbd": y27}
+
+ar = R / "aramco_osp_argaam_2026-12_2027-01_browser.md"
+if ar.exists():
+    tabs = md_tables(ar)
+    jan = {r[0]: r[1:] for h, rows in tabs if h[0] == "Region" for r in rows}
+    dec = {r[0]: r[1:] for h, rows in tabs if h[0] == "Market" for r in rows}
+    decs = dec["Asia"]  # the December heads are printed in the other order, so compare the columns by position (see the record)
+    steps = [round(num(j) - num(d), 2) for j, d in zip(jan["Asia"], decs)]
+    same = [round(num(jan[a][2]) - num(dec[b][2]), 2) for a, b in (("Northwest Europe", "Northwest Europe"), ("Europe (Mediterranean)", "Mediterranean"), ("North America", "North America"))]
+    ok = num(jan["Asia"][2]) == float(rv("D37-113")) == float(rv("D37-056")) and num(dec["Asia"][2]) == float(rv("D37-114")) and set(steps) == {-1.0} and same == [-1.0, -1.0, 0.0]
+    check("aramco tables match readings, every Asia grade down 1.00", ok, f"Asia changes {steps}, Arab Light Europe, Mediterranean and North America changes {same}")
+    out["aramco"] = {"asia_jan2027": jan["Asia"], "asia_dec2026": decs, "asia_change": steps}
+
+mp = R / "mops_t21sc03_115_11_browser.md"
+if mp.exists():
+    rows = next(rows for h, rows in md_tables(mp) if h[0] == "公司代號")
+    bad, S = [], {}
+    for r in rows:
+        cur, last, ly, mom, yoy, ytd, ytd0, ych = [num(x) for x in r[2:10]]
+        S[r[0]] = (cur, ly)
+        cut = lambda x: int(100 * 100 * (x - 1)) / 100  # MOPS cuts percents to two decimals (toward zero), it does not round them
+        if cut(cur / last) != mom or cut(cur / ly) != yoy or cut(ytd / ytd0) != ych:
+            bad.append(r[0] + " percent")
+    ids = {"2317": "D37-115", "2382": "D37-116", "3231": "D37-117", "6669": "D37-118", "2454": "D37-119", "3711": "D37-120", "2330": "D37-121"}
+    bad += [i for c, i in ids.items() if i not in RD or round(S[c][0] / 1e6, 2) != float(RD[i]["value"])]
+    six = ["2317", "2382", "3231", "6669", "2454", "3711"]
+    s26, s25 = sum(S[c][0] for c in six), sum(S[c][1] for c in six)
+    ok = not bad and round(s26 / 1e6, 2) == float(rv("D37-122")) and f"up {round(100 * (s26 / s25 - 1), 1)}% on a year" in RD["D37-122"]["unit"] \
+        and round(S["2330"][0] / 1e6, 2) == float(rv("D37-064"))
+    check("mops rows: percents recomputed, readings and TSMC's release match", ok,
+          f"{len(rows)} rows, six-firm total {s26 / 1e6:.2f} billion against {s25 / 1e6:.2f}, mismatches: {', '.join(bad) or 'none'}")
+    out["mops"] = {"six_firms_nov2026_bn": round(s26 / 1e6, 2), "six_firms_nov2025_bn": round(s25 / 1e6, 2)}
+
+cf_ = R / "cifer_us_beef_2027-01-02_browser.md"
+if cf_.exists():
+    tabs = md_tables(cf_)
+    st = {r[0]: r for h, rows in tabs if h[0] == "State" and h[1] == "Rows" for r in rows}
+    ey = next(rows for h, rows in tabs if h[0] == "2027")[0]
+    ry = next(rows for h, rows in tabs if h[0] == "2019")[0]
+    sp = {r[0]: [int(x) for x in r[1:]] for h, rows in tabs if h[0] == "State" and h[1] == "about 5 years" for r in rows}
+    n = {k: int(v[1]) for k, v in st.items()}
+    ok = n["有效 (valid)"] + n["暂停进口 (import suspended)"] + n["注销 (cancelled)"] == n["All"] == 744 \
+        and sum(map(int, ey[:-1])) == int(ey[-1]) == n["有效 (valid)"] and sum(map(int, ry[:-1])) == int(ry[-1]) == n["有效 (valid)"] \
+        and sum(sp["valid"]) == n["有效 (valid)"] and sum(sp["import suspended"]) == n["暂停进口 (import suspended)"] \
+        and int(rv("D37-123")) == n["有效 (valid)"] and int(rv("D37-124")) == n["暂停进口 (import suspended)"] \
+        and rv("D37-125") == st["有效 (valid)"][2] and f"{sp['valid'][3] + sp['import suspended'][3]} registrations now run about ten years" in RD["D37-126"]["note"]
+    msg = f"{n}, expiry years {ey}, registration years {ry}"
+    priv = Path("/mnt/project-files/desk/records-private/round37-browse-pass/cifer_us_beef_2027-01-02_rows.csv")
+    if priv.exists():
+        import hashlib as _h
+        pr = list(csv.DictReader(priv.open()))
+        body = "".join(f"{x['row']},{x['reg_date']},{x['exp_date']},{x['state']}\n" for x in pr)
+        v = [x for x in pr if x["state"] == "R"]
+        ok = ok and _h.sha256(body.encode()).hexdigest() == "e6c754645f107368796ca7bbf7ab2715f3d61d91d7e6f1f7f1e1cc88ecbe9dc0" \
+            and len(v) == n["有效 (valid)"] and sum(1 for x in pr if x["reg_date"] == "20260515") == int(rv("D37-126")) \
+            and min(x["exp_date"] for x in v) == rv("D37-125").replace("-", "")
+        msg += ", private row list checked (same checksum)"
+    check("cifer counts add up and match readings", ok, msg)
+    out["cifer"] = {"counts": n, "valid_expiry_years": ey}
 
 # ---------- FRED year on year
 fred = {}

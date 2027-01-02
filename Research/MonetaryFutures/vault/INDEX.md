@@ -9,18 +9,18 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 | blocked_source | 59 |
 | claim | 3618 |
 | dataset | 220 |
-| decision | 170 |
+| decision | 171 |
 | lead | 45 |
 | plan_version | 4 |
 | prediction | 230 |
 | price | 349 |
-| reading | 94 |
+| reading | 126 |
 | request | 39 |
 | review | 188 |
 | round | 45 |
 | rule | 50 |
 | source | 15 |
-| links | 6028 |
+| links | 6101 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
@@ -40,11 +40,6 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 - BLK-048 (waiting on owner: Trepp's own report, and December 2026): A trade news story on Trepp's report of delinquent loans in commercial mortgage bonds for November 2026, office loans included. Ask: None needed now. The browsing chat reads Trepp's own report (browse list, pass 3)
 - BLK-050 (waiting on owner: results after the offers close. EDGAR allowed for this item only (owner, 31 Dec 2026, D-BRW-03)): Final results of the fourth quarter 2026 tender offers at large nontraded private credit funds: Blue Owl Credit Income Corp (OCIC), Blue Owl Technology Income Corp (OTIC) and Ares Strategic Income Fund (ASIF). Ask: Optional: say whether the browsing chat may open the SEC's filing pages (EDGAR) in your browser. Until then it uses the funds' own pages and press releases
 - BLK-051 (waiting on owner: the table by year in Item 2 of the same report): CoreWeave's quarterly report for the quarter ended 30 September 2026: the debt note by facility and the payments due by year. Ask: None needed now. The browsing chat reads the report from the company's own investor pages (browse list, pass 3)
-- BLK-055 (waiting on owner: a browser pass): Taiwan's Market Observation Post System (MOPS): listed companies' monthly revenue for November 2026. Ask: None needed now. A browsing chat reads MOPS in the owner's browser (browse list, pass 5)
-- BLK-056 (waiting on owner: a browser pass): OPEC's Monthly Oil Market Report of December 2026: crude oil production by secondary sources for November 2026, and the call on OPEC crude for 2027. Ask: None needed now. A browsing chat reads the report in the owner's browser (browse list, pass 5)
-- BLK-057 (waiting on owner: a browser pass): Saudi Aramco's official selling prices for January 2027 loadings (Arab Light and the other grades, to Asia). Ask: None needed now. A browsing chat reads the prices in the owner's browser (browse list, pass 5)
-- BLK-058 (waiting on owner: a browser pass): The latest JMIC weekly dashboard or advisory note for the Strait of Hormuz and the Red Sea (late December 2026): the threat level, the count of incidents and any traffic figure, as published on UKMTO's site. Ask: None needed now. A browsing chat reads the JMIC product in the owner's browser (browse list, pass 5)
-- BLK-059 (waiting on owner: a browser pass): China customs (GACC) register of overseas food makers (CIFER): the number of US beef plants with a valid registration and their expiry dates. Ask: None needed now. A browsing chat runs the search in the owner's browser (browse list, pass 5)
 
 ## Leads waiting for a round (vault/leads.jsonl, PLAN 5.10)
 
@@ -109,7 +104,7 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 
 ## Official data readings (vault/data/readings.csv, REQ-039)
 
-94 readings from 36 of the 220 catalog datasets (32 of 68 Tier 1). 61 read, 18 computed, 14 second-hand, 1 lead. A second-hand reading comes from a report that quotes the record, and a lead waits for its record to be read.
+126 readings from 36 of the 220 catalog datasets (32 of 68 Tier 1). 87 read, 22 computed, 16 second-hand, 1 lead. A second-hand reading comes from a report that quotes the record, and a lead waits for its record to be read.
 
 | dataset | series | value | for | status | tier, depth | id |
 |---|---|---|---|---|---|---|
@@ -207,6 +202,38 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | FIN-43 | USD/CNY central parity rate (the PBoC's daily fixing), 30 December 2026 | 6.6998 yuan per dollar | 2026-12-30 | read | T3 D3 | D37-092 |
 | FIN-43 | USD/CNY central parity rate (the PBoC's daily fixing), 31 December 2026 | 6.6988 yuan per dollar | 2026-12-31 | read | T3 D3 | D37-093 |
 | FIN-43 | Change in the USD/CNY central parity rate over 2026 | -4.69 percent (yuan per dollar, 7.0288 on 2025-12-31 to 6.6988 on 2026-12-31) | 2026 | computed | T3 D3 | D37-094 |
+| LOG-03 | JMIC threat level for the Strait of Hormuz | severe threat level (JMIC scale: low, moderate, substantial, severe, critical) | 2026-12-31 | read | T2 D3 | D37-095 |
+| LOG-03 | JMIC threat level for Bab el-Mandeb and the southern Red Sea | substantial threat level (JMIC scale: low, moderate, substantial, severe, critical) | 2026-12-31 | read | T2 D3 | D37-096 |
+| LOG-03 | Vessels struck in the Strait of Hormuz since 1 December 2026 | 22 vessels | 2026-12-01 to 2026-12-31 | read | T2 D3 | D37-097 |
+| LOG-03 | US-facilitated transits of the Strait of Hormuz, 27 to 30 December 2026 | 157 transits (about 39 a day) | 2026-12-27 to 2026-12-30 | read | T0 D2 | D37-098 |
+| LOG-03 | Strait of Hormuz historical average transits, JMIC's 2025 baseline | 138 vessels a day (about) | 2025 | read | T0 D2 | D37-099 |
+| LOG-03 | US-facilitated Hormuz transits against JMIC's 2025 baseline, 27 to 30 December 2026 | -71.6 percent (157 over 4 days is 39.25 a day, against about 138) | 2026-12-27 to 2026-12-30 | computed | T0 D2 | D37-100 |
+| LOG-03 | Non-facilitated cargo vessels above 1,000 deadweight tons through the Strait of Hormuz, 24 to 30 December 2026 | 0 transits on each of the 7 days | 2026-12-24 to 2026-12-30 | read | T0 D2 | D37-101 |
+| LOG-03 | Commercial vessels at anchor east of the Strait of Hormuz (Fujairah, Khor Fakkan, Sohar and Musandam), 31 December 2026 | 184 vessels (about) | 2026-12-31 | read | T0 D2 | D37-102 |
+| LOG-03 | Bab el-Mandeb vessel transits, 27 to 30 December 2026 | 97 transits (about 24 a day, cargo-carrying vessels above 1,000 deadweight tons) | 2026-12-27 to 2026-12-30 | read | T0 D2 | D37-103 |
+| LOG-03 | Commercial vessels redirected by the US naval blockade, CENTCOM figures of 22 December 2026 as given by JMIC | 175 vessels | 2026-12-22 | read | T2 D2 | D37-104 |
+| ENE-08 | OPEC crude oil production, secondary sources | 27.663 million barrels a day (up 0.447 on October) | 2026-11 | read | T0 D3 | D37-105 |
+| ENE-08 | Saudi Arabia crude oil production, secondary sources | 9.502 million barrels a day (up 0.308 on October) | 2026-11 | read | T0 D3 | D37-106 |
+| ENE-08 | Iran crude oil production, secondary sources | 1.869 million barrels a day (down 0.038 on October) | 2026-11 | read | T0 D3 | D37-107 |
+| ENE-08 | Iraq crude oil production, secondary sources | 4.638 million barrels a day (up 0.090 on October) | 2026-11 | read | T0 D3 | D37-108 |
+| ENE-08 | Kuwait crude oil production, secondary sources | 2.061 million barrels a day (up 0.062 on October) | 2026-11 | read | T0 D3 | D37-109 |
+| ENE-08 | UAE crude oil production, secondary sources | 4.029 million barrels a day (up 0.021 on October) | 2026-11 | read | T0 D3 | D37-110 |
+| ENE-08 | DoC crude oil production (OPEC and its ten partners), secondary sources | 41.450 million barrels a day (up 0.115 on October) | 2026-11 | read | T0 D3 | D37-111 |
+| ENE-08 | Demand for DoC crude in 2027, OPEC's forecast | 43.9 million barrels a day (up 1.8 on 2026) | 2027 | read | T2 D3 | D37-112 |
+| ENE-19 | Aramco Arab Light official selling price to Asia, January 2027 loadings | -8.00 dollars a barrel against the Oman/Dubai average | 2027-01 | second-hand | T3 D1 | D37-113 |
+| ENE-19 | Aramco Arab Light official selling price to Asia, December 2026 loadings | -7.00 dollars a barrel against the Oman/Dubai average | 2026-12 | second-hand | T3 D1 | D37-114 |
+| ITA-01 | Hon Hai (2317) consolidated revenue, November 2026 | 1260.80 billion New Taiwan dollars (up 49.33% on a year, down 3.41% on October) | 2026-11 | read | T0 D3 | D37-115 |
+| ITA-01 | Quanta (2382) consolidated revenue, November 2026 | 370.24 billion New Taiwan dollars (up 91.88% on a year, up 4.81% on October) | 2026-11 | read | T0 D3 | D37-116 |
+| ITA-01 | Wistron (3231) consolidated revenue, November 2026 | 560.87 billion New Taiwan dollars (up 99.86% on a year, up 39.30% on October) | 2026-11 | read | T0 D3 | D37-117 |
+| ITA-01 | Wiwynn (6669) consolidated revenue, November 2026 | 171.57 billion New Taiwan dollars (up 77.08% on a year, up 3.89% on October) | 2026-11 | read | T0 D3 | D37-118 |
+| ITA-01 | MediaTek (2454) consolidated revenue, November 2026 | 71.51 billion New Taiwan dollars (up 52.47% on a year, up 29.94% on October) | 2026-11 | read | T0 D3 | D37-119 |
+| ITA-01 | ASE Technology (3711) consolidated revenue, November 2026 | 95.03 billion New Taiwan dollars (up 61.56% on a year, up 7.23% on October) | 2026-11 | read | T0 D3 | D37-120 |
+| ITA-01 | TSMC (2330) consolidated revenue, November 2026, as filed on MOPS | 561.91 billion New Taiwan dollars (up 63.52% on a year, down 4.25% on October) | 2026-11 | read | T0 D3 | D37-121 |
+| ITA-01 | Combined November 2026 revenue of the six firms on the browse list (Hon Hai, Quanta, Wistron, Wiwynn, MediaTek, ASE) | 2530.01 billion New Taiwan dollars (up 66.4% on a year) | 2026-11 | computed | T0 D3 | D37-122 |
+| FOO-11 | US beef plant registrations in China's register of overseas food makers, state valid | 702 registrations (category 0101 beef products, country USA) | as searched 2027-01-02 | read | T1 D3 | D37-123 |
+| FOO-11 | US beef plant registrations with imports suspended (暂停进口) | 41 registrations | as searched 2027-01-02 | read | T1 D3 | D37-124 |
+| FOO-11 | Earliest expiry date among valid US beef plant registrations | 2027-01-10 date (2 registrations) | as searched 2027-01-02 | computed | T1 D3 | D37-125 |
+| FOO-11 | US beef plant registrations dated 15 May 2026 | 77 registrations (all valid, expiring 2031-05-15) | 2026-05-15 | computed | T1 D3 | D37-126 |
 
 ## Latest reading per instrument
 
