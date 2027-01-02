@@ -25,6 +25,36 @@
    "check": "wpsr crude incl SPR = commercial + SPR",
    "ok": true,
    "detail": "6 weeks ending 11/20/26 to 12/25/26"
+  },
+  {
+   "check": "portwatch one row per day, no gap",
+   "ok": true,
+   "detail": "8 chokepoints, 5808 rows, 2025-01-01 to 2026-12-27"
+  },
+  {
+   "check": "portwatch means match readings",
+   "ok": true,
+   "detail": "10 readings and their 2025 comparisons, mismatches: none"
+  },
+  {
+   "check": "cfets half-year files join without a gap",
+   "ok": true,
+   "detail": "2025-12-24 to 2026-06-30 and 2026-07-01 to 2026-12-31, 248 fixing days"
+  },
+  {
+   "check": "cfets fixings match readings (and the second-hand D37-079)",
+   "ok": true,
+   "detail": "30 Dec 6.6998, 31 Dec 6.6988, 2025-12-31 7.0288, change -4.69%"
+  },
+  {
+   "check": "h41 FIMA repo 0 for the week ended 30 December, as in FRED",
+   "ok": true,
+   "detail": "week ended Dec 30, 2026: week average 0, Wednesday 0 (millions), FRED 2026-12-30 0"
+  },
+  {
+   "check": "cbc page file matches the reader's quarterly figures",
+   "ok": true,
+   "detail": "{'2026 Q2': -44.46, '2026 Q1': -125.93, '2025 Q4': -68.48, '2025 Q3': 12.87}, mismatches: none"
   }
  ],
  "cot_disaggregated": {
@@ -1713,6 +1743,101 @@
    227221,
    226758
   ]
+ },
+ "portwatch": {
+  "chokepoint1": {
+   "name": "Suez Canal",
+   "dec2026": 44.1,
+   "dec2025": 40.7,
+   "feb2026": 41.4,
+   "dec2026_tankers": 13.7,
+   "dec2025_tankers": 15.8
+  },
+  "chokepoint11": {
+   "name": "Taiwan Strait",
+   "dec2026": 218.7,
+   "dec2025": 215.9,
+   "feb2026": 221.1,
+   "dec2026_tankers": 45.6,
+   "dec2025_tankers": 42.8
+  },
+  "chokepoint17": {
+   "name": "Bohai Strait",
+   "dec2026": 149.4,
+   "dec2025": 161.3,
+   "feb2026": 161.1,
+   "dec2026_tankers": 34.5,
+   "dec2025_tankers": 36.8
+  },
+  "chokepoint2": {
+   "name": "Panama Canal",
+   "dec2026": 28.3,
+   "dec2025": 32.0,
+   "feb2026": 32.4,
+   "dec2026_tankers": 12.3,
+   "dec2025_tankers": 13.1
+  },
+  "chokepoint4": {
+   "name": "Bab el-Mandeb Strait",
+   "dec2026": 27.9,
+   "dec2025": 31.9,
+   "feb2026": 36.8,
+   "dec2026_tankers": 8.0,
+   "dec2025_tankers": 11.3
+  },
+  "chokepoint5": {
+   "name": "Malacca Strait",
+   "dec2026": 218.4,
+   "dec2025": 242.2,
+   "feb2026": 238.5,
+   "dec2026_tankers": 73.1,
+   "dec2025_tankers": 86.8
+  },
+  "chokepoint6": {
+   "name": "Strait of Hormuz",
+   "dec2026": 3.0,
+   "dec2025": 54.8,
+   "feb2026": 78.2,
+   "dec2026_tankers": 0.8,
+   "dec2025_tankers": 30.1
+  },
+  "chokepoint7": {
+   "name": "Cape of Good Hope",
+   "dec2026": 70.0,
+   "dec2025": 83.9,
+   "feb2026": 87.0,
+   "dec2026_tankers": 15.4,
+   "dec2025_tankers": 15.8
+  }
+ },
+ "cfets": {
+  "days_2026": 242,
+  "end_2025": [
+   "2025-12-31",
+   7.0288
+  ],
+  "end_2026": 6.6988,
+  "change_pct": -4.69,
+  "strongest_2026": [
+   "2026-12-31",
+   6.6988
+  ],
+  "weakest_2026": [
+   "2026-01-05",
+   7.023
+  ]
+ },
+ "h41": {
+  "week_ended": "Dec 30, 2026",
+  "fima_repo_week_avg_mn": "0",
+  "fima_repo_wednesday_mn": "0",
+  "swap_lines_week_avg_mn": "347"
+ },
+ "cbc": {
+  "2026 Q2": -44.46,
+  "2026 Q1": -125.93,
+  "2025 Q4": -68.48,
+  "2025 Q3": 12.87
  },
  "fred": {
   "CHNTOT": {

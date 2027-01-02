@@ -12,7 +12,7 @@ No list can be complete. This one is the best map of the gaps so far, and the sc
 
 Second pass (REQ-038, the owner's triple check). Three more passes (by decider, by the owner's Greenland, Iran, Venezuela and Cuba example against China's position, and by what professional desks read) found 48 more datasets that are more discreet than the first list: 12 Tier 1, 35 Tier 2 and 1 Tier 3. After hand checks, none of the 12 new Tier 1 datasets is read from its own source, and 25 of the 48 have never been touched. The new finds fell from 33 to 7 and then 8, so the search is converging. Section 12 has the details.
 
-First data sweep (REQ-039, Round 37, 2 January 2027). The Desk then read the gaps it could reach: 81 numbers from 53 records, touching 35 datasets. 24 were read from the record itself (20 of them Tier 1) and 11 only through reports. Counting earlier rounds, about 38 of the 68 Tier 1 datasets have now been read from their own source at least once, against about 18 before the sweep (the scan's count, checked by hand in section 13). Section 13 has the details.
+First data sweep (REQ-039, Round 37, 2 January 2027). The Desk then read the gaps it could reach: 94 numbers from 58 records (13 of them in a second pass the same day, after the owner allowed seven more sites), touching 36 datasets. 26 were read from the record itself (22 of them Tier 1) and 10 only through reports. Counting earlier rounds, about 40 of the 68 Tier 1 datasets have now been read from their own source at least once, against about 18 before the sweep (the scan's count, checked by hand in section 13). Section 13 has the details.
 
 ## 1. What the owner asked (paraphrased, the full message is in vault/requests/REQ-037.md)
 
@@ -410,54 +410,66 @@ Found by: 1 = by decider, 2 = the owner's example, 3 = professional desks.
 
 ## 13. First data sweep results (REQ-039)
 
-Round 37 (2 January 2027) ran the first data sweep of section 11, decision 3, after the owner said to go ahead. It read clusters A to D, then what this machine can reach of E, F, G and I, and the section 12 Tier 1 datasets. Every number went into a new table, vault/data/readings.csv, with the record file and the exact cell it came from (decision D-37-01). The round's files are in round37/: BRIEF_R37.md (what was read, in plain words), five claim tables, VERIFY_R37.md (30 checks) and REDTEAM_R37.md (23 findings).
+Round 37 (2 January 2027) ran the first data sweep of section 11, decision 3, after the owner said to go ahead. It read clusters A to D, then what this machine can reach of E, F, G and I, and the section 12 Tier 1 datasets. Every number went into a new table, vault/data/readings.csv, with the record file and the exact cell it came from (decision D-37-01). The round's files are in round37/: BRIEF_R37.md (what was read, in plain words), five claim tables, VERIFY_R37.md (40 checks) and REDTEAM_R37.md (33 findings).
 
 ### The short answer
 
-- 81 readings from 53 records. 31 records came straight from the publishers' own APIs and files, 22 through a web reader. 66 of the 81 readings rest on the record itself or an official page about it.
-- 35 of the 220 datasets have a reading. 24 were read from the record (20 Tier 1) and 11 only through news or specialist reports (all Tier 1). The 11 stay second-hand at T4 until their records are read (D-37-02).
-- With the earlier rounds, about 38 of the 68 Tier 1 datasets have now been read from their own source at least once: the 18 the scan found before the sweep and the 20 read in it.
+- 94 readings from 58 records, 13 of them from a second pass the same day (below). 36 records came straight from the publishers' own APIs and files, 22 through a web reader. 79 of the 94 readings rest on the record itself or an official page about it.
+- 36 of the 220 datasets have a reading. 26 were read from the record (22 Tier 1) and 10 only through news or specialist reports (all Tier 1). The 10 stay second-hand at T4 until their records are read (D-37-02).
+- With the earlier rounds, about 40 of the 68 Tier 1 datasets have now been read from their own source at least once: the 18 the scan found before the sweep and the 22 read in it.
 
-### Read from the record (24 datasets)
+### Read from the record (26 datasets)
 
 | cluster | datasets | what the record shows (selected, dated) |
 |---|---|---|
 | A positioning | FIN-01, FIN-02 (CFTC), FIN-13, FIN-14, FIN-54 (OFR), FIN-29 (Japan MOF), FIN-48 (Taiwan's central bank) | 28 December 2026: leveraged funds net short Treasury futures worth 893.3 billion dollars of bonds, and the most short in 10-year note futures in 156 reports. Japanese residents net sellers of foreign long-term bonds in 2026 (5.8 trillion yen to 19 December). Taiwan's central bank net sales of dollars in 2026 Q1 and Q2 |
 | B footprints | GEO-02 (travel advisories), GEO-03 (FAA notices), GEO-06 (IAEA), GEO-16 (terror designations) | 8 designation notices in 2026. Cuba at Level 3 on 28 December. The newest FAA notice found for Venezuela expired in February 2026, so the one in force is not known |
-| C chokepoints and energy | ENE-02 (EIA-930), ENE-07 (SPR), ENE-22 (EIA weekly stocks) | The oil reserve at 255.7 million barrels in the week to 25 December, down 17.7 million in five weeks. US power demand up 2.6% in 2026 |
+| C chokepoints and energy | ENE-02 (EIA-930), ENE-07 (SPR), ENE-22 (EIA weekly stocks), LOG-01 (IMF PortWatch, second pass) | The oil reserve at 255.7 million barrels in the week to 25 December, down 17.7 million in five weeks. US power demand up 2.6% in 2026. About 3.0 ships a day through the Strait of Hormuz from 1 to 27 December 2026, against 78.2 a day in February 2026 (PortWatch counts ships by their location signals) |
 | D AI and chips | ITA-01 (TSMC's own release), ITA-03 (Taiwan export orders), ITA-11 (1260H list) | Three court-ordered removals from the 1260H list (WuXi AppTec, Novogene, CXMT). TSMC's November revenue up 63.5% on a year |
-| E to I | RUL-12 (public inspection), LOG-09 (CBP messages), FIN-45 (BoJ), FIN-55 (loan survey), RET-05 (import prices), FIN-24 (household debt), FOO-01 (WASDE) | The Bank of Japan at around 1.5% from 21 December, with one opinion citing a risk to US AI investment after the midterms. Import prices up 9.7% on a year in November |
+| E to I | RUL-12 (public inspection), LOG-09 (CBP messages), FIN-45 (BoJ), FIN-55 (loan survey), RET-05 (import prices), FIN-24 (household debt), FOO-01 (WASDE), FIN-43 (the yuan fixing from CFETS, second pass) | The Bank of Japan at around 1.5% from 21 December, with one opinion citing a risk to US AI investment after the midterms. Import prices up 9.7% on a year in November. The yuan fixing at 6.6988 per dollar on 31 December 2026, 4.69% lower over the year |
 
-### Only through reports so far (11 datasets)
+### Only through reports so far (10 datasets)
 
-ENE-08 (OPEC's report), ENE-19 (Aramco's selling prices, a lead), FIN-43 (the yuan midpoint), FOO-11 (China's beef plant register), GEO-04 (China's sea warnings), GEO-05 (Taiwan's PLA count), GEO-17 (carrier positions, a specialist tracker), ITA-02 (Korea's exports), ITA-07 (MOFCOM's lists), LOG-03 (the Hormuz threat level) and MFG-16 (the cobalt and nickel quotas).
+ENE-08 (OPEC's report), ENE-19 (Aramco's selling prices, a lead), FOO-11 (China's beef plant register), GEO-04 (China's sea warnings), GEO-05 (Taiwan's PLA count), GEO-17 (carrier positions, a specialist tracker), ITA-02 (Korea's exports), ITA-07 (MOFCOM's lists), LOG-03 (the Hormuz threat level) and MFG-16 (the cobalt and nickel quotas). FIN-43 moved to the record in the second pass. Only its gap to traders' estimates is still second-hand.
+
+### Second pass (2 January 2027, REQ-039)
+
+After the first pass the owner allowed seven more sites. All seven opened from this machine, and the Desk read four records from them (decision D-37-05):
+
+- IMF PortWatch's daily ship counts at eight chokepoints, data to 27 December 2026. The Strait of Hormuz averaged 3.0 ships a day from 1 to 27 December 2026 (0.8 tankers), against 78.2 a day in February 2026 and 54.8 in the same days of December 2025. PortWatch counts ships by their location signals (AIS), so ships with the signal off are missed. UKMTO's figure for 10 to 16 December was about 80 percent below pre-war levels, a smaller fall, and the Desk shows both. Bab el-Mandeb was at 27.9 a day against 31.9 a year earlier, the Cape of Good Hope at 70.0 against 83.9 and the Malacca Strait at 218.4 against 242.2.
+- CFETS's own table of the yuan fixing: 6.6998 yuan per dollar on 30 December 2026 (the figure the news report gave) and 6.6988 on 31 December, the strongest of 2026, down 4.69% from 7.0288 a year earlier.
+- The Fed's own H.4.1 release of 31 December 2026: repo with foreign official accounts at 0, which backs the No score for P5-42.
+- The Taiwan central bank's page, saved as a file, matching the four quarterly figures read earlier.
+
+UKMTO's alert data (a Cloudflare check on its scripts) and China's customs register (a search run through scrambled code) were not read. Both go to the owner's browser (BLK-058, BLK-059).
 
 ### What the scan says now
 
-tools/data_audit.py was run again after the sweep (engine/scorecards/DATA_AUDIT_2027-01-02_R37.json). It sorts by keywords and links, so it is a guide, not a count.
+tools/data_audit.py was run again after the sweep, and once more after the second pass (engine/scorecards/DATA_AUDIT_2027-01-02_R37.json holds the last run). It sorts by keywords and links, so it is a guide, not a count.
 
-| result | before the sweep | after |
-|---|---|---|
-| Read from the record | 46 | 61 |
-| Seen second-hand | 82 | 86 |
-| Named only in plans | 34 | 30 |
-| Never touched | 58 | 43 |
-| Tier 1 never touched | 17 | 3 |
+| result | before the sweep | after the first pass | after the second pass |
+|---|---|---|---|
+| Read from the record | 46 | 61 | 63 |
+| Seen second-hand | 82 | 86 | 85 |
+| Named only in plans | 34 | 30 | 29 |
+| Never touched | 58 | 43 | 43 |
+| Tier 1 never touched | 17 | 3 | 3 |
 
-Hand checks of the scan's moves. Seven datasets show as second-hand although the Desk read the record through an official twin the scan does not know: EIA-930 and the weekly petroleum tables (EIA's own data pages), the terror designations, the 1260H list and the public inspection desk (the Federal Register and govinfo), the loan survey (FRED) and WASDE (USDA's own text file). Four show as read although they are not, or only in part: DSCA (a stale copy was rejected), visa rules (the travel advisory page matched the pattern), DTCC (a reach check only) and Taiwan's monthly revenue (TSMC only, MOPS refused).
+Hand checks of the scan's moves. Seven datasets show as second-hand although the Desk read the record through an official twin the scan does not know: EIA-930 and the weekly petroleum tables (EIA's own data pages), the terror designations, the 1260H list and the public inspection desk (the Federal Register and govinfo), the loan survey (FRED) and WASDE (USDA's own text file). Four show as read although they are not, or only in part: DSCA (a stale copy was rejected), visa rules (the travel advisory page matched the pattern), DTCC (a reach check only) and Taiwan's monthly revenue (TSMC only, MOPS refused). In the second pass the scan moved three datasets. FIN-43 (the yuan fixing) moved to read from the record, which is right. LOG-03 (maritime security advisories) also moved to read from the record, which is wrong: only UKMTO's address is now in the reach map and the browse list, and its data was not read. LOG-02 (the Panama and Suez canals) moved from plans to second-hand, because the PortWatch rows name both canals. LOG-01 (PortWatch) still shows as second-hand although its data was read from the record, because the scan does not know PortWatch's data host.
 
 ### Still not read, and why
 
 - Tier 1 never touched: ITA-05 (US trade by product code, the Census API needs a free key), RUL-08 (Violation Tracker) and LAB-02 (WARN layoff notices).
 - Refused by the site: MOPS (a security refusal page), OPEC (HTTP 403), the bot check on www.cftc.gov. The first two and Aramco's own prices go to the owner's browser as browse list pass 5 (BLK-055 to BLK-057).
 - Need a free key: the EIA API and the Census trade API. Keys are the owner's own sign-up (D-37-03).
-- Not on this machine's allowed list: the Federal Reserve Board, IMF PortWatch's data, Taiwan's central bank and defense ministry, Korea's trade ministry and customs service, China's customs register and fixing page, UKMTO and the Census business survey. The Desk asked for these hosts on 2 January 2027.
+- Not on this machine's allowed list: Taiwan's defense ministry, Korea's trade ministry and customs service, and the Census business survey. The Federal Reserve Board, PortWatch's data, Taiwan's central bank, UKMTO, the fixing page and China's customs register were allowed on 2 January 2027 (second pass above).
+- Open but not readable from this machine: UKMTO's alert data and China's customs register (BLK-058, BLK-059, browse list pass 5).
 
 ### What changes
 
 - The Vault now has a node for every catalog dataset, linked to its readings, so the Vault can be asked what the Desk last read for each one.
 - The storyline's first issue (REQ-036) can start from these readings once the owner says go.
-- The next sweep reads the records behind the 11 second-hand datasets, the three never-touched Tier 1 datasets, and the January releases named in section 8.
+- The next sweep reads the records behind the 10 second-hand datasets, the three never-touched Tier 1 datasets, and the January releases named in section 8.
 
 ## Sources checked for this audit
 

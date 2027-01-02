@@ -16,7 +16,7 @@
   },
   {
    "check": "cards",
-   "reason": "Round 37 makes no Desk cards. Its 81 readings are in the Vault (vault/data/readings.csv, listed in vault/INDEX.md), where the storyline's first issue (REQ-036) will draw on them."
+   "reason": "Round 37 makes no Desk cards. Its readings (81, then 94 after the second pass) are in the Vault (vault/data/readings.csv, listed in vault/INDEX.md), where the storyline's first issue (REQ-036) will draw on them."
   },
   {
    "check": "wiring",
@@ -24,7 +24,7 @@
   },
   {
    "check": "searches.operators",
-   "reason": "This machine keeps no Claude Code session log file for the main loop (the projects folder holds no log for this session), so the gate cannot measure the round. The main loop's own rough count, not machine-measured: about 33 web searches against the budget of 80, most aimed at one publisher's site or a date. Most reads needed no search, because 31 of the 53 records came straight from the publishers' APIs and files."
+   "reason": "This machine keeps no Claude Code session log file for the main loop (the projects folder holds no log for this session), so the gate cannot measure the round. The main loop's own rough count, not machine-measured: about 33 web searches against the budget of 80, most aimed at one publisher's site or a date. Most reads needed no search, because 31 of the 53 records of the first pass came straight from the publishers' APIs and files, and all 5 of the second pass did."
   },
   {
    "check": "searches.disconfirming",
@@ -36,7 +36,7 @@
   },
   {
    "check": "searches.primary",
-   "reason": "This machine keeps no Claude Code session log file for the main loop (the projects folder holds no log for this session), so the gate cannot measure the round. Not measured. Of the 53 records, 39 (74%) come from the publishers' own sites or services, and 14 are news or specialist reports or a research group's copy."
+   "reason": "This machine keeps no Claude Code session log file for the main loop (the projects folder holds no log for this session), so the gate cannot measure the round. Not measured. Of the 58 records (53 in the first pass and 5 in the second), 44 (76%) come from the publishers' own sites or services, and 14 are news or specialist reports or a research group's copy."
   },
   {
    "check": "searches.budget",
@@ -51,10 +51,10 @@
    "reason": "This machine keeps no Claude Code session log file for the main loop (the projects folder holds no log for this session), so the gate cannot measure the round. There is no measurement to copy, and the log entry's Effort line says so."
   }
  ],
- "resolution_pass": "2 January 2027: tools/early_yes.py read 160 open predictions (159 after P5-42 was scored), 82 with keyword leads, 5 with leads in this round's files (P32-01, P32-02, P29-02, P35-11, P28-02). All five are word matches only. The round also read the records named by two predictions past their date: P5-42 is scored No (H.4.1 through FRED, every week from the week ending 28 October to 30 December 2026 at 0 to 3 million dollars, D-37-04), and P5-41 stays open because the Ministry of Finance's releases show zero yen only to 28 December, with 29 to 31 December due at the end of January 2027. P20-20 still waits for the IEA's own first quarter figure (D-20-03, D-20-04). P33-02 (the Bank of Japan on 22 January) and P32-11 (the yuan on 31 March) are touched by this round's readings but not settled. No other prediction is settled before its date.",
- "ended": "2027-01-02T01:44:03Z",
+ "resolution_pass": "2 January 2027: tools/early_yes.py read 160 open predictions (159 after P5-42 was scored), 82 with keyword leads, 5 with leads in this round's files (P32-01, P32-02, P29-02, P35-11, P28-02). All five are word matches only. The round also read the records named by two predictions past their date: P5-42 is scored No (H.4.1 through FRED, every week from the week ending 28 October to 30 December 2026 at 0 to 3 million dollars, D-37-04), and P5-41 stays open because the Ministry of Finance's releases show zero yen only to 28 December, with 29 to 31 December due at the end of January 2027. P20-20 still waits for the IEA's own first quarter figure (D-20-03, D-20-04). P33-02 (the Bank of Japan on 22 January) and P32-11 (the yuan on 31 March) are touched by this round's readings but not settled. No other prediction is settled before its date. Second pass (2 January 2027, after the owner allowed seven more hosts): the CFETS fixing (D37-092 to D37-094, 6.6988 on 31 December 2026) touches P32-11 (the yuan stronger than 6.60 per dollar on 31 March 2027) but does not settle it, and the PortWatch ship counts settle no open prediction. The Fed's own H.4.1 release of 31 December confirms the FRED figure behind the No score for P5-42.",
+ "ended": "2027-01-02T02:19:09Z",
  "gate_result": {
-  "at": "2027-01-02T01:48:01Z",
+  "at": "2027-01-02T02:25:49Z",
   "mode": "required",
   "passed": 12,
   "failed": [],
@@ -79,5 +79,17 @@
    "creative",
    "curiosity"
   ]
+ },
+ "second_pass": {
+  "started": "2027-01-02T02:06:29Z",
+  "request": "REQ-039",
+  "why": "The owner allowed seven more hosts on its approval card (2 January 2027)",
+  "readings": "D37-082 to D37-094",
+  "records": 5,
+  "checks": "VF-31 to VF-40",
+  "findings": "RT-24 to RT-33",
+  "decision": "D-37-05",
+  "browser_rows": "BLK-058, BLK-059",
+  "note": "started is the time of the first saved file of the pass. The seven hosts were first tested a few minutes before it"
  }
 }

@@ -6,21 +6,21 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 
 | kind | count |
 |---|---|
-| blocked_source | 57 |
+| blocked_source | 59 |
 | claim | 3618 |
 | dataset | 220 |
-| decision | 169 |
+| decision | 170 |
 | lead | 45 |
 | plan_version | 4 |
 | prediction | 230 |
 | price | 349 |
-| reading | 81 |
+| reading | 94 |
 | request | 39 |
 | review | 188 |
 | round | 45 |
 | rule | 50 |
 | source | 15 |
-| links | 5992 |
+| links | 6028 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
@@ -43,6 +43,8 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 - BLK-055 (waiting on owner: a browser pass): Taiwan's Market Observation Post System (MOPS): listed companies' monthly revenue for November 2026. Ask: None needed now. A browsing chat reads MOPS in the owner's browser (browse list, pass 5)
 - BLK-056 (waiting on owner: a browser pass): OPEC's Monthly Oil Market Report of December 2026: crude oil production by secondary sources for November 2026, and the call on OPEC crude for 2027. Ask: None needed now. A browsing chat reads the report in the owner's browser (browse list, pass 5)
 - BLK-057 (waiting on owner: a browser pass): Saudi Aramco's official selling prices for January 2027 loadings (Arab Light and the other grades, to Asia). Ask: None needed now. A browsing chat reads the prices in the owner's browser (browse list, pass 5)
+- BLK-058 (waiting on owner: a browser pass): The latest JMIC weekly dashboard or advisory note for the Strait of Hormuz and the Red Sea (late December 2026): the threat level, the count of incidents and any traffic figure, as published on UKMTO's site. Ask: None needed now. A browsing chat reads the JMIC product in the owner's browser (browse list, pass 5)
+- BLK-059 (waiting on owner: a browser pass): China customs (GACC) register of overseas food makers (CIFER): the number of US beef plants with a valid registration and their expiry dates. Ask: None needed now. A browsing chat runs the search in the owner's browser (browse list, pass 5)
 
 ## Leads waiting for a round (vault/leads.jsonl, PLAN 5.10)
 
@@ -107,7 +109,7 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 
 ## Official data readings (vault/data/readings.csv, REQ-039)
 
-81 readings from 35 of the 220 catalog datasets (31 of 68 Tier 1). 59 read, 7 computed, 14 second-hand, 1 lead. A second-hand reading comes from a report that quotes the record, and a lead waits for its record to be read.
+94 readings from 36 of the 220 catalog datasets (32 of 68 Tier 1). 61 read, 18 computed, 14 second-hand, 1 lead. A second-hand reading comes from a report that quotes the record, and a lead waits for its record to be read.
 
 | dataset | series | value | for | status | tier, depth | id |
 |---|---|---|---|---|---|---|
@@ -192,6 +194,19 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 | FIN-43 | PBOC USD/CNY midpoint against the Reuters estimate | 6.6998 yuan per dollar (196 pips weaker than the estimate of 6.6802) | 2026-12-30 | second-hand | T3 D1 | D37-079 |
 | FOO-11 | US beef plants with China customs registrations extended | 425 plants (five-year extension, plus 77 new registrations from 15 May 2026) | 2026-05 | second-hand | T4 D1 | D37-080 |
 | ITA-07 | EU entities added to China's export control entity list | 14 entities | 2026-07-24 | second-hand | T4 D1 | D37-081 |
+| LOG-01 | Strait of Hormuz ship transits a day, average of 1 to 27 December 2026 | 3.0 ships a day (all types) | 2026-12-01 to 2026-12-27 | computed | T0 D3 | D37-082 |
+| LOG-01 | Strait of Hormuz tanker transits a day, average of 1 to 27 December 2026 | 0.8 tankers a day | 2026-12-01 to 2026-12-27 | computed | T0 D3 | D37-083 |
+| LOG-01 | Strait of Hormuz ship transits a day, average of February 2026 | 78.2 ships a day (all types) | 2026-02 | computed | T0 D3 | D37-084 |
+| LOG-01 | Bab el-Mandeb Strait ship transits a day, average of 1 to 27 December 2026 | 27.9 ships a day (all types) | 2026-12-01 to 2026-12-27 | computed | T0 D3 | D37-085 |
+| LOG-01 | Suez Canal ship transits a day, average of 1 to 27 December 2026 | 44.1 ships a day (all types) | 2026-12-01 to 2026-12-27 | computed | T0 D3 | D37-086 |
+| LOG-01 | Cape of Good Hope ship transits a day, average of 1 to 27 December 2026 | 70.0 ships a day (all types) | 2026-12-01 to 2026-12-27 | computed | T0 D3 | D37-087 |
+| LOG-01 | Malacca Strait ship transits a day, average of 1 to 27 December 2026 | 218.4 ships a day (all types) | 2026-12-01 to 2026-12-27 | computed | T0 D3 | D37-088 |
+| LOG-01 | Taiwan Strait ship transits a day, average of 1 to 27 December 2026 | 218.7 ships a day (all types) | 2026-12-01 to 2026-12-27 | computed | T0 D3 | D37-089 |
+| LOG-01 | Bohai Strait ship transits a day, average of 1 to 27 December 2026 | 149.4 ships a day (all types) | 2026-12-01 to 2026-12-27 | computed | T0 D3 | D37-090 |
+| LOG-01 | Panama Canal ship transits a day, average of 1 to 27 December 2026 | 28.3 ships a day (all types) | 2026-12-01 to 2026-12-27 | computed | T0 D3 | D37-091 |
+| FIN-43 | USD/CNY central parity rate (the PBoC's daily fixing), 30 December 2026 | 6.6998 yuan per dollar | 2026-12-30 | read | T3 D3 | D37-092 |
+| FIN-43 | USD/CNY central parity rate (the PBoC's daily fixing), 31 December 2026 | 6.6988 yuan per dollar | 2026-12-31 | read | T3 D3 | D37-093 |
+| FIN-43 | Change in the USD/CNY central parity rate over 2026 | -4.69 percent (yuan per dollar, 7.0288 on 2025-12-31 to 6.6988 on 2026-12-31) | 2026 | computed | T3 D3 | D37-094 |
 
 ## Latest reading per instrument
 

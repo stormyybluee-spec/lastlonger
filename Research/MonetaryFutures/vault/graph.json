@@ -736,15 +736,15 @@
 {
 "id": "REQ-039",
 "type": "request",
-"text": "The first data sweep of the audit's gaps. Asks: Do what the data audit calls for: search and read the data it found missing, starting with the first data sweep (clusters A to D, then B, E, F, G and the new cluster I), now that the X headline timeline is done. Left out: The EIA and Census APIs need free keys, which are the owner's own sign-up / Hosts this machine's network does not open were asked for: the Federal Reserve Board, IMF PortWatch's data, Taiwan's central bank and defense ministry, Korea's trade ministry and customs, China's customs register and fixing page, UKMTO and the Census business survey / MOPS, OPEC's report and Aramco's own prices refused the machine or are not on its list, so they go to the owner's browser as browse list pass 5 (BLK-055 to BLK-057) / 11 datasets are read only through reports so far, and three Tier 1 datasets are still untouched (ITA-05, RUL-08, LAB-02)",
+"text": "The first data sweep of the audit's gaps. Asks: Do what the data audit calls for: search and read the data it found missing, starting with the first data sweep (clusters A to D, then B, E, F, G and the new cluster I), now that the X headline timeline is done. Left out: The EIA and Census APIs need free keys, which are the owner's own sign-up / Hosts this machine's network still does not open: Taiwan's defense ministry, Korea's trade ministry and customs, and the Census business survey. The other seven asked for were allowed on 2 January 2027 and read in the second pass / MOPS, OPEC's report, Aramco's own prices, UKMTO's alert data and China's customs register refused the machine, are not on its list, or run through scripts the Desk does not work around, so they go to the owner's browser as browse list pass 5 (BLK-055 to BLK-059) / 10 datasets are read only through reports so far, and three Tier 1 datasets are still untouched (ITA-05, RUL-08, LAB-02)",
 "file": "vault/requests/REQ-039.md",
 "date": "2027-01-02",
 "status": "done",
 "left_out": [
 "The EIA and Census APIs need free keys, which are the owner's own sign-up",
-"Hosts this machine's network does not open were asked for: the Federal Reserve Board, IMF PortWatch's data, Taiwan's central bank and defense ministry, Korea's trade ministry and customs, China's customs register and fixing page, UKMTO and the Census business survey",
-"MOPS, OPEC's report and Aramco's own prices refused the machine or are not on its list, so they go to the owner's browser as browse list pass 5 (BLK-055 to BLK-057)",
-"11 datasets are read only through reports so far, and three Tier 1 datasets are still untouched (ITA-05, RUL-08, LAB-02)"
+"Hosts this machine's network still does not open: Taiwan's defense ministry, Korea's trade ministry and customs, and the Census business survey. The other seven asked for were allowed on 2 January 2027 and read in the second pass",
+"MOPS, OPEC's report, Aramco's own prices, UKMTO's alert data and China's customs register refused the machine, are not on its list, or run through scripts the Desk does not work around, so they go to the owner's browser as browse list pass 5 (BLK-055 to BLK-059)",
+"10 datasets are read only through reports so far, and three Tier 1 datasets are still untouched (ITA-05, RUL-08, LAB-02)"
 ]
 },
 {
@@ -37148,6 +37148,123 @@
 "url": "https://cms.law/en/int/legal-updates/china-expands-reporting-regime-for-export-control-and-adds-14-eu-entities-to-control-list"
 },
 {
+"id": "D37-082",
+"type": "reading",
+"text": "Strait of Hormuz ship transits a day, average of 1 to 27 December 2026: 3.0 ships a day (all types), for 2026-12-01 to 2026-12-27 (IMF PortWatch (IMF with the University of Oxford), released 2026-12-29, computed, T0 D3). 1 to 27 December 2025: 54.8 a day. Tankers 0.8 a day (30.1 a year earlier). February 2026: 78.2 a day. PortWatch counts ships from their location signals (AIS), so a ship with its signal off is not counted",
+"file": "vault/data/readings.csv",
+"date": "2026-12-29",
+"status": "computed",
+"url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0"
+},
+{
+"id": "D37-083",
+"type": "reading",
+"text": "Strait of Hormuz tanker transits a day, average of 1 to 27 December 2026: 0.8 tankers a day, for 2026-12-01 to 2026-12-27 (IMF PortWatch (IMF with the University of Oxford), released 2026-12-29, computed, T0 D3). February 2026: 43.5 a day. 1 to 27 December 2025: 30.1. PortWatch counts ships from their location signals (AIS), so a ship with its signal off is not counted",
+"file": "vault/data/readings.csv",
+"date": "2026-12-29",
+"status": "computed",
+"url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0"
+},
+{
+"id": "D37-084",
+"type": "reading",
+"text": "Strait of Hormuz ship transits a day, average of February 2026: 78.2 ships a day (all types), for 2026-02 (IMF PortWatch (IMF with the University of Oxford), released 2026-12-29, computed, T0 D3). The last full month before the count fell in March 2026. Monthly averages since then: 2.7 to 12.9 (the highest in June), and 2.7 to 3.8 from September to December",
+"file": "vault/data/readings.csv",
+"date": "2026-12-29",
+"status": "computed",
+"url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0"
+},
+{
+"id": "D37-085",
+"type": "reading",
+"text": "Bab el-Mandeb Strait ship transits a day, average of 1 to 27 December 2026: 27.9 ships a day (all types), for 2026-12-01 to 2026-12-27 (IMF PortWatch (IMF with the University of Oxford), released 2026-12-29, computed, T0 D3). 1 to 27 December 2025: 31.9 a day. Tankers 8.0 a day (11.3 a year earlier). Monthly average 36.6 in June 2026, then 26.4 to 27.9 from August to December 2026",
+"file": "vault/data/readings.csv",
+"date": "2026-12-29",
+"status": "computed",
+"url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0"
+},
+{
+"id": "D37-086",
+"type": "reading",
+"text": "Suez Canal ship transits a day, average of 1 to 27 December 2026: 44.1 ships a day (all types), for 2026-12-01 to 2026-12-27 (IMF PortWatch (IMF with the University of Oxford), released 2026-12-29, computed, T0 D3). 1 to 27 December 2025: 40.7 a day. Tankers 13.7 a day (15.8 a year earlier).",
+"file": "vault/data/readings.csv",
+"date": "2026-12-29",
+"status": "computed",
+"url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0"
+},
+{
+"id": "D37-087",
+"type": "reading",
+"text": "Cape of Good Hope ship transits a day, average of 1 to 27 December 2026: 70.0 ships a day (all types), for 2026-12-01 to 2026-12-27 (IMF PortWatch (IMF with the University of Oxford), released 2026-12-29, computed, T0 D3). 1 to 27 December 2025: 83.9 a day. Tankers 15.4 a day (15.8 a year earlier).",
+"file": "vault/data/readings.csv",
+"date": "2026-12-29",
+"status": "computed",
+"url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0"
+},
+{
+"id": "D37-088",
+"type": "reading",
+"text": "Malacca Strait ship transits a day, average of 1 to 27 December 2026: 218.4 ships a day (all types), for 2026-12-01 to 2026-12-27 (IMF PortWatch (IMF with the University of Oxford), released 2026-12-29, computed, T0 D3). 1 to 27 December 2025: 242.2 a day. Tankers 73.1 a day (86.8 a year earlier).",
+"file": "vault/data/readings.csv",
+"date": "2026-12-29",
+"status": "computed",
+"url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0"
+},
+{
+"id": "D37-089",
+"type": "reading",
+"text": "Taiwan Strait ship transits a day, average of 1 to 27 December 2026: 218.7 ships a day (all types), for 2026-12-01 to 2026-12-27 (IMF PortWatch (IMF with the University of Oxford), released 2026-12-29, computed, T0 D3). 1 to 27 December 2025: 215.9 a day. Tankers 45.6 a day (42.8 a year earlier).",
+"file": "vault/data/readings.csv",
+"date": "2026-12-29",
+"status": "computed",
+"url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0"
+},
+{
+"id": "D37-090",
+"type": "reading",
+"text": "Bohai Strait ship transits a day, average of 1 to 27 December 2026: 149.4 ships a day (all types), for 2026-12-01 to 2026-12-27 (IMF PortWatch (IMF with the University of Oxford), released 2026-12-29, computed, T0 D3). 1 to 27 December 2025: 161.3 a day. Tankers 34.5 a day (36.8 a year earlier). China's no-entry warning for the Bohai Strait runs from 27 December 2026 to 10 January 2027 (D37-048, second-hand). PortWatch data after 27 December was not out on 2 January 2027",
+"file": "vault/data/readings.csv",
+"date": "2026-12-29",
+"status": "computed",
+"url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0"
+},
+{
+"id": "D37-091",
+"type": "reading",
+"text": "Panama Canal ship transits a day, average of 1 to 27 December 2026: 28.3 ships a day (all types), for 2026-12-01 to 2026-12-27 (IMF PortWatch (IMF with the University of Oxford), released 2026-12-29, computed, T0 D3). 1 to 27 December 2025: 32.0 a day. Tankers 12.3 a day (13.1 a year earlier).",
+"file": "vault/data/readings.csv",
+"date": "2026-12-29",
+"status": "computed",
+"url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0"
+},
+{
+"id": "D37-092",
+"type": "reading",
+"text": "USD/CNY central parity rate (the PBoC's daily fixing), 30 December 2026: 6.6998 yuan per dollar, for 2026-12-30 (CFETS, for the People's Bank of China, released 2026-12-30, read, T3 D3). Matches the midpoint in the news report behind D37-079. The gap to the Reuters estimate stays second-hand",
+"file": "vault/data/readings.csv",
+"date": "2026-12-30",
+"status": "read",
+"url": "https://www.chinamoney.com.cn/ags/ms/cm-u-bk-ccpr/CcprHisNew"
+},
+{
+"id": "D37-093",
+"type": "reading",
+"text": "USD/CNY central parity rate (the PBoC's daily fixing), 31 December 2026: 6.6988 yuan per dollar, for 2026-12-31 (CFETS, for the People's Bank of China, released 2026-12-31, read, T3 D3). The strongest yuan fixing of 2026 (242 fixing days). The weakest was 7.0230 on 2026-01-05",
+"file": "vault/data/readings.csv",
+"date": "2026-12-31",
+"status": "read",
+"url": "https://www.chinamoney.com.cn/ags/ms/cm-u-bk-ccpr/CcprHisNew"
+},
+{
+"id": "D37-094",
+"type": "reading",
+"text": "Change in the USD/CNY central parity rate over 2026: -4.69 percent (yuan per dollar, 7.0288 on 2025-12-31 to 6.6988 on 2026-12-31), for 2026 (CFETS, for the People's Bank of China, released 2026-12-31, computed, T3 D3). By this measure the yuan rose about 4.9% against the dollar. End of June 6.8109, end of September 6.7351, end of November 6.7080",
+"file": "vault/data/readings.csv",
+"date": "2026-12-31",
+"status": "computed",
+"url": "https://www.chinamoney.com.cn/ags/ms/cm-u-bk-ccpr/CcprHisNew"
+},
+{
 "id": "round22",
 "type": "round",
 "text": "Reserved, not yet run: Level 3 chapter, the lever",
@@ -39647,6 +39764,14 @@
 "plan_version": "6.2"
 },
 {
+"id": "D-37-05",
+"type": "decision",
+"text": "After the owner allowed seven more hosts on 2 January 2027, the Desk read four records directly: IMF PortWatch's data service (daily ship counts at eight chokepoints), CFETS's history of the yuan fixing, the Fed's own H.4.1 page and the Taiwan central bank's page as a file. PortWatch's ship counts are tiered T0 at D3, like EIA's physical data, and every row says that PortWatch counts only ships that send location signals (AIS). Where another official count differs, such as UKMTO's for Hormuz, both are shown with their sources. UKMTO's alert data (scripts behind a Cloudflare check, report files on a host not on the list) and China's customs register (a search run through scrambled code) are not called directly. They go to the owner's browser (BLK-058, BLK-059). Why: D-37-03 said to revisit when the owner allows more hosts. Reading the record beats a news report of it (R-LADDER), and a check or scrambled code is not worked around (PLAN 8.7)",
+"file": "vault/decisions.jsonl",
+"date": "2027-01-02",
+"plan_version": "6.2"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -40101,6 +40226,22 @@
 "file": "vault/blocked.jsonl",
 "status": "waiting on owner: a browser pass",
 "url": "https://www.aramco.com/"
+},
+{
+"id": "BLK-058",
+"type": "blocked_source",
+"text": "The latest JMIC weekly dashboard or advisory note for the Strait of Hormuz and the Red Sea (late December 2026): the threat level, the count of incidents and any traffic figure, as published on UKMTO's site. Gulf News on the JMIC warning of 27 December 2026 (R37B-07, T4)",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner: a browser pass",
+"url": "https://www.ukmto.org/partner-products/jmic-products"
+},
+{
+"id": "BLK-059",
+"type": "blocked_source",
+"text": "China customs (GACC) register of overseas food makers (CIFER): the number of US beef plants with a valid registration and their expiry dates. AgWeb, citing USMEF, on the May 2026 extensions (R37E-12, T4)",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner: a browser pass",
+"url": "https://ciferquery.singlewindow.cn/"
 },
 {
 "id": "CQ-001",
@@ -62771,6 +62912,136 @@
 "to": "round37"
 },
 {
+"from": "D37-082",
+"rel": "reads",
+"to": "LOG-01"
+},
+{
+"from": "D37-082",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-083",
+"rel": "reads",
+"to": "LOG-01"
+},
+{
+"from": "D37-083",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-084",
+"rel": "reads",
+"to": "LOG-01"
+},
+{
+"from": "D37-084",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-085",
+"rel": "reads",
+"to": "LOG-01"
+},
+{
+"from": "D37-085",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-086",
+"rel": "reads",
+"to": "LOG-01"
+},
+{
+"from": "D37-086",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-087",
+"rel": "reads",
+"to": "LOG-01"
+},
+{
+"from": "D37-087",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-088",
+"rel": "reads",
+"to": "LOG-01"
+},
+{
+"from": "D37-088",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-089",
+"rel": "reads",
+"to": "LOG-01"
+},
+{
+"from": "D37-089",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-090",
+"rel": "reads",
+"to": "LOG-01"
+},
+{
+"from": "D37-090",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-091",
+"rel": "reads",
+"to": "LOG-01"
+},
+{
+"from": "D37-091",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-092",
+"rel": "reads",
+"to": "FIN-43"
+},
+{
+"from": "D37-092",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-093",
+"rel": "reads",
+"to": "FIN-43"
+},
+{
+"from": "D37-093",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-094",
+"rel": "reads",
+"to": "FIN-43"
+},
+{
+"from": "D37-094",
+"rel": "in",
+"to": "round37"
+},
+{
 "from": "D-20-01",
 "rel": "in",
 "to": "round20"
@@ -69966,6 +70237,46 @@
 "to": "round5"
 },
 {
+"from": "D-37-05",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D-37-05",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-37-05",
+"rel": "relied_on",
+"to": "R-DEPTH"
+},
+{
+"from": "D-37-05",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-37-05",
+"rel": "relied_on",
+"to": "R-OPEN-SOURCE-ETHICS"
+},
+{
+"from": "D-37-05",
+"rel": "used",
+"to": "round37"
+},
+{
+"from": "D-37-05",
+"rel": "used",
+"to": "D-37-02"
+},
+{
+"from": "D-37-05",
+"rel": "used",
+"to": "D-37-03"
+},
+{
 "from": "REQ-008",
 "rel": "waits_on",
 "to": "BLK-001"
@@ -70249,6 +70560,16 @@
 "from": "REQ-039",
 "rel": "waits_on",
 "to": "BLK-057"
+},
+{
+"from": "REQ-039",
+"rel": "waits_on",
+"to": "BLK-058"
+},
+{
+"from": "REQ-039",
+"rel": "waits_on",
+"to": "BLK-059"
 },
 {
 "from": "SRC-034A",

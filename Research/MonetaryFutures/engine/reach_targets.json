@@ -60,6 +60,11 @@
   {"id": "fedreg-pi", "area": "Law and rules", "name": "Federal Register public inspection desk, current list", "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json"},
   {"id": "govinfo-www", "area": "Law and rules", "name": "govinfo Federal Register collection page", "url": "https://www.govinfo.gov/app/collection/fr"},
   {"id": "boj-opinions", "area": "Japan", "name": "Bank of Japan Summary of Opinions list", "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/index.htm"},
-  {"id": "fed-www", "area": "US money plumbing", "name": "Federal Reserve Board site (SLOOS)", "url": "https://www.federalreserve.gov/data/sloos.htm"}
+  {"id": "fed-www", "area": "US money plumbing", "name": "Federal Reserve Board site (SLOOS)", "url": "https://www.federalreserve.gov/data/sloos.htm"},
+  {"id": "portwatch-data", "area": "Trade", "name": "IMF PortWatch data service (daily chokepoint transits, ArcGIS)", "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0?f=json"},
+  {"id": "cbc-tw", "area": "Reserves", "name": "Taiwan central bank, net foreign exchange purchases", "url": "https://www.cbc.gov.tw/tw/lp-6305-1.html"},
+  {"id": "cfets-ccpr", "area": "Markets", "name": "CFETS yuan central parity, current day", "url": "https://www.chinamoney.com.cn/r/cms/www/chinamoney/data/fx/ccpr.json"},
+  {"id": "ukmto", "area": "Trade", "name": "UKMTO maritime security alerts page (the alert data loads through scripts)", "url": "https://www.ukmto.org/maritime-security-alerts"},
+  {"id": "gacc-cifer", "area": "Trade", "name": "China customs register of overseas food makers (query page)", "url": "https://ciferquery.singlewindow.cn/"}
  ]
 }

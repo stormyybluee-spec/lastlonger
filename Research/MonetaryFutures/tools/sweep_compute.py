@@ -21,6 +21,15 @@ What it computes
   eia930   EIA-930 daily US Lower 48 demand (megawatthours), summed by year, with the peak day.
   wpsr     EIA weekly stocks table: crude with SPR equals commercial crude plus SPR.
   fred     year-on-year change of the FRED series saved in the records.
+  Second pass (2 January 2027, after the owner allowed seven more hosts):
+  portwatch  IMF PortWatch daily chokepoint transits: every chokepoint has one row per day with no gap,
+           and the December means (1 to 27 December 2026 and 2025) and the February 2026 mean match the
+           readings (D37-082 to D37-091).
+  cfets    CFETS USD/CNY central parity: the two half-year files join without a gap, and the 30 and
+           31 December 2026 values and the change over 2026 match the readings (D37-092 to D37-094).
+  h41      Fed H.4.1 release of 31 December 2026: repo with foreign official accounts (FIMA) is 0 for the
+           week ended 30 December, the same as the FRED series used to score P5-42 (D-37-04).
+  cbc      Taiwan central bank page file: the four quarterly net purchases match D37-035 to D37-038.
 """
 import csv, io, json, re, sys
 from collections import defaultdict
@@ -145,6 +154,83 @@ for m in re.finditer(r'<td class="DataStub1">(.*?)</td>.*?</table>\s*</td>(.*?)<
 c, s, a = rows["Commercial Crude Oil (Excl. Lease Stock)"], rows["SPR"], rows["Crude Oil (Including SPR)"]
 check("wpsr crude incl SPR = commercial + SPR", all(c[i] + s[i] == a[i] for i in range(len(a))), f"{len(a)} weeks ending {cols[0]} to {cols[-1]}")
 out["wpsr"] = {"unit": "thousand barrels", "weeks": cols, "commercial_crude": c, "spr": s, "distillate": rows["Distillate Fuel Oil"], "gasoline": rows["Total Motor Gasoline"]}
+
+# ---------- second pass (2 January 2027): compare with the readings table
+import datetime as _dt
+import html as _html
+RD = {r["id"]: r for r in csv.DictReader((root / "vault/data/readings.csv").open(encoding="utf-8"))}
+plain = lambda p: re.sub(r"\s+", " ", _html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<script.*?</script>", "", p.read_text(encoding="utf-8", errors="replace"), flags=re.S))))
+
+# ---------- IMF PortWatch chokepoints
+pwf = R / "pw_chokepoints_daily_2025-01-01_2026-12-27.json"
+if pwf.exists():
+    feats = [f["attributes"] for f in json.loads(pwf.read_text())["features"]]
+    byp = defaultdict(dict)
+    for a in feats:
+        byp[a["portid"]][a["date"]] = a
+    gaps = [p for p, d in byp.items() if len(d) != (_dt.date.fromisoformat(max(d)) - _dt.date.fromisoformat(min(d))).days + 1]
+    check("portwatch one row per day, no gap", not gaps and len(feats) == sum(len(d) for d in byp.values()),
+          f"{len(byp)} chokepoints, {len(feats)} rows, {min(min(d) for d in byp.values())} to {max(max(d) for d in byp.values())}")
+    def pmean(p, a, b, k="n_total"):
+        xs = [v[k] for dt, v in byp[p].items() if a <= dt <= b]
+        return round(sum(xs) / len(xs), 1)
+    DEC, DEC25, FEB = ("2026-12-01", "2026-12-27"), ("2025-12-01", "2025-12-27"), ("2026-02-01", "2026-02-28")
+    want = {"D37-082": ("chokepoint6", DEC, "n_total"), "D37-083": ("chokepoint6", DEC, "n_tanker"), "D37-084": ("chokepoint6", FEB, "n_total"),
+            "D37-085": ("chokepoint4", DEC, "n_total"), "D37-086": ("chokepoint1", DEC, "n_total"), "D37-087": ("chokepoint7", DEC, "n_total"),
+            "D37-088": ("chokepoint5", DEC, "n_total"), "D37-089": ("chokepoint11", DEC, "n_total"), "D37-090": ("chokepoint17", DEC, "n_total"),
+            "D37-091": ("chokepoint2", DEC, "n_total")}
+    bad = [i for i, (p, (a, b), k) in want.items() if i not in RD or round(float(RD[i]["value"]), 1) != pmean(p, a, b, k)]
+    # each December row's note gives the same days of 2025, so check that figure too
+    bad += [i + " note" for i, (p, _, k) in want.items() if k == "n_total" and i != "D37-084" and i in RD
+            and f"1 to 27 December 2025: {pmean(p, *DEC25)} a day" not in RD[i]["note"]]
+    check("portwatch means match readings", not bad, f"{len(want)} readings and their 2025 comparisons, mismatches: {', '.join(bad) or 'none'}")
+    out["portwatch"] = {p: {"name": next(iter(d.values()))["portname"], "dec2026": pmean(p, *DEC), "dec2025": pmean(p, *DEC25), "feb2026": pmean(p, *FEB),
+                            "dec2026_tankers": pmean(p, *DEC, "n_tanker"), "dec2025_tankers": pmean(p, *DEC25, "n_tanker")} for p, d in sorted(byp.items())}
+
+# ---------- CFETS USD/CNY central parity
+c1, c2 = R / "cfets_ccpr_usdcny_2025-12-24_2026-06-30.json", R / "cfets_ccpr_usdcny_2026-07-01_2026-12-31.json"
+if c1.exists() and c2.exists():
+    fx, tot, spans = {}, 0, []
+    for f in (c1, c2):
+        d = json.loads(f.read_text())
+        tot += int(d["data"]["total"])
+        spans.append((d["data"]["startDate"], d["data"]["endDate"]))
+        for x in d["records"]:
+            fx[x["date"]] = float(x["values"][0])
+    seam = _dt.date.fromisoformat(spans[1][0]) - _dt.date.fromisoformat(spans[0][1]) == _dt.timedelta(days=1)
+    check("cfets half-year files join without a gap", seam and len(fx) == tot, f"{spans[0][0]} to {spans[0][1]} and {spans[1][0]} to {spans[1][1]}, {len(fx)} fixing days")
+    end25 = max(k for k in fx if k <= "2025-12-31")
+    chg = round(100 * (fx["2026-12-31"] / fx[end25] - 1), 2)
+    ok = all(i in RD for i in ("D37-079", "D37-092", "D37-093", "D37-094")) and fx["2026-12-30"] == float(RD["D37-092"]["value"]) == float(RD["D37-079"]["value"]) \
+        and fx["2026-12-31"] == float(RD["D37-093"]["value"]) and chg == float(RD["D37-094"]["value"])
+    check("cfets fixings match readings (and the second-hand D37-079)", ok, f"30 Dec {fx['2026-12-30']}, 31 Dec {fx['2026-12-31']}, {end25} {fx[end25]}, change {chg}%")
+    y26 = {k: v for k, v in fx.items() if k >= "2026-01-01"}
+    out["cfets"] = {"days_2026": len(y26), "end_2025": [end25, fx[end25]], "end_2026": fx["2026-12-31"], "change_pct": chg,
+                    "strongest_2026": min(y26.items(), key=lambda t: t[1]), "weakest_2026": max(y26.items(), key=lambda t: t[1])}
+
+# ---------- Fed H.4.1 release of 31 December 2026
+h41 = R / "fed_h41_2026-12-31.htm"
+if h41.exists():
+    t = plain(h41)
+    seg = t[t.find("Repurchase agreements"):]
+    m = re.match(r"Repurchase agreements \d+ .*? Foreign official ([\d,]+) (?:[+-] )?([\d,]+) (?:[+-] )?([\d,]+) ([\d,]+) Others", seg)
+    sw = re.search(r"Central bank liquidity swaps \d+ ([\d,]+) ", t)
+    wk = re.search(r"Week ended ([A-Z][a-z]{2} \d+, \d{4})", t)
+    fr = {a: b for a, b in csv.reader((R / "fred_H41RESPPALGTRFXAWNWW.csv").open()) if a[:2] == "20" and b not in ("", ".")}
+    ok = bool(m and wk) and m.group(1) == "0" and m.group(4) == "0" and float(fr.get("2026-12-30", "nan")) == 0
+    check("h41 FIMA repo 0 for the week ended 30 December, as in FRED", ok,
+          f"week ended {wk.group(1) if wk else '?'}: week average {m.group(1) if m else '?'}, Wednesday {m.group(4) if m else '?'} (millions), FRED 2026-12-30 {fr.get('2026-12-30')}")
+    out["h41"] = {"week_ended": wk.group(1) if wk else None, "fima_repo_week_avg_mn": m.group(1) if m else None,
+                  "fima_repo_wednesday_mn": m.group(4) if m else None, "swap_lines_week_avg_mn": sw.group(1) if sw else None}
+
+# ---------- Taiwan central bank page file
+cbc = R / "cbc_taiwan_fx_net_lp-6305-1.html"
+if cbc.exists():
+    got = {f"{y} Q{q}": float(s + v) for y, q, s, v in re.findall(r"(\d{4})年 第(\d)季 ([+-]) ?([\d.]+)", plain(cbc))}
+    rows_ = {"D37-035": "2026 Q2", "D37-036": "2026 Q1", "D37-037": "2025 Q4", "D37-038": "2025 Q3"}
+    bad = [i for i, q in rows_.items() if i not in RD or got.get(q) != float(RD[i]["value"])]
+    check("cbc page file matches the reader's quarterly figures", not bad and len(got) == 4, f"{got}, mismatches: {', '.join(bad) or 'none'}")
+    out["cbc"] = got
 
 # ---------- FRED year on year
 fred = {}

@@ -13,14 +13,14 @@
     "round37/records/INDEX.json",
     "vault/data/readings.csv"
    ],
-   "name_files": 9,
+   "name_files": 10,
    "name_examples": [
     "quarters.json",
     "round1/debates/Da-energy-money.md",
     "round10/FRAME_R10.md",
     "round11/lanes/R11B-arguments.md",
-    "round37/REDTEAM_R37.md",
-    "round37/lanes/R37A-positioning.md"
+    "round37/BRIEF_R37.md",
+    "round37/REDTEAM_R37.md"
    ],
    "plan_files": [
     "PLAN.md",
@@ -44,7 +44,7 @@
     "round37/records/INDEX.json",
     "vault/data/readings.csv"
    ],
-   "name_files": 12,
+   "name_files": 13,
    "name_examples": [
     "quarters.json",
     "round10/FRAME_R10.md",
@@ -309,7 +309,7 @@
     "round37/records/INDEX.json",
     "vault/data/readings.csv"
    ],
-   "name_files": 20,
+   "name_files": 21,
    "name_examples": [
     "claims.json",
     "round10/PATHFINDER_A.md",
@@ -337,14 +337,14 @@
    "status": "second-hand",
    "record_links": 0,
    "record_files": [],
-   "name_files": 7,
+   "name_files": 8,
    "name_examples": [
     "round10/FRAME_R10.md",
     "round10/PATHFINDER_A.md",
     "round10/holes/H3-01.json",
     "round10/lanes/R10A-data-footprints.md",
-    "round37/lanes/R37A-positioning.md",
-    "round37/records/INDEX.json"
+    "round37/BRIEF_R37.md",
+    "round37/lanes/R37A-positioning.md"
    ],
    "plan_files": [],
    "reach_tested": false,
@@ -542,9 +542,10 @@
    "status": "second-hand",
    "record_links": 0,
    "record_files": [],
-   "name_files": 5,
+   "name_files": 6,
    "name_examples": [
     "round12/lanes/R12A-history-data.md",
+    "round37/BRIEF_R37.md",
     "round37/lanes/R37E-rules-calendars-households.md",
     "round37/records/INDEX.json",
     "vault/INDEX.md",
@@ -1014,7 +1015,7 @@
    "status": "second-hand",
    "record_links": 0,
    "record_files": [],
-   "name_files": 39,
+   "name_files": 40,
    "name_examples": [
     "claims.json",
     "round18/COLDREAD_R18.md",
@@ -1462,14 +1463,14 @@
    "status": "second-hand",
    "record_links": 0,
    "record_files": [],
-   "name_files": 6,
+   "name_files": 7,
    "name_examples": [
+    "round37/BRIEF_R37.md",
     "round37/REDTEAM_R37.md",
     "round37/VERIFY_R37.md",
     "round37/lanes/R37C-chokepoints-energy.md",
     "round37/records/INDEX.json",
-    "round37/sweep_computed.json",
-    "vault/data/readings.csv"
+    "round37/sweep_computed.json"
    ],
    "plan_files": [],
    "reach_tested": true,
@@ -1566,7 +1567,7 @@
    "status": "second-hand",
    "record_links": 0,
    "record_files": [],
-   "name_files": 24,
+   "name_files": 25,
    "name_examples": [
     "claims.json",
     "landscape/STORY_2026Q4_BIZ.md",
@@ -1766,14 +1767,14 @@
    "status": "second-hand",
    "record_links": 0,
    "record_files": [],
-   "name_files": 8,
+   "name_files": 9,
    "name_examples": [
     "claims.json",
     "round20/lanes/R20A-scores.md",
+    "round37/BRIEF_R37.md",
     "round37/lanes/R37B-footprints.md",
     "round37/lanes/R37E-rules-calendars-households.md",
-    "round5/lanes/R5D-households-spread.md",
-    "vault/INDEX.md"
+    "round5/lanes/R5D-households-spread.md"
    ],
    "plan_files": [],
    "reach_tested": false,
@@ -1964,15 +1965,18 @@
     "round37/records/INDEX.json",
     "vault/blocked.jsonl"
    ],
-   "name_files": 5,
+   "name_files": 6,
    "name_examples": [
+    "round37/BRIEF_R37.md",
     "round37/VERIFY_R37.md",
     "round37/records/INDEX.json",
     "vault/INDEX.md",
     "vault/blocked.jsonl",
     "vault/decisions.jsonl"
    ],
-   "plan_files": [],
+   "plan_files": [
+    "PLAN.md"
+   ],
    "reach_tested": true,
    "added": "",
    "found_by": []
@@ -2007,14 +2011,14 @@
     "round37/records/INDEX.json",
     "vault/data/readings.csv"
    ],
-   "name_files": 9,
+   "name_files": 10,
    "name_examples": [
     "round23/DEBATE_R23.md",
     "round23/DRAFT_R23.md",
     "round23/r23_build_draft.py",
     "round23/r23_data.json",
-    "round37/VERIFY_R37.md",
-    "round37/lanes/R37D-ai-chips.md"
+    "round37/BRIEF_R37.md",
+    "round37/VERIFY_R37.md"
    ],
    "plan_files": [],
    "reach_tested": false,
@@ -2070,7 +2074,7 @@
     "round30/lanes/R30B-cryptolaw.md",
     "round30/records/INDEX.json"
    ],
-   "name_files": 59,
+   "name_files": 60,
    "name_examples": [
     "claims.json",
     "landscape/STORY_2026Q4_BIZ.md",
@@ -2097,7 +2101,7 @@
    "status": "second-hand",
    "record_links": 0,
    "record_files": [],
-   "name_files": 47,
+   "name_files": 48,
    "name_examples": [
     "claims.json",
     "quarters.json",
@@ -2279,12 +2283,18 @@
    "status": "second-hand",
    "record_links": 0,
    "record_files": [],
-   "name_files": 2,
+   "name_files": 12,
    "name_examples": [
     "round26/DEBATE_R26.md",
-    "round26/lanes/R26B-forks.md"
+    "round26/lanes/R26B-forks.md",
+    "round37/BRIEF_R37.md",
+    "round37/REDTEAM_R37.md",
+    "round37/ROUND.json",
+    "round37/VERIFY_R37.md"
    ],
-   "plan_files": [],
+   "plan_files": [
+    "PLAN.md"
+   ],
    "reach_tested": true,
    "added": "",
    "found_by": []
@@ -2294,11 +2304,14 @@
    "theme": "LOG",
    "tier": 2,
    "name": "Panama Canal transits and draft limits, Suez Canal revenue",
-   "status": "plans only",
+   "status": "second-hand",
    "record_links": 0,
    "record_files": [],
-   "name_files": 0,
-   "name_examples": [],
+   "name_files": 2,
+   "name_examples": [
+    "round37/lanes/R37C-chokepoints-energy.md",
+    "vault/data/readings.csv"
+   ],
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
    ],
@@ -2311,10 +2324,12 @@
    "theme": "LOG",
    "tier": 1,
    "name": "Maritime security advisories (UKMTO, JMIC, MARAD)",
-   "status": "second-hand",
-   "record_links": 0,
-   "record_files": [],
-   "name_files": 16,
+   "status": "record",
+   "record_links": 3,
+   "record_files": [
+    "vault/blocked.jsonl"
+   ],
+   "name_files": 22,
    "name_examples": [
     "claims.json",
     "round10/DEBATE_R10.md",
@@ -2323,8 +2338,10 @@
     "round24/DRAFT_R24_FINAL.md",
     "round24/REDTEAM_R24.md"
    ],
-   "plan_files": [],
-   "reach_tested": false,
+   "plan_files": [
+    "PLAN.md"
+   ],
+   "reach_tested": true,
    "added": "",
    "found_by": []
   },
@@ -2917,7 +2934,7 @@
    "record_files": [
     "round37/records/INDEX.json"
    ],
-   "name_files": 9,
+   "name_files": 11,
    "name_examples": [
     "round10/BASE_RATES_CHECK.md",
     "round10/EXAM_T9.md",
@@ -3068,8 +3085,9 @@
     "round37/records/INDEX.json",
     "vault/data/readings.csv"
    ],
-   "name_files": 4,
+   "name_files": 5,
    "name_examples": [
+    "round37/BRIEF_R37.md",
     "round37/lanes/R37B-footprints.md",
     "round37/records/INDEX.json",
     "vault/INDEX.md",
@@ -3151,8 +3169,9 @@
    "status": "second-hand",
    "record_links": 0,
    "record_files": [],
-   "name_files": 5,
+   "name_files": 6,
    "name_examples": [
+    "round37/BRIEF_R37.md",
     "round37/REDTEAM_R37.md",
     "round37/lanes/R37B-footprints.md",
     "round37/records/INDEX.json",
@@ -3890,8 +3909,9 @@
    "status": "second-hand",
    "record_links": 0,
    "record_files": [],
-   "name_files": 4,
+   "name_files": 5,
    "name_examples": [
+    "round37/BRIEF_R37.md",
     "round37/lanes/R37B-footprints.md",
     "round37/records/INDEX.json",
     "vault/INDEX.md",
@@ -3966,16 +3986,18 @@
    "status": "second-hand",
    "record_links": 0,
    "record_files": [],
-   "name_files": 7,
+   "name_files": 8,
    "name_examples": [
+    "round37/BRIEF_R37.md",
     "round37/REDTEAM_R37.md",
     "round37/VERIFY_R37.md",
     "round37/lanes/R37D-ai-chips.md",
     "round37/records/INDEX.json",
-    "vault/INDEX.md",
-    "vault/data/readings.csv"
+    "vault/INDEX.md"
    ],
-   "plan_files": [],
+   "plan_files": [
+    "PLAN.md"
+   ],
    "reach_tested": false,
    "added": "2027-01-02 second pass (REQ-038)",
    "found_by": [
@@ -4126,7 +4148,7 @@
    "status": "second-hand",
    "record_links": 0,
    "record_files": [],
-   "name_files": 19,
+   "name_files": 22,
    "name_examples": [
     "claims.json",
     "round1/lanes/L5-geo-reserves.md",
@@ -4171,18 +4193,26 @@
    "theme": "FIN",
    "tier": 1,
    "name": "PBoC daily yuan fixing against market estimates (CFETS)",
-   "status": "second-hand",
-   "record_links": 0,
-   "record_files": [],
-   "name_files": 4,
-   "name_examples": [
-    "round3/decode/WIF-whatif.md",
+   "status": "record",
+   "record_links": 8,
+   "record_files": [
     "round37/lanes/R37E-rules-calendars-households.md",
     "round37/records/INDEX.json",
-    "vault/decisions.jsonl"
+    "vault/data/readings.csv"
    ],
-   "plan_files": [],
-   "reach_tested": false,
+   "name_files": 9,
+   "name_examples": [
+    "round3/decode/WIF-whatif.md",
+    "round37/BRIEF_R37.md",
+    "round37/REDTEAM_R37.md",
+    "round37/ROUND.json",
+    "round37/VERIFY_R37.md",
+    "round37/lanes/R37E-rules-calendars-households.md"
+   ],
+   "plan_files": [
+    "PLAN.md"
+   ],
+   "reach_tested": true,
    "added": "2027-01-02 second pass (REQ-038)",
    "found_by": [
     "decider",
@@ -4284,14 +4314,14 @@
    "status": "second-hand",
    "record_links": 0,
    "record_files": [],
-   "name_files": 8,
+   "name_files": 9,
    "name_examples": [
     "round24/lanes/R24B-money.md",
+    "round37/BRIEF_R37.md",
     "round37/REDTEAM_R37.md",
     "round37/lanes/R37C-chokepoints-energy.md",
     "round37/records/INDEX.json",
-    "vault/INDEX.md",
-    "vault/blocked.jsonl"
+    "vault/INDEX.md"
    ],
    "plan_files": [
     "engine/PROPOSAL_2027-01-02_FORECAST.md"
@@ -4327,7 +4357,7 @@
    "tier": 1,
    "name": "Taiwan dollar flows: central bank intervention disclosures and life insurers' hedging",
    "status": "record",
-   "record_links": 11,
+   "record_links": 12,
    "record_files": [
     "round37/lanes/R37A-positioning.md",
     "round37/records/INDEX.json",
@@ -4338,7 +4368,7 @@
     "round0/calibration.md"
    ],
    "plan_files": [],
-   "reach_tested": false,
+   "reach_tested": true,
    "added": "2027-01-02 second pass (REQ-038)",
    "found_by": [
     "decider",
@@ -4443,8 +4473,9 @@
    "status": "second-hand",
    "record_links": 0,
    "record_files": [],
-   "name_files": 5,
+   "name_files": 6,
    "name_examples": [
+    "round37/BRIEF_R37.md",
     "round37/REDTEAM_R37.md",
     "round37/lanes/R37C-chokepoints-energy.md",
     "round37/records/INDEX.json",
@@ -4690,13 +4721,16 @@
    "record_files": [
     "round37/records/INDEX.json"
    ],
-   "name_files": 3,
+   "name_files": 4,
    "name_examples": [
+    "round37/BRIEF_R37.md",
     "round37/lanes/R37A-positioning.md",
     "round37/records/INDEX.json",
     "vault/data/readings.csv"
    ],
-   "plan_files": [],
+   "plan_files": [
+    "PLAN.md"
+   ],
    "reach_tested": true,
    "added": "2027-01-02 second pass (REQ-038)",
    "found_by": [
@@ -4728,14 +4762,14 @@
    "status": "second-hand",
    "record_links": 0,
    "record_files": [],
-   "name_files": 10,
+   "name_files": 11,
    "name_examples": [
     "claims.json",
     "round10/PATHFINDER_A.md",
     "round26/curiosity/C-A.md",
+    "round37/BRIEF_R37.md",
     "round37/REDTEAM_R37.md",
-    "round37/lanes/R37A-positioning.md",
-    "round37/records/INDEX.json"
+    "round37/lanes/R37A-positioning.md"
    ],
    "plan_files": [],
    "reach_tested": false,

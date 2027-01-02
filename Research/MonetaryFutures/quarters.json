@@ -1183,7 +1183,7 @@
      "id": "REQ-039",
      "title": "The first data sweep of the audit's gaps",
      "status": "done",
-     "landed": "Round 37 read the audit's clusters A to D, then what this machine can reach of E, F, G and I, and the Tier 1 datasets of the audit's second pass: 81 readings from 53 records, kept in a new Vault table (vault/data/readings.csv) with the record file and the exact cell behind each number. 24 datasets were read from the record and 11 only through reports, so about 38 of the 68 Tier 1 datasets have now been read from their own source at least once, against about 18 before. Every number was recomputed (round37/VERIFY_R37.md) and the round was red teamed (round37/REDTEAM_R37.md). One old prediction was scored (P5-42, No), and the 40 older decisions flagged by the new browser fallback rule were re-checked and all hold. The audit's section 13 (engine/DATA_AUDIT_2027-01-02.md) has the results"
+     "landed": "Round 37 read the audit's clusters A to D, then what this machine can reach of E, F, G and I, and the Tier 1 datasets of the audit's second pass, then a second pass the same day on the seven sites the owner allowed next: 94 readings from 58 records, kept in a new Vault table (vault/data/readings.csv) with the record file and the exact cell behind each number. 26 datasets were read from the record and 10 only through reports, so about 40 of the 68 Tier 1 datasets have now been read from their own source at least once, against about 18 before. The second pass added IMF PortWatch's daily ship counts at eight chokepoints (the Strait of Hormuz at about 3.0 ships a day in December 2026, against 78.2 in February 2026, shown beside UKMTO's smaller fall because PortWatch counts only ships that send location signals) and the yuan fixing from CFETS itself. Every number was recomputed (round37/VERIFY_R37.md) and the round was red teamed (round37/REDTEAM_R37.md). One old prediction was scored (P5-42, No), now backed by the Fed's own H.4.1 release as well, and the 40 older decisions flagged by the new browser fallback rule were re-checked and all hold. The audit's section 13 (engine/DATA_AUDIT_2027-01-02.md) has the results"
     }
    ],
    "outputs": [
@@ -1192,7 +1192,7 @@
      "end": "2027-01-02",
      "kind": "Round",
      "area": "Desk",
-     "title": "Round 37: The first data sweep of the audit's gaps: 81 readings from 53 records (REQ-039, Vault)",
+     "title": "Round 37: The first data sweep of the audit's gaps: 94 readings from 58 records (REQ-039, Vault)",
      "summary": "The data audit of 2 January listed the official datasets the Desk had never read from the record.",
      "round": 37,
      "link": "#desk"

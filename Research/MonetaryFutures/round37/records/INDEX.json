@@ -36,6 +36,15 @@
   "how": "reader"
  },
  {
+  "file": "cbc_taiwan_fx_net_lp-6305-1.html",
+  "bytes": 41167,
+  "sha256": "c3823f37277135c5ba7b57dec29c0d67353b04e4ff018bbf5c25d1cf531084c7",
+  "origin": "Central Bank of the Republic of China (Taiwan), net foreign exchange purchases page (file copy of the page the web reader read)",
+  "url": "https://www.cbc.gov.tw/tw/lp-6305-1.html",
+  "read": "2027-01-02",
+  "how": "file"
+ },
+ {
   "file": "cbp_csms_70574932.md",
   "bytes": 638,
   "sha256": "6bc64d869edf4aa2d591f29e14c99cb7f26e83371ca77c2e2cb7e5f15ab6095b",
@@ -43,6 +52,24 @@
   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/434e354",
   "read": "2027-01-02",
   "how": "reader"
+ },
+ {
+  "file": "cfets_ccpr_usdcny_2025-12-24_2026-06-30.json",
+  "bytes": 5727,
+  "sha256": "14df9e2794d6f99e0ecec33b3b3440398958dbabe9b94afa66766df680c50c73",
+  "origin": "CFETS (China Foreign Exchange Trade System), USD/CNY central parity history, 24 December 2025 to 30 June 2026 (the site serves at most one year per query)",
+  "url": "https://www.chinamoney.com.cn/ags/ms/cm-u-bk-ccpr/CcprHisNew (POST startDate=2025-12-24, endDate=2026-06-30, currency=USD/CNY)",
+  "read": "2027-01-02",
+  "how": "api"
+ },
+ {
+  "file": "cfets_ccpr_usdcny_2026-07-01_2026-12-31.json",
+  "bytes": 5895,
+  "sha256": "2e0bcc8b5aded0467440f69e7bf91fed752e2d671f118d2abb67313c61c8478c",
+  "origin": "CFETS (China Foreign Exchange Trade System), USD/CNY central parity history, 1 July to 31 December 2026",
+  "url": "https://www.chinamoney.com.cn/ags/ms/cm-u-bk-ccpr/CcprHisNew (POST startDate=2026-07-01, endDate=2026-12-31, currency=USD/CNY)",
+  "read": "2027-01-02",
+  "how": "api"
  },
  {
   "file": "cftc_disagg_2024_2026.json",
@@ -133,6 +160,15 @@
   "url": "https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ-ADISORY-NOTAM-A0011_26_SVZM.pdf",
   "read": "2027-01-02",
   "how": "reader"
+ },
+ {
+  "file": "fed_h41_2026-12-31.htm",
+  "bytes": 681041,
+  "sha256": "7573b20b9e356807c73bba2faea56229adba9ef5351b695df98f8dc134b68802",
+  "origin": "Federal Reserve Board, H.4.1 Factors Affecting Reserve Balances, release of 31 December 2026 (week ended 30 December 2026)",
+  "url": "https://www.federalreserve.gov/releases/h41/current/h41.htm",
+  "read": "2027-01-02",
+  "how": "file"
  },
  {
   "file": "fr_1260h_search.json",
@@ -439,6 +475,15 @@
   "url": "https://www.defconlevel.com/alert/2026-12-29-taiwan-ministry-of-national-defense-7-pla-aircraft-sorties-and-6-plan-ships-detected-around-taiwan",
   "read": "2027-01-02",
   "how": "reader-secondary"
+ },
+ {
+  "file": "pw_chokepoints_daily_2025-01-01_2026-12-27.json",
+  "bytes": 673132,
+  "sha256": "66533a5284b84d427136e4600ff5e903f84eaf410836d14bc25da05a617d751a",
+  "origin": "IMF PortWatch daily chokepoint transits (Daily_Chokepoints_Data feature service), 8 chokepoints, fields date, portid, portname, n_tanker, n_total, 1 January 2025 to 27 December 2026 (data last edited 29 December 2026)",
+  "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portid+IN+%28%27chokepoint1%27%2c%27chokepoint2%27%2c%27chokepoint4%27%2c%27chokepoint5%27%2c%27chokepoint6%27%2c%27chokepoint7%27%2c%27chokepoint11%27%2c%27chokepoint17%27%29+AND+date+%3e%3d+DATE+%272025-01-01%27&outFields=date%2cportid%2cportname%2cn_tanker%2cn_total&orderByFields=portid%2cdate&returnGeometry=false&resultRecordCount=10000&f=json",
+  "read": "2027-01-02",
+  "how": "api"
  },
  {
   "file": "state_travel_advisories_2026-12.md",

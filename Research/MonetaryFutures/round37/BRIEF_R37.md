@@ -9,6 +9,7 @@ Written 2027-01-02 by the Desk. The data audit of 2 January 2027 (engine/DATA_AU
 3. Wrote 81 readings into a new table, vault/data/readings.csv, one row per number, each naming its dataset, its record file and the cell or words it came from (D-37-01). The Vault now holds a node for each of the 220 catalog datasets, linked to its readings.
 4. Recomputed every number from its record a second time (VERIFY_R37.md, 30 checks) and attacked the round from 11 points of view (REDTEAM_R37.md, 23 findings).
 5. Scored one old prediction whose record is now out (P5-42, No) and re-checked the 40 older decisions that the new browser fallback rule had flagged (all hold).
+6. Second pass, the same day: tested the seven hosts the owner then allowed and read four records from them (13 more readings, section below).
 
 ## What the records show (selected, each with its date)
 
@@ -35,7 +36,7 @@ Rules, calendars and households (track E):
 - Money owed by US households was 19.105 trillion dollars in 2026 Q3. Mortgage balances moving into serious delinquency rose to 1.60% a year, from 1.28% a year earlier.
 - USDA raised its estimate of US corn ending stocks for 2026/27 to 1,858 million bushels, from 1,758.
 
-Second-hand, waiting for their records (T4, plausible): Korea's 2026 exports of 1,193.1 billion dollars (up 68.2%), OPEC's November output, the Hormuz threat level "severe", the PLA count of 29 December, a Chinese sea warning for the Bohai Strait, the yuan's midpoint of 6.6998 on 30 December, China's beef plant registrations and MOFCOM's export control list. Aramco's January 2027 selling price to Asia is a lead only.
+Second-hand, waiting for their records (T4, plausible): Korea's 2026 exports of 1,193.1 billion dollars (up 68.2%), OPEC's November output, the Hormuz threat level "severe", the PLA count of 29 December, a Chinese sea warning for the Bohai Strait, the yuan's midpoint gap to the Reuters estimate on 30 December (the midpoint itself is now read from CFETS), China's beef plant registrations and MOFCOM's export control list. Aramco's January 2027 selling price to Asia is a lead only.
 
 ## How to read the positioning numbers
 
@@ -47,21 +48,37 @@ Second-hand, waiting for their records (T4, plausible): Korea's 2026 exports of 
 - Repo: a loan against bonds, usually overnight. DVP and tri-party are two ways to settle it, and sponsored repo is repo that a bank clears through FICC for a client. SOFR is the average rate on overnight repo backed by Treasuries.
 - RKAB: Indonesia's yearly mining work plan and budget, which sets how much ore companies may mine. An official selling price is the monthly price Saudi Aramco sets for its crude, as a premium or discount to a benchmark.
 
+## Second pass: the seven newly allowed sites (2 January 2027)
+
+After the first pass, the owner allowed seven more hosts: the Federal Reserve Board, two ArcGIS hosts that serve IMF PortWatch's data, Taiwan's central bank, UKMTO, China's foreign exchange trading system (CFETS) and China's customs register. All seven opened. The Desk read four records from them and added 13 readings (D37-082 to D37-094), so the round now holds 94 readings from 58 records (D-37-05).
+
+- Ship traffic (IMF PortWatch, data to 27 December 2026, updated 29 December). About 3.0 ships a day passed through the Strait of Hormuz from 1 to 27 December 2026, and 0.8 tankers a day. In February 2026 the count was 78.2 ships a day, and in the same days of December 2025 it was 54.8. The count fell in March 2026 and has stayed between 2.7 and 12.9 a day in each month since. PortWatch counts ships from their location signals, so a ship with its signal off is missed. UKMTO gave a smaller fall, about 80 percent below pre-war levels for 10 to 16 December (Round 24). Both figures are shown, and the Desk does not choose between them (VF-33).
+- Other chokepoints, 1 to 27 December 2026 against the same days of 2025: Bab el-Mandeb 27.9 ships a day (31.9), the Suez Canal 44.1 (40.7), the Cape of Good Hope 70.0 (83.9), the Malacca Strait 218.4 (242.2), the Taiwan Strait 218.7 (215.9), the Bohai Strait 149.4 (161.3) and the Panama Canal 28.3 (32.0). PortWatch's data for the days after 27 December, when China's no-entry warning for the Bohai Strait began, was not out yet.
+- The yuan fixing (CFETS's own table). The central rate was 6.6998 yuan per dollar on 30 December 2026, the same figure as in the news report behind R37E-11, and 6.6988 on 31 December, the strongest of 2026. Over 2026 it fell 4.69% from 7.0288, so by this measure the yuan rose about 4.9% against the dollar. How far the fixing sat from traders' estimates is still second-hand.
+- The Fed's own H.4.1 release of 31 December 2026 shows repo with foreign official accounts (the FIMA facility) at 0 for the week ended 30 December, as FRED does, so the No score for P5-42 now rests on the Fed's own table as well (VF-37).
+- Taiwan's central bank page, saved as a file, matches the four quarterly figures read in the first pass (VF-38).
+
+Plain words: a chokepoint is a narrow sea passage that many ships must use. AIS is the radio signal in which a ship sends its position, and PortWatch counts ships from it. The central parity, or fixing, is the rate the People's Bank of China sets each morning, around which the yuan may trade within a band.
+
+Not read in the second pass: UKMTO's alerts and weekly reports load through scripts that a Cloudflare check refuses, and China's customs register runs its search through scrambled code. Both go to the owner's browser (BLK-058, BLK-059). PortWatch's own search page timed out in the reach test, but its data service opened.
+
 ## What could not be read, and why
 
 - Refused by the site: MOPS, Taiwan's filing system (a security refusal page), www.opec.org (HTTP 403) and a bot check on www.cftc.gov (the CFTC's data API was used). These go to the owner's browser as browse list pass 5 (BLK-055 to BLK-057).
 - Needs a free key: the EIA API and the Census trade API. A key would be the owner's own sign-up (D-37-03). The EIA data used here came from EIA's own pages.
-- Not on this machine's allowed list: the Federal Reserve Board (the loan survey came through FRED), IMF PortWatch's data (hosted on arcgis.com), Taiwan's central bank and defense ministry, Korea's trade ministry and customs service, China's trade register and fixing page, UKMTO, and the Census Bureau's business survey.
+- Not on this machine's allowed list: Taiwan's defense ministry, Korea's trade ministry and customs service, and the Census Bureau's business survey. The Federal Reserve Board, PortWatch's data, Taiwan's central bank, UKMTO, the yuan fixing page and China's customs register were allowed later on 2 January 2027 (second pass above).
+- Open but not readable from this machine: UKMTO's alert data (a Cloudflare check on its scripts) and China's customs register (a search run through scrambled code). These go to the owner's browser (BLK-058, BLK-059).
 - Stale copies rejected: the DSCA arms sales list (newest item January 2026) and the FAA's Venezuela notice (expired February 2026).
 
 ## Where everything is
 
-- vault/data/readings.csv: the 81 readings. vault/INDEX.md lists them.
-- round37/lanes: five claim tables (R37A positioning 39 rows, R37B footprints 10, R37C chokepoints and energy 10, R37D AI and chips 9, R37E rules, calendars, households and China's quiet levers 13).
-- round37/records and INDEX.json: 53 records with checksums. tools/sweep_compute.py recomputes every derived number.
-- VERIFY_R37.md, REDTEAM_R37.md, decisions D-37-01 to D-37-04, and 40 re-check lines in vault/rechecks.jsonl.
+- vault/data/readings.csv: the 94 readings (81 from the first pass, 13 from the second). vault/INDEX.md lists them.
+- round37/lanes: five claim tables (R37A positioning 39 rows, R37B footprints 10, R37C chokepoints and energy 20, R37D AI and chips 9, R37E rules, calendars, households and China's quiet levers 16).
+- round37/records and INDEX.json: 58 records with checksums. tools/sweep_compute.py recomputes every derived number.
+- VERIFY_R37.md (40 checks), REDTEAM_R37.md (33 findings), decisions D-37-01 to D-37-05, and 40 re-check lines in vault/rechecks.jsonl.
 
 ## Next sweep
 
 - Read the records behind the 15 second-hand readings once their hosts open or in the owner's browser.
+- PortWatch's next weekly update, a week after 29 December, will show the first days of China's Bohai Strait warning and whether Hormuz traffic moved.
 - Dates that matter next: the EIA weekly report on 6 January 2027, the CFTC reports each week, China's customs data for December in mid-January (P32-01, P32-02, P32-13), the Bank of Japan on 22 January (P33-02), and the Ministry of Finance's intervention release at the end of January (P5-41).
