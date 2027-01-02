@@ -1,0 +1,104 @@
+{
+ "made": "2026-12-30",
+ "by": "blind estimator A, Round 35",
+ "lines": {
+  "FL-01": {
+   "hazards": [
+    8,
+    7,
+    7,
+    6,
+    6,
+    6,
+    5,
+    5
+   ],
+   "base_rate": "The CCC and lower spread was at 18 or more in about 4 episodes in 29 years since 1997 (about 14 percent of years). Large private credit funds have not suspended all repurchases or lost 10 percent of NAV in a quarter outside crisis years.",
+   "why": "The spread is already 13.35 after a fast rise in autumn 2026, so the first quarters carry the most risk. Redemption pressure is high, so Q1 and Q2 2027 tender offers matter. Hazards fade in 2028 as stress either breaks or eases. 2027 total 25 percent."
+  },
+  "FL-02": {
+   "hazards": [
+    2,
+    1,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2
+   ],
+   "base_rate": "Two events in about 26 years since 2000: the September 2019 repo spike and the Fed's Treasury purchases for market functioning in March 2020. No modern uncovered note or bond auction.",
+   "why": "Quarter ends with heavy settlement (March, September, December) and the year end turn carry slightly more risk. The standing repo facility and restarted bill purchases keep the hazard low. 2027 total 7 percent."
+  },
+  "FL-03": {
+   "hazards": [
+    10,
+    10,
+    8,
+    8,
+    7,
+    7,
+    7,
+    7
+   ],
+   "base_rate": "A 7 percent yen rise in 10 business days in 4 of 26 years since 2000. A 50 point rise in the 30 year JGB yield in 20 business days in 3 of 26 years. Unscheduled Bank of Japan bond buying rare since 2023.",
+   "why": "The yen is near 163, where heavy intervention came in 2024 and 2026, and long yields are near record highs, so the first half of 2027 holds the most risk. Bank of Japan meetings in January, March, April and June and the spring budget debate add risk. 2027 total 31 percent."
+  },
+  "FL-04": {
+   "hazards": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "base_rate": "Large bank takeovers or rescues in 1 to 2 of about 12 years (the 2019 cluster). No clear public LGFV bond default beyond the grace period.",
+   "why": "No known date stands out. The local debt swap program runs to 2028 and keeps public bonds current. Provincial rural bank mergers are a steady small risk. 2027 total 8 percent."
+  },
+  "FL-05": {
+   "hazards": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2
+   ],
+   "base_rate": "A US bank failure of 10 billion dollars or more in 4 of 26 years since 2000, all in crisis clusters. The bank CRE delinquency rate is 1.48, far from 3.00.",
+   "why": "Seven bank failures in 2026 and two Fed rate rises raise the near term hazard a little. Office loan maturities stay heavy through 2027 and 2028. 2027 total 11 percent."
+  },
+  "FL-06": {
+   "hazards": [
+    7,
+    8,
+    7,
+    7,
+    6,
+    6,
+    6,
+    6
+   ],
+   "base_rate": "A 30 percent Nasdaq fall from its 12 month high in about 5 episodes since 1990, about 14 percent of years. No past default of an AI infrastructure borrower with 5 billion dollars or more of debt.",
+   "why": "The Nasdaq is already about 10 percent below its October 2026 high and CoreWeave's bonds trade at distressed levels, with about 6.2 billion dollars due in 2027. Q2 2027 holds earnings and refinancing tests. 2027 total 26 percent."
+  },
+  "FL-07": {
+   "hazards": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "base_rate": "One major stablecoin close below 0.97 dollars (USDC, March 2023) in about 9 years. Strategy has paid every preferred dividend so far.",
+   "why": "Strategy's dollar reserve of 3.64 billion dollars covers more than a year of payments, so a deferral needs a much deeper bitcoin crash. The hazard is flat with no known date. 2027 total 8 percent."
+  }
+ }
+}

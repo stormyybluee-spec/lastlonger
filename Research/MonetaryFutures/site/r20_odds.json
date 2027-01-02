@@ -1,0 +1,119 @@
+{
+ "R20-9": {
+  "likely": 70,
+  "headline": "About 7 in 10: Japan stayed out of the market from 29 September to 28 October, after a costly summer of yen buying, and the Bank of Japan's tighter stance did part of the work.",
+  "up": [
+   "Japan's monthly intervention data show no yen buying in November and December",
+   "The yen stays below 160 per dollar without any yen buying",
+   "The Bank of Japan keeps tightening"
+  ],
+  "down": [
+   "The monthly data show yen buying after all",
+   "The yen breaks well above 160 and Japan still waits, which would point to another reason"
+  ],
+  "watch": "Japan's monthly intervention data, published at the end of each month"
+ },
+ "R20-10": {
+  "likely": 70,
+  "headline": "About 7 in 10: China extended the pause on six export-control measures to 10 January 2027. The Desk read reports of the notice, not the notice itself.",
+  "up": [
+   "The Commerce Ministry notice of 9 November is found and read",
+   "Exporters report no new licence demands for the six measures before 10 January 2027"
+  ],
+  "down": [
+   "The notice shows a shorter date or fewer measures",
+   "Exporters report licence demands for one of the six measures before 10 January 2027"
+  ],
+  "watch": "10 January 2027, when the pause and the US truce both end (P20-15, Desk 70 that the pause is extended again)"
+ },
+ "R20-12": {
+  "likely": 70,
+  "headline": "About 7 in 10: the oil shock eased in early November but is not over, because supply through Hormuz is still fragile.",
+  "up": [
+   "Ship traffic through Hormuz stays far below normal",
+   "Brent settles above 100 dollars again by 31 March 2027 (P24-12, Desk 35)",
+   "New attacks on Gulf energy sites"
+  ],
+  "down": [
+   "Hormuz traffic returns toward normal for a month",
+   "The US ends the naval blockade of Iran (P24-03, Desk 15)",
+   "Brent stays below 85 dollars through January 2027"
+  ],
+  "watch": "Brent's settlement on 15 January 2027 (P24-07, Desk 65 for 85 dollars or more)"
+ },
+ "R20-13": {
+  "likely": 70,
+  "headline": "About 7 in 10: AI investment is still growing, and a rising part of it is paid for with borrowed money.",
+  "up": [
+   "Nvidia's results for the quarter ending in late January 2027 beat its own forecast (P25-01, Desk 55)",
+   "Cloud firms announce bigger 2027 spending plans with more bond sales",
+   "The Fed again names AI debt as a stability risk"
+  ],
+  "down": [
+   "Cloud firms cut their 2027 spending plans",
+   "AI bond sales slow sharply in early 2027",
+   "Many data centre projects are cancelled or delayed"
+  ],
+  "watch": "Nvidia's results due by 30 April 2027 (P25-01) and cloud firms' 2027 spending plans"
+ },
+ "R20-14": {
+  "likely": 65,
+  "headline": "About 2 in 3: one month does not change the answer. Energy is a limit on output and a reason to borrow, not money that people spend.",
+  "up": [
+   "Energy deals keep being priced and financed in dollars",
+   "Power shortages hold back data centre plans, which shows energy as the limit",
+   "No treasury or central bank accepts energy units as payment"
+  ],
+  "down": [
+   "Core inflation keeps rising while oil falls, so energy looks less like the binding limit",
+   "Central banks keep choosing gold, not energy-linked assets, as their hedge",
+   "A large market starts settling trade in energy units"
+  ],
+  "watch": "Grid operators' reports on power shortfalls for data centres in 2027"
+ },
+ "R20-15": {
+  "likely": 70,
+  "headline": "About 7 in 10: the coins shrank for a month but the rails kept being built, and the US stablecoin law starts on 18 January 2027.",
+  "up": [
+   "The stablecoin law starts on 18 January 2027 with its rules in place",
+   "The bank group launches its dollar stablecoin in the first half of 2027",
+   "Supply climbs back above its end-2025 level (P28-06, Desk 15)"
+  ],
+  "down": [
+   "Supply keeps falling through 2027",
+   "The bank stablecoin project is delayed or dropped",
+   "Large issuers leave the US market rather than meet the rules"
+  ],
+  "watch": "18 January 2027, when the law takes effect, and supply on 30 June 2027 (P28-06)"
+ },
+ "R20-16": {
+  "likely": 70,
+  "headline": "About 7 in 10: France's budget fight is a slow grind, not a crisis. Bond markets stayed calm and rating agencies waited.",
+  "up": [
+   "A budget or a stopgap law is in force in January without market stress",
+   "The France to Germany 10-year spread stays below 175bp to 31 January 2027 (P20-13, Desk 12 that it goes above)",
+   "No cut to the BBB band (P20-14, Desk 2)"
+  ],
+  "down": [
+   "The spread closes above 175bp",
+   "The government falls and no budget or stopgap law is in force",
+   "A second rating agency cuts France"
+  ],
+  "watch": "31 January 2027, when P20-12, P20-13 and P20-14 are scored"
+ },
+ "R20-18": {
+  "likely": 70,
+  "headline": "About 7 in 10: a hawkish Fed means a softer ringgit, while Bank Negara keeps its own rate steady.",
+  "up": [
+   "Bank Negara holds 2.75% on 21 January 2027 (P20-19, Desk 85)",
+   "The ringgit eases further as the Fed raises rates",
+   "Malaysian inflation stays near 2%"
+  ],
+  "down": [
+   "Bank Negara raises its rate to defend the ringgit",
+   "The ringgit strengthens despite Fed rises",
+   "Inflation jumps well above 3%"
+  ],
+  "watch": "Bank Negara on 21 January 2027 and the Fed on 26 and 27 January 2027 (P24-10, Desk 75 for a rise)"
+ }
+}

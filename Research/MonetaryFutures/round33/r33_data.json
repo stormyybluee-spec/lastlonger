@@ -1,0 +1,610 @@
+{
+ "lead": {
+  "title": "The money clubs, deeper: who owns the printers, who hides in the debt, and what gold says",
+  "paras": [
+   "The owner asked the Desk to go deeper on global institutions against inner circles, with some light-hearted questions too, and to keep the focus on the G7 money printers, China and Russia. The Desk answered 16 questions in four tracks from 54 saved records (the US Treasury, the Federal Reserve, the Bank of Japan, the Swiss National Bank, the Bank of England, the ECB, the Bundesbank, the Bank of Russia, China's Finance Ministry, the EU Council, Norway's fund and Polymarket) and 32 searches, and wrote down 14 predictions.",
+   "The short answer. The private owners of the two printers with listed shares get almost nothing: the Bank of Japan's private holders shared about 2.25 million yen last year while the state got 1.83 trillion. The largest hidden holders of US debt are hedge funds in the Cayman Islands, and the Fed published that itself. Gold beat every paper currency over 19 years but fell about a third during 2026. Russia's ready cash is down by about two thirds since 2022. China's hidden debt moved onto the official books while total debt kept rising. And the head of the biggest fund firm co-chairs the Davos forum, in plain sight.",
+   "How to read it. Each card gives the record, its date and its limits. Comic views are light-hearted comparisons, checked like any other number. Only public office holders are named, in their public roles. Gold prices are the Bank of Russia's accounting prices turned into US dollars, because the London price page refused downloads. General education, not advice."
+  ]
+ },
+ "groups": [
+  {
+   "id": "r33-wealth",
+   "nav": "Wealth and gold",
+   "eyebrow": "Round 33, wealth and gold",
+   "title": "Millionaires, prices and gold: how much is a million really worth?",
+   "intro": "Five cards from UBS's wealth estimates, the US consumer price index, the Bank of Russia's gold prices, the Fed's exchange rates and the Treasury's gold table.",
+   "items": [
+    {
+     "id": "R33-1",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 75,
+     "q": "How rich is the typical adult in the big economies, and where do the very rich live?",
+     "a": [
+      "Averages hide a lot. UBS estimates average wealth per adult in the US at USD 696,277 (second in the world), but the adult in the middle (the median) has USD 68,998 (28th). The average is 10.1 times the median, the widest gap of the ten countries compared. Japan's is 1.6, the UK's 2.3, Australia's 2.9 and Singapore's 5.5. China and Russia are not in those tables.",
+      "The very rich are mostly American. Of about 7.0 million adults in the world with USD 5 million to 100 million, about 4.12 million (59%) live in the US. Mainland China has about 516,000, Germany 244,000, the UK 172,000, Japan 164,000, Australia 121,000 and Singapore 27,000.",
+      "Fastest growth: since 2000 the number of adults with USD 5 million to 10 million grew 22.7% a year in China, 7.2% in the US and 0.3% in Japan, where a weak yen holds the count down.",
+      "How uneven: on UBS's inequality score (0 means equal, 1 means one person owns all) Russia scores 0.82, second highest of 56 markets, the US 0.77, China 0.60, the UK 0.59 and Japan 0.53. Real wealth per adult from 2020 to 2025 rose 37% in Russia and fell 23.2% in the UK.",
+      "Limits. These are a bank's model estimates, not a head count. Millionaire counts by country are in Round 31."
+     ],
+     "v": {
+      "g": "UBS publishes its Global Wealth Report once a year, around mid year.",
+      "b": "In the US a few very rich adults pull the average far above the typical adult, so millionaire counts say little about the typical household. Information, not instruction.",
+      "p": "Savers and voters: the median says more about ordinary lives than the average."
+     }
+    },
+    {
+     "id": "R33-2",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 90,
+     "q": "What is a million dollars today worth in 2000 money? (the inflation millionaire)",
+     "a": [
+      "About USD 517,000. The US consumer price index averaged 172.2 in 2000 and an estimated 333.2 in 2026, so prices are about 1.94 times higher. Against 2007 they are about 1.61 times higher, so today's million equals about USD 622,000 of 2007 money.",
+      "So a millionaire today has roughly what a half-millionaire had in 2000. Part of the rise in millionaire counts is simply prices going up.",
+      "Limits. The 2026 figure is the Minneapolis Fed's estimate from the first three quarters. The index is an average of many prices, and each family's mix is different."
+     ],
+     "v": {
+      "g": "The Bureau of Labor Statistics publishes the price index every month.",
+      "b": "A fixed money goal loses value every year that prices rise, so old targets need updating. Information, not instruction.",
+      "p": "People on fixed incomes and savers who keep cash feel this most."
+     }
+    },
+    {
+     "id": "R33-3",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 85,
+     "q": "How much has every paper currency lost against gold? (all paper against gold)",
+     "a": [
+      "Since the end of 2007 every big currency lost 70% or more of its value in gold: Swiss franc 70.6%, Singapore dollar 74.8%, yuan 75.3%, US dollar 77.3%, euro 83.5%, yen 84.2%, pound 85.5% and rouble 93.3%.",
+      "Since the end of 2000 (approximate) the losses run from 86.5% (Swiss franc) to 97.5% (rouble). In gold terms, today's million is worth what about USD 72,600 was worth in 2000.",
+      "But 2026 went the other way. Gold peaked at about USD 5,405 for each ounce on 31 January and fell to about USD 3,608 by 24 December. From the end of 2025 to 18 December 2026 every currency bought more gold: yuan up 23.6%, US dollar 18.5%, yen 14.5%, pound 12.4%, euro 7.7%.",
+      "Limits. Gold prices are the Bank of Russia's accounting prices converted to US dollars with the Fed's exchange rates. The 2000 price is the middle of the bank's buy and sell prices, about 2.5% under the London price."
+     ],
+     "v": {
+      "g": "Central banks publish gold prices and exchange rates every working day.",
+      "b": "Over two decades gold kept its value far better than paper money, but it can also fall a third in one year, as 2026 showed. Information, not instruction.",
+      "p": "Long-term holders of cash lose the most. Gold holders face big swings."
+     }
+    },
+    {
+     "id": "R33-4",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 75,
+     "q": "Do central banks now hold more gold than US Treasuries?",
+     "a": [
+      "Only on some measures, and only for a while. A Federal Reserve note (September 2026) found that at the end of 2025 the world's official gold was worth USD 5.1 trillion, or 4.0 trillion without US gold, against 3.9 trillion of Treasuries held by foreign governments.",
+      "The note says this 'largely reflects large valuation changes': the gold price jumped on old piles, mostly bought before 1971. By June 2026 Treasuries were ahead again if US gold is left out. Outside the five biggest gold holders, Treasuries lead by about USD 1 trillion.",
+      "Buying is real but slowing: about 850 tonnes in 2025, against more than 1,000 tonnes a year in 2022 to 2024 (ECB). China added gold for 25 months in a row, to 78.94 million ounces (about 2,455 tonnes) at the end of November 2026, about 8% of its foreign exchange reserves at today's price.",
+      "Desk reading on belief B3: gold is not quietly replacing the dollar. Some countries shift slowly, and the price swings a lot."
+     ],
+     "v": {
+      "g": "The Fed, the ECB and China's foreign exchange office publish official gold data. China reports its gold every month.",
+      "b": "The gold buying by central banks is real but small next to the trillions they hold in Treasuries. Information, not instruction.",
+      "p": "Countries worried about sanctions buy more gold. The Treasury market still holds most of the world's reserves."
+     }
+    },
+    {
+     "id": "R33-5",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 90,
+     "q": "The US gold is still booked at USD 42.22 for each ounce. What is it really worth? (a comic view)",
+     "a": [
+      "The US holds 261,498,926.241 ounces of gold, about 8,133.5 tonnes, booked at about USD 11.04 billion. That is the legal price of USD 42.2222 for each ounce.",
+      "At USD 3,661.25 for each ounce (19 December 2026) it is worth about USD 957 billion, about 87 times the book value.",
+      "In comic terms: about one year of US defence spending (USD 965.2 billion in fiscal 2026), about 11 months of interest on the national debt, and about 2.3% of that debt (USD 40.87 trillion on 22 December 2026).",
+      "Could the US revalue its gold to pay debt? A higher official price adds no ounces. It would only raise a book entry, and the Desk found no plan for it in 2026."
+     ],
+     "v": {
+      "g": "The Treasury publishes its gold holdings every month.",
+      "b": "The US has the world's biggest official gold pile, but it would pay for only about 11 months of interest. Information, not instruction.",
+      "p": "Ideas to revalue the gold would mainly change accounting, not the debt."
+     }
+    }
+   ]
+  },
+  {
+   "id": "r33-printers",
+   "nav": "The printers",
+   "eyebrow": "Round 33, the printers",
+   "title": "Who owns the money printers, are they losing money, and who pays?",
+   "intro": "Four cards from the Bank of Japan, the Swiss National Bank, the Bank of England, the ECB, the Bundesbank and the US Treasury.",
+   "items": [
+    {
+     "id": "R33-6",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 90,
+     "q": "Who owns the money printers? Is there a secret group of shareholders?",
+     "a": [
+      "Two of them have shares anyone can buy, and the owners get almost nothing. The Bank of Japan's capital is only 100 million yen: 55% from the government, 45% from private holders. Holders have no meeting and no vote, and the dividend is capped at 5% of capital.",
+      "For the year to March 2026 the bank made 1,926.3 billion yen. It paid a dividend of 5 million yen in total (about 2.25 million to private holders) and sent 1.83 trillion yen to the state.",
+      "The Swiss National Bank's capital is CHF 25 million. About 55% is held by cantons and cantonal banks. The dividend is capped at 6% of capital, CHF 1.5 million in total.",
+      "So belief B2, that the printers are a hidden profit machine for an inner circle, is refuted for these two. The profit goes to the state. The Fed's member banks hold stock by law, but the profits go to the Treasury too (Round 31)."
+     ],
+     "v": {
+      "g": "Both banks publish their rules and accounts every year.",
+      "b": "A central bank share works more like a bond with a capped payment than like owning a business. Information, not instruction.",
+      "p": "Taxpayers receive the profits. Private holders receive a small fixed dividend."
+     }
+    },
+    {
+     "id": "R33-7",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 85,
+     "q": "Are the printers losing money, and who pays?",
+     "a": [
+      "Several are. The ECB lost EUR 1,254 million in 2025 (EUR 7,944 million in 2024) and expects to return to profit in 2026 or the year after. The Bundesbank lost EUR 8.6 billion in 2025, with EUR 27.8 billion of losses carried forward. Neither pays its government until the losses are covered.",
+      "The UK works differently. The Bank of England's bond fund paid the Treasury a total of GBP 123.9 billion up to September 2022. As rates rose the Treasury began paying back, and by mid 2026 the net was down to GBP 16.2 billion, so about GBP 107.7 billion has flowed back. These payments follow a published guarantee. The Bank of England's own analysis says cheaper government borrowing thanks to its bond buying offsets them 'significantly, or fully' over the fund's whole life.",
+      "The Bank of Japan held its bonds 45.4 trillion yen below cost but its stock funds 57.1 trillion above cost (March 2026). The stock funds earned 1,740.9 billion yen, close to its whole net income, while it paid banks 2,710.4 billion yen of interest on their deposits.",
+      "Who pays? When a central bank pays more interest on bank deposits than it earns, the state gets less or nothing. Taxpayers carry it, slowly and in public."
+     ],
+     "v": {
+      "g": "Central banks publish their annual accounts, mostly in the first quarter of the year.",
+      "b": "Losses do not make a central bank run out of money, but they cut what governments receive for years. Information, not instruction.",
+      "p": "Taxpayers bear the cost. Banks with large deposits at the central bank earn the interest."
+     }
+    },
+    {
+     "id": "R33-8",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 85,
+     "q": "How long will the Bank of Japan take to sell its stock funds?",
+     "a": [
+      "At the first pace it set (about 330 billion yen a year from 2025, at book value), about 112 years. On 30 October 2026 it raised the pace to about 860 billion yen a year from January 2027: about 43 years, so selling would end around 2070 at today's pace.",
+      "Its stock funds cost 37.1 trillion yen and were worth 94.2 trillion in March 2026. The bank says sales at the new pace are about 0.1% of stock market trading.",
+      "The bank also raised its policy rate to about 1.5% on 18 December 2026, by 7 votes to 2.",
+      "Limits. The bank can change the pace again, as it already did once."
+     ],
+     "v": {
+      "g": "The Bank of Japan sets policy at eight meetings a year.",
+      "b": "One of the world's biggest stock owners is a central bank that plans to sell slowly for decades. Information, not instruction.",
+      "p": "Japan's stock market, and the state, which receives the bank's profits from the funds."
+     }
+    },
+    {
+     "id": "R33-9",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 90,
+     "q": "Does the US now pay more interest than it spends on defence?",
+     "a": [
+      "Yes. In fiscal 2026 (to September) net interest was USD 1,051.8 billion and national defence USD 965.2 billion. In fiscal 2025 it was USD 970.4 billion against 916.6 billion. In October and November 2026 interest was ahead again, USD 210.2 billion against 205.6 billion.",
+      "Comic view: that is about USD 2.9 billion of interest every day.",
+      "The debt was USD 40.87 trillion on 22 December 2026. It passed 39 trillion in March and 40 trillion in August 2026. At the last two half-year ends it rose about USD 135 billion from the 22nd to the last day, mostly on the last day, so 41 trillion by 31 December is close to a coin flip. The Desk says 55 in 100 (P33-01).",
+      "Limits. Net interest subtracts the interest the government itself earns."
+     ],
+     "v": {
+      "g": "The Treasury publishes its monthly statement around the eighth working day of each month.",
+      "b": "Interest is now the bigger bill, which leaves less room for everything else while rates stay high. Information, not instruction.",
+      "p": "Bond holders receive the interest. Other spending competes with it."
+     }
+    }
+   ]
+  },
+  {
+   "id": "r33-hidden",
+   "nav": "Hidden holders",
+   "eyebrow": "Round 33, the hidden holders",
+   "title": "Who hides in the debt numbers, how much cash Russia has left, and China's hidden debt",
+   "intro": "Three cards from the Treasury's table of foreign holders, Federal Reserve research, Russia's Finance Ministry figures, the EU Council and China's Finance Ministry.",
+   "items": [
+    {
+     "id": "R33-10",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 75,
+     "q": "Who hides inside the US debt numbers?",
+     "a": [
+      "The official table lists Japan (USD 1,094.0 billion), the UK (944.9), China (558.7), Belgium (503.4), the Cayman Islands (490.4) and Luxembourg (460.7) as the biggest foreign holders in October 2026. Its own note warns that bonds kept with banks abroad 'may not be attributed to the actual owners'.",
+      "The biggest hidden holder is not a government. Federal Reserve staff estimate that hedge funds based in the Cayman Islands held USD 1.85 trillion at the end of 2024, about 1.4 trillion more than the table showed, because bonds lent as collateral lose their owner's name along the way. Hedge funds' cash Treasuries reached USD 2 trillion at the end of 2025.",
+      "Comic view: on that estimate, funds on a small Caribbean island group held more US debt than Japan. The dates differ, so this compares size only.",
+      "China's listed holdings fell from USD 695.3 billion in January 2026 to 558.7 billion in October, down about 20%. Belgium's rose from 451.0 to 503.4 billion. Whether part of China's money sits with custodians in Belgium, the record cannot say.",
+      "Hidden here means the table does not show the owner, not that anyone hid it: the Fed and the Treasury published the gap themselves."
+     ],
+     "v": {
+      "g": "The Treasury publishes the holder table every month, about six weeks after the month ends.",
+      "b": "The fastest growing holders are funds using borrowed money, which may have to sell in a hurry when markets panic. Information, not instruction.",
+      "p": "Everyone whose borrowing costs follow Treasury yields, if a rush to sell pushes yields up."
+     }
+    },
+    {
+     "id": "R33-11",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 75,
+     "q": "How much rainy-day cash does Russia have left, and what happened to its frozen money?",
+     "a": [
+      "Russia's National Wealth Fund held 12.89 trillion roubles on 1 December 2026, but only 3.48 trillion (about USD 42.3 billion, 1.5% of GDP) is ready money: 181.1 billion yuan, about 132 tonnes of gold and a few roubles.",
+      "That ready part was 9.69 trillion roubles on 1 April 2022, so in roubles it is about a third of that level. The fund's gold fell from about 555 tonnes in 2022 to 132 tonnes. Warnings in mid 2025 that it could run out in 2026 did not come true. Most of November's fall came from the gold price, not from sales.",
+      "These figures come from the Finance Ministry's own data file. A news agency report had dated the holdings 1 November. The file and the Bank of Russia's own rates both say 1 December: priced at end-November rates the holdings are exactly 3,484.0 billion roubles.",
+      "Europe keeps Russia's central bank money frozen with no end date. In December 2025 the EU agreed to lend Ukraine EUR 90 billion for 2026 and 2027 from its own borrowing instead of seizing the money. Most of it sits at Euroclear in Belgium: EUR 202 billion at the end of June 2026, by Euroclear's own half year report.",
+      "Open. Whether Russia still counts the frozen money in its own reserves. The Bank of Russia's method note, read in the owner's browser, defines reserves as assets freely available to the bank and the government, but does not say how frozen money is counted."
+     ],
+     "v": {
+      "g": "Russia's Finance Ministry publishes the fund's size early each month.",
+      "b": "Russia's spare cash buffer is much thinner than in 2022 but not empty, and gold and yuan prices move it a lot. Information, not instruction.",
+      "p": "Russia's budget, which draws on the fund when oil money falls short."
+     }
+    },
+    {
+     "id": "R33-12",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 80,
+     "q": "How big is China's hidden debt by its own count?",
+     "a": [
+      "Shrinking on paper. China's Finance Ministry counted 14.3 trillion yuan of hidden local debt at the end of 2023, 10.5 trillion at the end of 2024 and 6.5 trillion at the end of 2025.",
+      "How? In November 2024 China raised the local debt limit by 6 trillion yuan to swap hidden loans for official bonds, plus 0.8 trillion a year for five years from special bonds. The ministry says the cheaper official bonds save about 600 billion yuan of interest over five years.",
+      "Comic view, the disappearing debt: hidden debt fell 7.8 trillion yuan in two years, but official local debt rose 14.1 trillion and total government debt rose 17.5 trillion, from 85 to 102.5 trillion. The debt is less hidden, not smaller. With the hidden part it is 73.2% of GDP.",
+      "For comparison, the ministry put the G7 average at 123.4% of GDP and Japan at 249.7% (end 2023).",
+      "Limits. Wider measures that add more borrowing by local government companies give larger totals. The Desk did not open one this round."
+     ],
+     "v": {
+      "g": "China's State Council reports on government debt to the legislature each year, around August.",
+      "b": "Moving debt into the open makes it cheaper and easier to watch, but the total keeps growing. Information, not instruction.",
+      "p": "Local governments get lower interest bills. Bond buyers hold more official debt."
+     }
+    }
+   ]
+  },
+  {
+   "id": "r33-owners",
+   "nav": "Owners and forums",
+   "eyebrow": "Round 33, the owners and the forums",
+   "title": "Do a few firms own everything, how big is Norway's slice, who runs Davos, and who changed most?",
+   "intro": "Four cards from a 2017 study, Norway's fund manager, the forum's statements as seen in search results, fact checks, the Fed's exchange rates and the IMF.",
+   "items": [
+    {
+     "id": "R33-13",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 75,
+     "q": "Do three index fund firms own corporate America?",
+     "a": [
+      "They are its biggest shareholders, but the money is not theirs. A 2017 study found BlackRock, Vanguard and State Street together were the largest shareholder in 88% of S&P 500 companies. Their combined stake in the average company rose from about 7% in 2007 to more than a fifth, or about a quarter on another count.",
+      "They hold those shares for the savers in their funds and earn fees, not the companies' profits. A fact checker in Australia rated the viral claim that two firms own everything false.",
+      "Their power is the vote. The study found they vote in a coordinated way and mostly side with management, except when directors are elected.",
+      "Size: BlackRock alone ran about USD 15.49 trillion of client money at the end of September 2026 (news reports of its results).",
+      "Desk reading on belief B7: own is the wrong word, control through votes is partly right."
+     ],
+     "v": {
+      "g": "Fund firms publish how they voted every year.",
+      "b": "Index funds made investing cheap for millions of savers, and also put many votes in a few hands. Information, not instruction.",
+      "p": "Savers in index funds own the shares. The firms cast most of the votes."
+     }
+    },
+    {
+     "id": "R33-14",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 90,
+     "q": "How big is Norway's slice of the world? (a comic view)",
+     "a": [
+      "Norway's state fund was worth 22,014 billion kroner at the end of September 2026, about USD 2.21 trillion. 72.1% is in shares and 25.8% in bonds.",
+      "It owns shares in about 7,100 companies, on average 1.5% of every listed company in the world, and may not hold more than 10% of any one (property companies aside).",
+      "Comic view: if all the world's listed companies were 100 cakes, Norway would own one and a half, cut into 7,100 thin slices.",
+      "About 68% of its value is its own return. Money paid in by the state is 5,589 billion kroner, and currency moves added 1,493 billion."
+     ],
+     "v": {
+      "g": "Norway's fund publishes its value every quarter and all its holdings once a year.",
+      "b": "A small country turned oil money into a slice of most of the world's companies, mostly through investment returns. Information, not instruction.",
+      "p": "Norway's budget, which takes a small part of the fund each year."
+     }
+    },
+    {
+     "id": "R33-15",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 70,
+     "q": "Who runs the World Economic Forum, and what can it actually do?",
+     "a": [
+      "Since 15 August 2025 the forum has two co-chairs: Larry Fink, head of BlackRock, and André Hoffmann, vice chair of the drug maker Roche. They were chosen when the interim chair stepped down and the board closed an inquiry into claims by anonymous whistleblowers. In February 2026 they named Alois Zwinggi interim president and chief executive. The forum's leadership page now lists the two as co-chairs, no longer interim, and Zwinggi as president and chief executive.",
+      "The link in plain sight: the head of the biggest fund firm co-chairs the best known private forum. This is a public fact, not a leak.",
+      "What it can do: invite leaders, hold talks and publish ideas. What it cannot do: pass laws, raise taxes or print money. Fact checkers rate the secret plot version of its 2020 Great Reset false, while a Canadian outlet notes that fair criticism of elite influence was mixed into those claims.",
+      "Desk reading on belief B8: influence, not rule.",
+      "Limits. The forum's own pages were read in the owner's browser. They do not say when the word interim was dropped."
+     ],
+     "v": {
+      "g": "The forum holds its annual meeting in Davos each January.",
+      "b": "Where money and power meet in public, the useful question is who gets heard, not who secretly rules. Information, not instruction.",
+      "p": "Leaders and firms that attend get access. Everyone else reads what comes out."
+     }
+    },
+    {
+     "id": "R33-16",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 70,
+     "q": "Which big economy changed the most since 2007?",
+     "a": [
+      "It depends on the measure. Debt: China's government debt rose from 28.8% to 104.4% of GDP (3.6 times), the UK's 2.4 times, the US's 2.0 times. Germany's barely moved (63.7% to 64.6%).",
+      "Currency against the US dollar since the end of 2007: the rouble lost 70.6%, the pound 35.8%, the yen 30.1% and the euro 27.3%. The Swiss franc rose 29.9% and the yuan 9.0%.",
+      "Against gold every currency lost 70% or more. The rouble lost most (93.3%), and the pound lost most among the G7 currencies (85.5%).",
+      "Desk answer: China changed most in debt, Russia in its currency and in losing access to its frozen reserves, the UK most among the G7 printers, Germany least. The US changed most in size: its debt passed USD 40 trillion in 2026."
+     ],
+     "v": {
+      "g": "The IMF updates its debt estimates every April and October.",
+      "b": "The big changes since 2007 came through debt and currencies, and they hit savers in different countries very differently. Information, not instruction.",
+      "p": "Savers in roubles and pounds lost the most buying power, savers in Swiss francs the least."
+     }
+    }
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "id": "r33-t-gold",
+   "nav": "Paper against gold",
+   "eyebrow": "Round 33 data",
+   "title": "Every currency against gold",
+   "cols": [
+    "Currency",
+    "Lost against gold since end 2007",
+    "Lost since end 2000 (approximate)",
+    "Change in 2026 (to 18 December)"
+   ],
+   "rows": [
+    [
+     "Swiss franc",
+     "70.6%",
+     "86.5%",
+     "up 7.9%"
+    ],
+    [
+     "Singapore dollar",
+     "74.8%",
+     "90.3%",
+     "up 16.8%"
+    ],
+    [
+     "Yuan",
+     "75.3%",
+     "91.0%",
+     "up 23.6%"
+    ],
+    [
+     "US dollar",
+     "77.3%",
+     "92.7%",
+     "up 18.5%"
+    ],
+    [
+     "Australian dollar",
+     "83.2%",
+     "91.5%",
+     "up 14.4%"
+    ],
+    [
+     "Euro",
+     "83.5%",
+     "91.7%",
+     "up 7.7%"
+    ],
+    [
+     "Yen",
+     "84.2%",
+     "94.9%",
+     "up 14.5%"
+    ],
+    [
+     "Canadian dollar",
+     "84.6%",
+     "92.4%",
+     "up 12.4%"
+    ],
+    [
+     "Pound",
+     "85.5%",
+     "93.8%",
+     "up 12.4%"
+    ],
+    [
+     "Rouble",
+     "93.3%",
+     "97.5%",
+     "up 11.0%"
+    ]
+   ],
+   "note": "Gold at the Bank of Russia's accounting prices in US dollars, currencies at the Fed's H.10 rates (the Bank of Russia's rates for the rouble). 2026 change: how much more gold each currency buys than at the end of 2025."
+  },
+  {
+   "id": "r33-t-holders",
+   "nav": "Who holds US debt",
+   "eyebrow": "Round 33 data",
+   "title": "Who holds US Treasuries: the official table and the estimates",
+   "cols": [
+    "Holder",
+    "USD billion",
+    "Date",
+    "Source"
+   ],
+   "rows": [
+    [
+     "Japan",
+     "1,094.0",
+     "October 2026",
+     "Treasury table"
+    ],
+    [
+     "United Kingdom",
+     "944.9",
+     "October 2026",
+     "Treasury table"
+    ],
+    [
+     "Mainland China",
+     "558.7",
+     "October 2026",
+     "Treasury table"
+    ],
+    [
+     "Belgium",
+     "503.4",
+     "October 2026",
+     "Treasury table"
+    ],
+    [
+     "Cayman Islands",
+     "490.4",
+     "October 2026",
+     "Treasury table"
+    ],
+    [
+     "Luxembourg",
+     "460.7",
+     "October 2026",
+     "Treasury table"
+    ],
+    [
+     "All foreign holders",
+     "9,326.0, of which governments 3,700.7",
+     "October 2026",
+     "Treasury table"
+    ],
+    [
+     "Cayman based hedge funds",
+     "about 1,850",
+     "End 2024",
+     "Fed staff estimate"
+    ],
+    [
+     "Hedge funds, cash Treasuries",
+     "about 2,000",
+     "End 2025",
+     "Treasury's research office"
+    ]
+   ],
+   "note": "The table records where bonds are kept, not always who owns them. The two estimates use the funds' own filings to the SEC."
+  },
+  {
+   "id": "r33-t-printers",
+   "nav": "The printers' results",
+   "eyebrow": "Round 33 data",
+   "title": "The printers: latest yearly results and where the money goes",
+   "cols": [
+    "Bank",
+    "Latest yearly result",
+    "What happens to it"
+   ],
+   "rows": [
+    [
+     "Bank of Japan",
+     "Profit 1,926.3 billion yen (year to March 2026)",
+     "1.83 trillion yen to the state, 5 million yen of dividend"
+    ],
+    [
+     "Swiss National Bank",
+     "Dividend capped at 6% of CHF 25 million",
+     "CHF 1.5 million of dividend in total"
+    ],
+    [
+     "Bank of England bond fund",
+     "Net transfers to the Treasury down to GBP 16.2 billion (mid 2026)",
+     "The Treasury pays losses back"
+    ],
+    [
+     "ECB",
+     "Loss EUR 1,254 million (2025)",
+     "Carried forward, no payout"
+    ],
+    [
+     "Bundesbank",
+     "Loss EUR 8.6 billion (2025)",
+     "Carried forward, EUR 27.8 billion in total"
+    ]
+   ]
+  },
+  {
+   "id": "r33-t-changed",
+   "nav": "Who changed most",
+   "eyebrow": "Round 33 data",
+   "title": "Who changed most since 2007: debt, currency and gold side by side",
+   "cols": [
+    "Economy",
+    "Government debt, % of GDP, 2007 to 2026",
+    "Currency against the US dollar",
+    "Currency lost against gold"
+   ],
+   "rows": [
+    [
+     "China",
+     "28.8 to 104.4",
+     "up 9.0%",
+     "75.3%"
+    ],
+    [
+     "United Kingdom",
+     "43.1 to 102.0",
+     "down 35.8%",
+     "85.5%"
+    ],
+    [
+     "United States",
+     "65 to 126.8",
+     "the base",
+     "77.3%"
+    ],
+    [
+     "Japan",
+     "150.4 to 199.4",
+     "down 30.1%",
+     "84.2%"
+    ],
+    [
+     "France",
+     "65.5 to 118.5",
+     "euro down 27.3%",
+     "83.5%"
+    ],
+    [
+     "Italy",
+     "103.5 to 137.9",
+     "euro down 27.3%",
+     "83.5%"
+    ],
+    [
+     "Germany",
+     "63.7 to 64.6",
+     "euro down 27.3%",
+     "83.5%"
+    ],
+    [
+     "Canada",
+     "67.2 to 115.6",
+     "down 32.1%",
+     "84.6%"
+    ],
+    [
+     "Russia",
+     "8 to 19.3",
+     "down 70.6%",
+     "93.3%"
+    ]
+   ],
+   "note": "Debt ratios are IMF estimates saved in Round 31. Currencies from the end of 2007 to 18 or 19 December 2026."
+  }
+ ]
+}

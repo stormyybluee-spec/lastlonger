@@ -1,0 +1,562 @@
+[
+ {
+  "file": "DEXCAUS.csv",
+  "bytes": 259459,
+  "sha256": "99e0b31776acd1f743a4da3ccba16647365d79c07c9aa48d363bdfc59afc5a44",
+  "origin": "FRED, St. Louis Fed, series DEXCAUS",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXCAUS",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "DEXCHUS.csv",
+  "bytes": 212755,
+  "sha256": "18495deb28cba02e0ad864fac3024074f5272a823921b5ae04106f190607e07a",
+  "origin": "FRED, St. Louis Fed, series DEXCHUS",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXCHUS",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "DEXJPUS.csv",
+  "bytes": 257873,
+  "sha256": "e44cba0410186aef058a8f5f9657a927d5c2a16578a1f9e3ed9b48f9e3562de9",
+  "origin": "FRED, St. Louis Fed, series DEXJPUS",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "DEXUSEU.csv",
+  "bytes": 129637,
+  "sha256": "d2271cecb75416684437aa384631ae891f157911293f4d7468573fa5aea19e6a",
+  "origin": "FRED, St. Louis Fed, series DEXUSEU",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "DEXUSUK.csv",
+  "bytes": 259423,
+  "sha256": "f587f21beaca6fa1e9197294dc2381bf8d38dc450d3f195de12a0b60e6690873",
+  "origin": "FRED, St. Louis Fed, series DEXUSUK",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSUK",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "ECBASSETSW.csv",
+  "bytes": 40549,
+  "sha256": "a9f103ee789dc5b754f90298d84203b7c2bb17e5b0a2530c8bf9920001d47d3f",
+  "origin": "FRED, St. Louis Fed, series ECBASSETSW",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECBASSETSW",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "JPNASSETS.csv",
+  "bytes": 6534,
+  "sha256": "c6f0f6a9756c3f9b5f38abb5a1de49ec5e3620f3a8e563fb62421e346cdecf37",
+  "origin": "FRED, St. Louis Fed, series JPNASSETS",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=JPNASSETS",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "M2SL.csv",
+  "bytes": 14664,
+  "sha256": "ae3e15b5901437f541a9403c226932d835c1feaa30c675141ea559e8bb0552b9",
+  "origin": "FRED, St. Louis Fed, series M2SL",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "MYAGM2CNM189N.csv",
+  "bytes": 7081,
+  "sha256": "4f8d110fa0048233e18833c335df076c92ae248b5fd6fa8483e59ab0dc4ce01a",
+  "origin": "FRED (IMF International Financial Statistics), China M2 in yuan, monthly",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MYAGM2CNM189N",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "RESPPLLOPNWW.csv",
+  "bytes": 19347,
+  "sha256": "0381e884c0c8cd785be6237c5511ceecdfd2b342eca8cb4ff108653a5e39a65b",
+  "origin": "FRED, St. Louis Fed, series RESPPLLOPNWW",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RESPPLLOPNWW",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "SWPT.csv",
+  "bytes": 18466,
+  "sha256": "992879a43dafb617a1d34f7f239ab9c3f2309f59214db18c60329bb4d0964e94",
+  "origin": "FRED, St. Louis Fed, series SWPT (central bank liquidity swaps held by the Fed)",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SWPT",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "WALCL.csv",
+  "bytes": 23529,
+  "sha256": "91c5ab64b2f4c1db95678d8d87ddfd2955f75bb069fe315a7939d1df42ed2cf4",
+  "origin": "FRED, St. Louis Fed, series WALCL",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "bcbs_membership.htm",
+  "bytes": 170364,
+  "sha256": "e2eb6a74f4142b0119c7cbe6a636a56602c5de303e3c8df1af45eda33f1cac2e",
+  "origin": "Basel Committee on Banking Supervision, membership",
+  "url": "https://www.bis.org/bcbs/membership.htm",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "bis_member_cbs.htm",
+  "bytes": 140229,
+  "sha256": "3be806b5732bd497d3fdd92d19a2f658cc8b62d14dd70cab48fd39fc22569a32",
+  "origin": "BIS, member central banks",
+  "url": "https://www.bis.org/about/member_cb.htm",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "boc_V36610_total_assets.json",
+  "bytes": 641,
+  "sha256": "8c1c778f78f60ab8b5fb12984871f0416f682007afced3f10e49ca7d56e85809",
+  "origin": "Bank of Canada Valet API, series V36610 (total assets, weekly)",
+  "url": "https://www.bankofcanada.ca/valet/observations/V36610/json?recent=2",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "boc_valet_groups.json",
+  "bytes": 1345788,
+  "sha256": "f27fae3c56e3026f54d853d7b674613db85095d73ae7047321ca9a08e39adda1",
+  "origin": "Bank of Canada Valet API, list of data groups",
+  "url": "https://www.bankofcanada.ca/valet/lists/groups/json",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "boe_weekly_20261216.html",
+  "bytes": 78196,
+  "sha256": "709029488b54eddd378cf224325cc25e758608edfea27e9c338e0f948ee68164",
+  "origin": "Bank of England Weekly Report, 16 December 2026",
+  "url": "https://www.bankofengland.co.uk/weekly-report/2026/16-december-2026",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "boj_accounts_20261130.htm",
+  "bytes": 41099,
+  "sha256": "a8d7ff051461648c3ba7eaebbc2627923e8fe8bbbc6c7b2da0fd5504c7f3e81e",
+  "origin": "Bank of Japan Accounts, 30 November 2026",
+  "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "boj_ms2611.pdf",
+  "bytes": 166442,
+  "sha256": "aab080870a31a83b9a6bb67e6e3a2e305537ff530de3805ac4827168290c1416",
+  "origin": "Bank of Japan, Money Stock, November 2026 (preliminary)",
+  "url": "https://www.boj.or.jp/statistics/money/ms/ms2611.pdf",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "capgemini_wwr2026_release.html",
+  "bytes": 238689,
+  "sha256": "bc733af3f6f2c01b6ccbcb1e0d35c05b7b77623ff6c1010a0ab454ad4c1f470d",
+  "origin": "Capgemini press release, World Wealth Report 2026 (4 June 2026)",
+  "url": "https://www.capgemini.com/news/press-releases/global-millionaire-population-jumps-by-nearly-2-million-in-2025-driven-by-strong-stock-market-performance-worldwide/",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "cbr_balance_sheet_2602.pdf",
+  "bytes": 1830611,
+  "sha256": "80491190d4792175569f99acc7d97de34b859614feddadb9702e01243a72e3cf",
+  "origin": "Bank of Russia, balance sheet document Bbs2602r (Russian)",
+  "url": "https://www.cbr.ru/Collection/Collection/File/59707/Bbs2602r.pdf",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "cbr_bop_2026_3.pdf",
+  "bytes": 282240,
+  "sha256": "6048d29f4e15260a55f2dd6c9645cdf9ec7a5c1a7599f5c96e133a77bf1b6190",
+  "origin": "Bank of Russia, Balance of Payments, issue 3 (28), 2026",
+  "url": "https://www.cbr.ru/Collection/Collection/File/64525/Balance_of_Payments_2026-3_28.pdf",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "cbr_fx_20261201.xml",
+  "bytes": 9469,
+  "sha256": "bdfbaccfbfb4d0940dc2e5ce83237dfde77acfc364e37bdb46c6944ec8948c51",
+  "origin": "Bank of Russia, official exchange rates on 1 December 2026",
+  "url": "https://www.cbr.ru/scripts/XML_daily_eng.asp?date_req=01/12/2026",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "cbr_monetary_agg.html",
+  "bytes": 5605893,
+  "sha256": "f14f6dcbbf260395851b001ed019bdfec0b546d6d45dd872c871aa042abf2221",
+  "origin": "Bank of Russia, monetary aggregates page",
+  "url": "https://www.cbr.ru/statistics/macro_itm/dkfs/monetary_agg/",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "cbr_reserves_monthly.html",
+  "bytes": 28279,
+  "sha256": "f75cccadc7cc401cc0c5bcaa4e750f4e48dfd9bdb988444fb871e9610d67ce82",
+  "origin": "Bank of Russia, international reserves, monthly",
+  "url": "https://www.cbr.ru/eng/hd_base/mrrf/mrrf_m/",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "crs_IF10676_14.pdf",
+  "bytes": 262090,
+  "sha256": "5093fae080134845186c2fae1d5a93c977c38ddb7de691de0ecd3f20b5c7cb22",
+  "origin": "Congressional Research Service, In Focus IF10676 (version 14), The International Monetary Fund",
+  "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF10676/IF10676.14.pdf",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "diw_dp2150_offshore_wealth.pdf",
+  "bytes": 1313419,
+  "sha256": "f03f3ae59394d083fb414ebcf6930b8c0dbed95177f32bd23afc0e06dc724c4e",
+  "origin": "DIW Berlin discussion paper 2150, global offshore wealth 2001 to 2023",
+  "url": "https://www.diw.de/documents/publikationen/73/diw_01.c.992215.de/dp2150.pdf",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "ecb_M3.csv",
+  "bytes": 1418,
+  "sha256": "ce2095e91650b89fc463dcf56b5041c2945c2d8d67e546447419f71a4bf4bea0",
+  "origin": "ECB Data Portal API, euro area M3 outstanding (millions of euros)",
+  "url": "https://data-api.ecb.europa.eu/service/data/BSI/M.U2.Y.V.M30.X.1.U2.2300.Z01.E?format=csvdata&lastNObservations=2",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "ecb_rb190129_qe_inequality.html",
+  "bytes": 112792,
+  "sha256": "4b6ba5098c743872da1ecc7c9454bed685397c40af0f9ff29c5de6c92f29411b",
+  "origin": "ECB Research Bulletin 52 (2019), Lenza and Slacalek on QE and inequality",
+  "url": "https://www.ecb.europa.eu/pub/economic-research/resbull/2019/html/ecb.rb190129.en.html",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "eeas_euco_20251218_ukraine.html",
+  "bytes": 88686,
+  "sha256": "b49af602bd6a267cb8440cd17d8745cd9db3c6c70dd15551080f6df05750aef3",
+  "origin": "EEAS, European Council conclusions of 18 December 2025 on Ukraine",
+  "url": "https://www.eeas.europa.eu/delegations/ukraine/european-council-18-december-2025-ukraine_en",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "eprs_bri_2025_775908_russian_assets.html",
+  "bytes": 73732,
+  "sha256": "1348d531b3c8d0bdc892dca131038a8dade39d254ba27db594a2603e9b148f84",
+  "origin": "European Parliament Research Service briefing, confiscation of immobilised Russian sovereign assets (September 2025)",
+  "url": "https://eprs.europarl.europa.eu/contents/publications/EPRS/2025/09/EPRS_BRI(2025)775908.html",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "fed_faq_who_owns.htm",
+  "bytes": 86047,
+  "sha256": "0bfe1e973bab7738847615373ac504220a396762cd6209374c9d01839e6bb0cc",
+  "origin": "Federal Reserve Board FAQ, who owns the Federal Reserve",
+  "url": "https://www.federalreserve.gov/faqs/about_14986.htm",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "fed_swap_lines.htm",
+  "bytes": 79707,
+  "sha256": "6476679e8e8311815d6af53be8dd7158b9f8ea07604946f07503bbe77eaea6dd",
+  "origin": "Federal Reserve Board, central bank liquidity swaps page",
+  "url": "https://www.federalreserve.gov/monetarypolicy/central-bank-liquidity-swaps.htm",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "fsb_members.htm",
+  "bytes": 415731,
+  "sha256": "808df2b44e80a72e26e9450859d498da2c09175e48803521be0296f8f1bdfc84",
+  "origin": "Financial Stability Board, members",
+  "url": "https://www.fsb.org/about/organisation-and-governance/members-of-the-financial-stability-board/",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "g30_members.html",
+  "bytes": 37267,
+  "sha256": "ce543a52df2909d886904b0236b629f9ba171e1925354dab8de5b3b98a081057",
+  "origin": "Group of Thirty, members",
+  "url": "https://group30.org/members",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "govcn_202603_7064062.htm",
+  "bytes": 23302,
+  "sha256": "a80b70c0d94aa060498d20d8664189adf4266c8507b6864df32a17cf11f3f0f9",
+  "origin": "gov.cn, State Council portal item of March 2026 on the balance of payments",
+  "url": "https://www.gov.cn/lianbo/202603/content_7064062.htm",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "icij_pandora_about.html",
+  "bytes": 116326,
+  "sha256": "6efc72dbf87169055d4ea5280e2a8dd7b405d6aedcf8e1791a5a76ec0048ec8d",
+  "origin": "ICIJ, about the Pandora Papers investigation",
+  "url": "https://www.icij.org/investigations/pandora-papers/about-pandora-papers-investigation/",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "imf_cofer_brief_2026q2.html",
+  "bytes": 339613,
+  "sha256": "14a903ce4e8cfc4c3b7c072fb6f2eb70462adc60f21706278d455fb5fbade893",
+  "origin": "IMF data brief on COFER for 2026Q2, 30 September 2026",
+  "url": "https://data.imf.org/en/news/imf-data-brief-september-30",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "imf_pr22153_sdr_review.md",
+  "bytes": 6807,
+  "sha256": "5976b34ca948015446b2c9e1f10a72bfcbf5c92ea5d2ffd49cc9113c5d792a48",
+  "origin": "IMF press release 22/153, SDR valuation review, 14 May 2022",
+  "url": "https://www.imf.org/en/news/articles/2022/05/14/pr22153-imf-board-concludes-sdr-valuation-review/index.md",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "imf_pr23459_quota_16th.md",
+  "bytes": 7679,
+  "sha256": "7e9626ecc85db8dc9f75009401c0407ed23d7010e5a67d2ca4a655b23881c6d4",
+  "origin": "IMF press release 23/459, Board of Governors approves quota increase under the 16th General Review of Quotas (18 December 2023)",
+  "url": "https://www.imf.org/en/news/articles/2023/12/18/pr23459-imf-board-governors-approves-quota-increase-under-16th-general-review-quotas/index.md",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "imf_quotas_votes.htm",
+  "bytes": 6029,
+  "sha256": "059d1aa54cd174504e680999c91d49444482038eb00a3556cc935881a1681d42",
+  "origin": "IMF, members' quotas and voting power",
+  "url": "https://www.imf.org/en/About/executive-board/members-quotas",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "imf_quotas_votes.md",
+  "bytes": 2384,
+  "sha256": "c97c5072015145414944485f15164126bcdbf2966d6b1bfb7b1c8ada4fcaea01",
+  "origin": "IMF, members' quotas and voting power (Markdown version from imf.org)",
+  "url": "https://www.imf.org/en/about/executive-board/members-quotas/index.md",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "imf_weo_GGXWDG_NGDP.json",
+  "bytes": 97769,
+  "sha256": "bacd0d83be00b655c74c0953f1e72c4cbd7fcd24a9625d03993786b660bdf6a0",
+  "origin": "IMF World Economic Outlook DataMapper API, general government gross debt (percent of GDP)",
+  "url": "https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/USA/CHN/JPN/DEU/GBR/FRA/ITA/CAN/RUS/AUS/SGP/IND/CHE/KOR/HKG/BRA/SAU/ARE?periods=2007,2025,2026",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "imf_weo_LP.json",
+  "bytes": 150778,
+  "sha256": "9ddc36efbd0d0e8166afa9d00e99526425b3c484daf83f5c230af38213410dd0",
+  "origin": "IMF World Economic Outlook DataMapper API, population (millions)",
+  "url": "https://www.imf.org/external/datamapper/api/v1/LP/USA/CHN/JPN/DEU/GBR/FRA/ITA/CAN/RUS/AUS/SGP/IND/CHE/KOR/HKG/BRA/SAU/ARE?periods=2026",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "imf_weo_NGDPD.json",
+  "bytes": 157611,
+  "sha256": "7294ac0b3013e39b131f50f3aeb23eb31bfa30a3b77199538b1e05518ecb491c",
+  "origin": "IMF World Economic Outlook DataMapper API, GDP in current US dollars (billions)",
+  "url": "https://www.imf.org/external/datamapper/api/v1/NGDPD/USA/CHN/JPN/DEU/GBR/FRA/ITA/CAN/RUS/AUS/SGP/IND/CHE/KOR/HKG/BRA/SAU/ARE?periods=2007,2025,2026",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "imf_weo_world.json",
+  "bytes": 157611,
+  "sha256": "7294ac0b3013e39b131f50f3aeb23eb31bfa30a3b77199538b1e05518ecb491c",
+  "origin": "IMF World Economic Outlook DataMapper API, GDP of world and groups (billions of US dollars)",
+  "url": "https://www.imf.org/external/datamapper/api/v1/NGDPD/OEMDC/ADVEC/WEOWORLD/G7?periods=2007,2026",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "kalshi_KXCHINAUSGDP.json",
+  "bytes": 1355,
+  "sha256": "efba244270449bec06c306af1566605b6cb0c1c4c694db96bdc66f9a414adce8",
+  "origin": "Kalshi API, open markets in series KXCHINAUSGDP",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXCHINAUSGDP&status=open&limit=200",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "kalshi_KXGOLDY.json",
+  "bytes": 27,
+  "sha256": "50699ea1db13415ea46ec367dcfa58decd9660083271c5dc061561f38337fbac",
+  "origin": "Kalshi API, open markets in series KXGOLDY",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXGOLDY&status=open&limit=200",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "kalshi_KXUSDINTLPAY.json",
+  "bytes": 16836,
+  "sha256": "416394c1aef6fd698de8065d1134d3334c333bd8f23afc3235a71ccdbd7ad13e",
+  "origin": "Kalshi API, open markets in series KXUSDINTLPAY",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXUSDINTLPAY&status=open&limit=200",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "kalshi_KXUSDRESERVE.json",
+  "bytes": 27,
+  "sha256": "50699ea1db13415ea46ec367dcfa58decd9660083271c5dc061561f38337fbac",
+  "origin": "Kalshi API, open markets in series KXUSDRESERVE",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXUSDRESERVE&status=open&limit=200",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "kalshi_series_Economics.json",
+  "bytes": 1052203,
+  "sha256": "c12701d6d517e22036b80e9b8207d2fe1e85daefc8c258c2084e8da10108431a",
+  "origin": "Kalshi API, list of series in category Economics",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/series?category=Economics",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "kalshi_series_Financials.json",
+  "bytes": 2536670,
+  "sha256": "4bddd8ea98512351f7c5029a761b8c13b79565ef1055548579732742ea8b069f",
+  "origin": "Kalshi API, list of series in category Financials",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/series?category=Financials",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "kalshi_series_KXCHINAUSGDP.json",
+  "bytes": 773,
+  "sha256": "6853d4e04a0b4f272b2f0449ca04e6b1bb80a6ab040b6a896102a2815b326efb",
+  "origin": "Kalshi public API, series KXCHINAUSGDP (settlement source)",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXCHINAUSGDP",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "nyfed_sr1108_qe_inequality.pdf",
+  "bytes": 7384932,
+  "sha256": "528b3ee327afaebbd3e4afb1b4e568344f560bfed935b2b4e32512575f6981a6",
+  "origin": "Federal Reserve Bank of New York staff report 1108 (monetary policy and inequality)",
+  "url": "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1108.pdf",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "pbc_nanjing_cb_balance_2025.pdf",
+  "bytes": 162629,
+  "sha256": "d311baa1892eee19917db6f0f62193277d41b5a8c4a658b71abc967a6f56e821",
+  "origin": "PBoC (Nanjing branch site), monetary authority balance sheet, January to November 2025",
+  "url": "https://nanjing.pbc.gov.cn/diaochatongjisi/attachDir/2025/12/2025121517172659799.pdf",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "pbc_rmb_report_2025.pdf",
+  "bytes": 3856018,
+  "sha256": "7eec824692d0d04d2a8e8d24e49c58d77042350d53fd09ab9b0cec8afebd1a7a",
+  "origin": "PBoC document of 26 December 2025 (monetary policy department series)",
+  "url": "https://nanjing.pbc.gov.cn/huobizhengceersi/214481/3871621/5885243/2025122616492523798.pdf",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "pbc_stats_index.html",
+  "bytes": 89073,
+  "sha256": "6314e36292fec63514dd55ed2a6a6efa3d07ff020c93f690d2505bc28ec99fdb",
+  "origin": "PBoC survey and statistics department, statistics index",
+  "url": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/index.html",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "polymarket_search_Russian_assets_Ukraine.json",
+  "bytes": 13443,
+  "sha256": "a873afcf5732457b59c9212dd482dd9ba699fd35e86b683e08c0bb808c9fe488",
+  "origin": "Polymarket public search API, query Russian%20assets%20Ukraine",
+  "url": "https://gamma-api.polymarket.com/public-search?q=Russian%20assets%20Ukraine&limit_per_type=25",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "polymarket_search_dollar_reserve_currency.json",
+  "bytes": 122868,
+  "sha256": "247644d90b05c030d2186ebbbe7045900f6beeadd1e384d9ba636d240d77d744",
+  "origin": "Polymarket public search API, query dollar%20reserve%20currency",
+  "url": "https://gamma-api.polymarket.com/public-search?q=dollar%20reserve%20currency&limit_per_type=25",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "polymarket_search_frozen_Russian_assets.json",
+  "bytes": 1218772,
+  "sha256": "6aa823d96ea41f39c8beef71cac1db5b935b76dcec903b0325d365f0c9801d54",
+  "origin": "Polymarket public search API, query frozen%20Russian%20assets",
+  "url": "https://gamma-api.polymarket.com/public-search?q=frozen%20Russian%20assets&limit_per_type=25",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "polymarket_search_gold_price_2027.json",
+  "bytes": 2133878,
+  "sha256": "af23f7b26ebbd77706040e7a162548f5241c6673c8e60c8ad8e041a63d8fe754",
+  "origin": "Polymarket public search API, query gold%20price%202027",
+  "url": "https://gamma-api.polymarket.com/public-search?q=gold%20price%202027&limit_per_type=25",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "rba_bulletin_2026aug_rmb.pdf",
+  "bytes": 910165,
+  "sha256": "f2609f41f50bf6733e165c385f8dd6706cb296b5845c13dea87d367e0e1bc584",
+  "origin": "Reserve Bank of Australia Bulletin, August 2026, Developments in RMB internationalisation",
+  "url": "https://www.rba.gov.au/publications/bulletin/2026/aug/pdf/developments-in-rmb-internationalisation.pdf",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "safe_bop_2025_annual.html",
+  "bytes": 214697,
+  "sha256": "e4756cf53d057956f7ef30824849cc3f0f11bfb6a0eeee7c189d31a9527e27ee",
+  "origin": "SAFE, China's balance of payments for Q4 and the year 2025, 27 March 2026",
+  "url": "https://www.safe.gov.cn/en/2026/0327/2406.html",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "safe_bop_2026q2.html",
+  "bytes": 362470,
+  "sha256": "d95a918698f34768d25824f5d29454f0205048df1d77caaba7eea3f322ef750c",
+  "origin": "SAFE, China's balance of payments for Q2 2026, 14 August 2026",
+  "url": "https://www.safe.gov.cn/en/2026/0814/2442.html",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "tic_mfh.txt",
+  "bytes": 3791,
+  "sha256": "3c290f7a5ec590e648d2bb0af14c30b2e29139e67a80bc34031ff5531338ccee",
+  "origin": "US Treasury TIC, major foreign holders of Treasury securities",
+  "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "tjn_millionaire_exodus_press.html",
+  "bytes": 71099,
+  "sha256": "bcc0b7f40618dcb4d1c600941c6a803c0f7a3cbb3722ba14ec7d6d0c66f88fe8",
+  "origin": "Tax Justice Network press release on the Henley millionaire migration report",
+  "url": "https://taxjustice.net/press/millionaire-exodus-study-drops-author-and-numbers-after-fake-data-accusations/",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "ubs_gwr_2026.pdf",
+  "bytes": 3894886,
+  "sha256": "735bfe334413aa72826f68c97f7573dc151caf627cb771b5a332c4631aab4825",
+  "origin": "UBS Global Wealth Report 2026 (PDF)",
+  "url": "https://www.ubs.com/content/dam/assets/wm/static/gwr/global-wealth-report-en-2026.pdf",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "ubs_gwr_2026_release.html",
+  "bytes": 83555,
+  "sha256": "38a292f390114addbf780e2f5062dc58fde70524aa26b3b279ecb480249b8507",
+  "origin": "UBS press release, Global Wealth Report 2026, 30 June 2026",
+  "url": "https://www.ubs.com/jp/ja/about/newsdisplay-ndp/en-20260630-gwr-2026.html",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "wgc_gdt_q3_2026.pdf",
+  "bytes": 545800,
+  "sha256": "16e13d4104b06e3815c2b4250a11b58b31bf7779210a2d7fe2ee7d74facc2953",
+  "origin": "World Gold Council, Gold Demand Trends Q3 2026",
+  "url": "https://www.gold.org/sites/default/files/downloads/2026-11/Gold-Demand-Trends-Q3-2026.pdf",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "xinhua_pboc_202611_fin_stats.html",
+  "bytes": 24132,
+  "sha256": "d26d071043ecd4490a74b31f3ed087adb754cdeb633c5b5a99ed8ae385f45394",
+  "origin": "Xinhua reprint of the PBoC financial statistics report for November 2026, 14 December 2026",
+  "url": "https://www.news.cn/fortune/20261214/02d5779c60e8400aa1fd0c8cde4eb8c9/c.html",
+  "read": "2026-12-24"
+ }
+]

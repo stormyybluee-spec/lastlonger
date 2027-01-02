@@ -1,0 +1,46 @@
+[
+ {
+  "id": "P25-01",
+  "event": "Nvidia's earnings materials for the fourth quarter of fiscal 2027 (the quarter ending in late January 2027) show \"Data Center\" revenue above 125.0 billion dollars.",
+  "date": "2027-04-30",
+  "desk": 55,
+  "market": 59.5,
+  "market_source": "Polymarket 59.5% YES on the 125 billion line (middle of bid 0.57 and ask 0.62, last trade 0.61), read by the court on polymarket.com's public API at 15:53 UTC on 23 December 2026. Thin: about 7,900 dollars traded on this line, below the Desk's 1 million dollar rule. Mirror sites showing about 82% were not used. Gap under 15 points.",
+  "resolution_rule": "The \"Data Center\" revenue figure in Nvidia's official earnings materials, first print, later revisions ignored. If Nvidia releases no earnings materials for the quarter by 30 April 2027, 11:59 pm US Eastern time, the answer is NO. This is the Polymarket rule. Scored as soon as the release appears, expected about 25 February 2027.",
+  "lane": "R25A",
+  "status": "open"
+ },
+ {
+  "id": "P25-02",
+  "event": "Broadcom's AI semiconductor revenue for its first quarter of fiscal 2027 (ending about 1 February 2027) is at least 21.0% of Nvidia's Data Center revenue for its fourth quarter of fiscal 2027 (ending in late January 2027).",
+  "date": "2027-04-15",
+  "desk": 55,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "Divide Broadcom's \"AI semiconductor revenue\" in its earnings press release (SEC Form 8-K exhibit 99) by Nvidia's \"Data Center\" revenue in its earnings release, both first prints, and round to one decimal place in percent. If either release is not out by 15 April 2027, void. Broadcom's figure includes networking chips as well as custom chips.",
+  "lane": "R25A",
+  "status": "open"
+ },
+ {
+  "id": "P25-03",
+  "event": "The Digital Infrastructure (Data Center) Bill, or another bill that requires data centres in Malaysia to report their power use or the AI chips they import, gets its first reading in the Dewan Rakyat between 24 December 2026 and 30 June 2027.",
+  "date": "2027-06-30",
+  "desk": 35,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "The first reading shown on the Parliament of Malaysia website (parlimen.gov.my) or in the Dewan Rakyat Hansard, or reported by Bernama with the bill's name and the date of first reading. An announcement that a bill will be tabled does not count.",
+  "lane": "R25A",
+  "status": "open"
+ },
+ {
+  "id": "P25-04",
+  "event": "Between 24 December 2026 and 31 March 2027, the Energy Commission (Suruhanjaya Tenaga), the ministry in charge of energy, or TNB first publishes an official tariff schedule, order or decision that gives a number and a start date for either the raised connected load charge on booked power, or a separate electricity rate or surcharge for data centres or for the ultra high voltage category.",
+  "date": "2027-03-31",
+  "desk": 35,
+  "market": null,
+  "market_source": null,
+  "resolution_rule": "The official document on the Energy Commission, ministry or TNB website, or a Bernama or The Star report that quotes it with the number and the start date. Speeches, statements of intent, and charges whose number and start date were both public on or before 23 December 2026 do not count. The raised charge reported on 11 November had no start date, so the first official schedule that gives its start date counts if published in the window.",
+  "lane": "R25A",
+  "status": "open"
+ }
+]

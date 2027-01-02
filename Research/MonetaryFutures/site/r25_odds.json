@@ -1,0 +1,30 @@
+{
+ "R25-2": {
+  "likely": 60,
+  "headline": "About 6 in 10: money can buy some work through AI tools, but compute is not money. It cannot be saved, it is not uniform, and it is priced in dollars.",
+  "up": [
+   "AI firms keep reporting sales from agents that replace paid hours",
+   "Compute keeps being priced, leased and lent in dollars",
+   "No market treats chip-hours from different makers as the same"
+  ],
+  "down": [
+   "A standard, tradable unit of compute appears that people save and pay with",
+   "Studies show AI spending does not replace hiring at all"
+  ],
+  "watch": "Broadcom's AI chip revenue for its quarter ending about 1 February 2027 (P25-02, Desk 55)"
+ },
+ "R25-5": {
+  "likely": 70,
+  "headline": "About 7 in 10: the US licence rule from 19 November 2026 puts Washington in charge of who may use top chips in Malaysia's data centres.",
+  "up": [
+   "US licences are required and enforced after the 90-day window ends in mid-February 2027",
+   "Malaysia passes a data centre law that reports chips and customers (P25-03, Desk 35)",
+   "More firms in Malaysia are added to the US export blacklist"
+  ],
+  "down": [
+   "The US withdraws or softens the rule",
+   "Malaysia's own permits decide chip use instead of US licences"
+  ],
+  "watch": "Mid-February 2027, when the 90-day window ends, and P25-03 by 30 June 2027"
+ }
+}

@@ -1,0 +1,2032 @@
+{
+ "round": 37,
+ "checks": [
+  {
+   "check": "cot sums cftc_disagg_2024_2026.json",
+   "ok": true,
+   "detail": "2686 rows, open interest matches long, short and reportable totals"
+  },
+  {
+   "check": "cot sums cftc_tff_2024_2026.json",
+   "ok": true,
+   "detail": "3318 rows, open interest matches long, short and reportable totals"
+  },
+  {
+   "check": "ust face six contracts",
+   "ok": true,
+   "detail": "all 158 report dates have all six Treasury contracts, so the most-short figure compares like with like"
+  },
+  {
+   "check": "mof net equals acquisition minus disposition",
+   "ok": true,
+   "detail": "last 60 weeks, six flows each, mismatches 0"
+  },
+  {
+   "check": "wpsr crude incl SPR = commercial + SPR",
+   "ok": true,
+   "detail": "6 weeks ending 11/20/26 to 12/25/26"
+  },
+  {
+   "check": "portwatch one row per day, no gap",
+   "ok": true,
+   "detail": "8 chokepoints, 5808 rows, 2025-01-01 to 2026-12-27"
+  },
+  {
+   "check": "portwatch means match readings",
+   "ok": true,
+   "detail": "10 readings and their 2025 comparisons, mismatches: none"
+  },
+  {
+   "check": "cfets half-year files join without a gap",
+   "ok": true,
+   "detail": "2025-12-24 to 2026-06-30 and 2026-07-01 to 2026-12-31, 248 fixing days"
+  },
+  {
+   "check": "cfets fixings match readings (and the second-hand D37-079)",
+   "ok": true,
+   "detail": "30 Dec 6.6998, 31 Dec 6.6988, 2025-12-31 7.0288, change -4.69%"
+  },
+  {
+   "check": "h41 FIMA repo 0 for the week ended 30 December, as in FRED",
+   "ok": true,
+   "detail": "week ended Dec 30, 2026: week average 0, Wednesday 0 (millions), FRED 2026-12-30 0"
+  },
+  {
+   "check": "cbc page file matches the reader's quarterly figures",
+   "ok": true,
+   "detail": "{'2026 Q2': -44.46, '2026 Q1': -125.93, '2025 Q4': -68.48, '2025 Q3': 12.87}, mismatches: none"
+  },
+  {
+   "check": "jmic annex and traffic figures match readings",
+   "ok": true,
+   "detail": "Bab el-Mandeb 27 to 30 Dec 97 (24.25 a day), 24 to 26 Dec 24.0 a day, Hormuz cargo [0, 0, 0, 0, 0, 0, 0], facilitated against baseline -71.6%, PortWatch 2025 Hormuz 85.5 a day and its fall -96.5%"
+  },
+  {
+   "check": "opec tables add up and match readings",
+   "ok": true,
+   "detail": "members and partners add to the totals within 2 thousand b/d in all 9 columns: True. (a)-(b) within 0.1 in both balance tables: True. 2027 demand for DoC crude 43.9. Mismatches: none"
+  },
+  {
+   "check": "aramco tables match readings, every Asia grade down 1.00",
+   "ok": true,
+   "detail": "Asia changes [-1.0, -1.0, -1.0, -1.0, -1.0], Arab Light Europe, Mediterranean and North America changes [-1.0, -1.0, 0.0]"
+  },
+  {
+   "check": "mops rows: percents recomputed, readings and TSMC's release match",
+   "ok": true,
+   "detail": "7 rows, six-firm total 2530.01 billion against 1520.45, mismatches: none"
+  },
+  {
+   "check": "cifer counts add up and match readings",
+   "ok": true,
+   "detail": "{'有效 (valid)': 702, '暂停进口 (import suspended)': 41, '注销 (cancelled)': 1, 'All': 744}, expiry years ['40', '27', '132', '390', '113', '702'], registration years ['114', '390', '23', '38', '25', '20', '0', '92', '702'], private row list checked (same checksum)"
+  }
+ ],
+ "cot_disaggregated": {
+  "001602": {
+   "name": "WHEAT-SRW - CHICAGO BOARD OF TRADE",
+   "date": "2026-12-28",
+   "open_interest": 555824,
+   "reports": 158,
+   "managed_money": {
+    "net": -78995,
+    "net_pct_oi": -14.2,
+    "net_4_reports_ago": -76629,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -22109,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 60,
+    "min_156": -120541,
+    "max_156": 14904
+   },
+   "producers": {
+    "net": 6943,
+    "net_pct_oi": 1.2,
+    "net_4_reports_ago": -1656,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -57195,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 74,
+    "min_156": -102406,
+    "max_156": 46530
+   },
+   "swap_dealers": {
+    "net": 50861,
+    "net_pct_oi": 9.2,
+    "net_4_reports_ago": 59456,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 70646,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 1,
+    "min_156": 45558,
+    "max_156": 83212
+   }
+  },
+  "002602": {
+   "name": "CORN - CHICAGO BOARD OF TRADE",
+   "date": "2026-12-28",
+   "open_interest": 1856045,
+   "reports": 158,
+   "managed_money": {
+    "net": -249304,
+    "net_pct_oi": -13.4,
+    "net_4_reports_ago": -113738,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 381220,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 19,
+    "min_156": -356415,
+    "max_156": 414460
+   },
+   "producers": {
+    "net": -176860,
+    "net_pct_oi": -9.5,
+    "net_4_reports_ago": -311822,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -732985,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 67,
+    "min_156": -800143,
+    "max_156": 48600
+   },
+   "swap_dealers": {
+    "net": 282480,
+    "net_pct_oi": 15.2,
+    "net_4_reports_ago": 293562,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 284477,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 41,
+    "min_156": 202684,
+    "max_156": 353135
+   }
+  },
+  "005602": {
+   "name": "SOYBEANS - CHICAGO BOARD OF TRADE",
+   "date": "2026-12-28",
+   "open_interest": 907287,
+   "reports": 158,
+   "managed_money": {
+    "net": 108365,
+    "net_pct_oi": 11.9,
+    "net_4_reports_ago": 133904,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 246558,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 69,
+    "min_156": -183145,
+    "max_156": 265159
+   },
+   "producers": {
+    "net": -193218,
+    "net_pct_oi": -21.3,
+    "net_4_reports_ago": -229355,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -291145,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 34,
+    "min_156": -345991,
+    "max_156": 81783
+   },
+   "swap_dealers": {
+    "net": 86539,
+    "net_pct_oi": 9.5,
+    "net_4_reports_ago": 88636,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 58170,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 10,
+    "min_156": 57239,
+    "max_156": 141341
+   }
+  },
+  "022651": {
+   "name": "NY HARBOR ULSD - NEW YORK MERCANTILE EXCHANGE",
+   "date": "2026-12-28",
+   "open_interest": 277937,
+   "reports": 158,
+   "managed_money": {
+    "net": 6266,
+    "net_pct_oi": 2.3,
+    "net_4_reports_ago": 2374,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 12945,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 45,
+    "min_156": -46489,
+    "max_156": 41753
+   },
+   "producers": {
+    "net": -80251,
+    "net_pct_oi": -28.9,
+    "net_4_reports_ago": -74381,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -81189,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 25,
+    "min_156": -114689,
+    "max_156": -42367
+   },
+   "swap_dealers": {
+    "net": 59140,
+    "net_pct_oi": 21.3,
+    "net_4_reports_ago": 55827,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 50886,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 91,
+    "min_156": 34900,
+    "max_156": 78672
+   }
+  },
+  "023651": {
+   "name": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE",
+   "date": "2026-12-28",
+   "open_interest": 1489588,
+   "reports": 158,
+   "managed_money": {
+    "net": -226762,
+    "net_pct_oi": -15.2,
+    "net_4_reports_ago": -257478,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -132799,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 4,
+    "min_156": -257478,
+    "max_156": 108350
+   },
+   "producers": {
+    "net": 18872,
+    "net_pct_oi": 1.3,
+    "net_4_reports_ago": 30241,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -14084,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 94,
+    "min_156": -148797,
+    "max_156": 36549
+   },
+   "swap_dealers": {
+    "net": 201311,
+    "net_pct_oi": 13.5,
+    "net_4_reports_ago": 219597,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 227587,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 92,
+    "min_156": 92236,
+    "max_156": 246587
+   }
+  },
+  "067651": {
+   "name": "WTI-PHYSICAL - NEW YORK MERCANTILE EXCHANGE",
+   "date": "2026-12-28",
+   "open_interest": 1840127,
+   "reports": 158,
+   "managed_money": {
+    "net": -853,
+    "net_pct_oi": -0.0,
+    "net_4_reports_ago": -5920,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 79592,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 7,
+    "min_156": -38154,
+    "max_156": 253879
+   },
+   "producers": {
+    "net": 395202,
+    "net_pct_oi": 21.5,
+    "net_4_reports_ago": 385449,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 319539,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 99,
+    "min_156": 55035,
+    "max_156": 399298
+   },
+   "swap_dealers": {
+    "net": -432019,
+    "net_pct_oi": -23.5,
+    "net_4_reports_ago": -444028,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -462157,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 46,
+    "min_156": -572558,
+    "max_156": -293886
+   }
+  },
+  "06765T": {
+   "name": "BRENT LAST DAY - NEW YORK MERCANTILE EXCHANGE",
+   "date": "2026-12-28",
+   "open_interest": 230774,
+   "reports": 158,
+   "managed_money": {
+    "net": 821,
+    "net_pct_oi": 0.4,
+    "net_4_reports_ago": 1794,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 4186,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 15,
+    "min_156": -13990,
+    "max_156": 28410
+   },
+   "producers": {
+    "net": -39884,
+    "net_pct_oi": -17.3,
+    "net_4_reports_ago": -33841,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -31484,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 7,
+    "min_156": -44512,
+    "max_156": 7141
+   },
+   "swap_dealers": {
+    "net": 72112,
+    "net_pct_oi": 31.2,
+    "net_4_reports_ago": 68878,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 64103,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 99,
+    "min_156": 14428,
+    "max_156": 73876
+   }
+  },
+  "073732": {
+   "name": "COCOA - ICE FUTURES U.S.",
+   "date": "2026-12-28",
+   "open_interest": 175220,
+   "reports": 158,
+   "managed_money": {
+    "net": -9393,
+    "net_pct_oi": -5.4,
+    "net_4_reports_ago": -15365,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -16022,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 24,
+    "min_156": -23084,
+    "max_156": 82572
+   },
+   "producers": {
+    "net": -25669,
+    "net_pct_oi": -14.6,
+    "net_4_reports_ago": -24440,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -13483,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 63,
+    "min_156": -70180,
+    "max_156": -540
+   },
+   "swap_dealers": {
+    "net": 30399,
+    "net_pct_oi": 17.3,
+    "net_4_reports_ago": 34316,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 26289,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 78,
+    "min_156": -10244,
+    "max_156": 45103
+   }
+  },
+  "076651": {
+   "name": "PLATINUM - NEW YORK MERCANTILE EXCHANGE",
+   "date": "2026-12-28",
+   "open_interest": 86805,
+   "reports": 158,
+   "managed_money": {
+    "net": -9282,
+    "net_pct_oi": -10.7,
+    "net_4_reports_ago": -7059,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 8256,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 4,
+    "min_156": -20424,
+    "max_156": 29215
+   },
+   "producers": {
+    "net": -994,
+    "net_pct_oi": -1.1,
+    "net_4_reports_ago": -1833,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -9223,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 98,
+    "min_156": -35522,
+    "max_156": -676
+   },
+   "swap_dealers": {
+    "net": -3113,
+    "net_pct_oi": -3.6,
+    "net_4_reports_ago": -4301,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -7825,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 48,
+    "min_156": -11737,
+    "max_156": 11935
+   }
+  },
+  "080732": {
+   "name": "SUGAR NO. 11 - ICE FUTURES U.S.",
+   "date": "2026-12-28",
+   "open_interest": 1101819,
+   "reports": 158,
+   "managed_money": {
+    "net": 116659,
+    "net_pct_oi": 10.6,
+    "net_4_reports_ago": 139431,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 218336,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 79,
+    "min_156": -238217,
+    "max_156": 264530
+   },
+   "producers": {
+    "net": -213005,
+    "net_pct_oi": -19.3,
+    "net_4_reports_ago": -256295,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -345358,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 17,
+    "min_156": -391175,
+    "max_156": 95828
+   },
+   "swap_dealers": {
+    "net": 91806,
+    "net_pct_oi": 8.3,
+    "net_4_reports_ago": 101563,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 122437,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 59,
+    "min_156": -72906,
+    "max_156": 224823
+   }
+  },
+  "083731": {
+   "name": "COFFEE C - ICE FUTURES U.S.",
+   "date": "2026-12-28",
+   "open_interest": 139288,
+   "reports": 158,
+   "managed_money": {
+    "net": 6610,
+    "net_pct_oi": 4.7,
+    "net_4_reports_ago": 3239,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 16206,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 4,
+    "min_156": 2052,
+    "max_156": 72818
+   },
+   "producers": {
+    "net": -23094,
+    "net_pct_oi": -16.6,
+    "net_4_reports_ago": -15438,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -16027,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 69,
+    "min_156": -76478,
+    "max_156": -9308
+   },
+   "swap_dealers": {
+    "net": 9206,
+    "net_pct_oi": 6.6,
+    "net_4_reports_ago": 10539,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 1495,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 95,
+    "min_156": -27112,
+    "max_156": 13972
+   }
+  },
+  "084691": {
+   "name": "SILVER - COMMODITY EXCHANGE INC.",
+   "date": "2026-12-28",
+   "open_interest": 115999,
+   "reports": 158,
+   "managed_money": {
+    "net": -3827,
+    "net_pct_oi": -3.3,
+    "net_4_reports_ago": -3400,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 7614,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 2,
+    "min_156": -8983,
+    "max_156": 49488
+   },
+   "producers": {
+    "net": -9989,
+    "net_pct_oi": -8.6,
+    "net_4_reports_ago": -10722,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -16512,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 100,
+    "min_156": -43900,
+    "max_156": -9989
+   },
+   "swap_dealers": {
+    "net": -13351,
+    "net_pct_oi": -11.5,
+    "net_4_reports_ago": -14545,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -23498,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 94,
+    "min_156": -54388,
+    "max_156": 1822
+   }
+  },
+  "085692": {
+   "name": "COPPER- #1 - COMMODITY EXCHANGE INC.",
+   "date": "2026-12-28",
+   "open_interest": 301636,
+   "reports": 158,
+   "managed_money": {
+    "net": 29568,
+    "net_pct_oi": 9.8,
+    "net_4_reports_ago": 23426,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 78058,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 33,
+    "min_156": -43928,
+    "max_156": 82522
+   },
+   "producers": {
+    "net": -22154,
+    "net_pct_oi": -7.3,
+    "net_4_reports_ago": -21653,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -104340,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 97,
+    "min_156": -114904,
+    "max_156": -9630
+   },
+   "swap_dealers": {
+    "net": 4005,
+    "net_pct_oi": 1.3,
+    "net_4_reports_ago": 10692,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 9499,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 1,
+    "min_156": 4005,
+    "max_156": 40841
+   }
+  },
+  "088691": {
+   "name": "GOLD - COMMODITY EXCHANGE INC.",
+   "date": "2026-12-28",
+   "open_interest": 370175,
+   "reports": 158,
+   "managed_money": {
+    "net": 104473,
+    "net_pct_oi": 28.2,
+    "net_4_reports_ago": 98851,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 120318,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 44,
+    "min_156": 34176,
+    "max_156": 219029
+   },
+   "producers": {
+    "net": 905,
+    "net_pct_oi": 0.2,
+    "net_4_reports_ago": 521,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -21263,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 100,
+    "min_156": -82095,
+    "max_156": 905
+   },
+   "swap_dealers": {
+    "net": -190890,
+    "net_pct_oi": -51.6,
+    "net_4_reports_ago": -181784,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -229704,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 15,
+    "min_156": -264731,
+    "max_156": -118680
+   }
+  },
+  "111659": {
+   "name": "GASOLINE RBOB - NEW YORK MERCANTILE EXCHANGE",
+   "date": "2026-12-28",
+   "open_interest": 344441,
+   "reports": 158,
+   "managed_money": {
+    "net": 85505,
+    "net_pct_oi": 24.8,
+    "net_4_reports_ago": 77284,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 94186,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 94,
+    "min_156": 5233,
+    "max_156": 99395
+   },
+   "producers": {
+    "net": -87096,
+    "net_pct_oi": -25.3,
+    "net_4_reports_ago": -77328,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -90259,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 21,
+    "min_156": -118381,
+    "max_156": -29533
+   },
+   "swap_dealers": {
+    "net": 2331,
+    "net_pct_oi": 0.7,
+    "net_4_reports_ago": 1353,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 12070,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 15,
+    "min_156": -9676,
+    "max_156": 37400
+   }
+  },
+  "188691": {
+   "name": "COBALT - COMMODITY EXCHANGE INC.",
+   "date": "2026-12-28",
+   "open_interest": 14917,
+   "reports": 158,
+   "managed_money": {
+    "net": 275,
+    "net_pct_oi": 1.8,
+    "net_4_reports_ago": 56,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -265,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 65,
+    "min_156": -1893,
+    "max_156": 5345
+   },
+   "producers": {
+    "net": -1442,
+    "net_pct_oi": -9.7,
+    "net_4_reports_ago": -1059,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -1903,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 74,
+    "min_156": -3531,
+    "max_156": -657
+   },
+   "swap_dealers": {
+    "net": 2099,
+    "net_pct_oi": 14.1,
+    "net_4_reports_ago": 2037,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 2372,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 5,
+    "min_156": 1792,
+    "max_156": 8824
+   }
+  },
+  "189691": {
+   "name": "LITHIUM HYDROXIDE  - COMMODITY EXCHANGE INC.",
+   "date": "2026-12-28",
+   "open_interest": 32588,
+   "reports": 158,
+   "managed_money": {
+    "net": 2828,
+    "net_pct_oi": 8.7,
+    "net_4_reports_ago": 2123,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 1682,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 52,
+    "min_156": -290,
+    "max_156": 5877
+   },
+   "producers": {
+    "net": -1246,
+    "net_pct_oi": -3.8,
+    "net_4_reports_ago": -1306,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -2357,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 85,
+    "min_156": -12970,
+    "max_156": 1036
+   },
+   "swap_dealers": {
+    "net": 14178,
+    "net_pct_oi": 43.5,
+    "net_4_reports_ago": 13413,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 8748,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 13,
+    "min_156": 5340,
+    "max_156": 25464
+   }
+  }
+ },
+ "cot_tff": {
+  "020601": {
+   "name": "UST BOND - CHICAGO BOARD OF TRADE",
+   "date": "2026-12-28",
+   "open_interest": 1904859,
+   "reports": 158,
+   "leveraged_funds": {
+    "net": -131589,
+    "net_pct_oi": -6.9,
+    "net_4_reports_ago": -127194,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -251395,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 98,
+    "min_156": -595139,
+    "max_156": -90455
+   },
+   "asset_managers": {
+    "net": 259232,
+    "net_pct_oi": 13.6,
+    "net_4_reports_ago": 345654,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 436956,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 1,
+    "min_156": 259232,
+    "max_156": 655965
+   },
+   "dealers": {
+    "net": -161159,
+    "net_pct_oi": -8.5,
+    "net_4_reports_ago": -235124,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -180799,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 65,
+    "min_156": -337639,
+    "max_156": -75388
+   }
+  },
+  "020604": {
+   "name": "ULTRA UST BOND - CHICAGO BOARD OF TRADE",
+   "date": "2026-12-28",
+   "open_interest": 2474503,
+   "reports": 158,
+   "leveraged_funds": {
+    "net": -883506,
+    "net_pct_oi": -35.7,
+    "net_4_reports_ago": -889503,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -808870,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 39,
+    "min_156": -938774,
+    "max_156": -469621
+   },
+   "asset_managers": {
+    "net": 1034530,
+    "net_pct_oi": 41.8,
+    "net_4_reports_ago": 998802,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 833212,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 54,
+    "min_156": 602858,
+    "max_156": 1195571
+   },
+   "dealers": {
+    "net": -188458,
+    "net_pct_oi": -7.6,
+    "net_4_reports_ago": -175051,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -99044,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 37,
+    "min_156": -363724,
+    "max_156": -17204
+   }
+  },
+  "042601": {
+   "name": "UST 2Y NOTE - CHICAGO BOARD OF TRADE",
+   "date": "2026-12-28",
+   "open_interest": 3991883,
+   "reports": 158,
+   "leveraged_funds": {
+    "net": -1184200,
+    "net_pct_oi": -29.7,
+    "net_4_reports_ago": -1123673,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -1165980,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 92,
+    "min_156": -2692373,
+    "max_156": -1123673
+   },
+   "asset_managers": {
+    "net": 1635621,
+    "net_pct_oi": 41.0,
+    "net_4_reports_ago": 1559754,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 1638478,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 25,
+    "min_156": 1127517,
+    "max_156": 2602967
+   },
+   "dealers": {
+    "net": -480031,
+    "net_pct_oi": -12.0,
+    "net_4_reports_ago": -416307,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -591496,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 2,
+    "min_156": -591496,
+    "max_156": -42228
+   }
+  },
+  "043602": {
+   "name": "UST 10Y NOTE - CHICAGO BOARD OF TRADE",
+   "date": "2026-12-28",
+   "open_interest": 6284659,
+   "reports": 158,
+   "leveraged_funds": {
+    "net": -2696935,
+    "net_pct_oi": -42.9,
+    "net_4_reports_ago": -2617385,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -2036432,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 8,
+    "min_156": -2696935,
+    "max_156": -1066372
+   },
+   "asset_managers": {
+    "net": 3256758,
+    "net_pct_oi": 51.8,
+    "net_4_reports_ago": 3224985,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 2776531,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 99,
+    "min_156": 1117271,
+    "max_156": 3333092
+   },
+   "dealers": {
+    "net": -567559,
+    "net_pct_oi": -9.0,
+    "net_4_reports_ago": -611228,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -736585,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 18,
+    "min_156": -736585,
+    "max_156": -23496
+   }
+  },
+  "043607": {
+   "name": "ULTRA UST 10Y - CHICAGO BOARD OF TRADE",
+   "date": "2026-12-28",
+   "open_interest": 2644511,
+   "reports": 158,
+   "leveraged_funds": {
+    "net": -359783,
+    "net_pct_oi": -13.6,
+    "net_4_reports_ago": -388131,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -328471,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 40,
+    "min_156": -476486,
+    "max_156": -21523
+   },
+   "asset_managers": {
+    "net": 821875,
+    "net_pct_oi": 31.1,
+    "net_4_reports_ago": 829940,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 696231,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 97,
+    "min_156": 184299,
+    "max_156": 863738
+   },
+   "dealers": {
+    "net": -362350,
+    "net_pct_oi": -13.7,
+    "net_4_reports_ago": -319520,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -307989,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 3,
+    "min_156": -362535,
+    "max_156": -30784
+   }
+  },
+  "044601": {
+   "name": "UST 5Y NOTE - CHICAGO BOARD OF TRADE",
+   "date": "2026-12-28",
+   "open_interest": 6695864,
+   "reports": 158,
+   "leveraged_funds": {
+    "net": -2492967,
+    "net_pct_oi": -37.2,
+    "net_4_reports_ago": -2221928,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -1985787,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 68,
+    "min_156": -3669762,
+    "max_156": -1816111
+   },
+   "asset_managers": {
+    "net": 3369282,
+    "net_pct_oi": 50.3,
+    "net_4_reports_ago": 3081265,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 2851679,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 78,
+    "min_156": 1618582,
+    "max_156": 3836283
+   },
+   "dealers": {
+    "net": -835748,
+    "net_pct_oi": -12.5,
+    "net_4_reports_ago": -822517,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -980082,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 19,
+    "min_156": -980082,
+    "max_156": -429460
+   }
+  },
+  "045601": {
+   "name": "FED FUNDS - CHICAGO BOARD OF TRADE",
+   "date": "2026-12-28",
+   "open_interest": 2443402,
+   "reports": 158,
+   "leveraged_funds": {
+    "net": 9950,
+    "net_pct_oi": 0.4,
+    "net_4_reports_ago": 9944,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 80253,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 65,
+    "min_156": -514783,
+    "max_156": 513581
+   },
+   "asset_managers": {
+    "net": 74872,
+    "net_pct_oi": 3.1,
+    "net_4_reports_ago": 26247,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -29141,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 73,
+    "min_156": -184283,
+    "max_156": 169921
+   },
+   "dealers": {
+    "net": -105513,
+    "net_pct_oi": -4.3,
+    "net_4_reports_ago": -56201,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -90905,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 24,
+    "min_156": -382537,
+    "max_156": 388200
+   }
+  },
+  "090741": {
+   "name": "CANADIAN DOLLAR - CHICAGO MERCANTILE EXCHANGE",
+   "date": "2026-12-28",
+   "open_interest": 321632,
+   "reports": 158,
+   "leveraged_funds": {
+    "net": -58220,
+    "net_pct_oi": -18.1,
+    "net_4_reports_ago": -57469,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -69644,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 67,
+    "min_156": -103134,
+    "max_156": -12452
+   },
+   "asset_managers": {
+    "net": -98647,
+    "net_pct_oi": -30.7,
+    "net_4_reports_ago": -78500,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -27581,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 36,
+    "min_156": -162229,
+    "max_156": 69512
+   },
+   "dealers": {
+    "net": 152517,
+    "net_pct_oi": 47.4,
+    "net_4_reports_ago": 137808,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 99824,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 59,
+    "min_156": -52301,
+    "max_156": 247290
+   }
+  },
+  "092741": {
+   "name": "SWISS FRANC - CHICAGO MERCANTILE EXCHANGE",
+   "date": "2026-12-28",
+   "open_interest": 98421,
+   "reports": 158,
+   "leveraged_funds": {
+    "net": -15137,
+    "net_pct_oi": -15.4,
+    "net_4_reports_ago": -11754,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -13995,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 12,
+    "min_156": -22902,
+    "max_156": 4488
+   },
+   "asset_managers": {
+    "net": -26131,
+    "net_pct_oi": -26.6,
+    "net_4_reports_ago": -26195,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -36411,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 76,
+    "min_156": -55687,
+    "max_156": -1151
+   },
+   "dealers": {
+    "net": 53130,
+    "net_pct_oi": 54.0,
+    "net_4_reports_ago": 50915,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 65448,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 54,
+    "min_156": -2369,
+    "max_156": 71192
+   }
+  },
+  "095741": {
+   "name": "MEXICAN PESO - CHICAGO MERCANTILE EXCHANGE",
+   "date": "2026-12-28",
+   "open_interest": 165077,
+   "reports": 158,
+   "leveraged_funds": {
+    "net": 14162,
+    "net_pct_oi": 8.6,
+    "net_4_reports_ago": 54727,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 80587,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 36,
+    "min_156": -16712,
+    "max_156": 90008
+   },
+   "asset_managers": {
+    "net": -30141,
+    "net_pct_oi": -18.3,
+    "net_4_reports_ago": -35808,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 16251,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 1,
+    "min_156": -41109,
+    "max_156": 173897
+   },
+   "dealers": {
+    "net": 8002,
+    "net_pct_oi": 4.8,
+    "net_4_reports_ago": 39328,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -42428,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 81,
+    "min_156": -178803,
+    "max_156": 41017
+   }
+  },
+  "096742": {
+   "name": "BRITISH POUND - CHICAGO MERCANTILE EXCHANGE",
+   "date": "2026-12-28",
+   "open_interest": 248525,
+   "reports": 158,
+   "leveraged_funds": {
+    "net": -4347,
+    "net_pct_oi": -1.7,
+    "net_4_reports_ago": 7144,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 4606,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 3,
+    "min_156": -12063,
+    "max_156": 83168
+   },
+   "asset_managers": {
+    "net": -23517,
+    "net_pct_oi": -9.5,
+    "net_4_reports_ago": -57908,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -128544,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 78,
+    "min_156": -156307,
+    "max_156": 24646
+   },
+   "dealers": {
+    "net": 53120,
+    "net_pct_oi": 21.4,
+    "net_4_reports_ago": 70394,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 134633,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 60,
+    "min_156": -101508,
+    "max_156": 159992
+   }
+  },
+  "097741": {
+   "name": "JAPANESE YEN - CHICAGO MERCANTILE EXCHANGE",
+   "date": "2026-12-28",
+   "open_interest": 372280,
+   "reports": 158,
+   "leveraged_funds": {
+    "net": -40599,
+    "net_pct_oi": -10.9,
+    "net_4_reports_ago": -644,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -14161,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 58,
+    "min_156": -115400,
+    "max_156": 38497
+   },
+   "asset_managers": {
+    "net": -29329,
+    "net_pct_oi": -7.9,
+    "net_4_reports_ago": -28857,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 51634,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 31,
+    "min_156": -100036,
+    "max_156": 127275
+   },
+   "dealers": {
+    "net": 31437,
+    "net_pct_oi": 8.4,
+    "net_4_reports_ago": -18604,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -86702,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 67,
+    "min_156": -266914,
+    "max_156": 204466
+   }
+  },
+  "099741": {
+   "name": "EURO FX - CHICAGO MERCANTILE EXCHANGE",
+   "date": "2026-12-28",
+   "open_interest": 858051,
+   "reports": 158,
+   "leveraged_funds": {
+    "net": -84354,
+    "net_pct_oi": -9.8,
+    "net_4_reports_ago": -81580,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -39265,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 1,
+    "min_156": -84354,
+    "max_156": 56107
+   },
+   "asset_managers": {
+    "net": 238972,
+    "net_pct_oi": 27.9,
+    "net_4_reports_ago": 241488,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 220603,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 19,
+    "min_156": 144925,
+    "max_156": 413713
+   },
+   "dealers": {
+    "net": -183461,
+    "net_pct_oi": -21.4,
+    "net_4_reports_ago": -193115,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -212166,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 92,
+    "min_156": -530135,
+    "max_156": -109285
+   }
+  },
+  "1170E1": {
+   "name": "VIX FUTURES - CBOE FUTURES EXCHANGE",
+   "date": "2026-12-28",
+   "open_interest": 304165,
+   "reports": 158,
+   "leveraged_funds": {
+    "net": -9665,
+    "net_pct_oi": -3.2,
+    "net_4_reports_ago": -23489,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -7467,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 78,
+    "min_156": -105832,
+    "max_156": 10227
+   },
+   "asset_managers": {
+    "net": -2748,
+    "net_pct_oi": -0.9,
+    "net_4_reports_ago": 36855,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -66500,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 51,
+    "min_156": -80614,
+    "max_156": 56238
+   },
+   "dealers": {
+    "net": 13443,
+    "net_pct_oi": 4.4,
+    "net_4_reports_ago": -6814,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 69964,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 22,
+    "min_156": -27682,
+    "max_156": 90695
+   }
+  },
+  "133741": {
+   "name": "BITCOIN - CHICAGO MERCANTILE EXCHANGE",
+   "date": "2026-12-28",
+   "open_interest": 16404,
+   "reports": 158,
+   "leveraged_funds": {
+    "net": -4845,
+    "net_pct_oi": -29.5,
+    "net_4_reports_ago": -2688,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -6856,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 92,
+    "min_156": -23197,
+    "max_156": -868
+   },
+   "asset_managers": {
+    "net": 1238,
+    "net_pct_oi": 7.5,
+    "net_4_reports_ago": 1937,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 3586,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 2,
+    "min_156": 963,
+    "max_156": 19802
+   },
+   "dealers": {
+    "net": 4313,
+    "net_pct_oi": 26.3,
+    "net_4_reports_ago": 2536,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 2680,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 85,
+    "min_156": -3665,
+    "max_156": 11627
+   }
+  },
+  "134741": {
+   "name": "SOFR-3M - CHICAGO MERCANTILE EXCHANGE",
+   "date": "2026-12-28",
+   "open_interest": 12710885,
+   "reports": 158,
+   "leveraged_funds": {
+    "net": -1954962,
+    "net_pct_oi": -15.4,
+    "net_4_reports_ago": -2360060,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -2410343,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 20,
+    "min_156": -2943898,
+    "max_156": 1302567
+   },
+   "asset_managers": {
+    "net": 230290,
+    "net_pct_oi": 1.8,
+    "net_4_reports_ago": 214311,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -574587,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 63,
+    "min_156": -996547,
+    "max_156": 1140455
+   },
+   "dealers": {
+    "net": 1911401,
+    "net_pct_oi": 15.0,
+    "net_4_reports_ago": 2315157,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 2960531,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 81,
+    "min_156": -1118131,
+    "max_156": 3693025
+   }
+  },
+  "13874A": {
+   "name": "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE",
+   "date": "2026-12-28",
+   "open_interest": 1874501,
+   "reports": 158,
+   "leveraged_funds": {
+    "net": -435924,
+    "net_pct_oi": -23.3,
+    "net_4_reports_ago": -228878,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -372489,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 4,
+    "min_156": -515520,
+    "max_156": -158377
+   },
+   "asset_managers": {
+    "net": 939191,
+    "net_pct_oi": 50.1,
+    "net_4_reports_ago": 929881,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 904003,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 94,
+    "min_156": 811300,
+    "max_156": 1102458
+   },
+   "dealers": {
+    "net": -624134,
+    "net_pct_oi": -33.3,
+    "net_4_reports_ago": -840626,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -606988,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 60,
+    "min_156": -975338,
+    "max_156": -495521
+   }
+  },
+  "146021": {
+   "name": "ETHER CASH SETTLED - CHICAGO MERCANTILE EXCHANGE",
+   "date": "2026-12-28",
+   "open_interest": 19695,
+   "reports": 158,
+   "leveraged_funds": {
+    "net": -3721,
+    "net_pct_oi": -18.9,
+    "net_4_reports_ago": -836,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -8083,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 78,
+    "min_156": -21252,
+    "max_156": 81
+   },
+   "asset_managers": {
+    "net": -3299,
+    "net_pct_oi": -16.8,
+    "net_4_reports_ago": -3870,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -1197,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 3,
+    "min_156": -4470,
+    "max_156": 5780
+   },
+   "dealers": {
+    "net": 8757,
+    "net_pct_oi": 44.5,
+    "net_4_reports_ago": 7001,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 9885,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 99,
+    "min_156": -1295,
+    "max_156": 18276
+   }
+  },
+  "209742": {
+   "name": "NASDAQ MINI - CHICAGO MERCANTILE EXCHANGE",
+   "date": "2026-12-28",
+   "open_interest": 260119,
+   "reports": 158,
+   "leveraged_funds": {
+    "net": -9491,
+    "net_pct_oi": -3.6,
+    "net_4_reports_ago": -830,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -24723,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 83,
+    "min_156": -89125,
+    "max_156": 17619
+   },
+   "asset_managers": {
+    "net": 73766,
+    "net_pct_oi": 28.4,
+    "net_4_reports_ago": 81644,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 69744,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 68,
+    "min_156": 33676,
+    "max_156": 99783
+   },
+   "dealers": {
+    "net": -64580,
+    "net_pct_oi": -24.8,
+    "net_4_reports_ago": -89622,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -58242,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 40,
+    "min_156": -112529,
+    "max_156": 14344
+   }
+  },
+  "232741": {
+   "name": "AUSTRALIAN DOLLAR - CHICAGO MERCANTILE EXCHANGE",
+   "date": "2026-12-28",
+   "open_interest": 296003,
+   "reports": 158,
+   "leveraged_funds": {
+    "net": 22614,
+    "net_pct_oi": 7.6,
+    "net_4_reports_ago": 8728,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 60592,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 66,
+    "min_156": -44281,
+    "max_156": 70260
+   },
+   "asset_managers": {
+    "net": -83602,
+    "net_pct_oi": -28.2,
+    "net_4_reports_ago": -69971,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -73199,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 35,
+    "min_156": -182725,
+    "max_156": 47551
+   },
+   "dealers": {
+    "net": 69180,
+    "net_pct_oi": 23.4,
+    "net_4_reports_ago": 57414,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -8787,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 54,
+    "min_156": -135692,
+    "max_156": 141181
+   }
+  },
+  "239742": {
+   "name": "RUSSELL E-MINI - CHICAGO MERCANTILE EXCHANGE",
+   "date": "2026-12-28",
+   "open_interest": 384280,
+   "reports": 158,
+   "leveraged_funds": {
+    "net": -36821,
+    "net_pct_oi": -9.6,
+    "net_4_reports_ago": -30029,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": -114554,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 65,
+    "min_156": -117122,
+    "max_156": 18269
+   },
+   "asset_managers": {
+    "net": 23100,
+    "net_pct_oi": 6.0,
+    "net_4_reports_ago": 14542,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 39768,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 42,
+    "min_156": -16315,
+    "max_156": 176132
+   },
+   "dealers": {
+    "net": 19441,
+    "net_pct_oi": 5.1,
+    "net_4_reports_ago": 13379,
+    "date_4_reports_ago": "2026-12-08",
+    "net_end_sep_2026": 77691,
+    "date_end_sep_2026": "2026-09-29",
+    "rank_pct_156": 54,
+    "min_156": -150494,
+    "max_156": 97686
+   }
+  }
+ },
+ "ust_face": {
+  "contracts": [
+   "020601",
+   "020604",
+   "042601",
+   "043602",
+   "043607",
+   "044601"
+  ],
+  "latest": "2026-12-28",
+  "by_date": {
+   "2026-11-17": {
+    "leveraged_funds_net_bn": -864.3,
+    "asset_managers_net_bn": 1169.9,
+    "contracts": 6
+   },
+   "2026-11-24": {
+    "leveraged_funds_net_bn": -829.3,
+    "asset_managers_net_bn": 1155.1,
+    "contracts": 6
+   },
+   "2026-12-01": {
+    "leveraged_funds_net_bn": -836.2,
+    "asset_managers_net_bn": 1168.4,
+    "contracts": 6
+   },
+   "2026-12-08": {
+    "leveraged_funds_net_bn": -849.1,
+    "asset_managers_net_bn": 1160.0,
+    "contracts": 6
+   },
+   "2026-12-14": {
+    "leveraged_funds_net_bn": -864.1,
+    "asset_managers_net_bn": 1184.8,
+    "contracts": 6
+   },
+   "2026-12-16": {
+    "leveraged_funds_net_bn": -883.3,
+    "asset_managers_net_bn": 1202.8,
+    "contracts": 6
+   },
+   "2026-12-21": {
+    "leveraged_funds_net_bn": -884.9,
+    "asset_managers_net_bn": 1190.7,
+    "contracts": 6
+   },
+   "2026-12-28": {
+    "leveraged_funds_net_bn": -893.3,
+    "asset_managers_net_bn": 1201.3,
+    "contracts": 6
+   },
+   "2026-09-29": {
+    "leveraged_funds_net_bn": -774.3,
+    "asset_managers_net_bn": 1087.2,
+    "contracts": 6
+   },
+   "2026-06-30": {
+    "leveraged_funds_net_bn": -917.7,
+    "asset_managers_net_bn": 1156.2,
+    "contracts": 6
+   },
+   "2025-12-30": {
+    "leveraged_funds_net_bn": -1154.3,
+    "asset_managers_net_bn": 1253.3,
+    "contracts": 6
+   },
+   "2024-12-31": {
+    "leveraged_funds_net_bn": -1031.0,
+    "asset_managers_net_bn": 1062.1,
+    "contracts": 6
+   }
+  },
+  "most_short_3y": {
+   "date": "2024-11-12",
+   "bn": -1184.4
+  },
+  "least_short_3y": {
+   "date": "2024-03-26",
+   "bn": -684.0
+  },
+  "reports": 158,
+  "reports_as_short_or_shorter_than_latest": 112
+ },
+ "cot_report_dates_dec_2026": [
+  "2026-12-01",
+  "2026-12-08",
+  "2026-12-14",
+  "2026-12-16",
+  "2026-12-21",
+  "2026-12-28"
+ ],
+ "mof_weekly": {
+  "unit": "100 million yen",
+  "latest_week": "2026．12．13～12．19",
+  "latest": {
+   "res_ltd_net": -13617,
+   "res_eq_net": -127,
+   "nr_eq_net": 2488,
+   "nr_ltd_net": -1980,
+   "nr_std_net": 10318
+  },
+  "sums": {
+   "res_ltd_net": {
+    "2025": 120692,
+    "2026_to_date": -58049,
+    "weeks_from_2026-09-27": -16925,
+    "same_weeks_2025": -11320
+   },
+   "res_eq_net": {
+    "2025": 16020,
+    "2026_to_date": 47605,
+    "weeks_from_2026-09-27": 31088,
+    "same_weeks_2025": -27857
+   },
+   "nr_eq_net": {
+    "2025": 78499,
+    "2026_to_date": 89585,
+    "weeks_from_2026-09-27": 60462,
+    "same_weeks_2025": 75821
+   },
+   "nr_ltd_net": {
+    "2025": 145008,
+    "2026_to_date": 164326,
+    "weeks_from_2026-09-27": 95092,
+    "same_weeks_2025": 37200
+   },
+   "nr_std_net": {
+    "2025": 15769,
+    "2026_to_date": -219345,
+    "weeks_from_2026-09-27": -65639,
+    "same_weeks_2025": 8565
+   }
+  },
+  "weeks_2026": 50
+ },
+ "eia930": {
+  "unit": "TWh",
+  "years": {
+   "2024": 4196.0,
+   "2025": 4298.3,
+   "2026": 4411.5
+  },
+  "days": {
+   "2024": 366,
+   "2025": 365,
+   "2026": 365
+  },
+  "change_2026_vs_2025_pct": 2.6,
+  "peak_2026": [
+   15289291.58859,
+   "2026-07-02"
+  ],
+  "peak_2025": [
+   15349588.75,
+   "2025-07-29"
+  ],
+  "imputed_values_2026": 0
+ },
+ "wpsr": {
+  "unit": "thousand barrels",
+  "weeks": [
+   "11/20/26",
+   "11/27/26",
+   "12/04/26",
+   "12/11/26",
+   "12/18/26",
+   "12/25/26"
+  ],
+  "commercial_crude": [
+   418906,
+   422194,
+   424555,
+   422481,
+   423309,
+   428269
+  ],
+  "spr": [
+   273465,
+   270458,
+   267072,
+   263108,
+   259447,
+   255741
+  ],
+  "distillate": [
+   105616,
+   106809,
+   112703,
+   113340,
+   115001,
+   119384
+  ],
+  "gasoline": [
+   217682,
+   218820,
+   223235,
+   226344,
+   227221,
+   226758
+  ]
+ },
+ "portwatch": {
+  "chokepoint1": {
+   "name": "Suez Canal",
+   "dec2026": 44.1,
+   "dec2025": 40.7,
+   "feb2026": 41.4,
+   "dec2026_tankers": 13.7,
+   "dec2025_tankers": 15.8
+  },
+  "chokepoint11": {
+   "name": "Taiwan Strait",
+   "dec2026": 218.7,
+   "dec2025": 215.9,
+   "feb2026": 221.1,
+   "dec2026_tankers": 45.6,
+   "dec2025_tankers": 42.8
+  },
+  "chokepoint17": {
+   "name": "Bohai Strait",
+   "dec2026": 149.4,
+   "dec2025": 161.3,
+   "feb2026": 161.1,
+   "dec2026_tankers": 34.5,
+   "dec2025_tankers": 36.8
+  },
+  "chokepoint2": {
+   "name": "Panama Canal",
+   "dec2026": 28.3,
+   "dec2025": 32.0,
+   "feb2026": 32.4,
+   "dec2026_tankers": 12.3,
+   "dec2025_tankers": 13.1
+  },
+  "chokepoint4": {
+   "name": "Bab el-Mandeb Strait",
+   "dec2026": 27.9,
+   "dec2025": 31.9,
+   "feb2026": 36.8,
+   "dec2026_tankers": 8.0,
+   "dec2025_tankers": 11.3
+  },
+  "chokepoint5": {
+   "name": "Malacca Strait",
+   "dec2026": 218.4,
+   "dec2025": 242.2,
+   "feb2026": 238.5,
+   "dec2026_tankers": 73.1,
+   "dec2025_tankers": 86.8
+  },
+  "chokepoint6": {
+   "name": "Strait of Hormuz",
+   "dec2026": 3.0,
+   "dec2025": 54.8,
+   "feb2026": 78.2,
+   "dec2026_tankers": 0.8,
+   "dec2025_tankers": 30.1
+  },
+  "chokepoint7": {
+   "name": "Cape of Good Hope",
+   "dec2026": 70.0,
+   "dec2025": 83.9,
+   "feb2026": 87.0,
+   "dec2026_tankers": 15.4,
+   "dec2025_tankers": 15.8
+  }
+ },
+ "cfets": {
+  "days_2026": 242,
+  "end_2025": [
+   "2025-12-31",
+   7.0288
+  ],
+  "end_2026": 6.6988,
+  "change_pct": -4.69,
+  "strongest_2026": [
+   "2026-12-31",
+   6.6988
+  ],
+  "weakest_2026": [
+   "2026-01-05",
+   7.023
+  ]
+ },
+ "h41": {
+  "week_ended": "Dec 30, 2026",
+  "fima_repo_week_avg_mn": "0",
+  "fima_repo_wednesday_mn": "0",
+  "swap_lines_week_avg_mn": "347"
+ },
+ "cbc": {
+  "2026 Q2": -44.46,
+  "2026 Q1": -125.93,
+  "2025 Q4": -68.48,
+  "2025 Q3": 12.87
+ },
+ "jmic": {
+  "annex": {
+   "Cargo vessels, Strait of Hormuz total": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "Cargo vessels, Bab el-Mandeb total": [
+    18,
+    12,
+    21,
+    12,
+    20,
+    15,
+    15
+   ],
+   "Tankers (all types), Strait of Hormuz total": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "Tankers (all types), Bab el-Mandeb total": [
+    4,
+    10,
+    7,
+    5,
+    13,
+    9,
+    8
+   ]
+  },
+  "bam_27_30": 97,
+  "facilitated_vs_baseline_pct": -71.6
+ },
+ "opec": {
+  "nov26_tbd": {
+   "Algeria": 1003,
+   "Congo": 268,
+   "Equatorial Guinea": 51,
+   "Gabon": 222,
+   "IR Iran": 1869,
+   "Iraq": 4638,
+   "Kuwait": 2061,
+   "Libya": 1308,
+   "Nigeria": 1565,
+   "Saudi Arabia": 9502,
+   "UAE": 4029,
+   "Venezuela": 1148,
+   "Total OPEC": 27663,
+   "Azerbaijan": 452,
+   "Bahrain": 161,
+   "Brunei": 88,
+   "Kazakhstan": 1768,
+   "Malaysia": 306,
+   "Mexico": 1435,
+   "Oman": 933,
+   "Russia": 8488,
+   "Sudan": 21,
+   "South Sudan": 135,
+   "Total Non-OPEC DoC": 13787,
+   "Total DoC": 41450
+  },
+  "demand_doc_crude_2027_mbd": 43.9
+ },
+ "aramco": {
+  "asia_jan2027": [
+   "- 6.35",
+   "- 7.50",
+   "- 8.00",
+   "- 9.00",
+   "- 10.35"
+  ],
+  "asia_dec2026": [
+   "-5.35",
+   "-6.50",
+   "-7.00",
+   "-8.00",
+   "-9.35"
+  ],
+  "asia_change": [
+   -1.0,
+   -1.0,
+   -1.0,
+   -1.0,
+   -1.0
+  ]
+ },
+ "mops": {
+  "six_firms_nov2026_bn": 2530.01,
+  "six_firms_nov2025_bn": 1520.45
+ },
+ "cifer": {
+  "counts": {
+   "有效 (valid)": 702,
+   "暂停进口 (import suspended)": 41,
+   "注销 (cancelled)": 1,
+   "All": 744
+  },
+  "valid_expiry_years": [
+   "40",
+   "27",
+   "132",
+   "390",
+   "113",
+   "702"
+  ]
+ },
+ "fred": {
+  "CHNTOT": {
+   "date": "2026-11-01",
+   "value": 101.9,
+   "year_before": 97.1,
+   "change_pct": 4.9
+  },
+  "DRSDCILM": {
+   "date": "2026-10-01",
+   "value": -11.7,
+   "year_before": 11.5,
+   "change_pct": -201.7
+  },
+  "DRTSCILM": {
+   "date": "2026-10-01",
+   "value": 1.7,
+   "year_before": 6.5,
+   "change_pct": -73.8
+  },
+  "DRTSCIS": {
+   "date": "2026-10-01",
+   "value": 5.1,
+   "year_before": 8.3,
+   "change_pct": -38.6
+  },
+  "DRTSCLCC": {
+   "date": "2026-10-01",
+   "value": 4.0,
+   "year_before": 4.2,
+   "change_pct": -4.8
+  },
+  "H41RESPPALGTRFXAWNWW": {
+   "date": "2026-12-30",
+   "value": 0.0,
+   "year_before": null,
+   "change_pct": null
+  },
+  "IR": {
+   "date": "2026-11-01",
+   "value": 154.9,
+   "year_before": 141.2,
+   "change_pct": 9.7
+  },
+  "IREXFDFLS": {
+   "date": "2026-11-01",
+   "value": 118.1,
+   "year_before": 110.3,
+   "change_pct": 7.1
+  }
+ }
+}

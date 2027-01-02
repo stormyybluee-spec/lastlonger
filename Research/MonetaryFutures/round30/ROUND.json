@@ -1,0 +1,75 @@
+{
+ "round": 30,
+ "request": "REQ-019",
+ "started": "2026-12-24T07:04:58Z",
+ "ended": "2026-12-24T07:58:16Z",
+ "gate": "required",
+ "search_budget": 30,
+ "local_languages": [],
+ "resolution_pass": "24 December 2026: tools/early_yes.py read 88 open predictions (7 new this round), 41 with keyword leads. The top lead of each was read: none settles a prediction before its date. The leads point to older files or to this round's own lanes, and the Fed's rise of 10 December does not settle P24-10, which is about the January 2027 meeting. P21-05 stays settled NO and is held to 31 January 2027 by R-EARLY-SCORE. The 15 items due 31 December are scored on 1 January (P20-20 still needs the IEA row read in the owner's browser).",
+ "waivers": [],
+ "disagree_none_found": "Only one market-priced event this round: P30-01 (Kalshi KXCRYPTOSTRUCTURE-27JAN-28, mid 18.5, Desk 8, why_differ written). The shorter Kalshi windows (1 April, 1 July and 1 October 2027) are the same question and are not counted again. The 2026 law markets (Kalshi 0.2, Polymarket 0.25) agree with the Desk within 1 point. No market was found for P30-02 to P30-07, so no second reasoned gap exists.",
+ "measured": {
+  "at": "2026-12-24T07:58:16Z",
+  "window": [
+   "2026-12-24T07:04:58Z",
+   "2026-12-24T07:58:16Z"
+  ],
+  "searches": 17,
+  "operators": 11,
+  "disconfirming": 3,
+  "non_english": 0,
+  "primary": 13,
+  "reached": 15,
+  "helpers": [],
+  "effort": [
+   {
+    "main": {
+     "steps": 124,
+     "out": 290360,
+     "thinking": 174333,
+     "in": 250,
+     "read": 30644306,
+     "w1h": 616437,
+     "w5m": 0,
+     "think_ms": 1525766,
+     "units": 843428,
+     "by_effort": {
+      "max": 124
+     },
+     "model": "A"
+    },
+    "helpers": {
+     "units": 0,
+     "agents": 0,
+     "by_effort": {}
+    },
+    "usd": {
+     "main": 16.9,
+     "helpers_upper_bound": 0.0
+    },
+    "shares_pct": {
+     "writing": 34,
+     "re_reading": 36,
+     "cache_writes_1h": 29,
+     "cache_writes_5m": 0,
+     "fresh_input": 0
+    }
+   }
+  ],
+  "effort_lines": [
+   "Effort: main loop max on 124 steps (thinking 12.3 s a step, 60% of 0.29M written tokens were thinking), no helpers. Token cost about 17 dollars at the main model's list rate: writing 34%, re-reading the conversation 36%, cache writes 29%."
+  ]
+ },
+ "gate_result": {
+  "at": "2026-12-24T07:58:16Z",
+  "mode": "required",
+  "passed": 19,
+  "failed": [],
+  "waived": [],
+  "not_applicable": [
+   "searches.languages",
+   "helpers.checker-seats"
+  ]
+ }
+}

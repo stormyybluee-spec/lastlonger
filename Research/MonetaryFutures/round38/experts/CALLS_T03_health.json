@@ -1,0 +1,303 @@
+{
+ "theme": 3,
+ "calls": [
+  {
+   "id": "P38-301",
+   "slot": 1,
+   "kind": "waypoint",
+   "event": "On 31 March 2027, the GLOBE Model, the Medicare Part B drug payment rule that CMS finalized on 30 September 2026 (Federal Register document 2026-20281), is still in force, with no court order vacating, staying or enjoining it and no CMS notice withdrawing it or moving its start.",
+   "resolution_rule": "Sources: the docket of PhRMA v. Kennedy in the US District Court for the District of Columbia, the Federal Register and the CMS GLOBE Model page. YES if on 31 March 2027 the GLOBE Model final rule is in effect. NO if on 31 March 2027 any court order in effect vacates, sets aside, stays or enjoins the rule or its international benchmark rebate method, in whole or for the plaintiffs' members, or if CMS has withdrawn or suspended the model or moved its start to a date after 31 March 2027. A ruling that upholds the rule, or no ruling yet, counts as YES. An appeal does not change the answer unless a court order of the kinds above is in effect on 31 March 2027.",
+   "resolution_source_url": "https://www.federalregister.gov/documents/2026/10/02/2026-20281/global-benchmark-for-efficient-drug-pricing-globe-model",
+   "date": "2027-03-31",
+   "driver": "decider",
+   "ladder_rung": "Ladder 1, rung 3: a rule as the stick behind the deals",
+   "calendar": [
+    "2027-01-01 the GLOBE Model starts",
+    "2027-03-01 the ruling date the parties asked for in PhRMA v. Kennedy",
+    "2027-03-19 federal funding runs out unless extended",
+    "2027-04-01 GLOBE savings may reach patients"
+   ],
+   "base_rate": "Of the 2 earlier mandatory Medicare drug payment models the Desk recalls (2016 and 2020), 0 took effect, but GLOBE already started on 1 January 2027 after full notice and comment, and the Desk judges that a district court sets aside an industry-challenged CMS payment rule in about 2 of 5 cases it decides.",
+   "chain": [],
+   "chain_product": null,
+   "ending": "",
+   "original": null
+  },
+  {
+   "id": "P38-302",
+   "slot": 2,
+   "kind": "h6",
+   "event": "The CMS fact sheet on the 2028 Medicare Advantage and Part D Rate Announcement, published by 30 April 2027, gives an overall expected average change in payments to Medicare Advantage plans, without risk score trend, of more than 2.48%, the figure for 2027.",
+   "resolution_rule": "Source: the CMS newsroom fact sheet on the 2028 Medicare Advantage and Part D Rate Announcement, or the Rate Announcement itself. Use the overall expected average change in the Rate Announcement column, the measure that was 2.48% for 2027 in the fact sheet of 6 April 2026, which leaves out risk score trend. YES if that figure is greater than 2.48%. NO if it is 2.48% or lower, or if no 2028 Rate Announcement is published by 30 April 2027. If CMS gives only a figure that includes risk score trend, subtract the risk score trend that CMS states.",
+   "resolution_source_url": "https://www.cms.gov/newsroom",
+   "date": "2027-04-30",
+   "driver": "decider",
+   "ladder_rung": "",
+   "calendar": [
+    "2027-02-01 about this date, CMS publishes the 2028 Advance Notice (the 2027 one came on 26 January 2026)",
+    "2027-04-05 the Rate Announcement is due by the first Monday in April (Desk memory of the law)",
+    "2027-04-30 end of the window"
+   ],
+   "base_rate": "The final overall change was more than 2.48% in 3 of the last 4 years (3.32%, 3.70% and 5.06% for 2024 to 2026, Desk memory) and equal to 2.48% in 2027 (CMS), and the final was at or above the advance notice in 4 of 4 years.",
+   "chain": [],
+   "chain_product": null,
+   "ending": "",
+   "original": null
+  },
+  {
+   "id": "P38-303",
+   "slot": 3,
+   "kind": "h6",
+   "event": "A WHO Disease Outbreak News item, a WHO situation report or an ECDC update dated on or before 30 June 2027 reports more than 22,000 cumulative confirmed cases in the Democratic Republic of the Congo for the Bundibugyo Ebola outbreak declared on 15 May 2026.",
+   "resolution_rule": "Sources: WHO Disease Outbreak News and WHO situation reports on this outbreak, and ECDC updates on event 2026-EIP-00026. YES if any such report dated on or before 30 June 2027 gives a cumulative count of confirmed cases in the DRC for this outbreak greater than 22,000. Probable and suspected cases do not count, and cases in other countries do not count. NO if no such report dated on or before 30 June 2027 gives a count greater than 22,000. If WHO and ECDC differ, one report with a count greater than 22,000 is enough. This builds on the Desk's registered question P24A-06 with a later date and a higher count.",
+   "resolution_source_url": "https://www.who.int/emergencies/disease-outbreak-news",
+   "date": "2027-06-30",
+   "driver": "crowd",
+   "ladder_rung": "",
+   "calendar": [
+    "2027-02-18 about this date, the WHO emergency committee meets again, three months after 18 November 2026 (Desk judgment)",
+    "2027-03-31 the Desk's registered question P24A-06 falls due",
+    "2027-06-30 end of the window"
+   ],
+   "base_rate": "Confirmed cases rose by 472 and then 436 in the two weeks to 15 December 2026 (ECDC), and in the 2 earlier Ebola outbreaks with more than 1,000 cases weekly cases stayed near their peak for months before they fell (Desk memory).",
+   "chain": [],
+   "chain_product": null,
+   "ending": "",
+   "original": null
+  },
+  {
+   "id": "P38-304",
+   "slot": 4,
+   "kind": "twist",
+   "event": "No final or interim final rule that adopts the GUARD Model (proposed by CMS in the Federal Register on 23 December 2025), or any other mandatory Medicare Part D model that sets drug maker rebates against international prices, is published in the Federal Register between 1 January 2027 and 31 December 2027.",
+   "resolution_rule": "Sources: a Federal Register search for 'GUARD Model' and 'Guarding U.S. Medicare Against Rising Drug Costs', and the CMS GUARD Model page. YES if no such final or interim final rule is published in the Federal Register from 1 January 2027 to 31 December 2027. NO if one is published in that window, whatever start date it sets. A notice that only reopens or extends comments, or a withdrawal of the proposal, counts as YES.",
+   "resolution_source_url": "https://www.cms.gov/priorities/innovation/innovation-models/guard",
+   "date": "2027-12-31",
+   "driver": "decider",
+   "ladder_rung": "Ladder 1, rung 4: a second rule, for Part D",
+   "calendar": [
+    "2027-03-01 the ruling date asked for in the GLOBE case",
+    "2027-04-05 Medicare Advantage and Part D rates for 2028 (Desk memory of the statutory date)",
+    "2027-06-07 Part D bids for 2028 due on the first Monday in June (Desk memory)",
+    "2027-09-30 PDUFA VII and the fiscal year end",
+    "2027-12-31 end of the window"
+   ],
+   "base_rate": "Of 5 CMS Innovation Center mandatory models the Desk recalls being proposed since 2019, 5 were finalized within about 15 months, but of 3 mandatory drug payment models (2016, 2020 and GLOBE) only 1 reached its start (Desk memory), and GUARD is already 12 months past its proposal without a final rule.",
+   "chain": [
+    {
+     "link": "The large Part D drug makers keep their price deals in force through 2027, with no public break by a top seller",
+     "p": 85
+    },
+    {
+     "link": "Given that, CMS waits for the GLOBE case (ruling asked by 1 March 2027, an appeal likely) before it finalizes a second rule on weaker legal ground",
+     "p": 75
+    },
+    {
+     "link": "Given both, no fast court win and no new fight (a firm walking away, a clash with Congress) pushes CMS to finalize GUARD by December 2027",
+     "p": 90
+    }
+   ],
+   "chain_product": 57.4,
+   "ending": "",
+   "original": {
+    "x_hits": 3,
+    "months": "2026-11 (2) and 2026-12 (1), all three about trade tariff terms, none about drug pricing or GUARD",
+    "records": [
+     "t03_cms_guard_model_page.md",
+     "t03_cms_globe_final_2026-09-30.md",
+     "t03_dlapiper_globe_2026-12-04.md",
+     "t03_wh_pharma_232_proclamation_2026-04-02.md",
+     "t03_search_mfn_deals_2025-2026.md"
+    ],
+    "gap_claim": "In the Desk's judgment, drug pricing lawyers and analysts would put a GUARD final rule in 2027 at about 55 to 60 in 100, because it was proposed with a 1 January 2027 start and its twin GLOBE was finalized. This call puts a final rule at 30 (70 for none), a gap of 25 to 30 points. The reason: deal firms pay a zero duty until 20 January 2029 and get GENEROUS waivers from GLOBE, so GUARD adds little leverage, and the open GLOBE lawsuit gives CMS a reason to wait. No market and no published consensus number was read."
+   }
+  },
+  {
+   "id": "P38-305",
+   "slot": 5,
+   "kind": "ending",
+   "event": "Ending A, must-pass only: by 31 December 2027, a law signed on or before 30 September 2027 has renewed or extended the FDA's prescription drug user fee authority (PDUFA) so that it does not lapse on 1 October 2027, and no law signed between 3 January and 31 December 2027 raises ACA premium tax credits beyond the 2026 schedule or writes most favored nation drug pricing into statute.",
+   "resolution_rule": "Sources: congress.gov (laws of the 120th Congress) and the FDA's PDUFA pages. Fact 1 is YES if a law signed on or before 30 September 2027 renews PDUFA for fiscal year 2028 or later, or extends the current authority past 30 September 2027 (a stopgap funding law counts). Fact 2 is YES if a law signed from 3 January to 31 December 2027 (a) raises the ACA premium tax credit for any plan year beyond the schedule in force for 2026, or (b) requires prices of prescription drugs in Medicare, Medicaid or private insurance to be set by reference to prices in other countries. Ending A is YES if Fact 1 is YES and Fact 2 is NO, and NO otherwise. Exactly one of P38-305 (A), P38-306 (B) and P38-307 (C) is YES.",
+   "resolution_source_url": "https://www.congress.gov/",
+   "date": "2027-12-31",
+   "driver": "decider",
+   "ladder_rung": "Ladder 1, rungs 1 to 3 hold and rung 6 is not reached",
+   "calendar": [
+    "2027-01-03 the new Congress with Democratic majorities meets",
+    "2027-03-19 federal funding runs out unless extended",
+    "2027-09-30 PDUFA VII ends and the fiscal year ends",
+    "2027-12-31 end of the window"
+   ],
+   "base_rate": "5 of 5 PDUFA renewals since 2002 were signed before the old law ran out (Desk memory), and 2 of 6 first years of divided government since 1997 passed a major new health financing law, none of them restoring a subsidy the President opposed (Desk memory).",
+   "chain": [],
+   "chain_product": null,
+   "ending": "A",
+   "original": null
+  },
+  {
+   "id": "P38-306",
+   "slot": 6,
+   "kind": "ending",
+   "event": "Ending B, big bargain: by 31 December 2027, a law signed on or before 30 September 2027 has renewed or extended PDUFA so that it does not lapse on 1 October 2027, and a law signed between 3 January and 31 December 2027 raises ACA premium tax credits beyond the 2026 schedule or writes most favored nation drug pricing into statute.",
+   "resolution_rule": "Sources and facts as in P38-305. Ending B is YES if Fact 1 is YES and Fact 2 is YES, and NO otherwise. Exactly one of P38-305 (A), P38-306 (B) and P38-307 (C) is YES.",
+   "resolution_source_url": "https://www.congress.gov/",
+   "date": "2027-12-31",
+   "driver": "decider",
+   "ladder_rung": "Ladder 1, rung 6 (law) or Ladder 2, the reversal rung",
+   "calendar": [
+    "2027-03-19 federal funding runs out unless extended",
+    "2027-06-30 six months in, the point by which a bipartisan Senate bill would be a signpost",
+    "2027-09-30 PDUFA VII ends and the fiscal year ends",
+    "2027-12-31 end of the window"
+   ],
+   "base_rate": "2 of 6 first years of divided government since 1997 passed a major new health financing law (1997 and 2015, Desk memory), but none restored a subsidy the President opposed, and most favored nation drug pricing has never been written into US law.",
+   "chain": [],
+   "chain_product": null,
+   "ending": "B",
+   "original": null
+  },
+  {
+   "id": "P38-307",
+   "slot": 7,
+   "kind": "ending",
+   "event": "Ending C, breakdown: no law signed on or before 30 September 2027 renews or extends the FDA's prescription drug user fee authority (PDUFA), so the authority lapses on 1 October 2027.",
+   "resolution_rule": "Sources and facts as in P38-305. Ending C is YES if Fact 1 is NO, whatever Fact 2 is, and NO otherwise. A law signed on 1 October 2027 or later that restores the authority does not change the answer. Exactly one of P38-305 (A), P38-306 (B) and P38-307 (C) is YES.",
+   "resolution_source_url": "https://www.congress.gov/",
+   "date": "2027-12-31",
+   "driver": "decider",
+   "ladder_rung": "",
+   "calendar": [
+    "2027-07-31 the Desk's signpost date for a user fee bill out of committee (judgment)",
+    "2027-09-30 PDUFA VII ends and the fiscal year ends",
+    "2027-10-01 first day without user fee authority if no law is signed",
+    "2027-12-31 end of the window"
+   ],
+   "base_rate": "0 of 5 PDUFA renewals since 2002 came after the deadline (Desk memory), the 2022 one only inside a stopgap bill (search title), and 2 of the 14 fiscal years that began from October 2013 to October 2026 began in a shutdown (October 2013 and October 2025, Desk memory).",
+   "chain": [],
+   "chain_product": null,
+   "ending": "C",
+   "original": null
+  }
+ ],
+ "records": [
+  {
+   "file": "t03_cms_globe_final_2026-09-30.md",
+   "origin": "CMS press release on the final GLOBE Model, 30 September 2026",
+   "url": "https://www.cms.gov/newsroom/press-releases/cms-finalizes-new-mandatory-drug-payment-model-deliver-lower-drug-prices-beneficiaries-original",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t03_cms_guard_model_page.md",
+   "origin": "CMS Innovation Center GUARD Model page, last changed 29 December 2025",
+   "url": "https://www.cms.gov/priorities/innovation/innovation-models/guard",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t03_wh_pharma_232_proclamation_2026-04-02.md",
+   "origin": "White House, Proclamation 11020 on pharmaceutical imports, 2 April 2026",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/04/adjusting-imports-of-pharmaceuticals-and-pharmaceutical-ingredients-into-the-united-states/",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t03_kff_work_req_delay_2026-12-11.md",
+   "origin": "KFF Quick Insight on states delaying Medicaid work rules, 11 December 2026",
+   "url": "https://www.kff.org/quick-insights/31-states-have-elected-to-delay-enforcing-medicaid-work-requirements-until-june-30-2027/",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t03_cms_oep2026_total_2026-03-27.md",
+   "origin": "CMS press release on 2026 marketplace enrollment, 27 March 2026",
+   "url": "https://www.cms.gov/newsroom/press-releases/exchange-coverage-remains-near-record-high-23-1-million-enroll-2026-reflecting-continued-strength",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t03_cms_ma_rate_2027_2026-04-06.md",
+   "origin": "CMS fact sheet, 2027 Medicare Advantage and Part D Rate Announcement, 6 April 2026",
+   "url": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-advantage-part-d-rate-announcement",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t03_fda_pdufa8_page_2026-08-13.md",
+   "origin": "FDA PDUFA VIII page, content current as of 13 August 2026",
+   "url": "https://www.fda.gov/industry/prescription-drug-user-fee-amendments/pdufa-viii-fiscal-years-2028-2032",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t03_biopharmadive_fda_acting_2026-12-01.md",
+   "origin": "BioPharma Dive on the acting FDA commissioner, 1 December 2026",
+   "url": "https://biopharmadive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/875969",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t03_ecdc_ebola_update_2026-12-17.md",
+   "origin": "ECDC weekly update on the Ebola outbreak in the DRC, 17 December 2026 (the ECDC overview page was refused by the fetch tool)",
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t03_nprillinois_oep2027_2026-12-23.md",
+   "origin": "NPR Illinois on 2027 marketplace sign-ups, 23 December 2026",
+   "url": "https://www.nprillinois.org/2026-12-23/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t03_dlapiper_globe_2026-12-04.md",
+   "origin": "DLA Piper note on the final GLOBE rule, 4 December 2026",
+   "url": "https://www.dlapiper.com/en/insights/publications/2026/12/globe-finalized-key-considerations",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t03_search_ira_negotiation_rule_2026.md",
+   "origin": "search result titles on the Medicare drug price negotiation rule, 2026",
+   "url": "https://www.cms.gov/newsroom/press-releases/cms-proposed-rule-locks-lower-prices-fosters-innovation-medicare-drug-price-negotiation-program",
+   "read": "2027-01-02",
+   "how": "search titles"
+  },
+  {
+   "file": "t03_search_mfn_deals_2025-2026.md",
+   "origin": "search result titles on the price deals, December 2025 to August 2026",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/08/fact-sheet-president-donald-j-trump-announces-deal-with-nine-additional-pharmaceutical-manufacturers-to-lower-drug-prices-for-americans/",
+   "read": "2027-01-02",
+   "how": "search titles"
+  },
+  {
+   "file": "t03_search_pdufa_history.md",
+   "origin": "search result titles on past user fee renewals",
+   "url": "https://www.akingump.com/en/insights/alerts/as-skinny-fda-user-fee-reauthorizations-cross-finish-line-congress-prepares-to-revisit-fda-policy-riders-in-lame-duck-session",
+   "read": "2027-01-02",
+   "how": "search titles"
+  },
+  {
+   "file": "t03_search_ma_rate_history.md",
+   "origin": "search result titles on the 2026 MA rate notice",
+   "url": "https://www.cms.gov/newsroom/fact-sheets/2026-medicare-advantage-part-d-rate-announcement",
+   "read": "2027-01-02",
+   "how": "search titles"
+  },
+  {
+   "file": "t03_search_globe_litigation_2026.md",
+   "origin": "search result titles on the GLOBE lawsuits",
+   "url": "https://www.uschamber.com/cases/administrative-law-and-government-litigation/phrma-v-kennedy",
+   "read": "2027-01-02",
+   "how": "search titles"
+  },
+  {
+   "file": "t13_senate_approps_further_cr_2027.md",
+   "origin": "Senate Appropriations summary of the stopgap funding law to 19 March 2027, a record saved by the T13 expert and reused here",
+   "url": "https://www.appropriations.senate.gov/imo/media/doc/further_continuing_appropriations_act_2027_section_by_section.pdf",
+   "read": "2027-01-02",
+   "how": "reader"
+  }
+ ]
+}

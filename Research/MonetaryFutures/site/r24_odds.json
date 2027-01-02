@@ -1,0 +1,100 @@
+{
+ "R24-4": {
+  "likely": 75,
+  "headline": "About 3 in 4: of the 78 claims checked, about a quarter held in full and about a third in part. These counts describe the claims checked, not a score of any leader.",
+  "up": [
+   "A second reviewer regrades a sample and gets similar shares",
+   "Later official data confirm the grades",
+   "Original-language transcripts match the interpreted English"
+  ],
+  "down": [
+   "New data overturn several grades",
+   "Original-language checks find interpreter slips behind some contradicted claims"
+  ],
+  "watch": "Later data releases that settle the claims marked not found"
+ },
+ "R24-6": {
+  "likely": 70,
+  "headline": "About 7 in 10: the US blockade of Iran's ports holds, far fewer ships cross Hormuz, and attacks on Gulf energy sites continue.",
+  "up": [
+   "UK maritime counts stay far below pre-war traffic",
+   "More attacks on Gulf energy sites",
+   "No US announcement ending the blockade (P24-03, Desk 15 that it ends by 31 March 2027)"
+  ],
+  "down": [
+   "The US announces the end of the blockade",
+   "Ship traffic through Hormuz returns toward normal",
+   "A US and Iran deal through Qatar"
+  ],
+  "watch": "31 March 2027 for the end of the blockade (P24-03)"
+ },
+ "R24-7": {
+  "likely": 70,
+  "headline": "About 7 in 10: Israel has a new minority government, Venezuela's oil flows to the US under licence, and the Caucasus corridor text promises best efforts only.",
+  "up": [
+   "The published corridor text matches the reports",
+   "US licences for Venezuela's state oil firm are renewed",
+   "Official export data confirm Venezuela's November figure"
+  ],
+  "down": [
+   "Official data put Venezuela's November exports far from the reported figure",
+   "The signed corridor text turns out to include binding money or freight commitments"
+  ],
+  "watch": "30 June 2027 for a US certification on Turkiye's S-400 (P24-04, Desk 25)"
+ },
+ "R24-19": {
+  "likely": 65,
+  "headline": "About 2 in 3: energy is what countries compete for, and the dollar is still what they settle in. Miami showed no step toward energy as money.",
+  "up": [
+   "Foreign official holdings of US Treasuries keep rising in monthly TIC data",
+   "No G20 or G7 text in 2027 mentions settling energy in other currencies",
+   "AI bond sales stay high in 2027"
+  ],
+  "down": [
+   "A summit text on settling energy trade in other currencies",
+   "Foreign official holders sell US bonds for several months",
+   "Energy producers price exports in another currency at scale"
+  ],
+  "watch": "Monthly TIC data and the texts of the UK's G20 year in 2027"
+ },
+ "R24-14": {
+  "likely": 70,
+  "headline": "About 7 in 10: both sides say the truce will be extended, but no new end date was found, and several claims from the dinner are not confirmed.",
+  "up": [
+   "A dated extension is published by 11 January 2027 (P24-09, Desk 50)",
+   "The truce is rolled before 11 January (P23-07, Desk 80)",
+   "China's soybean buying stays on track for its yearly pledge"
+  ],
+  "down": [
+   "The truce lapses on 10 January 2027",
+   "New tariffs or export controls from either side before that date"
+  ],
+  "watch": "10 January 2027, when the truce ends (P23-07 and P24-09)"
+ },
+ "R24-15": {
+  "likely": 60,
+  "headline": "About 6 in 10: higher oil both hurts and helps Malaysia's budget. The subsidy bill rises, and so does the Petronas dividend.",
+  "up": [
+   "The 2026 budget outturn shows both a larger subsidy bill and a larger dividend",
+   "An official estimate of the net effect of oil prices on the budget"
+  ],
+  "down": [
+   "An official estimate shows one side clearly outweighs the other",
+   "Petronas cuts its dividend despite high prices"
+  ],
+  "watch": "Petronas's 2027 dividend (P29-08, Desk 60)"
+ },
+ "R24-18": {
+  "likely": 75,
+  "headline": "About 3 in 4: the next three months turn on a few dated tests: the US and China truce, oil, the Fed and US tariffs.",
+  "up": [
+   "The truce date, the Fed meeting and the tariff hearings all fall on schedule",
+   "Brent and US gasoline move as the predictions expect (P24-07, P24-08)"
+  ],
+  "down": [
+   "An event outside the list, such as a market break, sets the agenda instead",
+   "Key dates move, such as the tariff hearings"
+  ],
+  "watch": "10 January (truce), 15 January (Brent), 21 January (Bank Negara) and 27 January 2027 (Fed)"
+ }
+}

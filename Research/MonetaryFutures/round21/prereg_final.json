@@ -1,0 +1,90 @@
+[
+ {
+  "id": "P21-01",
+  "event": "BLS revised Q3 2026 nonfarm business labor share, due 2026-12-08, is 53.0% or lower",
+  "date": "2026-12-08",
+  "desk": 55,
+  "market": null,
+  "market_source": "none found (R21B)",
+  "resolution_rule": "Use the Q3 2026 labor share level printed in the text of the BLS Productivity and Costs release of 2026-12-08, to one decimal. YES if 53.0 or lower (53.0 counts as YES). If the release does not print the level, void. If not published by 2026-12-08, the question stays open for 60 more days. A release in that window settles it. After that, void. Known on 2026-12-01: the preliminary value was 53.0, exactly on the line. The desk did not use BEA's second estimate of Q3 output, which feeds the revision.",
+  "lane": "R21B",
+  "status": "open"
+ },
+ {
+  "id": "P21-02",
+  "event": "BLS first estimate of the Q4 2026 nonfarm business labor share, due 2027-02-04, is below 53.5%",
+  "date": "2027-02-28",
+  "desk": 80,
+  "market": null,
+  "market_source": "none found (R21B)",
+  "resolution_rule": "Use the first BLS Productivity and Costs release with Q4 2026 (scheduled 2027-02-04), not the revised release of 2027-03-04. YES if the printed level is below 53.5, to one decimal. Exactly 53.5 is NO. If the release does not print the level, void. If not published by 2027-02-28, the question stays open for 60 more days. A release in that window settles it. After that, void. Known on 2026-12-01: Q3 2026 was 53.0 (preliminary) and revised Q2 2026 about 53.4.",
+  "lane": "R21B",
+  "status": "open"
+ },
+ {
+  "id": "P21-03",
+  "event": "US corporate profits (BEA's standard measure, including profits earned abroad) are 14.5% of GDP or more in Q4 2026",
+  "date": "2027-03-31",
+  "desk": 60,
+  "market": null,
+  "market_source": "none found (R21B)",
+  "resolution_rule": "Use the first BEA release with Q4 2026 profits (the second GDP estimate, expected late February 2027). Divide corporate profits with inventory valuation and capital consumption adjustments (FRED CPROFIT) by nominal GDP for Q4 2026, both from that release. YES if the ratio is 14.45% or more, which prints as 14.5 or higher to one decimal. If not published by 2027-03-31, the question stays open for 60 more days. A release in that window settles it. After that, void. Known on 2026-12-01: 14.46% in Q2 2026 and 14.87% in Q3 2026.",
+  "lane": "R21B",
+  "status": "open"
+ },
+ {
+  "id": "P21-04",
+  "event": "Financial companies earn less than 24.0% of US domestic corporate profits in Q4 2026",
+  "date": "2027-03-31",
+  "desk": 70,
+  "market": null,
+  "market_source": "none found (R21B)",
+  "resolution_rule": "Same BEA release as P21-03. Divide the domestic financial industries line by the total domestic industries line, both with inventory valuation and capital consumption adjustments (BEA Table 6.16D, FRED A587RC1Q027SBEA over A445RC1Q027SBEA). YES if the ratio is below 23.95%, which prints as 23.9 or lower. 24.0 is NO. Late rule as P21-03. Known on 2026-12-01: 25.2% in Q4 2025, 24.1% in Q1 2026, 23.7% in Q2 and 22.8% in Q3.",
+  "lane": "R21B",
+  "status": "open"
+ },
+ {
+  "id": "P21-05",
+  "event": "The top 1% share of US corporate equities and mutual fund shares held directly by households (outside retirement accounts) is 51.0% or higher in 2026:Q3",
+  "date": "2027-01-31",
+  "desk": 50,
+  "market": null,
+  "market_source": "none found (R21B)",
+  "resolution_rule": "Federal Reserve Distributional Financial Accounts, file dfa-networth-shares.csv, series Corporate equities and mutual fund shares, which leaves out holdings in defined contribution retirement accounts. Add the TopPt1 and RemainingTop1 shares for 2026:Q3 in the first file that contains 2026:Q3, whatever later files say and whatever happens to 2026:Q2. YES if the sum is 50.95 or more, which prints as 51.0 or higher. If not published by 2027-01-31, the question stays open for 60 more days. A release in that window settles it. After that, void. Known on 2026-12-01: 50.6 in 2025:Q4 and 50.9 in 2026:Q2. The desk did not use the stock market's change over Q3 2026, which drives most of the move.",
+  "lane": "R21B",
+  "status": "open"
+ },
+ {
+  "id": "P21-06",
+  "event": "PNB declares an Amanah Saham Bumiputera (ASB) distribution of 5.75 sen per unit or more for the financial year ending 31 December 2026",
+  "date": "2026-12-31",
+  "desk": 65,
+  "market": null,
+  "market_source": "none found (R21B)",
+  "resolution_rule": "Use the total distribution per ASB unit (dividend plus any bonus) in PNB's announcement for the financial year ending 31 December 2026. Other ASNB funds do not count. 5.75 counts as YES. If not announced by 2026-12-31, the question stays open for 60 more days. A announcement in that window settles it. After that, void. Known on 2026-12-01: ASB paid 5.75 sen for 2025 (5.20 sen dividend plus 0.55 sen bonus, announced 2025-12-19). This tracks income paid by a public fund. It is not a view on whether anyone should buy units or change their savings. Past payouts do not promise future ones.",
+  "lane": "R21B",
+  "status": "open"
+ },
+ {
+  "id": "P21-07",
+  "event": "EPF declares a 2026 dividend of 6.00% or more on Simpanan Konvensional (conventional savings)",
+  "date": "2027-03-31",
+  "desk": 60,
+  "market": null,
+  "market_source": "none found (R21B)",
+  "resolution_rule": "Use the 2026 dividend rate for Simpanan Konvensional as announced by EPF. The Shariah savings rate does not count. 6.00 counts as YES. If not announced by 2027-03-31, the question stays open for 60 more days. A announcement in that window settles it. After that, void. Known on 2026-12-01: 6.30% for 2024 and 6.15% for 2025. This tracks income paid by a public fund. It is not a view on whether anyone should buy units or change their savings. Past payouts do not promise future ones.",
+  "lane": "R21B",
+  "status": "open"
+ },
+ {
+  "id": "P21-08",
+  "event": "Five platform firms' self-filed federal lobbying spending for 2026 is higher than for 2025 (USD 76.94 million as computed on 2026-12-01)",
+  "date": "2027-02-20",
+  "desk": 55,
+  "market": null,
+  "market_source": "none found (R21B)",
+  "resolution_rule": "On 2027-02-20, recompute both years from Lobbying Disclosure Act filings for META PLATFORMS INC AND VARIOUS SUBSIDIARIES, GOOGLE CLIENT SERVICES LLC, AMAZON.COM SERVICES LLC, APPLE INC and MICROSOFT CORPORATION. Use the latest filing per quarter (amendments coded 1A to 4A count as latest) and self-filed expenses only, summed in whole dollars. YES if the 2026 total is greater than the 2025 total. A tie is NO. If any Q4 2026 filing is missing on 2027-02-20, the question stays open for 60 more days. A filing in that window settles it. After that, void. Known on 2026-12-01: Q1 to Q3 totals were USD 57.67 million in 2026 and USD 57.24 million in 2025, so Q4 2026 must exceed about USD 19.27 million, against USD 19.70 million in Q4 2025.",
+  "lane": "R21B",
+  "status": "open"
+ }
+]

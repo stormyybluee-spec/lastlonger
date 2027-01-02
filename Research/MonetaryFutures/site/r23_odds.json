@@ -1,0 +1,72 @@
+{
+ "R23-13": {
+  "likely": 75,
+  "headline": "About 3 in 4: less changed than the headlines suggest. The sanctions rules stand and the talks have not settled the main issues.",
+  "up": [
+   "US sanctions on Rosneft and Lukoil stay in force",
+   "No ceasefire starts by 31 March 2027 (P23-04, Desk 12 that one starts)",
+   "The EU keeps its oil price cap where it is"
+  ],
+  "down": [
+   "The US lifts or eases sanctions on Russian oil firms",
+   "A ceasefire starts and lasts at least 10 days",
+   "The EU drops its price cap early"
+  ],
+  "watch": "31 March 2027 for a ceasefire (P23-04), and whether the holiday pauses of late December and early January hold"
+ },
+ "R23-14": {
+  "likely": 65,
+  "headline": "About 2 in 3: Russia is paid more in roubles and less in yuan than in 2024, by press reports of Bank of Russia data.",
+  "up": [
+   "The next Bank of Russia data show the rouble share rising",
+   "The Desk reads the Bank of Russia figures directly",
+   "More reports of foreign banks refusing yuan payments for Russia"
+  ],
+  "down": [
+   "The yuan share recovers in the next releases",
+   "The figures turn out to cover only part of export payments"
+  ],
+  "watch": "The Bank of Russia's next data on the currencies used to pay for exports"
+ },
+ "R23-15": {
+  "likely": 65,
+  "headline": "About 2 in 3: settlement outside the dollar is growing in volume, but the yuan's world share of payments is still near 3%.",
+  "up": [
+   "China's CIPS volumes keep rising in 2027",
+   "More central bank swap deals in yuan",
+   "The yuan's SWIFT share stays near 3%"
+  ],
+  "down": [
+   "The yuan passes 4% of SWIFT payments for three months, which would mean faster growth than the card says",
+   "CIPS volumes fall"
+  ],
+  "watch": "SWIFT's currency tracker to 30 June 2027 (P23-11, Desk 20 that the yuan reaches 3.5%)"
+ },
+ "R23-16": {
+  "likely": 65,
+  "headline": "About 2 in 3: the dollar stays the main rail. The routes around it change slowly, and energy is still priced in dollars.",
+  "up": [
+   "The IMF's COFER data keep the dollar above half of world reserves",
+   "Large energy deals keep being priced in dollars",
+   "The yuan's world payment share stays near 3%"
+  ],
+  "down": [
+   "A large energy deal is priced in another currency",
+   "The dollar's share of reserves drops below 55%",
+   "A summit text sets up a new settlement system"
+  ],
+  "watch": "The IMF's next COFER release on the currency mix of reserves"
+ },
+ "R23-17": {
+  "likely": 70,
+  "headline": "About 7 in 10: that two of the three would meet in Miami. Settled since: Xi came in person and Putin spoke by video link (Round 24), as the card expected.",
+  "up": [
+   "Settled on 15 December: Xi met Trump in Miami",
+   "Settled on 14 December: Putin took part by video, not in person"
+  ],
+  "down": [
+   "Nothing left to move it: the summit is over"
+  ],
+  "watch": "A second meeting of all three leaders by 31 March 2027 (P23-03, Desk 7)"
+ }
+}

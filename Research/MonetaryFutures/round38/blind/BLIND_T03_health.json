@@ -1,0 +1,360 @@
+{
+ "made": "2027-01-02",
+ "by": "theme expert T03, Round 38",
+ "items": [
+  {
+   "id": "P38-301",
+   "p": 72,
+   "comparison_class": "Industry lawsuits against CMS payment rules made with full notice and comment, and earlier mandatory Medicare drug payment models",
+   "base_rate": "0 of 2 earlier mandatory drug payment models took effect (2016 withdrawn, 2020 blocked within weeks, Desk memory), but neither went through the full notice and comment that GLOBE completed. The Desk judges that a court rules for the industry in about 2 of 5 such suits it decides, and that a ruling comes before 31 March 2027 in about 1 of 2 cases, since the parties asked for one by 1 March. Base: 100 minus 50 x 0.40 = 80 in force.",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "A stay before the ruling, or CMS pulling or delaying the model inside a wider deal with drug makers, adds about 8 points of risk: 80 x 0.9 = 72",
+     "factor": 0.9
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "The court rules for PhRMA before 31 March 2027 and sets aside the rule or its rebate method",
+     "chance": 20
+    },
+    {
+     "path": "CMS withdraws or delays the model, for example as part of a wider deal with drug makers",
+     "chance": 5
+    },
+    {
+     "path": "A stay or injunction is granted before a final ruling",
+     "chance": 3
+    }
+   ],
+   "against": "Courts no longer defer to agencies on what a statute allows (Desk memory of a 2024 ruling), a judge may find that tying Medicare rebates to foreign prices goes beyond testing a payment model, and 0 of 2 earlier drug payment models of this kind took effect.",
+   "moves_it": [
+    {
+     "what": "A ruling in PhRMA v. Kennedy",
+     "when": "2027-03-01"
+    },
+    {
+     "what": "Any CMS notice on GLOBE waivers or start dates",
+     "when": "2027-03-31"
+    }
+   ],
+   "sources": [
+    "https://www.federalregister.gov/documents/2026/10/02/2026-20281/global-benchmark-for-efficient-drug-pricing-globe-model",
+    "https://www.cms.gov/newsroom/press-releases/cms-finalizes-new-mandatory-drug-payment-model-deliver-lower-drug-prices-beneficiaries-original",
+    "https://www.dlapiper.com/en/insights/publications/2026/12/globe-finalized-key-considerations",
+    "https://www.uschamber.com/cases/administrative-law-and-government-litigation/phrma-v-kennedy"
+   ],
+   "exposure": "Seen by accident, not on this question: in round38/DOTS_R38.md the Desk numbers 12 for P35-12 and about 27 for P35-18, and in round24/lanes/R24A-world.md the Desk numbers 30 for P24A-05 and 80 for P24A-06 (more than 15,227 confirmed Ebola cases in the DRC by 31 March 2027). The private headline digest showed stock moves of health firms and news relayed by the account of a prediction market, with no odds on any question. No market price or Desk number on this question was seen."
+  },
+  {
+   "id": "P38-302",
+   "p": 60,
+   "comparison_class": "CMS final Medicare Advantage rate notices, 2024 to 2027",
+   "base_rate": "The final overall change was more than 2.48% in 3 of 4 years (2024 to 2026, Desk memory) and equal to it in 2027 (CMS). The final was at or above the advance notice in 4 of 4 years. Base about 65, before the risk that a new risk model comes back for 2028.",
+   "distribution": {
+    "central": "2.9% overall expected average change for 2028, without risk score trend",
+    "spread": "1.4 points, one standard deviation",
+    "threshold": "more than 2.48%",
+    "chance": 62,
+    "method": "Sum of judged parts: growth rate 5.0 (sd 0.8), normalization -1.0 (sd 0.4), new risk model -0.7 expected (about a 45% chance of adoption at about -1.5 with a phase-in, sd 1.0), other coding and star changes -0.4 (sd 0.4). Central 5.0 - 1.0 - 0.7 - 0.4 = 2.9. Spread: square root of (0.64 + 0.16 + 1.0 + 0.16) = 1.4. P(more than 2.48) = P(Z above -0.30) = 62. Then times 0.97 (see adjustments): 62 x 0.97 = 60."
+   },
+   "adjustments": [
+    {
+     "why": "A Democratic Congress presses CMS on MA coding and payment from January 2027",
+     "factor": 0.97
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "CMS adopts the updated risk model for 2028 in full",
+     "chance": 20
+    },
+    {
+     "path": "Cost growth in traditional Medicare slows and the growth rate comes in under 4.5%",
+     "chance": 12
+    },
+    {
+     "path": "New cuts to diagnoses from home visits or chart reviews",
+     "chance": 8
+    }
+   ],
+   "against": "Most of the 2027 climb-down came from deferring a new risk model (-3.32% became -1.12%), and CMS can adopt it for 2028, which would take about 2 points off the rate.",
+   "moves_it": [
+    {
+     "what": "The 2028 Advance Notice",
+     "when": "2027-02-01"
+    },
+    {
+     "what": "The 2028 Rate Announcement",
+     "when": "2027-04-05"
+    }
+   ],
+   "sources": [
+    "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-advantage-part-d-rate-announcement",
+    "https://www.cms.gov/newsroom/fact-sheets/2026-medicare-advantage-part-d-rate-announcement"
+   ],
+   "exposure": "Seen by accident, not on this question: in round38/DOTS_R38.md the Desk numbers 12 for P35-12 and about 27 for P35-18, and in round24/lanes/R24A-world.md the Desk numbers 30 for P24A-05 and 80 for P24A-06 (more than 15,227 confirmed Ebola cases in the DRC by 31 March 2027). The private headline digest showed stock moves of health firms and news relayed by the account of a prediction market, with no odds on any question. No market price or Desk number on this question was seen. One search title on this topic said insurer shares rose after the 2026 rate notice, with no number."
+  },
+  {
+   "id": "P38-303",
+   "p": 56,
+   "comparison_class": "Weekly growth of confirmed cases in the 2026 DRC Bundibugyo outbreak, set against Ebola outbreaks with more than 1,000 cases",
+   "base_rate": "Confirmed cases rose by 472 and 436 in the two weeks to 15 December 2026 (ECDC) and by about 1,800 in the four weeks to 15 December (R24A-35 and the Desk's count of 11,613 on 17 November). In the 2 earlier outbreaks with more than 1,000 cases, weekly cases stayed near the peak for months (Desk memory). The count needs about 8,600 more cases, about 320 a week for 27 weeks.",
+   "distribution": {
+    "central": "22,500 cumulative confirmed cases in reports dated by 30 June 2027",
+    "spread": "3,000 cases, one standard deviation",
+    "threshold": "more than 22,000",
+    "chance": 57,
+    "method": "Start at 13,392 on 15 December 2026 with about 450 new confirmed cases a week (ECDC: 472 and 436). About 27 weeks of data fit in reports dated by 30 June. A weekly fall of 2.5% gives 450 x (1 - 0.975^27) / 0.025 = 450 x 19.8 = 8,900 new cases, a total near 22,300. A flat path gives about 25,500 and a fall of 6% a week about 19,500, which set the spread. The vaccine trial is inside the central path. Central 22,500, sd 3,000. P(more than 22,000) = P(Z above -0.17) = 57. Then times 0.98 (see adjustments): 57 x 0.98 = 56."
+   },
+   "adjustments": [
+    {
+     "why": "Reporting gaps in conflict provinces can hold down confirmed counts even while spread goes on",
+     "factor": 0.98
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "The response and the vaccine trial bend the curve early and weekly cases fall 6% a week or faster from January",
+     "chance": 25
+    },
+    {
+     "path": "Reports slow or stop in conflict areas, so the confirmed count lags",
+     "chance": 10
+    },
+    {
+     "path": "The last report dated by 30 June has data cut off weeks earlier",
+     "chance": 5
+    },
+    {
+     "path": "Cases are reclassified or the case definition changes",
+     "chance": 4
+    }
+   ],
+   "against": "Large Ebola outbreaks have fallen fast once vaccines and contact tracing scaled up. West Africa fell from about 1,000 to about 100 cases a week in five months (Desk memory), and a vaccine for this strain joined a trial in the DRC in late 2026 (search title).",
+   "moves_it": [
+    {
+     "what": "ECDC weekly counts in January and February 2027",
+     "when": "2027-02-28"
+    },
+    {
+     "what": "WHO emergency committee on the PHEIC",
+     "when": "2027-02-18"
+    },
+    {
+     "what": "Any early result of the vaccine trial",
+     "when": "2027-05-31"
+    }
+   ],
+   "sources": [
+    "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
+    "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630"
+   ],
+   "exposure": "Seen by accident, not on this question: in round38/DOTS_R38.md the Desk numbers 12 for P35-12 and about 27 for P35-18, and in round24/lanes/R24A-world.md the Desk numbers 30 for P24A-05 and 80 for P24A-06 (more than 15,227 confirmed Ebola cases in the DRC by 31 March 2027). The private headline digest showed stock moves of health firms and news relayed by the account of a prediction market, with no odds on any question. No market price or Desk number on this question was seen. The Desk number 80 for P24A-06, a related question with a lower count and an earlier date, was seen before this number was written. This draft's own reading of that question is about 97, since it needs about 1,840 more confirmed cases, about four weeks at the December pace, so the Desk number did not pull this estimate up."
+  },
+  {
+   "id": "P38-304",
+   "p": 70,
+   "comparison_class": "Proposed CMS Innovation Center mandatory models, and earlier mandatory drug payment models",
+   "base_rate": "5 of 5 mandatory models proposed since 2019 that the Desk recalls were finalized within about 15 months (Desk memory), which alone would put a GUARD final rule near 70. But only 1 of 3 mandatory drug payment models reached its start (2016 withdrawn, 2020 blocked, GLOBE started, Desk memory), and GUARD is already 12 months past its proposal. Base for a final rule in 2027 about 45, so about 55 for none.",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "Deal firms pay a zero duty until 20 January 2029 and get GENEROUS waivers from GLOBE, so GUARD adds little leverage",
+     "factor": 1.15
+    },
+    {
+     "why": "CMS can wait for the GLOBE ruling, asked by 1 March 2027, before it risks a second suit: 55 x 1.15 x 1.1 = 70",
+     "factor": 1.1
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "GLOBE wins in court by spring and CMS finalizes GUARD for a 2028 start",
+     "chance": 18
+    },
+    {
+     "path": "A large firm walks away from its deal and CMS finalizes GUARD in response",
+     "chance": 7
+    },
+    {
+     "path": "The White House wants a new drug price win before the 2028 vote and pushes the rule out in the autumn",
+     "chance": 5
+    }
+   ],
+   "against": "This administration moves fast from threat to rule: GLOBE was finalized nine months after its proposal (CMS), and a final GUARD would lock in Part D prices before the zero duty for deal firms ends in January 2029.",
+   "moves_it": [
+    {
+     "what": "The ruling in PhRMA v. Kennedy on GLOBE",
+     "when": "2027-03-01"
+    },
+    {
+     "what": "The 2028 Part D rate notice and bid instructions",
+     "when": "2027-04-05"
+    },
+    {
+     "what": "Part D bids for 2028",
+     "when": "2027-06-07"
+    }
+   ],
+   "sources": [
+    "https://www.cms.gov/priorities/innovation/innovation-models/guard",
+    "https://www.federalregister.gov/documents/2025/12/23/2025-23705/guarding-us-medicare-against-rising-drug-costs-guard-model",
+    "https://www.cms.gov/newsroom/press-releases/cms-finalizes-new-mandatory-drug-payment-model-deliver-lower-drug-prices-beneficiaries-original",
+    "https://www.dlapiper.com/en/insights/publications/2026/12/globe-finalized-key-considerations",
+    "https://www.whitehouse.gov/presidential-actions/2026/04/adjusting-imports-of-pharmaceuticals-and-pharmaceutical-ingredients-into-the-united-states/"
+   ],
+   "exposure": "Seen by accident, not on this question: in round38/DOTS_R38.md the Desk numbers 12 for P35-12 and about 27 for P35-18, and in round24/lanes/R24A-world.md the Desk numbers 30 for P24A-05 and 80 for P24A-06 (more than 15,227 confirmed Ebola cases in the DRC by 31 March 2027). The private headline digest showed stock moves of health firms and news relayed by the account of a prediction market, with no odds on any question. No market price or Desk number on this question was seen."
+  },
+  {
+   "id": "P38-305",
+   "p": 74,
+   "comparison_class": "Years in which PDUFA was due for renewal, and first years of divided government since 1997",
+   "base_rate": "5 of 5 PDUFA renewals since 2002 were signed in time (Desk memory), about 86 for an on-time renewal by the rule of succession. 2 of 6 first years of divided government passed a major health financing law, none restoring a subsidy the President opposed (Desk memory), and this draft puts a big bargain at about 12 in 100 of the on-time cases.",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "The 2028 budget deadline falls on the same day as the user fee deadline, so a shutdown could carry the fees with it: 86 becomes 84",
+     "factor": 0.977
+    },
+    {
+     "why": "Take out the big bargain cases, about 12 in 100 of the on-time cases: 84 x 0.88 = 74",
+     "factor": 0.88
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "Ending C: a shutdown or a veto fight over riders lets the user fee law lapse",
+     "chance": 16
+    },
+    {
+     "path": "Ending B: a bargain on subsidies or on written drug price limits",
+     "chance": 10
+    }
+   ],
+   "against": "Divided government, the shutdown of October 2025 (Desk memory) and fights over HHS leaders make the autumn of 2027 riskier than any user fee year since 2002, and both the President and Democrats say they want lower drug prices, which could produce a bargain.",
+   "moves_it": [
+    {
+     "what": "The 19 March funding deadline and whether a health package rides on it",
+     "when": "2027-03-19"
+    },
+    {
+     "what": "Committee votes on the user fee bill",
+     "when": "2027-07-31"
+    },
+    {
+     "what": "The user fee and budget deadline",
+     "when": "2027-09-30"
+    }
+   ],
+   "sources": [
+    "https://www.fda.gov/industry/prescription-drug-user-fee-amendments/pdufa-viii-fiscal-years-2028-2032",
+    "https://www.nprillinois.org/2026-12-23/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
+    "https://www.opb.org/article/2026/11/04/2026-midterms-democrats-win-the-senate/",
+    "https://www.akingump.com/en/insights/alerts/as-skinny-fda-user-fee-reauthorizations-cross-finish-line-congress-prepares-to-revisit-fda-policy-riders-in-lame-duck-session"
+   ],
+   "exposure": "Seen by accident, not on this question: in round38/DOTS_R38.md the Desk numbers 12 for P35-12 and about 27 for P35-18, and in round24/lanes/R24A-world.md the Desk numbers 30 for P24A-05 and 80 for P24A-06 (more than 15,227 confirmed Ebola cases in the DRC by 31 March 2027). The private headline digest showed stock moves of health firms and news relayed by the account of a prediction market, with no odds on any question. No market price or Desk number on this question was seen."
+  },
+  {
+   "id": "P38-306",
+   "p": 10,
+   "comparison_class": "Major health financing laws passed in the first year of divided government, and laws made over a President's stated objection",
+   "base_rate": "2 of 6 first years of divided government since 1997 passed a major health financing law (1997 and 2015, Desk memory), but none restored a subsidy the President opposed, and most favored nation drug pricing has never become US law. Base about 15 for any big health financing law in 2027.",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "The White House says the President does not agree Congress should restore the subsidies (NPR)",
+     "factor": 0.5
+    },
+    {
+     "why": "The zero duty for deal firms ends on 20 January 2029, a reason for a President who wants lasting wins to write the deals into law, and Democrats have long backed reference pricing (Desk memory): 15 x 0.5 x 1.3 = 10",
+     "factor": 1.3
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "The low number proves wrong: a deal writes most favored nation pricing into the user fee law or a budget law",
+     "chance": 4
+    },
+    {
+     "path": "The low number proves wrong: a year-end budget law restores part of the ACA subsidies",
+     "chance": 5
+    },
+    {
+     "path": "The low number proves wrong: both come in one package",
+     "chance": 1
+    }
+   ],
+   "against": "Premiums rose 15% for 2027, Democrats call the subsidies their top priority (NPR), the President wants lasting drug price wins before the 2028 vote, and a must-pass user fee bill gives both sides a vehicle.",
+   "moves_it": [
+    {
+     "what": "Whether the White House asks Congress to write most favored nation prices into law",
+     "when": "2027-03-31"
+    },
+    {
+     "what": "A Senate vote on any subsidy bill",
+     "when": "2027-06-30"
+    },
+    {
+     "what": "The text of the user fee bill",
+     "when": "2027-09-30"
+    }
+   ],
+   "sources": [
+    "https://www.nprillinois.org/2026-12-23/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
+    "https://www.whitehouse.gov/presidential-actions/2026/04/adjusting-imports-of-pharmaceuticals-and-pharmaceutical-ingredients-into-the-united-states/",
+    "https://www.fda.gov/industry/prescription-drug-user-fee-amendments/pdufa-viii-fiscal-years-2028-2032"
+   ],
+   "exposure": "Seen by accident, not on this question: in round38/DOTS_R38.md the Desk numbers 12 for P35-12 and about 27 for P35-18, and in round24/lanes/R24A-world.md the Desk numbers 30 for P24A-05 and 80 for P24A-06 (more than 15,227 confirmed Ebola cases in the DRC by 31 March 2027). The private headline digest showed stock moves of health firms and news relayed by the account of a prediction market, with no odds on any question. No market price or Desk number on this question was seen."
+  },
+  {
+   "id": "P38-307",
+   "p": 16,
+   "comparison_class": "PDUFA renewals since 2002, and fiscal years that began in a shutdown",
+   "base_rate": "0 of 5 PDUFA renewals since 2002 came after the deadline (Desk memory), the 2022 one only inside a stopgap bill (search title). 2 of the 14 fiscal years that began from October 2013 to October 2026 began in a shutdown (Desk memory), about 14 in 100, raised to about 25 for a divided government in 2027 (judgment). A lapse needs that and no separate user fee law before it (about 55): 25 x 0.55 = 14.",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "A veto fight over riders on vaccines or FDA independence adds a path outside a shutdown: 14 x 1.14 = 16",
+     "factor": 1.14
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "The low number proves wrong: a shutdown from 1 October 2027 with no separate user fee law",
+     "chance": 13
+    },
+    {
+     "path": "The low number proves wrong: a veto over riders on vaccines or FDA independence",
+     "chance": 2
+    },
+    {
+     "path": "The low number proves wrong: the bill stalls over fee levels or the America First fee incentives",
+     "chance": 1
+    }
+   ],
+   "against": "The FDA and the drug makers both need the fees, review staff would get layoff notices, Congress found a stopgap fix on the last day even in 2022, and 5 of 5 renewals since 2002 came in time.",
+   "moves_it": [
+    {
+     "what": "Committee votes on the user fee bill",
+     "when": "2027-07-31"
+    },
+    {
+     "what": "Any FDA notice to staff about layoffs if the fees lapse",
+     "when": "2027-08-31"
+    },
+    {
+     "what": "The 30 September deadline",
+     "when": "2027-09-30"
+    }
+   ],
+   "sources": [
+    "https://www.fda.gov/industry/prescription-drug-user-fee-amendments/pdufa-viii-fiscal-years-2028-2032",
+    "https://www.akingump.com/en/insights/alerts/as-skinny-fda-user-fee-reauthorizations-cross-finish-line-congress-prepares-to-revisit-fda-policy-riders-in-lame-duck-session",
+    "https://www.appropriations.senate.gov/imo/media/doc/further_continuing_appropriations_act_2027_section_by_section.pdf"
+   ],
+   "exposure": "Seen by accident, not on this question: in round38/DOTS_R38.md the Desk numbers 12 for P35-12 and about 27 for P35-18, and in round24/lanes/R24A-world.md the Desk numbers 30 for P24A-05 and 80 for P24A-06 (more than 15,227 confirmed Ebola cases in the DRC by 31 March 2027). The private headline digest showed stock moves of health firms and news relayed by the account of a prediction market, with no odds on any question. No market price or Desk number on this question was seen."
+  }
+ ]
+}

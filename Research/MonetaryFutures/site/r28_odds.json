@@ -1,0 +1,59 @@
+{
+ "R28-1": {
+  "likely": 75,
+  "headline": "About 3 in 4: the US reaches its debt limit early in 2027, the Treasury starts extraordinary measures, and the real deadline comes late in the year.",
+  "up": [
+   "A Treasury letter announces extraordinary measures by 31 March 2027 (P28-01, Desk 75)",
+   "Forecasters keep the X-date in the second half of 2027",
+   "No law changes the cap before it binds"
+  ],
+  "down": [
+   "Congress raises or suspends the cap before it binds",
+   "The Treasury names an X-date before August (P28-02, Desk 50 for 31 August or earlier)"
+  ],
+  "watch": "31 March 2027 (P28-01) and the first Treasury letter that names an X-date (P28-02)"
+ },
+ "R28-2": {
+  "likely": 70,
+  "headline": "About 7 in 10: with the reverse repo cushion almost empty, refilling the Treasury's account after a deal is likely to push repo rates up, as in late 2025.",
+  "up": [
+   "SOFR rises well above the rate the Fed pays on reserves on ordinary days after a deal",
+   "Bank reserves fall fast during the refill",
+   "The reverse repo pool stays near zero"
+  ],
+  "down": [
+   "The Fed adds reserves early, for example by faster bill buying",
+   "Money funds move cash back into the reverse repo pool before the refill",
+   "The refill is spread over many months"
+  ],
+  "watch": "SOFR against the Fed's reserve rate in the weeks after a debt limit law"
+ },
+ "R28-3": {
+  "likely": 70,
+  "headline": "About 7 in 10: not soon. Dollar stablecoins are shrinking, and the law lets reserves sit in repo and deposits as well as bills.",
+  "up": [
+   "Supply stays below its end-2025 level on 30 June 2027 (P28-06, Desk 15 that it is above)",
+   "Monthly reserve reports show large repo and deposit shares",
+   "Large issuers stay offshore"
+  ],
+  "down": [
+   "Supply grows fast after 18 January 2027",
+   "Reserve reports show most backing in bills",
+   "Banks launch large stablecoins quickly"
+  ],
+  "watch": "30 June 2027 (P28-06) and the first monthly reserve reports under the law"
+ },
+ "R28-4": {
+  "likely": 65,
+  "headline": "About 2 in 3: so far the Fed's bill buying reads as plumbing. Reserve management purchases took about a fifth of net new bills.",
+  "up": [
+   "Purchase schedules stay small or pause in 2027",
+   "Bills outstanding grow much faster than the Fed's purchases"
+  ],
+  "down": [
+   "Purchases beat the Desk's written financing test for two quarters in a row",
+   "The 2027 schedules add up to more than a full year at the current pace (P28-05, Desk 45)"
+  ],
+  "watch": "The New York Fed's monthly purchase schedules in 2027 (P28-05)"
+ }
+}

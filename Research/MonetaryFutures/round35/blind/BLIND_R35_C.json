@@ -1,0 +1,879 @@
+{
+ "made": "2026-12-30",
+ "by": "blind estimator C, Round 35",
+ "items": [
+  {
+   "id": "P35-01",
+   "p": 40,
+   "others_avg": 38,
+   "comparison_class": "Six month windows that start with the CCC and lower spread between 12.8 and 14.0 after a rise of 4 or more points in a year (late 2015, mid 2008, 2011, 2022, from memory of the ICE series because FRED now shows only three years).",
+   "base_rate": "About 2 of 4 such episodes went on to 15 or more within six months (2008 and early 2016 did, 2011 and 2022 did not).",
+   "distribution": {
+    "central": 13.6,
+    "spread": 0.22,
+    "threshold": 15.0,
+    "chance": 40,
+    "method": "Log spread as a random walk. Start 13.35 (29 December 2026), 0.49 years to 30 June 2027. Volatility 0.18 to 0.26 a year (20 day changes scaled give 0.26, daily changes give 0.16 to 0.20). Drift 0 or minus 0.1 for mean reversion. Barrier ln(15/13.35)=0.117. Hit chance from the reflection formula ranges 0.24 to 0.52 (python3 -I). Average of the model (about 0.40) and the episode count (about 0.5) shaded down for strong growth: 40."
+   },
+   "adjustments": [
+    {
+     "why": "The Fed raised rates in September and December 2026 and private credit borrowers are paying more interest in kind, so pressure on weak firms is still rising",
+     "factor": 1.2
+    },
+    {
+     "why": "The FOMC statement of 9 December 2026 calls growth strong and productivity high, which helps weak firms refinance",
+     "factor": 0.85
+    }
+   ],
+   "failure_paths": [],
+   "against": "The spread already peaked at 14.17 on 25 November 2026 and has eased to 13.35. Spreads often fall back after a peak when growth is strong.",
+   "moves_it": [
+    {
+     "what": "CCC spread above 14.2 (new high) or below 12.5 in January",
+     "when": "January 2027"
+    },
+    {
+     "what": "Large private credit or leveraged loan defaults, or a Fed hike in January or March",
+     "when": "27 January and 17 March 2027 FOMC meetings"
+    }
+   ],
+   "sources": [
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A3HYC",
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "https://www.thestandard.com.hk/finance/article/352275/Private-credit-roundup-As-2026-closes-redemptions-ease-and-loan-stress-rises"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P35-02",
+   "p": 95,
+   "others_avg": 92,
+   "comparison_class": "Quarterly tender offers of the largest nontraded BDCs and private credit interval funds in 2026.",
+   "base_rate": "In every quarter of 2026 at least one fund of 5 billion dollars or more prorated (Apollo Debt Solutions, Golub, Blackstone Private Credit Fund at 5 percent, an HPS fund, Cliffwater, a Morgan Stanley fund). That is 4 of 4 quarters.",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "Fourth quarter 2026 requests are still far above the 5 percent cap at several large funds (Apollo Debt Solutions 13.3 percent, Blackstone Private Credit Fund about 9 percent, North Haven 9.1 percent)",
+     "factor": 1.5
+    },
+    {
+     "why": "Requests fell about 10 percent in the fourth quarter across four large managers, so some funds could slip under 5 percent",
+     "factor": 0.9
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "Every large fund pays all requests in full, for example by raising the cap as Blackstone did in early 2026",
+     "chance": 2
+    },
+    {
+     "path": "Requests fall below 5 percent at every large fund",
+     "chance": 2
+    },
+    {
+     "path": "Tender windows shift so no offer from a large fund expires in January to March",
+     "chance": 1
+    },
+    {
+     "path": "No fund statement and fewer than two news reports by 15 May",
+     "chance": 1
+    }
+   ],
+   "against": "Managers dislike the headline of proration and may pay more than 5 percent from cash or new inflows, and requests are slowly falling.",
+   "moves_it": [
+    {
+     "what": "First quarter 2027 tender results in fund filings",
+     "when": "February and March 2027"
+    }
+   ],
+   "sources": [
+    "https://www.thestandard.com.hk/finance/article/352275/Private-credit-roundup-As-2026-closes-redemptions-ease-and-loan-stress-rises",
+    "https://news.bloomberglaw.com/banking-law/blackrock-26-billion-private-credit-fund-limits-withdrawals-1"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P35-03",
+   "p": 22,
+   "others_avg": 24,
+   "comparison_class": "Calendar years with a CCC spread of 18 or more, or a large private credit fund gate or a 10 percent quarterly NAV fall.",
+   "base_rate": "CCC spread at 18 or more in about 3 of the last 20 years. No large private credit fund has suspended all repurchases, and BDC NAVs rarely fall 10 percent in a quarter outside 2008 and early 2020.",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "Starting level is high (13.35), barrier model gives 15 to 25 percent for the spread part",
+     "factor": 1.5
+    },
+    {
+     "why": "Funds can prorate instead of suspending, which removes most of the fund path",
+     "factor": 0.7
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "A recession or a credit event pushes CCC spreads past 18 as in 2016 and 2020",
+     "chance": 17
+    },
+    {
+     "path": "A large tech or software lending fund marks its book down 10 percent in a quarter",
+     "chance": 4
+    },
+    {
+     "path": "A large fund suspends a whole quarter of repurchases",
+     "chance": 3
+    }
+   ],
+   "against": "Growth is strong and the spread may already have peaked in November 2026. Funds have every reason to prorate rather than suspend.",
+   "moves_it": [
+    {
+     "what": "CCC spread path and first quarter BDC NAV reports",
+     "when": "March to May 2027"
+    }
+   ],
+   "sources": [
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A3HYC",
+    "https://www.thestandard.com.hk/finance/article/352275/Private-credit-roundup-As-2026-closes-redemptions-ease-and-loan-stress-rises"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P35-04",
+   "p": 20,
+   "others_avg": 24,
+   "comparison_class": "April to September windows of SOFR minus IORB since 2024.",
+   "base_rate": "0 of 3 April to September windows (2024, 2025, 2026) had a day at 15 basis points or more. In six month windows since mid 2024, 2 of 5 did (second half 2024 and second half 2025).",
+   "distribution": {
+    "central": 0.1,
+    "spread": 0.05,
+    "threshold": 0.15,
+    "chance": 20,
+    "method": "Central guess for the highest SOFR minus IORB in the window is 0.10 (November 2026 month end was 0.13, April to September 2026 peak was 0.07). Normal spread 0.05. P(max at or above 0.15)=1-Phi(1.0)=0.16, raised to 20 for fat tails at the June quarter end and tax dates."
+   },
+   "adjustments": [
+    {
+     "why": "Reserve management bill purchases were halted for about four months to mid December 2026, and month end gaps reached 13 points in November",
+     "factor": 1.4
+    },
+    {
+     "why": "The Fed said it can raise bill purchases ahead of tax date troughs in reserves, and the standing repo rate is only 10 points above IORB",
+     "factor": 0.8
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "Tax date in mid April or June drains reserves and SOFR jumps",
+     "chance": 8
+    },
+    {
+     "path": "June 30 quarter end spike",
+     "chance": 8
+    },
+    {
+     "path": "Fed lets reserves fall further while it raises rates",
+     "chance": 5
+    }
+   ],
+   "against": "Spreads of 15 points came only when reserves were clearly short (late 2025), and the Fed acted fast then with bill purchases.",
+   "moves_it": [
+    {
+     "what": "New York Fed decision on reserve management purchases and SOFR at the March quarter end",
+     "when": "January to March 2027"
+    }
+   ],
+   "sources": [
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR",
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB",
+    "https://news.bgov.com/banking-law/fed-extends-halt-to-reserve-management-purchases-to-mid-december",
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P35-05",
+   "p": 26,
+   "others_avg": 30,
+   "comparison_class": "Quarterly maximum of daily standing repo take up of Treasury collateral (RPONTSYD) since 2025.",
+   "base_rate": "25 billion or more in 2 of 8 quarters (2025Q4 at 29.4 and 31.5). First quarter 2026 peaked at 19.5 on 2 January. Fourth quarter 2026 reached 22.75 before year end.",
+   "distribution": {
+    "central": 14,
+    "spread": 0.85,
+    "threshold": 25,
+    "chance": 26,
+    "method": "Lognormal for the quarter maximum, median 14 billion, log spread 0.85. P(max at or above 25)=1-Phi(ln(25/14)/0.85)=1-Phi(0.68)=0.25 (python3 -I), rounded to 26 because the window opens right after year end."
+   },
+   "adjustments": [
+    {
+     "why": "Pressure is higher than a year ago (22.75 on 27 November 2026 versus 11.25 a year earlier) and bill purchases were halted",
+     "factor": 1.2
+    },
+    {
+     "why": "The year end day itself (31 December) is outside the window, and the Fed can restart bill purchases",
+     "factor": 0.8
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "Year end funding spills into 4 January 2027",
+     "chance": 10
+    },
+    {
+     "path": "15 March tax date or 31 March quarter end",
+     "chance": 12
+    },
+    {
+     "path": "Mid February coupon settlement",
+     "chance": 5
+    }
+   ],
+   "against": "First quarters are calmer than fourth quarters, and the March 2026 quarter end needed only 3 billion.",
+   "moves_it": [
+    {
+     "what": "Repo take up on 31 December 2026 and 4 January 2027",
+     "when": "first week of January 2027"
+    }
+   ],
+   "sources": [
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RPONTSYD",
+    "https://news.bgov.com/banking-law/fed-extends-halt-to-reserve-management-purchases-to-mid-december"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P35-06",
+   "p": 9,
+   "others_avg": 10,
+   "comparison_class": "Years since 2006 with a 50 point SOFR or repo gap over the policy floor, Fed coupon purchases for market function, or a failed coupon auction.",
+   "base_rate": "About 2 of 20 years (2019 repo spike, 2020 purchases). No note or bond auction has been left uncovered.",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "Reserves are tighter after the purchase halt and the Fed is raising rates",
+     "factor": 1.1
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "Repo spike of 50 points at a quarter end or tax date",
+     "chance": 4
+    },
+    {
+     "path": "A bond market shock (for example from Japan or a fiscal scare) forces Fed coupon purchases",
+     "chance": 4
+    },
+    {
+     "path": "An uncovered auction",
+     "chance": 1
+    }
+   ],
+   "against": "The standing repo facility now caps most spikes, which makes a 50 point gap harder than in 2019.",
+   "moves_it": [
+    {
+     "what": "Repo rates at quarter ends and Treasury auction results",
+     "when": "each quarter end in 2027"
+    }
+   ],
+   "sources": [
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR",
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB",
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RPONTSYD"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P35-07",
+   "p": 22,
+   "others_avg": 26,
+   "comparison_class": "Three month windows of the 30 year JGB yield since 2025.",
+   "base_rate": "The yield rose in 8 of 12 quarters since 2024. A 0.27 point rise to a new high within one quarter happened in about 4 of 8 quarters in 2025 and 2026, but the series has gone sideways since its 4.168 peak on 6 October 2026.",
+   "distribution": {
+    "central": 4.08,
+    "spread": 0.18,
+    "threshold": 4.3,
+    "chance": 22,
+    "method": "Start 4.032 (25 December 2026). Arithmetic random walk over one quarter, quarter spread 0.16 to 0.25 (60 day change spread 0.16 over the last 500 days, daily spread 0.04), drift 0 to 0.08 a quarter (last year drift about 0.17 a quarter). Barrier 0.268 above. Reflection formula gives 0.09 to 0.39, middle about 0.22 (python3 -I)."
+   },
+   "adjustments": [
+    {
+     "why": "The BOJ raised its rate to 1.5 percent on 18 December 2026 and signals more, and fiscal worries (a faster food tax cut) push long yields up",
+     "factor": 1.1
+    },
+    {
+     "why": "The yield has not made a new high in nearly three months and super long issuance is being cut back",
+     "factor": 0.9
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "Weak 30 year auction in January to March",
+     "chance": 10
+    },
+    {
+     "path": "Fiscal news around the 2027 budget passage",
+     "chance": 7
+    },
+    {
+     "path": "A BOJ signal of a faster hike path",
+     "chance": 5
+    }
+   ],
+   "against": "Rising short rates can flatten the curve, and life insurers buy long bonds above 4 percent.",
+   "moves_it": [
+    {
+     "what": "30 year auction results and the BOJ January meeting",
+     "when": "January 2027"
+    }
+   ],
+   "sources": [
+    "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
+    "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/historical/jgbcme_all.csv",
+    "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+   ],
+   "exposure": "A news report on the BOJ decision cited a survey of economists expecting 1.75 percent by end of March 2027. This is a survey, not a market price, and it did not move my number."
+  },
+  {
+   "id": "P35-08",
+   "p": 52,
+   "others_avg": 55,
+   "comparison_class": "Six month windows since 2022 that start with yen per dollar at 158 or weaker.",
+   "base_rate": "Japan bought yen in 2022 (September, October), 2024 (April, May, July) and 2026 (30 April, and record joint action with the US from 30 July). About 4 of 6 such windows had an intervention.",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "Yen is at 161.8 and the Ministry of Finance said after the July 2026 joint action it will not hesitate to act again",
+     "factor": 1.3
+    },
+    {
+     "why": "No intervention from 27 November to 28 December 2026 at 160 to 162, so the line now seems nearer 164 to 165, and the BOJ hikes may support the yen",
+     "factor": 0.75
+    }
+   ],
+   "failure_paths": [],
+   "against": "The yen may strengthen on its own as the BOJ keeps raising rates, and the US has to agree for joint action.",
+   "moves_it": [
+    {
+     "what": "Yen past 163 to 164 and warnings from the finance minister",
+     "when": "any time from January 2027"
+    },
+    {
+     "what": "Monthly intervention report",
+     "when": "end of each month"
+    }
+   ],
+   "sources": [
+    "https://www.mof.go.jp/english/policy/international_policy/reference/feio/monthly/20261230e.html",
+    "https://tribune.com.pk/story/2621796/japan-us-confirm-joint-yen-buying-intervention-signal-more-action",
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P35-09",
+   "p": 21,
+   "others_avg": 22,
+   "comparison_class": "Calendar years since 1990 with a 7 percent 10 day yen jump, a 0.50 rise in the 30 year JGB in 20 days, or an unscheduled BOJ meeting or bond buying.",
+   "base_rate": "Yen jumps in about 8 of 36 years, 30 year JGB jumps in 2 of 26 years, unscheduled BOJ action a few times (2020, 2022 to 2023 under yield control). Together about 15 to 20 percent a year.",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "Yen is at an extreme near 162 and was hit by record intervention in 2026, which raises the chance of a sharp rebound",
+     "factor": 1.2
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "Joint intervention plus a carry trade unwind gives a 7 percent yen jump",
+     "chance": 12
+    },
+    {
+     "path": "A 30 year JGB jump of 0.50 in a month",
+     "chance": 6
+    },
+    {
+     "path": "BOJ emergency bond buying in a bond rout",
+     "chance": 5
+    }
+   ],
+   "against": "The July and August 2026 interventions did not produce a 7 percent move in 10 days, and the BOJ has no yield cap to defend.",
+   "moves_it": [
+    {
+     "what": "Size of any 2027 intervention and US rate path",
+     "when": "first half 2027"
+    }
+   ],
+   "sources": [
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS",
+    "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/historical/jgbcme_all.csv",
+    "https://www.mof.go.jp/english/policy/international_policy/reference/feio/monthly/20261230e.html"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P35-10",
+   "p": 42,
+   "others_avg": 45,
+   "comparison_class": "Monthly counts of 70 cities with falling new home prices in 2026.",
+   "base_rate": "49 of 70 fell in November 2026 (my count of table 1), and a bank report says the number of stable or rising cities was 21 for four months in a row, so 49 each month from August to November. 50 or more in none of those 4 months.",
+   "distribution": {
+    "central": 48.7,
+    "spread": 3.5,
+    "threshold": 49.5,
+    "chance": 41,
+    "method": "Normal for the count of falling cities in January 2027, central 48.7 (49 now, slight improvement trend as first tier prices rise), spread 3.5 from usual month to month swings. P(count at least 50)=1-Phi((49.5-48.7)/3.5)=1-Phi(0.23)=0.41."
+   },
+   "adjustments": [
+    {
+     "why": "January before the Spring Festival (6 February 2027) is a slow month, which often adds falling cities",
+     "factor": 1.1
+    }
+   ],
+   "failure_paths": [],
+   "against": "The decline is the smallest in 11 months and first tier prices are rising, so the count may drop below 49.",
+   "moves_it": [
+    {
+     "what": "December 2026 70 city release",
+     "when": "mid January 2027"
+    }
+   ],
+   "sources": [
+    "https://www.stats.gov.cn/english/PressRelease/202612/t20261222_1966135.html"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P35-11",
+   "p": 45,
+   "others_avg": 48,
+   "comparison_class": "Year to year changes in China's new special local bond quota, 2015 to 2026.",
+   "base_rate": "The quota rose in 8 of 11 years, stayed the same in 2 (2022 and 2026) and fell in 1 (2021). 2026 was 4.4 trillion, the same as 2025.",
+   "distribution": {
+    "central": 4.45,
+    "spread": 0.25,
+    "threshold": 4.4,
+    "chance": 45,
+    "method": "Mixed: about 47 percent that the quota stays at exactly 4.4 (a rating firm's neutral case on 11 December 2026), about 8 percent below, about 45 percent above (for example 4.6 to 5.0). The point mass at 4.4 is why a normal curve is not used."
+   },
+   "adjustments": [
+    {
+     "why": "The December 2026 work conference called for a more proactive fiscal policy and more transfers to local governments",
+     "factor": 1.1
+    },
+    {
+     "why": "A domestic rating firm's neutral case is 4.4 again, and the central government prefers its own bonds and transfers",
+     "factor": 0.85
+    }
+   ],
+   "failure_paths": [],
+   "against": "Beijing held the quota flat in 2026 and is shifting borrowing to central bonds, so another flat 4.4 is the single most likely outcome.",
+   "moves_it": [
+    {
+     "what": "Leaks of the early quota and the March 2027 work report",
+     "when": "January to 5 March 2027"
+    }
+   ],
+   "sources": [
+    "https://www.yicaiglobal.com/news/china-to-implement-more-proactive-effective-fiscal-policies-in-2027"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P35-12",
+   "p": 10,
+   "others_avg": 10,
+   "comparison_class": "Years since 2015 with a public LGFV bond default or a state rescue of a large mainland bank.",
+   "base_rate": "No public LGFV bond default in about 10 years. Large bank rescues in 2019 (Baoshang, Jinzhou, Hengfeng), so about 1 of 10 years.",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "A Zhuhai state firm missed trust payments in late 2026 and LGFV spreads were at a 21 month high at end November",
+     "factor": 1.3
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "A weak local platform in a poor province misses a public bond payment",
+     "chance": 5
+    },
+    {
+     "path": "A city or rural bank group of 500 billion yuan or more is merged under state direction because of losses",
+     "chance": 4
+    },
+    {
+     "path": "Huafa or a similar state firm counted as an LGFV defaults on a bond",
+     "chance": 2
+    }
+   ],
+   "against": "Officials have long treated a public LGFV default as a red line and the debt swap program gives local governments cash.",
+   "moves_it": [
+    {
+     "what": "Huafa bond payments and any new trust defaults",
+     "when": "first half 2027"
+    }
+   ],
+   "sources": [
+    "https://www.thestandard.com.hk/china/article/350871/Huafa-woes-spotlight-debt-risks-in-Chinas-property-hit-local-governments"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P35-13",
+   "p": 5,
+   "others_avg": 7,
+   "comparison_class": "Two quarter changes in bank CRE delinquency excluding farmland since 2023.",
+   "base_rate": "The rate needs a rise of 0.12 from 1.48 (2026Q3). It rose that much in two quarters only during 2023 to early 2024. Since 2024Q4 it has moved within 1.48 to 1.58 and has fallen three quarters in a row.",
+   "distribution": {
+    "central": 1.47,
+    "spread": 0.07,
+    "threshold": 1.6,
+    "chance": 4,
+    "method": "Normal for the 2027Q1 first release, central 1.47, spread 0.07 (two quarter changes since 2024). P(at least 1.595)=1-Phi(1.79)=0.04, raised to 5 for higher rates."
+   },
+   "adjustments": [
+    {
+     "why": "Fed hikes add strain on loans coming due",
+     "factor": 1.2
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "A wave of office loans at regional banks turns delinquent",
+     "chance": 3
+    },
+    {
+     "path": "First release differs from later revisions upward",
+     "chance": 2
+    }
+   ],
+   "against": "Not much: the trend is down and banks have been working out problem loans.",
+   "moves_it": [
+    {
+     "what": "2026Q4 value",
+     "when": "February 2027"
+    }
+   ],
+   "sources": [
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRCRELEXFACBS"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P35-14",
+   "p": 43,
+   "others_avg": 48,
+   "comparison_class": "Monthly Trepp office delinquency rates in 2025 and 2026.",
+   "base_rate": "12.33 in October 2026, 11.87 in November 2026. The rate has moved in a band of about 11 to 12.4 over the past year with monthly swings of 0.2 to 0.5.",
+   "distribution": {
+    "central": 11.9,
+    "spread": 0.6,
+    "threshold": 12.0,
+    "chance": 43,
+    "method": "Normal for March 2027, central 11.9 (near the recent band middle), spread 0.6 for four months of swings. P(at least 11.995)=1-Phi(0.16)=0.44."
+   },
+   "adjustments": [
+    {
+     "why": "Overall CMBS delinquency has fallen two months in a row as cures beat new delinquencies",
+     "factor": 0.95
+    }
+   ],
+   "failure_paths": [],
+   "against": "Large loans can return to current or be resolved, which pulls the rate down quickly.",
+   "moves_it": [
+    {
+     "what": "December 2026 to February 2027 Trepp reports",
+     "when": "early each month"
+    }
+   ],
+   "sources": [
+    "https://www.credaily.com/briefs/cmbs-delinquency-rate-falls-14-bps-to-7-73-in-november/"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P35-15",
+   "p": 7,
+   "others_avg": 8,
+   "comparison_class": "Years since 2007 with a US bank of 10 billion dollars or more failing.",
+   "base_rate": "About 3 of 19 years (2008, 2009, 2023). Part (a) has not been met since 2013.",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "Seven failures in 2026 including a 5.9 billion dollar bank in November, and rates are rising",
+     "factor": 1.3
+    },
+    {
+     "why": "Large failures cluster in deposit runs, and none is visible now",
+     "factor": 0.7
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "A regional bank with heavy office loans fails",
+     "chance": 5
+    },
+    {
+     "path": "A run linked to crypto or private credit exposure",
+     "chance": 2
+    }
+   ],
+   "against": "Bank CRE delinquency is falling and regulators now act fast on uninsured deposit risk.",
+   "moves_it": [
+    {
+     "what": "Bank earnings and deposit flows",
+     "when": "each quarter"
+    }
+   ],
+   "sources": [
+    "https://www.opb.org/article/2026/11/29/federal-regulators-close-united-fidelity-in-biggest-u-s-bank-closure-since-2024/",
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRCRELEXFACBS"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P35-16",
+   "p": 42,
+   "others_avg": 40,
+   "comparison_class": "Half year windows for the Nasdaq Composite starting about 10 percent below its high with 25 to 30 percent volatility.",
+   "base_rate": "The index already fell to 22,617.73 on 20 November 2026, 18 percent below the high. A further 11.5 percent fall within six months happened in about 4 of 10 similar starts (2000, 2001, 2008, 2022 hit, others did not), from memory of history.",
+   "distribution": {
+    "central": 24936,
+    "spread": 0.25,
+    "threshold": 22079.91,
+    "chance": 42,
+    "method": "Log price random walk from 24,936.33 (29 December 2026), 0.5 years. Volatility 0.22 to 0.28 (one year 0.22, last 60 days 0.31). Drift 0 or 0.05. Barrier ln(22079.91/24936.33)=-0.122. Reflection formula gives 0.38 to 0.54 (python3 -I). Shaded to 42 for the usual upward drift of stocks."
+   },
+   "adjustments": [
+    {
+     "why": "AI funding stress (distressed CoreWeave bonds, a neocloud project paused) and Fed hikes",
+     "factor": 1.1
+    },
+    {
+     "why": "Strong growth and productivity in the Fed statement support earnings",
+     "factor": 0.9
+    }
+   ],
+   "failure_paths": [],
+   "against": "The November low held 2.3 percent above the threshold and the index has rebounded 10 percent since.",
+   "moves_it": [
+    {
+     "what": "Large AI firm results and spending plans",
+     "when": "late January to February 2027"
+    }
+   ],
+   "sources": [
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
+    "https://www.bisnow.com/news/national/data-center-capital-markets/coreweave-s-debt-troubles-fuel-fears-of-a-neocloud-reckoning",
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P35-17",
+   "p": 9,
+   "others_avg": 11,
+   "comparison_class": "Issuers with parent bonds yielding 15 to 18 percent and no large maturity within a year.",
+   "base_rate": "Rating firm studies put one year default rates for deeply distressed issuers at roughly 15 to 30 percent, but much lower when there is no maturity for a year and the firm can still sell shares.",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "No large maturities until 2028 apart from self paying contract debt, a backlog of about 104 billion dollars, and access to share and convertible markets",
+     "factor": 0.5
+    },
+    {
+     "why": "Its biggest customers are themselves funding with debt, and one peer missed a milestone and another paused a campus",
+     "factor": 1.2
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "A major customer cuts or delays payments and project loans trip",
+     "chance": 5
+    },
+    {
+     "path": "Equity and convertible markets close and cash runs low late in 2027",
+     "chance": 3
+    },
+    {
+     "path": "Missed payment on vendor financing beyond grace",
+     "chance": 1
+    }
+   ],
+   "against": "Distressed bonds and a 15 percent shock fall in the shares in October 2026 show investors see real risk.",
+   "moves_it": [
+    {
+     "what": "Quarterly results, cash and new financing",
+     "when": "February and May 2027"
+    }
+   ],
+   "sources": [
+    "https://www.fool.com/investing/2026/11/03/coreweaves-bond-yield-is-a-warning-for-ai-debt/",
+    "https://www.bisnow.com/news/national/data-center-capital-markets/coreweave-s-debt-troubles-fuel-fears-of-a-neocloud-reckoning"
+   ],
+   "exposure": "News reports gave CoreWeave parent bond yields of about 15 to 18 percent and prices below 80 cents. I read them as a stress fact. I did not turn them into a default chance, but they kept my number from going lower."
+  },
+  {
+   "id": "P35-18",
+   "p": 32,
+   "others_avg": 30,
+   "comparison_class": "Years since 1999 with a Nasdaq fall of 30 percent from its 12 month high, or a large tech infrastructure borrower default.",
+   "base_rate": "Nasdaq 30 percent drawdowns in about 4 of 27 years (2000, 2001, 2008, 2022). Telecom build out defaults clustered in 2001 to 2002.",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "Barrier model from 24,936 to 19,320 within a year gives 0.19 to 0.36",
+     "factor": 1.0
+    },
+    {
+     "why": "Funding stress among GPU cloud firms adds a default path of about 10 to 12 percent, partly linked to the index",
+     "factor": 1.2
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "Nasdaq falls 30 percent from 27,599.89",
+     "chance": 26
+    },
+    {
+     "path": "A GPU cloud or data center project firm with 5 billion dollars of debt defaults",
+     "chance": 11
+    }
+   ],
+   "against": "Big cloud firms still report strong demand and have cash, and the 12 month high rolls lower after October 2027 only if prices stay down.",
+   "moves_it": [
+    {
+     "what": "AI capital spending guidance and neocloud financings",
+     "when": "first half 2027"
+    }
+   ],
+   "sources": [
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
+    "https://www.fool.com/investing/2026/11/03/coreweaves-bond-yield-is-a-warning-for-ai-debt/",
+    "https://www.bisnow.com/news/national/data-center-capital-markets/coreweave-s-debt-troubles-fuel-fears-of-a-neocloud-reckoning"
+   ],
+   "exposure": "Same CoreWeave bond yields as in P35-17, read as a fact about stress. Did not move the number beyond that."
+  },
+  {
+   "id": "P35-19",
+   "p": 50,
+   "others_avg": 45,
+   "comparison_class": "Quarterly drawdowns of bitcoin from the quarter's opening price in 2026.",
+   "base_rate": "A fall of 17 percent or more from the quarter start happened in about 3 of 4 quarters of 2026 (Q1 about 24 percent, Q2 about 14 to 20, Q4 about 48).",
+   "distribution": {
+    "central": 47982,
+    "spread": 0.6,
+    "threshold": 40000,
+    "chance": 50,
+    "method": "Log price random walk from 47,982 (29 December 2026), 0.25 years, volatility 0.45 to 0.65 (one year 0.51, last 60 days 0.80), drift 0. Barrier ln(40000/47982)=-0.182. Reflection formula gives 0.42 to 0.58 (python3 -I). Middle 0.50."
+   },
+   "adjustments": [
+    {
+     "why": "Strong down trend (59,000 to 43,000 in December) and Fed hikes",
+     "factor": 1.05
+    },
+    {
+     "why": "Buyers stepped in at 43,000 in early December and Strategy is still buying small amounts",
+     "factor": 0.95
+    }
+   ],
+   "failure_paths": [],
+   "against": "The December low of 43,023 held and volatility could settle.",
+   "moves_it": [
+    {
+     "what": "Bitcoin below 43,000 or above 55,000",
+     "when": "January 2027"
+    }
+   ],
+   "sources": [
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CBBTCUSD",
+    "https://bitbo.io/news/strategy-repurchases-243m-strc/"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P35-20",
+   "p": 20,
+   "others_avg": 25,
+   "comparison_class": "Quarter on quarter change in Strategy's bitcoin count.",
+   "base_rate": "Holdings fell in about 1 of the last 20 quarters (2026Q3, after it sold 6,915 bitcoin in July and August 2026 to pay preferred dividends and buy back preferred shares).",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "It holds about 4.5 to 4.8 billion dollars in cash and has resumed small purchases in December 2026",
+     "factor": 0.8
+    },
+    {
+     "why": "Bitcoin is far below its average cost of about 75,400 and it is buying back its STRC preferred, which it funded by selling bitcoin before",
+     "factor": 1.5
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "Bitcoin falls below 40,000 and it sells to buy back preferred shares at a discount",
+     "chance": 12
+    },
+    {
+     "path": "Small sales for tax or dividends outweigh small buys",
+     "chance": 6
+    },
+    {
+     "path": "Board decides to reduce leverage",
+     "chance": 3
+    }
+   ],
+   "against": "It sold before in a similar slump (July 2026), and the board has authority to sell up to 1.25 billion dollars of bitcoin.",
+   "moves_it": [
+    {
+     "what": "Weekly 8-K filings on holdings",
+     "when": "each Monday"
+    }
+   ],
+   "sources": [
+    "https://bitbo.io/news/strategy-repurchases-243m-strc/",
+    "https://cryptobriefing.com/strategy-holds-853000-bitcoin-trimmed-6915-btc"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P35-21",
+   "p": 5,
+   "others_avg": 6,
+   "comparison_class": "Years since 2018 with USDT or USDC closing below 0.97, and Strategy preferred dividend deferrals.",
+   "base_rate": "USDC once (March 2023). Strategy has never deferred a preferred dividend. About 1 in 8 years for the line.",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "Strategy cash reserve covers several years of dividends and US stablecoin rules now require liquid backing",
+     "factor": 0.6
+    },
+    {
+     "why": "Bitcoin far below Strategy's cost and stress in crypto markets",
+     "factor": 1.2
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "A bank or custodian failure hits a stablecoin's reserves",
+     "chance": 2
+    },
+    {
+     "path": "Strategy defers a dividend to keep cash",
+     "chance": 2
+    },
+    {
+     "path": "A large hack or legal freeze breaks USDT",
+     "chance": 1
+    }
+   ],
+   "against": "If bitcoin halves again, Strategy may choose to defer dividends on the junior preferred rather than sell more bitcoin.",
+   "moves_it": [
+    {
+     "what": "Strategy cash reserve size and dividend announcements",
+     "when": "each month"
+    }
+   ],
+   "sources": [
+    "https://bitbo.io/news/strategy-repurchases-243m-strc/",
+    "https://cryptobriefing.com/strategy-holds-853000-bitcoin-trimmed-6915-btc"
+   ],
+   "exposure": "none"
+  }
+ ]
+}

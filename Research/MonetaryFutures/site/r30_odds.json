@@ -1,0 +1,67 @@
+{
+ "R30-3": {
+  "likely": 85,
+  "headline": "Better than 8 in 10: Democrats hold 56 seats with the two independents, by AP's count and the seat arithmetic. It becomes official when senators are sworn in.",
+  "up": [
+   "Senators are sworn in on 3 January 2027 with 56 in the Democratic caucus",
+   "State certificates match AP's count"
+  ],
+  "down": [
+   "A recount or court case changes a result",
+   "An independent senator stops voting with Democrats"
+  ],
+  "watch": "3 January 2027, when the new Senate is sworn in"
+ },
+ "R30-6": {
+  "likely": 75,
+  "headline": "About 3 in 4: Warren's line is conditional: crypto rules, yes, but only with a ban on officials profiting from crypto.",
+  "up": [
+   "A Banking draft in 2027 includes an ethics section",
+   "Warren backs a crypto bill that has the ethics rule"
+  ],
+  "down": [
+   "Warren opposes every market structure text in 2027",
+   "Warren drops the ethics condition"
+  ],
+  "watch": "The first Banking hearing on crypto in 2027 (P30-03, Desk 70 by 30 June)"
+ },
+ "R30-10": {
+  "likely": 70,
+  "headline": "About 7 in 10: no record shows seniority kept Brown from Banking. Brown sought Agriculture and won its chair in a caucus vote.",
+  "up": [
+   "Caucus records show Brown never asked for Banking",
+   "Brown's own statements describe choosing Agriculture"
+  ],
+  "down": [
+   "A caucus record shows Brown asked for Banking and was refused on seniority"
+  ],
+  "watch": "The Senate's committee resolution in January 2027 (P30-02, Desk 92)"
+ },
+ "R30-11": {
+  "likely": 70,
+  "headline": "About 7 in 10: the record shows timing, not cause. The fall began with the election, but the slide started in 2025 and the Fed raised rates twice.",
+  "up": [
+   "Bitcoin keeps moving with interest rates and fund flows more than with Banking news",
+   "No market reaction when the Senate formally names the chair"
+  ],
+  "down": [
+   "Prices fall sharply on Banking committee news in 2027",
+   "A study shows the chair news itself drove the fall"
+  ],
+  "watch": "Bitcoin around the Fed meeting of 26 and 27 January 2027 and the first Banking crypto hearing"
+ },
+ "R30-12": {
+  "likely": 65,
+  "headline": "About 2 in 3: that the Desk's low number holds. A US crypto market law before 2028 gets 8% from the Desk, against about 18.5% on Kalshi.",
+  "up": [
+   "No Banking text with an ethics section that the White House accepts",
+   "No crypto title in a must-pass bill in 2027"
+  ],
+  "down": [
+   "A Banking text with an ethics section that the White House accepts",
+   "A crypto title added to a must-pass bill, such as a debt limit deal",
+   "Banking votes out a market structure bill (P30-07, Desk 25)"
+  ],
+  "watch": "Banking's 2027 agenda and its first crypto hearing (P30-03)"
+ }
+}

@@ -1,0 +1,372 @@
+{
+ "made": "2027-01-02",
+ "by": "theme expert T07, Round 38",
+ "items": [
+  {
+   "id": "P38-701",
+   "p": 55,
+   "comparison_class": "TSMC's January and February revenue against the October and November before it, 2019 to 2025 (7 years)",
+   "base_rate": "The ratio was 0.914 or more in 4 of 7 years and in 4 of the 5 years with annual growth of 18% or more (the expert's knowledge of TSMC's monthly releases, not re-read in this round).",
+   "distribution": {
+    "central": 1065,
+    "spread": 75,
+    "threshold": 1050,
+    "chance": 58,
+    "method": "Units: NT$ billion. October plus November 2026 = 586.89 + 561.91 = 1,148.80 (MOPS record). Seasonal ratio median 0.92 in 2019 to 2025 and 0.92 to 1.13 in boom years, so a central ratio of 0.927 gives 1,065. Spread: one standard deviation of about 0.065 in the ratio in years without a downturn, about NT$75 billion. Threshold 1,050 is a ratio of 0.914. P(1,050 or more) = P(z above (1050 - 1065) / 75 = -0.2) = 0.58. Normal approximation, judgment."
+   },
+   "adjustments": [
+    {
+     "why": "November 2026 fell 4.3% on October, a possible sign the level has topped",
+     "factor": 0.9
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "A normal first-quarter dip plus a stronger New Taiwan dollar pull January and February below NT$1,050 billion",
+     "chance": 30
+    },
+    {
+     "path": "Buyers start to cut or delay orders in the first quarter",
+     "chance": 15
+    }
+   ],
+   "against": "Two of the last three years (2023 and 2024) had ratios below 0.914, November 2026 fell 4.3% on October, and phone and PC demand may weaken as memory prices rise.",
+   "moves_it": [
+    {
+     "what": "TSMC December 2026 revenue",
+     "when": "2027-01-10"
+    },
+    {
+     "what": "TSMC first-quarter 2027 guidance",
+     "when": "2027-01-14"
+    },
+    {
+     "what": "TSMC January 2027 revenue",
+     "when": "2027-02-10"
+    }
+   ],
+   "sources": [
+    "https://pr.tsmc.com/english/news/3361",
+    "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html"
+   ],
+   "exposure": "Accidental exposure, all before any number here was written. (1) round38/DOTS_R38.md printed the Desk's numbers for P35-18 (about 27 percent, the AI build-out break) and P35-12 (12 percent, a theme 4 question). (2) A Round 26 debate line printed a CME FedWatch figure of 85% for a January 2027 Fed hike, a 10-year Treasury yield near 5%, and a number 26 beside question P26-003. (3) A Round 35 claims table printed Polymarket prices of 30 December 2026: CoreWeave default before 2028 at 18.5, bankruptcy by 31 December 2027 at 14, a CoreWeave downgrade by 31 March 2027 at 11.5 and by 30 June 2027 at 25.5, defaults before 2028 for other AI borrowers from 5.5 to 28.5, and an Oracle downgrade before 2028 at 71.5 (R35F-02, R35F-03). (4) The private headline digest showed share price moves and one credit default swap level. (5) A news page read for P38-703 says a prediction market firm lists GPU rental forward curves, with no price shown. No market price or Desk number on this question was seen."
+  },
+  {
+   "id": "P38-702",
+   "p": 40,
+   "comparison_class": "US chip measures with dates in 2025 and 2026 that the Desk can count (5 cases)",
+   "base_rate": "4 of 5 were rescinded, paused, reversed or narrowed (AI Diffusion Rule, Affiliates Rule, H20 licence requirement, broad chip tariff) and 1 took effect on its date (the remote access rule, 19 November 2026), from R23-9, R23B-04, R23B-44 and the expert's knowledge for H20.",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "Start from 4 of 5, odds 4.0. Most changes came in deals with China, and the truce pauses fall due on 10 and 27 January 2027, so a deal could add time",
+     "factor": 1.0
+    },
+    {
+     "why": "A Democratic Congress from 3 January 2027 and a unanimous chip bill make softening costlier",
+     "factor": 0.5
+    },
+    {
+     "why": "Only six months, and BIS can meet the deadline by deciding licences one by one instead of delaying",
+     "factor": 0.35
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "BIS decides licences one by one and the mid-February deadline stands",
+     "chance": 45
+    },
+    {
+     "path": "Relief comes only through FAQs or single-firm licences, which do not count",
+     "chance": 15
+    }
+   ],
+   "against": "The rule is new and this administration's own design, Congress is pushing the other way, and BIS can keep the deadline by granting or refusing licences one by one.",
+   "moves_it": [
+    {
+     "what": "Whether the US Affiliates Rule pause and China's pauses are renewed",
+     "when": "2027-01-10"
+    },
+    {
+     "what": "Comments close on the rule",
+     "when": "2027-01-19"
+    },
+    {
+     "what": "The 90-day licence window ends",
+     "when": "2027-02-17"
+    }
+   ],
+   "sources": [
+    "https://www.nixonpeabody.com/insights/alerts/2026/11/16/bis-targets-remote-access-to-advanced-chips-through-overseas-data-centers",
+    "https://www.thenationalnews.com/news/us/2026/11/09/china-extends-pause-on-rare-earth-export-curbs-for-two-months/",
+    "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list",
+    "https://www.scmp.com/economy/global-economy/article/3375609/china-approves-2-month-extension-select-us-export-restrictions"
+   ],
+   "exposure": "Accidental exposure, all before any number here was written. (1) round38/DOTS_R38.md printed the Desk's numbers for P35-18 (about 27 percent, the AI build-out break) and P35-12 (12 percent, a theme 4 question). (2) A Round 26 debate line printed a CME FedWatch figure of 85% for a January 2027 Fed hike, a 10-year Treasury yield near 5%, and a number 26 beside question P26-003. (3) A Round 35 claims table printed Polymarket prices of 30 December 2026: CoreWeave default before 2028 at 18.5, bankruptcy by 31 December 2027 at 14, a CoreWeave downgrade by 31 March 2027 at 11.5 and by 30 June 2027 at 25.5, defaults before 2028 for other AI borrowers from 5.5 to 28.5, and an Oracle downgrade before 2028 at 71.5 (R35F-02, R35F-03). (4) The private headline digest showed share price moves and one credit default swap level. (5) A news page read for P38-703 says a prediction market firm lists GPU rental forward curves, with no price shown. No market price or Desk number on this question was seen."
+  },
+  {
+   "id": "P38-703",
+   "p": 50,
+   "comparison_class": "New exchange contracts held in CFTC review past their planned launch",
+   "base_rate": "Thin: 2 of 2 novel contracts the expert knows the CFTC held in extended review ended in a block (election contracts in 2012 and 2023, knowledge), but those were election contracts, not commodity price futures.",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "Start from 0 of 2 launched, a smoothed chance of 25, odds 0.33. Commodity price futures face a lighter test than election contracts, and three exchanges want to list, so the class is likely to be allowed",
+     "factor": 4.0
+    },
+    {
+     "why": "The CFTC put the decision off to 2027 and may finish its own comment process first, so timing by 30 June is uncertain",
+     "factor": 0.75
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "The CFTC decides after May 2027 or asks for a new index design",
+     "chance": 35
+    },
+    {
+     "path": "The CFTC blocks the contracts or CME withdraws them",
+     "chance": 15
+    }
+   ],
+   "against": "The CFTC has already held the contracts three months past their planned date, commenters raised manipulation risk because few firms supply compute, and a Democratic Congress may press the CFTC to go slow.",
+   "moves_it": [
+    {
+     "what": "Any CFTC statement or order on compute derivatives",
+     "when": "2027-03-31"
+    },
+    {
+     "what": "A CME notice with a new launch date",
+     "when": "2027-06-30"
+    }
+   ],
+   "sources": [
+    "https://www.financemagnates.com/institutional-forex/cftc-plans-ai-compute-derivatives-consultation-as-cme-targets-october-5/",
+    "https://news.bloomberglaw.com/securities-law/ai-computing-futures-hit-speed-bump-over-manipulation-concerns"
+   ],
+   "exposure": "Accidental exposure, all before any number here was written. (1) round38/DOTS_R38.md printed the Desk's numbers for P35-18 (about 27 percent, the AI build-out break) and P35-12 (12 percent, a theme 4 question). (2) A Round 26 debate line printed a CME FedWatch figure of 85% for a January 2027 Fed hike, a 10-year Treasury yield near 5%, and a number 26 beside question P26-003. (3) A Round 35 claims table printed Polymarket prices of 30 December 2026: CoreWeave default before 2028 at 18.5, bankruptcy by 31 December 2027 at 14, a CoreWeave downgrade by 31 March 2027 at 11.5 and by 30 June 2027 at 25.5, defaults before 2028 for other AI borrowers from 5.5 to 28.5, and an Oracle downgrade before 2028 at 71.5 (R35F-02, R35F-03). (4) The private headline digest showed share price moves and one credit default swap level. (5) A news page read for P38-703 says a prediction market firm lists GPU rental forward curves, with no price shown. No market price or Desk number on this question was seen."
+  },
+  {
+   "id": "P38-704",
+   "p": 30,
+   "comparison_class": "Memory upturns since 2017 (3 cases) and the change on a year in Korea's chip exports after makers' quarterly growth slowed to near 10%",
+   "base_rate": "3 of 3 saw Korea's chip exports fall below the same month a year earlier within about 12 months, 2 deeply (2018 to 2019, 2022 to 2023) and 1 briefly (early 2025), the expert's knowledge, not re-read in this round.",
+   "distribution": {
+    "central": 70,
+    "spread": 14,
+    "threshold": 62.98,
+    "chance": 31,
+    "method": "Units: USD billion for November 2027. Two paths: no turn by mid-2027 (45 in 100) with November 2027 near 75 to 85, and a turn by mid-2027 (55 in 100) with a fall of about a fifth from a peak near 75, giving November 2027 near 55 to 68. The mix gives a central 70 and a standard deviation of about 14. P(below 62.98) = P(z below (62.98 - 70) / 14 = -0.50) = 0.31. The chain gives 30, used as the blind number."
+   },
+   "adjustments": [
+    {
+     "why": "Start from 3 of 3, a smoothed chance of 80, odds 4.0. The window ends in November and December 2026 exports were 18% above November, so the level was still rising fast and a fall below November 2026 needs a deep drop",
+     "factor": 0.4
+    },
+    {
+     "why": "Take-or-pay deals (USD 41B of commitments at Micron) and HBM contracts damp price falls, and Micron says supply stays tight in 2027 and 2028",
+     "factor": 0.5
+    },
+    {
+     "why": "The only AI-era case (early 2025) had a brief and shallow fall",
+     "factor": 0.55
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "Memory prices keep rising or hold through 2027, as Micron expects",
+     "chance": 45
+    },
+    {
+     "path": "Prices turn by mid-2027 but fall too little by November",
+     "chance": 25
+    }
+   ],
+   "against": "Micron says supply stays tight in 2027 and 2028, DRAM prices still rose about 10% on the quarter, take-or-pay deals hold USD 41B of commitments, and December 2026 exports were 18% above November.",
+   "moves_it": [
+    {
+     "what": "Micron fiscal second-quarter results and third-quarter guide",
+     "when": "2027-03-25"
+    },
+    {
+     "what": "Korea's May 2027 chip exports",
+     "when": "2027-06-01"
+    },
+    {
+     "what": "Micron fiscal third-quarter results",
+     "when": "2027-06-25"
+    },
+    {
+     "what": "Korea's August 2027 chip exports",
+     "when": "2027-09-01"
+    }
+   ],
+   "sources": [
+    "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
+    "https://koreatimes.co.kr/economy/20261201/koreas-monthly-exports-hit-1216-bil-in-november-on-record-chip-sales",
+    "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/21/south-korea039s-exports-hit-record-high-in-20-days-of-december-on-semiconductor-boom"
+   ],
+   "exposure": "Accidental exposure, all before any number here was written. (1) round38/DOTS_R38.md printed the Desk's numbers for P35-18 (about 27 percent, the AI build-out break) and P35-12 (12 percent, a theme 4 question). (2) A Round 26 debate line printed a CME FedWatch figure of 85% for a January 2027 Fed hike, a 10-year Treasury yield near 5%, and a number 26 beside question P26-003. (3) A Round 35 claims table printed Polymarket prices of 30 December 2026: CoreWeave default before 2028 at 18.5, bankruptcy by 31 December 2027 at 14, a CoreWeave downgrade by 31 March 2027 at 11.5 and by 30 June 2027 at 25.5, defaults before 2028 for other AI borrowers from 5.5 to 28.5, and an Oracle downgrade before 2028 at 71.5 (R35F-02, R35F-03). (4) The private headline digest showed share price moves and one credit default swap level. (5) A news page read for P38-703 says a prediction market firm lists GPU rental forward curves, with no price shown. No market price or Desk number on this question was seen."
+  },
+  {
+   "id": "P38-705",
+   "p": 56,
+   "comparison_class": "TSMC's end-of-year revenue growth in the year after a boom year, since 2000 (4 cases)",
+   "base_rate": "After boom years 2000, 2010, 2022 and 2024, fourth-quarter revenue in the next year grew less than 5% in 3 cases and about 20% in 1 (2025), so the A range held in 1 of 4 (the expert's knowledge, not re-read in this round).",
+   "distribution": {
+    "central": 15,
+    "spread": 18,
+    "threshold": "5 to below 35 percent growth",
+    "chance": 58,
+    "method": "Units: percent growth of October plus November 2027 over NT$1,148.80 billion. Inside view: the 2026 ramp was steep (November up 63.5%, January to November up 45.3%), so healthy 2027 growth of 25 to 30% for the year gives only about 13 to 22% for October and November against the high late-2026 base. Central 15, standard deviation 18 (judgment, wide for currency, memory and credit risks). P(5 to below 35) = P(-0.56 below z below 1.11) = 0.58. P(below 5) = 0.29. P(35 or more) = 0.13. The outside view (3 of 4 post-boom years below 5%) moves 2 points from A to B, and C gets 1 point from B for capacity and price rises. Final A 56, B 30, C 14."
+   },
+   "adjustments": [
+    {
+     "why": "Outside view: 3 of 4 years after a TSMC boom year ended with growth below 5%",
+     "factor": 0.93
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "The build stalls, growth below 5% (ending B)",
+     "chance": 30
+    },
+    {
+     "path": "The build speeds up, growth of 35% or more (ending C)",
+     "chance": 14
+    }
+   ],
+   "against": "The outside view favours B: in 3 of 4 years after a TSMC boom year, end-of-year growth was below 5%, and a memory turn or a credit break in 2027 could cut orders fast.",
+   "moves_it": [
+    {
+     "what": "Hyperscalers' 2027 spending plans",
+     "when": "2027-02-05"
+    },
+    {
+     "what": "TSMC January and February revenue (P38-701)",
+     "when": "2027-03-10"
+    },
+    {
+     "what": "Micron's quarterly results, a fall on the quarter points to B",
+     "when": "2027-06-25"
+    },
+    {
+     "what": "TSMC monthly revenue, two months in a row below the same month of 2026 point to B",
+     "when": "2027-10-10"
+    }
+   ],
+   "sources": [
+    "https://pr.tsmc.com/english/news/3361",
+    "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html"
+   ],
+   "exposure": "Accidental exposure, all before any number here was written. (1) round38/DOTS_R38.md printed the Desk's numbers for P35-18 (about 27 percent, the AI build-out break) and P35-12 (12 percent, a theme 4 question). (2) A Round 26 debate line printed a CME FedWatch figure of 85% for a January 2027 Fed hike, a 10-year Treasury yield near 5%, and a number 26 beside question P26-003. (3) A Round 35 claims table printed Polymarket prices of 30 December 2026: CoreWeave default before 2028 at 18.5, bankruptcy by 31 December 2027 at 14, a CoreWeave downgrade by 31 March 2027 at 11.5 and by 30 June 2027 at 25.5, defaults before 2028 for other AI borrowers from 5.5 to 28.5, and an Oracle downgrade before 2028 at 71.5 (R35F-02, R35F-03). (4) The private headline digest showed share price moves and one credit default swap level. (5) A news page read for P38-703 says a prediction market firm lists GPU rental forward curves, with no price shown. No market price or Desk number on this question was seen."
+  },
+  {
+   "id": "P38-706",
+   "p": 30,
+   "comparison_class": "TSMC's end-of-year revenue growth in the year after a boom year, since 2000 (4 cases)",
+   "base_rate": "After boom years 2000, 2010, 2022 and 2024, fourth-quarter revenue in the next year grew less than 5% in 3 cases and about 20% in 1 (2025), so the B range held in 3 of 4 (the expert's knowledge, not re-read in this round).",
+   "distribution": {
+    "central": 15,
+    "spread": 18,
+    "threshold": "below 5 percent growth",
+    "chance": 29,
+    "method": "Units: percent growth of October plus November 2027 over NT$1,148.80 billion. Inside view: the 2026 ramp was steep (November up 63.5%, January to November up 45.3%), so healthy 2027 growth of 25 to 30% for the year gives only about 13 to 22% for October and November against the high late-2026 base. Central 15, standard deviation 18 (judgment, wide for currency, memory and credit risks). P(5 to below 35) = P(-0.56 below z below 1.11) = 0.58. P(below 5) = 0.29. P(35 or more) = 0.13. The outside view (3 of 4 post-boom years below 5%) moves 2 points from A to B, and C gets 1 point from B for capacity and price rises. Final A 56, B 30, C 14."
+   },
+   "adjustments": [
+    {
+     "why": "Outside view: 3 of 4 years after a TSMC boom year ended with growth below 5%",
+     "factor": 1.05
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "Growth lands between 5% and 35% (ending A)",
+     "chance": 56
+    },
+    {
+     "path": "Growth of 35% or more (ending C)",
+     "chance": 14
+    }
+   ],
+   "against": "Orders and capacity for 2027 were set in 2026, TSMC raises prices, and November 2026 revenue was still 63.5% above a year earlier.",
+   "moves_it": [
+    {
+     "what": "Hyperscalers' 2027 spending plans",
+     "when": "2027-02-05"
+    },
+    {
+     "what": "TSMC January and February revenue (P38-701)",
+     "when": "2027-03-10"
+    },
+    {
+     "what": "Micron's quarterly results, a fall on the quarter points to B",
+     "when": "2027-06-25"
+    },
+    {
+     "what": "TSMC monthly revenue, two months in a row below the same month of 2026 point to B",
+     "when": "2027-10-10"
+    }
+   ],
+   "sources": [
+    "https://pr.tsmc.com/english/news/3361",
+    "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html"
+   ],
+   "exposure": "Accidental exposure, all before any number here was written. (1) round38/DOTS_R38.md printed the Desk's numbers for P35-18 (about 27 percent, the AI build-out break) and P35-12 (12 percent, a theme 4 question). (2) A Round 26 debate line printed a CME FedWatch figure of 85% for a January 2027 Fed hike, a 10-year Treasury yield near 5%, and a number 26 beside question P26-003. (3) A Round 35 claims table printed Polymarket prices of 30 December 2026: CoreWeave default before 2028 at 18.5, bankruptcy by 31 December 2027 at 14, a CoreWeave downgrade by 31 March 2027 at 11.5 and by 30 June 2027 at 25.5, defaults before 2028 for other AI borrowers from 5.5 to 28.5, and an Oracle downgrade before 2028 at 71.5 (R35F-02, R35F-03). (4) The private headline digest showed share price moves and one credit default swap level. (5) A news page read for P38-703 says a prediction market firm lists GPU rental forward curves, with no price shown. No market price or Desk number on this question was seen."
+  },
+  {
+   "id": "P38-707",
+   "p": 14,
+   "comparison_class": "TSMC's end-of-year revenue growth in the year after a boom year, since 2000 (4 cases)",
+   "base_rate": "After boom years 2000, 2010, 2022 and 2024, fourth-quarter revenue in the next year grew 35% or more in 0 of 4 cases (the expert's knowledge, not re-read in this round).",
+   "distribution": {
+    "central": 15,
+    "spread": 18,
+    "threshold": "35 percent growth or more",
+    "chance": 13,
+    "method": "Units: percent growth of October plus November 2027 over NT$1,148.80 billion. Inside view: the 2026 ramp was steep (November up 63.5%, January to November up 45.3%), so healthy 2027 growth of 25 to 30% for the year gives only about 13 to 22% for October and November against the high late-2026 base. Central 15, standard deviation 18 (judgment, wide for currency, memory and credit risks). P(5 to below 35) = P(-0.56 below z below 1.11) = 0.58. P(below 5) = 0.29. P(35 or more) = 0.13. The outside view (3 of 4 post-boom years below 5%) moves 2 points from A to B, and C gets 1 point from B for capacity and price rises. Final A 56, B 30, C 14."
+   },
+   "adjustments": [
+    {
+     "why": "TSMC adds capacity and raises prices, and November 2026 grew 63.5% on a year",
+     "factor": 1.08
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "Growth lands between 5% and 35% (ending A)",
+     "chance": 56
+    },
+    {
+     "path": "Growth below 5% (ending B)",
+     "chance": 30
+    }
+   ],
+   "against": "Growth of 35% on the late-2026 level needs TSMC's monthly revenue near NT$775 billion in October and November 2027, far above any month yet recorded (the highest in the Desk's records is NT$586.89 billion, October 2026).",
+   "moves_it": [
+    {
+     "what": "Hyperscalers' 2027 spending plans",
+     "when": "2027-02-05"
+    },
+    {
+     "what": "TSMC January and February revenue (P38-701)",
+     "when": "2027-03-10"
+    },
+    {
+     "what": "Micron's quarterly results, a fall on the quarter points to B",
+     "when": "2027-06-25"
+    },
+    {
+     "what": "TSMC monthly revenue, two months in a row below the same month of 2026 point to B",
+     "when": "2027-10-10"
+    }
+   ],
+   "sources": [
+    "https://pr.tsmc.com/english/news/3361",
+    "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html"
+   ],
+   "exposure": "Accidental exposure, all before any number here was written. (1) round38/DOTS_R38.md printed the Desk's numbers for P35-18 (about 27 percent, the AI build-out break) and P35-12 (12 percent, a theme 4 question). (2) A Round 26 debate line printed a CME FedWatch figure of 85% for a January 2027 Fed hike, a 10-year Treasury yield near 5%, and a number 26 beside question P26-003. (3) A Round 35 claims table printed Polymarket prices of 30 December 2026: CoreWeave default before 2028 at 18.5, bankruptcy by 31 December 2027 at 14, a CoreWeave downgrade by 31 March 2027 at 11.5 and by 30 June 2027 at 25.5, defaults before 2028 for other AI borrowers from 5.5 to 28.5, and an Oracle downgrade before 2028 at 71.5 (R35F-02, R35F-03). (4) The private headline digest showed share price moves and one credit default swap level. (5) A news page read for P38-703 says a prediction market firm lists GPU rental forward curves, with no price shown. No market price or Desk number on this question was seen."
+  }
+ ]
+}

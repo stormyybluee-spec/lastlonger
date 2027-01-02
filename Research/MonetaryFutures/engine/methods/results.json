@@ -1,0 +1,1617 @@
+{
+ "batch": 1,
+ "plan": "engine/methods/TRIAL_PLAN.md",
+ "plan_commit": "7363c35",
+ "seed": 20261227,
+ "draws": 2000,
+ "margin": 0.02,
+ "bh_q": 0.1,
+ "tries": 18,
+ "tools": {
+  "scores": {
+   "ok": true,
+   "what": "the true probability, range and quantile score best on simulated data"
+  },
+  "calibration": {
+   "ok": true,
+   "what": "a calibrated simulated forecaster passes the reliability table"
+  },
+  "dm": {
+   "ok": true,
+   "what": "the test finds a known gain and no gain where there is none"
+  },
+  "bootstrap": {
+   "ok": true,
+   "what": "the block bootstrap finds a known gain and a known loss"
+  },
+  "bh": {
+   "ok": true,
+   "what": "the textbook example gives the textbook answer"
+  },
+  "tstat": {
+   "ok": true,
+   "what": "the hurdle flag is set at 3.0"
+  },
+  "realtime": {
+   "ok": true,
+   "what": "first and latest published growth differ in 238 quarters, so the first releases are real"
+  },
+  "leak": {
+   "ok": true,
+   "what": "a planted future value raises an error and a row known later is left out"
+  },
+  "garch": {
+   "ok": 1.0,
+   "what": "a simulated GARCH(1,1) with alpha plus beta of 0.95 is recovered"
+  }
+ },
+ "data": [
+  {
+   "name": "JSTdatasetR6.xlsx",
+   "url": "https://www.macrohistory.net/app/download/9834512569/JSTdatasetR6.xlsx?t=1763503850",
+   "fetched": "2026-12-27T16:07:34Z",
+   "http": 200,
+   "bytes": 1408158,
+   "sha256": "c1bb91fe56ea50d4f27af5c0fc897d481e89ae38ce41eaecab62134c9354981d"
+  },
+  {
+   "name": "h15_package.zip",
+   "url": "https://www.federalreserve.gov/datadownload/Output.aspx?rel=H15&filetype=zip",
+   "fetched": "2026-12-27T16:07:42Z",
+   "http": 200,
+   "bytes": 4256359,
+   "sha256": "bf36784842d2273dc181726a4c51d7d55ca21dd4ffbc8f3e374e90a8c994faf2"
+  },
+  {
+   "name": "gsw_feds200628.csv",
+   "url": "https://www.federalreserve.gov/data/yield-curve-tables/feds200628.csv",
+   "fetched": "2026-12-27T16:07:43Z",
+   "http": 200,
+   "bytes": 16694173,
+   "sha256": "0f99ff4155d398351baed2413037ef511bd54991757fe27657d446f39d7d3614"
+  },
+  {
+   "name": "ebp.csv",
+   "url": "https://www.federalreserve.gov/econres/notes/feds-notes/ebp_csv.csv",
+   "fetched": "2026-12-27T16:06:22Z",
+   "http": 200,
+   "bytes": 44772,
+   "sha256": "99de1986c02484dbe21e2918f358a8d1a1d59ae4973ed4584b952575629f8d71"
+  },
+  {
+   "name": "nfci.csv",
+   "url": "https://www.chicagofed.org/-/media/publications/nfci/nfci-data-series-csv.csv",
+   "fetched": "2026-12-27T16:07:43Z",
+   "http": 200,
+   "bytes": 147619,
+   "sha256": "f55f3b1bb92626e13f02308b278cee15b03dbeb97037d91b0e308a1d6d2e479c"
+  },
+  {
+   "name": "epu_us.xlsx",
+   "url": "https://www.policyuncertainty.com/media/US_Policy_Uncertainty_Data.xlsx",
+   "fetched": "2026-12-27T16:07:41Z",
+   "http": 200,
+   "bytes": 71009,
+   "sha256": "62797c0d11bbf77e3ccdeba225d694c5fcf31af7ea9c2caab46d6ca946f7c3aa"
+  },
+  {
+   "name": "gpr_export.xls",
+   "url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_export.xls",
+   "fetched": "2026-12-27T16:07:41Z",
+   "http": 200,
+   "bytes": 2720256,
+   "sha256": "78b4329f756fc51aed4f06371e78212aa27e05b5ed2ed4751d1a80eed1bf9c7d"
+  },
+  {
+   "name": "nber_bcdc.xlsx",
+   "url": "https://www.nber.org/sites/default/files/2023-03/BCDC_spreadsheet_for_website.xlsx",
+   "fetched": "2026-12-27T16:07:41Z",
+   "http": 200,
+   "bytes": 20817,
+   "sha256": "48cd8ba790b500211d3060bd92263f206ee6c4544840ec02310d93424faebeed"
+  },
+  {
+   "name": "SPFmicrodata.xlsx",
+   "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/survey-of-professional-forecasters/historical-data/SPFmicrodata.xlsx?sc_lang=en&hash=FC620719B822510E",
+   "fetched": "2026-12-27T16:07:36Z",
+   "http": 200,
+   "bytes": 24711266,
+   "sha256": "c944045b567ab58e53af3dc7e065356d9befb9da8a57eecce0e767ce464be17a"
+  },
+  {
+   "name": "medianGrowth.xlsx",
+   "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/survey-of-professional-forecasters/historical-data/medianGrowth.xlsx?sc_lang=en&hash=44EE1B3E0569944F",
+   "fetched": "2026-12-27T16:07:37Z",
+   "http": 200,
+   "bytes": 145146,
+   "sha256": "e832e1a10c4999d21da0c1425406b1338ef6e4cbca9d327491783e91a1705838"
+  },
+  {
+   "name": "routput_fst.xlsx",
+   "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/real-time-data/data-files/xlsx/routput_first_second_third.xlsx?sc_lang=en&hash=AB8BB59BBBF6840DE1448851E90D7A80",
+   "fetched": "2026-12-27T16:07:39Z",
+   "http": 200,
+   "bytes": 16469,
+   "sha256": "0e93ba6e1d72960bfbe58392f457e6612a06546069527b60838ee31639cf4c92"
+  }
+ ],
+ "trials": [
+  {
+   "id": "A1",
+   "score": "Brier",
+   "main": {
+    "n": 646,
+    "periods": 36,
+    "loss_method": 0.03269588839981883,
+    "loss_benchmark": 0.033009195897805314,
+    "skill": 0.00949152166434064
+   },
+   "p_boot": 0.004997501249375313,
+   "dm_t": 3.1136342637911603,
+   "dm_p": 0.0009239920377149824,
+   "all": {
+    "n": 646,
+    "periods": 36,
+    "loss_method": 0.03269588839981883,
+    "loss_benchmark": 0.033009195897805314,
+    "skill": 0.00949152166434064
+   },
+   "fallback_dates": 0,
+   "brier_method": 0.03269588839981883,
+   "brier_benchmark": 0.033009195897805314,
+   "log_method": 0.14468137802453276,
+   "log_benchmark": 0.1502772198810823,
+   "auroc_method": 0.6815996503496503,
+   "auroc_benchmark": 0.19208916083916083,
+   "events": 22,
+   "reliability": [
+    {
+     "bin": "0 to 0.05",
+     "n": 618,
+     "mean_forecast": 0.0267,
+     "observed": 0.0324
+    },
+    {
+     "bin": "0.05 to 0.1",
+     "n": 27,
+     "mean_forecast": 0.0638,
+     "observed": 0.0741
+    },
+    {
+     "bin": "0.1 to 0.2",
+     "n": 1,
+     "mean_forecast": 0.124,
+     "observed": 0.0
+    }
+   ],
+   "warnings": {
+    "warnings": 10,
+    "hits": 0,
+    "false_alarms": 10,
+    "windows_with_crisis": 22,
+    "horizon_years": 1
+   },
+   "mm": "MM-252",
+   "name": "Credit growth (Schularick and Taylor)",
+   "benchmark": "the base rate",
+   "bh_pass": true,
+   "holm_pass": true,
+   "t_above_3": true,
+   "hindsight": "today's values of history, not first releases",
+   "verdict": "on trial"
+  },
+  {
+   "id": "A2",
+   "score": "Brier",
+   "main": {
+    "n": 612,
+    "periods": 34,
+    "loss_method": 0.09276108939712803,
+    "loss_benchmark": 0.09757515614939574,
+    "skill": 0.049337013049684186
+   },
+   "p_boot": 0.14192903548225888,
+   "dm_t": 1.0289284269784644,
+   "dm_p": 0.1517566545283806,
+   "all": {
+    "n": 612,
+    "periods": 34,
+    "loss_method": 0.09276108939712803,
+    "loss_benchmark": 0.09757515614939574,
+    "skill": 0.049337013049684186
+   },
+   "fallback_dates": 0,
+   "brier_method": 0.09276108939712803,
+   "brier_benchmark": 0.09757515614939574,
+   "log_method": 0.3237502439902027,
+   "log_benchmark": 0.3495683071153657,
+   "auroc_method": 0.6765456765456765,
+   "auroc_benchmark": 0.11938061938061938,
+   "events": 66,
+   "reliability": [
+    {
+     "bin": "0 to 0.05",
+     "n": 59,
+     "mean_forecast": 0.03,
+     "observed": 0.0
+    },
+    {
+     "bin": "0.05 to 0.1",
+     "n": 257,
+     "mean_forecast": 0.0794,
+     "observed": 0.0545
+    },
+    {
+     "bin": "0.1 to 0.2",
+     "n": 267,
+     "mean_forecast": 0.1269,
+     "observed": 0.161
+    },
+    {
+     "bin": "0.2 to 0.4",
+     "n": 28,
+     "mean_forecast": 0.2923,
+     "observed": 0.3214
+    },
+    {
+     "bin": "0.4 to 1",
+     "n": 1,
+     "mean_forecast": 0.433,
+     "observed": 0.0
+    }
+   ],
+   "warnings": {
+    "warnings": 26,
+    "hits": 9,
+    "false_alarms": 17,
+    "windows_with_crisis": 66,
+    "horizon_years": 3
+   },
+   "second": {
+    "against": "A1's credit growth logit on the same three-year target and rows",
+    "n": 612,
+    "periods": 34,
+    "loss_method": 0.09276108939712803,
+    "loss_benchmark": 0.09199463529958887,
+    "skill": -0.008331508625944561,
+    "p_boot": 0.617191404297851
+   },
+   "bis_flags_descriptive": {
+    "gap_above_2": {
+     "warnings": 282,
+     "hits": 52,
+     "false_alarms": 230,
+     "windows_with_crisis": 66,
+     "windows_with_crisis_flagged": 52
+    },
+    "gap_above_10": {
+     "warnings": 80,
+     "hits": 23,
+     "false_alarms": 57,
+     "windows_with_crisis": 66,
+     "windows_with_crisis_flagged": 23
+    }
+   },
+   "mm": "MM-257",
+   "name": "Credit-to-GDP gap (Borio and Lowe)",
+   "benchmark": "the base rate",
+   "bh_pass": false,
+   "holm_pass": false,
+   "t_above_3": false,
+   "hindsight": "today's values of history, not first releases",
+   "verdict": "on trial"
+  },
+  {
+   "id": "A3",
+   "score": "squared error",
+   "main": {
+    "n": 567,
+    "periods": 32,
+    "loss_method": 34.35475238180795,
+    "loss_benchmark": 37.01781153261184,
+    "skill": 0.07193994027598838
+   },
+   "p_boot": 0.014992503748125937,
+   "dm_t": 1.9095850677736812,
+   "dm_p": 0.028093329614438223,
+   "all": {
+    "n": 584,
+    "periods": 33,
+    "loss_method": 36.84730033644617,
+    "loss_benchmark": 38.91118573086348,
+    "skill": 0.05304092783737213
+   },
+   "fallback_dates": 0,
+   "r2_oos": 0.07193994027598838,
+   "mm": "MM-254",
+   "name": "Household debt and growth (Mian, Sufi and Verner)",
+   "benchmark": "past growth alone",
+   "bh_pass": true,
+   "holm_pass": false,
+   "t_above_3": false,
+   "hindsight": "today's values of history, not first releases",
+   "verdict": "in use"
+  },
+  {
+   "id": "A4",
+   "score": "squared error",
+   "main": {
+    "n": 479,
+    "periods": 31,
+    "loss_method": 2672.1653155014696,
+    "loss_benchmark": 1962.4516743109853,
+    "skill": -0.3616464295558586
+   },
+   "p_boot": 0.9565217391304348,
+   "dm_t": -1.36153522429889,
+   "dm_p": 0.9133276950898301,
+   "all": {
+    "n": 479,
+    "periods": 31,
+    "loss_method": 2672.1653155014696,
+    "loss_benchmark": 1962.4516743109853,
+    "skill": -0.3616464295558586
+   },
+   "fallback_dates": 0,
+   "r2_oos": -0.3616464295558586,
+   "mm": "MM-110",
+   "name": "Dividend-price ratio and stock returns",
+   "benchmark": "each country's historical mean",
+   "bh_pass": false,
+   "holm_pass": false,
+   "t_above_3": false,
+   "hindsight": "today's values of history, not first releases",
+   "verdict": "failed"
+  },
+  {
+   "id": "B1",
+   "score": "Brier",
+   "main": {
+    "n": 454,
+    "periods": 454,
+    "loss_method": 0.14522966697715337,
+    "loss_benchmark": 0.15824509003553106,
+    "skill": 0.08224851118891152
+   },
+   "p_boot": 0.12743628185907047,
+   "dm_t": 0.6231133580365453,
+   "dm_p": 0.2666050160980211,
+   "all": {
+    "n": 468,
+    "periods": 468,
+    "loss_method": 0.14729528071065612,
+    "loss_benchmark": 0.16809387979800547,
+    "skill": 0.12373204254873849
+   },
+   "fallback_dates": 0,
+   "brier_method": 0.14522966697715337,
+   "brier_benchmark": 0.15824509003553106,
+   "log_method": 0.4585124176714497,
+   "log_benchmark": 0.5020811864103802,
+   "auroc_method": 0.6687107100158124,
+   "auroc_benchmark": 0.4702649542982761,
+   "events": 67,
+   "reliability": [
+    {
+     "bin": "0 to 0.05",
+     "n": 65,
+     "mean_forecast": 0.0295,
+     "observed": 0.0462
+    },
+    {
+     "bin": "0.05 to 0.1",
+     "n": 68,
+     "mean_forecast": 0.078,
+     "observed": 0.1324
+    },
+    {
+     "bin": "0.1 to 0.2",
+     "n": 77,
+     "mean_forecast": 0.1492,
+     "observed": 0.1299
+    },
+    {
+     "bin": "0.2 to 0.4",
+     "n": 142,
+     "mean_forecast": 0.287,
+     "observed": 0.0986
+    },
+    {
+     "bin": "0.4 to 1",
+     "n": 102,
+     "mean_forecast": 0.5471,
+     "observed": 0.3039
+    }
+   ],
+   "warnings": {
+    "recessions": [
+     {
+      "peak": "1990-07",
+      "hit": false,
+      "lead_months": null,
+      "scored": true
+     },
+     {
+      "peak": "2001-03",
+      "hit": true,
+      "lead_months": 7,
+      "scored": true
+     },
+     {
+      "peak": "2007-12",
+      "hit": true,
+      "lead_months": 16,
+      "scored": true
+     },
+     {
+      "peak": "2020-02",
+      "hit": true,
+      "lead_months": 8,
+      "scored": false
+     }
+    ],
+    "false_alarm_months": 19,
+    "false_alarm_runs": 2,
+    "warning_months": 28
+   },
+   "gain_split": {
+    "total_gain": 5.909002068503473,
+    "calm": {
+     "months": 387,
+     "gain": 5.391828448248725
+    },
+    "before": {
+     "months": 33,
+     "gain": 7.685159148111813
+    },
+    "during": {
+     "months": 34,
+     "gain": -7.167985527857065
+    }
+   },
+   "odds_before": {
+    "1990": {
+     "method_mean": 0.4755398658970624,
+     "method_max": 0.5654005281001239,
+     "benchmark_mean": 0.36007541886195904,
+     "base_rate": 0.365,
+     "scored": true
+    },
+    "2001": {
+     "method_mean": 0.5872537513801198,
+     "method_max": 0.7202482680957779,
+     "benchmark_mean": 0.30929130045946973,
+     "base_rate": 0.3125,
+     "scored": true
+    },
+    "2007": {
+     "method_mean": 0.5495074340030578,
+     "method_max": 0.6815857489005199,
+     "benchmark_mean": 0.2994398812358863,
+     "base_rate": 0.3021346469622332,
+     "scored": true
+    },
+    "2020": {
+     "method_mean": 0.5419666500070096,
+     "method_max": 0.6281912093546574,
+     "benchmark_mean": 0.2800846664850716,
+     "base_rate": 0.28211920529801326,
+     "scored": false
+    }
+   },
+   "odds_2022_2023": {
+    "max": 0.8565474204793981,
+    "mean": 0.5708503891905651,
+    "benchmark_mean": 0.2765372174751775,
+    "base_rate": 0.2779827798277983,
+    "note": "no recession followed these months"
+   },
+   "mm": "MM-288",
+   "name": "Yield curve (Estrella and Mishkin)",
+   "benchmark": "the base rate",
+   "bh_pass": false,
+   "holm_pass": false,
+   "t_above_3": false,
+   "hindsight": "none known, the data are as they were known at the time",
+   "verdict": "on trial"
+  },
+  {
+   "id": "B2",
+   "score": "Brier",
+   "main": {
+    "n": 454,
+    "periods": 454,
+    "loss_method": 0.13597644235109554,
+    "loss_benchmark": 0.14501825931591963,
+    "skill": 0.062349506934341714
+   },
+   "p_boot": 0.13243378310844578,
+   "dm_t": 0.5575365159991151,
+   "dm_p": 0.28858045863118864,
+   "all": {
+    "n": 468,
+    "periods": 468,
+    "loss_method": 0.13972975641674193,
+    "loss_benchmark": 0.15680510133451575,
+    "skill": 0.10889534060085593
+   },
+   "fallback_dates": 0,
+   "brier_method": 0.13597644235109554,
+   "brier_benchmark": 0.14501825931591963,
+   "log_method": 0.4310923428478958,
+   "log_benchmark": 0.4711782477307403,
+   "auroc_method": 0.7089359404527749,
+   "auroc_benchmark": 0.41083342975047243,
+   "events": 67,
+   "reliability": [
+    {
+     "bin": "0 to 0.05",
+     "n": 22,
+     "mean_forecast": 0.0329,
+     "observed": 0.0
+    },
+    {
+     "bin": "0.05 to 0.1",
+     "n": 37,
+     "mean_forecast": 0.0754,
+     "observed": 0.0
+    },
+    {
+     "bin": "0.1 to 0.2",
+     "n": 110,
+     "mean_forecast": 0.1571,
+     "observed": 0.0818
+    },
+    {
+     "bin": "0.2 to 0.4",
+     "n": 192,
+     "mean_forecast": 0.2818,
+     "observed": 0.1615
+    },
+    {
+     "bin": "0.4 to 1",
+     "n": 93,
+     "mean_forecast": 0.507,
+     "observed": 0.2903
+    }
+   ],
+   "warnings": {
+    "recessions": [
+     {
+      "peak": "1990-07",
+      "hit": false,
+      "lead_months": null,
+      "scored": true
+     },
+     {
+      "peak": "2001-03",
+      "hit": true,
+      "lead_months": 6,
+      "scored": true
+     },
+     {
+      "peak": "2007-12",
+      "hit": true,
+      "lead_months": 16,
+      "scored": true
+     },
+     {
+      "peak": "2020-02",
+      "hit": true,
+      "lead_months": 9,
+      "scored": false
+     }
+    ],
+    "false_alarm_months": 18,
+    "false_alarm_runs": 2,
+    "warning_months": 31
+   },
+   "gain_split": {
+    "total_gain": 4.104984902030132,
+    "calm": {
+     "months": 387,
+     "gain": -3.7417779076953117
+    },
+    "before": {
+     "months": 33,
+     "gain": 7.7369692688448275
+    },
+    "during": {
+     "months": 34,
+     "gain": 0.10979354088061644
+    }
+   },
+   "odds_before": {
+    "1990": {
+     "method_mean": 0.3981390979770118,
+     "method_max": 0.559941110333812,
+     "benchmark_mean": 0.302477148524938,
+     "base_rate": 0.3079470198675497,
+     "scored": true
+    },
+    "2001": {
+     "method_mean": 0.46997872294829673,
+     "method_max": 0.6709851400970279,
+     "benchmark_mean": 0.2571918207428082,
+     "base_rate": 0.26046511627906976,
+     "scored": true
+    },
+    "2007": {
+     "method_mean": 0.538522255747698,
+     "method_max": 0.6584875652848003,
+     "benchmark_mean": 0.253641533807831,
+     "base_rate": 0.2563600782778865,
+     "scored": true
+    },
+    "2020": {
+     "method_mean": 0.4875521509029576,
+     "method_max": 0.5887915237715524,
+     "benchmark_mean": 0.2415159914600656,
+     "base_rate": 0.243531202435312,
+     "scored": false
+    }
+   },
+   "odds_2022_2023": {
+    "max": 0.8557941771501372,
+    "mean": 0.451432365012006,
+    "benchmark_mean": 0.23971425592523476,
+    "base_rate": 0.24195804195804196,
+    "note": "no recession followed these months"
+   },
+   "second": {
+    "against": "B1's yield curve probit on the same months",
+    "n": 454,
+    "periods": 454,
+    "loss_method": 0.13597644235109554,
+    "loss_benchmark": 0.1368976972688792,
+    "skill": 0.00672951361610008,
+    "p_boot": 0.5307346326836582
+   },
+   "mm": "MM-289",
+   "name": "Near-term forward spread (Engstrom and Sharpe)",
+   "benchmark": "the base rate",
+   "bh_pass": false,
+   "holm_pass": false,
+   "t_above_3": false,
+   "hindsight": "none known, the data are as they were known at the time",
+   "verdict": "on trial"
+  },
+  {
+   "id": "B3",
+   "score": "Brier",
+   "main": {
+    "n": 454,
+    "periods": 454,
+    "loss_method": 0.1335946270562685,
+    "loss_benchmark": 0.16995538159960294,
+    "skill": 0.21394294314843498
+   },
+   "p_boot": 0.08445777111444278,
+   "dm_t": 1.3683124102529503,
+   "dm_p": 0.08560715391385987,
+   "all": {
+    "n": 468,
+    "periods": 468,
+    "loss_method": 0.1378175009402321,
+    "loss_benchmark": 0.170123772405017,
+    "skill": 0.1898986309089874
+   },
+   "fallback_dates": 0,
+   "brier_method": 0.1335946270562685,
+   "brier_benchmark": 0.16995538159960294,
+   "log_method": 0.4296705717679626,
+   "log_benchmark": 0.5162684558722136,
+   "auroc_method": 0.8901615951251495,
+   "auroc_benchmark": 0.6695591808399861,
+   "events": 67,
+   "reliability": [
+    {
+     "bin": "0 to 0.05",
+     "n": 126,
+     "mean_forecast": 0.0181,
+     "observed": 0.0
+    },
+    {
+     "bin": "0.05 to 0.1",
+     "n": 39,
+     "mean_forecast": 0.0719,
+     "observed": 0.0
+    },
+    {
+     "bin": "0.1 to 0.2",
+     "n": 63,
+     "mean_forecast": 0.1414,
+     "observed": 0.0
+    },
+    {
+     "bin": "0.2 to 0.4",
+     "n": 85,
+     "mean_forecast": 0.2931,
+     "observed": 0.1176
+    },
+    {
+     "bin": "0.4 to 1",
+     "n": 141,
+     "mean_forecast": 0.7145,
+     "observed": 0.4043
+    }
+   ],
+   "warnings": {
+    "recessions": [
+     {
+      "peak": "1990-07",
+      "hit": true,
+      "lead_months": 18,
+      "scored": true
+     },
+     {
+      "peak": "2001-03",
+      "hit": true,
+      "lead_months": 12,
+      "scored": true
+     },
+     {
+      "peak": "2007-12",
+      "hit": true,
+      "lead_months": 5,
+      "scored": true
+     },
+     {
+      "peak": "2020-02",
+      "hit": true,
+      "lead_months": 14,
+      "scored": false
+     }
+    ],
+    "false_alarm_months": 38,
+    "false_alarm_runs": 8,
+    "warning_months": 76
+   },
+   "gain_split": {
+    "total_gain": 16.50778256267383,
+    "calm": {
+     "months": 387,
+     "gain": 1.0680139870529235
+    },
+    "before": {
+     "months": 33,
+     "gain": -0.11024443062134945
+    },
+    "during": {
+     "months": 34,
+     "gain": 15.550013006242258
+    }
+   },
+   "odds_before": {
+    "1990": {
+     "method_mean": 0.8250448017503819,
+     "method_max": 0.9956727132298029,
+     "benchmark_mean": 0.6761061248283112,
+     "base_rate": 0.4294478527607362,
+     "scored": true
+    },
+    "2001": {
+     "method_mean": 0.940660040015311,
+     "method_max": 0.9996601444727253,
+     "benchmark_mean": 0.7088995742399321,
+     "base_rate": 0.30584192439862545,
+     "scored": true
+    },
+    "2007": {
+     "method_mean": 0.4525899765021992,
+     "method_max": 0.587093823281037,
+     "benchmark_mean": 0.6299558267163927,
+     "base_rate": 0.2903225806451613,
+     "scored": true
+    },
+    "2020": {
+     "method_mean": 0.4997744025629543,
+     "method_max": 0.6410401572037159,
+     "benchmark_mean": 0.5945148432638823,
+     "base_rate": 0.2644787644787645,
+     "scored": false
+    }
+   },
+   "odds_2022_2023": {
+    "max": 0.9679189737730587,
+    "mean": 0.5862319058356568,
+    "benchmark_mean": 0.6037752806512047,
+    "base_rate": 0.2604166666666667,
+    "note": "no recession followed these months"
+   },
+   "mm": "MM-261",
+   "name": "Excess bond premium (Gilchrist and Zakrajsek)",
+   "benchmark": "the yield curve alone",
+   "bh_pass": false,
+   "holm_pass": false,
+   "t_above_3": false,
+   "hindsight": "the bond premium is re-estimated with later data",
+   "verdict": "on trial"
+  },
+  {
+   "id": "B4",
+   "score": "Brier",
+   "main": {
+    "n": 454,
+    "periods": 454,
+    "loss_method": 0.11088159640712637,
+    "loss_benchmark": 0.16377608588275336,
+    "skill": 0.32296833320033025
+   },
+   "p_boot": 0.025487256371814093,
+   "dm_t": 2.277986289842295,
+   "dm_p": 0.011363697232040226,
+   "all": {
+    "n": 468,
+    "periods": 468,
+    "loss_method": 0.12068759630861124,
+    "loss_benchmark": 0.16422015206514054,
+    "skill": 0.26508656342774195
+   },
+   "fallback_dates": 0,
+   "brier_method": 0.11088159640712637,
+   "brier_benchmark": 0.16377608588275336,
+   "log_method": 0.345937384798944,
+   "log_benchmark": 0.5020859812138159,
+   "auroc_method": 0.8332369161942227,
+   "auroc_benchmark": 0.6733387326931235,
+   "events": 67,
+   "reliability": [
+    {
+     "bin": "0 to 0.05",
+     "n": 213,
+     "mean_forecast": 0.0157,
+     "observed": 0.0282
+    },
+    {
+     "bin": "0.05 to 0.1",
+     "n": 60,
+     "mean_forecast": 0.0742,
+     "observed": 0.0667
+    },
+    {
+     "bin": "0.1 to 0.2",
+     "n": 79,
+     "mean_forecast": 0.1423,
+     "observed": 0.1899
+    },
+    {
+     "bin": "0.2 to 0.4",
+     "n": 57,
+     "mean_forecast": 0.2966,
+     "observed": 0.386
+    },
+    {
+     "bin": "0.4 to 1",
+     "n": 45,
+     "mean_forecast": 0.5733,
+     "observed": 0.4444
+    }
+   ],
+   "warnings": {
+    "recessions": [
+     {
+      "peak": "1990-07",
+      "hit": false,
+      "lead_months": null,
+      "scored": true
+     },
+     {
+      "peak": "2001-03",
+      "hit": true,
+      "lead_months": 4,
+      "scored": true
+     },
+     {
+      "peak": "2007-12",
+      "hit": false,
+      "lead_months": null,
+      "scored": true
+     },
+     {
+      "peak": "2020-02",
+      "hit": false,
+      "lead_months": null,
+      "scored": false
+     }
+    ],
+    "false_alarm_months": 14,
+    "false_alarm_runs": 1,
+    "warning_months": 20
+   },
+   "gain_split": {
+    "total_gain": 24.014098221934645,
+    "calm": {
+     "months": 387,
+     "gain": 32.35596164437197
+    },
+    "before": {
+     "months": 33,
+     "gain": -9.54154024331883
+    },
+    "during": {
+     "months": 34,
+     "gain": 1.1996768208815054
+    }
+   },
+   "odds_before": {
+    "1990": {
+     "method_mean": 0.2537071764497996,
+     "method_max": 0.3784955386156673,
+     "benchmark_mean": 0.6437293998130192,
+     "base_rate": 0.37967914438502676,
+     "scored": true
+    },
+    "2001": {
+     "method_mean": 0.44005941192231407,
+     "method_max": 0.6179690556412039,
+     "benchmark_mean": 0.700958871517445,
+     "base_rate": 0.2857142857142857,
+     "scored": true
+    },
+    "2007": {
+     "method_mean": 0.3943550715771988,
+     "method_max": 0.4579915718254833,
+     "benchmark_mean": 0.6243812515432825,
+     "base_rate": 0.27525252525252525,
+     "scored": true
+    },
+    "2020": {
+     "method_mean": 0.31327890620123705,
+     "method_max": 0.42333854791580094,
+     "benchmark_mean": 0.5901469341989091,
+     "base_rate": 0.25461254612546125,
+     "scored": false
+    }
+   },
+   "odds_2022_2023": {
+    "max": 0.9040517595232918,
+    "mean": 0.5375957022654321,
+    "benchmark_mean": 0.6017930239641499,
+    "base_rate": 0.25166666666666665,
+    "note": "no recession followed these months"
+   },
+   "mm": "MM-263",
+   "name": "NFCI (Brave and Butters)",
+   "benchmark": "the yield curve alone",
+   "bh_pass": true,
+   "holm_pass": false,
+   "t_above_3": false,
+   "hindsight": "the NFCI is re-estimated with later data",
+   "verdict": "in use"
+  },
+  {
+   "id": "B5",
+   "score": "Brier",
+   "main": {
+    "n": 454,
+    "periods": 454,
+    "loss_method": 0.16869542826858372,
+    "loss_benchmark": 0.14522966697715337,
+    "skill": -0.16157691317382028
+   },
+   "p_boot": 0.9635182408795602,
+   "dm_t": -2.484313899115212,
+   "dm_p": 0.9935099332980605,
+   "all": {
+    "n": 468,
+    "periods": 468,
+    "loss_method": 0.16724027793979077,
+    "loss_benchmark": 0.14729528071065612,
+    "skill": -0.13540825702565584
+   },
+   "fallback_dates": 0,
+   "brier_method": 0.16869542826858372,
+   "brier_benchmark": 0.14522966697715337,
+   "log_method": 0.5098786334631229,
+   "log_benchmark": 0.4585124176714497,
+   "auroc_method": 0.6727987967141039,
+   "auroc_benchmark": 0.6687107100158124,
+   "events": 67,
+   "reliability": [
+    {
+     "bin": "0 to 0.05",
+     "n": 50,
+     "mean_forecast": 0.0337,
+     "observed": 0.02
+    },
+    {
+     "bin": "0.05 to 0.1",
+     "n": 40,
+     "mean_forecast": 0.076,
+     "observed": 0.075
+    },
+    {
+     "bin": "0.1 to 0.2",
+     "n": 88,
+     "mean_forecast": 0.1423,
+     "observed": 0.1364
+    },
+    {
+     "bin": "0.2 to 0.4",
+     "n": 121,
+     "mean_forecast": 0.3024,
+     "observed": 0.0909
+    },
+    {
+     "bin": "0.4 to 1",
+     "n": 155,
+     "mean_forecast": 0.5698,
+     "observed": 0.2581
+    }
+   ],
+   "warnings": {
+    "recessions": [
+     {
+      "peak": "1990-07",
+      "hit": false,
+      "lead_months": null,
+      "scored": true
+     },
+     {
+      "peak": "2001-03",
+      "hit": true,
+      "lead_months": 8,
+      "scored": true
+     },
+     {
+      "peak": "2007-12",
+      "hit": true,
+      "lead_months": 16,
+      "scored": true
+     },
+     {
+      "peak": "2020-02",
+      "hit": true,
+      "lead_months": 14,
+      "scored": false
+     }
+    ],
+    "false_alarm_months": 37,
+    "false_alarm_runs": 6,
+    "warning_months": 50
+   },
+   "gain_split": {
+    "total_gain": -10.653455626309373,
+    "calm": {
+     "months": 387,
+     "gain": -16.058690524638997
+    },
+    "before": {
+     "months": 33,
+     "gain": 1.9793394197930565
+    },
+    "during": {
+     "months": 34,
+     "gain": 3.4258954785365714
+    }
+   },
+   "odds_before": {
+    "1990": {
+     "method_mean": 0.5639403284209702,
+     "method_max": 0.6716462814365611,
+     "benchmark_mean": 0.4755398658970624,
+     "base_rate": 0.365,
+     "scored": true
+    },
+    "2001": {
+     "method_mean": 0.6732816583409292,
+     "method_max": 0.8456842443336738,
+     "benchmark_mean": 0.5872537513801198,
+     "base_rate": 0.3125,
+     "scored": true
+    },
+    "2007": {
+     "method_mean": 0.5757799714143125,
+     "method_max": 0.7161689550936341,
+     "benchmark_mean": 0.5495074340030578,
+     "base_rate": 0.3021346469622332,
+     "scored": true
+    },
+    "2020": {
+     "method_mean": 0.6910313844101369,
+     "method_max": 0.8251267556958872,
+     "benchmark_mean": 0.5419666500070096,
+     "base_rate": 0.28211920529801326,
+     "scored": false
+    }
+   },
+   "odds_2022_2023": {
+    "max": 0.9234210634044995,
+    "mean": 0.6408082208914504,
+    "benchmark_mean": 0.5708503891905651,
+    "base_rate": 0.2779827798277983,
+    "note": "no recession followed these months"
+   },
+   "mm": "MM-268",
+   "name": "Policy uncertainty (Baker, Bloom and Davis)",
+   "benchmark": "the yield curve alone",
+   "bh_pass": false,
+   "holm_pass": false,
+   "t_above_3": false,
+   "hindsight": "none known, the data are as they were known at the time",
+   "verdict": "failed"
+  },
+  {
+   "id": "C1",
+   "score": "Brier",
+   "main": {
+    "n": 161,
+    "periods": 161,
+    "loss_method": 0.059194154170174575,
+    "loss_benchmark": 0.06183409555668587,
+    "skill": 0.042693943571813886
+   },
+   "p_boot": 0.034482758620689655,
+   "dm_t": 1.5519838935363741,
+   "dm_p": 0.06033303876213547,
+   "all": {
+    "n": 165,
+    "periods": 165,
+    "loss_method": 0.06873403861227095,
+    "loss_benchmark": 0.0702001242021762,
+    "skill": 0.02088437316268732
+   },
+   "fallback_dates": 0,
+   "brier_method": 0.059194154170174575,
+   "brier_benchmark": 0.06183409555668587,
+   "log_method": 0.23126017048242084,
+   "log_benchmark": 0.24578792444509653,
+   "auroc_method": 0.7915151515151515,
+   "auroc_benchmark": 0.8412121212121212,
+   "events": 11,
+   "reliability": [
+    {
+     "bin": "0 to 0.05",
+     "n": 24,
+     "mean_forecast": 0.0377,
+     "observed": 0.0
+    },
+    {
+     "bin": "0.05 to 0.1",
+     "n": 57,
+     "mean_forecast": 0.0705,
+     "observed": 0.0526
+    },
+    {
+     "bin": "0.1 to 0.2",
+     "n": 47,
+     "mean_forecast": 0.1425,
+     "observed": 0.0213
+    },
+    {
+     "bin": "0.2 to 0.4",
+     "n": 21,
+     "mean_forecast": 0.2695,
+     "observed": 0.0952
+    },
+    {
+     "bin": "0.4 to 1",
+     "n": 12,
+     "mean_forecast": 0.5353,
+     "observed": 0.4167
+    }
+   ],
+   "latest_data": {
+    "n": 161,
+    "periods": 161,
+    "loss_method": 0.06991842555947893,
+    "loss_benchmark": 0.07187807765845468,
+    "skill": 0.027263557440802666,
+    "note": "outcomes from the latest published growth, not the first"
+   },
+   "a_fitted": {
+    "first": 0.75,
+    "last": 1.28,
+    "min": 0.75,
+    "max": 1.35
+   },
+   "median_descriptive": {
+    "n": 161,
+    "periods": 161,
+    "loss_method": 0.057978431366459623,
+    "loss_benchmark": 0.06183409555668587,
+    "skill": 0.06235498644419568
+   },
+   "mm": "MM-290",
+   "name": "Extremizing the forecasters' mean",
+   "benchmark": "the plain mean",
+   "bh_pass": true,
+   "holm_pass": false,
+   "t_above_3": false,
+   "hindsight": "none known, the data are as they were known at the time",
+   "verdict": "in use"
+  },
+  {
+   "id": "C2",
+   "score": "Brier",
+   "main": {
+    "n": 161,
+    "periods": 161,
+    "loss_method": 0.060378222021077003,
+    "loss_benchmark": 0.06183409555668587,
+    "skill": 0.02354483432646326
+   },
+   "p_boot": 0.01899050474762619,
+   "dm_t": 1.8376601152519616,
+   "dm_p": 0.03305625226850961,
+   "all": {
+    "n": 165,
+    "periods": 165,
+    "loss_method": 0.06903233868427304,
+    "loss_benchmark": 0.0702001242021762,
+    "skill": 0.016635091905819688
+   },
+   "fallback_dates": 0,
+   "brier_method": 0.060378222021077003,
+   "brier_benchmark": 0.06183409555668587,
+   "log_method": 0.23911224458920372,
+   "log_benchmark": 0.24578792444509653,
+   "auroc_method": 0.8448484848484848,
+   "auroc_benchmark": 0.8412121212121212,
+   "events": 11,
+   "reliability": [
+    {
+     "bin": "0 to 0.05",
+     "n": 6,
+     "mean_forecast": 0.0426,
+     "observed": 0.0
+    },
+    {
+     "bin": "0.05 to 0.1",
+     "n": 49,
+     "mean_forecast": 0.0773,
+     "observed": 0.0
+    },
+    {
+     "bin": "0.1 to 0.2",
+     "n": 69,
+     "mean_forecast": 0.1364,
+     "observed": 0.058
+    },
+    {
+     "bin": "0.2 to 0.4",
+     "n": 26,
+     "mean_forecast": 0.2625,
+     "observed": 0.1154
+    },
+    {
+     "bin": "0.4 to 1",
+     "n": 11,
+     "mean_forecast": 0.538,
+     "observed": 0.3636
+    }
+   ],
+   "latest_data": {
+    "n": 161,
+    "periods": 161,
+    "loss_method": 0.07044518844761306,
+    "loss_benchmark": 0.07187807765845468,
+    "skill": 0.01993499628148543,
+    "note": "outcomes from the latest published growth, not the first"
+   },
+   "mm": "MM-293",
+   "name": "Fitted weights for forecasters",
+   "benchmark": "the plain mean",
+   "bh_pass": true,
+   "holm_pass": false,
+   "t_above_3": false,
+   "hindsight": "none known, the data are as they were known at the time",
+   "verdict": "in use"
+  },
+  {
+   "id": "C3",
+   "score": "squared error",
+   "main": {
+    "n": 159,
+    "periods": 159,
+    "loss_method": 3.7088424477466426,
+    "loss_benchmark": 3.2422429277987423,
+    "skill": -0.14391257235764532
+   },
+   "p_boot": 0.9165417291354323,
+   "dm_t": -1.2864737355705822,
+   "dm_p": 0.9008611103427158,
+   "all": {
+    "n": 163,
+    "periods": 163,
+    "loss_method": 19.047905085432618,
+    "loss_benchmark": 14.067141367300612,
+    "skill": -0.35407078013091575
+   },
+   "fallback_dates": 0,
+   "r2_oos": -0.14391257235764532,
+   "parts_mse": {
+    "random walk": 10.232478724465409,
+    "AR(1)": 3.5001442149931425,
+    "survey median": 3.2422429277987423
+   },
+   "latest_data": {
+    "n": 159,
+    "periods": 159,
+    "loss_method": 5.108785348348673,
+    "loss_benchmark": 4.666915924402516,
+    "skill": -0.09468124798128374,
+    "note": "outcomes from the latest published growth, not the first"
+   },
+   "mm": "MM-294",
+   "name": "Plain average of three forecasts",
+   "benchmark": "the survey median",
+   "bh_pass": false,
+   "holm_pass": false,
+   "t_above_3": false,
+   "hindsight": "none known, the data are as they were known at the time",
+   "verdict": "failed"
+  },
+  {
+   "id": "D1",
+   "score": "interval score",
+   "main": {
+    "n": 161,
+    "periods": 161,
+    "loss_method": 7.563027329192545,
+    "loss_benchmark": 8.010403184220829,
+    "skill": 0.055849355486817465
+   },
+   "all": {
+    "n": 165,
+    "periods": 165,
+    "loss_method": 10.919169696969696,
+    "loss_benchmark": 11.302287118269673,
+    "skill": 0.033897335759652036
+   },
+   "p_boot": 0.11094452773613193,
+   "dm_t": 1.7276834128790415,
+   "dm_p": 0.042022499477442965,
+   "coverage": {
+    "method_main": 0.9192546583850931,
+    "benchmark_main": 0.9503105590062112,
+    "method_2007q4_2009q2": 0.7142857142857143,
+    "benchmark_2007q4_2009q2": 0.7142857142857143,
+    "method_2020": 0.25,
+    "benchmark_2020": 0.25
+   },
+   "mean_width": {
+    "method": 6.386070807453416,
+    "benchmark": 7.583957971579699
+   },
+   "latest_data": {
+    "skill": 0.03022949884647519,
+    "coverage_method": 0.84472049689441,
+    "note": "outcomes from the latest published growth, not the first"
+   },
+   "fallback_dates": 0,
+   "mm": "MM-313",
+   "name": "Split conformal range",
+   "benchmark": "the normal range",
+   "bh_pass": false,
+   "holm_pass": false,
+   "t_above_3": false,
+   "hindsight": "none known, the data are as they were known at the time",
+   "verdict": "on trial"
+  },
+  {
+   "id": "D2",
+   "score": "interval score",
+   "main": {
+    "n": 161,
+    "periods": 161,
+    "loss_method": 6.7448881987577645,
+    "loss_benchmark": 8.010403184220829,
+    "skill": 0.15798393119037002
+   },
+   "all": {
+    "n": 165,
+    "periods": 165,
+    "loss_method": 10.27505090909091,
+    "loss_benchmark": 11.302287118269673,
+    "skill": 0.09088746361064204
+   },
+   "p_boot": 0.006496751624187906,
+   "dm_t": 3.4935012671164642,
+   "dm_p": 0.0002383653607923586,
+   "coverage": {
+    "method_main": 0.8260869565217391,
+    "benchmark_main": 0.9503105590062112,
+    "method_2007q4_2009q2": 0.5714285714285714,
+    "benchmark_2007q4_2009q2": 0.7142857142857143,
+    "method_2020": 0.25,
+    "benchmark_2020": 0.25
+   },
+   "mean_width": {
+    "method": 4.839031055900621,
+    "benchmark": 7.583957971579699
+   },
+   "latest_data": {
+    "skill": 0.0435743770806295,
+    "coverage_method": 0.7267080745341615,
+    "note": "outcomes from the latest published growth, not the first"
+   },
+   "fallback_dates": 0,
+   "mm": "MM-314",
+   "name": "Adaptive conformal range",
+   "benchmark": "the normal range",
+   "bh_pass": true,
+   "holm_pass": true,
+   "t_above_3": true,
+   "hindsight": "none known, the data are as they were known at the time",
+   "verdict": "in use"
+  },
+  {
+   "id": "D3",
+   "score": "interval score",
+   "main": {
+    "n": 161,
+    "periods": 161,
+    "loss_method": 6.854156817659508,
+    "loss_benchmark": 8.010403184220829,
+    "skill": 0.14434309234757814
+   },
+   "all": {
+    "n": 165,
+    "periods": 165,
+    "loss_method": 10.468057335403067,
+    "loss_benchmark": 11.302287118269673,
+    "skill": 0.07381070522603417
+   },
+   "p_boot": 0.0004997501249375312,
+   "dm_t": 4.508242903370592,
+   "dm_p": 3.2683357583662698e-06,
+   "coverage": {
+    "method_main": 0.8322981366459627,
+    "benchmark_main": 0.9503105590062112,
+    "method_2007q4_2009q2": 0.42857142857142855,
+    "benchmark_2007q4_2009q2": 0.7142857142857143,
+    "method_2020": 0.25,
+    "benchmark_2020": 0.25
+   },
+   "mean_width": {
+    "method": 5.345218620949319,
+    "benchmark": 7.583957971579699
+   },
+   "latest_data": {
+    "skill": 0.03198473587400508,
+    "coverage_method": 0.7329192546583851,
+    "note": "outcomes from the latest published growth, not the first"
+   },
+   "fallback_dates": 0,
+   "mm": "MM-315",
+   "name": "Quantile tracking range (conformal PID)",
+   "benchmark": "the normal range",
+   "bh_pass": true,
+   "holm_pass": true,
+   "t_above_3": true,
+   "hindsight": "none known, the data are as they were known at the time",
+   "verdict": "in use"
+  },
+  {
+   "id": "D4",
+   "score": "interval score",
+   "main": {
+    "n": 161,
+    "periods": 161,
+    "loss_method": 7.146137888198758,
+    "loss_benchmark": 8.010403184220829,
+    "skill": 0.10789285834257767
+   },
+   "all": {
+    "n": 165,
+    "periods": 165,
+    "loss_method": 10.611820606060604,
+    "loss_benchmark": 11.302287118269673,
+    "skill": 0.061090866386942055
+   },
+   "p_boot": 0.0009995002498750624,
+   "dm_t": 3.871985320387912,
+   "dm_p": 5.3976227615493144e-05,
+   "coverage": {
+    "method_main": 0.8881987577639752,
+    "benchmark_main": 0.9503105590062112,
+    "method_2007q4_2009q2": 0.7142857142857143,
+    "benchmark_2007q4_2009q2": 0.7142857142857143,
+    "method_2020": 0.25,
+    "benchmark_2020": 0.25
+   },
+   "mean_width": {
+    "method": 6.06675900621118,
+    "benchmark": 7.583957971579699
+   },
+   "latest_data": {
+    "skill": 0.029381699225096813,
+    "coverage_method": 0.8198757763975155,
+    "note": "outcomes from the latest published growth, not the first"
+   },
+   "fallback_dates": 0,
+   "mm": "MM-066",
+   "name": "Weighted conformal range",
+   "benchmark": "the normal range",
+   "bh_pass": true,
+   "holm_pass": true,
+   "t_above_3": true,
+   "hindsight": "none known, the data are as they were known at the time",
+   "verdict": "in use"
+  },
+  {
+   "id": "E1",
+   "score": "quantile score at 5 percent",
+   "main": {
+    "n": 151,
+    "periods": 151,
+    "loss_method": 0.13131487686843488,
+    "loss_benchmark": 0.21291585321142992,
+    "skill": 0.3832545820905292
+   },
+   "p_boot": 0.0864567716141929,
+   "dm_t": 1.3256440960944786,
+   "dm_p": 0.09247880638750883,
+   "all": {
+    "n": 158,
+    "periods": 158,
+    "loss_method": 0.2730580006760338,
+    "loss_benchmark": 0.31624188131152575,
+    "skill": 0.13655332575305568
+   },
+   "fallback_dates": 0,
+   "below_quantile": {
+    "method": 0.08609271523178808,
+    "benchmark": 0.10596026490066225
+   },
+   "second": {
+    "against": "a quantile regression on current growth alone",
+    "n": 151,
+    "periods": 151,
+    "loss_method": 0.13131487686843488,
+    "loss_benchmark": 0.22303273795911344,
+    "skill": 0.4112304853984815,
+    "p_boot": 0.0004997501249375312
+   },
+   "fallbacks": {
+    "E1_qr": 0,
+    "E1_garch": 0,
+    "E2_qr": 0
+   },
+   "mm": "MM-265",
+   "name": "Growth at risk with the NFCI",
+   "benchmark": "a GARCH(1,1) model",
+   "bh_pass": false,
+   "holm_pass": false,
+   "t_above_3": false,
+   "hindsight": "the NFCI is re-estimated with later data",
+   "verdict": "on trial"
+  },
+  {
+   "id": "E2",
+   "score": "quantile score at 5 percent",
+   "main": {
+    "n": 151,
+    "periods": 151,
+    "loss_method": 0.13753460768864648,
+    "loss_benchmark": 0.13131487686843488,
+    "skill": -0.047365012773405546
+   },
+   "p_boot": 0.8385807096451774,
+   "dm_t": -0.707385413286113,
+   "dm_p": 0.7603365004127802,
+   "all": {
+    "n": 158,
+    "periods": 158,
+    "loss_method": 0.28156431000804133,
+    "loss_benchmark": 0.2730580006760338,
+    "skill": -0.03115202378596371
+   },
+   "fallback_dates": 0,
+   "below_quantile": {
+    "method": 0.09933774834437085,
+    "benchmark": 0.08609271523178808
+   },
+   "mm": "MM-270",
+   "name": "Geopolitical risk in growth at risk",
+   "benchmark": "growth at risk without it",
+   "bh_pass": false,
+   "holm_pass": false,
+   "t_above_3": false,
+   "hindsight": "the NFCI is re-estimated with later data",
+   "verdict": "failed"
+  }
+ ]
+}

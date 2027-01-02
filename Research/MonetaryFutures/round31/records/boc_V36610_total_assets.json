@@ -1,0 +1,31 @@
+{
+    "terms": {
+        "url": "https://www.bankofcanada.ca/terms/"
+    },
+    "seriesDetail": {
+        "V36610": {
+            "label": "Total assets",
+            "description": "Assets",
+            "dimension": {
+                "key": "d",
+                "name": "Date"
+            },
+            "dateFormat": "weekly",
+            "metadata": {}
+        }
+    },
+    "observations": [
+        {
+            "d": "2026-12-16",
+            "V36610": {
+                "v": "243028"
+            }
+        },
+        {
+            "d": "2026-12-09",
+            "V36610": {
+                "v": "246062"
+            }
+        }
+    ]
+}

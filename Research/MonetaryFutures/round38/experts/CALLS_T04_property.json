@@ -1,0 +1,260 @@
+{
+ "theme": 4,
+ "calls": [
+  {
+   "id": "P38-401",
+   "slot": 1,
+   "kind": "waypoint",
+   "event": "In the last FHFA monthly house price index release published between 1 January and 31 March 2027, the 12-month change in the US seasonally adjusted purchase-only index for the latest month covered is below +0.5 percent.",
+   "resolution_rule": "Source: the FHFA monthly house price index news release on fhfa.gov. Take the last monthly release published from 1 January to 31 March 2027 (expected 30 March 2027, with January 2027 data) and read the stated 12-month change for the United States, seasonally adjusted purchase-only index, rounded to one decimal if more are given. YES if it is +0.4 percent or lower, including any fall. NO if it is +0.5 percent or higher. Later revisions do not count.",
+   "resolution_source_url": "https://www.fhfa.gov/reports/house-price-index",
+   "date": "2027-03-31",
+   "driver": "crowd",
+   "ladder_rung": "",
+   "calendar": [
+    "2027-01-26 FHFA release with November 2026 data (date stated by FHFA)",
+    "2027-01-27 Fed decision",
+    "2027-02-23 FHFA release with December 2026 data, expected on the last Tuesday (judgment)",
+    "2027-03-30 FHFA release with January 2027 data, expected on the last Tuesday (judgment)"
+   ],
+   "base_rate": "The index showed a 12-month change under +0.5 percent in about 5 of 35 years since 1991, all in 2007 to 2011 (judgment from the public series, not read this round). It stood at +1.5 percent in October 2026 after a monthly fall of 0.6 percent, and the arithmetic of the next three months puts January 2027 near 0.0.",
+   "chain": [],
+   "chain_product": null,
+   "ending": "",
+   "original": null
+  },
+  {
+   "id": "P38-402",
+   "slot": 2,
+   "kind": "h6",
+   "event": "The New York City Rent Guidelines Board's final vote of 2027, held on or before 30 June 2027, sets the guideline for one-year rent-stabilized leases at 0 percent for all twelve months of the lease, a second freeze in a row.",
+   "resolution_rule": "Source: the Rent Guidelines Board's adopted guidelines (order or press release) for leases starting on or after 1 October 2027, on the board's website, or the Mayor's statement on nyc.gov. YES if the final vote, held on or before 30 June 2027, sets 0 percent for one-year leases for all twelve months. NO if the one-year guideline includes any increase for any part of the lease, or if no final vote is held by 30 June 2027. The two-year guideline does not matter.",
+   "resolution_source_url": "https://rentguidelinesboard.cityofnewyork.us/",
+   "date": "2027-06-30",
+   "driver": "decider",
+   "ladder_rung": "Ladder 3, rung 2: a second local rent freeze",
+   "calendar": [
+    "2027-04-30 the board's cost index report, usually in spring (judgment on the date)",
+    "2027-05-15 about when the board usually holds its preliminary vote (judgment from past years)",
+    "2027-06-25 one year after the 2026 freeze vote",
+    "2027-06-30 last day for the final vote under this call"
+   ],
+   "base_rate": "One-year freezes came in 4 of the 12 votes from 2015 to 2026 (2015, 2016, 2020 and 2026), and a freeze followed a freeze in 1 of 2 past cases, with a part-year freeze in 2021 (judgment for 2015 to 2025, record for 2026).",
+   "chain": [],
+   "chain_product": null,
+   "ending": "",
+   "original": null
+  },
+  {
+   "id": "P38-403",
+   "slot": 3,
+   "kind": "h6",
+   "event": "The latest first estimate of US single-family housing starts published by the Census Bureau on or before 30 June 2027 (expected: May 2027, published in mid-June 2027) is below 800,000 at a seasonally adjusted annual rate.",
+   "resolution_rule": "Source: Census Bureau and HUD, New Residential Construction release (census.gov/construction/nrc). Take the last monthly release published on or before 30 June 2027 and read the first estimate of single-family housing starts for its reference month, seasonally adjusted annual rate. YES if it is 799,000 or lower. NO if it is 800,000 or higher. Revisions to earlier months do not count.",
+   "resolution_source_url": "https://census.gov/construction/nrc/current/index.html",
+   "date": "2027-06-30",
+   "driver": "crowd",
+   "ladder_rung": "",
+   "calendar": [
+    "2027-01-27 Fed decision",
+    "2027-03-30 FHFA release with January 2027 data, expected",
+    "2027-06-16 Census release of May 2027 starts, expected (judgment on the date)",
+    "2027-06-30 quarter end"
+   ],
+   "base_rate": "Single-family starts were 786,000 in November 2026, down 15.4 percent on a year, and 841,000 in October, with single-family permits at 743,000 and 777,000. Below 800,000 is rare outside 2008 to 2012 and spring 2020 (judgment from the public series, not read this round).",
+   "chain": [],
+   "chain_product": null,
+   "ending": "",
+   "original": null
+  },
+  {
+   "id": "P38-404",
+   "slot": 4,
+   "kind": "twist",
+   "event": "In at least one NBS 70-city home price release published between 1 January and 31 December 2027, the second-hand home price index against the same month a year earlier (previous year = 100) is 100.0 or higher in all four of Beijing, Shanghai, Guangzhou and Shenzhen in the same release.",
+   "resolution_rule": "Source: National Bureau of Statistics of China, monthly release on sales prices of homes in 70 large and medium cities (stats.gov.cn, latest releases), table 2 for second-hand homes, column for the same month last year = 100. YES if any release published from 1 January to 31 December 2027 shows 100.0 or more for all four cities in that table. NO if no such release appears, including if NBS stops publishing the city table.",
+   "resolution_source_url": "https://www.stats.gov.cn/sj/zxfb/",
+   "date": "2027-12-31",
+   "driver": "crowd",
+   "ladder_rung": "Ladder 2 context: a top-city turn keeps rung 8 (a national purchase fund) unlikely",
+   "calendar": [
+    "2027-01-15 NBS release with December 2026 prices, expected mid-month (judgment)",
+    "2027-02-15 NBS release with January 2027 prices, expected (judgment)",
+    "2027-03-05 NPC work report and budget",
+    "2027-03-16 NBS release with February 2027 prices, expected (judgment)",
+    "2027-06-30 deadline for financing vehicles to leave platform status under notice Yinfa [2024] No. 150"
+   ],
+   "base_rate": "In November 2026, 2 of the 4 top cities and 2 of 70 cities in all had resale prices at or above a year earlier. All four were not there together in any table read (the tier-one resale index was 7.0 percent down on a year in December 2025, and Beijing and Guangzhou were below 100 from September to November 2026).",
+   "chain": [
+    {
+     "link": "No relapse: tier-one resale prices do not fall at the late-2025 pace (about 1 percent a month) for two months in a row between December 2026 and March 2027",
+     "p": 70
+    },
+    {
+     "link": "Given no relapse, the falls of late 2025 and early 2026 leave the 12-month window and lift Beijing (99.4 in November 2026) and Guangzhou (99.1) to 100.0 or more in the same release, while Shanghai (103.3) and Shenzhen (100.4) stay at 100.0 or more",
+     "p": 75
+    },
+    {
+     "link": "Given that, NBS keeps publishing the city table on its usual monthly schedule",
+     "p": 98
+    }
+   ],
+   "chain_product": 51.5,
+   "ending": "",
+   "original": {
+    "x_hits": 6,
+    "months": "2026-11: 1 and 2026-12: 5, all from one account. Checked by hand: all six are one-line relays of single-city new-home figures. Narrow patterns found 0 hits for China resale prices, 0 for the base effect and 0 for a China price bottom",
+    "records": [
+     "t04_nbs_interpretation_2025-12.md",
+     "round35/records/nbs_70city_2026-09.html",
+     "round35/records/nbs_70city_2026-10.html",
+     "round35/records/nbs_70city_2026-11.html",
+     "R35-4",
+     "R32-5"
+    ],
+    "gap_claim": "No market prices this as far as I know, and I looked at none. My judgment is that a reader of the public narrative, which tells of a Chinese housing crash that goes on and on, would put all four top cities' resale prices up on a year in 2027 near 25 in 100. Mine is 55, a gap of 30, because the 12-month index in the top cities climbs as the falls of about 1 percent a month in late 2025 drop out, even if prices only go sideways. The narrative reports national falls and does not do this city arithmetic."
+   }
+  },
+  {
+   "id": "P38-405",
+   "slot": 5,
+   "kind": "ending",
+   "event": "In the last FHFA monthly house price index release published on or before 31 December 2027, the 12-month change in the US seasonally adjusted purchase-only index for the latest month covered is from -3.9 to -0.1 percent, inclusive (ending A, slow slide).",
+   "resolution_rule": "Source: the FHFA monthly house price index news release on fhfa.gov. Take the last monthly release published on or before 31 December 2027 (expected at the end of December 2027, with October 2027 data) and read the stated 12-month change for the United States, seasonally adjusted purchase-only index, rounded to one decimal if more are given. YES if it is from -3.9 to -0.1 percent, inclusive. NO otherwise. Endings A, B and C read the same number, so exactly one of them is YES.",
+   "resolution_source_url": "https://www.fhfa.gov/reports/house-price-index",
+   "date": "2027-12-31",
+   "driver": "crowd",
+   "ladder_rung": "",
+   "calendar": [
+    "2027-01-26 FHFA release with November 2026 data",
+    "2027-01-27 Fed decision",
+    "2027-03-30 FHFA release with January 2027 data, expected",
+    "2027-06-30 quarter end and China's platform exit deadline",
+    "2027-12-28 FHFA release with October 2027 data, expected on the last Tuesday (judgment)"
+   ],
+   "base_rate": "A 12-month fall in this index came in about 5 of 35 years since 1991 (2007 to 2011), and a fall of 4 percent or more only in about 2008 to 2011 (judgment from the public series, not read this round). At the freeze the rate was +1.5 percent (October 2026).",
+   "chain": [],
+   "chain_product": null,
+   "ending": "A",
+   "original": null
+  },
+  {
+   "id": "P38-406",
+   "slot": 6,
+   "kind": "ending",
+   "event": "In the last FHFA monthly house price index release published on or before 31 December 2027, the 12-month change in the US seasonally adjusted purchase-only index for the latest month covered is 0.0 percent or higher (ending B, thaw).",
+   "resolution_rule": "Source: the FHFA monthly house price index news release on fhfa.gov. Take the last monthly release published on or before 31 December 2027 (expected at the end of December 2027, with October 2027 data) and read the stated 12-month change for the United States, seasonally adjusted purchase-only index, rounded to one decimal if more are given. YES if it is 0.0 percent or higher. NO otherwise. Endings A, B and C read the same number, so exactly one of them is YES.",
+   "resolution_source_url": "https://www.fhfa.gov/reports/house-price-index",
+   "date": "2027-12-31",
+   "driver": "crowd",
+   "ladder_rung": "",
+   "calendar": [
+    "2027-01-26 FHFA release with November 2026 data",
+    "2027-01-27 Fed decision",
+    "2027-03-30 FHFA release with January 2027 data, expected",
+    "2027-06-30 quarter end and China's platform exit deadline",
+    "2027-12-28 FHFA release with October 2027 data, expected on the last Tuesday (judgment)"
+   ],
+   "base_rate": "A 12-month fall in this index came in about 5 of 35 years since 1991 (2007 to 2011), and a fall of 4 percent or more only in about 2008 to 2011 (judgment from the public series, not read this round). At the freeze the rate was +1.5 percent (October 2026).",
+   "chain": [],
+   "chain_product": null,
+   "ending": "B",
+   "original": null
+  },
+  {
+   "id": "P38-407",
+   "slot": 7,
+   "kind": "ending",
+   "event": "In the last FHFA monthly house price index release published on or before 31 December 2027, the 12-month change in the US seasonally adjusted purchase-only index for the latest month covered is -4.0 percent or lower (ending C, break).",
+   "resolution_rule": "Source: the FHFA monthly house price index news release on fhfa.gov. Take the last monthly release published on or before 31 December 2027 (expected at the end of December 2027, with October 2027 data) and read the stated 12-month change for the United States, seasonally adjusted purchase-only index, rounded to one decimal if more are given. YES if it is -4.0 percent or lower. NO otherwise. Endings A, B and C read the same number, so exactly one of them is YES.",
+   "resolution_source_url": "https://www.fhfa.gov/reports/house-price-index",
+   "date": "2027-12-31",
+   "driver": "crowd",
+   "ladder_rung": "",
+   "calendar": [
+    "2027-01-26 FHFA release with November 2026 data",
+    "2027-01-27 Fed decision",
+    "2027-03-30 FHFA release with January 2027 data, expected",
+    "2027-06-30 quarter end and China's platform exit deadline",
+    "2027-12-28 FHFA release with October 2027 data, expected on the last Tuesday (judgment)"
+   ],
+   "base_rate": "A 12-month fall in this index came in about 5 of 35 years since 1991 (2007 to 2011), and a fall of 4 percent or more only in about 2008 to 2011 (judgment from the public series, not read this round). At the freeze the rate was +1.5 percent (October 2026).",
+   "chain": [],
+   "chain_product": null,
+   "ending": "C",
+   "original": null
+  }
+ ],
+ "records": [
+  {
+   "file": "t04_census_nrs_2026-11.md",
+   "origin": "US Census Bureau and HUD, New Residential Sales in November 2026, 23 December 2026",
+   "url": "https://www.census.gov/construction/nrs/current/index.html?newTab=1",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t04_census_nrc_2026-11.md",
+   "origin": "US Census Bureau and HUD, New Residential Construction in November 2026, 17 December 2026",
+   "url": "https://www.census.gov/construction/nrc/pdf/newresconst_202611.pdf",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t04_fhfa_hpi_2026-10.md",
+   "origin": "FHFA, house price index news release for October 2026, 29 December 2026",
+   "url": "https://www.fhfa.gov/news/news-release/fhfa-house-price-index-down-0.6-percent-in-october-up-1.5-percent-from-last-year",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t04_freddiemac_pmms_2026-12-31.md",
+   "origin": "Freddie Mac, Primary Mortgage Market Survey, week of 31 December 2026",
+   "url": "https://freddiemac.com/pmms?os=fuzzscan3wotr",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t04_fed_fomc_2026-12-09.md",
+   "origin": "Federal Reserve Board, FOMC statement, 9 December 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?newTab=1",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t04_ap_gse_portfolio_caps_2026-01.md",
+   "origin": "Associated Press via WTOP, GSE mortgage bond limits raised, January 2026",
+   "url": "https://wtop.com/news/2026/01/trump-housing-finance-chief-oks-more-mortgage-spending-and-adds-risk-for-government-backed-lenders/",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t04_commercialobserver_gse_2026-11-16.md",
+   "origin": "Commercial Observer, How Fannie Mae, Freddie Mac privatization fell apart, 16 November 2026",
+   "url": "https://commercialobserver.com/2026/11/how-fannie-mae-freddie-mac-privatization-fell-apart/",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t04_yicai_lgfv_exit_2026-11-26.md",
+   "origin": "Yicai daily, page A01, seven months left for financing vehicles to exit platform status, 26 November 2026",
+   "url": "https://www.yicai.com/epaper/pc/202611/26/content_55504.html",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t04_nbs_interpretation_2025-12.md",
+   "origin": "National Bureau of Statistics of China, chief statistician's note on December 2025 home prices, 19 January 2026",
+   "url": "https://www.stats.gov.cn/sj/sjjd/202601/t20260119_1962317.html",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t04_nyc_mayor_rgb_freeze_2026-06-25.md",
+   "origin": "City of New York, Office of the Mayor, statement on the Rent Guidelines Board's final vote, 25 June 2026",
+   "url": "https://www.nyc.gov/mayors-office/news/2026/06/mayor-mamdani-s-statement-on-the-rent-guidelines-board-s-final-v.html",
+   "read": "2027-01-02",
+   "how": "reader"
+  }
+ ]
+}

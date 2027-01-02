@@ -1,0 +1,796 @@
+{
+ "lead": {
+  "title": "Who pays for a universal income? Fourteen untapped questions, answered from the record",
+  "paras": [
+   "The owner asked for ten or more questions the stack had not yet asked: on the future of money, on '2030', and on the claim that rich countries take the world's collateral to pay their citizens a universal high income. This round asked fourteen. Each was checked against the 3,031 claims already on file, so every question is new. The answers use official records first: US statistics through FRED, the Fed's wealth data, the Treasury, the Federal Register and official pages, read on 24 December 2026.",
+   "The short answers. Free money from abroad is small, under 1% of a universal high income. The big inflow is a loan, and since 2024 the US pays the world more income than it earns abroad. Every lasting income paid to all citizens in history was paid by an outside source, and ended with it. The US is building ownership for children rather than a universal income, and has just opened retirement accounts to private assets. '2030' is a UN plan that does not bind and is mostly off track, while the binding laws differ by country. Access to AI chips now works like collateral between allies. And the 'record' wealth share of the richest 1% was revised away: it is 29.0%, below its 2016 peak.",
+   "Belief checks. The Desk tested four beliefs in the request. That 193 countries adopted the 2030 Agenda: true, but it does not bind. That Musk said money will not matter: on file as his opinion. That rich countries capture the world's collateral to pay their citizens: not supported as an earmarked payment, but US residents do spend about 1.2 trillion dollars a year more than they produce, lent by the world. That someone else pays for the lunch: only on credit. Eight new predictions are written down before the results. General education, not advice."
+  ]
+ },
+ "groups": [
+  {
+   "id": "r29-fence",
+   "nav": "Who pays",
+   "eyebrow": "Round 29, the fence ledger",
+   "title": "Who pays for a citizen income: the fence, history and the flipped privilege",
+   "intro": "Four cards on the money that crosses the US border, on who paid for citizen incomes in history, on the US income flow that turned negative, and on allies' investment pledges. Data as of 24 December 2026.",
+   "items": [
+    {
+     "id": "R29-1",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 85,
+     "q": "How much money reaches the US from abroad for nothing, and could it pay a universal high income?",
+     "a": [
+      "Very little of it is free. Adding up every pipe the Desk could measure, money that reaches the US from abroad without having to be paid back comes to about 55 to 70 billion dollars a year. That is under 1% of the universal high income on file (30,000 a year for every adult). The big inflow is a loan: in 2025 the world lent the US about 1.2 trillion dollars, the gap between what US residents spent and what they produced.",
+      "The free pipes. Foreigners hold a large part of all US paper money, which pays no interest, so the US saves about 46 billion a year at today's interest rates. Studies of the 2025 tariffs find that US buyers paid 90% or more of them, which leaves foreign sellers paying about 10 to 25 billion a year. One study finds that foreign sellers paid close to half, which would make tariffs the biggest free pipe. Dollar stablecoins held abroad pay their interest to the companies that issue them, not to the state. Allies' pledges pay the US a share only after the allies get their money back (card R29-4).",
+      "The pipe that now flows out. Since 2024 the US pays more interest and profit to foreign owners of US assets than it earns on its own assets abroad (card R29-3). So the loan has started to cost more than it returns. Not measured this round: how much foreign demand lowers the interest rate on all US borrowing. That is the largest open item.",
+      "What it means for the owner's thesis. A universal high income cannot be paid from free foreign money. It could only be paid by borrowing more from the world, by taxing at home, or by owning the machines (card R29-5). Borrowing works only while the world keeps lending at a low rate. The full ledger is in the table 'The fence ledger' below."
+     ],
+     "v": {
+      "g": "The dollar's free benefits are real but small, under 1% of a universal high income. Large transfers would rest on foreign lending, which has to be serviced.",
+      "b": "Foreign money arrives mostly as loans and investment, not gifts. Its price is the interest rate the world asks. Information, not instruction.",
+      "p": "The idea that other countries quietly pay Americans' bills is mostly wrong. They lend, and loans are paid back with interest."
+     }
+    },
+    {
+     "id": "R29-2",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 65,
+     "q": "In history, who paid for incomes given to every citizen, and what happened when the payer stopped?",
+     "a": [
+      "In every lasting case the Desk found, someone outside the citizens' own wages paid. Athens paid its citizens from the tribute of its allies. Rome gave free grain to about 200,000 people, paid for by taxes on its provinces. Macau pays each permanent resident every year from a gaming tax paid mostly by visitors from mainland China. Alaska and Norway pay from oil sold abroad. Each payment shrank or stopped when its source did.",
+      "The eight cases. Athens: tribute, ended with the loss of its empire. Rome: provincial grain, cut when the Vandals took Carthage in 439. Alaska: an oil fund, with the amount set each year by the legislature. Macau: a gaming tax, about 85% of public revenue, with 72% of visitors from the mainland. Norway: an oil fund that pays about 27% of the budget. Marshall Islands: a trust fund filled mainly by US payments, about 800 dollars a year per citizen. Iran: removed fuel subsidies, and inflation ate two thirds of the payment in five years. Mongolia: mineral money, not checked this round.",
+      "A counter-case. Payments to groups rather than to everyone, such as state pensions and child benefits, are paid from citizens' own taxes in many countries and have lasted for generations. So the pattern holds for incomes paid to everyone, not for all public payments. No country pays a full universal income only from taxes on its citizens' work.",
+      "Limits. The eight cases were chosen by the Desk, not drawn at random. A lasting national payment to everyone, funded only by citizens' own taxes, would break the pattern. The table 'Citizen incomes in history' below lists the sources."
+     ],
+     "v": {
+      "g": "Universal citizen incomes have lasted only as long as an outside source paid for them: tribute, provinces, visitors, oil or a great power.",
+      "b": "A payment funded by a single outside source carries that source's risk. Watch the source, not the payment. Information, not instruction.",
+      "p": "When a country pays every citizen, ask who really pays. In history it was usually someone else, and the payment ended when they stopped."
+     }
+    },
+    {
+     "id": "R29-3",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 85,
+     "q": "Has the dollar's 'exorbitant privilege' already flipped?",
+     "a": [
+      "On the income measure, yes. In every year from 1999 to 2023 the US earned more on its assets abroad than it paid on its debts to foreigners, even though it owed more than it owned. In 2024 that turned negative, and it stayed negative in 2025 and in the first nine months of 2026. Eleven of the last twelve quarters were negative. Before 2023, only one quarter in the record was.",
+      "Why. The US owes foreigners much more than it owns abroad, a gap of about 23 trillion dollars at the end of September 2026. While interest rates were near zero, the debt was cheap and US companies abroad earned high profits, so income still flowed in. When rates rose from 2022, the interest paid to foreign holders of US bonds grew faster than US earnings abroad.",
+      "In 2017 the US earned a net 257.9 billion from abroad. In the first nine months of 2026 it paid out a net 60.4 billion. A caution: companies book profits where taxes are low, so this line is not a pure measure. The direction of the change is still clear.",
+      "What it means. The privilege of cheap borrowing remains, but the world now earns a net income from the US each year. Prediction P29-01 tests whether the next quarter is negative too (BEA, around late March 2027)."
+     ],
+     "v": {
+      "g": "The US now pays the world more income each year than it earns abroad. Its cheap borrowing has started to cost it.",
+      "b": "Higher US interest rates move income from the US to foreign holders of US debt. Information, not instruction.",
+      "p": "The US used to earn money from the world even while owing it. Since 2024 it pays out more than it earns."
+     }
+    },
+    {
+     "id": "R29-4",
+     "mod": false,
+     "h": "H0 to H1",
+     "s": "confirmed",
+     "c": 75,
+     "q": "Are allies' investment pledges the 'world's collateral' paying the US in practice?",
+     "a": [
+      "In part. Japan pledged 550 billion dollars and Korea 350 billion to US projects chosen by the US. Profits are shared half and half until each ally gets its money back, then 90% goes to the US. But the money builds power plants, reactors and factories, not household incomes, and it moves slowly.",
+      "How fast. Japan's first projects, announced in February 2026, total about 36 billion dollars. A Japanese research institute estimated that by November 2026 only about 2% of Japan's pledge was in signed loans. Korea's cash is capped at 20 billion dollars a year, and part of its pledge is for shipbuilding.",
+      "Why it matters. This is the clearest real case of allies' savings being steered into US assets on terms that favour the US. It fits a strategic contest over security and industry better than a plan to pay citizens. No law sends the US share to households.",
+      "Not checked: whether Japan or Korea sell US Treasury bonds to fund the pledges. The Treasury's data on foreign holdings and Japan's reserve data would show it."
+     ],
+     "v": {
+      "g": "Allies pledged large sums to US projects, with most of the later profit going to the US. The money builds power and industry, not incomes.",
+      "b": "Projects chosen under the pledges get patient long-term money. Few have been signed so far. Information, not instruction.",
+      "p": "Japan and Korea promised big investments in the US. So far only a small part has moved, and none of it goes into people's pockets."
+     }
+    }
+   ]
+  },
+  {
+   "id": "r29-owners",
+   "nav": "Who owns",
+   "eyebrow": "Round 29, owners and signal",
+   "title": "Who owns the machines, where the gains went, and the Desk's own test",
+   "intro": "Five cards on ownership, the Fed's rebuilt wealth data, Keynes's forecast for 2030, peaceful ways to narrow wealth gaps, and whether the Desk has proved it can beat the markets.",
+   "items": [
+    {
+     "id": "R29-5",
+     "mod": false,
+     "h": "H0 to H1",
+     "s": "plausible",
+     "c": 70,
+     "q": "Is the US choosing ownership instead of a universal income, and who owns the machines?",
+     "a": [
+      "For new money to citizens, the US is building ownership, not income. Children get investment accounts seeded with 1,000 dollars, gifts from billionaires add to them, and the state has taken stakes in 38 companies. But the pipes are not joined: the state's stakes go to the Treasury, not to the children.",
+      "The numbers. More than 6 million children were signed up for Trump Accounts by July 2026. Michael and Susan Dell gave 6.25 billion dollars for 25 million children. The US made 39 equity deals in 38 companies worth 27.7 billion dollars, about 400 dollars per child if they were shared out. SpaceX listed on 12 June 2026, valued at about 2.1 trillion dollars.",
+      "Who owns the machines. Counting stocks, funds and retirement accounts together, the richest 1% of US households hold 40.4% and the poorer half 1.1% (Fed data, Q3 2026). If machines make most goods, this is roughly how the income they earn is split.",
+      "Reading 'money will not matter'. In an ownership world, what matters is what you own, not what you are paid. A joined pipe would be a law that puts state stakes into children's accounts, an idea on file (L2-20) with no decision."
+     ],
+     "v": {
+      "g": "The state is building ownership accounts for children, but its own stakes in companies are not shared with them yet.",
+      "b": "Ownership of listed AI and space firms is concentrated. Ordinary savers reach it mostly through funds and retirement accounts. Information, not instruction.",
+      "p": "If machines do more of the work, owning a piece of them matters more than wages. Today the richest 1% own about 40% of US shares and funds, the poorer half about 1%."
+     }
+    },
+    {
+     "id": "R29-6",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 90,
+     "q": "Was the 'record' share of US wealth held by the richest 1% real?",
+     "a": [
+      "No. Earlier cards said the richest 1% held a record 32.5% of US household wealth. On 18 December 2026 the Fed rebuilt its data using its new 2025 survey. Every quarter after mid-2022 had been an estimate. The new figure for mid-2026 is 29.1%, and 29.0% for September. The peak was 30.7%, in 2016.",
+      "What changed. The richest 0.1% fell from 15.0% to 12.9%. The richest 1% hold 46.8% of directly held stocks and funds, not 50.9%. The poorer half hold 2.5% of all wealth. Of the 79.6 trillion dollars of wealth added from the end of 2019 to mid-2026, the richest 1% took 27.6% (35.4% in the old data) and the poorer half 3.4%.",
+      "Why it matters. Wealth at the top is high (29% against 23% in 1989) but has not risen since 2016. Stories that say the top keeps taking a growing share now have to be checked against the new data. The cards in Rounds 2 and 21 are corrected, with the old numbers kept in a note.",
+      "How it was caught. The Desk's own test for the old claim read 'a newer Fed vintage shows a lower figure'. The Archivist compared the vintage of 1 December with the new one, and the test fired. Prediction P29-04 checks the next quarter."
+     ],
+     "v": {
+      "g": "By the Fed's rebuilt data, the richest 1% hold about 29% of US household wealth, below their 2016 peak.",
+      "b": "Wealth estimates between surveys are extrapolations and can be revised by several points. Information, not instruction.",
+      "p": "The richest 1% of Americans own about 29% of household wealth. That is a lot, but it is not a record, and it has not grown since 2016."
+     }
+    },
+    {
+     "id": "R29-7",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 75,
+     "q": "Keynes said his grandchildren would be rich and work 15 hours a week by 2030. Why did one come true and not the other?",
+     "a": [
+      "Keynes forecast in 1930 that living standards would be 4 to 8 times higher within a hundred years. US output per person is 7.9 times higher. He also forecast a 15-hour week. Average weekly hours fell only from about 44 then to about 34 now.",
+      "Where the gains went. Since January 2000, US prices of durable goods such as cars and appliances fell 1.3%. Prices of services rose 128%. Electricity rose 145%, and 10.9% in the last two years alone. Machines made goods cheap, but what needs people, land or power got dearer.",
+      "The reason, in plain words. Some things are scarce by nature: a home near good jobs, a place at a top school, a seat at the front. Economists call them positional goods. When everyone gets richer their price rises, so people keep working to compete for them.",
+      "What it means for 'money will not matter'. Money may matter less for what machines make and more for what they cannot make more of. The hours comparison is rough: the 1930 figure is for factory workers, today's for all private employees."
+     ],
+     "v": {
+      "g": "Keynes's growth forecast came true. Shorter hours did not, because the gains went to scarce goods and services.",
+      "b": "Goods made by machines keep getting cheaper. Land, care, services and power keep getting dearer. Information, not instruction.",
+      "p": "Phones and TVs got cheaper. Rent, school, health care and electricity did not. That is where your money goes."
+     }
+    },
+    {
+     "id": "R29-8",
+     "mod": false,
+     "h": "H1",
+     "s": "plausible",
+     "c": 65,
+     "q": "Has any society narrowed a big wealth gap without war, revolution, collapse or plague?",
+     "a": [
+      "Rarely, but yes. The historian Walter Scheidel finds that most big falls in inequality came from war, revolution, state collapse or plague. Peaceful cases exist: Latin America cut its inequality in the 2000s, with falls in 16 of 17 countries, through more equal pay and cash transfers. Finland's inequality fell from 1850 to 1900 as growth spread.",
+      "Debt resets had mixed results. The Byzantine emperor Romanos I let farmers who sold land in a famine buy it back at the sale price (laws of 922 and 934), but the rule was hard to enforce. Tokugawa Japan cancelled the debts its retainers owed to rice brokers in 1789, then had to set up a lending office because the brokers stopped lending.",
+      "The lesson. Peaceful levelling works when rules are enforced and the state stands behind credit afterwards. Levelling paid from an outside source lasts only as long as the source (card R29-2).",
+      "The US test. The Fed's rebuilt data (card R29-6) show the richest 1% share at 29.0%, below its 2016 peak. Prediction P29-04 watches the next quarter."
+     ],
+     "v": {
+      "g": "Peaceful narrowing of wealth gaps has happened through pay, transfers and enforced rules, but it is rare.",
+      "b": "Debt cancellations can stop lending unless the state replaces the lender. Information, not instruction.",
+      "p": "Big gaps between rich and poor have shrunk peacefully before, in Latin America in the 2000s and in Finland after 1850. It takes steady rules, not one big event."
+     }
+    },
+    {
+     "id": "R29-9",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 90,
+     "q": "Has the Desk proved it can beat the markets, and how fast could it?",
+     "a": [
+      "Not yet. On the 19 predictions where a market price was available, the Desk's error score is 0.084 and the market's 0.093 (lower is better). That gap is far too small to rule out luck. Without one prediction, on France's credit rating, the Desk trails.",
+      "Why it is slow. In only 6 of the 19 did the Desk differ from the market by 5 points or more. Copying the market teaches little. At the current gap, about 615 comparable predictions would be needed to show the Desk is better with the usual confidence.",
+      "A faster test. Predictions where the Desk has a written reason to differ from the market by 10 points or more test skill much faster. The Desk proposes a rule (R-DISAGREE): each round looks for at least two such predictions, with the evidence that would prove them wrong, or says that none was found. The owner adopted it on 24 December 2026, so it applies from the next round with market prices.",
+      "A check on a famous claim. The line that superforecasters beat intelligence analysts with secret information by 30% rests on one newspaper column from 2013. The Good Judgment Project's published result is that its forecasters beat the other teams by 35% to 72%."
+     ],
+     "v": {
+      "g": "Proof of signal needs many scored predictions that disagree with the market for stated reasons.",
+      "b": "A forecaster who mostly agrees with markets cannot show skill. Measure the cases where it disagrees. Information, not instruction.",
+      "p": "The Desk is slightly ahead of the markets, but that could be luck. It needs more bold, checked calls to prove anything."
+     }
+    }
+   ]
+  },
+  {
+   "id": "r29-plans",
+   "nav": "2030 and plans",
+   "eyebrow": "Round 29, plans and plumbing",
+   "title": "'2030', the power bill, the 401(k) door, chips as collateral and Malaysia's fence",
+   "intro": "Five cards on what binds in '2030', who pays for the power that AI needs, the new US retirement rule, US chip rules as alliance collateral, and how Malaysia pays its citizens.",
+   "items": [
+    {
+     "id": "R29-10",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 85,
+     "q": "What did 193 countries actually sign for '2030', and which parts bind?",
+     "a": [
+      "All UN members adopted the 2030 Agenda on 25 September 2015, without a vote. It is a resolution of the General Assembly, which recommends but does not bind. The World Economic Forum is not a party to it. The Forum signed a separate partnership with the UN in 2019, which says it is not legally binding.",
+      "Progress. By the UN's own count in July 2026, 36% of the targets it can measure are on track or moving moderately, 49% too slowly, and 15% have gone backwards. Another review (SDSN) finds no goal on track.",
+      "What binds. The binding parts of '2030' are separate laws, and they differ by place. EU law requires every member state to offer a digital identity wallet by the end of 2026, and most will miss the date. US law bans the Fed from issuing a digital dollar to the public until 2030. The G20's targets for faster, cheaper payments between countries by 2027 will be missed, by the Financial Stability Board's own account.",
+      "Verdict on the belief. True that 193 countries adopted it. Not true that it is one binding plan. 'Willingly or unwillingly' cannot be tested from the record. Predictions P29-05 (EU wallets) and P29-06 (UN progress) watch 2027."
+     ],
+     "v": {
+      "g": "The 2030 Agenda is a UN plan that does not bind and is mostly off track. The binding '2030' items are national and EU laws that point in different directions.",
+      "b": "Rules that bind business come from national and EU law, not from the UN Agenda. Information, not instruction.",
+      "p": "'2030' is a UN wish list that all countries agreed to, but nobody is forced to follow it, and most goals are behind."
+     }
+    },
+    {
+     "id": "R29-11",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 80,
+     "q": "Who pays the power bill for AI before AI pays anyone?",
+     "a": [
+      "Households pay part of it now. The grid auction that covers 13 US states and Washington, D.C. (PJM) cleared at its price cap for June 2028 to May 2029, the third auction in a row at the cap, and still fell short of its reliability target. Without the cap the price would have been about 70% higher. US household electricity prices rose 10.9% in two years.",
+      "Why. Data centres are adding demand faster than new power plants are built. PJM's market monitor put 63% of one earlier price rise on data centres, and warned of 5 to 10 billion dollars more on bills without reforms. Plant closures and the auction's own rules also pushed prices up.",
+      "On the bill. Reported increases for June 2026 to May 2027 are about 16 dollars a month in Ohio and 18 in western Maryland. The cost of new capacity is shared by all customers, not only by those who caused it.",
+      "What it means. Before AI pays anyone a universal income, it is charging households for power capacity. That transfer is set by auction rules, not by a vote. New rules for large users could make data centres pay more of their own cost. Malaysia faces the same question with its power charge for data centres (Round 25)."
+     ],
+     "v": {
+      "g": "Grid auction rules decide how much of the AI power build-out households pay.",
+      "b": "Capacity is scarce at the cap price, and large users may face their own tariffs. Information, not instruction.",
+      "p": "If you live in these US states, part of your power bill pays for the grid that AI needs."
+     }
+    },
+    {
+     "id": "R29-12",
+     "mod": false,
+     "h": "H0 to H1",
+     "s": "confirmed",
+     "c": 85,
+     "q": "Has the 401(k) door to private assets opened, and whose savings walk through it?",
+     "a": [
+      "Yes. The Labor Department published its final rule on 10 December 2026, and it takes effect on 16 February 2027. It gives employers a safe harbour when they offer funds that hold private equity, private credit and other alternatives. News searches on 24 December still said no final rule existed. The official record had it.",
+      "Whose savings. US defined contribution accounts, such as 401(k) plans, hold 14.32 trillion dollars. Most of it belongs to households between the 50th and 99th percentile (84.6%). The richest 1% hold 11.2% and the poorer half 4.3%.",
+      "The dot that connects. Private credit is one of the fastest-growing lenders to the AI build-out, such as data centres (cards on file from Rounds 2 and 3). Those lenders need long-term money. From February 2027 the retirement savings of the middle class become a legal buyer. Just 1% of these accounts would be about 143 billion dollars.",
+      "Who gains depends on price. If fees and the risk of not being able to sell are priced fairly, savers earn a premium. If not, risk moves from banks and funds to households. Prediction P29-02 tests whether the rule takes effect on time."
+     ],
+     "v": {
+      "g": "A new US rule lets retirement plans offer private assets from 16 February 2027.",
+      "b": "Target-date funds are the main route. Watch fees, valuation rules and how often the assets are priced. Information, not instruction.",
+      "p": "If you have a US retirement account, your fund may soon hold private assets. Fees and how the assets are valued will matter."
+     }
+    },
+    {
+     "id": "R29-13",
+     "mod": false,
+     "h": "H0 to H1",
+     "s": "plausible",
+     "c": 70,
+     "q": "Is access to computing becoming the new collateral between allies?",
+     "a": [
+      "It is starting to act like it. Since 19 November 2026 a US licence is needed to ship top AI chips to Malaysia, Singapore, Indonesia, Thailand and Brazil, unless the buyer is a US-headquartered company that meets reporting rules. Gulf firms got chips in exchange for security and reporting promises. Access can be granted, conditioned and recalled.",
+      "The bloc. 26 governments had signed the US-led Pax Silica declaration on chip supply by November 2026. Malaysia has not. Singapore and the Philippines are the only Southeast Asian signers found. On 22 December the US added 47 entities in 12 places, including Malaysia, to its export blacklist.",
+      "Malaysia's answer so far. Since July 2025 Malaysia requires a permit to export or move US AI chips through the country, while imports need none. No new statement from the trade ministry on the November rule was found.",
+      "What it means. Chip access works like a loan against collateral: the US lends access, and the partner posts alignment, reporting and sometimes investment. For Malaysia, the data-centre boom now rests on a licence that can be withdrawn. This is an analogy, not a measured finding."
+     ],
+     "v": {
+      "g": "US chip rules now tie access to computing power to security and reporting conditions, country by country.",
+      "b": "Data-centre plans in Malaysia now depend on US licences, with an easier route for US-headquartered firms. Information, not instruction.",
+      "p": "Malaysia's data centres need American chips, and the US now decides case by case who gets them."
+     }
+    },
+    {
+     "id": "R29-14",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 75,
+     "q": "Malaysia's own fence: who pays for SARA cash and the citizen fuel price?",
+     "a": [
+      "Mostly oil money. The government gave SARA aid of RM100 to 22 million people and sells petrol to citizens at a lower price through BUDI95, while foreigners pay the market price. The fence is citizenship. Budget 2027 expects a larger dividend from Petronas, the national oil company, to help pay for it.",
+      "The numbers. Petronas's dividend is planned at RM32 billion for 2027, against about RM27 billion expected for 2026. The fuel subsidy costs about RM40 billion. The budget assumes Brent oil at 85 dollars a barrel, and one report gives a lower figure. A lower oil price would mean a smaller dividend.",
+      "In one way Malaysia is like Alaska: oil money pays a citizen benefit. Like the US, it is also on the paying side of world income flows: foreign firms in Malaysia earn more than Malaysians earn abroad (on file from Round 27).",
+      "What would change it. Brent averaging well below the budget's assumption, or a lower Petronas payout. Prediction P29-08 tests the 2027 dividend."
+     ],
+     "v": {
+      "g": "Malaysia's citizen benefits rest on oil income, with citizenship as the fence.",
+      "b": "Petronas's payout to the state depends on oil prices. Information, not instruction.",
+      "p": "Your SARA cash and cheaper petrol are paid mostly from oil money. If oil prices fall a lot, these benefits come under pressure."
+     }
+    }
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "id": "r29-t-fence",
+   "nav": "Fence ledger",
+   "eyebrow": "Round 29 data",
+   "title": "The fence ledger: money that crosses the US border, pipe by pipe",
+   "cols": [
+    "Pipe",
+    "Size",
+    "Who gets the money",
+    "Share of a 7.86 trillion dollar universal income",
+    "Source"
+   ],
+   "rows": [
+    [
+     "Paper dollars held abroad (no interest paid)",
+     "1,106.5 billion held at the end of September 2026. About 46 billion a year saved at November's 4.12% bill rate",
+     "The US Treasury, through Fed profits",
+     "about 0.6%",
+     "FRED ROWCURQ027S and TB3MS"
+    ],
+    [
+     "Tariffs paid by foreign sellers",
+     "About 10 to 25 billion a year on most studies, up to about 110 billion on one",
+     "The US Treasury",
+     "0.1% to 1.4%",
+     "Monthly Treasury Statement, NBER, Kiel Institute, Freund (VoxEU)"
+    ],
+    [
+     "Dollar stablecoins held abroad",
+     "Two thirds to three quarters of the supply is held outside the US",
+     "The issuers keep the interest",
+     "close to 0%",
+     "BIS Bulletin, December 2026"
+    ],
+    [
+     "Allies' pledges (Japan, Korea)",
+     "The US profit share starts only after the allies are paid back",
+     "US-led investment vehicles",
+     "0% in 2026",
+     "Japan's Cabinet Secretariat, Korea's policy briefing"
+    ],
+    [
+     "Frozen Russian reserves",
+     "About 8 billion euros of windfall payments since July 2024 (one source says 6.6 billion)",
+     "The EU, for Ukraine",
+     "0% for the US",
+     "Kyiv Independent and others"
+    ],
+    [
+     "Minerals fund with Ukraine",
+     "150 million dollars of seed money",
+     "A joint fund",
+     "0%",
+     "DFC"
+    ],
+    [
+     "Net primary income",
+     "Minus 60.4 billion in the first nine months of 2026",
+     "Flows out of the US",
+     "negative",
+     "FRED IEABCPI (BEA)"
+    ],
+    [
+     "Borrowing from abroad (current account deficit)",
+     "1,177 billion in 2025",
+     "Lent, not given",
+     "A loan. The net debt to the world reached 23.18 trillion, from new borrowing and from price changes",
+     "FRED IEABC and IIPUSNETIQ (BEA)"
+    ],
+    [
+     "Not measured",
+     "How much foreign demand lowers the interest rate on all US debt",
+     "All US borrowers",
+     "unknown, the largest open item",
+     "none collected this round"
+    ]
+   ]
+  },
+  {
+   "id": "r29-t-history",
+   "nav": "Incomes in history",
+   "eyebrow": "Round 29 data",
+   "title": "Citizen incomes in history: who paid and how it ended",
+   "cols": [
+    "Place and time",
+    "Payment",
+    "Who paid",
+    "How it ended, or what it depends on",
+    "Source"
+   ],
+   "rows": [
+    [
+     "Athens, 5th century BC",
+     "Pay for more than 20,000 people, including 6,000 jurors",
+     "Allies' tribute and taxes",
+     "Ended with the loss of the empire",
+     "Aristotle, Athenian Constitution 24"
+    ],
+    [
+     "Rome, 1st century BC onward",
+     "Free grain for a little more than 200,000 people (2 BC)",
+     "Grain taxed from Egypt, Sicily and North Africa",
+     "The Vandals took Carthage on 19 October 439, and Rome lost its African grain",
+     "Augustus, Res Gestae 15"
+    ],
+    [
+     "Alaska, United States",
+     "A yearly dividend to residents. 2026: 1,000 dollars plus 200 of energy relief",
+     "Oil sold outside Alaska, saved in a fund",
+     "The legislature sets the amount each year",
+     "L4-22 on file"
+    ],
+    [
+     "Macau, from 2008",
+     "10,000 patacas a year per permanent resident, 6,000 per non-permanent resident",
+     "A gaming tax, about 85% of public revenue. 72.4% of 40.07 million visitors in 2025 came from mainland China",
+     "Depends on visitors' gaming",
+     "Plataforma, HK01, AGB (DSEC data)"
+    ],
+    [
+     "Norway",
+     "No cash payment. The oil fund pays about 27% of the budget (2026)",
+     "Oil and gas sold abroad, saved in a fund",
+     "A rule caps spending at the fund's expected real return",
+     "Norway's budget"
+    ],
+    [
+     "Marshall Islands, from 2025",
+     "About 200 dollars per citizen every quarter",
+     "A trust fund filled mainly by US payments under the Compact of Free Association",
+     "New. The IMF has raised doubts about how long it can last",
+     "UNDP"
+    ],
+    [
+     "Iran, from December 2010",
+     "About 45 dollars per person a month",
+     "Money saved by raising fuel and bread prices",
+     "Inflation cut its real value to about a third by 2015",
+     "ERF"
+    ],
+    [
+     "Mongolia, 2010 to 2012",
+     "Cash from a mining-backed fund",
+     "Mining revenue",
+     "Not confirmed this round (a gap)",
+     "none"
+    ],
+    [
+     "Counter-case: state pensions and child benefits",
+     "Payments to groups, not to everyone",
+     "Citizens' own taxes (US payroll taxes were 33.5% of federal receipts)",
+     "Lasting for generations",
+     "Round 21 panel"
+    ]
+   ]
+  },
+  {
+   "id": "r29-t-dfa",
+   "nav": "Wealth data rebuilt",
+   "eyebrow": "Round 29 data",
+   "title": "The Fed's rebuilt wealth data: old and new figures",
+   "cols": [
+    "Measure",
+    "Old (vintage of 1 December 2026)",
+    "New (released 18 December 2026)",
+    "Note"
+   ],
+   "rows": [
+    [
+     "Richest 1%, share of net worth",
+     "32.5% (Q2 2026), called a record",
+     "29.1% (Q2 2026), 29.0% (Q3 2026)",
+     "Peak 30.7% in Q3 2016. 22.8% in Q3 1989 in both"
+    ],
+    [
+     "Richest 0.1%, share of net worth",
+     "15.0%",
+     "12.9% (Q2 2026)",
+     "Peak 13.2% in Q4 2021"
+    ],
+    [
+     "Poorer half, share of net worth",
+     "2.3%",
+     "2.4% (Q2 2026), 2.5% (Q3 2026)",
+     "Slightly higher"
+    ],
+    [
+     "Richest 1%, share of directly held stocks and funds",
+     "50.9%, peak 52.3% in 2019",
+     "46.8% (Q3 2026), peak 52.7% in Q4 2018",
+     "Round 21 cards corrected"
+    ],
+    [
+     "Richest 0.1%, same",
+     "25.0%",
+     "21.9%",
+     "Round 21 cards corrected"
+    ],
+    [
+     "Poorer half, same",
+     "0.6%",
+     "0.4%",
+     "Round 21 cards corrected"
+    ],
+    [
+     "Stocks, funds and DC retirement accounts together, richest 1% and poorer half",
+     "about 43% and about 1.5%",
+     "40.4% and 1.1%",
+     "Adding DB pensions: 33.3% and 1.4%"
+    ],
+    [
+     "Share of the gain from Q4 2019 to Q2 2026: richest 1%, richest 10%, poorer half",
+     "35.4%, 67.5%, 3.1%",
+     "27.6%, 65.4%, 3.4%",
+     "Total gain 79.6 trillion dollars (107.7 to 187.3)"
+    ],
+    [
+     "Why it changed",
+     "Quarters after Q3 2022 were extrapolated",
+     "Benchmarked to the 2025 Survey of Consumer Finances",
+     "Fed announcement, 18 December 2026"
+    ]
+   ]
+  },
+  {
+   "id": "r29-t-signal",
+   "nav": "Proof of signal",
+   "eyebrow": "Round 29 data",
+   "title": "Proof of signal: the Desk against the markets",
+   "cols": [
+    "Measure",
+    "Value",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "All scored predictions",
+     "70, Brier score 0.131",
+     "Lower is better. Always saying 50% scores 0.25"
+    ],
+    [
+     "Predictions with a market price",
+     "19. Desk 0.084, market 0.093",
+     "The Desk is slightly ahead"
+    ],
+    [
+     "Mean gap and its standard error",
+     "minus 0.0092, standard error 0.0187 (t = minus 0.49)",
+     "Far inside chance"
+    ],
+    [
+     "Share of 20,000 resamples in which the Desk comes out ahead",
+     "64.5%",
+     "A rough guide, not a probability of skill"
+    ],
+    [
+     "Without P5-72 (France's credit rating)",
+     "The Desk trails by 0.0086",
+     "One prediction carries the lead"
+    ],
+    [
+     "Predictions that differed from the market by 5 points or more",
+     "6 of 19. The Desk won 2 (P5-59 and P5-72)",
+     "Most calls stayed close to the market"
+    ],
+    [
+     "Predictions needed to show the current gap with 80% power",
+     "about 615",
+     "Too slow at the current gap"
+    ],
+    [
+     "Rule R-DISAGREE",
+     "At least two reasoned disagreements of 10 points or more per round, or 'none found'",
+     "Adopted by the owner on 24 December 2026"
+    ]
+   ]
+  },
+  {
+   "id": "r29-t-2030",
+   "nav": "What binds in 2030",
+   "eyebrow": "Round 29 data",
+   "title": "'2030': what it is and what binds",
+   "cols": [
+    "Item",
+    "What it is",
+    "Binding?",
+    "Status (December 2026)"
+   ],
+   "rows": [
+    [
+     "UN 2030 Agenda (A/RES/70/1)",
+     "Adopted on 25 September 2015 without a vote",
+     "No. A General Assembly resolution recommends",
+     "36% of 139 measurable targets on track or moving moderately, 49% too slow, 15% gone backwards (UN, July 2026)"
+    ],
+    [
+     "UN and World Economic Forum partnership",
+     "Signed on 13 June 2019",
+     "No. The text says it is not intended to be legally binding",
+     "More than 400 civil society groups objected in 2019"
+    ],
+    [
+     "EU digital identity wallets (Regulation 2024/1183)",
+     "Each member state must offer at least one wallet by the end of 2026",
+     "Yes, EU law",
+     "24 of 27 expected to miss the date (as reported, September 2026)"
+    ],
+    [
+     "G20 targets for payments between countries, end 2027",
+     "Cheaper and faster cross-border payments",
+     "No. Targets",
+     "Unlikely to be met (Financial Stability Board, 16 November 2026)"
+    ],
+    [
+     "US ban on a retail Fed digital dollar",
+     "H.R. 6644, enacted 11 July 2026",
+     "Yes, US law, to 2030",
+     "In force (L2-08)"
+    ]
+   ]
+  },
+  {
+   "id": "r29-t-beliefs",
+   "nav": "Four readings",
+   "eyebrow": "Round 29 data",
+   "title": "Four readings of 'capturing the world's collateral' and what the record shows",
+   "cols": [
+    "Reading",
+    "What it predicts",
+    "What the record shows",
+    "Fit"
+   ],
+   "rows": [
+    [
+     "R1, deliberate capture to pay citizens",
+     "Foreign money earmarked for payments to households",
+     "The tariff payment was promised but not enacted. Children's accounts are seeded from general funds and private gifts. The pledges' US share is not earmarked",
+     "Not supported so far"
+    ],
+    [
+     "R2, a strategic contest",
+     "Capture tied to security and industry",
+     "Chip licences with security conditions, pledges into power and reactors, a Pacific trust fund, state stakes in chips and minerals",
+     "Fits the state-led parts"
+    ],
+    [
+     "R3, ordinary markets",
+     "Foreigners choose dollars, nobody plans the flow, and returns fall when rates rise",
+     "Cash and most stablecoins held abroad by choice. The income flow turned negative, which a planner would not choose",
+     "Fits the financial flows"
+    ],
+    [
+     "R4, a mix",
+     "Market flows first, then promises of the proceeds to voters",
+     "Promises of tariff payments and children's accounts on top of market flows",
+     "Best overall fit"
+    ],
+    [
+     "Looser reading of the belief",
+     "The world pays for Americans' spending",
+     "US residents spend about 1.2 trillion dollars a year more than they produce, and the world lends it",
+     "Supported, as a loan"
+    ]
+   ]
+  },
+  {
+   "id": "r29-t-prereg",
+   "nav": "New predictions",
+   "eyebrow": "Round 29 data",
+   "title": "New predictions, written down before the results",
+   "cols": [
+    "Event",
+    "Date",
+    "Desk",
+    "Market",
+    "Resolution rule"
+   ],
+   "rows": [
+    [
+     "BEA's first published estimate for 2026 Q4 shows the US balance on primary income below zero (seasonally adjusted, the quarter alone).",
+     "2027-03-31",
+     "85%",
+     "none found",
+     "BEA news release 'U.S. International Transactions and Investment Position, 4th Quarter and Year 2026', table 1, balance on primary income for 2026 Q4. YES if below zero. NO if zero or above. FRED series IEABCPI as backup."
+    ],
+    [
+     "The Labor Department's final rule 'Fiduciary Duties in Selecting Designated Investment Alternatives' (91 FR 81280, 10 December 2026) takes effect on 16 February 2027 without a court order staying it and without a Federal Register notice delaying it.",
+     "2027-02-16",
+     "85%",
+     "none found",
+     "Federal Register search for a delay or stay notice on document 2026-25049, and federal court dockets reported by major outlets. YES if neither exists on 16 February 2027. NO if either does."
+    ],
+    [
+     "A US law is signed that pays households a direct payment funded by tariff revenue (a 'tariff dividend' or 'tariff rebate'), on or before 31 December 2027.",
+     "2027-12-31",
+     "4%",
+     "none found",
+     "congress.gov public law list. YES if a law signed by 31 December 2027 makes direct payments to households and names tariff or customs revenue as the funding. A general stimulus payment that does not name tariff revenue does not count. NO otherwise."
+    ],
+    [
+     "In the Fed's Distributional Financial Accounts for 2026 Q4, the top 1% share of US household net worth is 29.5% or less.",
+     "2027-03-31",
+     "90%",
+     "none found",
+     "FRED series WFRBST01134 (Share of Net Worth Held by the Top 1%) or the DFA download, value for 2026 Q4 in the first release that includes it. YES if 29.5 or below. NO if above."
+    ],
+    [
+     "By 30 June 2027, at least 14 of the 27 EU member states have a European Digital Identity Wallet available to the public.",
+     "2027-06-30",
+     "30%",
+     "none found",
+     "The European Commission's EU Digital Identity Wallet pages or a Commission statement listing member states with a wallet available to the public, read on or after 30 June 2027. If no Commission list exists, national government announcements of a public launch. YES if 14 or more. NO otherwise."
+    ],
+    [
+     "The UN's Sustainable Development Goals Report 2027 puts the share of measurable SDG targets that are on track or making moderate progress at 36% or less.",
+     "2027-07-31",
+     "70%",
+     "none found",
+     "The UN DESA report or its press release, headline share of targets 'on track or making moderate progress'. YES if 36% or less. NO if above. If the method changes so the number is not comparable, the item is voided."
+    ],
+    [
+     "Alaska's 2027 Permanent Fund Dividend, including any energy relief payment, is 1,000 dollars or more per person.",
+     "2027-10-31",
+     "75%",
+     "none found",
+     "Alaska Department of Revenue, Permanent Fund Dividend Division announcement of the 2027 amount. YES if the total per person is 1,000 dollars or more. NO otherwise."
+    ],
+    [
+     "Petronas pays, or the Malaysian government reports, a Petronas dividend to the government of at least 32 billion ringgit for 2027.",
+     "2027-12-31",
+     "60%",
+     "none found",
+     "Malaysia's Budget 2028 documents (Fiscal Outlook) or a Petronas or Finance Ministry statement giving the 2027 dividend. YES if 32 billion ringgit or more. NO if less."
+    ]
+   ]
+  },
+  {
+   "id": "r29-t-next",
+   "nav": "Next questions",
+   "eyebrow": "Round 29 data",
+   "title": "The next questions, each with a first guess to score later",
+   "cols": [
+    "Question",
+    "First guess",
+    "Record to check"
+   ],
+   "rows": [
+    [
+     "Which countries receive the world's net primary income now?",
+     "Japan, an ageing creditor, earns the largest surplus",
+     "Japan's balance of payments, IMF data"
+    ],
+    [
+     "How will private assets in 401(k) plans be valued, and how often?",
+     "Quarterly values that smooth losses",
+     "The final rule's text and the first target-date fund filings"
+    ],
+    [
+     "Do Japan or Korea sell US Treasury bonds to fund their pledges?",
+     "Little so far, because only about 2% has moved",
+     "US Treasury data on foreign holdings, Japan's reserves"
+    ],
+    [
+     "Does the Marshall Islands payment slow emigration, its stated aim?",
+     "Too early to see",
+     "Population and migration data, 2027"
+    ],
+    [
+     "Does Macau's cash payment survive a fall in gaming revenue?",
+     "Yes in 2027, paid from reserves",
+     "Macau's 2027 policy address and monthly accounts"
+    ],
+    [
+     "How much of PJM's capacity cost lands on households after the rules for large users?",
+     "Households still carry most of it in 2027",
+     "FERC filings and state utility commission orders"
+    ],
+    [
+     "Does the Desk beat the market where it disagrees by 10 points or more?",
+     "Unknown, which is the point",
+     "Later predictions, if R-DISAGREE is adopted"
+    ],
+    [
+     "Who holds Malaysia's chip licences in practice?",
+     "Mostly US-headquartered firms, which have an easier route",
+     "Federal Register, MITI permit data, data-centre announcements"
+    ]
+   ]
+  }
+ ]
+}

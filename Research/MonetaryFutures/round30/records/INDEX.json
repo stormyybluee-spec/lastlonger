@@ -1,0 +1,306 @@
+[
+ {
+  "file": "BILLS-118s2669is.htm",
+  "bytes": 13711,
+  "sha256": "a9800e3a2e8cc3ae3216de7f2d7c721a28d972916418aef1cc95603806992db8",
+  "origin": "GPO govinfo, bill text as introduced",
+  "url": "https://www.govinfo.gov/content/pkg/BILLS-118s2669is/html/BILLS-118s2669is.htm",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "BILLSTATUS-117s5267.xml",
+  "bytes": 6669,
+  "sha256": "24547703b1d3eee8756022a20fe7d5716e9bd599e8ecc62bcd1ae4436f9ba580",
+  "origin": "GPO govinfo bulk data, bill status",
+  "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/117/s/BILLSTATUS-117s5267.xml",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "BILLSTATUS-118s2669.xml",
+  "bytes": 19492,
+  "sha256": "af335005781fb237d9f76634e58645b2213a5d097b125ab61d0a142fa2f68982",
+  "origin": "GPO govinfo bulk data, bill status",
+  "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/s/BILLSTATUS-118s2669.xml",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "BILLSTATUS-119hr3633.xml",
+  "bytes": 58608,
+  "sha256": "3b8e407ce323ae17e358dba738f5113dba047956e363c3d3fed4cc2bf2878aed",
+  "origin": "GPO govinfo bulk data, bill status",
+  "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3633.xml",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "BILLSTATUS-119s1582.xml",
+  "bytes": 359992,
+  "sha256": "43ac5572487c0604f84292116caad45ade9e9f97153de0b77e94987eb4566559",
+  "origin": "GPO govinfo bulk data, bill status",
+  "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1582.xml",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "archives_amendments_11_27.html",
+  "bytes": 57662,
+  "sha256": "621bfb73afdd3b591b1c2aecfc7d2b20837e68cf2500bc81ac3b5c95392e805e",
+  "origin": "National Archives, Amendments 11 to 27 (20th Amendment)",
+  "url": "https://www.archives.gov/founding-docs/amendments-11-27",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "archives_constitution.html",
+  "bytes": 70555,
+  "sha256": "d60de5b7e60dae10389f0ac9901f924d266ce5bea1ba0e638644e9ec25e50eb6",
+  "origin": "National Archives, Constitution transcript (Art. I sec. 7)",
+  "url": "https://www.archives.gov/founding-docs/constitution-transcript",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "banking_hearing_2026-02-26.html",
+  "bytes": 128307,
+  "sha256": "576f4d4cc877c3f3a1496121e5419213af09fec48478a218c9b03f351c465f3e",
+  "origin": "Senate Banking Committee minority newsroom",
+  "url": "https://www.banking.senate.gov/newsroom/minority/at-hearing-warren-presses-trump-regulators-on-wall-street-first-agenda-and-trump-crypto-corruption-amid-affordability-crisis",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "banking_minority_newsroom.html",
+  "bytes": 143090,
+  "sha256": "ae03f52f5d6149afb7be3f0810a5f9b37bc4e4600703db455a233d8c56f93478",
+  "origin": "Senate Banking Committee minority newsroom index",
+  "url": "https://www.banking.senate.gov/newsroom/minority",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "banking_warren_clarity_remarks_2026-09-15.html",
+  "bytes": 126899,
+  "sha256": "c21f7930e7076d416539e07421a9476019815fe5b675ee1ecc5e8a73ede50045",
+  "origin": "Senate Banking Committee minority newsroom, floor remarks",
+  "url": "https://www.banking.senate.gov/newsroom/minority/warren-remarks-ahead-of-clarity-act-procedural-vote-on-senate-floor",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "banking_warren_crypto_principles_2025-07-09.html",
+  "bytes": 122682,
+  "sha256": "738d85290c24db1ab6c7107feea4fae5224dd2bb782e2b67ec65ec838bf18586",
+  "origin": "Senate Banking Committee minority newsroom, hearing remarks",
+  "url": "https://www.banking.senate.gov/newsroom/minority/at-hearing-ranking-member-warren-releases-principles-for-crypto-market-structure-legislation",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "banking_warren_letter_occ_wlf_2026-01-13.pdf",
+  "bytes": 278495,
+  "sha256": "ffb31f1bc3e2e6425a3480710b35a529fc82522686938d6043215071ca884852",
+  "origin": "Senate Banking Committee, letter to the OCC",
+  "url": "https://www.banking.senate.gov/imo/media/doc/0113lettertooccrewlfapplication.pdf",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "banking_warren_letter_occ_wlf_uae_2026-02-26.pdf",
+  "bytes": 130888,
+  "sha256": "4c1be6acc48ce3ae17f970dc37ac0267abbe15523bc514d04a9e47ee5aad40dc",
+  "origin": "Senate Banking Committee, letter to the OCC",
+  "url": "https://www.banking.senate.gov/imo/media/doc/20260226lettertoocccomptrollergouldrewlfuaeapplication.pdf",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "banking_warren_sec_crypto_2026-11-25.html",
+  "bytes": 121944,
+  "sha256": "d5e20a855c352de4e53b3db8dd5f7b3d1faa6f1f8746b3913e2cb968ef7dff51",
+  "origin": "Senate Banking Committee minority newsroom, letters to the SEC",
+  "url": "https://www.banking.senate.gov/newsroom/minority/warren-van-hollen-and-colleagues-call-on-sec-to-rescind-efforts-to-create-special-treatment-for-crypto-assets-and-tokenized-securities",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "banking_warren_self_dealing_2026-07-13.html",
+  "bytes": 121042,
+  "sha256": "875db70554beb648d857a00f9a809b043381dbb9f58f78fe9912a820c0d27c80",
+  "origin": "Senate Banking Committee minority newsroom, letter to Senate leaders",
+  "url": "https://www.banking.senate.gov/newsroom/minority/warren-crypto-legislation-heading-to-senate-floor-must-prevent-president-donald-trump-from-profiting-off-the-presidency",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "coinbase_BTC-USD_daily.json",
+  "bytes": 3758,
+  "sha256": "9b57996ef4983564e12dac2b08aaf998e27ad27e73c76832ccb9175f3bdc513a",
+  "origin": "Coinbase Exchange public API, daily candles (exchange price, not a primary government record)",
+  "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2026-10-25T00:00:00Z&end=2026-12-24T00:00:00Z",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "coinbase_BTC-USD_daily_2025-09_2026-07.json",
+  "bytes": 18610,
+  "sha256": "ec332fd7701affd5102fc42328cda3a7d04d6f22a24e96a000e5f81893557ab0",
+  "origin": "Coinbase Exchange public API, daily candles (exchange price, not a primary government record)",
+  "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2025-09-01T00:00:00Z&end=2026-06-27T00:00:00Z",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "coinbase_BTC-USD_daily_2026-06_2026-10.json",
+  "bytes": 7435,
+  "sha256": "47319b39a6b5703c5dcbefa6aa00d8bb5983072f9351ca1f8317c2ac9116aa1b",
+  "origin": "Coinbase Exchange public API, daily candles (exchange price, not a primary government record)",
+  "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2026-06-27T00:00:00Z&end=2026-10-25T00:00:00Z",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "crec_2021-02-12_S699_banking_rules.htm",
+  "bytes": 20202,
+  "sha256": "988511ed22f032e64128a53a16646be48f6582d928facda14f4d9bb02e74d3dd",
+  "origin": "Congressional Record, Banking Committee rules of procedure as amended 11 February 2021",
+  "url": "https://www.govinfo.gov/content/pkg/CREC-2021-02-12/html/CREC-2021-02-12-pt1-PgS699.htm",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "dems_chairs_120th_2026-12-16.html",
+  "bytes": 85674,
+  "sha256": "30b1d89c8237b7212216de8c327a1610326b7bdb0ccb0bf170893445d9f3a69e",
+  "origin": "Senate Democrats newsroom (Leader's office)",
+  "url": "https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-announces-committee-chairmanships-for-the-120th-congress",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "dems_committee_assignments.html",
+  "bytes": 91177,
+  "sha256": "8939df4b187c2ce55e5add1760cc019c80b92a456ddc65e1474f991621cd1c81",
+  "origin": "Senate Democrats newsroom, 119th Congress assignments",
+  "url": "https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-announces-new-senate-democratic-committee-assignments",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "dems_press_releases.html",
+  "bytes": 113373,
+  "sha256": "b9624d08287caa32bf81c1cba1e6e66066f27a20613e094555e4c93d866852b4",
+  "origin": "Senate Democrats newsroom index (shows the 16 and 21 December 2026 releases)",
+  "url": "https://www.democrats.senate.gov/newsroom/press-releases",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "fed_openmarket.html",
+  "bytes": 106624,
+  "sha256": "572ccaf132d9a3ef90e6485baeb15bce32f28f32034b659130cd4b05a89b9bf9",
+  "origin": "Federal Reserve Board, open market operations: target range changes",
+  "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "fedreg_eo_digital_assets.json",
+  "bytes": 2035,
+  "sha256": "12de28a504bd838743348318cb6ad5e9cf956440e9b5da51f0f922e60a29d133",
+  "origin": "Federal Register API, executive orders with the term digital asset since 20 January 2025",
+  "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpresidential_document_type%5D=executive_order&conditions%5Bterm%5D=digital%20asset&conditions%5Bpublication_date%5D%5Bgte%5D=2025-01-20&per_page=20",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "govinfo_search_daamla_119.json",
+  "bytes": 42,
+  "sha256": "91b08592bfd4d66aee06466d3fc276f7fc048ea25c64eec8c63866e8b73606b4",
+  "origin": "GPO govinfo search API: 119th Congress bills titled Digital Asset Anti-Money Laundering. Count 0. The control query for the 118th Congress was rate limited (429), so the query form is not validated",
+  "url": "https://api.govinfo.gov/search",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "how_our_laws_are_made_CDOC-110hdoc49.pdf",
+  "bytes": 363168,
+  "sha256": "3e894867dfcff698cc98db44bc97a62076f42617950c1d4ab61d243322e80bb2",
+  "origin": "House Document 110-49, How Our Laws Are Made (govinfo)",
+  "url": "https://www.govinfo.gov/content/pkg/CDOC-110hdoc49/pdf/CDOC-110hdoc49.pdf",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "kalshi_KXCRYPTOSTRUCTURE.json",
+  "bytes": 28036,
+  "sha256": "941657755bbfa40a8d5f82cceb02008d606c2f60c676609564ffef3d651f4e6f",
+  "origin": "Kalshi public API, crypto market structure law markets",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXCRYPTOSTRUCTURE&limit=200",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "kalshi_KXDSENATEWON.json",
+  "bytes": 62434,
+  "sha256": "0b6d1cc451b820c7c36d2204d3d1796a9bb1ff08d495b26826216dcb6ad17ada",
+  "origin": "Kalshi public API, Democratic Senate seats won in 2026 (settled)",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXDSENATEWON&limit=200",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "occ_cd1385.pdf",
+  "bytes": 819981,
+  "sha256": "fe8bebe9763985318cf8e3f418b54bd3b4f437245a4096cdd147f80760219d53",
+  "origin": "OCC Corporate Decision #1385, World Liberty Trust Company, N.A. (preliminary conditional approval, 14 August 2026)",
+  "url": "https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "polymarket_search_2027.json",
+  "bytes": 9460,
+  "sha256": "e76a063e1b6ec4d49093c91a6c68e494b4b28f8b6732e594078595576d874ad1",
+  "origin": "Polymarket public search API",
+  "url": "https://gamma-api.polymarket.com/public-search?q=market%20structure%202027&limit_per_type=25",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "polymarket_search_clarity.json",
+  "bytes": 179391,
+  "sha256": "18fb5797c766502fc73af01326d0978c31823498ae335c631e452379c4aa3f82",
+  "origin": "Polymarket public search API",
+  "url": "https://gamma-api.polymarket.com/public-search?q=clarity%20act&limit_per_type=25",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "polymarket_search_market_structure.json",
+  "bytes": 9460,
+  "sha256": "e76a063e1b6ec4d49093c91a6c68e494b4b28f8b6732e594078595576d874ad1",
+  "origin": "Polymarket public search API",
+  "url": "https://gamma-api.polymarket.com/public-search?q=crypto%20market%20structure&limit_per_type=25",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "senate_class_II.html",
+  "bytes": 19646,
+  "sha256": "5842182b3e483fe542eb5f155540886a3389200a89c5dc5c46eafbb7a377e1b8",
+  "origin": "US Senate, Class II senators (terms end 2027)",
+  "url": "https://www.senate.gov/senators/Class_II.htm",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "senate_rules.html",
+  "bytes": 362845,
+  "sha256": "5af907c09b7629d6bcb8cfad3468e12046b68a10a3d7aa82f5b675f95f0d5f4c",
+  "origin": "Senate Rules Committee, Rules of the Senate page",
+  "url": "https://www.rules.senate.gov/rules-of-the-senate",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "senate_standing_rules_CDOC-117sdoc9.pdf",
+  "bytes": 488719,
+  "sha256": "eda1311b19f515db973fa73044b9c868cf6e41c962c076b6ab6102861891212e",
+  "origin": "Standing Rules of the Senate, Senate Document 117-9 (govinfo)",
+  "url": "https://www.govinfo.gov/content/pkg/CDOC-117sdoc9/pdf/CDOC-117sdoc9.pdf",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "senate_vote_119_2_00234.xml",
+  "bytes": 29661,
+  "sha256": "b17cd1ad983f29b2b8875a4285529c6901da0dd43a3bb0fbe3a913321c5c20a5",
+  "origin": "US Senate roll call vote 234, 119th Congress 2nd session",
+  "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00234.xml",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "senate_vote_menu_119_2.xml",
+  "bytes": 238646,
+  "sha256": "e0a9292dc0b6f48640935ea90c74b2f5194adae9443a96b18bb3b93aa90d55fb",
+  "origin": "US Senate roll call vote list, 119th Congress 2nd session",
+  "url": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.xml",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "warren_statement_banking_2024-11-13.html",
+  "bytes": 189374,
+  "sha256": "ed208397719b0b0b8da24bf44cedd9705ad969a74c3c6cf9809a4d780295d840",
+  "origin": "Senator Warren's office newsroom",
+  "url": "https://www.warren.senate.gov/newsroom/press-releases/warren-statement-on-senate-banking-committee",
+  "read": "2026-12-24"
+ }
+]

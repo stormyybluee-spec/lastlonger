@@ -1,0 +1,131 @@
+{
+ "round": 38,
+ "freeze": "2026-12-31",
+ "themes": {
+  "1": {
+   "file": "FREEZE_T01_finance.md",
+   "cards": 30,
+   "claims": 70,
+   "readings": 27,
+   "open_questions": 25,
+   "landscape": 9,
+   "calendar": 7
+  },
+  "2": {
+   "file": "FREEZE_T02_retail.md",
+   "cards": 30,
+   "claims": 59,
+   "readings": 3,
+   "open_questions": 5,
+   "landscape": 8,
+   "calendar": 0
+  },
+  "3": {
+   "file": "FREEZE_T03_health.md",
+   "cards": 5,
+   "claims": 4,
+   "readings": 0,
+   "open_questions": 0,
+   "landscape": 3,
+   "calendar": 0
+  },
+  "4": {
+   "file": "FREEZE_T04_property.md",
+   "cards": 6,
+   "claims": 4,
+   "readings": 1,
+   "open_questions": 10,
+   "landscape": 5,
+   "calendar": 0
+  },
+  "5": {
+   "file": "FREEZE_T05_energy.md",
+   "cards": 30,
+   "claims": 51,
+   "readings": 35,
+   "open_questions": 9,
+   "landscape": 9,
+   "calendar": 0
+  },
+  "6": {
+   "file": "FREEZE_T06_cars.md",
+   "cards": 15,
+   "claims": 18,
+   "readings": 3,
+   "open_questions": 1,
+   "landscape": 9,
+   "calendar": 1
+  },
+  "7": {
+   "file": "FREEZE_T07_tech.md",
+   "cards": 29,
+   "claims": 34,
+   "readings": 16,
+   "open_questions": 12,
+   "landscape": 9,
+   "calendar": 0
+  },
+  "8": {
+   "file": "FREEZE_T08_food.md",
+   "cards": 12,
+   "claims": 25,
+   "readings": 10,
+   "open_questions": 0,
+   "landscape": 0,
+   "calendar": 0
+  },
+  "9": {
+   "file": "FREEZE_T09_industry.md",
+   "cards": 16,
+   "claims": 10,
+   "readings": 9,
+   "open_questions": 7,
+   "landscape": 9,
+   "calendar": 0
+  },
+  "10": {
+   "file": "FREEZE_T10_telecom.md",
+   "cards": 3,
+   "claims": 3,
+   "readings": 0,
+   "open_questions": 0,
+   "landscape": 0,
+   "calendar": 0
+  },
+  "11": {
+   "file": "FREEZE_T11_logistics.md",
+   "cards": 10,
+   "claims": 25,
+   "readings": 23,
+   "open_questions": 1,
+   "landscape": 9,
+   "calendar": 0
+  },
+  "12": {
+   "file": "FREEZE_T12_travel.md",
+   "cards": 5,
+   "claims": 9,
+   "readings": 4,
+   "open_questions": 0,
+   "landscape": 1,
+   "calendar": 0
+  },
+  "13": {
+   "file": "FREEZE_T13_geopolitics.md",
+   "cards": 30,
+   "claims": 70,
+   "readings": 51,
+   "open_questions": 25,
+   "landscape": 9,
+   "calendar": 4
+  }
+ },
+ "totals": {
+  "cards": 222,
+  "claims": 1324,
+  "readings": 126,
+  "open_questions": 141,
+  "landscape_paragraphs": 817,
+  "calendar": 18
+ }
+}

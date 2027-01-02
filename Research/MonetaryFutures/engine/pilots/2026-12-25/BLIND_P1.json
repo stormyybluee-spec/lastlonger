@@ -1,0 +1,904 @@
+{
+ "made": "2026-12-25",
+ "by": "blind estimator, pilot 1",
+ "items": [
+  {
+   "id": "P20-15",
+   "p": 87,
+   "comparison_class": "MOFCOM renewals of this same six-announcement suspension package when an end date approached under the US and China truce",
+   "base_rate": "2 of 2 earlier end dates were met by a single MOFCOM numbered announcement covering all six items, issued 1 to 3 days before expiry (No. 70 of 2025 on 7 November 2025, No. 58 of 2026 on 9 November 2026)",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "The US Treasury and USTR said on 23 December 2026 that the truce runs to 10 July 2027, and MOFCOM confirmed it and said both sides will issue announcements in time under domestic procedures",
+     "factor": 3.0
+    },
+    {
+     "why": "A bipartisan US chip export-control bill awaits signature and China has threatened countermeasures, which could change the package",
+     "factor": 0.8
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "MOFCOM publishes the renewal after 10 January Beijing time or lets the suspension lapse briefly",
+     "chance": 4
+    },
+    {
+     "path": "Partial renewal, or general licences replace the suspension for some items such as No. 61",
+     "chance": 5
+    },
+    {
+     "path": "A new US export-control law triggers Chinese countermeasures that end the suspension",
+     "chance": 3
+    },
+    {
+     "path": "The text cannot be read in the original or is ambiguous about all six numbers",
+     "chance": 1
+    }
+   ],
+   "against": "China has used the rare earth package as leverage and could narrow it, for example keep No. 61 (the 0.1% foreign content rule) suspended but restore licences for technology under No. 62, which would resolve No.",
+   "moves_it": [
+    {
+     "what": "A MOFCOM and GACC numbered announcement naming Nos. 55 to 58, 61 and 62",
+     "when": "expected between 5 and 10 January 2027"
+    },
+    {
+     "what": "Signature or veto of the US chip export-control bill and any Chinese response",
+     "when": "late December 2026 to early January 2027"
+    }
+   ],
+   "sources": [
+    "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/",
+    "https://casrai.org/news/china-mofcom-extends-rare-earth-export-control-suspension-2027",
+    "https://bgt.mofcom.gov.cn/wg/art/2025/art_d36e6d4e59e14eb188993b15ea0e90cd.html"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P32-03",
+   "p": 93,
+   "comparison_class": "Formal follow-up documents after a US and China truce extension was announced: Federal Register executive orders or notices and MOFCOM numbered announcements",
+   "base_rate": "2 of 2 earlier extensions (November 2025 and the September to November 2026 two-month extension) were followed by dated legal texts from both sides before the old end date",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "The new end date of 10 July 2027 was already stated on 23 December 2026, just before the window, so the window needs the follow-up legal texts, which must appear before the old end date of 10 January 2027 to avoid a lapse",
+     "factor": 2.0
+    },
+    {
+     "why": "MOFCOM said both sides will issue announcements in time under domestic procedures",
+     "factor": 1.5
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "All dated texts were published on 23 December or earlier, outside the window",
+     "chance": 2
+    },
+    {
+     "path": "The resolver treats an executive order or MOFCOM announcement on one measure as not a new end date for the truce",
+     "chance": 3
+    },
+    {
+     "path": "The extension collapses before documents appear",
+     "chance": 2
+    }
+   ],
+   "against": "The joint statement of 23 December falls one day before the window opens, and a strict reader could say the end date was published then and nothing new appears later.",
+   "moves_it": [
+    {
+     "what": "Federal Register publication of an executive order or USTR notice with 10 July 2027, and MOFCOM announcements",
+     "when": "24 December 2026 to 10 January 2027"
+    }
+   ],
+   "sources": [
+    "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/",
+    "https://www.hk01.com/即時國際/60425295/貝森特-中美同意貿易休戰延長六個月-至2027年7月10日"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P24-08",
+   "p": 40,
+   "comparison_class": "EIA weekly US regular retail price three weeks after a fast fall, when the wholesale gasoline price has stopped falling",
+   "base_rate": "The last three weekly moves were minus 4.1, minus 7.1 and minus 6.9 cents, to 3.324 dollars on 21 December 2026. Retail usually trails wholesale by one to three weeks and settles near wholesale plus about 1.00 dollar",
+   "distribution": {
+    "central": 3.34,
+    "spread": "standard deviation about 0.09 dollars over three weeks, from crude swings of 3 to 7% a day in December",
+    "threshold": 3.3,
+    "chance": 0.37,
+    "method": "January RBOB settled at 2.418 dollars on 24 December. Retail minus futures is now about 0.91 dollars, below the usual 1.00 to 1.10, so the fall should slow and may turn up. Normal(3.34, 0.09) gives P(below 3.30) = 0.33. Momentum adds a little"
+   },
+   "adjustments": [
+    {
+     "why": "The retail decline has momentum of about 7 cents a week and the Dec 28 reading will likely fall again",
+     "factor": 1.2
+    },
+    {
+     "why": "Crude rebounded from about 84 to about 91 dollars after 15 December, which reaches pumps in early January",
+     "factor": 0.9
+    }
+   ],
+   "failure_paths": [],
+   "against": "Retail margins after a price spike are often fat, and if Brent slips back to the low 80s on de-escalation the national average could keep falling 3 to 5 cents a week to below 3.25.",
+   "moves_it": [
+    {
+     "what": "EIA weekly readings for 28 December and 4 January",
+     "when": "29 December 2026 and 5 January 2027"
+    },
+    {
+     "what": "RBOB and Brent moves on Hormuz news",
+     "when": "daily to 9 January 2027"
+    }
+   ],
+   "sources": [
+    "https://fred.stlouisfed.org/series/GASREGW",
+    "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/24/oil-ends-christmas-week-lower-amid"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P32-13",
+   "p": 90,
+   "comparison_class": "China customs monthly export growth in US dollars, December against November of the same year",
+   "base_rate": "December exports exceeded November exports in 5 of 5 years from 2021 to 2025, with a ratio of 1.03 to 1.08. Growth in 2026 was 35.2% in October and 30.2% in November",
+   "distribution": {
+    "central": 0.27,
+    "spread": "standard deviation about 0.05 in the growth rate, from the Dec to Nov ratio range and monthly noise",
+    "threshold": 0.2,
+    "chance": 0.91,
+    "method": "Base December 2025 = 357.8 billion dollars, so YES needs 429.4. November 2026 = 429.7. With a Dec to Nov ratio of 1.03 to 1.08, December 2026 = 443 to 464, growth 24% to 30%. Normal(27%, 5%) gives P(at least 20%) = 0.92"
+   },
+   "adjustments": [
+    {
+     "why": "The yuan is about 5% stronger than a year ago, which lifts dollar values",
+     "factor": 1.1
+    },
+    {
+     "why": "Growth has slowed from October to November, and some front-loading may fade",
+     "factor": 0.85
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "A sharp month-on-month drop in December, as after a front-loading burst",
+     "chance": 6
+    },
+    {
+     "path": "A one-off in chips or ships that was in November and not December",
+     "chance": 3
+    },
+    {
+     "path": "Reporting quirk in the first release",
+     "chance": 1
+    }
+   ],
+   "against": "The 30% pace depends on a chip and AI hardware boom and on price effects that can swing, and growth fell 5 points in one month already.",
+   "moves_it": [
+    {
+     "what": "China customs December release",
+     "when": "about 14 January 2027"
+    }
+   ],
+   "sources": [
+    "http://english.customs.gov.cn/Statics/4733ad72-5ba7-4b60-bfbd-00e2f4eef77f.html",
+    "https://piqmarkets.com/story/china-november-exports-rise-30-2-on-year-trade-surplus-hits-1-16-trillion"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P24-07",
+   "p": 63,
+   "comparison_class": "ICE Brent front month level about three weeks ahead during a Gulf shipping conflict",
+   "base_rate": "Brent spot swung between 83 and 102 dollars in December 2026 alone. Daily moves in the last 20 sessions had a standard deviation of about 3.8% in the spot series",
+   "distribution": {
+    "central": 89.5,
+    "spread": "annual volatility 45 to 60%, so about 11 to 14% over 14 trading days",
+    "threshold": 85.0,
+    "chance": 0.67,
+    "method": "February Brent settled 90.80 on 24 December. March is likely about 1 dollar lower, so about 89.5 to 90. ln(85/89.8) = -0.055. With sigma 0.5 and T = 14/252, z = -0.47, P(at or above 85) = 0.68. With sigma 0.6, 0.65"
+   },
+   "adjustments": [
+    {
+     "why": "De-escalation signals from Washington, robust Hormuz flows and US stock builds tilt the drift down",
+     "factor": 0.85
+    }
+   ],
+   "failure_paths": [],
+   "against": "Brent fell to about 83 to 84 dollars in mid December on de-escalation news, so a repeat of that in January would put it below 85.",
+   "moves_it": [
+    {
+     "what": "US decision on strikes against Iran, and attacks on tankers",
+     "when": "any day to 15 January 2027"
+    },
+    {
+     "what": "OPEC+ and EIA inventory data",
+     "when": "weekly"
+    }
+   ],
+   "sources": [
+    "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/24/oil-ends-christmas-week-lower-amid",
+    "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+   ],
+   "exposure": "A search result page from a prediction market site appeared by accident and its summary quoted a Brent price level of 88.57 dollars at 19:00 UTC on 23 December. It gave no probability. I did not open the page. It did not move my number, since I used the ICE settle of 90.80 from a news wire."
+  },
+  {
+   "id": "P33-06",
+   "p": 55,
+   "comparison_class": "Monthly change in the liquid part of Russia's National Wealth Fund",
+   "base_rate": "In 2026 the liquid part fell from 4.085 trillion roubles on 1 January to 3.484 trillion on 1 December, about 55 billion a month, and by about 100 billion in November. In December 2025 it fell by only 30 billion",
+   "distribution": {
+    "central": 3.4,
+    "spread": "standard deviation about 0.08 trillion roubles, from monthly flows and yuan to rouble moves",
+    "threshold": 3.4,
+    "chance": 0.5,
+    "method": "Needs a fall of more than 84 billion roubles in December. The yuan to rouble rate was about flat from 1 to 22 December (12.34 to 12.37), so flows decide. November implied an outflow near 5% after FX. A central fall of 80 to 90 billion gives about even odds"
+   },
+   "adjustments": [
+    {
+     "why": "The federal deficit is about double plan and December is the peak spending month, so draws on the fund are more likely",
+     "factor": 1.2
+    }
+   ],
+   "failure_paths": [],
+   "against": "Extra oil revenue is being bought as currency for the fund under the budget rule, and if any of it is credited before year end, or the rouble weakens, the liquid part stays above 3.4 trillion.",
+   "moves_it": [
+    {
+     "what": "Finance Ministry release of fund data for 1 January 2027",
+     "when": "about 14 to 20 January 2027"
+    },
+    {
+     "what": "Bank of Russia yuan rate on 31 December",
+     "when": "31 December 2026"
+    }
+   ],
+   "sources": [
+    "https://ru.themoscowtimes.com/2026/12/08/likvidnye-rezervy-rf-nemnogo-sokratilis-v-noyabre-a813832",
+    "https://www.akm.ru/news/obem_fnb_na_1_yanvarya_sostavil_13_415_trln_rub/"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P33-09",
+   "p": 74,
+   "comparison_class": "Month-on-month change in Mainland China's holdings in the TIC major foreign holders table",
+   "base_rate": "8 of 10 months in 2026 showed a decline (all except January and May), from 695.3 in January to 558.7 in October",
+   "distribution": {
+    "central": 553,
+    "spread": "monthly change standard deviation about 15 billion",
+    "threshold": 558.7,
+    "chance": 0.65,
+    "method": "Average 2026 monthly change is about -14 billion, but October was only -5.2. Central -6 billion, sd 15 gives P(below 558.7) = 0.65, then the steady trend adds weight"
+   },
+   "adjustments": [
+    {
+     "why": "Persistent reserve diversification out of Treasuries all year",
+     "factor": 1.4
+    },
+    {
+     "why": "Market value effect if Treasury yields fell in November as oil dropped",
+     "factor": 0.9
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "A rebound from valuation gains as yields fell",
+     "chance": 12
+    },
+    {
+     "path": "Custody shifts that move holdings back into China's line",
+     "chance": 8
+    },
+    {
+     "path": "Reporting noise near a small change",
+     "chance": 6
+    }
+   ],
+   "against": "October's fall was only 5 billion, which hints that the selling may be slowing, and valuation gains in a month of falling yields could lift holdings.",
+   "moves_it": [
+    {
+     "what": "Treasury TIC release for November",
+     "when": "about 15 to 20 January 2027"
+    }
+   ],
+   "sources": [
+    "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P33-11",
+   "p": 60,
+   "comparison_class": "Month-on-month change in Cayman Islands holdings in the TIC table",
+   "base_rate": "8 of 10 months in 2026 rose, and the line grew from 421.6 in December 2025 to 490.4 in October 2026, but swings of 15 to 40 billion are common",
+   "distribution": {
+    "central": 495,
+    "spread": "monthly change standard deviation about 20 billion",
+    "threshold": 490.4,
+    "chance": 0.59,
+    "method": "Average 2026 monthly change about +7 billion. Normal(+5, 20) gives P(above 490.4) = 0.60"
+   },
+   "adjustments": [
+    {
+     "why": "Hedge fund basis trade growth keeps the trend up",
+     "factor": 1.0
+    }
+   ],
+   "failure_paths": [],
+   "against": "Hedge fund positions shrink when funding conditions tighten, as in June and July 2026, and a hiking Fed and tighter financial conditions raise that risk.",
+   "moves_it": [
+    {
+     "what": "Treasury TIC release for November",
+     "when": "about 15 to 20 January 2027"
+    }
+   ],
+   "sources": [
+    "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P24-10",
+   "p": 20,
+   "comparison_class": "FOMC meetings in the 2026 hiking cycle, and back-to-back hikes after a pause",
+   "base_rate": "In this cycle the Committee hiked in September, held in October and hiked in December, so 2 of the last 3 meetings were hikes, but none came back to back. The median dot implies about two more hikes in all of 2027",
+   "distribution": {
+    "central": "upper bound 4.25% after January (hold)",
+    "spread": "0 or 25 basis points",
+    "threshold": "upper bound above 4.25%",
+    "chance": 0.2,
+    "method": "Median dot 4.6% for end 2027 means about 2 hikes in 8 meetings, a base of about 25% a meeting. The alternating pattern and soft November CPI lower January, hawkish talk raises it"
+   },
+   "adjustments": [
+    {
+     "why": "November CPI fell 0.1% on the month with core at 0.2% and 2.9% a year, and gasoline keeps falling, so the December CPI on 13 January should look soft",
+     "factor": 0.6
+    },
+    {
+     "why": "A hawkish chair and governors who suggested larger moves, and the press noted talk of back-to-back hikes",
+     "factor": 1.3
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "A strong December jobs report and sticky core CPI push a second straight hike",
+     "chance": 12
+    },
+    {
+     "path": "An oil spike from Gulf escalation lifts inflation expectations",
+     "chance": 5
+    },
+    {
+     "path": "The chair's Jackson Hole standard is read as requiring steady quarterly hikes regardless",
+     "chance": 3
+    }
+   ],
+   "against": "The Committee has shown it will hike with growth strong and inflation at 3.7%, and the chair said the standard is underlying inflation moving clearly to target, which one soft month does not prove.",
+   "moves_it": [
+    {
+     "what": "December jobs report",
+     "when": "8 January 2027"
+    },
+    {
+     "what": "December CPI",
+     "when": "13 January 2027"
+    },
+    {
+     "what": "Fed speeches before the blackout",
+     "when": "to 16 January 2027"
+    }
+   ],
+   "sources": [
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf",
+    "https://www.bls.gov/news.release/cpi.nr0.htm"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P31-03",
+   "p": 78,
+   "comparison_class": "World Gold Council annual central bank demand compared with the year before",
+   "base_rate": "Central banks bought more than 1,000 tonnes in 2022 to 2024 and about 850 to 860 tonnes in 2025. In 2026, Q1 to Q3 totalled 675 tonnes, 6% above the same period of 2025",
+   "distribution": {
+    "central": 930,
+    "spread": "Q4 standard deviation about 80 tonnes plus revisions",
+    "threshold": "about 850 to 860 tonnes, the 2025 figure as restated",
+    "chance": 0.8,
+    "method": "Q4 2026 needs about 175 to 190 tonnes. Q2 and Q3 2026 were 296 and 321 tonnes. Central Q4 of 250, sd 80, gives P(Q4 at least 185) = 0.79"
+   },
+   "adjustments": [
+    {
+     "why": "The Council itself expects 2026 buying to at least match 2025",
+     "factor": 1.1
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "A weak Q4, like Q1 2026 at 58 tonnes, if prices spike or sellers such as Russia sell more",
+     "chance": 15
+    },
+    {
+     "path": "Revisions raise 2025 or cut 2026 by enough",
+     "chance": 5
+    },
+    {
+     "path": "Unreported buying estimate is lowered",
+     "chance": 3
+    }
+   ],
+   "against": "Q1 2026 showed buying can drop below 60 tonnes in a quarter, and about 60% of buying is an estimate of unreported purchases that can be revised.",
+   "moves_it": [
+    {
+     "what": "IMF and national reserve data for October and November",
+     "when": "December 2026 to January 2027"
+    },
+    {
+     "what": "Gold Demand Trends full year 2026",
+     "when": "early February 2027"
+    }
+   ],
+   "sources": [
+    "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/central-banks"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P33-07",
+   "p": 27,
+   "comparison_class": "ECB annual result in years with net interest close to zero",
+   "base_rate": "The ECB reported losses for 2023, 2024 and 2025 (2025 loss 1.254 billion euros, with net interest of minus 0.178 billion). It said it expects a return to profit in 2026 or the year after, depending on rates",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "Rates were raised in 2026 (deposit rate up to 2.75% by December), against an outlook built on flat rates, so the interest gap shrinks less than expected",
+     "factor": 0.7
+    },
+    {
+     "why": "Balance sheet runoff and a slightly lower average remuneration rate still lift net interest to about zero or a little above",
+     "factor": 1.3
+    },
+    {
+     "why": "Higher US yields bring price write-downs on dollar bonds, while dollar gains go to revaluation accounts and not to profit",
+     "factor": 0.8
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "Large realised gains from reserve rebalancing in a strong dollar year push the result above zero",
+     "chance": 15
+    },
+    {
+     "path": "Net interest income turns clearly positive, above 1 billion euros",
+     "chance": 8
+    },
+    {
+     "path": "Low write-downs because yen and bond marks moved favourably",
+     "chance": 5
+    }
+   ],
+   "against": "Staff and other costs of about 0.6 billion are covered only if net interest plus realised gains exceed write-downs, and a strong dollar year with sales of dollar reserves can bring realised gains near 1 billion as in 2025.",
+   "moves_it": [
+    {
+     "what": "ECB press release on 2026 financial statements",
+     "when": "late February 2027"
+    },
+    {
+     "what": "Year-end exchange rates and yields",
+     "when": "31 December 2026"
+    }
+   ],
+   "sources": [
+    "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260226~15dbe4febc.en.html",
+    "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P31-07",
+   "p": 25,
+   "comparison_class": "Bank of Russia financial account excluding reserves, the last two months of the year added to January to October",
+   "base_rate": "January to October 2026 = 56.4 assets minus 33.7 liabilities = 22.7 billion dollars. Monthly values from July to October were -3.6, +2.1, +5.5 and -1.5",
+   "distribution": {
+    "central": 26.0,
+    "spread": "standard deviation about 6 billion for two months plus revisions",
+    "threshold": 30.0,
+    "chance": 0.27,
+    "method": "Needs more than 7.3 billion in November and December. H1 averaged about 3.4 a month, H2 so far about 0.6. Central 3.3 for two months, sd 6 (including revisions to earlier months), gives P(above 30) = 0.25"
+   },
+   "adjustments": [
+    {
+     "why": "December current account surpluses are often larger, which can raise outflows",
+     "factor": 1.1
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "A large December outflow from settlement lags or export receivables",
+     "chance": 12
+    },
+    {
+     "path": "Upward revisions to January to October when the annual estimate comes out",
+     "chance": 8
+    },
+    {
+     "path": "Liability inflows of non-residents reverse",
+     "chance": 6
+    }
+   ],
+   "against": "Non-resident deposits drove liabilities up by 33.7 billion this year, and if they reverse late in the year the net outflow jumps quickly.",
+   "moves_it": [
+    {
+     "what": "Bank of Russia estimate for November",
+     "when": "mid January 2027"
+    },
+    {
+     "what": "First estimate for full year 2026",
+     "when": "January to February 2027"
+    }
+   ],
+   "sources": [
+    "https://www.cbr.ru/statistics/macro_itm/external_sector/pb/bop-eval/"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P5-57",
+   "p": 92,
+   "comparison_class": "French deficit targets in an enacted budget law in the two months after adoption",
+   "base_rate": "The LFI 2027 was definitively adopted on 18 December 2026 under Article 49.3 with a 2027 public deficit target of 5.0% of GDP. Governments rarely restate the year-ahead target before the April programme update",
+   "distribution": {
+    "central": 5.0,
+    "spread": "the stated target, not a forecast, moves only on a new government statement",
+    "threshold": 5.0,
+    "chance": 0.92,
+    "method": "The adopted law states 5.0%. The only paths to No are a restated target above 5.0% by 28 February, summed in the failure paths at about 8%"
+   },
+   "adjustments": [
+    {
+     "why": "The target is already in the adopted text and the government repeated 5.0% at adoption",
+     "factor": 2.0
+    },
+    {
+     "why": "Political instability, a weak 2026 outturn and growth near 0.3 to 0.5% could prompt a new stated target",
+     "factor": 0.8
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "The government falls and a successor states a higher 2027 target before 28 February",
+     "chance": 4
+    },
+    {
+     "path": "An official update in February raises the target above 5.0%",
+     "chance": 3
+    },
+    {
+     "path": "The Constitutional Council censures measures and the government restates the target",
+     "chance": 1
+    }
+   ],
+   "against": "The Banque de France expects 5.4% for 2027 and the HCFP called the plan a minimum, so the government could concede a higher figure in a February update.",
+   "moves_it": [
+    {
+     "what": "Constitutional Council decision and promulgation",
+     "when": "late December 2026"
+    },
+    {
+     "what": "Government statements on 2027 targets",
+     "when": "January to February 2027"
+    }
+   ],
+   "sources": [
+    "https://www.cnews.fr/france/2026-12-18/assemblee-le-budget-de-letat-2027-definitivement-adopte-apres-celui-de-la",
+    "https://chiffrespublics.fr/budget-2027/"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P21-03",
+   "p": 83,
+   "comparison_class": "Quarterly change in BEA corporate profits with IVA and CCAdj against nominal GDP",
+   "base_rate": "Q3 2026 ratio was 4910.3 / 33067.8 = 14.85%. Profits fell more than 1.3% in a quarter in 1 of 14 quarters from 2023 to 2026 (Q1 2024, -1.5%)",
+   "distribution": {
+    "central": 0.1505,
+    "spread": "profits growth standard deviation about 3.5% a quarter",
+    "threshold": 0.1445,
+    "chance": 0.83,
+    "method": "YES needs profits growth at least -1.3% if nominal GDP grows 1.4%. Profits growth Normal(+2%, 3.5%) gives P = 0.83"
+   },
+   "adjustments": [
+    {
+     "why": "Strong Q4 activity and high oil prices in Q4 lift earnings",
+     "factor": 1.0
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "A large one-off charge or catastrophe loss cuts Q4 profits",
+     "chance": 7
+    },
+    {
+     "path": "Revisions to profits in the release",
+     "chance": 6
+    },
+    {
+     "path": "Margins squeezed by energy costs and a stronger dollar",
+     "chance": 4
+    }
+   ],
+   "against": "Q2 2026 was only 14.46%, so the ratio sat just at the threshold six months ago, and profits jumped 8.9% and 4.3% in the last two quarters, which may partly reverse.",
+   "moves_it": [
+    {
+     "what": "BEA Q4 GDP second estimate with profits",
+     "when": "late February 2027"
+    }
+   ],
+   "sources": [
+    "https://fred.stlouisfed.org/series/CPROFIT",
+    "https://fred.stlouisfed.org/series/GDP"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P23-10",
+   "p": 57,
+   "comparison_class": "Time from conclusion of talks to signature for US Agreements on Reciprocal Trade since 2025",
+   "base_rate": "Several partners signed within about two to four months of a framework or conclusion (for example Malaysia and Cambodia signed at once, several Latin American partners within a few months). Vietnam took 14 months from framework to conclusion",
+   "distribution": null,
+   "adjustments": [
+    {
+     "why": "Talks were declared substantially concluded on 14 December 2026 and Vietnam's Prime Minister wants signature at the earliest opportunity",
+     "factor": 1.5
+    },
+    {
+     "why": "Open Section 301 action on Vietnam with comments due 5 January and a hearing on 25 January may hold signing until it is settled",
+     "factor": 0.8
+    }
+   ],
+   "failure_paths": [],
+   "against": "Vietnam's path has been slow and legal scrubbing, rules of origin and the 301 case could push signing past March.",
+   "moves_it": [
+    {
+     "what": "Section 301 hearing on Vietnam",
+     "when": "25 January 2027"
+    },
+    {
+     "what": "White House or USTR signing announcement",
+     "when": "January to March 2027"
+    }
+   ],
+   "sources": [
+    "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2025/october/fact-sheet-united-states-and-viet-nam-reach-framework-agreement-reciprocal-fair-and-balanced-trade",
+    "https://www.thompsonhinesmartrade.com/2026/12/united-states-and-vietnam-reach-substantial-conclusion-in-negotiations-for-agreement-on-reciprocal-trade/"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P24-12",
+   "p": 52,
+   "comparison_class": "Chance that a commodity touches a level about 10% above its current price within about 66 trading days",
+   "base_rate": "Brent spot traded above 100 dollars on several days in early December 2026, and above 110 in September and October, during the same Gulf conflict",
+   "distribution": {
+    "central": 90.8,
+    "spread": "annual volatility 40 to 55%",
+    "threshold": 100.0,
+    "chance": 0.6,
+    "method": "Barrier: b = ln(100/90.8) plus a discrete-monitoring shift of 0.5826 sigma / sqrt(252). Driftless reflection gives P = 2(1 - Phi(b / (sigma sqrt(66/252)))) = 0.56 at sigma 0.40, 0.60 at 0.45, 0.63 at 0.50"
+   },
+   "adjustments": [
+    {
+     "why": "Each monthly roll moves to a lower-priced contract in a backwardated curve, and de-escalation and stock builds tilt the drift down",
+     "factor": 0.7
+    }
+   ],
+   "failure_paths": [],
+   "against": "The front month already printed near 94 in late December and the conflict has produced 30 dollar spikes within weeks, so a single attack on Saudi or Gulf facilities can lift it above 100.",
+   "moves_it": [
+    {
+     "what": "US decision on further strikes on Iran",
+     "when": "any time to 31 March 2027"
+    },
+    {
+     "what": "Attacks on Gulf shipping or facilities",
+     "when": "daily"
+    }
+   ],
+   "sources": [
+    "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/24/oil-ends-christmas-week-lower-amid",
+    "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+   ],
+   "exposure": "A search result page from a prediction market site appeared by accident and its summary quoted a Brent price level of 88.57 dollars at 19:00 UTC on 23 December. It gave no probability. I did not open the page. It did not move my number, since I used the ICE settle of 90.80 from a news wire."
+  },
+  {
+   "id": "P28-01",
+   "p": 85,
+   "comparison_class": "Treasury practice when debt subject to the limit reaches a fixed dollar ceiling",
+   "base_rate": "In 2011, 2013, 2019, 2021, 2023 and 2025 the Treasury Secretary started extraordinary measures when the limit bound and announced them by letter to Congress (6 of 6)",
+   "distribution": {
+    "central": "limit reached mid February to early March 2027",
+    "spread": "about plus or minus 4 weeks",
+    "threshold": "start date on or before 31 March 2027",
+    "chance": 0.85,
+    "method": "Daily Treasury Statement table IIIC: debt subject to limit 40.830 trillion on 23 December 2026 against a limit of 41.104 trillion, room of about 274 billion. Year-end trust fund interest credits plus January to February deficits of roughly 400 to 600 billion use that up by February or early March"
+   },
+   "adjustments": [
+    {
+     "why": "Treasury could run down its large cash balance to delay hitting the limit until April tax receipts",
+     "factor": 0.8
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "Congress raises or suspends the limit before it binds",
+     "chance": 5
+    },
+    {
+     "path": "Treasury draws down cash and cuts bill issuance so the limit is not reached before April",
+     "chance": 8
+    },
+    {
+     "path": "Tariff and tax receipts much stronger than expected",
+     "chance": 2
+    }
+   ],
+   "against": "With about 850 billion dollars of cash, Treasury could avoid reaching the limit until after mid April tax receipts, which would push any measures past 31 March.",
+   "moves_it": [
+    {
+     "what": "Daily Treasury Statement room under the limit",
+     "when": "daily, especially early February"
+    },
+    {
+     "what": "A Treasury letter to Congress on the debt limit",
+     "when": "January to March 2027"
+    }
+   ],
+   "sources": [
+    "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/debt_subject_to_limit",
+    "https://www.congress.gov/crs-product/IF10292"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P32-05",
+   "p": 72,
+   "comparison_class": "Three-month change in China's 10 year government bond yield",
+   "base_rate": "The yield fell about 31 basis points over the past year and 6 over the past month, to about 1.52% (ChinaBond, 22 December 2026). Three-month moves of 20 basis points or more up have happened, for example in Q1 2025",
+   "distribution": {
+    "central": 1.49,
+    "spread": "standard deviation about 0.15 percentage points over three months",
+    "threshold": 1.6,
+    "chance": 0.77,
+    "method": "Normal(1.49, 0.15) gives P(below 1.60) = 0.77"
+   },
+   "adjustments": [
+    {
+     "why": "The Central Economic Work Conference signalled RRR and rate cuts, supporting lower yields",
+     "factor": 1.1
+    },
+    {
+     "why": "Yields at record lows can snap back in Q1 when liquidity tightens or the PBOC leans against the rally, as in early 2025",
+     "factor": 0.8
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "A Q1 sell-off like early 2025 when the PBOC paused bond buying",
+     "chance": 15
+    },
+    {
+     "path": "Strong stimulus or a large special bond supply lifts yields",
+     "chance": 8
+    },
+    {
+     "path": "Inflation from oil lifts yields",
+     "chance": 4
+    }
+   ],
+   "against": "The yield is at a record low with the policy anchor at 1.25%, leaving a thin term premium, and a 10 basis point rise in three months is common.",
+   "moves_it": [
+    {
+     "what": "PBOC RRR or rate cut decisions",
+     "when": "January to March 2027"
+    },
+    {
+     "what": "National People's Congress fiscal targets",
+     "when": "early March 2027"
+    }
+   ],
+   "sources": [
+    "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+    "https://tradingeconomics.com/china/government-bond-yield"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P32-11",
+   "p": 24,
+   "comparison_class": "Three-month change in the yuan per dollar rate (FRED DEXCHUS)",
+   "base_rate": "The rate fell from 7.03 at end 2025 to 6.70 on 18 December 2026. Three-month log changes since mid 2025 averaged -1.4% with a standard deviation of 0.7%, but the last three months were flat (6.71 to 6.70)",
+   "distribution": {
+    "central": 6.67,
+    "spread": "standard deviation about 1.5% over three months",
+    "threshold": 6.6,
+    "chance": 0.24,
+    "method": "Needs -1.55% from 6.703. With drift -0.5% and sd 1.5%, P(below 6.60) = 0.24. With drift 0, 0.15. With drift -1%, 0.33"
+   },
+   "adjustments": [
+    {
+     "why": "Fed hikes and PBOC easing widen the rate gap against the yuan, and the dollar index is near 106",
+     "factor": 0.8
+    },
+    {
+     "why": "A record trade surplus and the truce extension support the yuan",
+     "factor": 1.2
+    }
+   ],
+   "failure_paths": [
+    {
+     "path": "The appreciation trend of the first nine months of 2026 resumes",
+     "chance": 15
+    },
+    {
+     "path": "The dollar weakens broadly if the Fed stops hiking",
+     "chance": 7
+    },
+    {
+     "path": "Policy guidance pushes the fixing stronger as a trade gesture",
+     "chance": 4
+    }
+   ],
+   "against": "The yuan gained about 4.7% in 2026 and a resumption of that pace (1.2% a quarter) plus Lunar New Year conversion by exporters would take it close to or below 6.60.",
+   "moves_it": [
+    {
+     "what": "PBOC daily fixing trend",
+     "when": "daily to 31 March 2027"
+    },
+    {
+     "what": "FOMC decisions",
+     "when": "27 January and 17 March 2027"
+    }
+   ],
+   "sources": [
+    "https://fred.stlouisfed.org/series/DEXCHUS"
+   ],
+   "exposure": "none"
+  },
+  {
+   "id": "P5-58",
+   "p": 62,
+   "comparison_class": "INSEE first estimate of the French deficit against the government's autumn forecast for the same year",
+   "base_rate": "Outturn came in below the autumn forecast in 2017, 2018, 2022, 2024 and 2025 (2025: 5.1% against 5.4%), and above it in 2023 (5.5% against 4.9%). So 5 of 6 recent years were better than forecast",
+   "distribution": {
+    "central": 5.35,
+    "spread": "standard deviation about 0.25 points",
+    "threshold": 5.25,
+    "chance": 0.66,
+    "method": "Government target 5.4% (end of year budget law, 4 November 2026). The HCFP says inflation-indexed debt costs alone point to 5.5% and growth is weak. Past bias of about -0.2 is partly offset, so central 5.35. YES needs a printed 5.3 or more, so the true value must be at least 5.25. Normal(5.35, 0.25) gives 0.66"
+   },
+   "adjustments": [
+    {
+     "why": "Past autumn forecasts were cautious and outturns better in most years",
+     "factor": 0.85
+    }
+   ],
+   "failure_paths": [],
+   "against": "France beat its autumn forecast by 0.3 points in both 2024 and 2025, and the same would give 5.1%.",
+   "moves_it": [
+    {
+     "what": "Monthly state budget execution for December",
+     "when": "February 2027"
+    },
+    {
+     "what": "INSEE first estimate",
+     "when": "26 March 2027"
+    }
+   ],
+   "sources": [
+    "https://www.insee.fr/fr/statistiques/8956575",
+    "https://echosplus.com/2026/11/05/deficit-public-le-gouvernement-maintient-sa-cible-de-54-en-2026-malgre-une-croissance-fragilisee/"
+   ],
+   "exposure": "none"
+  }
+ ]
+}

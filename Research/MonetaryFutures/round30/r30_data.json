@@ -1,0 +1,368 @@
+{
+ "lead": {
+  "title": "Warren and the Banking gavel: where the power comes from, what a chair can and cannot do, and a claim by claim check",
+  "paras": [
+   "A crypto account on X said Senator Elizabeth Warren will chair the Senate Banking Committee from January and can use it against crypto. An AI chatbot reply (Grok) added details on the election and the Senate. The owner asked who gave the senator this power and whether the post's fears are real. The Desk checked each claim against the record: the Senate's own vote files and rules, the Democrats' chair list, the bill files, the OCC's decision and price data.",
+   "The short answer. Voters gave Democrats the Senate, 56 to 44 counting the two independents who vote with them. Democratic senators chose Warren as chair on 16 December, and the full Senate makes it formal by resolution in January. Warren was next in line, as the top Democrat on Banking since 2025. A chair runs the committee's agenda, hearings and reviews of the President's picks for the regulators. A chair cannot pass a law alone or cancel a bank charter, and under the committee's last published rules needs the other party's top member, or a committee vote, for a subpoena.",
+   "Claim check. Most of the big facts hold: the 56 to 44 count, the 16 December list, Brown at Agriculture, the 49 to 50 vote. Three need a caveat: the 49 to 50 vote was on starting debate, the World Liberty bank approval is preliminary and conditional, and no record shows that seniority kept Brown from Banking. Bitcoin did fall about 45% after the election, but the record shows timing, not cause. Seven predictions are written down before the results. General education, not advice."
+  ]
+ },
+ "groups": [
+  {
+   "id": "r30-power",
+   "nav": "Who gave the power",
+   "eyebrow": "Round 30, the gavel",
+   "title": "Who gave Warren the power, and when it starts",
+   "intro": "Three cards on how a Senate committee chair is chosen, when Warren takes the gavel and whether the 56 to 44 count is right. Data as of 24 December 2026.",
+   "items": [
+    {
+     "id": "R30-1",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 85,
+     "q": "Who gave Elizabeth Warren the power to chair the Senate Banking Committee?",
+     "a": [
+      "Three steps, none of them sudden. Voters gave Democrats the Senate majority on 3 November 2026. Democratic senators then chose Warren as Banking chair in caucus elections, announced by their leader on 16 December. The full Senate makes it formal by voting on a resolution after it meets in January (Senate Rule XXIV).",
+      "Warren was next in line, as the top Democrat on Banking, called the ranking member, since January 2025. The previous top Democrat, Sherrod Brown, lost the Ohio seat in 2024. When a party wins the majority, its top member on a committee usually becomes chair.",
+      "Warren also gained a party role. Reports say Warren will chair the Democrats' Steering Committee, which recommends who sits on which committee, and is now the third ranking Senate Democrat.",
+      "Limits. The Democrats' own rules on seniority and chair elections are not public in the records. The Senate's resolution has not been adopted yet. Prediction P30-02 (Desk 92) says it will name Warren by 31 January 2027."
+     ],
+     "v": {
+      "g": "The power comes from the voters, the majority party's own election and a Senate resolution, in that order.",
+      "b": "Rules for banks and crypto in 2027 will run through a chair who has asked for tighter rules for years. Information, not instruction.",
+      "p": "Nobody appointed Warren from outside. Democrats won the Senate and Democratic senators picked the chair, as is normal."
+     }
+    },
+    {
+     "id": "R30-2",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 85,
+     "q": "When does Warren take the gavel, and is it final?",
+     "a": [
+      "The new senators' terms begin at noon on 3 January 2027 (20th Amendment). The gavel passes when the Senate adopts the resolution that names the committee chairs, early in the new Congress. Until then the choice made on 16 December belongs to the Democratic caucus, not yet to the Senate.",
+      "Under Senate Rule XXIV any senator can ask for a separate vote on a chair. With a 56 to 44 majority the Desk expects the resolution to pass: Desk 92 that it names Warren by 31 January 2027 (P30-02).",
+      "Limits. The Desk did not check how long this took after past changes of majority."
+     ],
+     "v": {
+      "g": "A committee chair is a Senate appointment made by resolution, based on the majority party's choice.",
+      "b": "Hearings and markups under the new chair can start only after the Senate's resolution. Information, not instruction.",
+      "p": "3 January is when the new Senate starts. Warren's title becomes official a little later, when the Senate votes."
+     }
+    },
+    {
+     "id": "R30-3",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 85,
+     "q": "Did Democrats really win the Senate 56 to 44?",
+     "a": [
+      "Yes, on the count AP reported on 18 November 2026, and the arithmetic agrees. Democrats and the two independents who vote with them held 47 seats. 13 of their seats were up and they won 22 races (a settled Kalshi market): 47 minus 13 plus 22 is 56. Republicans held 53, 22 of theirs were up and they won 13: 53 minus 22 plus 13 is 44.",
+      "Early election night reports of 51 to 49 were partial counts. AP said Democrats flipped 9 seats, the most in almost 70 years.",
+      "Limits. The count becomes official when the senators are sworn in. The Desk read the Senate's list of seats up in 2026 and a settled market, not each state's certificate. The arithmetic assumes no other independent won, which AP's 56 to 44 implies."
+     ],
+     "v": {
+      "g": "A 56 seat majority is below the 60 needed to end debate on most bills.",
+      "b": "Democrats control the Senate's agenda, but most bills still need some Republican votes. Information, not instruction.",
+      "p": "56 to 44 is right on the record so far. It still means neither side can pass most bills alone."
+     }
+    }
+   ]
+  },
+  {
+   "id": "r30-chair",
+   "nav": "What a chair can do",
+   "eyebrow": "Round 30, the chair's powers",
+   "title": "What a Banking chair can and cannot do",
+   "intro": "Three cards on the chair's real powers under the Senate's rules and the committee's own rules, and on what Warren has said a crypto bill must include.",
+   "items": [
+    {
+     "id": "R30-4",
+     "mod": false,
+     "h": "H0 to H1",
+     "s": "confirmed",
+     "c": 80,
+     "q": "What can a Banking chair actually do?",
+     "a": [
+      "A chair runs the committee's calendar: which bills get a markup (the committee's vote on a bill's text), which hearings are held, and when the President's picks for the bank and market regulators get their hearings. Banks, deposit insurance, the Federal Reserve, and money and credit are all Banking subjects under Senate Rule XXV.",
+      "Subpoenas are shared. Under the Banking rules published in 2021, a chair can order a witness to appear only with the agreement of the committee's top member from the other party (the ranking member), or after a majority vote of the committee. An investigation needs the Senate, the full committee, or the chair and ranking member together. With a Democratic majority on the committee, a party line vote could do it.",
+      "The rules can change. Each committee adopts its own rules and must publish them by 1 March of each new Congress. The new majority could let the chair issue subpoenas alone. Watch the Banking rules due by 1 March 2027.",
+      "Letters and questions at hearings need no vote. Warren has used both for years as the top Democrat, on the SEC and on the World Liberty bank."
+     ],
+     "v": {
+      "g": "The chair holds the agenda. Under the last published rules, subpoenas and investigations need the other side or a committee vote.",
+      "b": "Expect more hearings and letters on crypto, banks and their regulators in 2027. Information, not instruction.",
+      "p": "A chair decides what the committee talks about and when. A chair cannot make a witness come without the other side or a committee vote, unless the rules change."
+     }
+    },
+    {
+     "id": "R30-5",
+     "mod": false,
+     "h": "H0 to H1",
+     "s": "confirmed",
+     "c": 80,
+     "q": "What can a chair not do?",
+     "a": [
+      "A chair cannot pass a law alone. A bill needs 60 Senate votes to end debate, a majority in the House and the President's signature, or two thirds of each chamber to override a veto (Senate Rule XXII and Article I of the Constitution).",
+      "A chair does not control the Senate floor. A bill can reach the Senate calendar without going through a committee (Rule XIV), and by custom the Majority Leader decides what comes up. From January the Majority Leader is a Democrat, so a crypto bill the Banking chair opposes would need the leader's help as well as 60 votes.",
+      "A chair cannot grant or cancel a bank charter, and does not run the SEC or the OCC. Those agencies decide. A chair can question their leaders in hearings and review the President's picks to lead them.",
+      "A chair cannot set prices. Markets move on many things at once, as the bitcoin card below shows."
+     ],
+     "v": {
+      "g": "A chair is a strong gatekeeper, not a ruler. The floor, the House, the President and the agencies each have their own say.",
+      "b": "A crypto law needs a deal across both parties and the White House. Information, not instruction.",
+      "p": "A chair can slow things down or move them up the list, but cannot decide them alone."
+     }
+    },
+    {
+     "id": "R30-6",
+     "mod": false,
+     "h": "H0 to H1",
+     "s": "plausible",
+     "c": 75,
+     "q": "Does Warren want to stop all crypto bills, or something else?",
+     "a": [
+      "Not all of them. On the Senate floor on 15 September 2026 Warren said both parties can agree on crypto legislation, but not this bill. Warren's stated condition is a rule that stops officials and their families profiting from crypto.",
+      "Warren's July 2025 plan had five aims: keep securities law for assets that are not crypto, protect investors, keep the financial system stable, enforce anti money laundering and sanctions rules, and stop public officials profiting from crypto tokens.",
+      "The hard part is the ethics rule. Warren's July 2026 letter says the President's own 2025 disclosure shows about 1.4 billion dollars from crypto ventures that year. A bill that bans such profits may not get the President's signature, and a veto override needs two thirds of each chamber.",
+      "Limits. A ranking member's words may change once the member becomes chair. No 2027 bill text from Warren exists yet."
+     ],
+     "v": {
+      "g": "Warren's line is conditional: crypto rules yes, but not without rules on officials' profits.",
+      "b": "Watch for a Banking text with an ethics section, and whether the White House accepts it. Information, not instruction.",
+      "p": "Warren says a crypto law is possible, but only one that stops politicians making money from crypto."
+     }
+    }
+   ]
+  },
+  {
+   "id": "r30-claims",
+   "nav": "Claim check",
+   "eyebrow": "Round 30, the claim check",
+   "title": "The post and the chatbot, claim by claim",
+   "intro": "Four cards on the claims that needed a caveat. The full list is in the table 'Claim by claim' below. The post and the chatbot are paraphrased, not quoted.",
+   "items": [
+    {
+     "id": "R30-7",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 90,
+     "q": "What was the 49 to 50 vote on the crypto bill?",
+     "a": [
+      "It was a vote on whether to start debate on the CLARITY Act, called cloture on the motion to proceed, not a vote on the bill itself. Cloture means ending debate, and it needs 60 votes. On 15 September 2026 it got 49, so it failed.",
+      "All 49 yes votes were Republican. Four Republicans (Collins, Hawley, Moran and Tillis), 44 Democrats and the two independents voted no. One Democrat did not vote. Warren voted no.",
+      "The bill dies when this Congress ends at noon on 3 January 2027. A bill that has not become law by then must be introduced again and start over. The House had passed it 294 to 134 in July 2025, and Banking had approved a new text in May 2026.",
+      "Limits. That bills lapse at the end of a Congress is long practice. The Desk found no rule text for it in the records."
+     ],
+     "v": {
+      "g": "The bill failed a procedural step, 11 votes short of 60, and lapses on 3 January.",
+      "b": "Any 2027 crypto market law starts from zero in the new Congress. Information, not instruction.",
+      "p": "The 49 to 50 was a vote to start talking about the bill. It needed 60. Now the bill has to start again."
+     }
+    },
+    {
+     "id": "R30-8",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 85,
+     "q": "Did Warren push identity checks for crypto wallets and miners?",
+     "a": [
+      "Yes, in 2022 and 2023. Warren's Digital Asset Anti-Money Laundering Act would treat wallet providers, miners and validators as financial institutions under the Bank Secrecy Act, the law that makes banks check customers' identity and report some transactions.",
+      "It was not a one party bill. The 2022 version had one cosponsor, Republican Roger Marshall. The 2023 version had 19: 16 Democrats, Republicans Marshall and Lindsey Graham, and independent Angus King. It got a hearing in February 2024 and went no further.",
+      "No 2025 or 2026 version was found. Search tools are weak at proving that something does not exist, so this stays unverified. Prediction P30-06 (Desk 20) asks if it comes back by 30 June 2027.",
+      "Critics call the bill surveillance. Supporters call it anti money laundering. The text itself extends identity and reporting duties to people who run the network."
+     ],
+     "v": {
+      "g": "The bill is real, had support from both parties and never passed.",
+      "b": "Identity duties on wallets and miners would change how some crypto services work. No such bill is moving now. Information, not instruction.",
+      "p": "Warren did write such a bill, twice. It never became law."
+     }
+    },
+    {
+     "id": "R30-9",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 85,
+     "q": "Did the US approve a bank for the President's family crypto firm?",
+     "a": [
+      "Partly. On 14 August 2026 the OCC, the national bank regulator, gave World Liberty Trust Company preliminary conditional approval for a national trust bank that would issue a dollar stablecoin and hold digital assets for customers. It is not final.",
+      "Preliminary conditional approval is the usual first step for a new national bank. The bank may open only after it meets its conditions and gets final approval. Until then the OCC can change, suspend or cancel the approval, and it expires if the bank is not open within 18 months, by 14 February 2028.",
+      "Warren's questions came before the approval: letters to the OCC in January and February 2026 and a hearing on 26 February, where the Comptroller declined to discuss the application. Warren's February letter cited reports that a company affiliated with Sheikh Tahnoon bin Zayed Al Nahyan, the UAE's National Security Advisor, bought a 49% stake in World Liberty Financial.",
+      "No final approval, denial or withdrawal was found by 24 December 2026. A Banking chair cannot cancel the charter, but can hold hearings and send letters. Prediction P30-05 (Desk 55) says the bank gets final approval and opens by 14 February 2028."
+     ],
+     "v": {
+      "g": "The approval is the first of two steps, and the agency, not the Senate, decides the second.",
+      "b": "A stablecoin issuer linked to the President's family would sit under a federal bank charter if it opens. Information, not instruction.",
+      "p": "The bank is not approved for good yet. The bank regulator decides, not Warren."
+     }
+    },
+    {
+     "id": "R30-10",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 70,
+     "q": "Did Sherrod Brown lose out to Warren because of seniority?",
+     "a": [
+      "No record shows that. Brown, Banking's chair until losing in 2024, won Ohio's special Senate election on 3 November 2026. Reports say Brown asked for the Agriculture committee from November and won its chair on 16 December in a caucus vote over Michael Bennet, who had more seniority on that committee.",
+      "So seniority did not decide Agriculture, and no record shows Brown asked for Banking. Returning senators usually start low in seniority, so Brown may rank behind Warren on paper, but no record shows that it decided anything.",
+      "Agriculture matters for crypto too. By long practice bills on the CFTC, the commodity markets regulator, go to Agriculture. So both committees that would share a crypto market bill will be led by Democrats. Warren voted against starting debate on the 2026 bill. Brown was not in the Senate in 2026, and Brown's view of a new bill is not on record.",
+      "Limits. The Democrats' caucus rules are not public in the records. Brown's 2026 result is from news counts, not Ohio's certificate."
+     ],
+     "v": {
+      "g": "Both committees that hold crypto market law will be led by Democrats from January.",
+      "b": "Any crypto market bill must get through two Democratic chairs. Information, not instruction.",
+      "p": "Brown came back and chose a different committee. No record shows Brown was pushed aside."
+     }
+    }
+   ]
+  },
+  {
+   "id": "r30-markets",
+   "nav": "Prices and odds",
+   "eyebrow": "Round 30, prices and odds",
+   "title": "Bitcoin's fall and the odds of a crypto law",
+   "intro": "Two cards on what the price record shows and what the prediction markets expect. Prices from Coinbase and Kalshi as read on 24 December 2026.",
+   "items": [
+    {
+     "id": "R30-11",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 70,
+     "q": "Did the news about Warren make bitcoin fall 45%?",
+     "a": [
+      "The record shows timing, not cause. Bitcoin fell 45.3% from its close on 4 November, the day after the election, to its close on 16 December, the day the chair list was announced. The slide began when Democrats won the Senate, which made a Warren chair likely, so the election may be one cause.",
+      "Other facts point elsewhere too. Bitcoin was already 38% below its October 2025 record before the election. The Fed raised interest rates on 17 September and on 10 December, and bitcoin's close fell 7.0% on 10 December. The lowest trade came on 5 December, before the chair list, and on 16 December itself the price moved less than 1%.",
+      "By 23 December it was 6.9% above its 16 December close. Reports also point to money leaving bitcoin funds and to a four year price cycle. These are views, not records.",
+      "Limits. Prices are from one exchange, Coinbase. No study separates the election, the Fed and the longer slide."
+     ],
+     "v": {
+      "g": "Prices moved with the election, the Fed and a slide that began in 2025. The chair list itself was not news.",
+      "b": "A single headline rarely explains a 45% move. Information, not instruction.",
+      "p": "Bitcoin did fall a lot after the election. Warren may be one reason, but not the only one, and the fall started long before."
+     }
+    },
+    {
+     "id": "R30-12",
+     "mod": false,
+     "h": "H0 to H1",
+     "s": "plausible",
+     "c": 65,
+     "q": "Will a crypto market law pass before 2028?",
+     "a": [
+      "The Desk says 8%. Kalshi traders say about 18.5% (bid 18 and ask 19 cents on 24 December 2026, about 190,000 contracts traded). A law in 2026 is priced near zero on both Kalshi and Polymarket.",
+      "Why the Desk is lower. Warren, who will chair Banking, voted against starting debate on the 2026 bill. No Democrat or independent voted for it, and 60 votes are needed. Warren's condition, a ban on officials and their families profiting from crypto, is one the President is unlikely to sign, and a veto override needs two thirds of each chamber. A new Congress also means starting over.",
+      "What would raise the odds: a Banking text with an ethics section that the White House accepts, or a crypto title added to a bill that must pass, such as a debt limit deal in 2027.",
+      "Other predictions written down today: Banking holds a crypto hearing by 30 June 2027 (Desk 70), issues a crypto subpoena by then (Desk 10), and votes out a crypto market bill in 2027 (Desk 25)."
+     ],
+     "v": {
+      "g": "Divided power and an ethics condition make a 2027 crypto market law unlikely, though not impossible.",
+      "b": "US crypto markets will likely keep running under agency rules and the stablecoin law through 2027, not a new market law. Information, not instruction.",
+      "p": "Traders give it about one chance in five. The Desk gives it about one in twelve."
+     }
+    }
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "id": "r30-t-claims",
+   "nav": "Claim by claim",
+   "eyebrow": "Round 30 data",
+   "title": "Claim by claim: the post and the chatbot against the record",
+   "cols": [
+    "Claim (paraphrased)",
+    "From",
+    "Grade",
+    "What the record shows"
+   ],
+   "rows": [
+    [
+     "Warren chairs Banking from 3 January 2027",
+     "the post",
+     "partly true",
+     "Democratic senators chose Warren on 16 December. Terms start 3 January, and the Senate makes it formal by resolution (R30A-10, R30A-12)"
+    ],
+    [
+     "Warren pushed identity checks for miners and wallets",
+     "the post",
+     "true for 2022 and 2023",
+     "Two bills with Republican cosponsors, never passed, none found in 2025 or 2026 (R30B-08 to R30B-10)"
+    ],
+    [
+     "Warren criticised loose SEC crypto rules",
+     "the post",
+     "true",
+     "Letters of 25 November 2026 asking the SEC to withdraw a crypto rule and an order (R30B-11)"
+    ],
+    [
+     "The crypto bill failed 49 to 50 and dies with this Congress",
+     "the post",
+     "true, with a caveat",
+     "The vote was on starting debate and needed 60. The bill lapses on 3 January 2027 (R30A-01, R30A-05)"
+    ],
+    [
+     "Democrats won the Senate 56 to 44",
+     "the chatbot",
+     "true",
+     "AP and the arithmetic agree. Official when senators are sworn in (R30A-06 to R30A-09)"
+    ],
+    [
+     "Warren has led Banking's Democrats since 2025, after Brown lost",
+     "the chatbot",
+     "true",
+     "Warren's November 2024 statement and the committee's pages (R30A-13)"
+    ],
+    [
+     "Brown came back but ranks behind Warren",
+     "the chatbot",
+     "partly true",
+     "Brown won Ohio in 2026. No record shows seniority kept Brown from Banking. Brown chose and won Agriculture (R30A-14, R30A-15)"
+    ],
+    [
+     "Democratic senators elected Warren on 16 December",
+     "the chatbot",
+     "true",
+     "The leader's release of 16 December 2026, after caucus elections (R30A-10)"
+    ],
+    [
+     "A chair controls the agenda, hearings and subpoenas",
+     "the chatbot",
+     "partly true",
+     "Agenda and hearings yes. Subpoenas need the ranking member or a committee vote under the 2021 rules (R30A-17 to R30A-19)"
+    ],
+    [
+     "Brown chairs Agriculture, which handles the CFTC",
+     "the chatbot",
+     "true",
+     "Same list. The CFTC goes to Agriculture by long practice (R30A-11)"
+    ],
+    [
+     "A law needs 60 Senate votes, the House and the President",
+     "the chatbot",
+     "true",
+     "Rule XXII and Article I, with a two thirds veto override (R30A-03, R30B-15)"
+    ],
+    [
+     "The OCC approved a World Liberty bank and Warren attacks it in hearings",
+     "the chatbot",
+     "partly true",
+     "Preliminary conditional approval on 14 August 2026, not final. Warren's letters and hearing questions came before it (R30C-01 to R30C-07)"
+    ],
+    [
+     "Prices fell on fear of Warren's rules",
+     "the post's chart",
+     "unverified",
+     "The fall began after the election, but the slide started in 2025, the Fed raised rates and the chair list was not news (R30C-09 to R30C-16)"
+    ]
+   ]
+  }
+ ]
+}

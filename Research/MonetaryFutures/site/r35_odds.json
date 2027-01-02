@@ -1,0 +1,107 @@
+{
+ "R35-1": {
+  "likely": 27,
+  "headline": "About 1 in 4: Japan's bonds or the yen break in 2027 (P35-09).",
+  "up": [
+   "The 30-year yield is near its record and the Bank of Japan is raising rates",
+   "Japan bought yen in 5 of the last 10 half-years"
+  ],
+  "down": [
+   "No yen buying since 3 August, and the dollar stayed below its July high",
+   "After two-month falls in the 30-year yield, big rises within three months were less common"
+  ],
+  "watch": "The 30-year yield against 4.30 percent and the yen against 164 per dollar, every business day"
+ },
+ "R35-2": {
+  "likely": 27,
+  "headline": "About 1 in 4: the money behind the AI build-out breaks in 2027 (P35-18).",
+  "up": [
+   "The Nasdaq fell 18.1 percent from its high by 20 November",
+   "Polymarket gives 12.5 to 28.5 percent for defaults by several AI computing firms before 2028"
+  ],
+  "down": [
+   "CoreWeave borrowed through a loan rated investment grade in December",
+   "NVIDIA will rent CoreWeave's unused capacity up to USD 6.3 billion",
+   "Default markets carry a floor of about 4 to 5 points even for the largest firms"
+  ],
+  "watch": "The Nasdaq Composite against 22,079.91, and Polymarket's AI default odds"
+ },
+ "R35-3": {
+  "likely": 22,
+  "headline": "About 1 in 5: private credit breaks in 2027 (P35-03).",
+  "up": [
+   "Several large funds paid only part of the requests to leave in Q4 2026",
+   "The lowest rated US bond spread rose 4.50 points in 2026"
+  ],
+  "down": [
+   "The 5 percent cap slows the exit by design",
+   "No large fund has stopped payouts"
+  ],
+  "watch": "Fund tender results each quarter, and the CCC bond spread on FRED"
+ },
+ "R35-4": {
+  "likely": 12,
+  "headline": "About 1 in 8: China's property and local government debt line breaks in 2027 (P35-12).",
+  "up": [
+   "New-home prices fell in 49 of 70 cities three months running",
+   "A reported June 2027 deadline for financing vehicles, still unconfirmed"
+  ],
+  "down": [
+   "Financing vehicle bonds shrank by 514.8 billion yuan in 2026",
+   "The central government is swapping hidden debt onto its own books"
+  ],
+  "watch": "The monthly 70-city price release, and exchange notices of missed bond payments"
+ },
+ "R35-5": {
+  "likely": 9,
+  "headline": "About 1 in 11: the commercial property line breaks in 2027 (P35-15).",
+  "up": [
+   "Office loans in mortgage bonds near 12 percent delinquent",
+   "Seven small US banks failed in 2026"
+  ],
+  "down": [
+   "Bank delinquency fell three quarters in a row to 1.48 percent",
+   "No bank of USD 10 billion or more has failed since May 2023"
+  ],
+  "watch": "The FDIC failed bank list, and the quarterly delinquency rate on FRED"
+ },
+ "R35-6": {
+  "likely": 8,
+  "headline": "About 1 in 12: the Treasury market's plumbing breaks in 2027 (P35-06).",
+  "up": [
+   "The reverse repo buffer that slowed the 2025 squeeze is nearly empty",
+   "Repo trades must be centrally cleared from 30 June 2027"
+  ],
+  "down": [
+   "SOFR was 6 basis points above IORB on 29 December",
+   "Treasuries never reached USD 25 billion in the Fed's daily repo in 2026"
+  ],
+  "watch": "SOFR minus IORB, and the Fed's daily repo by collateral, on FRED"
+ },
+ "R35-7": {
+  "likely": 6,
+  "headline": "About 1 in 17: crypto leverage breaks beyond crypto in 2027 (P35-21).",
+  "up": [
+   "Bitcoin fell 45.3 percent in 2026",
+   "Strategy's program to sell bitcoin for dividends and interest is still in place"
+  ],
+  "down": [
+   "USDT never closed below 97 cents",
+   "Strategy's count at the end of September was above late June"
+  ],
+  "watch": "USDT and USDC daily closes, and Strategy's press releases"
+ },
+ "R35-9": {
+  "likely": 15,
+  "headline": "About 1 in 7: a disorderly reset (S4) is the label for the period to the end of 2028.",
+  "up": [
+   "Seven lines with break odds of 6 to 27 percent in 2027",
+   "A Treasury auction not fully sold would count as a stress sign"
+  ],
+  "down": [
+   "No fast gauge from the 2008 case file has crossed",
+   "None of the modern stress episodes, 2008 and 2020 included, became a reset"
+  ],
+  "watch": "Treasury auction results, and any Fed or Treasury move toward a cap on yields"
+ }
+}

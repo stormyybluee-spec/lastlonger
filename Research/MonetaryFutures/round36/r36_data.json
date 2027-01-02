@@ -1,0 +1,1081 @@
+{
+ "lead": {
+  "title": "The X evidence, checked: 58 posts, one main claim each, and what the records show",
+  "paras": [
+   "The owner forwarded 58 posts from X, sent between 28 and 31 December 2026, and asked for them to enter the Desk only after a check. The Desk took one main claim from each post and checked it against the record behind it: statements and pages of the NSA, NIST, the Federal Reserve, the Bank of England, the ECB, the Bank of Canada, the RBA, the SNB, the FDIC, the IRS and the US Treasury, laws of Minnesota and the US, data from FRED, EIA, USGS, China's statistics bureau and Japan's trade ministry, company releases, and news reports where no record could be reached. 37 records were saved.",
+   "The short answer. Of the 58 posts, 36 made a claim the Desk could test: 11 held up, 15 held up in part, 5 were wrong, 3 could not be confirmed from a record and 2 had no source at all. The other 22 were opinions, videos, links or private claims, and are listed, not checked. The strongest finds are a real wave of bank cyber incidents in late December, the US strike on Cuba of 28 December, the chip export bill left unsigned and Minnesota's crypto ATM deadline. The clearest errors: rent and gambling are not half of GDP, central banks are buying gold, Canada's new payment rail is not a central bank digital currency, and the courts rejected the 16th Amendment claim long ago.",
+   "How to read it. A post is a lead, never evidence on its own. Each card gives the record, its date and its limits, and says where only news reports could be read. Opinions are marked as opinions. No X account is named. The full list of 58 posts is in the table at the end. General education, not advice."
+  ]
+ },
+ "groups": [
+  {
+   "id": "r36-banks",
+   "nav": "Banks and rails",
+   "eyebrow": "Round 36, banks and rails",
+   "title": "Bank outages, the quantum warning and new money rails",
+   "intro": "Six cards from news of bank incidents, the NSA, NIST, the SNB, Minnesota's 2026 law, the Bank of Canada and three central banks' pages on old notes.",
+   "items": [
+    {
+     "id": "R36-1",
+     "mod": false,
+     "h": "H0",
+     "s": "partly confirmed",
+     "c": 80,
+     "q": "Did banks on several continents shut digital services in late December 2026, as the posts said?",
+     "a": [
+      "Mostly yes. Reports from 27 to 30 December describe incidents at Maybank Singapore, Bank of Cyprus, two Dutch banks (NIBC and Ayvens) and many banks in Bangladesh. One post's count of more than 234 banks hit in 90 days has no source that the Desk could find.",
+      "Maybank Singapore. Reports of 28 to 30 December say 1,160 customers were affected and 138 lost S$227,000 in total through unauthorised transfers, and that the bank will repay them. Singapore's central bank alerted other financial firms.",
+      "Bank of Cyprus suspended web banking and other services on 27 December over a suspected cyberattack, and a report of 29 December says services were restored. In the Netherlands, headlines of 29 December say Ayvens Bank and NIBC switched off logins, so savings accounts were out of reach for a time. BNG, a third bank named in one post, was not in the headlines read.",
+      "Standard Chartered had two outages in December, but the bank denies that a cyberattack caused the latest one. In Bangladesh, papers report over two dozen banks suspending or limiting digital services amid cyber threat fears, which fits the post's count of 28. Bangladesh Bank is reported as saying that 13 of 14 attacked institutions had servers down.",
+      "Limits. These rest on news reports, not on filings by the banks or their regulators. Other bank names in the posts, such as Saraswat Bank, were not checked."
+     ],
+     "v": {
+      "g": "Banks report incidents to their regulators, and the public mostly sees press releases and news. Singapore's central bank sent an alert to other financial firms after the Maybank breach.",
+      "b": "A run of outages in one week shows how much banking now runs through apps and web logins, and how fast one bank's problem reaches others through alerts. Information, not instruction.",
+      "p": "When a bank app goes down, customers cannot move money until it returns. Maybank Singapore says it will repay the customers who lost money."
+     }
+    },
+    {
+     "id": "R36-2",
+     "mod": false,
+     "h": "H0",
+     "s": "partly confirmed",
+     "c": 65,
+     "q": "Did US agencies tell everyone to stop using some kinds of encryption at once?",
+     "a": [
+      "Partly. On 2 December 2026 the White House cyber office, the NSA and CISA said American companies had disclosed discoveries that affect some encryption in use, but that recent advances are not an immediate and widespread threat. The NSA's advisory the same day lists which methods to find and replace in national security systems. A follow-up statement of 30 December, which two posts describe, could not be found on the agencies' pages on 31 December.",
+      "The advisory of 2 December, as a security news site and a specialist site describe it, lists DSA, elliptic curves other than P-384 and P-521, EdDSA, old Diffie-Hellman groups and pairing-based cryptography. This matches the list in the posts. The NSA's own copy sits on a site this machine could not open.",
+      "NIST's final report on the move to new cryptography (October 2026) keeps its dates: methods that a quantum computer could break are deprecated (still allowed, but to be replaced) after 2030 and disallowed after 2035. On 3 December NIST said a faster timeline would come soon. A reply under one post says NIST now bans P-256 and Ed25519 after 2027, and the specialist site says NIST set new dates on 30 December, but no NIST record read by the Desk shows them.",
+      "In June 2026 the cyber agencies of the United States, the United Kingdom, Canada, Australia and New Zealand warned that frontier AI models were expected to exceed industry expectations, and that 'the timeline is not years, it is months'.",
+      "Correction. Earlier on 31 December the Desk wrote that no record shows a statement on 30 December. That was too strong: a specialist site reports one, and a reply under a post gives its title. The Desk now marks it unverified until the agency page can be read, and has reopened curiosity item CU-005."
+     ],
+     "v": {
+      "g": "The NSA advises on national security systems, CISA on other networks, and NIST sets the dates that US federal agencies follow.",
+      "b": "Firms that use the listed methods face a replacement program whatever the final dates turn out to be. Information, not instruction.",
+      "p": "The 2 December statement says there is no immediate and widespread threat. Most of the work falls on firms and governments, and reaches users through software updates."
+     }
+    },
+    {
+     "id": "R36-3",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 90,
+     "q": "Did the Swiss National Bank publish a study on quantum money?",
+     "a": [
+      "Yes. SNB working paper 2026-15, 'Beyond post-quantum cryptography: How to issue central bank quantum currency', by Esther Hänggi and Thomas Moser, is dated 28 December 2026 on the SNB's pages, not 23 December as the post said.",
+      "The paper describes quantum tokens that only the central bank issues and checks, handed out through commercial banks. Its case is that quantum money could base security on the laws of quantum mechanics rather than on how hard a problem is to compute.",
+      "Thomas Moser is an alternate member of the SNB's Governing Board. The page presents the paper as research, and the Desk found no SNB decision to issue quantum money."
+     ],
+     "v": {
+      "g": "Central bank working papers publish research. Decisions on money come from the central bank's governing board.",
+      "b": "Quantum money is still research. It points to a future in which the central bank, not commercial banks, would check every token. Information, not instruction.",
+      "p": "Nothing changes for Swiss savers now. The paper is an idea for the long run."
+     }
+    },
+    {
+     "id": "R36-4",
+     "mod": false,
+     "h": "H0",
+     "s": "refuted",
+     "c": 85,
+     "q": "Is Canada's new Real-Time Rail a central bank digital currency under another name?",
+     "a": [
+      "No. Reports of November 2026 say Payments Canada launched the Real-Time Rail as an instant payment system between banks that runs all day, every day. It moves money that people hold at banks. A central bank digital currency would be money issued by the central bank to the public, and the Bank of Canada says it is scaling down that work.",
+      "The Bank of Canada's page on a digital Canadian dollar says the Bank is 'scaling down its work on a retail central bank digital currency' and shifting to wider payments research. News reports date that change to September 2024.",
+      "Limits. The Desk read news reports of the launch, not Payments Canada's own pages."
+     ],
+     "v": {
+      "g": "Payments Canada runs the country's payment systems. The Bank of Canada issues bank notes and would issue any digital dollar.",
+      "b": "Faster payments between banks change how quickly money moves, not who issues it. Information, not instruction.",
+      "p": "People in Canada still hold their money at banks. Payments can now arrive in seconds instead of days."
+     }
+    },
+    {
+     "id": "R36-5",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 90,
+     "q": "Must every crypto ATM in Minnesota leave public places by 31 December 2026?",
+     "a": [
+      "Yes. Minnesota's 2026 law (chapter 65) bans virtual currency kiosks from 1 August 2026, and operators have until 31 December 2026 to remove them from any place the public can see or reach.",
+      "The Minnesota House's summary of new laws gives both dates. The reasons for the law were not in the pages read."
+     ],
+     "v": {
+      "g": "A state law sets the ban and the deadline. Operators who keep kiosks in public places after 31 December break it.",
+      "b": "Kiosk operators lose a state market. Buying crypto in Minnesota now goes through apps and exchanges. Information, not instruction.",
+      "p": "From 1 January 2027 there should be no crypto kiosk in a Minnesota shop or station."
+     }
+    },
+    {
+     "id": "R36-6",
+     "mod": false,
+     "h": "H0",
+     "s": "partly confirmed",
+     "c": 85,
+     "q": "Are old dollar, pound and euro notes ever cancelled?",
+     "a": [
+      "The post is right on the dollar and the euro, and half right on the pound. The Federal Reserve says all US notes remain legal tender whatever their date. The ECB says first series euro notes keep their value for good. The Bank of England takes old designs out of use in shops, but exchanges them with no deadline.",
+      "So an old Bank of England note cannot be spent in a shop, as the post said, but it keeps its value at the Bank.",
+      "The post's forecast that old euro notes will go once a digital euro arrives is opinion. No ECB record read says so."
+     ],
+     "v": {
+      "g": "Each central bank decides when its notes stop being used in shops, and whether old notes can still be exchanged.",
+      "b": "Cash keeps its face value in all three systems, so a stored note loses value only through inflation. Information, not instruction.",
+      "p": "An old US or euro note can still be spent. An old Bank of England note must be exchanged first."
+     }
+    }
+   ]
+  },
+  {
+   "id": "r36-money",
+   "nav": "Debt, gold and history",
+   "eyebrow": "Round 36, debt, gold and history",
+   "title": "Debt, bank losses, money measures, gold and old history",
+   "intro": "Twelve cards from the US Treasury, the FDIC, the Federal Reserve, China's statistics bureau, FRED, NAR, the Bank of England, the RBA, the IRS, ICIJ, the World Gold Council, Japan's trade ministry and mining cost reports.",
+   "items": [
+    {
+     "id": "R36-7",
+     "mod": false,
+     "h": "H0",
+     "s": "partly confirmed",
+     "c": 85,
+     "q": "Has US federal debt passed 41 trillion dollars?",
+     "a": [
+      "Not yet on the last figure read. The Treasury's Debt to the Penny gives 40.9 trillion on 29 December 2026, so the mark was close but not passed. The post rounded up.",
+      "Whether the mark is passed by 31 December 2026 is Desk prediction P33-01. The Treasury posts the 31 December figure on 2 January 2027.",
+      "The post's two outcomes, higher mortgage rates or a weaker dollar, are opinion and were not checked."
+     ],
+     "v": {
+      "g": "The Treasury publishes the total every working day, one day late.",
+      "b": "The debt total is watched as a sign of how much the government borrows. Information, not instruction.",
+      "p": "The headline number matters less than what it costs in interest, which reaches taxes and services over time."
+     }
+    },
+    {
+     "id": "R36-8",
+     "mod": false,
+     "h": "H0",
+     "s": "partly confirmed",
+     "c": 70,
+     "q": "Are US banks' unrealized losses on securities about 486 billion dollars?",
+     "a": [
+      "Probably, though the Desk did not read that total directly. The FDIC said in November 2026 that the losses rose in the third quarter but stay well below the 2023 peak. A trade paper reports a rise of almost 45% on a year, which fits the post's figure.",
+      "The FDIC's own tables give 337.1 billion at the end of September 2025 and 306.1 billion at the end of 2025. 486 divided by 337.1 is 1.442, a rise of 44.2%.",
+      "The post's 2008 figure was not read. Unrealized losses are losses on paper. They become real only if a bank sells the securities before they mature."
+     ],
+     "v": {
+      "g": "The FDIC publishes these totals every quarter in its Quarterly Banking Profile.",
+      "b": "Paper losses matter most when a bank has to sell securities to pay depositors who leave. Information, not instruction.",
+      "p": "For savers the number is a warning light, not a loss. It shows what banks would lose if forced to sell."
+     }
+    },
+    {
+     "id": "R36-9",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 90,
+     "q": "Do China and the US measure M2 money differently?",
+     "a": [
+      "Yes. M2 is a broad count of money that adds savings and time deposits to cash and current accounts. The Federal Reserve's M2 counts time deposits only below 100,000 dollars. China's statistics bureau counts organisations' time deposits, personal deposits and other deposits with no size limit. So China's M2 includes large deposits that US M2 leaves out.",
+      "The Fed defines M2 as M1 plus small time deposits and retail money market funds, less money in retirement accounts. China defines M2 as M1 plus organisations' time deposits, personal deposits and other deposits.",
+      "The post's point stands: a headline comparison of China's M2 and US M2 compares different things. The size of the gap was not computed."
+     ],
+     "v": {
+      "g": "Each central bank or statistics office sets its own definitions, so cross-country money totals need care.",
+      "b": "Charts that put China's M2 beside US M2 overstate China's lead. Information, not instruction.",
+      "p": "When two countries' money totals are compared, check that they count the same things."
+     }
+    },
+    {
+     "id": "R36-10",
+     "mod": false,
+     "h": "H0",
+     "s": "refuted",
+     "c": 90,
+     "q": "Are rent and gambling about half of US GDP?",
+     "a": [
+      "No. In 2025 Americans spent 3.81 trillion dollars on housing and utilities, including the rent that home owners are counted as paying themselves. That is 12.4% of GDP, about one eighth, not one half.",
+      "GDP in 2025 was 30,861.292 billion. Housing and utilities were 3,813.968 billion. Gambling is one line within spending on recreation services and was not read.",
+      "GDP does count rent, including the rent owners are deemed to pay, so that part of the post is right. The share is the error."
+     ],
+     "v": {
+      "g": "The Bureau of Economic Analysis builds GDP and its spending lines. FRED republishes them.",
+      "b": "Housing is the largest single line of household spending, but it is far from half of the economy. Information, not instruction.",
+      "p": "Rent and home costs are about an eighth of the US economy."
+     }
+    },
+    {
+     "id": "R36-11",
+     "mod": false,
+     "h": "H0",
+     "s": "refuted",
+     "c": 85,
+     "q": "Are central banks selling gold to push the price down?",
+     "a": [
+      "No, as a group they are buying. The World Gold Council counts 321 tonnes of net central bank buying in the third quarter of 2026, 42% more than a year before, and 675 tonnes from January to September.",
+      "The largest buyers in the quarter were China's central bank (63 tonnes) and Poland's (40 tonnes). Russia's fall of 19 tonnes was the only large sale reported.",
+      "The Reserve Bank of Australia also sold. It says it sold around 36 tonnes in recent months, after almost 30 years at 80 tonnes, to set gold at 10% of its foreign currency and gold holdings. It sold 167 tonnes in July 1997, from 247 to 80 tonnes, because Australia has 'large gold reserves in the ground and high annual production'. A second post got both sales right.",
+      "The post's path for the gold price is a forecast and was not checked. Central bank buying in the fourth quarter of 2026 is not counted yet."
+     ],
+     "v": {
+      "g": "The World Gold Council counts central bank gold buying and selling each quarter.",
+      "b": "Central banks as a group added to their gold in 2026. They did not cut it. Information, not instruction.",
+      "p": "Gold bought by central banks is a sign of how they spread their reserves, not a price promise."
+     }
+    },
+    {
+     "id": "R36-12",
+     "mod": false,
+     "h": "H0",
+     "s": "partly confirmed",
+     "c": 80,
+     "q": "Was the Bank of England set up to lend a king money in return for the right to issue notes?",
+     "a": [
+      "Partly. The Bank's own history says it was set up by Royal Charter on 27 July 1694, when King William III was trying to raise money for wars against France. 1,268 people lent the 1.2 million pounds in 11 days, at 8% interest. The Bank's page does not tie the loan to a right to issue notes.",
+      "The Bank was nationalised in 1946 and is wholly owned by the UK government, so the private model the post describes ended long ago.",
+      "Limits. The Desk read only the Bank's founding story, which does not say how note issue began."
+     ],
+     "v": {
+      "g": "Today the Bank of England is owned by the government and sets interest rates through its Monetary Policy Committee.",
+      "b": "The story shows how central banks began as lenders to governments at war. Information, not instruction.",
+      "p": "The Bank of England began as a private company. It has been public since 1946."
+     }
+    },
+    {
+     "id": "R36-13",
+     "mod": false,
+     "h": "H0",
+     "s": "refuted",
+     "c": 95,
+     "q": "Does a 1985 IRS letter prove that the 16th Amendment, which allows income tax, was never ratified?",
+     "a": [
+      "No. The IRS's legal guide says the amendment was ratified by 40 states, and US courts have rejected the claim that it was not, for example in Miller v. United States (1989) and United States v. Stahl (1986). A fact check of February 2024 found that an image of a 1985 IRS memo used for this claim is not authentic.",
+      "The IRS lists the argument in its guide to frivolous tax arguments, with the court cases that rejected it. The Supreme Court upheld the income tax under the amendment in Brushaber v. Union Pacific Railroad (1916)."
+     ],
+     "v": {
+      "g": "Courts decide whether an amendment is valid. They have upheld the 16th Amendment for more than a century.",
+      "b": "Tax planning built on this claim fails in court. Information, not instruction.",
+      "p": "Income tax is owed under US law. The 1985 memo image is not authentic."
+     }
+    },
+    {
+     "id": "R36-14",
+     "mod": false,
+     "h": "H0",
+     "s": "refuted",
+     "c": 80,
+     "q": "Would a carpenter need about 365 dollars an hour today to live like one in 1965?",
+     "a": [
+      "Not on the usual price measure. Construction pay in 1965, raised by the rise in prices since, comes to about 35 dollars an hour today, and actual pay in November 2026 was a little higher.",
+      "The numbers: construction production workers earned 3.31 dollars an hour in December 1965 and 39.84 dollars in November 2026. The consumer price index rose from 31.85 to 337.196, 10.587 times. 3.31 times 10.587 is 35.04.",
+      "The post gives no method. Homes, health care or college may have risen faster than prices in general, and each would need its own record. The data cover all construction production workers, not only carpenters."
+     ],
+     "v": {
+      "g": "FRED republishes the Labor Department's wage and price series.",
+      "b": "Average pay kept up with average prices. Particular costs, such as homes, can still be harder to meet. Information, not instruction.",
+      "p": "On the standard measure, an hour of construction work buys a little more than in 1965."
+     }
+    },
+    {
+     "id": "R36-15",
+     "mod": false,
+     "h": "H0",
+     "s": "partly confirmed",
+     "c": 65,
+     "q": "Was the typical home buyer born in 1968 in both 2007 and 2025?",
+     "a": [
+      "Close for 2025, not checked for 2007. The National Association of Realtors gives a median age of 59 for all buyers from July 2024 to June 2025, so born about 1966. First-time buyers had a median age of 40, and repeat buyers 62.",
+      "The 2007 figure was not found in the pages read."
+     ],
+     "v": {
+      "g": "NAR surveys recent buyers each year for its Profile of Home Buyers and Sellers.",
+      "b": "Older buyers dominate the market, and first-time buyers are older than before. Information, not instruction.",
+      "p": "The typical first-time buyer in the survey was 40."
+     }
+    },
+    {
+     "id": "R36-16",
+     "mod": false,
+     "h": "H0",
+     "s": "partly confirmed",
+     "c": 70,
+     "q": "Do US state and local governments hold Israeli junk bonds they cannot sell?",
+     "a": [
+      "Partly. ICIJ reported in July 2024 that US states and cities had bought more than 1.7 billion dollars of Israel bonds since October 2023, that the bonds are not traded on the open market, and that buyers are stuck with them until they pay out. But ICIJ also said Israel's bonds were still in investment grade territory, so 'junk' was wrong then.",
+      "Ratings after July 2024 were not read, so the Desk cannot say whether the word fits today."
+     ],
+     "v": {
+      "g": "State and city treasurers choose these investments under their own rules.",
+      "b": "Bonds with no market to sell them on tie up money until they pay out. Information, not instruction.",
+      "p": "Public money invested this way cannot be pulled back early."
+     }
+    },
+    {
+     "id": "R36-17",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 75,
+     "q": "Does a new bitcoin cost about 75,500 dollars to mine, with 450 made a day?",
+     "a": [
+      "Yes, as reported. A news report puts miners' cash cost per coin at that figure for the second quarter of 2026, and JPMorgan's estimate is close. The network makes 3.125 coins a block at about 144 blocks a day, so 450 coins a day.",
+      "At 450 coins a day, miners' cash costs come to about 34 million dollars a day. JPMorgan's estimate is about 77,000 a coin.",
+      "The post's fee of 42 dollars a payment, if no new coins were made, rests on a count of daily payments that the Desk did not read."
+     ],
+     "v": {
+      "g": "Bitcoin's issuance is set by its code. The cost of mining is estimated by banks and analysts, not reported by an authority.",
+      "b": "When the price falls below the cost of mining, weaker miners shut machines down. Information, not instruction.",
+      "p": "Mining costs are estimates, and they change with power prices and machines."
+     }
+    },
+    {
+     "id": "R36-18",
+     "mod": false,
+     "h": "H0",
+     "s": "partly confirmed",
+     "c": 65,
+     "q": "Did Japan's retail sales and factory output miss badly in November 2026?",
+     "a": [
+      "They were weak. Japan's trade ministry says retail sales in November 2026 were 13.645 trillion yen, up 2.2% on a year but down 0.9% on the month after seasonal adjustment. A news report says factory output rose 0.2%, below forecasts.",
+      "The forecasts were not read, so the size of the miss is not checked. The post's view that Japan cannot keep raising rates is opinion."
+     ],
+     "v": {
+      "g": "Japan's trade ministry (METI) publishes retail sales and factory output each month.",
+      "b": "Weak spending at home is one input to the Bank of Japan's rate decisions. Information, not instruction.",
+      "p": "Shoppers in Japan spent a little less in November than in October."
+     }
+    }
+   ]
+  },
+  {
+   "id": "r36-power",
+   "nav": "Power and machines",
+   "eyebrow": "Round 36, power, energy and machines",
+   "title": "Cuba, chips, oil, metals, jobs and machines",
+   "intro": "Ten cards from news of the US strike on Cuba and the chip export bill, USGS, the US code, EIA, an EY count of German data, the Greenland deal, SpaceX's filing and company releases.",
+   "items": [
+    {
+     "id": "R36-19",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 85,
+     "q": "What did the United States do in Cuba, and who controls Congress from 3 January 2027?",
+     "a": [
+      "On 28 December 2026 the United States struck a Cuban military site in Havana's Regla district. A US general said four F-35A jets dropped small bombs at 1:57 a.m. Eastern time. Democrats won both chambers of Congress in November 2026, and the new Congress meets on 3 January 2027.",
+      "Trump said the target was Cuba's drone and missile program. Cuba denies having one, and its president, Miguel Díaz-Canel, said Cuba has never been a threat to the United States.",
+      "Posts that say the timing was chosen to act before the new Congress, or to disrupt energy in the Gulf of Mexico, are opinion. No record read shows the reasons."
+     ],
+     "v": {
+      "g": "The new Congress, with Democratic majorities in both chambers, meets on 3 January 2027.",
+      "b": "Firms with business in the Caribbean now weigh the risk of further military action. Information, not instruction.",
+      "p": "Accounts from Washington and Havana differ on the reason for the strike."
+     }
+    },
+    {
+     "id": "R36-20",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 85,
+     "q": "Did Trump say the chip export bill would be signed, then decline to sign it?",
+     "a": [
+      "Yes. On 24 December Trump said 'I'll sign it' about the Export Controls Modernization Act of 2026. In a post on Sunday 27 December Trump wrote of letting the bill move forward but not signing it. Reports expect it to become law without a signature in early January 2027.",
+      "The Senate passed the bill on 20 December by unanimous consent and the House on 21 December, 331 to 0.",
+      "Another post said the bill caps how many AI chips China gets. The bill as reported requires a chip security mechanism, so that the government can check whether chips were diverted, and raises some fines from 300,000 to 1.2 million dollars. No cap on numbers is described.",
+      "The claim that the change of words was meant to move markets is opinion."
+     ],
+     "v": {
+      "g": "Under the US Constitution (Article I, Section 7), a bill the president neither signs nor returns within ten days, Sundays excepted, becomes law, unless Congress adjourns first and so prevents its return.",
+      "b": "Chip makers face new checks on where their chips end up. Information, not instruction.",
+      "p": "Both parties voted for the bill with no votes against."
+     }
+    },
+    {
+     "id": "R36-21",
+     "mod": false,
+     "h": "H0",
+     "s": "partly confirmed",
+     "c": 80,
+     "q": "Does Cuba hold much of the world's cobalt?",
+     "a": [
+      "Cuba holds a lot of cobalt in the ground but mines little. The US Geological Survey puts Cuba's reserves at 500,000 tonnes, fifth in the world. Its output was 3,450 tonnes in 2024, 1.1% of the world's, and an estimated 2,000 tonnes in 2025, 0.65%.",
+      "One post said Cuba has the fifth largest reserves, which is right. Another put 2024 output at about 3,800 tonnes, but this USGS edition gives 3,450. Its share of about 1% is right.",
+      "Reports say the Canadian partner in the Moa nickel and cobalt venture, Sherritt, paused its Cuban operations because of fuel shortages. The post's figure of zero refined output in the third quarter was not checked.",
+      "Whether cobalt is a reason for US action is opinion, argued both ways in the posts."
+     ],
+     "v": {
+      "g": "USGS publishes world mine output and reserves for each metal every year.",
+      "b": "Cobalt goes into batteries. Congo (Kinshasa) mines most of it, so Cuba's share is small. Information, not instruction.",
+      "p": "Cuba's cobalt matters more for the future, as reserves, than for supply today."
+     }
+    },
+    {
+     "id": "R36-22",
+     "mod": false,
+     "h": "H0",
+     "s": "partly confirmed",
+     "c": 75,
+     "q": "Is the US oil reserve close to a floor set by Congress?",
+     "a": [
+      "Close, but the floor is narrower than the post says. News reports of December 2026 put the Strategic Petroleum Reserve at 255.7 million barrels, the lowest since the early 1980s and 3.3 million above 252.4 million. That floor in the law applies only to limited sales, not to a full emergency drawdown.",
+      "The law (42 U.S.C. 6241) stops limited drawdowns when the reserve holds fewer than 252,400,000 barrels. Congress lowered that number from 340,000,000 in 2021.",
+      "EIA's weekly data show 282.7 million barrels in the week to 16 October 2026 and 411.9 million in the week to 5 December 2025. EIA's December figure was not read, so 255.7 million rests on news reports.",
+      "The post's claim that the reserve was drained on purpose to push people onto the power grid is opinion."
+     ],
+     "v": {
+      "g": "Congress sets the rules for selling from the reserve, and the Energy Department runs it.",
+      "b": "A smaller reserve leaves less oil for the government to release in a supply shock. Information, not instruction.",
+      "p": "Petrol prices in a crisis depend partly on how much the reserve can release."
+     }
+    },
+    {
+     "id": "R36-23",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 80,
+     "q": "Has Germany lost about 406,000 industrial jobs since 2019?",
+     "a": [
+      "Yes, as counted by EY from federal statistics office data and reported on 26 December 2026. Industry employs about 406,000 fewer people than in 2019, 7.1% fewer, and 140,200 jobs went between September 2025 and September 2026.",
+      "The car industry lost about 143,500 jobs, 17.2%. The BDI industry group expects industrial output in 2026 to fall 1.5% in Germany and 0.5% in the EU, while it rises 2.5% worldwide.",
+      "Limits. The Desk read a news report of the EY count, not the statistics office tables."
+     ],
+     "v": {
+      "g": "Germany's federal statistics office publishes jobs data, and EY's count builds on it.",
+      "b": "Losses are largest in the car industry, about 143,500 jobs or 17.2% since 2019. Information, not instruction.",
+      "p": "Germany has about 406,000 fewer industrial jobs than in 2019."
+     }
+    },
+    {
+     "id": "R36-24",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 80,
+     "q": "Did the US gain a say over investment in Greenland, take Maduro, and suspend IT firms from green cards?",
+     "a": [
+      "Yes, as reported. A deal signed on 22 September 2026 means the US, Denmark and Greenland must all approve investments in sensitive sectors by states outside NATO, its partners and the EU. US forces captured Nicolás Maduro on 3 January 2026. On 9 October 2026 the US suspended eight firms from the employment-based green card process.",
+      "The suspended firms named in reports are Infosys, TCS, Wipro, HCL, Cognizant and Capgemini, and some reports add Microsoft and Adobe.",
+      "A later report says a deal gives the US control of 65 billion barrels of Venezuela's oil reserves. The deal's terms were not read.",
+      "The post links these moves as one plan to control supplies. That link is opinion."
+     ],
+     "v": {
+      "g": "The three moves came through different channels: a signed agreement for Greenland, a military operation in Venezuela and an immigration decision on green cards.",
+      "b": "Firms that rely on these supplies or workers face new US approvals. Information, not instruction.",
+      "p": "Workers at the eight firms who hoped for green cards face delays."
+     }
+    },
+    {
+     "id": "R36-25",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 85,
+     "q": "Did SpaceX ask to put 605 satellites around the Moon?",
+     "a": [
+      "Yes. Many reports of 29 and 30 December 2026 say SpaceX asked the FCC, the US telecoms regulator, to approve a network of 605 satellites for the Moon, called Lunarlink.",
+      "The filing itself was not read, so the post's split of the satellites into two groups is not checked."
+     ],
+     "v": {
+      "g": "The FCC licenses US satellite networks, including ones far from Earth.",
+      "b": "A network around the Moon would serve missions on and near the Moon. Information, not instruction.",
+      "p": "A filing is a request, not a launch."
+     }
+    },
+    {
+     "id": "R36-26",
+     "mod": false,
+     "h": "H0",
+     "s": "partly confirmed",
+     "c": 75,
+     "q": "Did a data centre firm sign a five-year AI contract with the customer paying 90% of the chips upfront?",
+     "a": [
+      "Yes. IREN's results release of 5 November 2026 says it signed a five-year contract at about 22 million dollars per megawatt, with 90% of the GPU cost prepaid by the customer. The lines read do not say whether the 22 million is per year, as the post said.",
+      "The post also shows a bank's chart that puts the peak of computing scarcity in the third quarter of 2027. The chart is not public, so it was not checked."
+     ],
+     "v": {
+      "g": "IREN is a listed company, and its results release is public.",
+      "b": "Customers paying most of the cost upfront suggests AI computing was scarce in 2026. Information, not instruction.",
+      "p": "Demand for AI data centres is high enough that customers pay in advance."
+     }
+    },
+    {
+     "id": "R36-27",
+     "mod": false,
+     "h": "H0",
+     "s": "partly confirmed",
+     "c": 60,
+     "q": "Did Paul Tudor Jones and Stanley Druckenmiller say and do what the post claims?",
+     "a": [
+      "Partly, and the news is old. Reports of 14 to 24 October 2026 carry Paul Tudor Jones's warnings that 2027 could be the worst year for stocks in 25 years. Druckenmiller's holdings are in a filing on EDGAR, which the Desk did not read for this check.",
+      "The view that 2027 will be very hard for stocks is the speakers' forecast, not a fact."
+     ],
+     "v": {
+      "g": "Large investors file their US stock holdings every quarter, so holdings can be checked against claims.",
+      "b": "Famous investors' warnings are views, and they can be wrong. Information, not instruction.",
+      "p": "A warning from October is not new news in December."
+     }
+    },
+    {
+     "id": "R36-28",
+     "mod": false,
+     "h": "H0",
+     "s": "not found",
+     "c": 60,
+     "q": "Which claims in the posts had no source the Desk could find?",
+     "a": [
+      "Five. A count of more than 234 banks hit by cyberattacks in 90 days. A story that Harvard took many of its journals offline after AI found fraud. A quote of Michael Saylor that AI will wipe out stock values. Words of Treasury Secretary Bessent answering Elon Musk about money in 2036. And the page of a 30 December statement by US agencies on encryption.",
+      "Not found does not mean false. It means the Desk could not reach a record with its searches on 31 December 2026. Each stays a lead in the Vault, to be checked again when a record appears.",
+      "What was found nearby. Musk's remark that money will not matter by 2036 is reported, and in March 2026 Bessent disagreed with Musk about work becoming optional. Saylor has said AI is draining demand for bitcoin. AI checks of scientific papers were in the news in December 2026."
+     ],
+     "v": {
+      "g": "A claim with no record stays a lead, not evidence.",
+      "b": "Quotes passed around online without a source are a common way for wrong claims to spread. Information, not instruction.",
+      "p": "Before sharing a quote, look for the video, the transcript or the statement itself."
+     }
+    }
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "id": "r36-t-tally",
+   "nav": "The tally",
+   "eyebrow": "Round 36 data",
+   "title": "58 posts by result",
+   "cols": [
+    "Result",
+    "Posts",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "Confirmed",
+     "11",
+     "The record matches the post's main claim"
+    ],
+    [
+     "Partly confirmed",
+     "15",
+     "Part matches, part is wrong or not yet checked"
+    ],
+    [
+     "Refuted",
+     "5",
+     "The record contradicts the main claim"
+    ],
+    [
+     "Unverified",
+     "3",
+     "Reported, but no record could be read"
+    ],
+    [
+     "Not found",
+     "2",
+     "No source found at all"
+    ],
+    [
+     "Opinion",
+     "10",
+     "A view or forecast, listed and not checked"
+    ],
+    [
+     "Not checked",
+     "12",
+     "Videos, links, ideas, private claims and one analysis with no figures"
+    ],
+    [
+     "All",
+     "58",
+     "Posts sent between 28 and 31 December 2026"
+    ]
+   ],
+   "note": "One main claim was taken from each post. A post with several claims gets the result of its main claim, and the cards give the parts."
+  },
+  {
+   "id": "r36-t-register",
+   "nav": "All 58 posts",
+   "eyebrow": "Round 36 data",
+   "title": "Every post in the X evidence capture, checked",
+   "cols": [
+    "Post",
+    "Posted",
+    "The post's main claim",
+    "Result",
+    "What the record shows",
+    "Card"
+   ],
+   "rows": [
+    [
+     "EV-001",
+     "2026-12-28",
+     "In a high-rate world M1 matters more than M2, and the money left for markets (M1 growth minus nominal GDP growth) is near zero in the US and negative across the G10",
+     "Not checked",
+     "An analysis with no figures given. The Desk's M1 and M2 data are in Round 34. Lead CQ-001 waits for a round on money flows",
+     "none"
+    ],
+    [
+     "EV-002",
+     "2026-12-27",
+     "Democrats take both chambers of Congress on 3 January, so any US move on Cuba must come before",
+     "Confirmed",
+     "Democrats won both chambers in November 2026 and the new Congress meets on 3 January 2027. The rest is opinion",
+     "R36-19"
+    ],
+    [
+     "EV-003",
+     "2026-12-28",
+     "Trump said the bill would be signed, then said it would not, and this moved markets",
+     "Confirmed",
+     "The Export Controls Modernization Act (S. 6088): \"I'll sign it\" on 24 December, then no signature on 27 December. It is expected to become law without one. The market claim is opinion",
+     "R36-20"
+    ],
+    [
+     "EV-004",
+     "2026-12-28",
+     "The dollar is never cancelled, Britain and Europe cancel old notes, and old euros will go after a digital euro",
+     "Partly confirmed",
+     "US notes stay legal tender. Old UK notes cannot be spent but the Bank of England swaps them with no deadline. The ECB says old euros keep their value. The forecast is opinion",
+     "R36-6"
+    ],
+    [
+     "EV-005",
+     "2026-12-28",
+     "A video of a US official speaking about Cuba",
+     "Not checked",
+     "A video. The event behind it, US strikes on a Cuban military site on 28 December, is confirmed",
+     "R36-19"
+    ],
+    [
+     "EV-006",
+     "2026-12-28",
+     "Mining costs about 75,500 dollars a coin at 450 new coins a day, so fees would need to be about 42 dollars a payment without new coins",
+     "Confirmed",
+     "The cost estimate is reported and 450 coins a day follows from the block reward. The 42 dollar fee rests on a payment count not read",
+     "R36-17"
+    ],
+    [
+     "EV-007",
+     "2026-12-28",
+     "Maybank Singapore lost S$227,000 from 138 customers, with 1,160 affected",
+     "Confirmed",
+     "Many reports give the same numbers, and the bank will repay",
+     "R36-1"
+    ],
+    [
+     "EV-008",
+     "2026-12-28",
+     "A war with Cuba is meant to wreck the Gulf energy system, and the oil reserve was drained on purpose",
+     "Partly confirmed",
+     "The reserve is at its lowest since the early 1980s. The motive is opinion with no record",
+     "R36-19, R36-22"
+    ],
+    [
+     "EV-009",
+     "2026-12-28",
+     "AI found fraud in cancer and dementia research, and Harvard took many of its journals offline",
+     "Not found",
+     "No report of Harvard taking journals offline was found",
+     "R36-28"
+    ],
+    [
+     "EV-010",
+     "2026-12-28",
+     "An engineering company describes its own design approach",
+     "Not checked",
+     "A company describing itself, with no claim to check",
+     "none"
+    ],
+    [
+     "EV-011",
+     "2026-12-27",
+     "GDP counts gambling and rent, which are about half of US GDP",
+     "Refuted",
+     "Housing and utilities were 12.4% of GDP in 2025",
+     "R36-10"
+    ],
+    [
+     "EV-012",
+     "2026-12-28",
+     "Central banks are pushing gold down to 2,000 dollars an ounce before a rise",
+     "Refuted",
+     "Central banks bought 321 tonnes net in the third quarter of 2026. The price paths are opinion",
+     "R36-11"
+    ],
+    [
+     "EV-013",
+     "2026-12-28",
+     "The US is building a chokehold: Cuba's cobalt, Venezuela's oil, a Greenland deal, a chip bill and Indian IT firms suspended from green cards",
+     "Partly confirmed",
+     "Cobalt rank, Maduro's capture and the oil deal (as reported), the Greenland investment rule and the green card suspension are confirmed. The chip bill has no number cap that the Desk found",
+     "R36-20, R36-21, R36-24"
+    ],
+    [
+     "EV-014",
+     "2026-12-28",
+     "A top university asked an AI firm to stop model access to its papers",
+     "Not checked",
+     "A private email with no public record",
+     "none"
+    ],
+    [
+     "EV-015",
+     "2026-12-28",
+     "The median home buyer was born in 1968 in both 2007 and 2025",
+     "Partly confirmed",
+     "NAR's 2025 median age of 59 means born about 1966. The 2007 figure was not read",
+     "R36-15"
+    ],
+    [
+     "EV-016",
+     "2026-12-28",
+     "Money will flee foreign banks to US banks as cyber risk grows",
+     "Opinion",
+     "A forecast. Not checked",
+     "none"
+    ],
+    [
+     "EV-017",
+     "2026-12-28",
+     "Druckenmiller cut US stocks to near zero, and Paul Tudor Jones warned of the worst flows since 2002",
+     "Partly confirmed",
+     "The Jones warnings date from October 2026. Druckenmiller's filing is on EDGAR, which is not allowed for this check",
+     "R36-27"
+    ],
+    [
+     "EV-018",
+     "2026-12-28",
+     "Banks on several continents shut digital services in December: Bank of Cyprus, Saraswat Bank, 28 banks in Bangladesh, Standard Chartered and others",
+     "Partly confirmed",
+     "Cyprus and Bangladesh as reported. Standard Chartered's outages were real, but the bank denies a cyberattack. Saraswat Bank and other names were not checked",
+     "R36-1"
+    ],
+    [
+     "EV-019",
+     "2026-12-28",
+     "Japan's retail sales and output missed badly, so its rate rises cannot be relied on",
+     "Partly confirmed",
+     "Retail sales fell 0.9% on the month in November 2026 and output rose 0.2%, below forecasts as reported. The rest is opinion",
+     "R36-18"
+    ],
+    [
+     "EV-020",
+     "2026-12-28",
+     "A video on the skills that matter in macro investing",
+     "Not checked",
+     "A video",
+     "none"
+    ],
+    [
+     "EV-021",
+     "2026-12-28",
+     "Creativity comes from curiosity more than talent",
+     "Opinion",
+     "Opinion",
+     "none"
+    ],
+    [
+     "EV-022",
+     "2026-12-29",
+     "China and the US define M2 differently, and US M2 leaves out large time deposits",
+     "Confirmed",
+     "The Fed and China's statistics bureau define M2 as the post says",
+     "R36-9"
+    ],
+    [
+     "EV-023",
+     "2026-12-28",
+     "A bank chart shows computing scarcity peaking in the third quarter of 2027, and a data centre firm signed a contract with 90% prepaid",
+     "Partly confirmed",
+     "IREN's release confirms the contract and the 90% prepayment. The bank chart is not public",
+     "R36-26"
+    ],
+    [
+     "EV-024",
+     "2026-12-28",
+     "Cuba's cobalt and nickel are about 1% of world output, so they are no reason to invade, and the Moa venture has stopped",
+     "Partly confirmed",
+     "The share fits USGS (1.1% in 2024), but USGS gives 3,450 tonnes for 2024, not 3,800. Operations paused, per reports. The motive is opinion",
+     "R36-21"
+    ],
+    [
+     "EV-025",
+     "2026-12-28",
+     "Treasury Secretary Bessent says Musk is usually early, after Musk said money will not matter by 2036",
+     "Unverified",
+     "Musk's remark is reported. Bessent's words in the post were not found",
+     "R36-28"
+    ],
+    [
+     "EV-026",
+     "2026-12-28",
+     "A chart shows America going bankrupt, and 2027 will bring mass layoffs and closures",
+     "Opinion",
+     "A forecast. Not checked",
+     "none"
+    ],
+    [
+     "EV-027",
+     "2026-12-29",
+     "A link to a research paper",
+     "Not checked",
+     "A link only",
+     "none"
+    ],
+    [
+     "EV-028",
+     "2026-12-28",
+     "A link to an archive of AI research and forecasts",
+     "Not checked",
+     "A link only",
+     "none"
+    ],
+    [
+     "EV-029",
+     "2026-12-28",
+     "The Swiss National Bank published a study on central bank quantum money on 23 December",
+     "Confirmed",
+     "Working paper 2026-15 exists. The SNB's pages date it 28 December",
+     "R36-3"
+    ],
+    [
+     "EV-030",
+     "2026-12-28",
+     "Bitcoin is money, not technology, and spreads the way gold once did",
+     "Opinion",
+     "Opinion",
+     "none"
+    ],
+    [
+     "EV-031",
+     "2026-12-29",
+     "Economics courses assume rational people, which markets disprove",
+     "Opinion",
+     "Opinion",
+     "none"
+    ],
+    [
+     "EV-032",
+     "2026-12-28",
+     "Australia's central bank sold two thirds of its gold in 1997, saying gold in the ground is the real reserve, and sold 36 tonnes this year",
+     "Confirmed",
+     "167 tonnes in 1997 with that reason, and about 36 tonnes in 2026. The 300 tonnes a year of mine output was not checked",
+     "R36-11"
+    ],
+    [
+     "EV-033",
+     "2026-12-30",
+     "The oil reserve is 3.3 million barrels away from the limit of 252.4 million set by Congress",
+     "Confirmed",
+     "255.7 million barrels as reported in December. The 252.4 million floor binds only limited drawdowns",
+     "R36-22"
+    ],
+    [
+     "EV-034",
+     "2026-12-29",
+     "Germany has lost about 406,000 industrial jobs since 2019, and 140,200 in the year to September 2026",
+     "Confirmed",
+     "An EY count from official data, and the BDI's forecasts, as the post says",
+     "R36-23"
+    ],
+    [
+     "EV-035",
+     "2026-12-29",
+     "Dutch banks NIBC, BNG and Ayvens reported cyber incidents, and NIBC shut its savings platform",
+     "Partly confirmed",
+     "NIBC and Ayvens confirmed. BNG was not in the headlines read",
+     "R36-1"
+    ],
+    [
+     "EV-036",
+     "2026-12-29",
+     "The Bank of England was set up in 1694 to lend 1.2 million pounds to a king at war, for the right to issue notes",
+     "Partly confirmed",
+     "The year, the king, the war and the sum are right. The Bank's page names 8% interest, not note issue. Nationalised in 1946",
+     "R36-12"
+    ],
+    [
+     "EV-037",
+     "2026-12-30",
+     "A quote of Saylor saying AI will wipe out stock values and send people to bitcoin",
+     "Unverified",
+     "The quote was not found. Saylor has said AI is drawing money away from bitcoin",
+     "R36-28"
+    ],
+    [
+     "EV-038",
+     "2026-12-30",
+     "A view that a newly listed AI company's shares are a bad deal, with an unsourced story about private talks",
+     "Not checked",
+     "Opinion, and a private conversation with no record",
+     "none"
+    ],
+    [
+     "EV-039",
+     "2026-12-29",
+     "SpaceX filed with the FCC for Lunarlink, 605 satellites for the Moon",
+     "Confirmed",
+     "Many reports of 29 and 30 December",
+     "R36-25"
+    ],
+    [
+     "EV-040",
+     "2026-12-29",
+     "US debt is 41 trillion dollars, so mortgage rates must rise or the dollar must fall",
+     "Partly confirmed",
+     "40.9 trillion on 29 December 2026. The two options are opinion",
+     "R36-7"
+    ],
+    [
+     "EV-041",
+     "2026-12-29",
+     "A book recommendation on the Federal Reserve",
+     "Not checked",
+     "A link only",
+     "none"
+    ],
+    [
+     "EV-042",
+     "2026-12-30",
+     "A fixed money supply makes falling prices likely, whatever productivity does",
+     "Opinion",
+     "An economics argument",
+     "none"
+    ],
+    [
+     "EV-043",
+     "2026-12-30",
+     "Every crypto ATM in Minnesota must be removed from public places by 31 December",
+     "Confirmed",
+     "Minnesota's 2026 law, chapter 65",
+     "R36-5"
+    ],
+    [
+     "EV-044",
+     "2026-12-30",
+     "More than 234 banks suffered cyberattacks in the last 90 days",
+     "Not found",
+     "No source for the count was found",
+     "R36-1, R36-28"
+    ],
+    [
+     "EV-045",
+     "2026-12-30",
+     "A 1985 IRS letter proves the 16th Amendment was never ratified",
+     "Refuted",
+     "The IRS and the courts reject the claim, and a fact check found the 1985 memo image is not authentic",
+     "R36-13"
+    ],
+    [
+     "EV-046",
+     "2026-12-30",
+     "Economists forecast badly but people still listen",
+     "Opinion",
+     "Opinion",
+     "none"
+    ],
+    [
+     "EV-047",
+     "2026-12-31",
+     "State and local governments hold billions in Israeli junk bonds they cannot sell",
+     "Partly confirmed",
+     "Billions and hard to sell fit, but the bonds were investment grade, not junk (as of July 2024)",
+     "R36-16"
+    ],
+    [
+     "EV-048",
+     "2026-12-30",
+     "Finance often makes money from old math and physics",
+     "Opinion",
+     "Opinion",
+     "none"
+    ],
+    [
+     "EV-049",
+     "2026-12-30",
+     "An AI chatbot's list of ten math and physics ideas for finance",
+     "Not checked",
+     "Ideas, not claims",
+     "none"
+    ],
+    [
+     "EV-050",
+     "2026-12-30",
+     "The same list in simple words",
+     "Not checked",
+     "Ideas, not claims",
+     "none"
+    ],
+    [
+     "EV-051",
+     "2026-12-31",
+     "Bank unrealized losses were 65 billion dollars in 2008 and are 486 billion now",
+     "Partly confirmed",
+     "486 billion fits the FDIC's numbers for the third quarter of 2026. The 2008 figure was not read",
+     "R36-8"
+    ],
+    [
+     "EV-052",
+     "2026-12-31",
+     "US bonds in 2026 are nothing like US bonds in 2001",
+     "Opinion",
+     "Opinion",
+     "none"
+    ],
+    [
+     "EV-053",
+     "2026-12-30",
+     "Canada's Real-Time Rail, launched in November 2026, is a central bank digital currency under another name",
+     "Refuted",
+     "It is a payment system between banks, and the Bank of Canada scaled down its digital currency work",
+     "R36-4"
+    ],
+    [
+     "EV-054",
+     "2026-12-31",
+     "Five US agencies urge everyone to drop some encryption at once: most elliptic curves, pairing-based methods, DSA and old Diffie-Hellman groups",
+     "Partly confirmed",
+     "The NSA advisory of 2 December, titled as a call for immediate actions, lists the same methods for national security systems. A 30 December statement for all firms is reported but was not found on the agencies' pages, and the 2 December joint statement says there is no immediate and widespread threat",
+     "R36-2"
+    ],
+    [
+     "EV-055",
+     "2026-12-31",
+     "Credit without prior saving causes booms and busts",
+     "Opinion",
+     "An economics argument",
+     "none"
+    ],
+    [
+     "EV-056",
+     "2026-12-31",
+     "A new wage index shows affordability is worse than inflation figures say",
+     "Not checked",
+     "The author's own index",
+     "none"
+    ],
+    [
+     "EV-057",
+     "2026-12-30",
+     "A carpenter would need 365 dollars an hour to live like a carpenter in 1965",
+     "Refuted",
+     "On the price index measure the 1965 wage is about 35 dollars today, and construction pay is about 40",
+     "R36-14"
+    ],
+    [
+     "EV-058",
+     "2026-12-31",
+     "A new NSA statement of 30 December ranks DSA and pairing-based methods as most urgent and 256-bit curves next",
+     "Unverified",
+     "See EV-054. A specialist site says NIST set new dates on 30 December, but no NIST record read shows them",
+     "R36-2"
+    ]
+   ],
+   "note": "Posted dates are Malaysia time. Posts are leads in the Vault (source SRC-034A). The claim tables in round36/lanes give each source, date and quote."
+  }
+ ]
+}

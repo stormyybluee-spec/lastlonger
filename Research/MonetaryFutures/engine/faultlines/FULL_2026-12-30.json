@@ -1,0 +1,2213 @@
+{
+ "id": "FULL-2026-12-30",
+ "kind": "full",
+ "date": "2026-12-30",
+ "plan_version": "7.0 proposal (Phase 5 dry run, REQ-031)",
+ "board": "engine/faultlines/BOARD_2026-12-30.json",
+ "horizon_quarters": 8,
+ "quarters": [
+  "2027Q1",
+  "2027Q2",
+  "2027Q3",
+  "2027Q4",
+  "2028Q1",
+  "2028Q2",
+  "2028Q3",
+  "2028Q4"
+ ],
+ "what_this_is": "The Fault Line seat's first full run, inside Round 35 (REQ-032, Phase 7 of engine/PROPOSAL_2026-12-27_FAULTLINES.md), on 30 December 2026. Three blind estimators wrote the odds by quarter for each line before the Desk saw them. The Desk kept their pooled odds for six lines and moved FL-01, whose break gained a fourth leg before registration. 21 predictions are registered in round35/prereg.json, each tagged with the methods that made it. The lane files in round35/lanes hold the claims behind every number.",
+ "rank_rule": "Lines are ranked by the Desk's chance of a break in 2027. At equal odds a line with a confirmed date inside the horizon comes first. The rank says where the odds are highest, not where harm would be largest: a break in the Treasury market reaches further than one in crypto.",
+ "background": {
+  "recession_gauges": "MM-263 gives 16 percent recession odds for November 2026 (17 with a partial December), against a base rate of 24 and a warning line of 48. Forecasters (MM-290, 23 forecasters) give a mean 17.4 percent chance that US output falls in the first quarter of 2027, 11.6 after the in-use adjustment. Markets give more: 29 to 30 percent for two falling quarters by the end of 2027 (FL5-R18, FL5-R23).",
+  "two_step": "Slow gauges on: T2 (home prices 19.4 percent above their long-run ratio to rents). Fast gauges crossed: none of the case file's. Under the case file's untested two-step idea this means a clock watch and a small rise in S4, not a dated window. S4 stays at 15 until a round's court decides.",
+  "base_rate": "S4 base rate: 6 of 28 two-year windows since 1971, a hazard of about 3.0 percent a quarter (tools/hazard.py rate 6 28 8). A base rate, not a Desk forecast.",
+  "consensus_lean": "Markets lean more fearful than forecasters on a 2027 US recession (29 against about 17 percent). The Fed's survey of market contacts names AI, a fall in risky assets, higher long rates, cyberattacks and government debt as the top risks. Japan, China property, commercial property and crypto are not on it.",
+  "s4_ruling": "The court kept S4 at 15 for the near horizon. A line break is a local event, not a reset of the money system, no fast gauge of the case file has crossed, and the idea that gauges should move S4 is still untested. The court looks again when a line breaks or a fast gauge crosses (round35/QUESTIONS_R35.md, section 4).",
+  "court": "Blind pool by log-odds mean, then the Desk. Seven numbers moved: P35-02, P35-03, P35-04, P35-07, P35-11, P35-17 and P35-20. After pass C2 four beliefs moved in dated rows of vault/beliefs.json, and the registered numbers stand."
+ },
+ "case_file_checks": {
+  "disclosure_watch": [
+   "From September 2026 the Fed's national accounts show private credit funds and hedge funds as their own sectors (FL5-R14). The next releases can expose who funds whom.",
+   "From 18 January 2027 payment stablecoin issuers must hold set reserves and report on them (L2-01, L2-02).",
+   "Central clearing of Treasury trades starts 31 December 2026 for cash trades and 30 June 2027 for repo (FL5-R38). Clearing data will show positions that were bilateral before."
+  ],
+  "relief_rally": [
+   "Bitcoin rose from 43,023 to about 48,000 dollars after 4 December. One good month does not cancel a fast fall (FL5-R24).",
+   "The lowest rated bond spread eased from 14.17 to 13.35 in December, still near its three-year high (FL5-R26).",
+   "Private credit fell down the list of feared risks while defaults rose (FL5-R14)."
+  ],
+  "field_check": "Primary records read: the Treasury's daily statement and debt statement, CFTC positions, the Fed's H.8 and stability report, Japan's finance ministry yields, the Bank of Japan and FOMC calendars, the Federal Register and FRED. Not read: company and fund filings (the filing service asks for contact details, so the owner decides), China's official statistics, and commercial property maturity data."
+ },
+ "lines": [
+  {
+   "id": "FL-02",
+   "name": "US Treasury market plumbing",
+   "status": "listed",
+   "rank": 6,
+   "crack": "The debt limit binds around late February or March 2027. While it binds, the Treasury spends down its cash and reserves rise. After a deal the Treasury refills its cash with a burst of bill sales, and this time almost no money sits in the Fed's reverse repo facility to absorb it, so the refill comes out of bank reserves while hedge fund leverage, part of which funds large Treasury trades, is the highest since the data began in 2013.",
+   "why_rank": "Desk chance of a break in 2027: 7.8 percent, 14.1 percent over the two years. A confirmed date inside the horizon.",
+   "pipes": [
+    {
+     "who": "US Treasury",
+     "stretch": "Debt subject to the limit 40.711 trillion dollars against a limit of 41.104 trillion on 28 December 2026. Room 393 billion. Borrowing ran at 207 billion dollars a month over the past year and 271 billion over the past three months",
+     "source": "FL5-R01, FL5-R11, R28A-1"
+    },
+    {
+     "who": "US Treasury",
+     "stretch": "Bills are 7.61 trillion of 32.50 trillion dollars of marketable debt (23 percent). 4.28 trillion matures in the first quarter of 2027, 3.38 trillion of it in bills",
+     "source": "FL5-R02"
+    },
+    {
+     "who": "Hedge funds",
+     "stretch": "Leverage at its highest since the data began in 2013, concentrated in the largest funds. Leveraged funds were short Treasury futures with a face value of about 1.14 trillion dollars on 21 December 2026, down from 1.37 trillion in November 2025. Their cash Treasury holdings reached about 2 trillion at the end of 2025",
+     "source": "FL5-R14, FL5-R12, R33C-07"
+    },
+    {
+     "who": "Banks and the Fed",
+     "stretch": "Reverse repo 0.7 billion dollars, reserves 2,950 billion. SOFR was 6 basis points above the interest on reserves rate on 29 December, higher than on 97 percent of days since July 2021, and above it on 36 of the last 60 days",
+     "source": "P-FUND, P-CUSHION"
+    }
+   ],
+   "clock": [
+    {
+     "date": "2026-12-31",
+     "kind": "legal",
+     "what": "Central clearing becomes required for eligible cash Treasury trades. No later extension was found in a Federal Register search on 30 December 2026",
+     "confirmed": true,
+     "source": "FL5-R38"
+    },
+    {
+     "date": "2027-01-27",
+     "kind": "policy",
+     "what": "FOMC decision (meeting 26 and 27 January). The December directive allows bill purchases when appropriate",
+     "confirmed": true,
+     "source": "FL5-R39, R28A-22"
+    },
+    {
+     "date": "2027-02-03",
+     "kind": "auction",
+     "what": "Quarterly refunding announcement",
+     "confirmed": true,
+     "source": "R28A-43"
+    },
+    {
+     "date": "2027-02-26",
+     "kind": "deadline",
+     "what": "Estimate: the room under the limit runs out near here at the past year's pace (393 billion at 207 billion a month). A policy group expects February or March 2027. Not an official date",
+     "confirmed": false,
+     "source": "FL5-R11, R28A-7"
+    },
+    {
+     "date": "2027-06-30",
+     "kind": "legal",
+     "what": "Central clearing becomes required for eligible repo trades",
+     "confirmed": true,
+     "source": "FL5-R38"
+    },
+    {
+     "date": "2027-08-31",
+     "kind": "deadline",
+     "what": "The early end of the range for the date when cash and special measures run out (six to nine months after the limit binds, one policy group, single source). No Treasury date has been published",
+     "confirmed": false,
+     "source": "R28A-7, R28A-9"
+    }
+   ],
+   "other_side": {
+    "paid_to_look_away": [
+     "Funds and dealers that earn the spread on the cash and futures trade and on repo",
+     "Lawmakers on both sides who use the limit as leverage in budget talks"
+    ],
+    "takes_loss": [
+     "Leveraged funds forced to unwind if repo costs jump",
+     "Money market funds and payment firms if bill payments are delayed",
+     "Every borrower if long rates jump"
+    ],
+    "backstop": [
+     "The Fed's standing repo facility at 4.25 percent and bill purchases",
+     "The Treasury's cash and its special measures while the limit binds",
+     "Emergency Treasury buying by the Fed, as in March 2020"
+    ]
+   },
+   "gauges": [
+    {
+     "id": "P-FUND",
+     "use": "raw",
+     "reading": "SOFR minus interest on reserves +6 basis points on 29 December, 20-day mean +3.3, highest in 60 days +13"
+    },
+    {
+     "id": "P-CUSHION",
+     "use": "raw",
+     "reading": "Reverse repo 0.7 billion dollars, reserves 2,950 billion"
+    },
+    {
+     "id": "MM-263",
+     "use": "in use",
+     "reading": "16 percent recession odds for November 2026 against a base rate of 24 and a warning line of 48. Not crossed"
+    },
+    {
+     "id": "T4",
+     "use": "in use",
+     "reading": "Off. Financial conditions index 1.81 against a low of 1.70"
+    }
+   ],
+   "price_check": [
+    {
+     "what": "Kalshi: a law that raises the debt limit before each date",
+     "market_says": "before 1 March 2027: 8 percent. Before 1 July: 39. Before 1 October: 63. Before 1 January 2028: 85 to 91. Thin trading (hundreds of contracts)",
+     "source": "FL5-R36"
+    },
+    {
+     "what": "Treasury volatility (MOVE index)",
+     "market_says": "84.3 on 23 December, below its three-month high of 113.6",
+     "source": "R26B-15"
+    },
+    {
+     "what": "Kalshi: two quarters of falling US output from late 2026 to late 2027",
+     "market_says": "29 to 30 percent (about 1.4 million contracts traded)",
+     "source": "FL5-R18"
+    }
+   ],
+   "consensus": {
+    "official_words": [
+     {
+      "who": "Federal Reserve Board, Financial Stability Report (13 November 2026)",
+      "says": "Hedge fund leverage reached its highest level since the data began in 2013 and is concentrated in a few large funds. Basis trade activity fell. Term premiums rose above their median since the late 1990s",
+      "source": "FL5-R14"
+     },
+     {
+      "who": "FOMC directive (9 December 2026)",
+      "says": "Bill purchases when appropriate to keep reserves ample. Standing repo rate 4.25 percent",
+      "source": "R28A-22"
+     }
+    ],
+    "heat": "watched, not crowded. Market contacts cite higher long rates and the government's debt, not the plumbing itself",
+    "dissent": {
+     "mapped": 3,
+     "early_callers": 1,
+     "ids": [
+      "EX-030",
+      "EX-097",
+      "EX-127"
+     ],
+     "record": {
+      "hit": 1,
+      "partly": 1,
+      "false alarm": 0,
+      "open": 1,
+      "no record": 1
+     },
+     "fresh_views": 0,
+     "note": "All three views are more than a year old. Only one of the three has a record of early calls"
+    }
+   },
+   "evidence_for": [
+    "The room under the limit is small and the pace is fast (FL5-R11)",
+    "The reverse repo buffer held 2,255 billion dollars on 31 May 2023, before the last refill, and 0.7 billion now (P-CUSHION)",
+    "Repo already trades above the Fed's floor on most days (P-FUND)",
+    "Hedge fund leverage is the highest since the data began in 2013, and part of it funds Treasury trades (FL5-R14)",
+    "The market expects the fight to last into mid 2027 (FL5-R36)",
+    "Room under the debt limit was about 393 billion dollars on 28 December (R35B-03)",
+    "The reverse repo buffer that delayed the 2025 spikes is gone (R35B-12)",
+    "Repo clearing becomes required on 30 June 2027 (R35B-09)"
+   ],
+   "evidence_against": [
+    "The Fed has a standing repo facility and has said it will buy bills when appropriate to keep reserves ample (R28A-22)",
+    "Basis trade positions in futures fell over the past year (FL5-R12)",
+    "The limit has always been raised or suspended in the end",
+    "Reserves rise while the limit binds, which eases funding for months first",
+    "Treasuries never reached 25 billion dollars in the Fed's repo in 2026 (R35B-13)",
+    "SOFR was 6 points over IORB on 29 December (R35B-01)"
+   ],
+   "wrong_if": "The limit is raised or suspended before it binds, or reserves stay above 2,800 billion dollars through 2027 with SOFR at or below the interest on reserves rate on most days.",
+   "tripwires": [
+    {
+     "indicator": "SOFR minus interest on reserves",
+     "now": "+6 basis points (29 December)",
+     "trigger": "15 or more on any day (P35-04), 25 starts a Full round",
+     "starts": "Standard run"
+    },
+    {
+     "indicator": "Treasuries taken in the Fed's daily repo",
+     "now": "0 (29 December), 22.75 billion high since July",
+     "trigger": "25 billion or more (P35-05)",
+     "starts": "Standard run"
+    }
+   ],
+   "gaps": [
+    "The Treasury's own cash forecast and the date cash runs out",
+    "The SEC page on repo clearing refused the Desk (FL7-R46). The rule text came from the Federal Register"
+   ],
+   "odds": {
+    "blind": [
+     2,
+     1,
+     2,
+     3,
+     2,
+     1,
+     2,
+     2
+    ],
+    "desk": [
+     2,
+     1,
+     2,
+     3,
+     2,
+     1,
+     2,
+     2
+    ]
+   },
+   "predictions": [
+    "P35-04 (Desk 16, due 2027-09-30): SOFR is 15 basis points or more above the interest rate on reserve balances (IORB) on at least one business day from 1 April to 30 September 2027.",
+    "P35-05 (Desk 21, belief now 16, due 2027-03-31): The Federal Reserve's standing repo operations take in 25 billion dollars or more of Treasury collateral on at least one day from 1 January to 31 March 2027.",
+    "P35-06 (Desk 8, due 2027-12-31): The Treasury plumbing line breaks in 2027: its break, as defined for FL-02, happens between 1 January and 31 December 2027."
+   ]
+  },
+  {
+   "id": "FL-07",
+   "name": "Crypto leverage",
+   "status": "listed",
+   "rank": 7,
+   "crack": "The break has already started inside crypto. Bitcoin fell 47 percent in the six weeks to 4 December and is 62 percent below its October 2025 peak. Companies that borrowed to buy bitcoin owe interest and preferred dividends in dollars, and stablecoins hold Treasury bills as reserves. The open question is whether the pipes carry the loss out of crypto.",
+   "why_rank": "Desk chance of a break in 2027: 6.8 percent, 14.1 percent over the two years. A confirmed date inside the horizon.",
+   "pipes": [
+    {
+     "who": "Bitcoin holders and treasury companies",
+     "stretch": "Bitcoin 47,982 dollars on 29 December 2026, down from 124,720 at the October 2025 peak and from 80,420 on 4 November 2026. One treasury company had 14.11 billion dollars of preferred stock (September 2026) and convertible notes whose lowest conversion price was near its share price in November",
+     "source": "FL5-R24, R30C-09, R8A-15, R8X-09"
+    },
+    {
+     "who": "Futures traders",
+     "stretch": "Open interest in CME bitcoin futures was 17,633 contracts (about 88,000 bitcoin) on 21 December 2026, against 33,893 at the end of 2024. Leverage has already come down",
+     "source": "FL5-R13"
+    },
+    {
+     "who": "Stablecoin issuers",
+     "stretch": "Dollar stablecoins 280.6 billion dollars. The largest fell from 173.5 to 169.2 billion in a month. Issuers hold close to 200 billion of bills and short Treasuries",
+     "source": "FL5-R08, L1-17"
+    }
+   ],
+   "clock": [
+    {
+     "date": "2027-01-01",
+     "kind": "expiry",
+     "what": "Kalshi's 2026 bitcoin low markets settle. Below 45,000 already priced as done",
+     "confirmed": true,
+     "source": "FL5-R20"
+    },
+    {
+     "date": "2027-01-18",
+     "kind": "legal",
+     "what": "The GENIUS Act takes effect. Payment stablecoin reserves must be bills of 93 days or less, repo on them, deposits or cash",
+     "confirmed": true,
+     "source": "L2-01, L2-02, FL5-R14"
+    },
+    {
+     "date": "2027-03-31",
+     "kind": "data",
+     "what": "Quarter end: the next public count of treasury company holdings, preferred dividends and debt. Date by the calendar, not by a filing",
+     "confirmed": false,
+     "source": "R8A-15"
+    },
+    {
+     "date": "2027-09-15",
+     "kind": "redemption",
+     "what": "Holders of Strategy's 2028 convertible notes, about 1.01 billion dollars, may ask for repayment",
+     "confirmed": false,
+     "source": "R35G-05"
+    }
+   ],
+   "other_side": {
+    "paid_to_look_away": [
+     "Exchanges and lenders paid on trading volume",
+     "Treasury company managers paid in stock that rises with the bitcoin premium"
+    ],
+    "takes_loss": [
+     "Holders of treasury company shares, preferred stock and convertible notes",
+     "Leveraged traders",
+     "Stablecoin holders if reserves fall short"
+    ],
+    "backstop": [
+     "No public backstop for bitcoin or the treasury companies",
+     "From 18 January 2027, reserve and redemption rules for payment stablecoins"
+    ]
+   },
+   "gauges": [
+    {
+     "id": "FL5-R24",
+     "use": "raw",
+     "reading": "Bitcoin down 61.5 percent from its peak. 2026 low 43,023 dollars on 4 December"
+    },
+    {
+     "id": "FL5-R13",
+     "use": "raw",
+     "reading": "CME bitcoin futures open interest down by about half since the end of 2024"
+    },
+    {
+     "id": "FL5-R08",
+     "use": "raw",
+     "reading": "Dollar stablecoins 280.6 billion. Largest issuer down 2.5 percent in a month"
+    }
+   ],
+   "price_check": [
+    {
+     "what": "Kalshi: bitcoin below a price before 1 January 2027",
+     "market_says": "below 45,000: 99 cents (done). Below 40,000: 1 cent",
+     "source": "FL5-R20"
+    },
+    {
+     "what": "Polymarket: markets on treasury company bitcoin sales",
+     "market_says": "Too thin to read (under 25 dollars traded)",
+     "source": "FL5-R30"
+    },
+    {
+     "what": "Polymarket: bitcoin dips to 46,000 in the week to 3 January 2027",
+     "market_says": "27.5. No market prices 40,000 by 31 March",
+     "source": "FL7-R24"
+    },
+    {
+     "what": "Polymarket: Strategy sells any bitcoin by each date",
+     "market_says": "Resolved No for 31 May 2026, Yes for 30 June and 31 December 2026. No 2027 market open",
+     "source": "R35G-11"
+    }
+   ],
+   "consensus": {
+    "official_words": [
+     {
+      "who": "Federal Reserve Board, Financial Stability Report (13 November 2026)",
+      "says": "Stablecoin assets stayed near 310 billion dollars over the past year amid lower crypto prices. The GENIUS Act takes effect on 18 January 2027",
+      "source": "FL5-R14"
+     }
+    ],
+    "heat": "broken inside crypto, quiet as a risk to the wider system. Crypto is not on the Fed survey's list of most cited risks",
+    "dissent": {
+     "mapped": 1,
+     "early_callers": 1,
+     "ids": [
+      "EX-094"
+     ],
+     "record": {
+      "hit": 2,
+      "partly": 1,
+      "false alarm": 0,
+      "open": 0
+     },
+     "fresh_views": 0,
+     "note": "One mapped warning about treasury companies, more than a year old. The warning has partly come true"
+    }
+   },
+   "evidence_for": [
+    "The price fall already happened, and it was fast (FL5-R24, R30C-10)",
+    "Treasury companies carry fixed dollar costs against a falling asset (R8A-15)",
+    "Stablecoin supply is shrinking at the largest issuer (FL5-R08)",
+    "Bitcoin fell 45.3 percent in 2026 (R35G-01)",
+    "Strategy sold 5,226 coins in July and August under a program that is still open (R35G-12)"
+   ],
+   "evidence_against": [
+    "Futures leverage was cut before and during the fall (FL5-R13)",
+    "Stablecoins are small next to the bill market (7.61 trillion dollars of bills, FL5-R02)",
+    "Banks hold little crypto, and the Fed does not list crypto among the top risks (FL5-R14)",
+    "Bitcoin rose from 43,023 dollars on 4 December to 47,982 on 29 December (FL5-R24)",
+    "USDT never closed below 0.97 (R35G-03)",
+    "Strategy's count was back to 847,666 by 28 September (R35G-13)"
+   ],
+   "wrong_if": "Bitcoin regains 80,000 dollars by mid 2027, stablecoin supply grows again, and no treasury company is forced to sell bitcoin or miss a payment.",
+   "tripwires": [
+    {
+     "indicator": "Bitcoin",
+     "now": "47,982.14 dollars (29 December)",
+     "trigger": "a close below 40,000 (P35-19)",
+     "starts": "Standard run"
+    },
+    {
+     "indicator": "USDT or USDC daily close",
+     "now": "about 1.00",
+     "trigger": "below 0.98 starts a Full round, below 0.97 is a break",
+     "starts": "Full round"
+    }
+   ],
+   "gaps": [
+    "Strategy's own purchase page refused the Desk (FL7-R44). Its quarter-end counts come from news",
+    "Treasury company share prices (BLK-046)",
+    "Exchange funding rates and open interest"
+   ],
+   "odds": {
+    "blind": [
+     2,
+     2,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "desk": [
+     2,
+     2,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   "predictions": [
+    "P35-19 (Desk 48, due 2027-03-31): Bitcoin closes below 40,000 dollars on any day from 1 January to 31 March 2027.",
+    "P35-20 (Desk 22, belief now 19, due 2027-04-10): Strategy Inc. holds fewer bitcoin in its first disclosure of holdings dated on or after 31 March 2027 than in its disclosure for 31 December 2026 (or the last one before that date).",
+    "P35-21 (Desk 6, due 2027-12-31): The crypto leverage line breaks in 2027: its break, as defined for FL-07, happens between 1 January and 31 December 2027."
+   ]
+  },
+  {
+   "id": "FL-01",
+   "name": "Private credit and loans to weak firms",
+   "status": "watch",
+   "rank": 3,
+   "crack": "Funds that lend directly to midsize firms grew fast and are now funded partly by banks and by small investors who can only leave a little each quarter. Defaults sit at the upper end of their short history and the weakest public bonds now pay the most in three years, while market contacts worry about it less than in the spring.",
+   "why_rank": "Desk chance of a break in 2027: 21.9 percent, 36.4 percent over the two years. No confirmed date inside the horizon yet.",
+   "pipes": [
+    {
+     "who": "Private credit funds",
+     "stretch": "1,504 billion dollars of loans, up 13.8 percent in the year to mid 2026. Loan defaults at the upper end of their short history. Payment in kind use stays high",
+     "source": "FL5-R14"
+    },
+    {
+     "who": "Banks",
+     "stretch": "Loans to nonbank lenders 2,138 billion dollars in November 2026, up 19 percent from 1,794 billion a year earlier. Credit lines to other financial firms above 2.8 trillion, a quarter of them to private equity, business development companies and private credit",
+     "source": "FL5-R16, FL5-R14"
+    },
+    {
+     "who": "Small investors in nontraded business development companies",
+     "stretch": "Redemption requests stayed high through the third quarter. Funds limit how much can leave each quarter. Net flows negative as new money slowed",
+     "source": "FL5-R14"
+    },
+    {
+     "who": "Weak public borrowers",
+     "stretch": "The spread on the lowest rated bonds rose from 8.85 points at the end of 2025 to 13.35 on 29 December 2026 (high 14.17 on 25 November)",
+     "source": "FL5-R26"
+    }
+   ],
+   "clock": [
+    {
+     "date": "2027-03-31",
+     "kind": "redemption",
+     "what": "Quarter end: the next redemption window at nontraded business development companies. Structure known, no fund-level record read",
+     "confirmed": false,
+     "source": "FL5-R14"
+    },
+    {
+     "date": "2027-05-15",
+     "kind": "data",
+     "what": "About here: the Fed's next stability report with private credit default data. Month by habit, date not announced",
+     "confirmed": false,
+     "source": "FL5-R04"
+    }
+   ],
+   "other_side": {
+    "paid_to_look_away": [
+     "Fund managers paid on assets and on their own valuations",
+     "Firms that rate private loans for a fee"
+    ],
+    "takes_loss": [
+     "Investors in nontraded funds, many of them individuals",
+     "Insurers and pension funds",
+     "Banks through their loans and credit lines to the funds"
+    ],
+    "backstop": [
+     "No lender of last resort for the funds",
+     "Quarterly redemption limits, which slow a run but trap money",
+     "Banks can cut credit lines, which can make things worse"
+    ]
+   },
+   "gauges": [
+    {
+     "id": "FL5-R26",
+     "use": "raw",
+     "reading": "Lowest rated bond spread 13.35, 96th percentile of the three years shown"
+    },
+    {
+     "id": "P-JUNK",
+     "use": "raw",
+     "reading": "High yield spread 3.51, up from 2.63 at the end of August 2026"
+    },
+    {
+     "id": "P-CREDIT",
+     "use": "raw",
+     "reading": "Baa spread 1.57, 11th percentile since 1986. Calm for better firms"
+    }
+   ],
+   "price_check": [
+    {
+     "what": "Spread on the lowest rated US bonds (ICE BofA CCC and lower)",
+     "market_says": "13.35 points on 29 December 2026, near the three-year high of 14.17",
+     "source": "FL5-R26"
+    },
+    {
+     "what": "Prediction markets on private credit",
+     "market_says": "None open (Polymarket search found none)",
+     "source": "FL5-R28"
+    },
+    {
+     "what": "Listed business development company prices",
+     "market_says": "Not read. The price site was cut off (BLK-046)",
+     "source": "FL5-R34"
+    },
+    {
+     "what": "Large funds' own tender results, Q4 2026",
+     "market_says": "Not a market: BCRED about 9 percent asked, OCIC 16.8 percent in Q3, Ares Strategic Income 11.9 percent with 42.1 percent of each request paid",
+     "source": "R35A-03, R35A-04, R35A-11"
+    }
+   ],
+   "consensus": {
+    "official_words": [
+     {
+      "who": "Federal Reserve Board, Financial Stability Report (13 November 2026)",
+      "says": "In private credit markets the loan default rate increased, reaching the upper end of its short historical distribution. Fewer market contacts cited private credit than in the spring",
+      "source": "FL5-R14"
+     }
+    ],
+    "heat": "fading. Private credit fell from fourth to ninth among the risks market contacts cite, while defaults rose. The case file's relief-rally rule applies",
+    "dissent": {
+     "mapped": 1,
+     "early_callers": 0,
+     "ids": [
+      "EX-021"
+     ],
+     "record": {
+      "hit": 0,
+      "false alarm": 0,
+      "open": 0,
+      "no record": 1
+     },
+     "fresh_views": 0,
+     "note": "One mapped view on private markets, more than a year old and without a record of calls"
+    }
+   },
+   "evidence_for": [
+    "Defaults are at the upper end of their short history and payment in kind is high (FL5-R14)",
+    "The weakest public bonds repriced sharply in the autumn (FL5-R26)",
+    "Bank lending to nonbank lenders grew 19 percent in a year (FL5-R16)",
+    "Attention is fading while stress rises (FL5-R14)",
+    "The CCC spread rose 4.50 points in 2026 to 13.35 (R35A-10)",
+    "Three large funds prorated in Q4 2026 (R35A-03, R35A-04, R35A-11)"
+   ],
+   "evidence_against": [
+    "Loans sit in closed or gated funds, so forced selling is limited",
+    "Redemption requests trended lower through the third quarter (FL5-R14)",
+    "Better rated credit is calm (P-CREDIT)",
+    "Private credit is about 6 percent of nonfinancial business debt (FL5-R14)",
+    "Payouts are capped at 5 percent by design and no large fund has stopped them (R35A-07)"
+   ],
+   "wrong_if": "The lowest rated bond spread falls below 10 points and nontraded fund flows turn positive by mid 2027, with private credit defaults back near their median.",
+   "tripwires": [
+    {
+     "indicator": "Spread on the lowest rated US bonds",
+     "now": "13.35 points (29 December)",
+     "trigger": "15 or more (P35-01), 18 is a break",
+     "starts": "Standard run"
+    },
+    {
+     "indicator": "Q1 2027 tender results of the large funds",
+     "now": "three prorated in Q4 2026",
+     "trigger": "a fund of 5 billion dollars or more stops payouts, lists below value or cuts value 10 percent",
+     "starts": "Full round"
+    }
+   ],
+   "gaps": [
+    "Fund-level tender results come from news. The filings sit on a service that asks automated clients for contact details, so the browsing chat reads them (browse list)",
+    "Listed BDC share prices (BLK-046)",
+    "A monthly default rate for private credit loans"
+   ],
+   "odds": {
+    "blind": [
+     6,
+     6,
+     5,
+     5,
+     4,
+     4,
+     4,
+     4
+    ],
+    "desk": [
+     7,
+     6,
+     6,
+     5,
+     5,
+     5,
+     5,
+     5
+    ]
+   },
+   "predictions": [
+    "P35-01 (Desk 35, due 2027-06-30): The ICE BofA CCC and lower US high yield option-adjusted spread closes at 15.00 percentage points or more on any day from 4 January to 30 June 2027.",
+    "P35-02 (Desk 94, belief now 96, due 2027-05-15): Any nontraded business development company or private credit interval or tender offer fund with net assets of 5 billion dollars and up pays out less than investors asked for (proration), or suspends its offer, in a repurchase offer that expires between 1 January and 31 March 2027.",
+    "P35-03 (Desk 22, due 2027-12-31): The private credit line breaks in 2027: its break, as defined for FL-01, happens between 1 January and 31 December 2027."
+   ]
+  },
+  {
+   "id": "FL-03",
+   "name": "Japan rates and the yen",
+   "status": "listed",
+   "rank": 1,
+   "crack": "Japan is raising rates from near zero while its 30-year yield sits close to a record and the yen is near its weakest level of the year. Investors who borrowed cheap yen to buy assets elsewhere appear not to have unwound (a provisional Desk reading). A faster rate rise or a sudden yen jump could force that money home at once, as in August 2024.",
+   "why_rank": "Desk chance of a break in 2027: 26.8 percent, 44.1 percent over the two years. A confirmed date inside the horizon.",
+   "pipes": [
+    {
+     "who": "Japanese government bond holders",
+     "stretch": "30-year yield 4.03 percent on 25 December 2026, against a record 4.17 on 6 October 2026 and 3.34 a year earlier. 10-year 2.77 percent, against 3.11 on 7 October, the highest since 1996. The central bank holds about half of the bonds (secondary source)",
+     "source": "FL5-R05, FL5-R17, R9A-21"
+    },
+    {
+     "who": "Yen carry traders",
+     "stretch": "161.83 yen per dollar on 24 December 2026, close to the year's high of 163.86 on 29 July. The Desk's provisional reading is that the carry trade was not unwound after the December rate rise",
+     "source": "FL5-R06, R26B-26"
+    },
+    {
+     "who": "Bank of Japan",
+     "stretch": "Policy rate raised to about 1.5 percent on 18 December 2026 by 7 votes to 2",
+     "source": "R33B-15"
+    }
+   ],
+   "clock": [
+    {
+     "date": "2027-01-22",
+     "kind": "policy",
+     "what": "Bank of Japan decision (meeting 21 and 22 January), with an outlook report",
+     "confirmed": true,
+     "source": "FL5-R07"
+    },
+    {
+     "date": "2027-03-18",
+     "kind": "policy",
+     "what": "Bank of Japan decision (meeting 17 and 18 March)",
+     "confirmed": true,
+     "source": "FL5-R07"
+    },
+    {
+     "date": "2027-03-31",
+     "kind": "data",
+     "what": "Japan's fiscal year ends, a time when firms and insurers move money home. By the calendar, not by a record",
+     "confirmed": false,
+     "source": "FL5-R07"
+    },
+    {
+     "date": "2027-04-28",
+     "kind": "policy",
+     "what": "Bank of Japan decision (meeting 27 and 28 April), with an outlook report",
+     "confirmed": true,
+     "source": "FL5-R07"
+    }
+   ],
+   "other_side": {
+    "paid_to_look_away": [
+     "Carry traders who earn the gap between yen rates and rates elsewhere",
+     "Japanese insurers and pension funds that earn more on foreign bonds"
+    ],
+    "takes_loss": [
+     "Holders of long Japanese bonds, including banks and insurers",
+     "Carry traders and the markets they sell into during an unwind"
+    ],
+    "backstop": [
+     "The Bank of Japan, which can slow its bond sales or buy bonds",
+     "The finance ministry's yen intervention",
+     "US help, as in the July 2026 yen purchase",
+     "Standing dollar swap lines between six central banks"
+    ]
+   },
+   "gauges": [
+    {
+     "id": "FL5-R17",
+     "use": "raw",
+     "reading": "30-year yield near its series high (the series starts in 1999)"
+    },
+    {
+     "id": "FL5-R06",
+     "use": "raw",
+     "reading": "Yen near its weakest level of 2026"
+    }
+   ],
+   "price_check": [
+    {
+     "what": "Polymarket: Bank of Japan decisions",
+     "market_says": "January 2027 no change 96.5 percent. March 2027 a 0.25 point rise 72.5 percent. April no change 65.5 percent",
+     "source": "FL5-R21"
+    },
+    {
+     "what": "Polymarket: Japan recession in 2026",
+     "market_says": "15.5 percent, thin (about 4,500 dollars traded)",
+     "source": "FL5-R23"
+    },
+    {
+     "what": "Polymarket: the US announces a yen intervention by 31 December 2026",
+     "market_says": "23, with a bid of 1 and an ask of 45 and 303 dollars traded: too thin to read",
+     "source": "FL7-R26"
+    }
+   ],
+   "consensus": {
+    "official_words": [
+     {
+      "who": "Bank of Japan (18 December 2026)",
+      "says": "Raised the policy rate to about 1.5 percent by 7 votes to 2",
+      "source": "R33B-15"
+     }
+    ],
+    "heat": "quiet. Japan is not on the Fed survey's list of most cited risks, and no mapped expert has a current view on it",
+    "dissent": {
+     "mapped": 0,
+     "early_callers": 0,
+     "ids": [],
+     "record": {},
+     "fresh_views": 0,
+     "note": "No mapped expert has a dated view on this line. The map was built for methods, so silence is not agreement"
+    }
+   },
+   "evidence_for": [
+    "Long yields are near records while the policy rate is still rising (FL5-R17, R33B-15)",
+    "The yen is weak, which keeps the carry trade large and the intervention risk high (FL5-R06)",
+    "The market expects another rise in March (FL5-R21)",
+    "Japan bought yen in 5 of the last 10 half-years (R35C-03)",
+    "The 30-year yield is 4.032, near its 4.168 record (R35C-05)"
+   ],
+   "evidence_against": [
+    "Yields fell from their October highs (FL5-R17)",
+    "The rate rises are slow and announced, and Japan holds large foreign reserves",
+    "The US Treasury's currency fund bought 500 million dollars of yen on 31 July 2026, so a backstop exists (L1-08)",
+    "No yen buying since 3 August (R35C-02)",
+    "The 30-year yield fell 0.095 in the 62 days to 30 November (R35C-13)",
+    "The December 30-year auction drew solid demand (R35C-09)"
+   ],
+   "wrong_if": "The 30-year yield falls back below 3.5 percent and the yen trades between 145 and 160 per dollar through 2027 with no intervention.",
+   "tripwires": [
+    {
+     "indicator": "30-year Japanese government bond yield",
+     "now": "4.032 (25 December)",
+     "trigger": "above 4.30 (P35-07)",
+     "starts": "Standard run"
+    },
+    {
+     "indicator": "Yen per dollar",
+     "now": "161.83 (24 December), July high 163.86",
+     "trigger": "a new high above 164 or a 5 percent yen rise in a week",
+     "starts": "Standard run"
+    }
+   ],
+   "gaps": [
+    "Weekly flows of Japanese money into and out of foreign bonds",
+    "Futures positions in yen",
+    "A price for a 7 percent yen jump: currency option prices are not public"
+   ],
+   "odds": {
+    "blind": [
+     8,
+     8,
+     7,
+     7,
+     7,
+     6,
+     7,
+     6
+    ],
+    "desk": [
+     8,
+     8,
+     7,
+     7,
+     7,
+     6,
+     7,
+     6
+    ]
+   },
+   "predictions": [
+    "P35-07 (Desk 36, due 2027-03-31): The 30-year Japanese government bond yield closes above 4.30 percent on any business day from 4 January to 31 March 2027.",
+    "P35-08 (Desk 56, due 2027-07-31): Japan's Ministry of Finance buys yen in the currency market (yen-buying intervention) on any day from 1 January to 30 June 2027.",
+    "P35-09 (Desk 27, due 2027-12-31): The Japan rates and yen line breaks in 2027: its break, as defined for FL-03, happens between 1 January and 31 December 2027."
+   ]
+  },
+  {
+   "id": "FL-06",
+   "name": "The money behind the AI build-out",
+   "status": "watch",
+   "rank": 2,
+   "crack": "Data centers are being paid for more and more with debt, much of it through special companies that keep it off the builders' books. If the revenue from AI services comes in below plan, the weakest borrowers (GPU cloud firms and project companies) can fail, and the losses land on bond funds, insurers and private credit funds.",
+   "why_rank": "Desk chance of a break in 2027: 26.8 percent, 42.8 percent over the two years. No confirmed date inside the horizon yet.",
+   "pipes": [
+    {
+     "who": "Large technology firms and data center builders",
+     "stretch": "Debt raised for advanced computing in 2026 passed 680 billion dollars by October, five times the 130 billion of all of 2023, and about 31 percent of investment grade issuance by nonfinancial firms. More than 1.1 trillion of public debt outstanding",
+     "source": "FL5-R14"
+    },
+    {
+     "who": "Project companies and their lenders",
+     "stretch": "One campus was funded with about 27.3 billion dollars of notes from a special company 80 percent owned by an outside fund. GPU-backed debt reached 48.4 billion in 2026",
+     "source": "L3-24, L3-23"
+    },
+    {
+     "who": "Banks",
+     "stretch": "The largest US bank holding companies have close to 1 trillion dollars of exposure to technology firms, data center builders, project companies, private credit vehicles and utilities",
+     "source": "FL5-R14"
+    },
+    {
+     "who": "Spenders",
+     "stretch": "The four largest cloud firms guided about 700 to 725 billion dollars of 2026 capital spending, about 77 percent above 2025",
+     "source": "L3-22"
+    }
+   ],
+   "clock": [
+    {
+     "date": "2027-02-15",
+     "kind": "earnings",
+     "what": "About here: the large cloud firms report the fourth quarter and give 2027 spending plans. Dates not read from a record",
+     "confirmed": false,
+     "source": "L3-22"
+    },
+    {
+     "date": "2027-06-30",
+     "kind": "data",
+     "what": "About here: the Fed's stress test results, which cover the largest banks' close to 1 trillion dollars of exposure to technology and data center borrowers. Month by habit, date not announced",
+     "confirmed": false,
+     "source": "FL5-R14"
+    },
+    {
+     "date": "2027-12-31",
+     "kind": "maturity",
+     "what": "CoreWeave's 2027 debt payments of about 11 billion dollars, by a secondary reading of its September filing",
+     "confirmed": false,
+     "source": "R35F-05"
+    }
+   ],
+   "other_side": {
+    "paid_to_look_away": [
+     "Chip and cloud firms whose sales depend on the build-out",
+     "Banks and funds that earn fees on project debt"
+    ],
+    "takes_loss": [
+     "Holders of the riskier slices of project debt: high yield funds, life insurers, business development companies",
+     "Lenders to GPU cloud firms",
+     "Shareholders"
+    ],
+    "backstop": [
+     "The largest technology firms' own cash, which may absorb losses (Fed view)",
+     "No public backstop"
+    ]
+   },
+   "gauges": [
+    {
+     "id": "FL5-R25",
+     "use": "raw",
+     "reading": "Nasdaq 9.7 percent below its 6 October 2026 high"
+    },
+    {
+     "id": "MM-263",
+     "use": "in use",
+     "reading": "Recession odds 16 percent. A demand shock from AI would show up here later, not first"
+    }
+   ],
+   "price_check": [
+    {
+     "what": "Polymarket: default before 2028",
+     "market_says": "CoreWeave 18.5 percent, Lambda 17.5, Nebius 12.5, Crusoe 12.5, Nscale 28.5. OpenAI 8.5, Anthropic 5.5",
+     "source": "FL5-R22"
+    },
+    {
+     "what": "Polymarket: credit rating cut before 2028",
+     "market_says": "Oracle 71.5 percent (51.5 by 30 June 2027), Meta 37.5, CoreWeave 45",
+     "source": "FL5-R22"
+    },
+    {
+     "what": "Polymarket: Indiana data center moratorium by the end of 2027",
+     "market_says": "19.5 percent",
+     "source": "FL5-R22"
+    },
+    {
+     "what": "Polymarket: the floor in the AI default market",
+     "market_says": "Microsoft 3.65, Meta 3.7, Alphabet and NVIDIA 4.5. A floor of about 4 to 5 points, so CoreWeave's 18.5 is near 14 net of it",
+     "source": "R35F-08"
+    },
+    {
+     "what": "Polymarket: CoreWeave bankruptcy by 31 December 2027",
+     "market_says": "14 (bid 13, ask 15, about 173,000 dollars traded)",
+     "source": "R35F-02"
+    }
+   ],
+   "consensus": {
+    "official_words": [
+     {
+      "who": "Federal Reserve Bank of New York survey of 23 market contacts, in the Fed's report (13 November 2026)",
+      "says": "AI was the most cited risk: high equity prices, complex AI financing and debt for the build-out that could make losses bigger",
+      "source": "FL5-R14"
+     }
+    ],
+    "heat": "crowded. The most cited risk among market contacts, and seven mapped early callers warn of a bubble. A crowded fear is not proof of safety, but it is rarely the surprise",
+    "dissent": {
+     "mapped": 7,
+     "early_callers": 7,
+     "ids": [
+      "EX-016",
+      "EX-037",
+      "EX-042",
+      "EX-051",
+      "EX-092",
+      "EX-099",
+      "EX-112"
+     ],
+     "record": {
+      "hit": 11,
+      "partly": 2,
+      "false alarm": 3,
+      "open": 7
+     },
+     "fresh_views": 3,
+     "note": "Three views are from the past year. Four are older. Each expert's open call is the current warning"
+    }
+   },
+   "evidence_for": [
+    "Debt for the build-out grew fivefold in three years (FL5-R14)",
+    "Markets price real default odds for GPU cloud firms (FL5-R22)",
+    "One large database firm is rated just above junk, and the market expects a cut (R20C-18, FL5-R22)",
+    "Political risk to data centers is priced (FL5-R22, R9B-15)",
+    "The Nasdaq fell 18.1 percent from its high by 20 November (R35F-01)",
+    "CoreWeave's 2027 payments are about 11 billion dollars (R35F-05)",
+    "Default markets on AI computing borrowers sit at 12.5 to 28.5 (R35F-03)",
+    "S&P cut NVIDIA to AA- on 22 December and named its support for partners as a path to a further cut, which links the chip seller to the borrowers (R35F-09, R35F-10)"
+   ],
+   "evidence_against": [
+    "Most of the debt sits with highly rated firms that have large cash flows (FL5-R14)",
+    "The Nasdaq is less than 10 percent below its high (FL5-R25)",
+    "The risk is so widely watched that lenders have had time to protect themselves",
+    "CoreWeave borrowed 4.3 billion dollars at investment grade in December (R35F-04)",
+    "The default markets carry a floor of about 4 to 5 points (R35F-08)",
+    "NVIDIA will rent CoreWeave's unused capacity up to 6.3 billion dollars, and its maximum guarantees reached 118 billion in October (R35F-10)"
+   ],
+   "wrong_if": "AI borrowers refinance through 2027 without rating cuts to junk, no GPU cloud firm defaults, and the Nasdaq never falls more than 15 percent below its October 2026 high.",
+   "tripwires": [
+    {
+     "indicator": "Nasdaq Composite below its 6 October 2026 high",
+     "now": "24,936.33, 9.7 percent below",
+     "trigger": "22,079.91 or lower, 20 percent (P35-16)",
+     "starts": "Standard run"
+    },
+    {
+     "indicator": "Polymarket odds that CoreWeave defaults before 2028",
+     "now": "18.5",
+     "trigger": "above 35",
+     "starts": "Full round"
+    }
+   ],
+   "gaps": [
+    "Which AI computing borrowers owe 5 billion dollars or more (needed to price leg b)",
+    "CoreWeave's payments by facility, from its quarterly filing (browse list)",
+    "GPU rental prices over time"
+   ],
+   "odds": {
+    "blind": [
+     8,
+     8,
+     7,
+     7,
+     6,
+     6,
+     6,
+     6
+    ],
+    "desk": [
+     8,
+     8,
+     7,
+     7,
+     6,
+     6,
+     6,
+     6
+    ]
+   },
+   "predictions": [
+    "P35-16 (Desk 40, due 2027-06-30): The Nasdaq Composite closes at 22,079.91 or lower (20 percent below its record close of 27,599.89 on 6 October 2026) on any day from 4 January to 30 June 2027.",
+    "P35-17 (Desk 13, due 2027-12-31): CoreWeave files for bankruptcy, or misses a payment of interest or principal on its bonds or loans beyond the grace period, between 1 January and 31 December 2027.",
+    "P35-18 (Desk 27, due 2027-12-31): The AI build-out line breaks in 2027: its break, as defined for FL-06, happens between 1 January and 31 December 2027."
+   ]
+  },
+  {
+   "id": "FL-05",
+   "name": "Commercial property debts coming due",
+   "status": "watch",
+   "rank": 5,
+   "crack": "Office and other commercial property loans written when rates were low must be refinanced at higher rates. If values have fallen, owners cannot refinance and banks with a lot of these loans take losses.",
+   "why_rank": "Desk chance of a break in 2027: 8.7 percent, 15.8 percent over the two years. No confirmed date inside the horizon yet.",
+   "pipes": [
+    {
+     "who": "Banks",
+     "stretch": "Loans on nonfarm, nonresidential property 1,933 billion dollars in November 2026, up 4.4 percent in a year. Multifamily 647 billion. Construction 464 billion",
+     "source": "FL5-R16"
+    },
+    {
+     "who": "Banks",
+     "stretch": "Delinquency on commercial property loans 1.48 percent in the third quarter of 2026, against a three-year low of 1.16 and a low of 0.63 in 2022",
+     "source": "P-CRE"
+    },
+    {
+     "who": "Property owners",
+     "stretch": "Real commercial property prices down 1.3 percent in the year to June 2026. Refinancing risk still salient in the Fed's view",
+     "source": "FL5-R14"
+    }
+   ],
+   "clock": [
+    {
+     "date": "2027-04-15",
+     "kind": "data",
+     "what": "Trepp's report for March 2027, which settles P35-14",
+     "confirmed": false,
+     "source": "R35E-04"
+    },
+    {
+     "date": "2027-12-31",
+     "kind": "maturity",
+     "what": "Loans maturing during 2027. Totals not read from a record",
+     "confirmed": false,
+     "source": "FL5-R14"
+    }
+   ],
+   "other_side": {
+    "paid_to_look_away": [
+     "Lenders who extend loans rather than book a loss",
+     "Appraisers paid by the deal"
+    ],
+    "takes_loss": [
+     "Regional banks with large property books",
+     "Holders of commercial mortgage bonds",
+     "Property fund investors"
+    ],
+    "backstop": [
+     "Deposit insurance",
+     "The Fed's discount window",
+     "Loan changes that buy time"
+    ]
+   },
+   "gauges": [
+    {
+     "id": "P-CRE",
+     "use": "raw",
+     "reading": "Bank delinquency 1.48 percent, low"
+    }
+   ],
+   "price_check": [
+    {
+     "what": "Markets on commercial property",
+     "market_says": "No open prediction market found, and the property bond index is not free",
+     "source": "FL5-R28"
+    },
+    {
+     "what": "Polymarket: a US bank failure of any size by 31 January 2027",
+     "market_says": "32 (bid 31, ask 33), against failures in 6 of 12 months of 2026 and 10 of 36 months from 2024 to 2026",
+     "source": "R35E-07, FL7-R38"
+    }
+   ],
+   "consensus": {
+    "official_words": [
+     {
+      "who": "Federal Reserve Board, Financial Stability Report (13 November 2026)",
+      "says": "Commercial property prices changed little, though refinancing risks in that sector remained salient",
+      "source": "FL5-R14"
+     }
+    ],
+    "heat": "quiet. Not on the Fed survey's list of most cited risks",
+    "dissent": {
+     "mapped": 0,
+     "early_callers": 0,
+     "ids": [],
+     "record": {},
+     "fresh_views": 0,
+     "note": "No mapped expert has a dated view on this line"
+    }
+   },
+   "evidence_for": [
+    "Loans written at low rates must refinance at higher rates",
+    "Real prices are still falling slowly (FL5-R14)",
+    "Seven US banks failed in 2026 (R35E-01)"
+   ],
+   "evidence_against": [
+    "Bank delinquency is low (P-CRE)",
+    "The Fed calls real prices fairly stable since its spring report (FL5-R14)",
+    "Banks still grow these loans (FL5-R16)",
+    "The problem has been known since 2023, so losses have been spread over time",
+    "No failure of 10 billion dollars or more since May 2023 (R35E-02)",
+    "Bank property delinquency fell three quarters running to 1.48 (R35E-09)",
+    "Office delinquency fell to 11.87 in November (R35E-04)"
+   ],
+   "wrong_if": "Bank delinquency on commercial property stays below 2 percent through 2027 and maturing loans refinance without large losses.",
+   "tripwires": [
+    {
+     "indicator": "Trepp office delinquency in commercial mortgage bonds",
+     "now": "11.87 (November, search result)",
+     "trigger": "12.00 or more in March (P35-14)",
+     "starts": "Quick run"
+    },
+    {
+     "indicator": "A US bank of 10 billion dollars or more fails",
+     "now": "none since May 2023",
+     "trigger": "the FDIC list",
+     "starts": "Full round"
+    }
+   ],
+   "gaps": [
+    "Trepp's own monthly report (the trade site refused the Desk, FL7-R45)",
+    "The 2027 maturity totals (browse list)"
+   ],
+   "odds": {
+    "blind": [
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "desk": [
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   "predictions": [
+    "P35-13 (Desk 6, belief now 9, due 2027-06-15): The delinquency rate on US commercial real estate loans excluding farmland at all commercial banks is 1.60 percent or more for the first quarter of 2027.",
+    "P35-14 (Desk 43, due 2027-04-15): Trepp's delinquency rate for office loans in US commercial mortgage bonds (CMBS) is 12.00 percent or more for March 2027.",
+    "P35-15 (Desk 9, due 2027-12-31): The commercial property line breaks in 2027: its break, as defined for FL-05, happens between 1 January and 31 December 2027 (for part a, any first release published in 2027)."
+   ]
+  },
+  {
+   "id": "FL-04",
+   "name": "China property and local government debt",
+   "status": "watch",
+   "rank": 4,
+   "crack": "The crack to test: whether weak home prices and very large local government funding debts in China break before the central government finishes moving the hidden debt onto its own books. The swap buys time but moves the debt onto the state.",
+   "why_rank": "Desk chance of a break in 2027: 11.5 percent, 21.6 percent over the two years. No confirmed date inside the horizon yet.",
+   "pipes": [
+    {
+     "who": "Local government funding companies",
+     "stretch": "About 56.7 trillion yuan of debt in 2022 (IMF staff estimate)",
+     "source": "R17B-52"
+    },
+    {
+     "who": "Central and local governments",
+     "stretch": "A swap plan from November 2024: 6 trillion yuan more local debt room to replace hidden debt, plus 0.8 trillion a year for five years",
+     "source": "R33C-20"
+    }
+   ],
+   "clock": [
+    {
+     "date": "2027-03-05",
+     "kind": "policy",
+     "what": "About here: China's annual parliament sets the year's local debt quotas. Date by habit, not by a record",
+     "confirmed": false,
+     "source": "R33C-20"
+    },
+    {
+     "date": "2027-06-30",
+     "kind": "deadline",
+     "what": "Deadline for financing vehicles to leave the financing platform list, by news reports of a 2024 central bank notice that is not public",
+     "confirmed": false,
+     "source": "R35D-07"
+    },
+    {
+     "date": "2028-12-31",
+     "kind": "deadline",
+     "what": "The yearly swap amounts run to about the end of 2028 by the Desk card's count",
+     "confirmed": false,
+     "source": "R33C-20"
+    }
+   ],
+   "other_side": {
+    "paid_to_look_away": [
+     "Local officials judged on growth",
+     "Banks that roll over local loans"
+    ],
+    "takes_loss": [
+     "Households who paid for unfinished homes",
+     "Banks and bondholders",
+     "Suppliers to developers"
+    ],
+    "backstop": [
+     "The central government and the state banks",
+     "The central bank"
+    ]
+   },
+   "gauges": [],
+   "price_check": [
+    {
+     "what": "Polymarket: China's growth in the fourth quarter of 2026",
+     "market_says": "4.3 to 4.6 percent: 63 percent. Not a property price",
+     "source": "FL5-R32"
+    }
+   ],
+   "consensus": {
+    "official_words": [],
+    "heat": "quiet. Not on the Fed survey's list, and no mapped expert has a current view on it",
+    "dissent": {
+     "mapped": 0,
+     "early_callers": 0,
+     "ids": [],
+     "record": {},
+     "fresh_views": 0,
+     "note": "No mapped expert has a dated view on this line"
+    }
+   },
+   "evidence_for": [
+    "Debts are very large (R17B-52)",
+    "The swap plan admits hidden debt (R33C-20)",
+    "New-home prices fell in 49 of 70 cities three months running (R35D-01)",
+    "A large city group asked banks to extend loans (R35D-09)"
+   ],
+   "evidence_against": [
+    "The state owns the main lenders and can spread losses over years",
+    "The hidden part is shrinking by China's own count (R33C-25)",
+    "Financing vehicle bonds shrank by 514.8 billion yuan in 2026 (R35D-08)",
+    "Yearly price falls narrowed in October (R35D-04)"
+   ],
+   "wrong_if": "China's official home prices stop falling and local funding company bond spreads stay calm through 2027.",
+   "tripwires": [
+    {
+     "indicator": "Cities with falling new-home prices",
+     "now": "49 of 70 (November)",
+     "trigger": "50 or more (P35-10)",
+     "starts": "Quick run"
+    },
+    {
+     "indicator": "A financing vehicle misses a payment on a public bond",
+     "now": "none found",
+     "trigger": "an exchange, clearing house, rating firm or issuer report",
+     "starts": "Full round"
+    }
+   ],
+   "gaps": [
+    "The 2024 notice itself is not public",
+    "Bond spreads of financing vehicles and developer maturities",
+    "The BIS credit gap for China (browse list)"
+   ],
+   "odds": {
+    "blind": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "desk": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   "predictions": [
+    "P35-10 (Desk 45, due 2027-02-28): In China's official data for January 2027, new home prices fall from the month before in 50 or more of the 70 large and midsize cities.",
+    "P35-11 (Desk 40, due 2027-03-31): China's 2027 government work report sets the quota of new special local government bonds above 4.4 trillion yuan.",
+    "P35-12 (Desk 12, due 2027-12-31): The China property and local government debt line breaks in 2027: its break, as defined for FL-04, happens between 1 January and 31 December 2027."
+   ]
+  }
+ ],
+ "dissent_radar": {
+  "private_file": "engine/experts/FL_DISSENT_2026-12-30.md",
+  "mapped_with_view": 21,
+  "on_these_lines": 12,
+  "coverage_note": "The private expert map holds 137 experts. 21 have a dated current view, and 12 of those bear on these seven lines. None has a current view on Japan, China property or commercial property. The map was built to find methods, not current views, so a silent line is unread, not agreed. Names and quotes stay in the private file (D-FL-02)."
+ },
+ "sp_trial": "Each blind estimator also guessed the others' average (MM-292, logged only). On the 21 predictions the actual mean beat the guess by at most 3.3 points. The lean was up on 6, down on 12 and none on 3. No number moved. The lean is scored when the items resolve.",
+ "blocked": [
+  "BLK-046 (share price site cut off)",
+  "BLK-043 (four pages still busy on a single retry)",
+  "FL7-R44 (Strategy purchase page, 403)",
+  "FL7-R46 (SEC clearing page, 403)",
+  "FL7-R45 (trade report on property loans, 403)"
+ ],
+ "records": [
+  {
+   "id": "FL5-R01",
+   "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/debt_subject_to_limit?sort=-record_date&page[size]=40",
+   "fetched": "2026-12-30T15:04:02Z",
+   "http": 200,
+   "what": "Daily Treasury Statement, debt subject to the limit, latest days",
+   "sha256": "411cc7e875f4973c570664820fa680d55ed683a540d628e911a5842090e68f11",
+   "bytes": 21843
+  },
+  {
+   "id": "FL5-R02",
+   "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/debt/mspd/mspd_table_3_market?filter=record_date:eq:2026-11-30&page[size]=10000",
+   "fetched": "2026-12-30T15:04:04Z",
+   "http": 200,
+   "what": "Monthly Statement of the Public Debt, table 3, every marketable security outstanding at the end of November 2026",
+   "sha256": "8ff7a4717ee3550a3055e65578ed511fd62e261390e6d28842f6b627f9367b8f",
+   "bytes": 599021
+  },
+  {
+   "id": "FL5-R03",
+   "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=10&order=newest&conditions[agencies][]=securities-and-exchange-commission&conditions[term]=Treasury%20clearing%20compliance%20date",
+   "fetched": "2026-12-30T15:04:06Z",
+   "http": 200,
+   "what": "Federal Register search: SEC documents on Treasury clearing compliance dates",
+   "sha256": "22a9814d5d4ee813b20e2a06a33ed9d8c5578a11198054e225d151666f6f18b3",
+   "bytes": 20340
+  },
+  {
+   "id": "FL5-R04",
+   "url": "https://www.federalreserve.gov/publications/financial-stability-report.htm",
+   "fetched": "2026-12-30T15:04:07Z",
+   "http": 200,
+   "what": "Federal Reserve Financial Stability Report, index page",
+   "sha256": "3e94bf53cda9bf7f64f26acacd10a81fc411a16809d929ae970626640fa4d403",
+   "bytes": 84909
+  },
+  {
+   "id": "FL5-R05",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
+   "fetched": "2026-12-30T15:04:09Z",
+   "http": 200,
+   "what": "Japan Ministry of Finance, JGB yields, current month",
+   "sha256": "166877f5c89305d085ebe8c013376e86904088c85938d2165d8544e84308a965",
+   "bytes": 2146
+  },
+  {
+   "id": "FL5-R06",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS",
+   "fetched": "2026-12-30T15:04:11Z",
+   "http": 200,
+   "what": "Yen per US dollar, noon buying rate in New York (daily)",
+   "sha256": "effc335a691b7a37747ebe8f900a31539f977f1a8e75cd89921aad59b04c2461",
+   "bytes": 257945
+  },
+  {
+   "id": "FL5-R07",
+   "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+   "fetched": "2026-12-30T15:04:13Z",
+   "http": 200,
+   "what": "Bank of Japan, monetary policy meeting schedule",
+   "sha256": "0429a3c350cb2026afae2c5012cd3aca7e74f8326af20a37a5ad1eea4dfdc999",
+   "bytes": 42647
+  },
+  {
+   "id": "FL5-R08",
+   "url": "https://stablecoins.llama.fi/stablecoins?includePrices=false",
+   "fetched": "2026-12-30T15:04:15Z",
+   "http": 200,
+   "what": "DefiLlama, stablecoins in circulation",
+   "sha256": "b7c3d936734f61a8d37a2fe36e5067a72f3e06ed6e9db86d583c5e6d53387a52",
+   "bytes": 616797
+  },
+  {
+   "id": "FL5-R09",
+   "url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json?$where=market_and_exchange_names%20like%20%27%25TREASURY%25%27&$order=report_date_as_yyyy_mm_dd%20DESC&$limit=60",
+   "fetched": "2026-12-30T15:04:17Z",
+   "http": 200,
+   "what": "CFTC Traders in Financial Futures, Treasury futures, latest weeks",
+   "sha256": "dab973f4329c92c8e95a0cec4c4d45a00d7632f9d6b44b7d327d0b68101a8d2a",
+   "bytes": 193809,
+   "note": "Superseded by FL5-R12. The old contract names stopped in February 2022, so this pull returned only old weeks"
+  },
+  {
+   "id": "FL5-R10",
+   "url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json?$where=market_and_exchange_names%20like%20%27%25BITCOIN%25%27&$order=report_date_as_yyyy_mm_dd%20DESC&$limit=12",
+   "fetched": "2026-12-30T15:04:20Z",
+   "http": 200,
+   "what": "CFTC Traders in Financial Futures, bitcoin futures, latest weeks",
+   "sha256": "3d862cf3609d1fc00f3a1139439a3214629fe0693db29bee01d9bf54c38661fd",
+   "bytes": 37354
+  },
+  {
+   "id": "FL5-R11",
+   "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/debt_subject_to_limit?filter=record_date:gte:2025-06-01&sort=record_date&page[size]=10000",
+   "fetched": "2026-12-30T15:08:33Z",
+   "http": 200,
+   "what": "Daily Treasury Statement, debt subject to the limit, June 2025 to now",
+   "sha256": "136872887b5cc0fb25e9b4f9b78f8f28b00dc3ed746a8d0d039d69ca4ed94ded",
+   "bytes": 1374401
+  },
+  {
+   "id": "FL5-R12",
+   "url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json?$where=market_and_exchange_names%20like%20%27%25UST%20%25%27%20AND%20report_date_as_yyyy_mm_dd%3E=%272025-11-01%27&$order=report_date_as_yyyy_mm_dd%20DESC&$limit=2000",
+   "fetched": "2026-12-30T15:08:35Z",
+   "http": 200,
+   "what": "CFTC Traders in Financial Futures, Treasury futures (UST contracts), November 2025 to now",
+   "sha256": "fe57f3e65a3c62758d3e89d320651382d0d5e400ecc9801c0b93602cfd6d11b3",
+   "bytes": 1181178
+  },
+  {
+   "id": "FL5-R13",
+   "url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json?$where=market_and_exchange_names=%27BITCOIN%20-%20CHICAGO%20MERCANTILE%20EXCHANGE%27%20AND%20report_date_as_yyyy_mm_dd%3E=%272024-11-01%27&$order=report_date_as_yyyy_mm_dd%20DESC&$limit=500",
+   "fetched": "2026-12-30T15:08:38Z",
+   "http": 200,
+   "what": "CFTC Traders in Financial Futures, CME bitcoin futures, November 2024 to now",
+   "sha256": "b6d49e6f4da74bdfaf7e7ce8b03584128ad8ceec81b3a02dae6b50ed1210beb7",
+   "bytes": 345974
+  },
+  {
+   "id": "FL5-R14",
+   "url": "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
+   "fetched": "2026-12-30T15:08:40Z",
+   "http": 200,
+   "what": "Federal Reserve Financial Stability Report, November 2026",
+   "sha256": "ef1c57e559864854009dc4492e843ea75ce8b6c2c85d5a2d88df70acfba4a912",
+   "bytes": 4364069
+  },
+  {
+   "id": "FL5-R15",
+   "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=10&order=newest&conditions[term]=%22Covered%20Clearing%20Agencies%20for%20U.S.%20Treasury%20Securities%22",
+   "fetched": "2026-12-30T15:08:42Z",
+   "http": 200,
+   "what": "Federal Register search: the Treasury clearing rule and its compliance dates",
+   "sha256": "9430e04ec3a61a054a9eb04c7667092956314abeaa8a07c9aaf739f6461f5efa",
+   "bytes": 18824
+  },
+  {
+   "id": "FL5-R16",
+   "url": "https://www.federalreserve.gov/releases/h8/current/default.htm",
+   "fetched": "2026-12-30T15:08:43Z",
+   "http": 200,
+   "what": "Federal Reserve H.8, assets and liabilities of US commercial banks, current release",
+   "sha256": "0e177502676fcb6222763edc4f5bd9253bca9b4b2f04c0486b27fd35207676d0",
+   "bytes": 665091
+  },
+  {
+   "id": "FL5-R17",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/historical/jgbcme_all.csv",
+   "fetched": "2026-12-30T15:08:45Z",
+   "http": 200,
+   "what": "Japan Ministry of Finance, JGB yields, full history",
+   "sha256": "85710e5037db557a8e1a81455f477c0e07738e3b041c7dda6d7c8248eda15908",
+   "bytes": 1199564
+  },
+  {
+   "id": "FL5-R18",
+   "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXRECSSNBER&limit=200",
+   "fetched": "2026-12-30T15:08:49Z",
+   "http": 200,
+   "what": "Kalshi, US recession markets",
+   "sha256": "6325b05e39aff3ae9b4457b498c8861046e3d20bf1c5eb5058c4ebfd3ec6178c",
+   "bytes": 3756
+  },
+  {
+   "id": "FL5-R19",
+   "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXDEBTLIMITINCREASE&limit=200",
+   "fetched": "2026-12-30T15:08:50Z",
+   "http": 429,
+   "what": "Kalshi, US debt limit increase markets",
+   "sha256": null,
+   "bytes": 68,
+   "note": "Busy (429). Retried once as FL5-R36"
+  },
+  {
+   "id": "FL5-R20",
+   "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXBTCMINY&limit=200",
+   "fetched": "2026-12-30T15:08:52Z",
+   "http": 200,
+   "what": "Kalshi, bitcoin yearly low markets",
+   "sha256": "c9fd2b910b091d4710f87edcdef579449fe944e2e4c773fa5501ac0dcb8bec8b",
+   "bytes": 22831
+  },
+  {
+   "id": "FL5-R21",
+   "url": "https://gamma-api.polymarket.com/public-search?q=Bank%20of%20Japan&limit_per_type=25",
+   "fetched": "2026-12-30T15:08:53Z",
+   "http": 200,
+   "what": "Polymarket search: Bank of Japan",
+   "sha256": "e9fac494c2d4824ae8da28fe97e62796a350459b5dc0720e1abc442cd7013b06",
+   "bytes": 325055
+  },
+  {
+   "id": "FL5-R22",
+   "url": "https://gamma-api.polymarket.com/public-search?q=AI%20bubble&limit_per_type=25",
+   "fetched": "2026-12-30T15:08:55Z",
+   "http": 200,
+   "what": "Polymarket search: AI bubble",
+   "sha256": "4782a2b314e8b8584fa7a0e0a3ae443e729c9b5d6dac5fceb125f0404c86a357",
+   "bytes": 2372167
+  },
+  {
+   "id": "FL5-R23",
+   "url": "https://gamma-api.polymarket.com/public-search?q=recession&limit_per_type=25",
+   "fetched": "2026-12-30T15:08:57Z",
+   "http": 200,
+   "what": "Polymarket search: recession",
+   "sha256": "9f4602cca07c45fafa382b93605b35c2386a04dc987402a3cf7bbc1c5bae921e",
+   "bytes": 1003863
+  },
+  {
+   "id": "FL5-R24",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CBBTCUSD",
+   "fetched": "2026-12-30T15:08:59Z",
+   "http": 200,
+   "what": "Coinbase bitcoin price in US dollars (daily)",
+   "sha256": "b2590f4fbfcd57ff8de98502b391b8363c9fc30c486b76d09125f53d97b5377e",
+   "bytes": 85576
+  },
+  {
+   "id": "FL5-R25",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
+   "fetched": "2026-12-30T15:09:02Z",
+   "http": 200,
+   "what": "Nasdaq Composite index (daily)",
+   "sha256": "d41f7759addc1deebf560e73bbda12c840597daa8f72841b33a27d32b956c5fc",
+   "bytes": 282215
+  },
+  {
+   "id": "FL5-R26",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A3HYC",
+   "fetched": "2026-12-30T15:09:07Z",
+   "http": 200,
+   "what": "ICE BofA CCC and lower US high yield option-adjusted spread (daily)",
+   "sha256": "7ec65429ae07550c2af8f7b720f4b92dea9d6bcfc2480278d928bc622c3ff915",
+   "bytes": 12803
+  },
+  {
+   "id": "FL5-R27",
+   "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=10&order=newest&conditions[agencies][]=securities-and-exchange-commission&conditions[term]=%22Extension%20of%20Compliance%20Dates%22%20Treasury",
+   "fetched": "2026-12-30T15:11:57Z",
+   "http": 504,
+   "what": "Federal Register search: SEC extensions of compliance dates for the Treasury clearing rule",
+   "sha256": null,
+   "bytes": 4346,
+   "note": "Busy (504). Retried once as FL5-R37"
+  },
+  {
+   "id": "FL5-R28",
+   "url": "https://gamma-api.polymarket.com/public-search?q=private%20credit&limit_per_type=25",
+   "fetched": "2026-12-30T15:12:48Z",
+   "http": 200,
+   "what": "Polymarket search: private credit",
+   "sha256": "8997c06eadc0a67ef03fa818965f8497a392f278a8240e266339b4ca155e7097",
+   "bytes": 53079
+  },
+  {
+   "id": "FL5-R29",
+   "url": "https://gamma-api.polymarket.com/public-search?q=debt%20ceiling&limit_per_type=25",
+   "fetched": "2026-12-30T15:12:50Z",
+   "http": 200,
+   "what": "Polymarket search: debt ceiling",
+   "sha256": "7fbd2e26ed12ee3754464003b9160eaea872ce14bdf470403257f338d5062c49",
+   "bytes": 91544
+  },
+  {
+   "id": "FL5-R30",
+   "url": "https://gamma-api.polymarket.com/public-search?q=MicroStrategy&limit_per_type=25",
+   "fetched": "2026-12-30T15:12:52Z",
+   "http": 200,
+   "what": "Polymarket search: MicroStrategy",
+   "sha256": "729e910135d9ba6b405fa09afff12f2d8187c506e8ce0834b3a872de2f813b8f",
+   "bytes": 177446
+  },
+  {
+   "id": "FL5-R31",
+   "url": "https://gamma-api.polymarket.com/public-search?q=bitcoin%202027&limit_per_type=25",
+   "fetched": "2026-12-30T15:12:54Z",
+   "http": 200,
+   "what": "Polymarket search: bitcoin 2027",
+   "sha256": "71de1a0b788d1ef8085d549f4db3691ce610d19db0b88312ec9b6844032902c0",
+   "bytes": 468014
+  },
+  {
+   "id": "FL5-R32",
+   "url": "https://gamma-api.polymarket.com/public-search?q=China%20property&limit_per_type=25",
+   "fetched": "2026-12-30T15:12:56Z",
+   "http": 200,
+   "what": "Polymarket search: China property",
+   "sha256": "c605448d8ad02099c39f7d12a26e59bc29046c9684d35829b0a298e5b798cedc",
+   "bytes": 334346
+  },
+  {
+   "id": "FL5-R33",
+   "url": "https://stooq.com/q/d/l/?s=mstr.us&i=d",
+   "fetched": "2026-12-30T15:12:58Z",
+   "http": 0,
+   "what": "Stooq daily prices: Strategy Inc (MSTR)",
+   "sha256": null,
+   "bytes": 0,
+   "note": "Connection reset by the network path three times in a row (BLK-046). Not retried"
+  },
+  {
+   "id": "FL5-R34",
+   "url": "https://stooq.com/q/d/l/?s=bizd.us&i=d",
+   "fetched": "2026-12-30T15:13:12Z",
+   "http": 0,
+   "what": "Stooq daily prices: VanEck BDC Income ETF (BIZD), a basket of listed business development companies",
+   "sha256": null,
+   "bytes": 0,
+   "note": "Connection reset (BLK-046). Not retried"
+  },
+  {
+   "id": "FL5-R35",
+   "url": "https://stooq.com/q/d/l/?s=crwv.us&i=d",
+   "fetched": "2026-12-30T15:13:26Z",
+   "http": 0,
+   "what": "Stooq daily prices: CoreWeave (CRWV)",
+   "sha256": null,
+   "bytes": 0,
+   "note": "Connection reset (BLK-046). Not retried"
+  },
+  {
+   "id": "FL5-R36",
+   "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXDEBTLIMITINCREASE&limit=200",
+   "fetched": "2026-12-30T15:14:37Z",
+   "http": 200,
+   "what": "Kalshi, US debt limit increase markets (one retry after a 429)",
+   "sha256": "e528d289906b8990dda96bc2017d6409809aca9300ba9f4ce7dd8770bf01dedd",
+   "bytes": 9968
+  },
+  {
+   "id": "FL5-R37",
+   "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=10&order=newest&conditions[agencies][]=securities-and-exchange-commission&conditions[term]=%22Extension%20of%20Compliance%20Dates%22%20Treasury",
+   "fetched": "2026-12-30T15:14:39Z",
+   "http": 200,
+   "what": "Federal Register search: SEC extensions of the Treasury clearing compliance dates (one retry after a 504)",
+   "sha256": "64da88d5958c932e3ecf3ad4ff9b516baa12264d51ef9932fbe87aeb4fe70ea8",
+   "bytes": 8938
+  },
+  {
+   "id": "FL5-R38",
+   "url": "https://www.federalregister.gov/api/v1/documents/2025-03351.json?fields[]=dates&fields[]=title&fields[]=effective_on&fields[]=abstract&fields[]=html_url",
+   "fetched": "2026-12-30T15:18:14Z",
+   "http": 200,
+   "what": "Federal Register document 2025-03351: SEC extension of the Treasury clearing compliance dates",
+   "sha256": "51075b884846a08544630f10f1e9e208e09c1f5fd3939b73bc72cb1406dc73de",
+   "bytes": 1644
+  },
+  {
+   "id": "FL5-R39",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "fetched": "2026-12-30T15:18:16Z",
+   "http": 200,
+   "what": "Federal Reserve, FOMC meeting calendar",
+   "sha256": "4d5bc6b559d4cef2540bb416fbbb0f3273cacaa988a72e743bf80de35c67dd04",
+   "bytes": 167170
+  },
+  {
+   "id": "FL7-R01",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RPONTSYD",
+   "fetched": "2026-12-30T16:02:13Z",
+   "http": 200,
+   "what": "FRED, RPONTSYD: Treasury securities taken in the Fed's overnight repo operations, daily",
+   "sha256": "7df0d7971b8a04b66b2dfd8471ac68ecf7f78935fe832549d15e59f19e38a0c9",
+   "bytes": 101596,
+   "file": "round35/records/fred_RPONTSYD.csv"
+  },
+  {
+   "id": "FL7-R02",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A3HYC&cosd=1996-12-31",
+   "fetched": "2026-12-30T16:02:17Z",
+   "http": 200,
+   "what": "FRED, BAMLH0A3HYC: ICE BofA CCC and lower US high yield option-adjusted spread, daily (FRED keeps 3 years)",
+   "sha256": "7ec65429ae07550c2af8f7b720f4b92dea9d6bcfc2480278d928bc622c3ff915",
+   "bytes": 12803,
+   "file": "round35/records/fred_BAMLH0A3HYC_full.csv"
+  },
+  {
+   "id": "FL7-R03",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966077.html",
+   "fetched": "2026-12-30T16:02:20Z",
+   "http": 200,
+   "what": "National Bureau of Statistics of China, 70-city home prices, November 2026 (released 15 December 2026)",
+   "sha256": "c8390ae95023476a27c4903d9b70e430deb72da1c00264858bcfc446f1145c87",
+   "bytes": 1389286,
+   "file": "round35/records/nbs_70city_2026-11.html"
+  },
+  {
+   "id": "FL7-R04",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR,IORB&cosd=2026-10-01",
+   "fetched": "2026-12-30T16:02:32Z",
+   "http": 200,
+   "what": "FRED, IORB and SOFR side by side, daily (check file)",
+   "sha256": "f640c8e9a6daca2f4828616309a100c83c2277154009fe66de5e8ad2b6cb4884",
+   "bytes": 4746,
+   "file": "round35/records/fred_IORB_SOFR_check.csv"
+  },
+  {
+   "id": "FL7-R05",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR",
+   "fetched": "2026-12-30T14:56:56Z",
+   "http": 200,
+   "what": "SOFR daily (FRED)",
+   "sha256": "20edc24697341270f57dd6de62e5b4eb1c6e6a01e3d4b91d452aa8539b234390",
+   "bytes": 36122,
+   "file": "round35/records/fred_SOFR.csv"
+  },
+  {
+   "id": "FL7-R06",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB",
+   "fetched": "2026-12-30T14:57:00Z",
+   "http": 200,
+   "what": "Interest on reserve balances (FRED)",
+   "sha256": "5f9345ac8b80bfc04a573b96e9e5fa55e218f491ad7d73a10697b3d81a7946c0",
+   "bytes": 31718,
+   "file": "round35/records/fred_IORB.csv"
+  },
+  {
+   "id": "FL7-R07",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WTREGEN",
+   "fetched": "2026-12-30T16:14:07Z",
+   "http": 200,
+   "what": "Treasury General Account, weekly (FRED)",
+   "sha256": "73bf3f2f457aacd5e657a39639d412c8fda9ce811c42acb5a2d7d291b7acc5de",
+   "bytes": 21728,
+   "file": "round35/records/fred_WTREGEN.csv"
+  },
+  {
+   "id": "FL7-R08",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WRESBAL",
+   "fetched": "2026-12-30T14:57:08Z",
+   "http": 200,
+   "what": "Reserve balances, weekly (FRED)",
+   "sha256": "69976b75c1ed93242aba75ea87b6f2c8bbc3c285f0e25bc763d294922e32e660",
+   "bytes": 23050,
+   "file": "round35/records/fred_WRESBAL.csv"
+  },
+  {
+   "id": "FL7-R09",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRPONTSYD",
+   "fetched": "2026-12-30T14:57:04Z",
+   "http": 200,
+   "what": "Overnight reverse repo, daily (FRED)",
+   "sha256": "4197ed12cc37eadbb924a65582ffa309e506bd4c04d75e44a36a92e099967b9c",
+   "bytes": 96392,
+   "file": "round35/records/fred_RRPONTSYD.csv"
+  },
+  {
+   "id": "FL7-R10",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS",
+   "fetched": "2026-12-30T15:04:11Z",
+   "http": 200,
+   "what": "Yen per dollar, daily (FRED)",
+   "sha256": "effc335a691b7a37747ebe8f900a31539f977f1a8e75cd89921aad59b04c2461",
+   "bytes": 257945,
+   "file": "round35/records/fred_DEXJPUS.csv"
+  },
+  {
+   "id": "FL7-R11",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
+   "fetched": "2026-12-30T15:09:02Z",
+   "http": 200,
+   "what": "Nasdaq Composite, daily (FRED)",
+   "sha256": "d41f7759addc1deebf560e73bbda12c840597daa8f72841b33a27d32b956c5fc",
+   "bytes": 282215,
+   "file": "round35/records/fred_NASDAQCOM.csv"
+  },
+  {
+   "id": "FL7-R12",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CBBTCUSD",
+   "fetched": "2026-12-30T15:08:59Z",
+   "http": 200,
+   "what": "Bitcoin, Coinbase daily close (FRED)",
+   "sha256": "b2590f4fbfcd57ff8de98502b391b8363c9fc30c486b76d09125f53d97b5377e",
+   "bytes": 85576,
+   "file": "round35/records/fred_CBBTCUSD.csv"
+  },
+  {
+   "id": "FL7-R13",
+   "url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2026-11-15&endDate=2026-12-30",
+   "fetched": "2026-12-30T16:14:26Z",
+   "http": 200,
+   "what": "NY Fed repo and reverse repo operation results, 15 Nov to 30 Dec 2026",
+   "sha256": "64893f3ee097656b2eec404faeaa6ed35e5289ca45c2304645238651cb22306e",
+   "bytes": 66601,
+   "file": "round35/records/nyfed_repo_dec2026.json"
+  },
+  {
+   "id": "FL7-R14",
+   "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/40.json",
+   "fetched": "2026-12-30T16:14:28Z",
+   "http": 200,
+   "what": "NY Fed SOFR, last 40 days, with volume and percentiles",
+   "sha256": "48dd09312e2428b7e51deb57091060c430fa4f403543d925644d502e8a9ba1d2",
+   "bytes": 9538,
+   "file": "round35/records/nyfed_sofr_last40.json"
+  },
+  {
+   "id": "FL7-R15",
+   "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?sort=-auction_date&page[size]=120",
+   "fetched": "2026-12-30T16:14:31Z",
+   "http": 200,
+   "what": "Treasury auction results, newest 120 (fiscaldata.treasury.gov)",
+   "sha256": "79e8fa93a253fc930af7f4a805c446b35d5c7736b20fb0f3e11c064941ecc28f",
+   "bytes": 418708,
+   "file": "round35/records/fiscal_auctions.json"
+  },
+  {
+   "id": "FL7-R16",
+   "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?sort=-record_date&page[size]=40",
+   "fetched": "2026-12-30T16:14:33Z",
+   "http": 200,
+   "what": "Daily Treasury Statement, operating cash balance, newest 40 rows",
+   "sha256": "f27669077eb2116d41cecea0a50733a7d370ecfbcc88373d816b43363fe176d5",
+   "bytes": 21014,
+   "file": "round35/records/fiscal_dts_cash.json"
+  },
+  {
+   "id": "FL7-R17",
+   "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/debt_subject_to_limit?sort=-record_date&page[size]=40",
+   "fetched": "2026-12-30T15:04:02Z",
+   "http": 200,
+   "what": "Daily Treasury Statement, debt subject to limit, newest 40 rows",
+   "sha256": "411cc7e875f4973c570664820fa680d55ed683a540d628e911a5842090e68f11",
+   "bytes": 21843,
+   "file": "round35/records/fiscal_dts_limit.json"
+  },
+  {
+   "id": "FL7-R18",
+   "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+   "fetched": "2026-12-30T16:14:37Z",
+   "http": 200,
+   "what": "Japan MOF benchmark JGB yields, current month",
+   "sha256": "b3d2873dd047478a71d1458f584358403fea1fcd020b376272dafa250a6e9cd2",
+   "bytes": 2139,
+   "file": "round35/records/mof_jgbcm.csv"
+  },
+  {
+   "id": "FL7-R19",
+   "url": "https://banks.data.fdic.gov/api/failures?sort_by=FAILDATE&sort_order=DESC&limit=15&format=json",
+   "fetched": "2026-12-30T16:14:41Z",
+   "http": 200,
+   "what": "FDIC BankFind API, newest 15 bank failures",
+   "sha256": "7365009fc1e8847be29bd44d0bb633dbb42b2f6932081f4593fa890261f166d2",
+   "bytes": 9120,
+   "file": "round35/records/fdic_failures.json"
+  },
+  {
+   "id": "FL7-R20",
+   "url": "https://stablecoins.llama.fi/stablecoins?includePrices=true",
+   "fetched": "2026-12-30T16:14:43Z",
+   "http": 200,
+   "what": "DefiLlama stablecoin supply and prices",
+   "sha256": "0c907ee05cc8ab9ac7b991b05fc5516dada7fe443a4fbf0c90c83e99a8d14594",
+   "bytes": 616654,
+   "file": "round35/records/llama_stablecoins.json"
+  },
+  {
+   "id": "FL7-R21",
+   "url": "https://stablecoins.llama.fi/stablecoinprices",
+   "fetched": "2026-12-30T16:14:44Z",
+   "http": 200,
+   "what": "DefiLlama stablecoin daily prices, extract of the tether and usd-coin columns from the full file (d0958cda8487..., 6822233 bytes)",
+   "sha256": "b1f9826015d28dcf9478b7ba899372d73daaed349bb026ecdfd8f37c701d72db",
+   "bytes": 76706,
+   "file": "round35/records/llama_stableprices_usdt_usdc.csv"
+  },
+  {
+   "id": "FL7-R22",
+   "url": "https://api.coingecko.com/api/v3/coins/usd-coin/market_chart?vs_currency=usd&days=365&interval=daily",
+   "fetched": "2026-12-30T16:14:46Z",
+   "http": 200,
+   "what": "CoinGecko USDC daily price, 365 days",
+   "sha256": "81b977712453f6c82c99b97ae67c5ee86456718a37e3f7b826e65849b9044f0f",
+   "bytes": 37786,
+   "file": "round35/records/coingecko_usdc_365.json"
+  },
+  {
+   "id": "FL7-R23",
+   "url": "https://gamma-api.polymarket.com/public-search?q=CoreWeave&limit_per_type=25",
+   "fetched": "2026-12-30T16:17:08Z",
+   "http": 200,
+   "what": "Polymarket search: CoreWeave markets (price check, P35-17 and P35-18)",
+   "sha256": "1ea015e36b3303cb1e22fb85dd5c5365df4c7382a35953991d9fffd061d3eefe",
+   "bytes": 976937,
+   "file": "round35/records/poly_coreweave.json"
+  },
+  {
+   "id": "FL7-R24",
+   "url": "https://gamma-api.polymarket.com/public-search?q=Bitcoin%20dip&limit_per_type=25",
+   "fetched": "2026-12-30T16:17:10Z",
+   "http": 200,
+   "what": "Polymarket search: Bitcoin dip markets (price check, P35-19)",
+   "sha256": "806d6f4e31ac22a8b9de915b952b7c0c3b065763cdb98529eabec92e2cf0bca3",
+   "bytes": 1286651,
+   "file": "round35/records/poly_bitcoin_dip.json"
+  },
+  {
+   "id": "FL7-R25",
+   "url": "https://gamma-api.polymarket.com/public-search?q=MicroStrategy%20sells&limit_per_type=25",
+   "fetched": "2026-12-30T16:17:12Z",
+   "http": 200,
+   "what": "Polymarket search: Strategy sells bitcoin markets (price check, P35-20)",
+   "sha256": "3189cd420a016844e76f29294a37444279fa89b3ec9b9028eaf8cdaf802a1e98",
+   "bytes": 18700,
+   "file": "round35/records/poly_strategy_sells.json"
+  },
+  {
+   "id": "FL7-R26",
+   "url": "https://gamma-api.polymarket.com/public-search?q=yen%20intervention&limit_per_type=25",
+   "fetched": "2026-12-30T16:17:14Z",
+   "http": 200,
+   "what": "Polymarket search: yen intervention markets (price check, P35-08)",
+   "sha256": "fee8e83176a361372eceb75304267d6ef1d797449db42d6a4dbc5caf6ac46978",
+   "bytes": 11795,
+   "file": "round35/records/poly_yen.json"
+  },
+  {
+   "id": "FL7-R27",
+   "url": "https://gamma-api.polymarket.com/public-search?q=Tether%20depeg&limit_per_type=25",
+   "fetched": "2026-12-30T16:17:15Z",
+   "http": 200,
+   "what": "Polymarket search: stablecoin depeg markets (price check, P35-21)",
+   "sha256": "d41defeeb995df51f65bb5f1487ba7ff6364a837bdcfe91b8b2355fea67ca622",
+   "bytes": 11844,
+   "file": "round35/records/poly_tether.json"
+  },
+  {
+   "id": "FL7-R28",
+   "url": "https://gamma-api.polymarket.com/public-search?q=Nasdaq&limit_per_type=25",
+   "fetched": "2026-12-30T16:17:17Z",
+   "http": 200,
+   "what": "Polymarket search: Nasdaq markets (price check, P35-16)",
+   "sha256": "6bd36ada8f2d9802e56f59137efb97575fa172be4bddb96ed0e9177faf0fe39f",
+   "bytes": 811791,
+   "file": "round35/records/poly_nasdaq.json"
+  },
+  {
+   "id": "FL7-R29",
+   "url": "https://gamma-api.polymarket.com/public-search?q=bank%20failure&limit_per_type=25",
+   "fetched": "2026-12-30T16:17:19Z",
+   "http": 200,
+   "what": "Polymarket search: US bank failure markets (price check, P35-15)",
+   "sha256": "db52938feb3fee0a425c5b1e2bee78b4b235951e736a1b1646ddd11be92f1849",
+   "bytes": 164271,
+   "file": "round35/records/poly_bank_fail.json"
+  },
+  {
+   "id": "FL7-R30",
+   "url": "https://www.mof.go.jp/policy/international_policy/reference/feio/data/index.html",
+   "fetched": "2026-12-30T16:22:10Z",
+   "http": 200,
+   "what": "Japan MOF intervention records, daily data page (quarterly release)",
+   "sha256": "a83cb7a2e802304f26fdf6b4584ebf49b9f1d9982ceee067038aa5017fa2106d",
+   "bytes": 21656,
+   "file": "round35/records/mof_feio_data.html"
+  },
+  {
+   "id": "FL7-R31",
+   "url": "https://www.mof.go.jp/policy/international_policy/reference/feio/data/monthly/index.html",
+   "fetched": "2026-12-30T16:22:13Z",
+   "http": 200,
+   "what": "Japan MOF intervention records, monthly release page",
+   "sha256": "6b29aa991d254427dffcc779b2fff14cffee7792461dd5a210d6cb02efb8c478",
+   "bytes": 25741,
+   "file": "round35/records/mof_feio_monthly.html"
+  },
+  {
+   "id": "FL7-R32",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965836.html",
+   "fetched": "2026-12-30T16:22:31Z",
+   "http": 200,
+   "what": "NBS 70-city home prices, October 2026 (released 16 Nov 2026)",
+   "sha256": "60f54350863d84051d561c9ca2ff9f53ca7bf1681bc60ca00e8c7229309d0e64",
+   "bytes": 1394220,
+   "file": "round35/records/nbs_70city_2026-10.html"
+  },
+  {
+   "id": "FL7-R33",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965609.html",
+   "fetched": "2026-12-30T16:22:46Z",
+   "http": 200,
+   "what": "NBS 70-city home prices, September 2026 (released 19 Oct 2026)",
+   "sha256": "b22e6f41ce64db46f45c3c06b54e930210a520909cef3fbacddd7e058c4fb011",
+   "bytes": 1394177,
+   "file": "round35/records/nbs_70city_2026-09.html"
+  },
+  {
+   "id": "FL7-R34",
+   "url": "https://www.mof.go.jp/policy/international_policy/reference/feio/foreign_exchange_intervention_operations.csv",
+   "fetched": "2026-12-30T16:23:18Z",
+   "http": 200,
+   "what": "Japan MOF intervention records, all daily data April 1991 to September 2026",
+   "sha256": "5d3483e2ebcb339c6a3c5a1c0ff9205fcd2c12d6b96d25feef5dc3a5e8f7748f",
+   "bytes": 47163,
+   "file": "round35/records/mof_feio_all.csv"
+  },
+  {
+   "id": "FL7-R35",
+   "url": "https://www.mof.go.jp/policy/international_policy/reference/feio/data/monthly/20261230.html",
+   "fetched": "2026-12-30T16:23:20Z",
+   "http": 200,
+   "what": "Japan MOF intervention, monthly total 27 Nov to 28 Dec 2026 (released 30 Dec 2026)",
+   "sha256": "9cfe065da3575b5c365dee15d96c9490e1aabe30f3d33c79ab59698d2425db88",
+   "bytes": 21211,
+   "file": "round35/records/mof_feio_20261230.html"
+  },
+  {
+   "id": "FL7-R36",
+   "url": "https://www.mof.go.jp/policy/international_policy/reference/feio/data/monthly/20261130.html",
+   "fetched": "2026-12-30T16:23:22Z",
+   "http": 200,
+   "what": "Japan MOF intervention, monthly total 29 Oct to 26 Nov 2026",
+   "sha256": "d5712c6e01e2f2739bc5866df5a628980a4cf1de31102cd783477bab0474b1eb",
+   "bytes": 21214,
+   "file": "round35/records/mof_feio_20261130.html"
+  },
+  {
+   "id": "FL7-R37",
+   "url": "https://www.mof.go.jp/policy/international_policy/reference/feio/data/monthly/20261030.html",
+   "fetched": "2026-12-30T16:30:03Z",
+   "http": 200,
+   "what": "Japan MOF intervention, monthly total 29 Sep to 28 Oct 2026 (released 30 Oct 2026)",
+   "sha256": "c4d88d2109ca320c75f122cd02584262c484731bf8f801b7681b5a7925ea2072",
+   "bytes": 21074,
+   "file": "round35/records/mof_feio_20261030.html"
+  },
+  {
+   "id": "FL7-R38",
+   "url": "https://banks.data.fdic.gov/api/failures?filters=FAILYR:%5B2000%20TO%202026%5D&fields=NAME,CITYST,FAILDATE,FAILYR,QBFASSET&sort_by=FAILDATE&sort_order=DESC&limit=1000&format=json",
+   "fetched": "2026-12-30T16:45:30Z",
+   "http": 200,
+   "what": "FDIC failed bank list, every failure from 2000 to 2026 with total assets",
+   "sha256": "6faef69a10fc388fc8f6df2f04140c6006878ee7e0eb39ac78890f27df0345f7",
+   "bytes": 87543,
+   "file": "round35/records/fdic_failures_2000_2026.json"
+  },
+  {
+   "id": "FL7-R39",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RPONMBSD",
+   "fetched": "2026-12-30T16:45:16Z",
+   "http": 200,
+   "what": "FRED, RPONMBSD: mortgage-backed securities taken in the Fed's overnight repo operations, daily",
+   "sha256": "3735f70a552a3afc035e8f118cff12409d71bee5a128493a5ece9ff14adfce74",
+   "bytes": 101479,
+   "file": "round35/records/fred_RPONMBSD.csv"
+  },
+  {
+   "id": "FL7-R40",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RPONAGYD",
+   "fetched": "2026-12-30T16:45:20Z",
+   "http": 200,
+   "what": "FRED, RPONAGYD: agency debt taken in the Fed's overnight repo operations, daily",
+   "sha256": "2b2622be031e3efad48404276ab88af043fe63af39aa8c4cb0d413f6bbb3b4a5",
+   "bytes": 101341,
+   "file": "round35/records/fred_RPONAGYD.csv"
+  },
+  {
+   "id": "FL7-R41",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRCRELEXFACBS",
+   "fetched": "2026-12-30T14:56:23Z",
+   "http": 200,
+   "what": "FRED, DRCRELEXFACBS: delinquency rate on commercial real estate loans excluding farmland, all commercial banks, quarterly (fetched for the Phase 5 scan the same day)",
+   "sha256": "ac9969726b73b3bddc0f0a5b476b98d77993bdb9ca3771dbef823e3619ec8bab",
+   "bytes": 2326,
+   "file": "round35/records/fred_DRCRELEXFACBS.csv"
+  },
+  {
+   "id": "FL7-R42",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/historical/jgbcme_all.csv",
+   "fetched": "2026-12-30T15:08:45Z",
+   "http": 200,
+   "what": "Japan Ministry of Finance, JGB yields, full daily history to 30 November 2026 (fetched for the Phase 5 scan the same day, FL5-R17)",
+   "sha256": "85710e5037db557a8e1a81455f477c0e07738e3b041c7dda6d7c8248eda15908",
+   "bytes": 1199564,
+   "file": "round35/records/mof_jgb_all.csv"
+  },
+  {
+   "id": "FL7-R43",
+   "url": "https://www.mof.go.jp/policy/international_policy/reference/feio/index.htm",
+   "fetched": "2026-12-30T16:14:39Z",
+   "http": 404,
+   "what": "Japan MOF foreign exchange intervention records, index page",
+   "note": "the Desk's own wrong address (404). The right page was then fetched"
+  },
+  {
+   "id": "FL7-R44",
+   "url": "https://www.strategy.com/purchases",
+   "fetched": "2026-12-30T16:14:48Z",
+   "http": 403,
+   "what": "Strategy's own page of bitcoin purchases and holdings",
+   "note": "refused (403). Not retried. On the browse list"
+  },
+  {
+   "id": "FL7-R45",
+   "url": "https://www.connectcre.com/stories/cmbs-delinquencies-ease-downward-in-november-as-resolutions-predominate/",
+   "fetched": "2026-12-30T16:22:15Z",
+   "http": 403,
+   "what": "Trade news on Trepp's November 2026 CMBS delinquency report (secondary)",
+   "note": "refused (403). Not retried. On the browse list"
+  },
+  {
+   "id": "FL7-R46",
+   "url": "https://www.sec.gov/securities-topics/treasury-clearing-implementation",
+   "fetched": "2026-12-30T16:22:17Z",
+   "http": 403,
+   "what": "SEC page on Treasury clearing implementation and compliance dates",
+   "note": "refused (403). Not retried. On the browse list"
+  },
+  {
+   "id": "FL7-R47",
+   "url": "https://banks.data.fdic.gov/api/failures?filters=FAILYR:[2000 TO 2026]&fields=NAME,CITYST,FAILDATE,FAILYR,QBFASSET&sort_by=FAILDATE&sort_order=DESC&limit=1000&format=json",
+   "fetched": "2026-12-30T16:45:14Z",
+   "http": 0,
+   "what": "FDIC failed bank list, every failure from 2000 to 2026 with total assets",
+   "note": "the Desk's own malformed address, rejected before sending. Fixed and fetched"
+  }
+ ],
+ "costs": {
+  "records": 86,
+  "answered": 76,
+  "refused_or_busy": 10,
+  "retries": 1,
+  "helpers": 4
+ },
+ "notes": "The Fault Line seat's first full run, inside Round 35. The odds by quarter come from three blind estimators first, the Desk second. Registered predictions live in round35/prereg.json and are never edited. Rules named here (R-CLOCK, R-TAIL-GAP, R-DISSENT-RECORD and the others) are Phase 6 proposals, not in force: this round ran them as a pilot. Information, not instruction.",
+ "round": 35,
+ "tail_gaps": [
+  {
+   "line": "FL-06",
+   "kind": "a fear the evidence does not fully support",
+   "what": "CoreWeave default before 2028: market 18.5, Desk 13 for a filing or missed payment in 2027 (P35-17)",
+   "reason": "The same market event prices highly rated firms at 3.65 to 4.5, a floor that is the cost of holding the No side, so CoreWeave's 18.5 is near 14 net of it (R35F-08). CoreWeave borrowed 4.3 billion dollars at investment grade in December (R35F-04). The market may also count a swap of notes for less, which the court ruled out for P35-17 (CR-35-40)",
+   "source": "R35F-02, R35F-08"
+  },
+  {
+   "line": "FL-06",
+   "kind": "a cheap tail the Desk may be missing",
+   "what": "Other AI computing borrowers: default before 2028 at 12.5 to 28.5 (Nscale 28.5, Fluidstack 18.5, Lambda 17.5, Applied Digital 16.5), still 8 to 24 net of the floor",
+   "reason": "Leg (b) of the FL-06 break counts any data center or AI computing borrower that owes 5 billion dollars or more. If two or more of these firms qualify, the market's chance that at least one defaults could be above the Desk's 27 for the whole line in 2027. The Desk does not know which of them owe that much, so it does not move now and makes it a dig item. Defaults would cluster, so the chances do not add",
+   "source": "R35F-03, R35F-08"
+  },
+  {
+   "line": "FL-02",
+   "kind": "a tail with no market",
+   "what": "A funding squeeze after the debt limit deal: no market prices SOFR or Fed repo after it. Desk 16 (P35-04) and 8 for a break (P35-06)",
+   "reason": "Kalshi prices only the date of the law (37 to 40 by 1 July, 60 to 63 by 1 October). In 2025 the cash refill after the deal pushed SOFR 15 points over IORB on 8 days, and the reverse repo buffer that delayed it is now gone (R35B-11, R35B-12). Repo clearing becomes required on 30 June 2027 (R35B-09)",
+   "source": "R35B-07, R35B-12"
+  },
+  {
+   "line": "FL-07",
+   "kind": "a tail with no market",
+   "what": "USDT or USDC below 0.97: no live market. The last Polymarket market on a stablecoin break closed in July 2022. Desk 6 for an FL-07 break in 2027",
+   "reason": "USDT never closed below 0.97 and USDC did once, in March 2023 (R35G-03). USDT supply fell from about 190 billion in May to 169 billion (R35G-02, R35G-07). The new US reserve rules start on 18 January 2027. The Desk sees no cheap tail beyond its 6 but notes that nothing prices it",
+   "source": "R35G-03, FL7-R27"
+  },
+  {
+   "line": "FL-05",
+   "kind": "checked, no gap",
+   "what": "A US bank failure of any size by 31 January 2027: market 32",
+   "reason": "The FDIC list shows failures in 6 of 12 months of 2026 and in 10 of 36 months from 2024 to 2026, so the market sits between the two base rates. The line's break needs a bank of 10 billion dollars or more, which no market prices",
+   "source": "R35E-07, R35E-08"
+  },
+  {
+   "line": "FL-03",
+   "kind": "a tail with no reachable price",
+   "what": "A 7 percent yen rise within 10 business days: no market the Desk can read. Desk 27 for an FL-03 break in 2027",
+   "reason": "Currency option prices are not public. The only yen intervention market is on the United States, with 303 dollars traded and a bid of 1 against an ask of 45. Since 1971 the yen rose this fast in 16 episodes, 4 since 2000 (R35C-07)",
+   "source": "R35C-07, FL7-R26"
+  }
+ ]
+}

@@ -1,0 +1,295 @@
+{
+ "theme": 9,
+ "calls": [
+  {
+   "id": "P38-901",
+   "slot": 1,
+   "kind": "waypoint",
+   "event": "By 31 March 2027, the US trade office (USTR) publishes a final action in its Section 301 investigations on structural excess capacity in manufacturing that puts new import duties, not suspended, on goods from at least 10 of the 14 economies it named on 25 November 2026.",
+   "resolution_rule": "Source: USTR's investigation page and the Federal Register. YES if, on or before 31 March 2027, USTR publishes one or more notices of final action in these investigations (begun 11 March 2026) that set an additional duty with a rate greater than zero on goods of at least 10 of these 14: Bangladesh, Cambodia, China, the European Union, India, Indonesia, Japan, Korea, Malaysia, Singapore, Switzerland, Taiwan, Thailand and Vietnam. A duty may start after 31 March 2027 if the notice gives its start date. An economy does not count if its duty is suspended, or delayed with no start date. NO if fewer than 10 economies pass this test by 31 March 2027, or if no final notice is published by then.",
+   "resolution_source_url": "https://ustr.gov/trade-topics/enforcement/section-301-investigations/section-301-structural-excess-capacity-and-production-manufacturing-sectors",
+   "date": "2027-03-31",
+   "driver": "decider",
+   "ladder_rung": "Ladder 1, rung 2: final Section 301 duties at the first proposed rates",
+   "calendar": [
+    "2027-01-05 comments due on the proposed Section 301 actions",
+    "2027-01-25 USTR public hearings begin",
+    "2027-03-05 China's National People's Congress opens",
+    "2027-03-11 legal deadline for USTR's decisions, 12 months after the 11 March 2026 start"
+   ],
+   "base_rate": "In the 3 large Section 301 cases the Desk recalls since 2017 (China 2018, France 2020, six digital taxes 2021), USTR met the 12-month clock in 3 of 3 but put duties into force at once in only 1 of 3 (Desk memory, not re-read).",
+   "chain": [],
+   "chain_product": null,
+   "ending": "",
+   "original": null
+  },
+  {
+   "id": "P38-902",
+   "slot": 2,
+   "kind": "h6",
+   "event": "China's crude steel output for January to May 2027, as published by the National Bureau of Statistics (NBS), is lower than for January to May 2026.",
+   "resolution_rule": "Source: the NBS release on industrial output for May 2027, due in mid-June 2027. YES if it shows a change on a year earlier below zero for crude steel (粗钢) for January to May 2027. NO if the change is zero or more. If NBS has not published the January to May figure by 30 June 2027, use the latest 2027 cumulative crude steel change that NBS has published by then.",
+   "resolution_source_url": "https://www.stats.gov.cn/sj/zxfb/",
+   "date": "2027-06-30",
+   "driver": "decider",
+   "ladder_rung": "",
+   "calendar": [
+    "2027-01-17 NBS output data for December and all of 2026 (about this date, judgment)",
+    "2027-03-05 China's National People's Congress opens, with the government work report",
+    "2027-03-16 NBS output data for January and February 2027 (about this date, judgment)",
+    "2027-04-16 NBS output data for March 2027 (about this date, judgment)",
+    "2027-06-15 NBS output data for May 2027 (about this date, judgment)"
+   ],
+   "base_rate": "China's crude steel output fell in 4 of the 5 years from 2021 to 2025 (Desk memory, not re-read) and was down 3.1% in January to November 2026 (NBS, 15 December 2026).",
+   "chain": [],
+   "chain_product": null,
+   "ending": "",
+   "original": null
+  },
+  {
+   "id": "P38-903",
+   "slot": 3,
+   "kind": "h6",
+   "event": "Between 3 January and 30 June 2027, China's Ministry of Commerce (MOFCOM) announces a new export ban or licence requirement on a rare earth or other critical mineral item, or announces an end before 10 July 2027 to its pause on the October 2025 export control measures.",
+   "resolution_rule": "Source: MOFCOM announcements, alone or with China's customs office. YES if, between 3 January and 30 June 2027, MOFCOM publishes an announcement that (a) bans exports of, or adds a new licence requirement for, an item made of or containing rare earths, gallium, germanium, antimony, graphite, tungsten, lithium or cobalt that was not controlled on 31 December 2026, for all buyers or for buyers in the United States, or (b) ends, on a date before 10 July 2027, the pause on any of its October 2025 measures (announcements Nos. 55 to 58, 61 and 62 of 2025). Adding firms to the export control list, anti-evasion rules and enforcement notices do not count. NO otherwise.",
+   "resolution_source_url": "https://www.mofcom.gov.cn/",
+   "date": "2027-06-30",
+   "driver": "decider",
+   "ladder_rung": "Ladder 2, rung 3: a new mineral control or an early end to the pause",
+   "calendar": [
+    "2027-01-25 USTR hearings on the Section 301 actions, with China among the 14",
+    "2027-03-11 legal deadline for USTR's Section 301 decisions",
+    "2027-04-26 the 180 days of US talks on robots and machines end"
+   ],
+   "base_rate": "During open fights China added new mineral item controls about 6 times in the 23 months from December 2023 to October 2025, but the Desk's records show 0 in the 14 months of truce from November 2025 to December 2026 (Desk memory for 2023 to 2025, records for 2026).",
+   "chain": [],
+   "chain_product": null,
+   "ending": "",
+   "original": null
+  },
+  {
+   "id": "P38-904",
+   "slot": 4,
+   "kind": "twist",
+   "event": "No import duty from the Section 232 action on robotics, industrial machinery and their parts that the President signed on 28 October 2026 takes effect for any country's goods on or before 31 December 2027.",
+   "resolution_rule": "Source: presidential proclamations and the Federal Register. YES if, by 31 December 2027, no proclamation or notice has put into effect, on any date on or before 31 December 2027, an import duty on robotics, industrial machinery or their parts and components that rests on the Section 232 findings of 28 October 2026 or on a new Section 232 finding on the same goods. NO if such a duty takes effect on or before 31 December 2027, at any rate, for one country or for all. Duties from the existing Section 232 actions on steel, aluminum, copper, cars and trucks, and Section 301 duties, do not count.",
+   "resolution_source_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=robotics+industrial+machinery+section+232",
+   "date": "2027-12-31",
+   "driver": "decider",
+   "ladder_rung": "Ladder 1, rung 3: a Section 232 duty on robots and machines (the call says it stays unused)",
+   "calendar": [
+    "2027-03-11 legal deadline for USTR's Section 301 decisions",
+    "2027-04-26 180 days after the proclamation of 28 October 2026, the update on talks is due",
+    "2027-07-10 the China and US arrangement ends unless extended",
+    "2027-12-31 the equipment tariff reliefs of 1 June 2026 end unless extended"
+   ],
+   "base_rate": "Of the 2 earlier Section 232 cases where a President chose talks first (cars in 2019, titanium sponge in 2020), 0 became duties within a year, while 5 of this administration's 7 named Section 232 targets in 2025 and 2026 became duties (Desk memory for 2019 to 2025, records for 2026).",
+   "chain": [
+    {
+     "link": "By about 26 April 2027 the 180 days of talks end in deals, or in longer talks, with the main exporters of robots and machines (Japan, the EU, Korea, Switzerland, Taiwan), not in a finding that talks failed",
+     "p": 70
+    },
+    {
+     "link": "Given that, no duty from this action takes effect on any country's goods by 31 December 2027, because Section 301 duties already reach machines from the 14 economies and the White House is cutting the cost of equipment",
+     "p": 85
+    }
+   ],
+   "chain_product": 59.5,
+   "ending": "",
+   "original": {
+    "x_hits": 7,
+    "months": "2026-10: 1, 2026-11: 2, 2026-12: 4 (the core claim pattern). A person checked all 7 and none carries the claim. The threat pattern found 1 row, in 2026-11.",
+    "records": [
+     "t09_wh_robotics_232_2026-10-28.md",
+     "t09_wh_metals_factsheet_2026-06-01.md",
+     "t09_kitco_reuters_copper_2026-09-10.md",
+     "t09_census_c30_2026-12-01.md"
+    ],
+    "gap_claim": "No market on this question was found or read. On the administration's record (5 of 7 named Section 232 targets became duties in 2025 and 2026) and its stated security finding, the consensus would put a machine duty in 2027 near 55, so no duty near 45 (judgment). The expert's number for no duty is 72, about 27 points higher, because the costly moves (the equipment duty cuts of June 2026 and the copper stall of September 2026) count for more than the words."
+   }
+  },
+  {
+   "id": "P38-905",
+   "slot": 5,
+   "kind": "ending",
+   "event": "On 31 December 2027, duties from the US Section 301 excess capacity action are in effect on goods of at least 10 of the 14 economies named on 25 November 2026, and China's goods exports for January to November 2027 in US dollars are higher than for January to November 2026.",
+   "resolution_rule": "Two facts. F1: USTR notices and the US tariff schedule (chapter 99) in effect on 31 December 2027 show an additional duty greater than zero from the Section 301 excess capacity action on goods of at least 10 of these 14: Bangladesh, Cambodia, China, the European Union, India, Indonesia, Japan, Korea, Malaysia, Singapore, Switzerland, Taiwan, Thailand and Vietnam. F2: the November 2027 release of China's customs office (GACC, http://english.customs.gov.cn/) shows goods exports for January to November 2027 in US dollars greater than for January to November 2026. If that release is missing on 31 December 2027, use the latest 2027 cumulative dollar figure published by then. Ending A is YES if F1 and F2 are both yes. Ending B is YES if F1 is yes and F2 is no. Ending C is YES if F1 is no. Exactly one of A, B and C is YES.",
+   "resolution_source_url": "https://ustr.gov/trade-topics/enforcement/section-301-investigations/section-301-structural-excess-capacity-and-production-manufacturing-sectors",
+   "date": "2027-12-31",
+   "driver": "decider",
+   "ladder_rung": "Ladder 1, rung 2 held through 2027",
+   "calendar": [
+    "2027-03-11 legal deadline for USTR's Section 301 decisions, 12 months after the 11 March 2026 start",
+    "2027-04-26 the 180 days of US talks on robots and machines end",
+    "2027-07-10 the China and US arrangement ends unless extended",
+    "2027-12-07 China's customs data for November 2027 (about this date, judgment)",
+    "2027-12-31 the equipment tariff reliefs of 1 June 2026 end unless extended"
+   ],
+   "base_rate": "China's goods exports in US dollars rose in 23 of the 27 years from 2000 to 2026 (Desk memory, 2026 from R32-1), and the Section 301 duties of 2018 on China stayed in effect in every year since (Desk memory).",
+   "chain": [],
+   "chain_product": null,
+   "ending": "A",
+   "original": null
+  },
+  {
+   "id": "P38-906",
+   "slot": 6,
+   "kind": "ending",
+   "event": "On 31 December 2027, duties from the US Section 301 excess capacity action are in effect on goods of at least 10 of the 14 economies named on 25 November 2026, and China's goods exports for January to November 2027 in US dollars are not higher than for January to November 2026.",
+   "resolution_rule": "Two facts. F1: USTR notices and the US tariff schedule (chapter 99) in effect on 31 December 2027 show an additional duty greater than zero from the Section 301 excess capacity action on goods of at least 10 of these 14: Bangladesh, Cambodia, China, the European Union, India, Indonesia, Japan, Korea, Malaysia, Singapore, Switzerland, Taiwan, Thailand and Vietnam. F2: the November 2027 release of China's customs office (GACC, http://english.customs.gov.cn/) shows goods exports for January to November 2027 in US dollars greater than for January to November 2026. If that release is missing on 31 December 2027, use the latest 2027 cumulative dollar figure published by then. Ending A is YES if F1 and F2 are both yes. Ending B is YES if F1 is yes and F2 is no. Ending C is YES if F1 is no. Exactly one of A, B and C is YES.",
+   "resolution_source_url": "https://ustr.gov/trade-topics/enforcement/section-301-investigations/section-301-structural-excess-capacity-and-production-manufacturing-sectors",
+   "date": "2027-12-31",
+   "driver": "crowd",
+   "ladder_rung": "Ladder 1, rung 2 held through 2027",
+   "calendar": [
+    "2027-03-11 legal deadline for USTR's Section 301 decisions, 12 months after the 11 March 2026 start",
+    "2027-04-26 the 180 days of US talks on robots and machines end",
+    "2027-07-10 the China and US arrangement ends unless extended",
+    "2027-12-07 China's customs data for November 2027 (about this date, judgment)",
+    "2027-12-31 the equipment tariff reliefs of 1 June 2026 end unless extended"
+   ],
+   "base_rate": "China's goods exports in US dollars rose in 23 of the 27 years from 2000 to 2026 (Desk memory, 2026 from R32-1), and the Section 301 duties of 2018 on China stayed in effect in every year since (Desk memory).",
+   "chain": [],
+   "chain_product": null,
+   "ending": "B",
+   "original": null
+  },
+  {
+   "id": "P38-907",
+   "slot": 7,
+   "kind": "ending",
+   "event": "On 31 December 2027, duties from the US Section 301 excess capacity action are in effect on goods of fewer than 10 of the 14 economies named on 25 November 2026, counting the case of none.",
+   "resolution_rule": "Two facts. F1: USTR notices and the US tariff schedule (chapter 99) in effect on 31 December 2027 show an additional duty greater than zero from the Section 301 excess capacity action on goods of at least 10 of these 14: Bangladesh, Cambodia, China, the European Union, India, Indonesia, Japan, Korea, Malaysia, Singapore, Switzerland, Taiwan, Thailand and Vietnam. F2: the November 2027 release of China's customs office (GACC, http://english.customs.gov.cn/) shows goods exports for January to November 2027 in US dollars greater than for January to November 2026. If that release is missing on 31 December 2027, use the latest 2027 cumulative dollar figure published by then. Ending A is YES if F1 and F2 are both yes. Ending B is YES if F1 is yes and F2 is no. Ending C is YES if F1 is no. Exactly one of A, B and C is YES.",
+   "resolution_source_url": "https://ustr.gov/trade-topics/enforcement/section-301-investigations/section-301-structural-excess-capacity-and-production-manufacturing-sectors",
+   "date": "2027-12-31",
+   "driver": "decider",
+   "ladder_rung": "Ladder 1, rungs 0 and 1: no final duties, or duties suspended for most",
+   "calendar": [
+    "2027-03-11 legal deadline for USTR's Section 301 decisions, 12 months after the 11 March 2026 start",
+    "2027-04-26 the 180 days of US talks on robots and machines end",
+    "2027-07-10 the China and US arrangement ends unless extended",
+    "2027-12-07 China's customs data for November 2027 (about this date, judgment)",
+    "2027-12-31 the equipment tariff reliefs of 1 June 2026 end unless extended"
+   ],
+   "base_rate": "China's goods exports in US dollars rose in 23 of the 27 years from 2000 to 2026 (Desk memory, 2026 from R32-1), and the Section 301 duties of 2018 on China stayed in effect in every year since (Desk memory).",
+   "chain": [],
+   "chain_product": null,
+   "ending": "C",
+   "original": null
+  }
+ ],
+ "records": [
+  {
+   "file": "t09_wh_robotics_232_2026-10-28.md",
+   "origin": "The White House, proclamation on robotics, industrial machinery and their parts, 28 October 2026",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/10/adjusting-imports-of-robotics-industrial-machinery-and-their-parts-and-components-into-the-united-states/",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t09_wh_metals_factsheet_2026-06-01.md",
+   "origin": "The White House, fact sheet updating tariffs on steel, aluminum and copper, 1 June 2026",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/06/fact-sheet-president-donald-j-trump-updates-tariffs-on-steel-aluminum-and-copper-imports/",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t09_thepaper_mofcom_extension_2026-12-24.md",
+   "origin": "The Paper, MOFCOM statement extending the China and US arrangement to 10 July 2027, 24 December 2026",
+   "url": "https://m.thepaper.cn/newsDetail_forward_34776819",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t09_ustr_301_excess_capacity_page.md",
+   "origin": "USTR, the Section 301 structural excess capacity investigation page, March to December 2026",
+   "url": "https://ustr.gov/trade-topics/enforcement/section-301-investigations/section-301-structural-excess-capacity-and-production-manufacturing-sectors",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t09_thompsonhine_301_rates_2026-12.md",
+   "origin": "Thompson Hine, summary of the Section 301 determinations and proposed rates, December 2026",
+   "url": "https://www.thompsonhinesmartrade.com/2026/12/ustr-issues-section-301-determinations-and-proposed-actions-against-14-economies-for-structural-excess-capacity-and-production-in-manufacturing-sectors/",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t09_cornell_19usc2414.md",
+   "origin": "Legal Information Institute, 19 U.S.C. 2414, the Section 301 deadlines",
+   "url": "https://www.law.cornell.edu/uscode/text/19/2414",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t09_kitco_reuters_copper_2026-09-10.md",
+   "origin": "Reuters on Kitco News, the White House copper tariff plan stalls, 10 September 2026",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-09-10/white-house-copper-tariff-plan-stalls-amid-affordability-concerns",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t09_nbs_industry_2026-11.md",
+   "origin": "China's National Bureau of Statistics, industrial output for November 2026, 15 December 2026",
+   "url": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202612/t20261215_1966083.html",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t09_census_c30_2026-12-01.md",
+   "origin": "US Census Bureau, construction spending release of 1 December 2026",
+   "url": "https://www.census.gov/construction/c30/pdf/totsa.pdf",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t09_search_ism_pmi_2025-2026.md",
+   "origin": "ISM manufacturing report for November 2025, and search titles for October and November 2026",
+   "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/pmi/november/",
+   "read": "2027-01-02",
+   "how": "reader and search titles"
+  },
+  {
+   "file": "t09_fred_chntot_2026-11.md",
+   "origin": "BLS import prices for goods from China, FRED series CHNTOT, data to November 2026 (the Desk's Round 37 download)",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CHNTOT",
+   "read": "2027-01-02",
+   "how": "file"
+  },
+  {
+   "file": "t09_cfets_yuan_2026.md",
+   "origin": "CFETS, USD/CNY central parity history for 2026 (the Desk's Round 37 downloads)",
+   "url": "https://www.chinamoney.com.cn/ags/ms/cm-u-bk-ccpr/CcprHisNew",
+   "read": "2027-01-02",
+   "how": "file"
+  },
+  {
+   "file": "t09_search_scotus_ieepa_2026-02-20.md",
+   "origin": "Search titles on the Supreme Court ruling on IEEPA tariffs, February 2026",
+   "url": "https://www.thomsonreuters.com/en-us/help/onesource-global-trade/regulatory-insights/2026/february-20th/supreme-court-rejects-ieepa-as-a-tariff-statute",
+   "read": "2027-01-02",
+   "how": "search titles"
+  },
+  {
+   "file": "t09_search_boeing_737_rate_2026-05.md",
+   "origin": "Search titles on Boeing's 737 production rate, May 2026",
+   "url": "https://airlinegeeks.com/2026/05/27/boeing-ceo-company-cleared-to-increase-737-max-production/",
+   "read": "2027-01-02",
+   "how": "search titles"
+  },
+  {
+   "file": "t09_search_china_steel_exports_2026-12.md",
+   "origin": "Search titles on China's steel output and exports, January to November 2026",
+   "url": "https://www.steelorbis.com/steel-news/latest-news/chinas-steel-exports-down-14-in-jan-nov-up-74-in-nov-from-oct-2026-1496260.htm",
+   "read": "2027-01-02",
+   "how": "search titles"
+  },
+  {
+   "file": "t09_search_eu_steel_measure_2026.md",
+   "origin": "Search titles on the EU steel measure that replaced the safeguard, May to July 2026",
+   "url": "https://policy.trade.ec.europa.eu/enforcement-and-protection/protecting-eu-steelmaking_en",
+   "read": "2027-01-02",
+   "how": "search titles"
+  }
+ ]
+}

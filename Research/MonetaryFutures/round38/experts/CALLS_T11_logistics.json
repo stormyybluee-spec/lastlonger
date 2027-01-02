@@ -1,0 +1,252 @@
+{
+ "theme": 11,
+ "calls": [
+  {
+   "id": "P38-1101",
+   "slot": 1,
+   "kind": "waypoint",
+   "event": "Drewry's World Container Index composite, in its last weekly assessment dated in March 2027, is below 3,500 US dollars per 40ft container.",
+   "resolution_rule": "Source: Drewry's weekly WCI release with the last date in March 2027 (expected Thursday 25 March 2027), read on Drewry's WCI page or, if that page cannot be read, the same assessment as quoted from Drewry by a trade outlet. YES if the composite is below 3,500 US dollars per 40ft. NO if it is 3,500 or more. If no assessment is dated in March 2027, use the last one dated before 1 April 2027.",
+   "resolution_source_url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+   "date": "2027-03-31",
+   "driver": "crowd",
+   "ladder_rung": "Ladder 2, rungs 1 and 2: blank sailings fail to hold prices as the Suez return and new ships add capacity",
+   "calendar": [
+    "2027-01-09 USTR fee suspension on China-linked ships ends at 11:59 pm ET unless extended",
+    "2027-02-06 Lunar New Year, after which Asian export demand usually dips",
+    "2027-03-25 expected last Drewry assessment of March 2027"
+   ],
+   "base_rate": "Comparison: late December to late March moves of the index. By my memory of the index (judgment, not a record read this round), it fell in 2 of the 3 windows from 2023 to 2025 and rose in 2024, when the Red Sea attacks began. From 4,609 dollars on 17 December 2026, this call needs a fall of at least 24 percent.",
+   "chain": [],
+   "chain_product": null,
+   "ending": "",
+   "original": null
+  },
+  {
+   "id": "P38-1102",
+   "slot": 2,
+   "kind": "h6",
+   "event": "In June 2027, more ships a day pass through the Suez Canal than around the Cape of Good Hope, by IMF PortWatch's monthly averages of daily transits of all ship types.",
+   "resolution_rule": "Source: IMF PortWatch Daily_Chokepoints_Data, field n_total, portname 'Suez Canal' and 'Cape of Good Hope', read on or after 10 July 2027. Average the daily counts for 1 to 30 June 2027 for each. YES if the Suez average is higher than the Cape average. NO if it is equal or lower. If PortWatch later revises the series, the first read on or after 10 July 2027 decides.",
+   "resolution_source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0",
+   "date": "2027-06-30",
+   "driver": "decider",
+   "ladder_rung": "Ladder 1, rung 1 holding against rung 2, and Ladder 2, rung 2: the Suez return passes halfway",
+   "calendar": [
+    "2027-02-06 Lunar New Year",
+    "2027-03-31 end of the quarter in which BIMCO expects the Suez return to be complete",
+    "2027-03-31 the Desk's open question P24-03 on the end of the US blockade of Iran falls due",
+    "2027-06-30 end of the month measured"
+   ],
+   "base_rate": "Comparison: months since January 2025 in which Suez beat the Cape on PortWatch: 0 of 24. In 2023, before the Red Sea attacks, Suez averaged 73.7 ships a day and the Cape 49.1. The gap narrowed from minus 44.7 ships a day in October 2026 to minus 25.9 in December 2026.",
+   "chain": [],
+   "chain_product": null,
+   "ending": "",
+   "original": null
+  },
+  {
+   "id": "P38-1103",
+   "slot": 3,
+   "kind": "h6",
+   "event": "The US Section 301 service fees on Chinese-operated and Chinese-built ships (Annexes I, II and III of the April 2025 action) stay suspended on every day from 10 January 2027 to 30 June 2027.",
+   "resolution_rule": "Source: USTR notices in the Federal Register on the Section 301 action on China's targeting of the maritime, logistics and shipbuilding sectors, and USTR's press releases. YES if the notices in force show that no party accrues liability for the Annex I, II or III fees on any day from 10 January 2027 to 30 June 2027, including a suspension extended after the fact with effect from 10 January 2027. NO if any of those fees applies on any day in that window, including a lapse of one day or a restart of one annex only.",
+   "resolution_source_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=China%27s+Targeting+of+the+Maritime%2C+Logistics%2C+and+Shipbuilding+Sectors",
+   "date": "2027-06-30",
+   "driver": "decider",
+   "ladder_rung": "Ladder 2, rung 4: port fees reinstated, tested at its lowest step",
+   "calendar": [
+    "2027-01-09 the suspension ends at 11:59 pm ET unless USTR extends it",
+    "2027-07-10 the US and China trade truce ends unless extended again"
+   ],
+   "base_rate": "Comparison: USTR decisions on this suspension since November 2025: 2 of 2 extended, first to November 2026 and then to 9 January 2027, each in step with the truce. China's mirror fees were paused to the same date (R23B-04). The truce was extended on 23 December 2026 to 10 July 2027.",
+   "chain": [],
+   "chain_product": null,
+   "ending": "",
+   "original": null
+  },
+  {
+   "id": "P38-1104",
+   "slot": 4,
+   "kind": "twist",
+   "event": "Drewry's World Container Index composite falls below 2,000 US dollars per 40ft container in at least one weekly assessment dated from 1 January 2027 to 31 December 2027.",
+   "resolution_rule": "Source: Drewry's weekly WCI releases dated in 2027, read on Drewry's WCI page or, if that page cannot be read, as quoted from Drewry by trade outlets. YES if any composite value dated in 2027 is below 2,000 US dollars per 40ft. NO if every composite value dated in 2027 is 2,000 or more.",
+   "resolution_source_url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+   "date": "2027-12-31",
+   "driver": "crowd",
+   "ladder_rung": "Ladder 2, rung 3: price war, reached while Ladder 1 stays at rung 1",
+   "calendar": [
+    "2027-02-06 Lunar New Year",
+    "2027-03-31 BIMCO's date for a complete Suez return",
+    "2027-07-10 the US and China trade truce ends unless extended",
+    "2027-12-30 expected last Drewry assessment of 2027"
+   ],
+   "base_rate": "Comparison: calendar years in which the index printed below 2,000 dollars at least once. By my memory of the index (judgment, not a record read this round), 2 of the 3 years 2023 to 2025 did. The level in early December 2025 was about 1,954 dollars, derived from a record (4,358 dollars on 10 December 2026 after a 123 percent yearly rise).",
+   "chain": [
+    {
+     "link": "No Red Sea attack sends the big carriers back around Africa for 3 months or more in 2027",
+     "p": 70
+    },
+    {
+     "link": "Given that, the Suez Canal carries more ships than the Cape of Good Hope in at least one month by September 2027 (PortWatch)",
+     "p": 75
+    },
+    {
+     "link": "Given that, with 3.7m TEU of new ships due in 2027, the index prints below 2,000 dollars at least once by 30 December 2027",
+     "p": 70
+    }
+   ],
+   "chain_product": 36.75,
+   "ending": "",
+   "original": {
+    "x_hits": 9,
+    "months": "2026-10 (7 rows), 2026-11 (2 rows), none in 2026-12. The word Suez alone: 0 rows. None of the 9 states the claim.",
+    "records": [
+     "t11_portwatch_chokepoints_monthly_2025-2026.md",
+     "t11_portwatch_saudi_ports_2025-2026.md",
+     "t11_bimco_container_outlook_2026-12-21.md",
+     "t11_shipuniverse_drewry_wci_2026-12-10.md",
+     "t11_containernews_rates_yearend_2026-12-30.md",
+     "t11_seatrade_red_sea_return_2026-09-01.md",
+     "R37C-14",
+     "R37C-15",
+     "R37C-16"
+    ],
+    "gap_claim": "No market was looked at. I expect a reader of the public narrative, and forecasters who read war headlines, to put this near 15 to 20 in 100, because the index more than doubled in 2026 (4,609 dollars on 17 December) and rose with each attack. My 40 is 20 points or more above that. It rests on records the headlines skipped: Suez at a two-year high and the Cape at a two-year low, so the return is already a third done, and BIMCO's record 3.7m TEU of deliveries in 2027 with demand below 2026."
+   }
+  },
+  {
+   "id": "P38-1105",
+   "slot": 5,
+   "kind": "ending",
+   "event": "Ending A, the ships come back and the glut shows: the Suez Canal's November 2027 PortWatch average of daily transits is higher than the Cape of Good Hope's, and Drewry's World Container Index composite in its last December 2027 assessment is below 2,500 US dollars per 40ft.",
+   "resolution_rule": "Fact S: IMF PortWatch Daily_Chokepoints_Data, field n_total, read on or after 10 December 2027 and by 31 December 2027. Average the daily counts for 1 to 30 November 2027 for 'Suez Canal' and for 'Cape of Good Hope'. S is yes if the Suez average is higher. If November 2027 is not yet published on 31 December 2027, use October 2027. Fact R: Drewry's World Container Index composite in its last weekly assessment dated in December 2027 (expected 30 December 2027), read on Drewry's WCI page or, if that page cannot be read, as quoted from Drewry by a trade outlet. R is yes if it is below 2,500 US dollars per 40ft container. If no assessment is dated in December 2027, use the last one dated in 2027. Ending A is YES if S is yes and R is yes. Otherwise NO. Exactly one of endings A, B and C is YES.",
+   "resolution_source_url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+   "date": "2027-12-31",
+   "driver": "crowd",
+   "ladder_rung": "Ladder 1, rung 1 holds, and Ladder 2, rungs 2 and 3",
+   "calendar": [
+    "2027-02-06 Lunar New Year, the usual turn in Asian export demand",
+    "2027-03-31 end of the quarter in which BIMCO expects the Suez return to be complete and Hormuz to begin to reopen",
+    "2027-07-10 the US and China trade truce ends unless extended",
+    "2027-10-11 IMO MEPC 87 opens (to 14 October), with a possible extraordinary session the week after",
+    "2027-12-30 expected last Drewry assessment of 2027"
+   ],
+   "base_rate": "Comparison: the index at the end of a year after a price spike, and the route split. By my memory of the index (judgment), it ended below 2,500 dollars in 2 of the 3 years 2022, 2024 and 2025 (2022 and 2025 yes, 2024 no, with the Red Sea closed). Suez carried more ships than the Cape in 0 of the 24 months from January 2025 to December 2026 (PortWatch), against 73.7 and 49.1 a day in 2023.",
+   "chain": [],
+   "chain_product": null,
+   "ending": "A",
+   "original": null
+  },
+  {
+   "id": "P38-1106",
+   "slot": 6,
+   "kind": "ending",
+   "event": "Ending B, the glut without the canal: Drewry's World Container Index composite in its last December 2027 assessment is below 2,500 US dollars per 40ft, but the Suez Canal's November 2027 PortWatch average of daily transits is not higher than the Cape of Good Hope's.",
+   "resolution_rule": "Fact S: IMF PortWatch Daily_Chokepoints_Data, field n_total, read on or after 10 December 2027 and by 31 December 2027. Average the daily counts for 1 to 30 November 2027 for 'Suez Canal' and for 'Cape of Good Hope'. S is yes if the Suez average is higher. If November 2027 is not yet published on 31 December 2027, use October 2027. Fact R: Drewry's World Container Index composite in its last weekly assessment dated in December 2027 (expected 30 December 2027), read on Drewry's WCI page or, if that page cannot be read, as quoted from Drewry by a trade outlet. R is yes if it is below 2,500 US dollars per 40ft container. If no assessment is dated in December 2027, use the last one dated in 2027. Ending B is YES if R is yes and S is no. Otherwise NO. Exactly one of endings A, B and C is YES.",
+   "resolution_source_url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+   "date": "2027-12-31",
+   "driver": "crowd",
+   "ladder_rung": "Ladder 1, rung 2 or 3, with Ladder 2, rung 3 reached on new ships alone",
+   "calendar": [
+    "2027-02-06 Lunar New Year, the usual turn in Asian export demand",
+    "2027-03-31 end of the quarter in which BIMCO expects the Suez return to be complete and Hormuz to begin to reopen",
+    "2027-07-10 the US and China trade truce ends unless extended",
+    "2027-10-11 IMO MEPC 87 opens (to 14 October), with a possible extraordinary session the week after",
+    "2027-12-30 expected last Drewry assessment of 2027"
+   ],
+   "base_rate": "Comparison: the index at the end of a year after a price spike, and the route split. By my memory of the index (judgment), it ended below 2,500 dollars in 2 of the 3 years 2022, 2024 and 2025 (2022 and 2025 yes, 2024 no, with the Red Sea closed). Suez carried more ships than the Cape in 0 of the 24 months from January 2025 to December 2026 (PortWatch), against 73.7 and 49.1 a day in 2023.",
+   "chain": [],
+   "chain_product": null,
+   "ending": "B",
+   "original": null
+  },
+  {
+   "id": "P38-1107",
+   "slot": 7,
+   "kind": "ending",
+   "event": "Ending C, the squeeze holds: Drewry's World Container Index composite in its last December 2027 assessment is 2,500 US dollars per 40ft or more, whatever the routes do.",
+   "resolution_rule": "Fact S: IMF PortWatch Daily_Chokepoints_Data, field n_total, read on or after 10 December 2027 and by 31 December 2027. Average the daily counts for 1 to 30 November 2027 for 'Suez Canal' and for 'Cape of Good Hope'. S is yes if the Suez average is higher. If November 2027 is not yet published on 31 December 2027, use October 2027. Fact R: Drewry's World Container Index composite in its last weekly assessment dated in December 2027 (expected 30 December 2027), read on Drewry's WCI page or, if that page cannot be read, as quoted from Drewry by a trade outlet. R is yes if it is below 2,500 US dollars per 40ft container. If no assessment is dated in December 2027, use the last one dated in 2027. Ending C is YES if R is no, whatever S is. Otherwise NO. Exactly one of endings A, B and C is YES.",
+   "resolution_source_url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+   "date": "2027-12-31",
+   "driver": "crowd",
+   "ladder_rung": "Ladder 1, rungs 2 to 5, or Ladder 2, rungs 4 and 5",
+   "calendar": [
+    "2027-02-06 Lunar New Year, the usual turn in Asian export demand",
+    "2027-03-31 end of the quarter in which BIMCO expects the Suez return to be complete and Hormuz to begin to reopen",
+    "2027-07-10 the US and China trade truce ends unless extended",
+    "2027-10-11 IMO MEPC 87 opens (to 14 October), with a possible extraordinary session the week after",
+    "2027-12-30 expected last Drewry assessment of 2027"
+   ],
+   "base_rate": "Comparison: the index at the end of a year after a price spike, and the route split. By my memory of the index (judgment), it ended below 2,500 dollars in 2 of the 3 years 2022, 2024 and 2025 (2022 and 2025 yes, 2024 no, with the Red Sea closed). Suez carried more ships than the Cape in 0 of the 24 months from January 2025 to December 2026 (PortWatch), against 73.7 and 49.1 a day in 2023.",
+   "chain": [],
+   "chain_product": null,
+   "ending": "C",
+   "original": null
+  }
+ ],
+ "records": [
+  {
+   "file": "t11_fr_ustr_ships_suspension_2026-11-10.md",
+   "origin": "USTR notice 2026-22867, Federal Register public inspection",
+   "url": "https://public-inspection.federalregister.gov/2026-22867.pdf",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t11_aljazeera_truce_extension_2026-12-24.md",
+   "origin": "Al Jazeera",
+   "url": "https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t11_shipuniverse_drewry_wci_2026-12-10.md",
+   "origin": "ShipUniverse, reporting Drewry's WCI",
+   "url": "https://shipuniverse.com/news/drewry-world-container-index-rises-to-4358-as-december-freight-rate-recovery-continues",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t11_containernews_rates_yearend_2026-12-30.md",
+   "origin": "Container News, reporting Drewry, SSE and Freightos",
+   "url": "https://container-news.com/container-freight-rates-rise-ahead-of-year-end/",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t11_bimco_container_outlook_2026-12-21.md",
+   "origin": "BIMCO, republished by Cyprus Shipping News",
+   "url": "https://cyprusshippingnews.com/2026/12/21/bimco-container-shipping-market-overview-outlook/",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t11_seatrade_red_sea_return_2026-09-01.md",
+   "origin": "Seatrade Maritime News",
+   "url": "https://seatrade-maritime.com/containers/container-lines-edge-towards-full-suez-and-red-sea-return",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t11_marex_imo_mepc85_2026-12-04.md",
+   "origin": "The Maritime Executive",
+   "url": "https://maritime-executive.com/article/imo-defers-decarbonization-adoption-with-more-discussions-set-for-2027",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t11_portwatch_saudi_ports_2025-2026.md",
+   "origin": "IMF PortWatch Daily_Ports_Data",
+   "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Ports_Data/FeatureServer/0",
+   "read": "2027-01-02",
+   "how": "public API query, summed by month"
+  },
+  {
+   "file": "t11_portwatch_chokepoints_monthly_2025-2026.md",
+   "origin": "IMF PortWatch Daily_Chokepoints_Data (the Desk's copy, plus a 2023 query)",
+   "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0",
+   "read": "2027-01-02",
+   "how": "computed from the Desk record round37/records/pw_chokepoints_daily_2025-01-01_2026-12-27.json, and a public API query for 2023"
+  }
+ ]
+}

@@ -1,0 +1,1439 @@
+{
+ "version": 1,
+ "about": "Belief registry, version 6.1 trial (PLAN 8.9.2, proposed R-BLIND-FIRST and R-BELIEF-RECORD). Registered numbers stay in round*/prereg.json and are never edited. Blind rows are numbers written without seeing the Desk or any market. Updates are the Desk's dated trial numbers after seeing both.",
+ "items": {
+  "P20-15": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 87,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [
+    {
+     "date": "2026-12-25",
+     "p": 85,
+     "factor": 2.4,
+     "why": "The US extension of 23 December and the commerce ministry's December statement that it would carry out a further extension point to a new numbered announcement before 10 January. The last two end dates were met by one announcement covering all six items, 1 to 3 days before expiry (blind file).",
+     "sources": [
+      "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848"
+     ]
+    }
+   ],
+   "state": {
+    "for": [],
+    "against": [
+     "A narrower package in answer to the US chip bill"
+    ],
+    "open": [],
+    "next_review": "2027-01-10"
+   }
+  },
+  "P32-03": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 93,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [
+    {
+     "date": "2026-12-25",
+     "p": 90,
+     "factor": 3.9,
+     "why": "On 23 December 2026 the US Treasury Secretary and the US Trade Representative said in a joint statement that the truce runs to 10 July 2027. That is one day before the window, so YES needs the follow-up texts (an executive order, a Federal Register notice or a commerce ministry announcement) between 24 December and 10 January. Both earlier extensions had dated legal texts before the old end date.",
+     "sources": [
+      "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848",
+      "https://www.ctvnews.ca/world/trumps-tariffs/article/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/"
+     ]
+    }
+   ],
+   "state": {
+    "for": [],
+    "against": [
+     "A strict reading if no new text appears inside the window"
+    ],
+    "open": [],
+    "next_review": "2027-01-10"
+   }
+  },
+  "P24-08": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 40,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Blind number only, within 15 points of the Desk. Review at the next round that touches this theme."
+    ],
+    "next_review": "2027-01-11"
+   }
+  },
+  "P32-13": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 90,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Kept at 70 until the Desk reads the customs table itself. On the blind's arithmetic (December 2025 at 357.8 billion dollars, November 2026 at 429.7) it would be about 85."
+    ],
+    "next_review": "2027-01-14"
+   }
+  },
+  "P24-07": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 63,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Blind number only, within 15 points of the Desk. Review at the next round that touches this theme."
+    ],
+    "next_review": "2027-01-15"
+   }
+  },
+  "P33-06": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 55,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [
+    {
+     "date": "2026-12-25",
+     "p": 30,
+     "factor": 1.3,
+     "why": "Bank of Russia rates cut the fund's ready money by about 15 billion roubles from the 1 December valuation to 25 December (yuan 12.327 to 12.259 roubles, gold 9,466.7 to 9,448.1 roubles a gram, on 181.1 billion yuan and about 132 tonnes). YES needs about 67 billion more from sales or prices by the 1 January valuation. The blind's 55 assumes deficit draws of about 55 billion a month, but the Desk's card found that November's fall came mostly from price (creative item CR-P1-37).",
+     "sources": [
+      "https://www.cbr.ru/scripts/xml_metall.asp",
+      "https://www.cbr.ru/scripts/XML_dynamic.asp"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "p": 22,
+     "factor": 0.66,
+     "why": "Curiosity probe CU-003 read the records behind the Desk's open question. The ministry is buying, not selling: 176.5 billion roubles of currency and gold from 7 December to 14 January, after 312.63 billion in November (its notice, as reported on 3 December). Purchases do not reach the fund's ready money within the month: the end-November holdings priced at end-October Bank of Russia rates give 3,567.5 billion, within 11 billion of the ministry's 3,578.5 for end-October. On 9 December the ministry sold 1.5 trillion roubles of bonds in one day and met its borrowing plan for the year, so a year-end draw for the deficit is less likely. YES now rests mostly on prices: the yuan and gold must lose about 2.0% in roubles by the rates for 31 December, which the basket did in 10 of 56 four-day windows since October.",
+     "sources": [
+      "https://ru.themoscowtimes.com/2026/12/03/minfin-i-cbr-vdvoe-sokratyat-pokupki-valyuty-v-dekabre-do-7-42-mlrd-r-v-den-a813520",
+      "https://ru.themoscowtimes.com/2026/12/09/fakticheskoe-pechatanie-deneg-minfin-pri-pomoshchi-cb-vzyal-v-dolg-dlya-a813992",
+      "https://minfin.gov.ru/common/upload/library/2026/12/main/Dannye_20261201.xlsx",
+      "https://www.cbr.ru/scripts/XML_dynamic.asp?date_req1=01/10/2026&date_req2=24/12/2026&VAL_NM_RQ=R01375"
+     ]
+    }
+   ],
+   "state": {
+    "for": [
+     "A fall of about 2.0% in the rouble value of the fund's yuan and gold by the rates for 31 December",
+     "A year-end placement of ready money into other assets"
+    ],
+    "against": [
+     "The ministry is buying, not selling, from 7 December to 14 January, and purchases do not reach the ready money within the month (CU-003)",
+     "The year's borrowing plan was met on 9 December, so a deficit draw is less needed (CU-003)"
+    ],
+    "open": [
+     "The Bank of Russia rates in force on 31 December, and any December placement shown in the ministry's January file"
+    ],
+    "next_review": "2027-01-05"
+   }
+  },
+  "P33-09": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 74,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Blind number only, within 15 points of the Desk. Review at the next round that touches this theme."
+    ],
+    "next_review": "2027-01-20"
+   }
+  },
+  "P33-11": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 60,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Blind number only, within 15 points of the Desk. Review at the next round that touches this theme."
+    ],
+    "next_review": "2027-01-20"
+   }
+  },
+  "P24-10": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 20,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Kept at 75. The blind's 20 rests on no back-to-back rises in this cycle and a soft November CPI, which the Desk already weighed. The market at 88 prices the December press conference. A log-odds blend that weights the market four times gives 79. Trigger: the December CPI on 13 January."
+    ],
+    "next_review": "2027-01-13"
+   }
+  },
+  "P31-03": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 78,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Blind number only, within 15 points of the Desk. Review at the next round that touches this theme."
+    ],
+    "next_review": "2027-01-25"
+   }
+  },
+  "P33-07": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 27,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [
+    {
+     "date": "2026-12-25",
+     "p": 45,
+     "factor": 0.55,
+     "why": "The Desk's 60 leaned on the ECB's February outlook of a return to profit in 2026 or the year after. Rates then rose three times in 2026, from 2.00% to 2.75% (ECB Data Portal). Higher rates raise what the ECB pays on its euro liabilities faster than its fixed-rate bonds earn, as in its 2023 to 2025 losses. Gold and dollar gains go to revaluation accounts, not to profit (creative item CR-P1-08). The blind estimate is 27.",
+     "sources": [
+      "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV"
+     ]
+    }
+   ],
+   "state": {
+    "for": [
+     "Income on banknotes and dollar reserves also rises with rates"
+    ],
+    "against": [],
+    "open": [],
+    "next_review": "2027-01-25"
+   }
+  },
+  "P31-07": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 25,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [
+    {
+     "date": "2026-12-25",
+     "p": 45,
+     "factor": 0.67,
+     "why": "The blind file reads the Bank of Russia's monthly data: January to October gives 22.7 billion dollars, so November and December need 7.3 billion, against a July to October average near 0.6 billion a month. The Desk's 55 rested on the quarterly figures to September. The Desk has not yet read the monthly table itself, so this is a partial move.",
+     "sources": [
+      "https://www.cbr.ru/eng/statistics/macro_itm/svs/"
+     ]
+    }
+   ],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Read the Bank of Russia monthly table for November when it is published"
+    ],
+    "next_review": "2027-01-20"
+   }
+  },
+  "P5-57": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 92,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [
+    {
+     "date": "2026-12-25",
+     "p": 88,
+     "factor": 3.9,
+     "why": "The adopted 2027 finance law states a 2027 deficit target of 5.0% of GDP (blind file, consistent with the 18 December adoption reports). No needs a new stated target above 5.0% by 28 February.",
+     "sources": [
+      "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-les-deux-textes-definitivement-adoptes-apres-le-rejet-d"
+     ]
+    }
+   ],
+   "state": {
+    "for": [],
+    "against": [
+     "A new government could restate the target"
+    ],
+    "open": [],
+    "next_review": "2027-01-25"
+   }
+  },
+  "P21-03": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 83,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Kept at 60 until the Desk reads BEA's third-quarter table itself. On the blind's figure of 14.85% of GDP in the third quarter it would be about 80."
+    ],
+    "next_review": "2027-01-20"
+   }
+  },
+  "P23-10": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 57,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Blind number only, within 15 points of the Desk. Review at the next round that touches this theme."
+    ],
+    "next_review": "2027-01-25"
+   }
+  },
+  "P24-12": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 52,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [
+    {
+     "date": "2026-12-25",
+     "p": 42,
+     "factor": 1.3,
+     "why": "The Desk's 35 implies about 20% yearly volatility for Brent on a barrier at 100 dollars. The blind's barrier arithmetic at 40% to 55% volatility gives 56 to 63 before a factor for backwardation. The Desk has not measured Brent's recent volatility itself, so this is a partial move.",
+     "sources": [
+      "https://www.eia.gov/dnav/pet/hist/RBRTED.htm"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "p": 52,
+     "factor": 1.5,
+     "why": "Curiosity probe CU-002 measured the volatility the Desk lacked. Brent's daily moves since 1 September give about 72% a year (EIA spot price on FRED), and options on oil price about 38% (CBOE crude oil volatility index, 23 December). Brent was 93.05 dollars on 22 December after an 8.1% jump on 17 December, and reached 135.51 in the autumn. With 68 trading days to 31 March, a barrier at 100 dollars checked on daily settles gives 46 to 61 at 35% to 38% volatility, for a front month between 90 and 93 dollars, the lower end when monthly rolls in backwardation pull the path down. The Desk moves to 52, near the middle. It does not use the higher realised figure, because options price the months ahead.",
+     "sources": [
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd=2026-01-01",
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=OVXCLS&cosd=2026-01-01"
+     ]
+    }
+   ],
+   "state": {
+    "for": [
+     "Options price about 38% volatility, and realised volatility since September is about 72% (CU-002)",
+     "Brent reached 135.51 dollars in the autumn and jumped 8.1% on 17 December (CU-002)"
+    ],
+    "against": [
+     "The front month sits below spot when the curve is in backwardation, and each roll moves to a cheaper month (CU-002)",
+     "The volatility index is built from options on a fund that tracks US crude, so Brent's own figure may be a little lower (CU-002)"
+    ],
+    "open": [
+     "The ICE front-month settle, which the Desk has not read (spot was 93.05 dollars on 22 December)"
+    ],
+    "next_review": "2027-01-15"
+   }
+  },
+  "P28-01": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 85,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Kept at 75. The blind's 85 used about 274 billion dollars of room, which is total debt against the limit. The debt that counts was 40,632.9 billion on 23 December, 471.1 billion below the limit of 41,104.0 billion (Daily Treasury Statement table III-C)."
+    ],
+    "next_review": "2027-01-20"
+   }
+  },
+  "P32-05": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 72,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Blind number only, within 15 points of the Desk. Review at the next round that touches this theme."
+    ],
+    "next_review": "2027-01-25"
+   }
+  },
+  "P32-11": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 24,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Blind number only, within 15 points of the Desk. Review at the next round that touches this theme."
+    ],
+    "next_review": "2027-01-25"
+   }
+  },
+  "P5-58": {
+   "blind": [
+    {
+     "date": "2026-12-25",
+     "p": 62,
+     "by": "blind estimator, pilot 1",
+     "file": "engine/pilots/2026-12-25/BLIND_P1.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [],
+    "against": [],
+    "open": [
+     "Blind number only, within 15 points of the Desk. Review at the next round that touches this theme."
+    ],
+    "next_review": "2027-01-25"
+   }
+  },
+  "P33-01": {
+   "blind": [],
+   "updates": [
+    {
+     "date": "2026-12-25",
+     "p": 27,
+     "factor": 0.3,
+     "why": "Distribution trial (R-DISTRIBUTION). Debt was 40,833.9 billion dollars on 23 December, so 41 trillion needs 166.1 billion more by 31 December, a rise of 0.41%. In the nine half-year ends since 2018 with no binding debt limit, debt rose 0.24% to 0.48% over the same days, 0.35% on average with a spread of about 0.08%, which gives about 26 in 100. The two latest, closest in structure, rose 138.7 and 141.8 billion.",
+     "sources": [
+      "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny"
+     ]
+    }
+   ],
+   "state": {
+    "for": [
+     "Year-end trust fund interest and month-end note settlement add about 140 billion on the last day"
+    ],
+    "against": [
+     "The 23 December level fell 31 billion, so the base is lower than in the Desk's 22 December estimate"
+    ],
+    "open": [],
+    "next_review": "2026-12-31"
+   }
+  },
+  "P5-52": {
+   "blind": [],
+   "updates": [
+    {
+     "date": "2026-12-25",
+     "p": 90,
+     "factor": 13.5,
+     "why": "The 2027 finance law was finally adopted on 18 December 2026 under Article 49.3 and sent to the Constitutional Council, which must rule by 31 December so the law can be published before 1 January. Year-end budgets in December 2022 and December 2023 were published on 30 and 29 December. No needs a ruling or publication after 31 December, or a full censure. The Desk's scoring file of 24 December had noted the adoption and five referrals, but the registered number had no way to move. Tested through creative lead CR-P1-04.",
+     "sources": [
+      "https://lcp.fr/actualites/budget-et-maintenant-la-balle-revient-au-conseil-constitutionnel-447217",
+      "https://www.touteleurope.eu/vie-politique-des-etats-membres/les-budgets-2027-de-l-etat-et-de-la-securite-sociale-definitivement-adoptes/"
+     ]
+    }
+   ],
+   "state": {
+    "for": [],
+    "against": [
+     "A late ruling or a censure of the whole law"
+    ],
+    "open": [],
+    "next_review": "2026-12-31"
+   }
+  },
+  "P20-20": {
+   "updates": [
+    {
+     "date": "2026-12-25",
+     "p": 78,
+     "factor": 1.5,
+     "why": "The December report's public text says the market looks set to be in surplus for both 4Q26 and 2027, and its own 2027 figures give supply 2.5 million barrels a day above demand (SRC-030A). Against: supply is forecast to recover through 2027, and a news report has stocks rebuilding only from about mid-2027. The item is void if the 1Q27 figure is not found by 31 January 2027 (D-20-03).",
+     "sources": [
+      "https://www.iea.org/reports/oil-market-report-december-2026"
+     ]
+    }
+   ],
+   "state": {
+    "for": [
+     "Surplus for 4Q26 and 2027 in the IEA's own words",
+     "2027 supply 106.9 against demand 104.4 million barrels a day"
+    ],
+    "against": [
+     "Supply recovers through 2027, so early 2027 could be tighter",
+     "Stocks rebuilding only from about mid-2027 (a news report)"
+    ],
+    "open": [
+     "The IEA's 1Q27 figure, which sits in the subscriber table"
+    ],
+    "next_review": "2027-01-31"
+   }
+  },
+  "P23-11": {
+   "updates": [
+    {
+     "date": "2026-12-25",
+     "p": 16,
+     "factor": 0.75,
+     "why": "Swift's own tracker (read in the owner's browser, SRC-030A) puts the yuan at 2.95% of world payments in October 2026, down from 3.26% in August (S9-008). Reaching 3.5% by June 2027 needs a rise of more than half a point.",
+     "sources": [
+      "https://www.swift.com/sites/default/files/files/global_currency_tracker_november_2026.pdf"
+     ]
+    }
+   ],
+   "state": {
+    "for": [
+     "The yuan reached about 4.7% in mid 2024, so a spike is possible"
+    ],
+    "against": [
+     "2.95% in October 2026, lower than in August"
+    ],
+    "open": [],
+    "next_review": "2027-01-31"
+   }
+  },
+  "P34-06": {
+   "updates": [
+    {
+     "date": "2026-12-25",
+     "p": 74,
+     "factor": 1.2,
+     "why": "The Council's own release (read in the owner's browser, SRC-030A) confirms the provisional agreement of 10 December 2026, which the registered number took from news reports. The texts still need legal finishing and formal votes, and the release expects a pilot in 2027.",
+     "sources": [
+      "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/"
+     ]
+    }
+   ],
+   "state": {
+    "for": [
+     "Provisional agreement confirmed by the Council (10 December 2026)",
+     "A pilot expected in 2027"
+    ],
+    "against": [
+     "Legal review and two formal votes still to come",
+     "The holding limit needs a later Council decision"
+    ],
+    "open": [
+     "The date of the Parliament's plenary vote"
+    ],
+    "next_review": "2027-03-31"
+   }
+  },
+  "P35-01": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 40,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 26,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 40,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "CCC spread at 13.35, its 2026 high 14.17 on 25 November",
+     "Software and other weak loans under pressure in private credit"
+    ],
+    "against": [
+     "No day at 15 in the 3-year FRED file",
+     "Spreads eased in December"
+    ],
+    "open": [
+     "Default rates for the lowest rated borrowers in early 2027"
+    ],
+    "next_review": "2027-03-31"
+   }
+  },
+  "P35-02": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 86,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 95,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 95,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [
+    {
+     "date": "2026-12-30",
+     "p": 96,
+     "factor": 1.53,
+     "why": "Pass C2 (CR-35-33): Ares Strategic Income Fund, about 22 billion dollars, prorated in Q4 2026 for the fourth quarter in a row, with 11.9 percent of shares asked. With three large funds asking 9 to 17 percent, all of them falling under 5 percent in one quarter is less likely than the court allowed.",
+     "sources": [
+      "https://stockanalysis.com/news/ares-strategic-income-fund-caps-withdrawals-q4-2026/"
+     ]
+    }
+   ],
+   "state": {
+    "for": [
+     "OCIC expected to accept about 30 percent of Q3 2026 requests",
+     "BCRED's Q4 2026 requests about 9 percent against a 5 percent cap",
+     "Ares Strategic Income Fund prorated in Q4 2026 for the fourth quarter in a row (R35A-11)"
+    ],
+    "against": [
+     "Some funds raised caps to pay all requests in 2026"
+    ],
+    "open": [
+     "Which funds publish Q1 2027 results by 15 May"
+    ],
+    "next_review": "2027-03-31"
+   }
+  },
+  "P35-03": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 25,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 13,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 22,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "Requests far above caps at large funds through 2026",
+     "Leg (d) adds listings and mergers that end repurchases"
+    ],
+    "against": [
+     "Proration, not suspension, has been the answer so far",
+     "CCC spread far below 18"
+    ],
+    "open": [
+     "Net asset value marks at the end of each quarter"
+    ],
+    "next_review": "2027-03-31"
+   }
+  },
+  "P35-04": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 13,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 11,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 20,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "Debt limit deal odds rise through 2027 (Kalshi 38 percent by 1 July, 62 percent by 1 October)",
+     "The 2025 refill after the debt limit rise pushed SOFR 15 basis points or more over IORB on 8 days",
+     "The reverse repo buffer that delayed the 2025 spikes is gone (R35B-12)"
+    ],
+    "against": [
+     "The Fed is buying bills, which adds reserves",
+     "2026 high only 13 basis points"
+    ],
+    "open": [
+     "The date of a debt limit deal",
+     "The pace of Fed bill buying"
+    ],
+    "next_review": "2027-03-31"
+   }
+  },
+  "P35-05": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 17,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 22,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 26,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [
+    {
+     "date": "2026-12-30",
+     "p": 16,
+     "factor": 0.72,
+     "why": "Pass C2 (CR-35-39): in 2026 the Fed's repo took mostly mortgage bonds on its busiest days. On 30 November 2026 Treasuries were 8.2 of 41.7 billion, and Treasuries alone never reached 25 billion in 2026. The rule counts Treasuries only.",
+     "sources": [
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RPONMBSD",
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RPONTSYD"
+     ]
+    }
+   ],
+   "state": {
+    "for": [
+     "Month ends reached 22 to 23 billion in late November 2026",
+     "The window holds the 31 March quarter end"
+    ],
+    "against": [
+     "While the debt limit binds, the Treasury spends its cash and reserves rise",
+     "Only 2 days at 25 or more since 2025",
+     "Treasuries never reached 25 billion dollars in the Fed's repo in 2026, even when the total passed 41 billion (R35B-13)"
+    ],
+    "open": [
+     "The size of the Fed's bill buying in Q1 2027"
+    ],
+    "next_review": "2027-01-31"
+   }
+  },
+  "P35-06": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 7,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 7,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 9,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "Hedge fund leverage at its highest since 2013",
+     "A debt limit fight in 2027"
+    ],
+    "against": [
+     "No day 50 basis points over IORB since 2021",
+     "The Fed has a standing repo facility"
+    ],
+    "open": [
+     "The size of leveraged Treasury trades"
+    ],
+    "next_review": "2027-03-31"
+   }
+  },
+  "P35-07": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 35,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 42,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 22,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "49 percent of 62-day windows since 2023 held a rise this large",
+     "A Bank of Japan rise in March priced at about 72 percent",
+     "37 percent of windows that began after a 62-day fall held such a rise (R35C-13)"
+    ],
+    "against": [
+     "Fourth quarter range 3.867 to 4.168, momentum fading",
+     "Solid demand at the 8 December auction (news report)"
+    ],
+    "open": [
+     "Japan's 2027 budget and bond issue plan"
+    ],
+    "next_review": "2027-01-31"
+   }
+  },
+  "P35-08": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 58,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 58,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 52,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "The yen near 162 per dollar, close to where the Ministry bought yen in 2024 and 2026",
+     "Yen buying in 5 of the last 10 half-years"
+    ],
+    "against": [
+     "No buying from 4 August to 28 December 2026 with the yen near 160 to 164",
+     "Bank of Japan rises may lift the yen"
+    ],
+    "open": [
+     "The yen level that triggers action in 2027",
+     "The 2026 actions came at new highs: a new high above about 164 or a fast move looks like the trigger (R35C-12)"
+    ],
+    "next_review": "2027-03-31"
+   }
+  },
+  "P35-09": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 31,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 29,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 21,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "16 sharp yen rises since 1971, 4 since 2000",
+     "A large carry trade funded in yen"
+    ],
+    "against": [
+     "The 30-year yield has not jumped 0.50 in 20 days since April 2025"
+    ],
+    "open": [
+     "The size of the carry trade"
+    ],
+    "next_review": "2027-03-31"
+   }
+  },
+  "P35-10": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 50,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 43,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 42,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "49 of 70 cities fell in each of the last three months"
+    ],
+    "against": [
+     "The count has stayed just below 50 for three months",
+     "Second-hand prices are weaker than new homes"
+    ],
+    "open": [
+     "The December 2026 table in mid January"
+    ],
+    "next_review": "2027-01-31"
+   }
+  },
+  "P35-11": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 40,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 25,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 45,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "A university expert expects a slight rise in special bonds in 2027",
+     "The December 2026 work conference called for a more active budget"
+    ],
+    "against": [
+     "The quota was flat at 4.4 trillion in 2025 and 2026",
+     "A rating firm's neutral case is 4.4"
+    ],
+    "open": [
+     "The deficit target in March 2027"
+    ],
+    "next_review": "2027-01-31"
+   }
+  },
+  "P35-12": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 8,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 20,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 10,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "The June 2027 deadline to leave the platform list forces weak vehicles out",
+     "Net bond financing of these vehicles was negative in 2026"
+    ],
+    "against": [
+     "Debt swaps lowered the cost of hidden debt",
+     "No public bond failure beyond grace found for 2024 to 2026"
+    ],
+    "open": [
+     "Which vehicles fail to leave the list by June"
+    ],
+    "next_review": "2027-03-31"
+   }
+  },
+  "P35-13": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 9,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 5,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 5,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [
+    {
+     "date": "2026-12-30",
+     "p": 9,
+     "factor": 1.55,
+     "why": "Pass C2 (CR-35-45): after a two-quarter fall, a two-quarter rise of 0.12 or more came in 4 of 28 cases since 2015 (14 percent), all at the 2020 and 2023 shocks. No shock is in the data now, so the court moves only part of the way.",
+     "sources": [
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRCRELEXFACBS"
+     ]
+    }
+   ],
+   "state": {
+    "for": [
+     "Office loans keep maturing in 2027",
+     "After a two-quarter fall, a rise of 0.12 or more came in 4 of 28 cases since 2015 (R35E-09)"
+    ],
+    "against": [
+     "Bank delinquency at 1.48 percent, far from 1.60 in one release"
+    ],
+    "open": [
+     "The 2026 Q4 release"
+    ],
+    "next_review": "2027-03-31"
+   }
+  },
+  "P35-14": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 43,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 43,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 43,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "Office rate 12.33 percent in October 2026, the highest of any property type"
+    ],
+    "against": [
+     "Two readings of 11.87 percent for November",
+     "Cures outpaced new delinquencies in November",
+     "November 2026 office rate 11.87 percent, down 46 basis points (R35E-04)"
+    ],
+    "open": [
+     "The confirmed November and December office rates"
+    ],
+    "next_review": "2027-01-31"
+   }
+  },
+  "P35-15": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 12,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 9,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 7,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "Seven US bank failures in 2026, the largest 5.92 billion dollars"
+    ],
+    "against": [
+     "No failure of 10 billion dollars or more since 2023",
+     "Bank property delinquency half the trigger",
+     "Years with many small failures were not followed by large ones (R35E-08)"
+    ],
+    "open": [
+     "Deposit flows at mid-size banks"
+    ],
+    "next_review": "2027-03-31"
+   }
+  },
+  "P35-16": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 35,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 42,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 42,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "The Nasdaq fell 18 percent from its high by 20 November",
+     "Debt costs of AI builders rose sharply"
+    ],
+    "against": [
+     "It recovered to 24,936 by 29 December",
+     "Needs a fresh 11.5 percent fall"
+    ],
+    "open": [
+     "AI spending plans in early 2027 results"
+    ],
+    "next_review": "2027-03-31"
+   }
+  },
+  "P35-17": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 13,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 8,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 9,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "Bond prices near 79 cents and yields of 15 to 16 percent",
+     "About 11 billion dollars due in 2027 by a secondary reading of the September filing",
+     "Markets at 14 to 18.5 percent"
+    ],
+    "against": [
+     "A new 4.3 billion dollar investment-grade loan in December 2026",
+     "Covenants met at 30 September",
+     "NVIDIA will rent CoreWeave's unused capacity up to 6.3 billion dollars (R35F-10)"
+    ],
+    "open": [
+     "Refinancing of the 2027 debt",
+     "Court ruling on pass C2 (CR-35-40): the event text decides. A rating firm's default call is a source, not an event. A swap of notes for less with no missed payment and no court filing does not count"
+    ],
+    "next_review": "2027-03-31"
+   }
+  },
+  "P35-18": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 26,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 22,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 32,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "The Nasdaq already fell 18 percent once in 2026",
+     "Default markets on several AI borrowers at 12 to 28 percent before 2028"
+    ],
+    "against": [
+     "A 30 percent fall from the high needs a deep bear market"
+    ],
+    "open": [
+     "Whether AI revenue keeps up with spending",
+     "NVIDIA's support for partners, up to 118 billion dollars at most, links its balance sheet to the borrowers, and S&P named it as a path to a further cut (R35F-09, R35F-10)"
+    ],
+    "next_review": "2027-03-31"
+   }
+  },
+  "P35-19": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 45,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 50,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 50,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "Bitcoin fell 46 percent in 2026",
+     "Swings of about 50 percent a year"
+    ],
+    "against": [
+     "It held above 43,000 in December"
+    ],
+    "open": [
+     "Flows after the stablecoin law takes effect"
+    ],
+    "next_review": "2027-01-31"
+   }
+  },
+  "P35-20": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 25,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 9,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 20,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [
+    {
+     "date": "2026-12-30",
+     "p": 19,
+     "factor": 0.83,
+     "why": "Pass C2 (CR-35-36): news reports put the count at 847,363 when buying paused on 29 June 2026 and 847,666 on 28 September, so the 5,226 coins sold in July and August were bought back by the quarter end. The 2026 sales did not lower a quarter-end count the Desk can see. The sale program is still open and the offset was narrow, so the court stays a little above the blind pool.",
+     "sources": [
+      "https://theblock.co/news/business/2026-09-28-even-more-orange-michael-saylor-strategy-bitcoin-416976",
+      "https://www.theblock.co/news/business/2026-06-29-strategy-buys-btc-mstr-strc-collapse-bitcoin-holdings-underwater-406512"
+     ]
+    }
+   ],
+   "state": {
+    "for": [
+     "Its bitcoin is worth less than its average cost",
+     "Strategy sold bitcoin in 2026 under a sale program that is still open (R35G-12)"
+    ],
+    "against": [
+     "A cash reserve of about 4.5 billion dollars to pay dividends and interest",
+     "Count at the end of September 2026 above late June despite 5,226 coins sold (R35G-13)"
+    ],
+    "open": [
+     "Strategy's holdings at 31 December 2026"
+    ],
+    "next_review": "2027-01-31"
+   }
+  },
+  "P35-21": {
+   "blind": [
+    {
+     "date": "2026-12-30",
+     "p": 8,
+     "by": "Blind estimator A, Round 35",
+     "file": "round35/blind/BLIND_R35_A.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 6,
+     "by": "Blind estimator B, Round 35",
+     "file": "round35/blind/BLIND_R35_B.json"
+    },
+    {
+     "date": "2026-12-30",
+     "p": 5,
+     "by": "Blind estimator C, Round 35",
+     "file": "round35/blind/BLIND_R35_C.json"
+    }
+   ],
+   "updates": [],
+   "state": {
+    "for": [
+     "Strategy's preferred dividends depend on raising money",
+     "USDT supply fell from 190 to under 172 billion in 2026"
+    ],
+    "against": [
+     "A large cash reserve at Strategy",
+     "USDC and USDT held near 1 dollar through 2026"
+    ],
+    "open": [
+     "Stablecoin reserve reports under the new law"
+    ],
+    "next_review": "2027-03-31"
+   }
+  }
+ }
+}

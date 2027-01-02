@@ -1,0 +1,210 @@
+[
+ {
+  "file": "cmi_millennium_rules.html",
+  "bytes": 172265,
+  "sha256": "bf452732c7054e30bffdb56a5995cf9fe7f1dc84f2afe58536b164f5c5085d97",
+  "origin": "Clay Mathematics Institute, rules for the Millennium Prize Problems",
+  "url": "https://www.claymath.org/millennium-problems/rules/",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "eurostat_ddn_20260326_4.html",
+  "bytes": 185150,
+  "sha256": "c0ecde72235b75ebc1e2d70fe84573e9fa550a1b5812b3fd5012047babe3a42c",
+  "origin": "Eurostat news item of 26 March 2026 (EU trade with China in 2025)",
+  "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260326-4",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "eurostat_nama_10_lp_ulc_ea20.json",
+  "bytes": 3186,
+  "sha256": "0a5b050ebdd83ed92f43ebe50a0533959ad9e5bea3a32dbeabf147300286b64b",
+  "origin": "Eurostat API, real labour productivity per person, percent change, euro area and EU",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_lp_ulc?format=JSON&geo=EA20&geo=EU27_2020&na_item=RLPR_PER&unit=PCH_PRE&sinceTimePeriod=2015",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "EXJPUS.csv",
+  "bytes": 13371,
+  "sha256": "c38c2a5a6c1860361d736e4ab6ae44221865484a7a138a6a74e475ac74b07cb0",
+  "origin": "FRED, St. Louis Fed, series EXJPUS (yen per US dollar, monthly)",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=EXJPUS",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "imf_weo_BCA_NGDPD.json",
+  "bytes": 124739,
+  "sha256": "dc00ba1e77238d02b3ed2cf4d2a49fa305ab65ced41907f49efc77fb3e54e405",
+  "origin": "IMF World Economic Outlook DataMapper API, current account balance (percent of GDP)",
+  "url": "https://www.imf.org/external/datamapper/api/v1/BCA_NGDPD/CHN/JPN/DEU/USA",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "IMPCH.csv",
+  "bytes": 11808,
+  "sha256": "f30bfcab11e0f81559c736d0c6feca18f3d3ac06d465903362013d859233ce20",
+  "origin": "FRED, St. Louis Fed, series IMPCH (US imports of goods from China, Census Bureau, monthly)",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IMPCH",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "kalshi_KXALPOGERETRACT.json",
+  "bytes": 6694,
+  "sha256": "b6beff16d57d68b5f3a16cae7c696c96e1ec2a9834815982122a1cd798a0b7ff",
+  "origin": "Kalshi API, markets in series KXALPOGERETRACT (retraction of the Riemann proof claim)",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXALPOGERETRACT&limit=200",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "kalshi_KXCHTRADEBAL.json",
+  "bytes": 27,
+  "sha256": "50699ea1db13415ea46ec367dcfa58decd9660083271c5dc061561f38337fbac",
+  "origin": "Kalshi API, markets in series KXCHTRADEBAL (China balance of trade, monthly)",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXCHTRADEBAL&limit=200",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "kalshi_KXCOMPANYACTIONWAYMO.json",
+  "bytes": 4342,
+  "sha256": "3b6e744a3c6135e6556b5846bad6716e380b6370897d68f13c39d008a15c06f2",
+  "origin": "Kalshi API, markets in series KXCOMPANYACTIONWAYMO (Waymo paid rides per week)",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXCOMPANYACTIONWAYMO&limit=200",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "kalshi_KXNFPRODYOY.json",
+  "bytes": 14741,
+  "sha256": "a59cc1b9f2b86ec40d7632673bff744a8025f71b4ed03c776c6a331c0e1998b5",
+  "origin": "Kalshi API, markets in series KXNFPRODYOY (US nonfarm labour productivity growth, year on year)",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNFPRODYOY&limit=200",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "kalshi_KXRIEMANN.json",
+  "bytes": 8551,
+  "sha256": "52744c25eb391bfb100d75fd27c806c94a5175d790bcab8e6772c8f01c01b816",
+  "origin": "Kalshi API, markets in series KXRIEMANN (Riemann hypothesis solved)",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXRIEMANN&limit=200",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "kalshi_KXTARIFFRATEPRC.json",
+  "bytes": 14634,
+  "sha256": "06f8a986877d4280c3bd479367d962d460ab4b8b78f601d54a43325a7a2dc1ab",
+  "origin": "Kalshi API, markets in series KXTARIFFRATEPRC (US tariff rate on China)",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXTARIFFRATEPRC&limit=200",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "kalshi_KXUSCHINATRUCE.json",
+  "bytes": 12737,
+  "sha256": "7cfaa79b5694d441d405dfcba366dda546acfaa9fb33ce3c0e255abf2a10d9c7",
+  "origin": "Kalshi API, markets in series KXUSCHINATRUCE (US and China trade truce extension)",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXUSCHINATRUCE&limit=200",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "kalshi_series_selected.json",
+  "bytes": 3744,
+  "sha256": "440cbb0544ed85b831f51ed5bf4ee219a0c41f07f3e6df361d39da40ea9d49d6",
+  "origin": "(derived, selected rows) Kalshi API, list of all series",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/series?include_product_metadata=false",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "nber_w16350_irwin.html",
+  "bytes": 88997,
+  "sha256": "207382106404b808c08eb6ea596ed00dab3f3cf1b83dceddc030691e9c389fc2",
+  "origin": "NBER working paper 16350, Douglas Irwin, Did France Cause the Great Depression? (abstract page)",
+  "url": "https://www.nber.org/papers/w16350",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "nbs_2026nov_release_a.html",
+  "bytes": 375483,
+  "sha256": "13f48735f04623f6c635f33c605f726f15ce37b4fc6497b154db1376b7a0a839",
+  "origin": "National Bureau of Statistics, release of 15 December 2026 (a)",
+  "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "nbs_2026nov_release_b.html",
+  "bytes": 246441,
+  "sha256": "764973c5b878998896b84cd22fd8038cd00a9cec6a6acf02cf3139c13511bbbd",
+  "origin": "National Bureau of Statistics, release and reading of 15 December 2026 (b)",
+  "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966080.html",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "OPHNFB.csv",
+  "bytes": 5803,
+  "sha256": "37052d83d919a4e4b56f870f1dc68e2ef1b34f09d5e9953464eafbab2ff43644",
+  "origin": "FRED, St. Louis Fed, series OPHNFB (BLS output per hour, nonfarm business)",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=OPHNFB",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "polymarket_event_us_tariff_china_2026.json",
+  "bytes": 21858,
+  "sha256": "8990d08cd263b0a277361c16fafb661265f21490b49d55b958b0d730c47b0bb4",
+  "origin": "Polymarket API, event: US tariff rate on China on 31 December 2026",
+  "url": "https://gamma-api.polymarket.com/events?slug=us-tariff-rate-on-china-on-december-31-2026",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "polymarket_search_china_tariff.json",
+  "bytes": 557605,
+  "sha256": "5a9b2e267b19b609f80a2ee829a019e0de46282b5df8c295b54484b34d8799c4",
+  "origin": "Polymarket public search API, query china tariff",
+  "url": "https://gamma-api.polymarket.com/public-search?q=china%20tariff&limit_per_type=25",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "PRS85006173.csv",
+  "bytes": 6040,
+  "sha256": "b0ef35e1e3550bc1f3a9c61f670b4c845d2f6f6a07ea9e524f0a772d83758aef",
+  "origin": "FRED, St. Louis Fed, series PRS85006173 (US nonfarm business labor share, BLS)",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PRS85006173",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "RBCNBIS.csv",
+  "bytes": 6794,
+  "sha256": "94629bbd6f8ccf26fbfb6eb401d7262f4dce528b292d6a4906f0389a71d1f36b",
+  "origin": "FRED, St. Louis Fed, series RBCNBIS (real broad effective exchange rate for China, from BIS)",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RBCNBIS",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "wb_merch_exports_usd.json",
+  "bytes": 51375,
+  "sha256": "d511ace0ff764ed416a0e9855bf4160d4ec1685c6cdb6a10c0ae126190630063",
+  "origin": "World Bank API, merchandise exports (current US dollars), China, Japan, Germany, US, world",
+  "url": "https://api.worldbank.org/v2/country/CHN;JPN;DEU;USA;WLD/indicator/TX.VAL.MRCH.CD.WT?format=json&date=1980:2025&per_page=1000",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "wb_mva_usd.json",
+  "bytes": 29832,
+  "sha256": "aadbdd645c341e7ab031f0ce83f7863b23f156d491e6ffdd83d6310d06c0ce10",
+  "origin": "World Bank API, manufacturing value added (current US dollars), China, US, Japan, Germany, world",
+  "url": "https://api.worldbank.org/v2/country/CHN;USA;JPN;DEU;WLD/indicator/NV.IND.MANF.CD?format=json&date=2000:2025&per_page=500",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "whitehouse_fs_2026_02_import_duty.html",
+  "bytes": 305774,
+  "sha256": "52fc66649b8e2269ed5fed7fdafc66ebc56a1b917d077a863003d663bd6d09d6",
+  "origin": "White House fact sheet, February 2026, temporary import duty for international payment problems",
+  "url": "https://www.whitehouse.gov/fact-sheets/2026/02/fact-sheet-president-donald-j-trump-imposes-a-temporary-import-duty-to-address-fundamental-international-payment-problems/",
+  "read": "2026-12-24"
+ },
+ {
+  "file": "xinhua_pboc_2026nov_credit.html",
+  "bytes": 24132,
+  "sha256": "d26d071043ecd4490a74b31f3ed087adb754cdeb633c5b5a99ed8ae385f45394",
+  "origin": "Xinhua, report of the People's Bank of China financial statistics for November 2026 (Chinese)",
+  "url": "https://www.news.cn/fortune/20261214/02d5779c60e8400aa1fd0c8cde4eb8c9/c.html",
+  "read": "2026-12-24"
+ }
+]

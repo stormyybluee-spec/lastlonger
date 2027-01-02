@@ -1,0 +1,1083 @@
+{
+ "version": 1,
+ "note": "The curiosity seat's log (PLAN 8.10). Checked by tools/check_curiosity.py. Side notes are shown on the Desk page under Evidence and are never used for odds.",
+ "runs": [
+  {
+   "id": "RUN-2026-12-25-P1",
+   "round": "pilot",
+   "date": "2026-12-25",
+   "by": "The orchestrator, playing the curiosity seat in the main loop at the highest effort, with no helpers",
+   "checkpoints": [
+    {
+     "at": "2026-12-25T12:12:40Z",
+     "stage": "Desk-wide watch at the start of the pilot (no round open)",
+     "candidates_seen": 139,
+     "top": [
+      {
+       "key": "P32-13",
+       "score": 4,
+       "signals": [
+        "SURPRISE 2",
+        "GAP 1",
+        "DUE_SOON 1"
+       ]
+      },
+      {
+       "key": "P24-10",
+       "score": 4,
+       "signals": [
+        "SURPRISE 2",
+        "CONFLICT 2"
+       ]
+      },
+      {
+       "key": "P28-01",
+       "score": 4,
+       "signals": [
+        "SURPRISE 1",
+        "CONFLICT 2",
+        "MARKET_GAP 1"
+       ],
+       "seat_score": 1,
+       "seat_signals": [
+        "SURPRISE 1"
+       ]
+      },
+      {
+       "key": "P31-07",
+       "score": 3,
+       "signals": [
+        "SURPRISE 2",
+        "GAP 1"
+       ]
+      },
+      {
+       "key": "P21-03",
+       "score": 3,
+       "signals": [
+        "SURPRISE 2",
+        "GAP 1"
+       ]
+      },
+      {
+       "key": "P33-06",
+       "score": 2,
+       "signals": [
+        "SURPRISE 2"
+       ],
+       "seat_score": 4,
+       "seat_signals": [
+        "SURPRISE 2",
+        "GAP 1",
+        "DUE_SOON 1"
+       ]
+      },
+      {
+       "key": "P33-07",
+       "score": 2,
+       "signals": [
+        "SURPRISE 2"
+       ]
+      },
+      {
+       "key": "P5-46",
+       "score": 1,
+       "signals": [
+        "MARKET_GAP 1"
+       ]
+      },
+      {
+       "key": "P5-52",
+       "score": 1,
+       "signals": [
+        "MARKET_GAP 1"
+       ]
+      },
+      {
+       "key": "P24-12",
+       "score": 1,
+       "signals": [
+        "SURPRISE 1"
+       ],
+       "seat_score": 3,
+       "seat_signals": [
+        "SURPRISE 1",
+        "GAP 1",
+        "FRAGILE 1"
+       ]
+      }
+     ],
+     "woke": [
+      "P24-10",
+      "P24-12",
+      "P33-06"
+     ],
+     "not_woken": [
+      {
+       "key": "P28-01",
+       "why": "Its market prices a different event (a law raising the limit before 1 July 2027, a lower bound by its own note), so the conflict and market gap points do not count. The blind estimator's 85 used the wrong measure of room under the debt limit (total debt, not the debt that counts), which the Desk already corrected. Seat score 1."
+      },
+      {
+       "key": "P33-07",
+       "why": "Score 2, a blind gap only. The Desk already moved from 60 to 45 on the 2026 rate rises, and no record is due before the February accounts."
+      },
+      {
+       "key": "P5-52",
+       "why": "Score 1. The market gap compares the Desk's later update with a price read at registration. The ruling is due by 31 December and the Desk's scoring will read it."
+      },
+      {
+       "key": "P5-46",
+       "why": "Score 1. The gap is explained in its market note (supply flat for a year), and the item resolves on 31 December."
+      }
+     ],
+     "routed": [
+      {
+       "key": "P32-13",
+       "record": "China customs export totals for December 2025 and November 2026 (customs main site, reached)",
+       "when": "now, then the December 2026 release in mid January",
+       "why": "The surprise comes from the blind estimator's reading of the customs table, so reading it is faster than a probe"
+      },
+      {
+       "key": "P31-07",
+       "record": "The Bank of Russia's monthly balance of payments table, January to November 2026",
+       "when": "now, then the first 2026 estimate in January",
+       "why": "The surprise comes from the blind estimator's reading of the monthly table, which the Desk has not read itself"
+      },
+      {
+       "key": "P21-03",
+       "record": "BEA corporate profits and GDP for the third quarter of 2026 (also on FRED)",
+       "when": "now, then the fourth quarter release in late March",
+       "why": "The surprise comes from the blind estimator's figure of 14.85% of GDP, which the Desk has not read itself"
+      }
+     ]
+    },
+    {
+     "at": "2026-12-25T12:27:14Z",
+     "stage": "Desk-wide watch after the probes, with the watch tool's fixes from this pilot (the pilot's stand-in for the checkpoint before the court)",
+     "candidates_seen": 139,
+     "top": [
+      {
+       "key": "P33-07",
+       "score": 2,
+       "signals": [
+        "SURPRISE 2"
+       ]
+      },
+      {
+       "key": "P28-01",
+       "score": 1,
+       "signals": [
+        "SURPRISE 1"
+       ]
+      },
+      {
+       "key": "P32-13",
+       "score": 4,
+       "signals": [
+        "SURPRISE 2",
+        "GAP 1",
+        "DUE_SOON 1"
+       ],
+       "held": "routed to the collection manager on 2026-12-25: China customs export totals for December 2025 and November 2026 (custo"
+      },
+      {
+       "key": "P24-10",
+       "score": 4,
+       "signals": [
+        "SURPRISE 2",
+        "CONFLICT 2"
+       ],
+       "held": "CU-001 on 2026-12-25, ended SIDE"
+      },
+      {
+       "key": "P31-07",
+       "score": 3,
+       "signals": [
+        "SURPRISE 2",
+        "GAP 1"
+       ],
+       "held": "routed to the collection manager on 2026-12-25: The Bank of Russia's monthly balance of payments table, January to Nov"
+      },
+      {
+       "key": "P21-03",
+       "score": 3,
+       "signals": [
+        "SURPRISE 2",
+        "GAP 1"
+       ],
+       "held": "routed to the collection manager on 2026-12-25: BEA corporate profits and GDP for the third quarter of 2026 (also on F"
+      },
+      {
+       "key": "P33-06",
+       "score": 2,
+       "signals": [
+        "SURPRISE 2"
+       ],
+       "held": "CU-003 on 2026-12-25, ended FIT"
+      },
+      {
+       "key": "P24-12",
+       "score": 1,
+       "signals": [
+        "GAP 1"
+       ],
+       "held": "CU-002 on 2026-12-25, ended FIT"
+      }
+     ],
+     "woke": [],
+     "not_woken": [
+      {
+       "key": "P33-07",
+       "why": "Score 2, a blind gap only, and no record is due before the February accounts."
+      },
+      {
+       "key": "P28-01",
+       "why": "Score 1 now that its proxy market is not counted."
+      }
+     ]
+    }
+   ],
+   "probes": [
+    {
+     "id": "CU-001",
+     "key": "P24-10",
+     "checkpoint": 1,
+     "signals": [
+      {
+       "type": "SURPRISE",
+       "points": 2,
+       "evidence": "The blind number is 20 against the Desk's 75"
+      },
+      {
+       "type": "CONFLICT",
+       "points": 2,
+       "evidence": "The blind number is 20 against 87 and 88 on two prediction markets on 23 December"
+      }
+     ],
+     "score": 4,
+     "stake": "P24-10 is at 75 with a blind number of 20 and markets at 88. A second, independent market could move it by 5 points or more either way.",
+     "learnable": "The Treasury publishes the bill curve every day (reached) and FRED holds the effective funds rate. It is not noise: the blind and the markets differ by 68 points on a meeting a month away.",
+     "questions": [
+      {
+       "op": "F6",
+       "q": "What chance of a January rise does the Treasury bill curve price? If the money market expects none, the forward rate between the 1-month and 2-month bills should sit near the 1-month yield. If it expects a rise of 25 basis points, it should sit about 25 basis points higher.",
+       "disconfirming": true
+      },
+      {
+       "op": "F7",
+       "q": "How is the bill yield made in this period: how far above the funds rate do bills trade, and does that gap change before meetings with and without a rise? Calibrate on October (no rise) and December (a rise)."
+      },
+      {
+       "op": "F1",
+       "q": "If more rises are coming, how much does the 1-year bill price over the funds rate?"
+      }
+     ],
+     "lateral": "Money markets: the Treasury bill curve as a second market beside the prediction markets",
+     "actions": [
+      {
+       "kind": "read",
+       "what": "Treasury daily par yield curve, every day of 2026",
+       "result": "new",
+       "link": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
+      },
+      {
+       "kind": "read",
+       "what": "FRED effective funds rate and bill rates (DFF, DTB4WK, DTB3, DTB6) since 1 September 2026",
+       "result": "new",
+       "link": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF,DTB4WK,DTB3,DTB6&cosd=2026-09-01"
+      }
+     ],
+     "stop": "answered",
+     "ending": "SIDE",
+     "finding": "The bill curve cannot tell a January rise from a later one. The forward rate between the 1-month and 2-month bills sat 22 to 34 basis points above the 1-month bill before the October meeting, which brought no rise, 22 to 28 before the December meeting, which brought one, and 22 to 28 from 18 to 24 December. The effective funds rate rose to 3.88% on 17 September and to 4.14% on 10 December, and the 1-month bill has yielded 8 to 21 basis points more since September. The 1-year bill at 4.77% on 24 December shows the money market expects more rises in 2027, but not when.",
+     "sources": [
+      "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF,DTB4WK,DTB3,DTB6&cosd=2026-09-01"
+     ],
+     "why_not_stack": "It cannot separate January from a later meeting, so it does not move P24-10 (75). It is kept as a warning: in this period, bill spreads are not a clean read of one Fed meeting."
+    },
+    {
+     "id": "CU-002",
+     "key": "P24-12",
+     "checkpoint": 1,
+     "signals": [
+      {
+       "type": "SURPRISE",
+       "points": 1,
+       "evidence": "The blind number is 52 against the Desk's 42"
+      },
+      {
+       "type": "GAP",
+       "points": 1,
+       "evidence": "The Desk's own note asks for Brent's realised volatility since September, which no one has measured from the daily price record"
+      },
+      {
+       "type": "FRAGILE",
+       "points": 1,
+       "evidence": "The Desk's 42 rests on the blind estimator's assumed volatility of 40% to 55%, which is unverified"
+      }
+     ],
+     "score": 3,
+     "stake": "P24-12 is at 42. At 25% volatility the chance of touching 100 dollars is near 40 and at 38% near 55, so a measurement can move it by 5 points or more.",
+     "learnable": "FRED holds the EIA's daily Brent price and the CBOE crude oil volatility index (both reached). It is not noise: a touch chance depends mostly on the distance to the line and on volatility, and both can be measured.",
+     "questions": [
+      {
+       "op": "F6",
+       "q": "What volatility does the options market price for oil now, and what touch chance does it give for 100 dollars by 31 March? If it is near 25%, the Desk's move up to 42 was wrong.",
+       "disconfirming": true
+      },
+      {
+       "op": "F7",
+       "q": "How is the number made: the question uses ICE front-month settles, and the daily record is the spot price. How far apart can they be, and how much do monthly rolls lower the path when the curve is in backwardation?"
+      }
+     ],
+     "lateral": "Options markets: the CBOE crude oil volatility index, beside the daily spot record",
+     "actions": [
+      {
+       "kind": "read",
+       "what": "FRED Brent spot price (DCOILBRENTEU, from the EIA) since 1 January 2026",
+       "result": "new",
+       "link": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd=2026-01-01"
+      },
+      {
+       "kind": "read",
+       "what": "FRED CBOE crude oil volatility index (OVXCLS) since 1 January 2026",
+       "result": "new",
+       "link": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=OVXCLS&cosd=2026-01-01"
+      }
+     ],
+     "stop": "answered",
+     "ending": "FIT",
+     "finding": "Brent's daily moves since 1 September give realised volatility of about 72% a year, and options price about 38% (23 December). Brent was 93.05 dollars on 22 December after an 8.1% jump on 17 December, and reached 135.51 in the autumn. With 68 trading days to 31 March and daily settles, a line at 100 dollars gives a touch chance of 46 to 61 at 35% to 38% volatility, for a front month between 90 and 93 dollars, the lower end with monthly rolls in backwardation. The index is built from options on a fund that tracks US crude, so Brent's own figure may be a little lower.",
+     "sources": [
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd=2026-01-01",
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=OVXCLS&cosd=2026-01-01"
+     ],
+     "where": "vault/beliefs.json, P24-12 update of 2026-12-25 to 52 (factor 1.5, CU-002)"
+    },
+    {
+     "id": "CU-003",
+     "key": "P33-06",
+     "checkpoint": 1,
+     "signals": [
+      {
+       "type": "SURPRISE",
+       "points": 2,
+       "evidence": "The blind number is 55 against the Desk's 30"
+      },
+      {
+       "type": "GAP",
+       "points": 1,
+       "evidence": "The Desk's open note names the ministry's December operations, which it has not read"
+      },
+      {
+       "type": "DUE_SOON",
+       "points": 1,
+       "evidence": "Due 20 January 2027, in 26 days"
+      }
+     ],
+     "score": 4,
+     "stake": "P33-06 is at 30 with a blind number of 55. A record of sales or a year-end draw would move it toward the blind, a record of purchases or none would hold or lower it, so 5 points or more either way.",
+     "learnable": "The ministry announces its monthly currency operations and its borrowing, and news services report both. The Desk already holds the ministry's fund file and the Bank of Russia's daily rates. It is not noise: YES needs only about 67 billion roubles more.",
+     "questions": [
+      {
+       "op": "F8",
+       "q": "What must the Finance Ministry do before 1 January that changes the fund's ready money, and where is it recorded? Its monthly notice on currency operations sets what it buys or sells from early December to mid January."
+      },
+      {
+       "op": "F7",
+       "q": "How is the number made: do the ministry's purchases reach the fund's ready money in the month they are made? Test it on November with the Desk's own files."
+      },
+      {
+       "op": "F5",
+       "q": "If a year-end draw for the deficit were coming, what record should show it? Look for unmet borrowing needs in December.",
+       "disconfirming": true
+      }
+     ],
+     "lateral": "Russian-language reports of the Finance Ministry's notices and bond sales, with the Bank of Russia's rate files",
+     "actions": [
+      {
+       "kind": "search",
+       "what": "Russian-language search for the ministry's December notice on currency and gold operations",
+       "result": "new",
+       "link": "https://ru.themoscowtimes.com/2026/12/03/minfin-i-cbr-vdvoe-sokratyat-pokupki-valyuty-v-dekabre-do-7-42-mlrd-r-v-den-a813520"
+      },
+      {
+       "kind": "read",
+       "what": "The Desk's own files: the ministry's fund file of 10 December and the Bank of Russia's rates since 1 October, to price the end-November holdings at end-October rates",
+       "result": "new",
+       "link": "https://minfin.gov.ru/common/upload/library/2026/12/main/Dannye_20261201.xlsx"
+      },
+      {
+       "kind": "search",
+       "what": "Russian-language search for a December draw on the fund or a placement of its money",
+       "result": "new",
+       "link": "https://ru.themoscowtimes.com/2026/12/09/fakticheskoe-pechatanie-deneg-minfin-pri-pomoshchi-cb-vzyal-v-dolg-dlya-a813992"
+      },
+      {
+       "kind": "read",
+       "what": "News report of 9 December on the ministry's bond sales",
+       "result": "new",
+       "link": "https://ru.themoscowtimes.com/2026/12/09/fakticheskoe-pechatanie-deneg-minfin-pri-pomoshchi-cb-vzyal-v-dolg-dlya-a813992"
+      },
+      {
+       "kind": "read",
+       "what": "News report of 3 December on the ministry's currency notice",
+       "result": "new",
+       "link": "https://ru.themoscowtimes.com/2026/12/03/minfin-i-cbr-vdvoe-sokratyat-pokupki-valyuty-v-dekabre-do-7-42-mlrd-r-v-den-a813520"
+      }
+     ],
+     "stop": "answered",
+     "ending": "FIT",
+     "finding": "The ministry is buying, not selling: 176.5 billion roubles of currency and gold from 7 December to 14 January, 8.0 billion a day, after 312.63 billion in November (its notice, as reported on 3 December). The purchases do not reach the fund's ready money within the month: the end-November holdings priced at end-October Bank of Russia rates give 3,567.5 billion, within 11 billion of the ministry's 3,578.5 for end-October. On 9 December the ministry sold 1.5 trillion roubles of floating-rate bonds in one day and met its borrowing plan for the quarter and the year early. So a year-end draw is less likely, and YES rests on prices: the yuan and gold must lose about 2.0% in roubles by the rates for 31 December, which the basket did in 10 of 56 four-day windows since October.",
+     "sources": [
+      "https://ru.themoscowtimes.com/2026/12/03/minfin-i-cbr-vdvoe-sokratyat-pokupki-valyuty-v-dekabre-do-7-42-mlrd-r-v-den-a813520",
+      "https://ru.themoscowtimes.com/2026/12/09/fakticheskoe-pechatanie-deneg-minfin-pri-pomoshchi-cb-vzyal-v-dolg-dlya-a813992",
+      "https://minfin.gov.ru/common/upload/library/2026/12/main/Dannye_20261201.xlsx",
+      "https://www.cbr.ru/scripts/XML_dynamic.asp?date_req1=01/10/2026&date_req2=24/12/2026&VAL_NM_RQ=R01375"
+     ],
+     "where": "vault/beliefs.json, P33-06 update of 2026-12-25 to 22 (factor 0.66, CU-003)",
+     "side_notes": [
+      {
+       "finding": "The Bank of Russia restarted one-month repo on 7 December and lent banks 2 trillion roubles two days before the ministry's record bond sales. Its repo lending reached 7 trillion roubles, and since the end of 2025 its extra lending of 3.6 trillion matched 57% of the ministry's borrowing, by an economist's count from the Bank of Russia's own figures in the same report. The ministry expects a 2026 deficit of about 7 trillion roubles, nearly twice the first plan of 3.6 trillion.",
+       "sources": [
+        "https://ru.themoscowtimes.com/2026/12/09/fakticheskoe-pechatanie-deneg-minfin-pri-pomoshchi-cb-vzyal-v-dolg-dlya-a813992"
+       ],
+       "why_not_stack": "No open prediction or card turns on it. It belongs with central banks that fund their governments (the Pipes theme) and is reviewed when a round touches that theme."
+      },
+      {
+       "finding": "The average Urals price used for Russia's oil taxes fell by almost a third in November, to 70.82 dollars a barrel from 101.46 in October (the ministry, as reported on 3 December).",
+       "sources": [
+        "https://ru.themoscowtimes.com/2026/12/03/minfin-i-cbr-vdvoe-sokratyat-pokupki-valyuty-v-dekabre-do-7-42-mlrd-r-v-den-a813520"
+       ],
+       "why_not_stack": "No open prediction resolves on Urals. It matches Brent's fall from its autumn high (CU-002) and is kept for the Energy theme."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "RUN-2026-12-30-R35",
+   "round": 35,
+   "date": "2026-12-30",
+   "by": "The orchestrator, playing the curiosity seat in the main loop at the highest effort, with no helpers",
+   "checkpoints": [
+    {
+     "at": "2026-12-30T17:04:05Z",
+     "stage": "After the court and pass C2, before the cards (tools/curiosity_watch.py --round 35)",
+     "candidates_seen": 160,
+     "top": [
+      {
+       "key": "P33-07",
+       "score": 2,
+       "signals": [
+        "SURPRISE 2"
+       ]
+      },
+      {
+       "key": "P28-01",
+       "score": 1,
+       "signals": [
+        "SURPRISE 1"
+       ]
+      },
+      {
+       "key": "P35-05",
+       "score": 1,
+       "signals": [
+        "SURPRISE 1"
+       ]
+      },
+      {
+       "key": "P35-07",
+       "score": 1,
+       "signals": [
+        "SURPRISE 1"
+       ]
+      },
+      {
+       "key": "P35-18",
+       "score": 0,
+       "signals": [],
+       "seat_score": 2,
+       "seat_signals": [
+        "GAP 1",
+        "FRAGILE 1"
+       ]
+      }
+     ],
+     "woke": [],
+     "not_woken": [
+      {
+       "key": "P33-07",
+       "why": "Score 2, a blind gap only (27 against 45). The ECB's accounts for 2026 come in late February, and the item is not part of this round."
+      },
+      {
+       "key": "P28-01",
+       "why": "Score 1. Already judged in the pilot: the blind number used the wrong measure of room under the debt limit. Round 35 read the limit again (R35B-03), with no change."
+      },
+      {
+       "key": "P35-05",
+       "why": "Score 1. The gap comes from the court's own update after pass C2 (21 to 16), which rests on FRED's split of the Fed's repo by collateral (R35B-13). The January data will test it, and no probe can learn more sooner."
+      },
+      {
+       "key": "P35-07",
+       "why": "Score 1. The Desk sits above the blind pool on purpose: the Ministry's full table shows 37 percent of comparable windows reached the level (R35C-13)."
+      },
+      {
+       "key": "bridge: Financial Futures",
+       "why": "Not a real bridge. It is the name of a CFTC report (Traders in Financial Futures) cited in two lanes, not a shared mechanism, actor or figure. No points."
+      },
+      {
+       "key": "P35-18",
+       "why": "Seat score 2, below the wake score of 3. GAP 1: the saved Polymarket record (poly_coreweave.json) shows both NVIDIA downgrade markets resolved Yes, which points to a rating action the Desk had not read. FRAGILE 1: the floor reading in R35F-08 rests on one market. An unread record with no other strong signal is the collection manager's work, so it was routed."
+      }
+     ],
+     "routed": [
+      {
+       "key": "P35-18",
+       "record": "The rating action behind Polymarket's resolved NVIDIA downgrade markets, and any credit support NVIDIA gives AI computing borrowers",
+       "when": "now, by search",
+       "why": "It bears on leg (b) of the FL-06 break and on the floor reading of the default markets"
+      },
+      {
+       "key": "P35-17",
+       "record": "CoreWeave's quarterly filing table of debt payments by facility",
+       "when": "browse list, before its next quarterly report",
+       "why": "The filing service asks automated clients for contact details, so the browsing chat reads it (CR-35-46)"
+      },
+      {
+       "key": "FL-06",
+       "record": "Which data center and AI computing borrowers owe 5 billion dollars or more (dig item D-06-05)",
+       "when": "next Standard run on FL-06",
+       "why": "Needed to price leg (b) of the break against the default markets (tail gap 2)"
+      }
+     ]
+    },
+    {
+     "at": "2026-12-30T19:43:29Z",
+     "stage": "Round end, after the routed NVIDIA record was read, before the gate",
+     "candidates_seen": 160,
+     "top": [
+      {
+       "key": "P33-07",
+       "score": 2,
+       "signals": [
+        "SURPRISE 2"
+       ]
+      },
+      {
+       "key": "P28-01",
+       "score": 1,
+       "signals": [
+        "SURPRISE 1"
+       ]
+      },
+      {
+       "key": "P35-05",
+       "score": 1,
+       "signals": [
+        "SURPRISE 1"
+       ]
+      },
+      {
+       "key": "P35-07",
+       "score": 1,
+       "signals": [
+        "SURPRISE 1"
+       ]
+      },
+      {
+       "key": "P35-18",
+       "score": 0,
+       "signals": [],
+       "seat_score": 0,
+       "seat_signals": []
+      }
+     ],
+     "woke": [],
+     "not_woken": [
+      {
+       "key": "P33-07",
+       "why": "Score 2, a blind gap only (27 against 45). The ECB's accounts for 2026 come in late February, and the item is not part of this round."
+      },
+      {
+       "key": "P28-01",
+       "why": "Score 1. Already judged in the pilot: the blind number used the wrong measure of room under the debt limit. Round 35 read the limit again (R35B-03), with no change."
+      },
+      {
+       "key": "P35-05",
+       "why": "Score 1. The gap comes from the court's own update after pass C2 (21 to 16), which rests on FRED's split of the Fed's repo by collateral (R35B-13). The January data will test it, and no probe can learn more sooner."
+      },
+      {
+       "key": "P35-07",
+       "why": "Score 1. The Desk sits above the blind pool on purpose: the Ministry's full table shows 37 percent of comparable windows reached the level (R35C-13)."
+      },
+      {
+       "key": "bridge: Financial Futures",
+       "why": "Not a real bridge. It is the name of a CFTC report (Traders in Financial Futures) cited in two lanes, not a shared mechanism, actor or figure. No points."
+      },
+      {
+       "key": "P35-18",
+       "why": "The routed record was read by search: S&P cut NVIDIA to AA- with a negative outlook on 22 December 2026 for governance reasons (R35F-09), its maximum guarantees reached 118 billion dollars in October, mostly for one campus, and its promise to rent CoreWeave's unused capacity is capped at 6.3 billion (R35F-10). Filed as lane claims, belief notes and a card line. No Desk number moves: the cut is not about its finances, and the backstop supports CoreWeave in the near term. Seat score now 0."
+      }
+     ]
+    }
+   ],
+   "probes": []
+  },
+  {
+   "id": "RUN-2026-12-31-X1",
+   "round": "desk",
+   "date": "2026-12-31",
+   "by": "The orchestrator, playing the curiosity seat in the main loop at the highest effort, with no helpers. Desk-wide, no round open, after the X evidence capture was read in as leads (REQ-034, D-XEV-01)",
+   "checkpoints": [
+    {
+     "at": "2026-12-31T15:29:00Z",
+     "stage": "Desk-wide watch with no round open, after the X evidence capture was read in as leads (tools/curiosity_watch.py, then the leads scored by hand against the predictions they touch, PLAN 8.10.5)",
+     "top": [
+      {
+       "key": "P33-07",
+       "score": 2,
+       "signals": [
+        "SURPRISE 2"
+       ]
+      },
+      {
+       "key": "P28-01",
+       "score": 1,
+       "signals": [
+        "SURPRISE 1"
+       ]
+      },
+      {
+       "key": "P35-05",
+       "score": 1,
+       "signals": [
+        "SURPRISE 1"
+       ]
+      },
+      {
+       "key": "P35-07",
+       "score": 1,
+       "signals": [
+        "SURPRISE 1"
+       ]
+      },
+      {
+       "key": "P33-01",
+       "score": 0,
+       "signals": [],
+       "seat_score": 3,
+       "seat_signals": [
+        "GAP 1",
+        "DUE_SOON 1",
+        "FRAGILE 1"
+       ],
+       "lead": "CQ-033"
+      },
+      {
+       "key": "P34-02",
+       "score": 0,
+       "signals": [],
+       "seat_score": 3,
+       "seat_signals": [
+        "GAP 1",
+        "FRAGILE 1",
+        "BRIDGE 1"
+       ],
+       "lead": "CQ-041"
+      },
+      {
+       "key": "P31-04",
+       "score": 0,
+       "signals": [],
+       "seat_score": 3,
+       "seat_signals": [
+        "GAP 1",
+        "FRAGILE 1",
+        "BRIDGE 1"
+       ],
+       "lead": "CQ-002"
+      },
+      {
+       "key": "P33-04",
+       "score": 0,
+       "signals": [],
+       "seat_score": 2,
+       "seat_signals": [
+        "GAP 1",
+        "DUE_SOON 1"
+       ],
+       "lead": "CQ-014"
+      },
+      {
+       "key": "P24-07",
+       "score": 0,
+       "signals": [],
+       "seat_score": 2,
+       "seat_signals": [
+        "GAP 1",
+        "DUE_SOON 1"
+       ],
+       "lead": "CQ-029, CQ-011"
+      },
+      {
+       "key": "P31-03",
+       "score": 0,
+       "signals": [],
+       "seat_score": 2,
+       "seat_signals": [
+        "GAP 1",
+        "FRAGILE 1"
+       ],
+       "lead": "CQ-028"
+      },
+      {
+       "key": "P35-17",
+       "score": 0,
+       "signals": [],
+       "seat_score": 1,
+       "seat_signals": [
+        "GAP 1"
+       ],
+       "lead": "CQ-022"
+      },
+      {
+       "key": "P35-15",
+       "score": 0,
+       "signals": [],
+       "seat_score": 1,
+       "seat_signals": [
+        "GAP 1"
+       ],
+       "lead": "CQ-038"
+      },
+      {
+       "key": "P35-19",
+       "score": 0,
+       "signals": [],
+       "seat_score": 1,
+       "seat_signals": [
+        "GAP 1"
+       ],
+       "lead": "CQ-009"
+      },
+      {
+       "key": "P28-06",
+       "score": 0,
+       "signals": [],
+       "seat_score": 1,
+       "seat_signals": [
+        "GAP 1"
+       ],
+       "lead": "CQ-018"
+      },
+      {
+       "key": "page-header",
+       "score": 0,
+       "signals": [],
+       "seat_score": 1,
+       "seat_signals": [
+        "GAP 1"
+       ],
+       "lead": "CQ-039"
+      }
+     ],
+     "woke": [
+      "P33-01",
+      "P34-02",
+      "P31-04"
+     ],
+     "not_woken": [
+      {
+       "key": "P33-07",
+       "why": "Score 2, a blind gap only (27 against 45). The ECB's accounts for 2026 come in late February."
+      }
+     ],
+     "routed": [
+      {
+       "key": "P33-04",
+       "record": "CME settlement prices of the February 2027 gold future from 22 to 31 December 2026",
+       "when": "at the year-end scoring, from 2 January 2027",
+       "why": "Due today. A post on X (lead CQ-014) puts gold at 2,000 dollars an ounce, which no record supports: the Desk read 3,639.30 on 21 December. The settlements decide the item, so a probe would add nothing"
+      },
+      {
+       "key": "P31-03",
+       "record": "The Reserve Bank of Australia's own table of official reserve assets, and the World Gold Council's Gold Demand Trends for the third quarter of 2026",
+       "when": "at the next round on Gold, before 15 February 2027",
+       "why": "A post on X (lead CQ-028) says the RBA sold 36 tonnes of gold this autumn. A central bank seller would cut against P31-03, which rests on a blind number only. Two signals, so a record read, not a probe"
+      },
+      {
+       "key": "P35-17",
+       "record": "CoreWeave's own releases on its December 2026 secured loan and notes, and IREN's quarterly report on its five-year contract",
+       "when": "at the next round on Machines",
+       "why": "A post on X (lead CQ-022) contrasts about 7.4% on debt backed by a strong client's contract with about 15.6% on CoreWeave's own notes. It bears on P35-17 and on scenario S3, but the Desk already holds the bond yields"
+      },
+      {
+       "key": "P35-15",
+       "record": "The FDIC's Quarterly Banking Profile for the third quarter of 2026, unrealized losses on securities, with the H.8 borrowings line of small banks (CR-35-15)",
+       "when": "at the next round on Pipes or on the commercial property line",
+       "why": "A post on X (lead CQ-038) says US banks hold 486 billion dollars of unrealized losses. The Round 35 creative seat named this gauge (CR-35-15) and the Desk has not read it"
+      },
+      {
+       "key": "P24-07",
+       "record": "EIA weekly stocks of the Strategic Petroleum Reserve, and the law behind the 252.4 million barrel line",
+       "when": "at the next round on Energy",
+       "why": "Posts on X (leads CQ-029 and CQ-011) say the reserve sits 3.3 million barrels above a legal line. The Round 20 card says it is at its lowest since 1982. The line limits how much oil the US can release quickly, which bears on the Brent items P24-07 and P24-12, but not by 5 points before 15 January"
+      },
+      {
+       "key": "P35-19",
+       "record": "A public model of the cost of mining one bitcoin, with daily fees, transactions and hash rate from chain data",
+       "when": "at the next round on Bitcoin",
+       "why": "A post on X (lead CQ-009) puts the cost of mining one coin near 75,500 dollars. A price far below cost would squeeze miners, which bears on P35-19 and P34-01"
+      },
+      {
+       "key": "P28-06",
+       "record": "The GENIUS Act's section on when it takes effect, and the final rules of the Treasury and the OCC in the Federal Register",
+       "when": "before 18 January 2027",
+       "why": "A reply on X (lead CQ-018) says the law takes effect on 18 January 2027. The Desk's stablecoin items (P28-06, P34-05) do not say when the law starts"
+      },
+      {
+       "key": "page-header",
+       "record": "The Treasury daily par yield curve for 31 December 2026",
+       "when": "from the evening of 31 December, New York time",
+       "why": "A post on X (lead CQ-039) says the 10-year yield will end 2026 above 5%, the first year end above 5% since 2001. The page header shows 5.02% on 22 December"
+      }
+     ]
+    }
+   ],
+   "probes": [
+    {
+     "id": "CU-004",
+     "key": "P33-01",
+     "checkpoint": 1,
+     "signals": [
+      {
+       "type": "GAP",
+       "points": 1,
+       "evidence": "A post on X sent to the owner on 29 December (lead CQ-033, SRC-034A) speaks of 41 trillion dollars of debt. The Desk's last reading of Debt to the Penny is 40,833.9 billion dollars on 23 December, and the days after it are unread"
+      },
+      {
+       "type": "DUE_SOON",
+       "points": 1,
+       "evidence": "Due 31 December 2026, today"
+      },
+      {
+       "type": "FRAGILE",
+       "points": 1,
+       "evidence": "The Desk's 27 rests on one estimate from past half-year ends, and its notes give the year-end rise two ways: about 140 billion on the last day (for), and 139 to 142 billion over the whole window from the 23rd (update of 25 December)"
+      }
+     ],
+     "score": 3,
+     "stake": "P33-01 is due today at 27 (registered 55). If Debt to the Penny shows 41,000 billion dollars on any day up to 31 December, it resolves yes. The newest days show how much the last days must add, and which of the two year-end estimates in the Desk's notes is right.",
+     "learnable": "Treasury's Debt to the Penny gives the total for each business day, one business day later, through its public data service. The post's round figure is not noise: the total was within 0.41% of 41 trillion on 23 December.",
+     "questions": [
+      {
+       "op": "F7",
+       "q": "Did total public debt outstanding reach 41,000 billion dollars on any day from 24 to 30 December 2026, as the post's round figure suggests?",
+       "disconfirming": true
+      },
+      {
+       "op": "F8",
+       "q": "Which acts add debt on the last days of the year (trust fund interest credited on 31 December, notes that settle at month end), and how much must the last days add from the newest reading?"
+      }
+     ],
+     "lateral": "Treasury cash management: the daily debt total read beside the year-end settlement calendar",
+     "actions": [
+      {
+       "kind": "api",
+       "what": "Debt to the Penny, the newest 12 business days (a stored copy whose newest day is 23 December, already in the Desk's notes)",
+       "result": "nothing new",
+       "link": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?sort=-record_date&page%5Bsize%5D=12"
+      },
+      {
+       "kind": "api",
+       "what": "Debt to the Penny from 24 December 2026",
+       "result": "new",
+       "link": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?filter=record_date:gte:2026-12-24&sort=-record_date"
+      },
+      {
+       "kind": "api",
+       "what": "Debt to the Penny from 29 December 2026",
+       "result": "new",
+       "link": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?filter=record_date:gte:2026-12-29&sort=-record_date"
+      },
+      {
+       "kind": "api",
+       "what": "Debt to the Penny for the year ends of 2024 and 2025 and the half-year end of June 2026 (the filter failed and the service returned 1993)",
+       "result": "nothing new",
+       "link": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny"
+      },
+      {
+       "kind": "search",
+       "what": "News and Treasury pages on how much the debt total rose on 31 December 2025",
+       "result": "nothing new",
+       "link": "https://www.jec.senate.gov/public/index.cfm/republicans/2026/1/national-debt-hits-38-43-trillion-increased-2-25-trillion-year-over-year-8-03-billion-per-day"
+      }
+     ],
+     "stop": "two empty",
+     "ending": "OPEN",
+     "next": "Score P33-01 from Debt to the Penny for 30 December (out on the evening of 31 December, New York time) and 31 December (out on 2 January 2027). The total was 40,867.3 billion dollars on 24 December, 40,913.9 billion on 28 December and 40,899.0 billion on 29 December, so the last two business days must add 101.0 billion. Then check whether the last day alone added about 140 billion, as the Desk's for note says, and correct the note that gives the rise two ways."
+    },
+    {
+     "id": "CU-005",
+     "key": "P34-02",
+     "checkpoint": 1,
+     "signals": [
+      {
+       "type": "GAP",
+       "points": 1,
+       "evidence": "Posts on X sent to the owner on 31 December (lead CQ-041, SRC-034A) cite a joint statement on post-quantum cryptography by US agencies, which the Desk has not read. The Desk's timetable comes from NIST's draft of 12 November 2024 (R34A-12)"
+      },
+      {
+       "type": "FRAGILE",
+       "points": 1,
+       "evidence": "P34-02's reason for 5 against a market at 31 rests on one source, the 2024 NIST draft, for a quantum timetable that runs to the 2030s"
+      },
+      {
+       "type": "BRIDGE",
+       "points": 1,
+       "evidence": "Moves away from today's encryption appear in two lanes that do not cite each other: R24A (encryption upgrades planned for the first half of 2027) and R34A (NIST's 2030 and 2035 dates for the signature method Bitcoin uses)"
+      }
+     ],
+     "score": 3,
+     "stake": "P34-02 is at 5 against a thin market at 31, and its reason is a quantum timetable that runs to the 2030s. If the agencies set a 2027 deadline for 256-bit curves, as a reply on X claims, that reason weakens and the number could move by 5 points or more. The R34 card's line on NIST's dates could also need a dated note.",
+     "learnable": "A joint statement and an NSA advisory are dated official records on the agencies' own pages. The posts quote a date and a list of methods that a record can confirm or refute.",
+     "questions": [
+      {
+       "op": "F7",
+       "q": "Did NIST or the agencies bring the date for leaving ECDSA and EdDSA on 256-bit curves forward to 2027 or earlier, as a reply on X says?",
+       "disconfirming": true
+      },
+      {
+       "op": "F5",
+       "q": "If a break of 256-bit curves were near, what should we see that we do not: an official warning that names the curves and a date, or old coins moving?"
+      },
+      {
+       "op": "F1",
+       "q": "If federal systems must leave 256-bit curves sooner, what must Bitcoin do next, and where would it show first?"
+      }
+     ],
+     "lateral": "Cryptography standards: the US agencies' statements and NSA's CNSA 2.0 suite, beside Bitcoin's proposals list",
+     "actions": [
+      {
+       "kind": "search",
+       "what": "Joint statement on post-quantum cryptography by US agencies, December 2026",
+       "result": "new",
+       "link": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
+      },
+      {
+       "kind": "read",
+       "what": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities (National Cyber Director, NSA and CISA, 2 December 2026)",
+       "result": "new",
+       "link": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
+      },
+      {
+       "kind": "search",
+       "what": "A follow-up statement and a 2027 deadline for 256-bit curves",
+       "result": "new",
+       "link": "https://www.encryptionconsulting.com/nsa-pqc-advisory-cnsa-2-0-2027-deadline/"
+      },
+      {
+       "kind": "read",
+       "what": "News report on the NSA's press statement and advisory of early December 2026 (CSO Online, 3 December)",
+       "result": "new",
+       "link": "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html"
+      },
+      {
+       "kind": "search",
+       "what": "The NSA advisory Immediate Actions to Push Toward Post-Quantum",
+       "result": "new",
+       "link": "https://aha.org/cybersecurity-government-intelligence-reports/2026-12-03-national-security-agency-cybersecurity-advisory-immediate-actions-push"
+      },
+      {
+       "kind": "read",
+       "what": "NSA press release page named by the search (a 2023 release, not the 2026 advisory)",
+       "result": "nothing new",
+       "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/3498776"
+      },
+      {
+       "kind": "read",
+       "what": "The NSA advisory Immediate Actions to Push Toward Post-Quantum (3 December 2026), as posted by the American Hospital Association",
+       "result": "new",
+       "link": "https://aha.org/cybersecurity-government-intelligence-reports/2026-12-03-national-security-agency-cybersecurity-advisory-immediate-actions-push"
+      },
+      {
+       "kind": "search",
+       "what": "A statement dated 30 December 2026 by five agencies",
+       "result": "nothing new",
+       "link": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
+      }
+     ],
+     "stop": "budget",
+     "ending": "OPEN",
+     "next": "Read the 'USG Follow-Up Joint Statement on Post-Quantum Cryptography' of 30 December 2026 on nsa.gov, which a specialist site reports and a reply on X names, and NIST's revised deprecation timeline when it is out, then look at P34-02 again. Round 36 could not find either on 31 December 2026 (R36A-08, R36A-09). Corrected in Round 36: this probe first ended SIDE and said that no record shows a statement by five agencies on 30 December, which went beyond what the Desk had read (D-36-02)",
+     "side_notes": [
+      {
+       "finding": "The posts draw on two records of early December. On 2 December 2026 the National Cyber Director, the NSA and CISA said that \"American SI companies have disclosed discoveries that impact the security of some cryptography currently in use\", that these advances \"do not present an immediate and widespread threat to that cryptography\", and that the move to post-quantum methods should speed up under Executive Order 14412. The statement names no method and no date. The NSA's advisory of 2 December (dated so on the NSA's list, and posted by the American Hospital Association on 3 December) asks owners of national security systems to list and flag DSA, EdDSA, pairing-based cryptography and elliptic curves other than P-384 and P-521, a list that covers every 256-bit curve, including the one Bitcoin uses, though it names no cryptocurrency and sets no date. No NIST record read shows a ban on P-256 and Ed25519 after 2027. The 2027 date in the news is the CNSA 2.0 buying rule for national security systems, and CNSA 2.0 still aims at 2035.",
+       "sources": [
+        "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+        "https://aha.org/cybersecurity-government-intelligence-reports/2026-12-03-national-security-agency-cybersecurity-advisory-immediate-actions-push",
+        "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html"
+       ],
+       "why_not_stack": "No NIST record read shows a change to the official dates behind the R34 card (NIST's 2030 and 2035), though a specialist site says NIST set new dates on 30 December (added in Round 36, RT-23). The agencies say there is no immediate and widespread threat, so P34-02 and P34-09 do not move until those records are read. The new channel, weaknesses found with the help of AI rather than by a quantum machine, is kept for the next round on Rails or Gold, with the Swiss National Bank's paper on a central bank currency built for a quantum world (lead CQ-026)."
+      }
+     ]
+    },
+    {
+     "id": "CU-006",
+     "key": "P31-04",
+     "checkpoint": 1,
+     "signals": [
+      {
+       "type": "GAP",
+       "points": 1,
+       "evidence": "A reply on X (lead CQ-002, SRC-034A) says the new Fed chair has cut the balance sheet while raising rates. The Desk's last H.4.1 reading is for 16 December, and the release of 28 December is unread"
+      },
+      {
+       "type": "FRAGILE",
+       "points": 1,
+       "evidence": "P31-04 (70) and P28-05 (45) rest on the Fed adding bills through reserve management purchases, and the planned amount for 14 December to 14 January is one reading, 10 billion dollars (P28-019, single)"
+      },
+      {
+       "type": "BRIDGE",
+       "points": 1,
+       "evidence": "The same actor, the Fed, appears in two lanes that do not cite each other: rate rises in the Path lane (P24-10) and bill purchases that add reserves in the Pipes lane (P28-05, P31-04)"
+      }
+     ],
+     "score": 3,
+     "stake": "P31-04 (70) and P28-05 (45) both assume the Fed keeps adding bills. If it has turned to shrinking its balance sheet while it raises rates, both could move by 10 points or more.",
+     "learnable": "The Fed's weekly H.4.1 release shows total assets and bills held every Wednesday, so a turn from buying to shrinking would show in one release. The reply is T5 and unclear, but the claim is checkable in one read.",
+     "questions": [
+      {
+       "op": "F5",
+       "q": "If the Fed were shrinking its balance sheet, total assets and bill holdings would fall week by week. Did they fall after 16 December 2026?",
+       "disconfirming": true
+      },
+      {
+       "op": "F3",
+       "q": "Who sees a turn first: do bill holdings, reserve balances or the reverse repo pool show it before a policy statement does?"
+      }
+     ],
+     "lateral": "Central bank balance sheets: the weekly H.4.1, beside the rate path",
+     "actions": [
+      {
+       "kind": "read",
+       "what": "Fed H.4.1 release of 28 December 2026, week ended 23 December",
+       "result": "new",
+       "link": "https://www.federalreserve.gov/releases/h41/current/"
+      }
+     ],
+     "stop": "answered",
+     "ending": "SIDE",
+     "finding": "The Fed's balance sheet grew in the week to 23 December 2026. Total assets were 6,758,063 million dollars on Wednesday 23 December, up 8,384 million on the week and 176,832 million on the year. Bills held outright were 602,506 million, up 7,200 million on the week and 378,438 million on the year, while mortgage bonds fell 1,054 million on the week. The reply on X that the new chair is cutting the balance sheet is not borne out. Total assets are above the 6,749,679 million of 16 December that P31-04 counts from.",
+     "sources": [
+      "https://www.federalreserve.gov/releases/h41/current/"
+     ],
+     "why_not_stack": "It confirms the path that P31-04 and P28-05 already assume, so no number moves. The readings are stored as price rows S34-004 and S34-005 for the scorer."
+    }
+   ]
+  }
+ ]
+}

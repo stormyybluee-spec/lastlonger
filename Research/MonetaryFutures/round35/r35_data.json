@@ -1,0 +1,595 @@
+{
+ "lead": {
+  "title": "Seven fault lines, priced: where the money system could crack in 2027 and 2028",
+  "paras": [
+   "The owner asked the Desk to run the Fault Line seat's first full round on seven weak spots in today's money system, and to make sure each prediction comes from a clear thesis, a method that can test it and the exact data needed to dig. Three blind estimators wrote odds for each line, quarter by quarter, before they saw any market price or Desk number. Then the Desk read market prices, held a court and registered 21 predictions, each tagged with the methods that made it.",
+   "The short answer. The likeliest breaks in 2027 are in Japan's bonds and the yen and in the money behind AI data centers, at about 27 percent each. Private credit follows at 22. China property (12), US commercial property (9), the Treasury market's plumbing (8) and crypto leverage (6) are lower. A break on one line is a local event, not a reset of the money system, so the Desk's chance of a disorderly reset (S4) stays at 15 percent to the end of 2028.",
+   "How to read it. Each card defines a break so that a stranger could score it, then gives the Desk's odds, the signs for and against, the dated checks and the limits. Firms are named through their own statements and public market prices, and no card says a firm will fail. Information, not instruction."
+  ]
+ },
+ "groups": [
+  {
+   "id": "r35-likely",
+   "nav": "The three likeliest",
+   "eyebrow": "Round 35, the fault lines (1)",
+   "title": "Japan, AI money and private credit: the three likeliest breaks in 2027",
+   "intro": "Three cards from Japan's Ministry of Finance, FRED, the funds' own statements, Polymarket and news reports. Each card defines a break so that a stranger could score it.",
+   "items": [
+    {
+     "id": "R35-1",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 70,
+     "q": "Could Japan's bonds or the yen break in 2027?",
+     "a": [
+      "The Desk says about 27 percent (P35-09). A break here means one of three things: the yen rises 7 percent or more against the dollar within 10 business days, the 30-year Japanese government bond yield rises half a percentage point or more within 20 business days, or the Bank of Japan holds an emergency meeting or buys bonds outside its plan to calm the market. Three blind estimators gave odds before they saw any price, and the Desk kept their pooled number.",
+      "Why it could break. Japan is raising rates from near zero. The 30-year yield closed at 4.032 percent on 25 December, close to its record of 4.168. The yen was at 161.83 per dollar on 24 December, near its weakest of the year. Investors who borrowed cheap yen to buy assets elsewhere could be forced to buy yen back all at once, as happened in August 2024. The yen rose this fast in 16 episodes since 1971, 4 of them since 2000.",
+      "Why it may hold. Japan has not bought yen since 3 August. In 2026 it acted when the dollar made new highs after small moves, and in 2022 and 2024 it acted after the dollar rose 3 to 6 percent in 20 days. Since August the dollar stayed below its July high of 163.86 yen. The 30-year yield fell a little in the two months to 30 November, and after such falls a rise big enough to pass 4.30 within three months came in only 37 percent of windows since 2023.",
+      "Dated checks. The Bank of Japan meets on 22 January, 18 March and 28 April 2027. The Desk gives 56 percent that Japan buys yen by 30 June 2027 (P35-08) and 36 percent that the 30-year yield closes above 4.30 percent by 31 March (P35-07). Tripwires: the 30-year yield above 4.30, a new dollar high above about 164 yen, or a 5 percent yen rise in one week.",
+      "Limits. Weekly flows of Japanese money into and out of foreign bonds, futures positions in yen and currency option prices were not read, so the size of the borrowed-yen trade is an estimate. No public market prices a 7 percent yen jump."
+     ],
+     "v": {
+      "g": "Japan's Ministry of Finance publishes bond yields every business day and its yen buying records each month. FRED carries the daily yen rate.",
+      "b": "Japan is one of the two likeliest places for a break in 2027, about 1 in 4. A level alone has not set off action in the past: speed and new highs have. Information, not instruction.",
+      "p": "Anyone who borrows in yen or holds Japanese bonds: a fast yen rise hurts borrowed-yen trades first."
+     }
+    },
+    {
+     "id": "R35-2",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 70,
+     "q": "Could the money behind AI data centers break in 2027?",
+     "a": [
+      "The Desk says about 27 percent (P35-18). A break means the Nasdaq Composite closes 30 percent or more below its highest close of the past 12 months, or a company that borrowed USD 5 billion or more to build data centers or AI computing (a GPU cloud firm or a data center project company) files for bankruptcy or misses a debt payment beyond its grace period.",
+      "Why it could break. More and more data centers are paid for with debt, much of it in special companies kept off the builders' own books. The Nasdaq fell 18.1 percent from its 6 October high by 20 November. CoreWeave, a GPU cloud firm, had about USD 10.6 billion of debt due within a year at 30 September 2026, by its own quarterly report, and its shares fell 27 percent in the 52 weeks to 30 December. On Polymarket, the odds that one of several AI computing firms defaults before 2028 run from 12.5 to 28.5 percent. The chip seller is tied in too: S&P cut NVIDIA one notch to AA- on 22 December, for governance reasons, and named its support for partners as a path to a further cut.",
+      "Why it may hold. In December CoreWeave closed a USD 4.3 billion loan rated investment grade, after a larger facility that was the first GPU-backed debt with such a rating, and it met all its loan rules at 30 September. The same Polymarket event prices Microsoft at 3.65 and Alphabet and NVIDIA at 4.5 percent. That floor is the cost of waiting until 2028 for a No bet to pay, so CoreWeave's 18.5 is near 14 net of it. NVIDIA stands behind part of the build-out: it will rent CoreWeave's unused capacity up to USD 6.3 billion, and its maximum guarantees reached about USD 118 billion in October, mostly for one campus. The Desk gives CoreWeave 13 percent for 2027 (P35-17), counting only a court filing or a missed payment.",
+      "Dated checks. The large cloud firms report results and spending plans for 2027 from late January. The Desk gives 40 percent that the Nasdaq closes 20 percent or more below its record by 30 June 2027 (P35-16). Tripwires: the Nasdaq at 22,079.91 or lower, and Polymarket's CoreWeave default odds above 35 percent.",
+      "Limits. The Desk does not yet know which AI computing firms owe USD 5 billion or more, so it cannot price the second half of the break from the default markets. That is now a dig item. Defaults tend to come together, so the market odds for each firm cannot simply be added."
+     ],
+     "v": {
+      "g": "FRED carries the Nasdaq Composite every business day. Polymarket shows its prices openly. Company filings sit on the SEC's filing service.",
+      "b": "About 1 in 4 for 2027. Market odds on some small AI computing firms are higher than the Desk's, partly because those prices include the cost of waiting until 2028. Information, not instruction.",
+      "p": "Bond funds, insurers and private credit funds that lend to data centers: they take the loss if a borrower fails."
+     }
+    },
+    {
+     "id": "R35-3",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 70,
+     "q": "Could private credit funds break in 2027?",
+     "a": [
+      "The Desk says 22 percent (P35-03), a little above the blind estimators. A break means a fund with net assets of USD 5 billion or more stops all withdrawals for a quarter, its value per share falls 10 percent or more in one quarter, it lists its shares and they open 10 percent or more below its stated value, or the spread on the lowest rated US bonds reaches 18 percentage points. Paying out only part of what investors ask for, known as proration, does not count.",
+      "Why it could break. Funds that lend directly to midsize firms grew fast and let investors leave only a little each quarter, usually up to 5 percent of shares. In the fourth quarter of 2026 investors asked for more than that at several large funds. Ares Strategic Income Fund, with about USD 22 billion of net assets, had requests for 11.9 percent of its shares and paid 42.1 percent of each request, its fourth quarter in a row of proration. The spread on the lowest rated US bonds rose 4.50 points in 2026 to 13.35.",
+      "Why it may hold. The 5 percent cap works as designed: it slows the exit, and no large fund has stopped payouts. A queue to leave is a warning, not a break. The Desk's latest belief is 96 percent (94 registered) that at least one large fund prorates again in the first quarter of 2027 (P35-02), which shows how normal proration has become.",
+      "Dated checks. First-quarter tender results come out from late March to May 2027. The Desk gives 35 percent that the spread on the lowest rated bonds closes at 15 points or more by 30 June 2027 (P35-01). Tripwires: that spread at 15 points, and a fund of USD 5 billion or more that stops payouts, lists below its value or cuts its value 10 percent.",
+      "Limits. Fund results come from news reports. The funds' own filings sit on a service that asks automated tools for contact details, so the browsing chat will read them. Listed fund share prices were cut off, and there is no monthly default rate for private credit loans."
+     ],
+     "v": {
+      "g": "FRED carries the bond spread every business day. Funds publish tender results each quarter in press releases and filings.",
+      "b": "About 1 in 5 for 2027. The queues to leave these funds are long, but the 5 percent cap is doing its job so far. Information, not instruction.",
+      "p": "Small investors in nontraded funds: money can take several quarters to come out."
+     }
+    }
+   ]
+  },
+  {
+   "id": "r35-quiet",
+   "nav": "The four quieter lines",
+   "eyebrow": "Round 35, the fault lines (2)",
+   "title": "China property, US commercial property, Treasury plumbing and crypto leverage",
+   "intro": "Four cards from China's statistics bureau, FRED, the FDIC, the US Treasury, Kalshi, Polymarket, CoinGecko, DefiLlama and news reports.",
+   "items": [
+    {
+     "id": "R35-4",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 70,
+     "q": "Could China's property and local government debt break in 2027?",
+     "a": [
+      "The Desk says 12 percent (P35-12). A break means a local government financing vehicle (a company that borrows for a city or province) fails to pay a public bond within its grace period, or a mainland bank with total assets of 500 billion yuan or more is taken over, merged under state direction because of losses, or rescued.",
+      "Why it could break. By the official data, new-home prices fell from the month before in 49 of 70 cities in each of September, October and November 2026. In October a large city-owned group in Zhuhai asked at least three banks to extend its loans, and a rating firm put it on watch for a cut. News reports say financing vehicles must leave a central bank list by June 2027, but the notice itself is not public, so the Desk treats the date as unconfirmed. The IMF puts the debt of financing vehicles at about 51 percent of GDP in 2025, and the BIS shows the private sector's debt service ratio up from 18.4 to 19.0 percent between late 2024 and mid 2026.",
+      "Why it may hold. The central government is moving hidden local debt onto its own books. Financing vehicle bonds shrank by 514.8 billion yuan in 2026, and yearly price falls narrowed in October. Private credit sits below its long-run trend: the BIS gap was minus 7.7 points in mid 2026. The swap buys time, though it moves the debt onto the state.",
+      "Dated checks. The National People's Congress usually opens on 5 March and sets the quota of new special local government bonds. The Desk gives 40 percent that the 2027 quota is above 4.4 trillion yuan (P35-11) and 45 percent that 50 or more cities show falling new-home prices in January (P35-10).",
+      "Limits. Bond spreads of financing vehicles and developers' debts coming due were not read. The 2024 notice is not public."
+     ],
+     "v": {
+      "g": "China's National Bureau of Statistics publishes 70-city home prices each month, around the middle of the month.",
+      "b": "About 1 in 8 for 2027. Prices are still falling in most cities, while the state slowly takes the hidden debt onto its own books. Information, not instruction.",
+      "p": "Banks and bond investors with loans to China's cities and developers."
+     }
+    },
+    {
+     "id": "R35-5",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 70,
+     "q": "Could US commercial property loans break in 2027?",
+     "a": [
+      "The Desk says 9 percent (P35-15). A break means the delinquency rate on commercial property loans at all US commercial banks reaches 3 percent in a first release, or a US bank with total assets of USD 10 billion or more fails.",
+      "Why it could break. Office and other loans written when rates were low must be refinanced at higher rates. Seven US banks failed in 2026, all of them small. Office loans in commercial mortgage bonds were 11.87 percent delinquent in November, by a trade report on Trepp's monthly figures.",
+      "Why it may hold. Bank delinquency on these loans fell three quarters in a row, to 1.48 percent. No bank of USD 10 billion or more has failed since May 2023. On the FDIC's list since 2000, years with many small failures were not followed by large ones: large failures came in two clusters, 2008 to 2010 and 2023.",
+      "Dated checks. The Desk gives 43 percent that Trepp's office rate is 12 percent or more for March 2027 (P35-14). Its latest belief is 9 percent (6 registered) that bank delinquency is 1.60 percent or more for the first quarter of 2027 (P35-13). Polymarket gives 32 percent that any US bank fails by 31 January 2027, between the 2026 pace and the 2024 to 2026 pace.",
+      "Limits. Trepp's own report is not yet read. The Mortgage Bankers Association's public note puts commercial mortgages due to mature in 2027 at USD 652 billion, but the split by lender for 2027 is in a paid survey."
+     ],
+     "v": {
+      "g": "FRED carries the bank delinquency rate each quarter. The FDIC keeps the list of failed banks.",
+      "b": "About 1 in 11 for 2027. Office loans are the sore spot, but the banks' own numbers are improving. Information, not instruction.",
+      "p": "Regional banks, and office owners who must refinance."
+     }
+    },
+    {
+     "id": "R35-6",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 70,
+     "q": "Could the US Treasury market's plumbing break in 2027?",
+     "a": [
+      "The Desk says 8 percent (P35-06). A break means SOFR, the main overnight rate for borrowing against Treasuries, is half a percentage point or more above the rate the Fed pays banks on their reserves (IORB), the Fed buys Treasury notes or bonds to restore market functioning, or a Treasury note or bond auction is not fully sold.",
+      "Why it could break. The debt limit is likely to bind around late February or March 2027: about USD 393 billion of room was left on 28 December. After a deal, the Treasury refills its cash by selling bills. In late 2025 that refill pushed SOFR 15 basis points or more above IORB on 8 days, and the buffer that slowed it then, money in the Fed's reverse repo facility, is now nearly empty (USD 0.725 billion on 29 December).",
+      "Why it may hold. SOFR was 6 basis points above IORB on 29 December, far from 50. In 2026 the Fed's daily repo took mostly mortgage bonds: Treasuries never reached USD 25 billion on any day. The Fed can also buy bills to add reserves, which does not count as a break.",
+      "Dated checks. The Desk gives 16 percent that SOFR is 15 basis points or more above IORB on a day from April to September 2027 (P35-04). Its latest belief is 16 percent (21 registered) that the Fed's repo takes USD 25 billion or more of Treasuries on a day in the first quarter (P35-05). From 30 June 2027 many repo trades must go through central clearing.",
+      "Limits. No market prices a squeeze after the debt limit deal: Kalshi prices only the date of the law. The SEC page on repo clearing refused the Desk, so the rule text came from the Federal Register."
+     ],
+     "v": {
+      "g": "FRED carries SOFR, IORB and the Fed's repo every business day. The Treasury publishes its cash and debt daily.",
+      "b": "About 1 in 12 for 2027, the second lowest of the seven, but this line reaches further than any other if it breaks. Information, not instruction.",
+      "p": "Banks, money funds and hedge funds that borrow against Treasuries."
+     }
+    },
+    {
+     "id": "R35-7",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 70,
+     "q": "Could crypto leverage break beyond crypto in 2027?",
+     "a": [
+      "The Desk says 6 percent (P35-21). A break means USDT or USDC, the two largest stablecoins, closes a day below 97 cents, or Strategy Inc. suspends or defers a dividend on its preferred shares or misses a payment on its debt. A fall in bitcoin's price alone does not count.",
+      "Why it could break. Bitcoin fell 45.3 percent in 2026 and closed at 47,982 dollars on 29 December. Strategy, the largest company holding bitcoin, owes interest and preferred dividends in dollars. Since 29 June 2026 a program lets it sell bitcoin to pay up to USD 1.25 billion of them, and its own ledger shows 6,916 coins sold from 30 June to 10 August. Its shares fell 59.9 percent in the 52 weeks to 30 December.",
+      "Why it may hold. USDT never closed below 97 cents, and USDC did once, in March 2023. Strategy keeps a dollar reserve, about USD 4.5 billion in late November, that by board policy pays dividends and interest. Its count of coins was 847,666 on 28 September, above the late June count, so the sales did not lower its holdings at the quarter end. Its ledger showed 855,000 coins on 21 December.",
+      "Dated checks. The US stablecoin law's rules take effect by 18 January 2027. The Desk gives 48 percent that bitcoin closes below 40,000 dollars by 31 March 2027 (P35-19). Its latest belief is 19 percent (22 registered) that Strategy reports fewer coins for 31 March than for 31 December (P35-20). Holders of its 2028 convertible notes, about USD 1.01 billion, can ask for repayment on 15 September 2027.",
+      "Limits. Strategy's own ledger refused the Desk's fetch and was read in the owner's browser on 31 December 2026. Earlier quarter-end counts come from news reports. Exchange funding rates were not read."
+     ],
+     "v": {
+      "g": "CoinGecko and DefiLlama publish stablecoin prices daily. Strategy reports its holdings in press releases and filings.",
+      "b": "About 1 in 17 for 2027. The break has already happened inside crypto. The question is whether it leaves crypto, and so far the pipes have held. Information, not instruction.",
+      "p": "Holders of stablecoins, and of Strategy's preferred shares and notes."
+     }
+    }
+   ]
+  },
+  {
+   "id": "r35-method",
+   "nav": "How the Desk digs",
+   "eyebrow": "Round 35, method and the big picture",
+   "title": "From thesis to data to a scored prediction, and why a crack is not a reset",
+   "intro": "Two cards from the Desk's own map of methods and data, its 2008 case file and its Plan.",
+   "items": [
+    {
+     "id": "R35-8",
+     "mod": false,
+     "h": "H0",
+     "s": "confirmed",
+     "c": 90,
+     "q": "Does each prediction now come from a thesis, a method and the right data to dig?",
+     "a": [
+      "Yes, for this round. The Desk built a map (engine/faultlines/DIGMAP.json) that links each fault line to a thesis, the methods that can test it and a list of the exact data to dig. It holds 13 theories, such as a rollover clock (debts that must be refinanced on a known date), a run on promises to pay, a leverage spiral and defaults that come in clusters. Each of the 21 predictions carries the tags of the methods that made it.",
+      "The digging side works from the same map. It lists 39 dig items, each with a status: 27 are collected and on record, 9 can be collected with the Desk's own tools and 3 are on the browse list for the browsing chat. Six of the 27 came in on 31 December 2026, from pages the browsing chat read in the owner's browser. Items the Desk already tried and could not fetch are marked as tried on the browse list, so the next run does not repeat them.",
+      "The 2008 case was the model. The Desk's case file on 2008 gave the two-step idea the lines use: slow gauges that build up over years, then fast tripwires that cross weeks before a break. Each line now has both. That idea is still untested.",
+      "Scoring by method. When predictions resolve, tools/dig_map.py scores each method by the Brier score of the predictions it helped make, so the Desk will learn which methods earn their place. No prediction from this round has resolved yet.",
+      "Limits. Some methods have only one or two predictions, and a method needs about 30 scored predictions before its score means much."
+     ],
+     "v": {
+      "g": "The map and its checker are in the Desk's files: engine/faultlines/DIGMAP.json and tools/dig_map.py.",
+      "b": "Each prediction now traces back to a thesis, a method and named data, and each method will be scored on its own record. Information, not instruction.",
+      "p": "The owner, and anyone checking the Desk: every number has a paper trail."
+     }
+    },
+    {
+     "id": "R35-9",
+     "mod": false,
+     "h": "H0",
+     "s": "plausible",
+     "c": 70,
+     "q": "Does a break on one fault line mean a disorderly reset of the money system?",
+     "a": [
+      "No. The Desk keeps its chance of a disorderly reset (S4) at 15 percent to the end of 2028. A break on a line is a local event, such as a fund stopping withdrawals or a large bank failing. A reset changes the whole money system: it needs a new arrangement, such as a cap on Treasury yields, an end to the Fed's protection from politics or new controls on foreign holders of US assets, together with a stress sign.",
+      "The lines are not small, though. If they were independent, seven lines at 6 to 27 percent would give about a 71 percent chance that at least one breaks in 2027. Breaks tend to come together, which lowers that number, but it cannot fall below the largest single line, 27 percent. Either way a local break is more likely than a reset.",
+      "Only one line comes close to the reset test. Two parts of the Treasury line's break sit near the reset's stress signs: an auction not fully sold, and large Fed purchases of Treasuries to restore market functioning. Even then, a reset needs a new arrangement as well.",
+      "Base rate. A reset label came in 6 of 28 two-year windows since 1971, about 3 percent a quarter. Stress signs came in 12 of 28, including 2008 and 2020, and none of the modern episodes became a reset. The court looks again when a line breaks or a fast gauge crosses.",
+      "Limits. The idea that the line gauges should move S4 is untested. The Desk would make it a rule only after the owner says yes a second time (Phase 6)."
+     ],
+     "v": {
+      "g": "The reset test is written in the Desk's Plan, in the section on scenario labels, and is scored on the data at the end of 2028.",
+      "b": "A crack on one line is not a reset. The Desk keeps S4 at 15 percent to the end of 2028 and will look again if a line breaks. Information, not instruction.",
+      "p": "Anyone planning for the next two years: plan for local breaks, and watch the few signs that would turn one into a reset."
+     }
+    }
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "id": "r35-t-odds",
+   "nav": "Odds by quarter",
+   "eyebrow": "Round 35 data",
+   "title": "The Desk's chance of a break on each line, quarter by quarter",
+   "cols": [
+    "Line",
+    "2027 Q1",
+    "2027 Q2",
+    "2027 Q3",
+    "2027 Q4",
+    "2027 (registered)",
+    "To end 2028"
+   ],
+   "rows": [
+    [
+     "Japan rates and the yen",
+     "8",
+     "8",
+     "7",
+     "7",
+     "27",
+     "44.1"
+    ],
+    [
+     "The money behind the AI build-out",
+     "8",
+     "8",
+     "7",
+     "7",
+     "27",
+     "42.8"
+    ],
+    [
+     "Private credit",
+     "7",
+     "6",
+     "6",
+     "5",
+     "22",
+     "36.4"
+    ],
+    [
+     "China property and local debt",
+     "3",
+     "3",
+     "3",
+     "3",
+     "12",
+     "21.6"
+    ],
+    [
+     "US commercial property",
+     "3",
+     "2",
+     "2",
+     "2",
+     "9",
+     "15.8"
+    ],
+    [
+     "US Treasury plumbing",
+     "2",
+     "1",
+     "2",
+     "3",
+     "8",
+     "14.1"
+    ],
+    [
+     "Crypto leverage",
+     "2",
+     "2",
+     "1",
+     "2",
+     "6",
+     "14.1"
+    ]
+   ],
+   "num": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "note": "Each quarter's number is the chance of a break in that quarter if none came before, in whole percent. Because the quarter numbers are whole numbers, they can add up to a 2027 total up to 1 point away from the registered yearly number, and the registered number is the one scored."
+  },
+  {
+   "id": "r35-t-preds",
+   "nav": "The 21 predictions",
+   "eyebrow": "Round 35 data",
+   "title": "The 21 registered predictions, with the blind pool, the market, the Desk and the methods",
+   "cols": [
+    "Id",
+    "Event",
+    "Due",
+    "Blind pool",
+    "Market",
+    "Desk",
+    "Belief now",
+    "Methods"
+   ],
+   "rows": [
+    [
+     "P35-01",
+     "Lowest rated US bond spread closes at 15 points or more",
+     "2027-06-30",
+     "35.0",
+     "none",
+     "35",
+     "same",
+     "Financial conditions and recession odds, Defaults come in clusters, Ranges and tails"
+    ],
+    [
+     "P35-02",
+     "A private credit fund of USD 5 billion or more prorates or suspends in Q1 2027",
+     "2027-05-15",
+     "92.9",
+     "none",
+     "94",
+     "96",
+     "Run on promises to pay, Rollover clock"
+    ],
+    [
+     "P35-03",
+     "Private credit line breaks in 2027",
+     "2027-12-31",
+     "19.4",
+     "none",
+     "22",
+     "same",
+     "Run on promises to pay, Financial cycle, Contagion through links"
+    ],
+    [
+     "P35-04",
+     "SOFR 15 basis points or more above IORB on a day, April to September",
+     "2027-09-30",
+     "14.3",
+     "none",
+     "16",
+     "same",
+     "Leverage and margin spiral, Sovereign funding pressure, The money view: par and the backstop"
+    ],
+    [
+     "P35-05",
+     "Fed repo takes USD 25 billion or more of Treasuries on a day in Q1",
+     "2027-03-31",
+     "21.4",
+     "none",
+     "21",
+     "16",
+     "Sovereign funding pressure, The money view: par and the backstop"
+    ],
+    [
+     "P35-06",
+     "Treasury plumbing line breaks in 2027",
+     "2027-12-31",
+     "7.6",
+     "none",
+     "8",
+     "same",
+     "Leverage and margin spiral, Sovereign funding pressure, The money view: par and the backstop"
+    ],
+    [
+     "P35-07",
+     "30-year Japanese yield closes above 4.30 percent",
+     "2027-03-31",
+     "32.4",
+     "none",
+     "36",
+     "same",
+     "Currency attack and carry unwind, Sovereign funding pressure, Ranges and tails"
+    ],
+    [
+     "P35-08",
+     "Japan buys yen in the first half of 2027",
+     "2027-07-31",
+     "56.0",
+     "none",
+     "56",
+     "same",
+     "Currency attack and carry unwind, The money view: par and the backstop"
+    ],
+    [
+     "P35-09",
+     "Japan rates and yen line breaks in 2027",
+     "2027-12-31",
+     "26.8",
+     "none",
+     "27",
+     "same",
+     "Currency attack and carry unwind, Leverage and margin spiral, Sovereign funding pressure"
+    ],
+    [
+     "P35-10",
+     "50 or more of 70 Chinese cities show falling new-home prices in January",
+     "2027-02-28",
+     "45.0",
+     "none",
+     "45",
+     "same",
+     "Financial cycle, Ranges and tails"
+    ],
+    [
+     "P35-11",
+     "China's 2027 quota of special local bonds above 4.4 trillion yuan",
+     "2027-03-31",
+     "36.2",
+     "none",
+     "40",
+     "same",
+     "Sovereign funding pressure, The money view: par and the backstop"
+    ],
+    [
+     "P35-12",
+     "China property and local debt line breaks in 2027",
+     "2027-12-31",
+     "11.8",
+     "none",
+     "12",
+     "same",
+     "Rollover clock, Financial cycle, The money view: par and the backstop"
+    ],
+    [
+     "P35-13",
+     "US bank delinquency on commercial property 1.60 percent or more for Q1",
+     "2027-06-15",
+     "6.1",
+     "none",
+     "6",
+     "9",
+     "Rollover clock, Ranges and tails"
+    ],
+    [
+     "P35-14",
+     "Trepp office delinquency 12 percent or more for March 2027",
+     "2027-04-15",
+     "43.0",
+     "none",
+     "43",
+     "same",
+     "Rollover clock, Defaults come in clusters"
+    ],
+    [
+     "P35-15",
+     "Commercial property line breaks in 2027",
+     "2027-12-31",
+     "9.1",
+     "none",
+     "9",
+     "same",
+     "Rollover clock, Contagion through links"
+    ],
+    [
+     "P35-16",
+     "Nasdaq closes 20 percent or more below its record by 30 June",
+     "2027-06-30",
+     "39.6",
+     "none",
+     "40",
+     "same",
+     "Bubble test, Financial conditions and recession odds, Ranges and tails"
+    ],
+    [
+     "P35-17",
+     "CoreWeave files for bankruptcy or misses a debt payment in 2027",
+     "2027-12-31",
+     "9.8",
+     "18.5",
+     "13",
+     "same",
+     "Rollover clock, Reflexivity, Contagion through links"
+    ],
+    [
+     "P35-18",
+     "AI build-out line breaks in 2027",
+     "2027-12-31",
+     "26.5",
+     "none",
+     "27",
+     "same",
+     "Bubble test, Reflexivity, Rollover clock"
+    ],
+    [
+     "P35-19",
+     "Bitcoin closes below 40,000 by 31 March",
+     "2027-03-31",
+     "48.3",
+     "none",
+     "48",
+     "same",
+     "Leverage and margin spiral, Reflexivity, Ranges and tails"
+    ],
+    [
+     "P35-20",
+     "Strategy reports fewer coins for 31 March than for 31 December",
+     "2027-04-10",
+     "16.8",
+     "none",
+     "22",
+     "19",
+     "Reflexivity, Rollover clock"
+    ],
+    [
+     "P35-21",
+     "Crypto leverage line breaks in 2027",
+     "2027-12-31",
+     "6.2",
+     "none",
+     "6",
+     "same",
+     "Run on promises to pay, Reflexivity, The money view: par and the backstop"
+    ]
+   ],
+   "num": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "note": "The Desk number is registered and scored. Belief now is a dated row added after the court, when the Creative seat's second pass found new evidence. Same means unchanged."
+  },
+  {
+   "id": "r35-t-gaps",
+   "nav": "Markets against the Desk",
+   "eyebrow": "Round 35 data",
+   "title": "Where markets see more danger than the Desk, and where no market exists",
+   "cols": [
+    "Line",
+    "What the market says",
+    "The Desk",
+    "Why the Desk differs or what is missing"
+   ],
+   "rows": [
+    [
+     "AI build-out",
+     "CoreWeave default before 2028: 18.5 percent on Polymarket",
+     "13 for 2027, filing or missed payment only",
+     "Top firms carry a floor of 3.65 to 4.5 in the same event, the cost of waiting. Net of it, about 14"
+    ],
+    [
+     "AI build-out",
+     "Other AI computing firms default before 2028: 12.5 to 28.5 percent",
+     "27 for the whole line in 2027",
+     "Unknown which of them owe USD 5 billion or more. Now a dig item"
+    ],
+    [
+     "Treasury plumbing",
+     "No market on a funding squeeze after the debt limit deal",
+     "16 for a 15 basis point gap, 8 for a break",
+     "Kalshi prices only the date of the law"
+    ],
+    [
+     "Crypto leverage",
+     "No live market on a stablecoin below 97 cents since 2022",
+     "6 for a break in 2027",
+     "Nothing prices it, and the Desk sees no cheap tail beyond its number"
+    ],
+    [
+     "Commercial property",
+     "Any US bank failure by 31 January 2027: 32 percent",
+     "No gap",
+     "The market sits between the 2026 pace and the 2024 to 2026 pace"
+    ],
+    [
+     "Japan and the yen",
+     "No readable market on a 7 percent yen jump",
+     "27 for a break in 2027",
+     "Currency option prices are not public, and the only intervention market is too thin to read"
+    ]
+   ]
+  }
+ ]
+}

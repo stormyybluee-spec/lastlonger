@@ -1,0 +1,73 @@
+{
+ "round": 36,
+ "request": "REQ-035",
+ "started": "2026-12-31T15:58:07Z",
+ "gate": "required",
+ "search_budget": 60,
+ "local_languages": [
+  "ja",
+  "zh"
+ ],
+ "resolution_pass": "31 December 2026: tools/early_yes.py read 160 open predictions, 81 with keyword leads, 14 with leads in this round's files. Each of those 14 was read. Twelve are word matches only. P33-01 (US debt reaches 41 trillion dollars by 31 December 2026) is not settled: 40,899.0 billion on 29 December, with the 30 and 31 December figures still to come. P31-03 (central bank gold buying in 2026 at or above 2025) points the same way as the prediction, with 675 tonnes from January to September, 6% above 2025, but the full year is not out. No prediction is settled before its date.",
+ "tier": "light",
+ "waivers": [
+  {
+   "check": "predictions",
+   "reason": "Round 36 checks claims about the past and present from the X evidence capture (REQ-035). Its one live number, US debt passing 41 trillion dollars, is already P33-01, and its forecasts are opinions in the posts, not Desk questions (D-36-04)."
+  },
+  {
+   "check": "searches.operators",
+   "reason": "This machine keeps no Claude Code session log file for the main loop (the projects folder holds only tool-result folders), so the gate cannot measure the round. The main loop's own running count, not machine-measured: most of the 57 searches used a site, date or quote operator (about 85%)."
+  },
+  {
+   "check": "searches.disconfirming",
+   "reason": "This machine keeps no Claude Code session log file for the main loop (the projects folder holds only tool-result folders), so the gate cannot measure the round. The main loop's own running count, not machine-measured: about 7 of 57 searches looked for disconfirmation (fact check, false, denied, hoax, myth), about 12%."
+  },
+  {
+   "check": "searches.languages",
+   "reason": "This machine keeps no Claude Code session log file for the main loop (the projects folder holds only tool-result folders), so the gate cannot measure the round. The main loop's own running count, not machine-measured: one search in Japanese (METI retail sales) and one in Chinese (China's M2 definition), one for each declared language."
+  },
+  {
+   "check": "searches.primary",
+   "reason": "This machine keeps no Claude Code session log file for the main loop (the projects folder holds only tool-result folders), so the gate cannot measure the round. The main loop's own running count, not machine-measured: about 37 of about 52 page reads were on primary domains (agencies, central banks, statistics offices, the US code), about 70%."
+  },
+  {
+   "check": "searches.budget",
+   "reason": "This machine keeps no Claude Code session log file for the main loop (the projects folder holds only tool-result folders), so the gate cannot measure the round. The main loop's own running count, not machine-measured: 57 searches against the budget of 60."
+  },
+  {
+   "check": "helpers.checker-seats",
+   "reason": "This machine keeps no Claude Code session log file for the main loop (the projects folder holds only tool-result folders), so the gate cannot measure the round. No helper agents ran in this round (main loop only), so there was no checking seat to measure."
+  },
+  {
+   "check": "effort-log",
+   "reason": "This machine keeps no Claude Code session log file for the main loop (the projects folder holds only tool-result folders), so the gate cannot measure the round. There is no measurement to copy, and the log entry's Effort line says so."
+  }
+ ],
+ "ended": "2026-12-31T16:50:39Z",
+ "gate_result": {
+  "at": "2026-12-31T16:57:11Z",
+  "mode": "required",
+  "passed": 14,
+  "failed": [],
+  "waived": [
+   "predictions",
+   "searches.operators",
+   "searches.disconfirming",
+   "searches.languages",
+   "searches.primary",
+   "searches.budget",
+   "helpers.checker-seats",
+   "effort-log"
+  ],
+  "not_applicable": [
+   "disagree",
+   "blind-first",
+   "distribution",
+   "edge-check",
+   "belief-records",
+   "creative",
+   "curiosity"
+  ]
+ }
+}

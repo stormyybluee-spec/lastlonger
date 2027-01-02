@@ -1,0 +1,62 @@
+{
+ "H0": {
+  "S1": 76,
+  "S2": 8,
+  "S3": 1,
+  "S4": 15
+ },
+ "H1": {
+  "S1": 54,
+  "S2": 19,
+  "S3": 3,
+  "S4": 24
+ },
+ "H2": {
+  "S1": 40,
+  "S2": 26,
+  "S3": 8,
+  "S4": 26
+ },
+ "why": [
+  "Round 26 court: the Desk's 22 for a disorderly reset meant one stress sign plus a new arrangement, so it is now scored on that test, not the stricter two-sign test.",
+  "On that test history gives 6 of 28 two-year windows since 1971, but only 1 of 22 since 1983 (the 1985 Plaza deal).",
+  "Three blind forecasters gave S4 3 to 6 on the stricter test, but they read the lane's history and count as one voice, so the court averaged them with history into one outside view.",
+  "The Desk's own rules moved S4 up about 1.1 points, mostly because the market chance of normal Hormuz traffic before 2028 fell from about 48% to about 29%.",
+  "H0 is 0.4 inside view plus 0.6 outside view: S4 0.4 x 23.1 + 0.6 x 9.3 = 14.8, so 15, kept above a floor of 12 for the debt limit, the Fed's legal status and Hormuz.",
+  "S2 falls to 8 because the neutral layer needs flow and price together: buying is above 500 tonnes a year but gold is about 35% below its January peak and near 23% of reserves.",
+  "H1 and H2 move one third of the way to the outside view, because long horizons hold tails the modern record cannot see.",
+  "H2 S3 of 8 is energy 5 and compute 3. The H0 chance of at least one stress episode is 33 on the Desk's narrow list, up from 30."
+ ],
+ "history": [
+  {
+   "date": "2026-12-24",
+   "round": "26",
+   "from": {
+    "H0": {
+     "S1": 62,
+     "S2": 15,
+     "S3": 1,
+     "S4": 22
+    },
+    "H1": {
+     "S1": 44,
+     "S2": 23,
+     "S3": 3,
+     "S4": 30
+    },
+    "H2": {
+     "S1": 31,
+     "S2": 28,
+     "S3": 10,
+     "S4": 31
+    }
+   },
+   "why_before": [
+    "H0 unchanged at 62/15/1/22: the 2026 shock was absorbed by official holders' own cash and Treasury sales with no dollar funding break, and markets price little Fed capture, which offsets a Hormuz closure priced as a coin flip into 2028.",
+    "H1 S1 45 to 44: the stablecoin bid for bills proved cyclical, flat at about $304B for a year while the Fed added $370B of bills (R3A).",
+    "H1 S2 22 to 23: official holders raised 2026 crisis dollars by selling $254B of Treasuries and crisis lines for non-core states are moving to conditional Treasury deals, a small push toward neutral reserves (R3A accepted in half, because no new gold data backs the link).",
+    "H2 S1 32 to 31 and S4 30 to 31: income and payroll taxes carry 86.2% of federal receipts while the labor share sits at a record low 52.8% and watt or compute taxes would raise under 1%, a slow erosion of the base behind Treasuries (R3B)."
+   ]
+  }
+ ]
+}

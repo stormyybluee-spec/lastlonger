@@ -1,0 +1,79 @@
+{
+ "round": 32,
+ "request": "REQ-021",
+ "started": "2026-12-24T09:25:10Z",
+ "ended": "2026-12-24T11:44:56Z",
+ "gate": "required",
+ "search_budget": 50,
+ "local_languages": [
+  "zh",
+  "ja"
+ ],
+ "resolution_pass": "24 December 2026: tools/early_yes.py read 112 open predictions, 53 with keyword leads, 13 with leads in this round's files. The top lead of each was read: none settles a prediction before its date. P23-07 and P24-09 (the US and China truce) need dated official notices. This round found statements by both sides and Kalshi's Yes settlement on an announced extension, but no notice with a new end date, so both stay open to 10 and 11 January 2027. P21-02 (the BLS labour share in percent) is not settled by the index this round used. The scan also showed that the draft P32-13 (China's December gold) repeated P31-02, so P32-13 now asks about December exports (RT-16). P21-05 stays settled NO and is held to 31 January 2027 by R-EARLY-SCORE. The items due 31 December are scored on 1 January 2027 (P20-20 still needs the IEA row read in the owner's browser).",
+ "waivers": [],
+ "disagree_none_found": "One reasoned gap of 10 points or more exists: P32-08, the Riemann prize before 2030 (Desk 45 against the Kalshi mid of 67.5, with the reasons in why_differ). The two other priced predictions sit close to their markets: P32-04 (the Polymarket 5 to 15% bracket, Desk 95 against 96.65) and P32-09 (Waymo 1 million rides a week, Desk 2 against the Kalshi mid of 1). No market was found for the other eleven predictions, so no second gap exists to reason about (decision D-32-04).",
+ "measured": {
+  "at": "2026-12-24T11:44:56Z",
+  "window": [
+   "2026-12-24T09:25:10Z",
+   "2026-12-24T11:44:56Z"
+  ],
+  "searches": 48,
+  "operators": 21,
+  "disconfirming": 8,
+  "non_english": 11,
+  "primary": 38,
+  "reached": 43,
+  "helpers": [],
+  "effort": [
+   {
+    "main": {
+     "steps": 188,
+     "out": 365511,
+     "thinking": 191542,
+     "in": 382,
+     "read": 48182276,
+     "w1h": 1247744,
+     "w5m": 0,
+     "think_ms": 1737692,
+     "units": 1346508,
+     "by_effort": {
+      "max": 188
+     },
+     "model": "A"
+    },
+    "helpers": {
+     "units": 0,
+     "agents": 0,
+     "by_effort": {}
+    },
+    "usd": {
+     "main": 26.9,
+     "helpers_upper_bound": 0.0
+    },
+    "shares_pct": {
+     "writing": 27,
+     "re_reading": 36,
+     "cache_writes_1h": 37,
+     "cache_writes_5m": 0,
+     "fresh_input": 0
+    }
+   }
+  ],
+  "effort_lines": [
+   "Effort: main loop max on 188 steps (thinking 9.2 s a step, 52% of 0.37M written tokens were thinking), no helpers. Token cost about 27 dollars at the main model's list rate: writing 27%, re-reading the conversation 36%, cache writes 37%."
+  ]
+ },
+ "gate_result": {
+  "at": "2026-12-24T11:44:56Z",
+  "mode": "required",
+  "passed": 19,
+  "failed": [
+   "effort-log"
+  ],
+  "waived": [],
+  "not_applicable": [
+   "helpers.checker-seats"
+  ]
+ }
+}

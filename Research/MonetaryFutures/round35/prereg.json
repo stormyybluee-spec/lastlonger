@@ -1,0 +1,758 @@
+[
+ {
+  "id": "P35-01",
+  "event": "The ICE BofA CCC and lower US high yield option-adjusted spread closes at 15.00 percentage points or more on any day from 4 January to 30 June 2027.",
+  "date": "2027-06-30",
+  "desk": 35,
+  "market": null,
+  "market_source": "No live market on this event. Kalshi and Polymarket were searched on 30 December 2026.",
+  "why_differ": "",
+  "base_rate": "The FRED file holds 3 years of daily data and no day at 15.00 or more. The 2026 high was 14.17 on 25 November. Now 13.35 (29 December).",
+  "calendar": [
+   "2027-01-27 Fed decision",
+   "Monthly default reports from rating firms",
+   "2027-06-30 end of window"
+  ],
+  "resolution_rule": "FRED series BAMLH0A3HYC, daily values as first shown on FRED. YES if any daily value from 4 January to 30 June 2027 is 15.00 or more. NO otherwise.",
+  "lane": "R35A",
+  "line": "FL-01",
+  "kind": "signature",
+  "methods": [
+   "TD-06",
+   "TD-09",
+   "TD-13"
+  ],
+  "status": "open",
+  "distribution": {
+   "central": 13.6,
+   "spread": 1.6,
+   "threshold": 15.0,
+   "chance": 35,
+   "unit": "points",
+   "method": "MM-314: the Desk's reading of the three blind distributions, as the chance that the path touches the threshold inside the window, not the end value"
+  }
+ },
+ {
+  "id": "P35-02",
+  "event": "Any nontraded business development company or private credit interval or tender offer fund with net assets of 5 billion dollars and up pays out less than investors asked for (proration), or suspends its offer, in a repurchase offer that expires between 1 January and 31 March 2027.",
+  "date": "2027-05-15",
+  "desk": 94,
+  "market": null,
+  "market_source": "No live market on this event. Kalshi and Polymarket were searched on 30 December 2026.",
+  "why_differ": "",
+  "base_rate": "Large nontraded funds paid only part of the requests in 2026: Blue Owl's OCIC expected to accept about 30 percent of Q3 2026 requests (16.8 percent of shares asked against a 5 percent cap), and BCRED's Q4 2026 requests were about 9 percent of shares against 5 percent (search reports).",
+  "calendar": [
+   "2027-01 to 2027-03 Q1 tender offers open and expire",
+   "2027-05-15 last day to read the results"
+  ],
+  "resolution_rule": "YES if the fund's own statement (press release, shareholder letter or filing) or two news reports say so by 15 May 2027. NO otherwise. Net assets as last reported before the offer.",
+  "lane": "R35A",
+  "line": "FL-01",
+  "kind": "signature",
+  "methods": [
+   "TD-02",
+   "TD-01"
+  ],
+  "status": "open",
+  "failure_paths": [
+   {
+    "path": "Every fund of 5 billion dollars or more pays all Q1 requests in full, by raising its cap or from cash",
+    "chance": 3
+   },
+   {
+    "path": "Requests fall below the 5 percent cap at every large fund as credit markets calm",
+    "chance": 2
+   },
+   {
+    "path": "No large fund's Q1 offer expires between January and March 2027, or no result is published by 15 May",
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "P35-03",
+  "event": "The private credit line breaks in 2027: its break, as defined for FL-01, happens between 1 January and 31 December 2027.",
+  "date": "2027-12-31",
+  "desk": 22,
+  "market": null,
+  "market_source": "No live market on this event. Kalshi and Polymarket were searched on 30 December 2026.",
+  "why_differ": "",
+  "base_rate": "No suspension, quarterly fall of 10 percent in net asset value, or CCC spread of 18 at funds of this size found for 2024 to 2026. The CCC spread's high in the 3-year FRED file is 14.17. Requests far above caps have been met by proration, which does not count.",
+  "calendar": [
+   "Each quarter end: tender results and net asset values",
+   "2027-06-30 quarter end and Treasury repo clearing deadline",
+   "2028-01-31 read the result"
+  ],
+  "resolution_rule": "As in the FL-01 break definition, for events from 1 January to 31 December 2027, read by 31 January 2028.",
+  "lane": "R35A",
+  "line": "FL-01",
+  "kind": "break",
+  "methods": [
+   "TD-02",
+   "TD-04",
+   "TD-08"
+  ],
+  "status": "open",
+  "failure_paths": [
+   {
+    "path": "(a) A large nontraded fund suspends all repurchases for a quarter after requests stay far above its cap",
+    "chance": 8
+   },
+   {
+    "path": "(b) A fund of 5 billion dollars or more marks its net asset value per share down 10 percent or more in one quarter after loan losses",
+    "chance": 6
+   },
+   {
+    "path": "(c) The CCC spread reaches 18.00 in a recession or a sharp sell-off",
+    "chance": 5
+   },
+   {
+    "path": "(d) A large fund lists or merges into a listed fund and its shares open 10 percent or more below net asset value",
+    "chance": 3
+   }
+  ]
+ },
+ {
+  "id": "P35-04",
+  "event": "SOFR is 15 basis points or more above the interest rate on reserve balances (IORB) on at least one business day from 1 April to 30 September 2027.",
+  "date": "2027-09-30",
+  "desk": 16,
+  "market": null,
+  "market_source": "No live market on this event. Kalshi and Polymarket were searched on 30 December 2026.",
+  "why_differ": "",
+  "base_rate": "SOFR stood 15 basis points or more above IORB on 9 days since IORB began in July 2021: 1 October 2024 and eight days from 16 October to 31 December 2025, while the Treasury rebuilt its cash after the July 2025 rise in the debt limit. The 2026 high was 13 basis points on 30 November.",
+  "calendar": [
+   "2027-02 to 2027-03 the debt limit binds (forecasts)",
+   "2027-06-30 quarter end and Treasury repo clearing deadline",
+   "2027-09-30 quarter end"
+  ],
+  "resolution_rule": "FRED series SOFR and IORB. YES if SOFR minus IORB is 0.15 percentage points or more on any business day in the window. NO otherwise.",
+  "lane": "R35B",
+  "line": "FL-02",
+  "kind": "signature",
+  "methods": [
+   "TD-03",
+   "TD-10",
+   "TD-12"
+  ],
+  "status": "open",
+  "failure_paths": [
+   {
+    "path": "A debt limit deal in spring or summer 2027, then a fast refill of the Treasury's cash that drains reserves before 30 September",
+    "chance": 7
+   },
+   {
+    "path": "A quarter-end squeeze on 30 June 2027, when central clearing of Treasury repo becomes required",
+    "chance": 5
+   },
+   {
+    "path": "The Fed slows or stops its bill purchases while reserves fall",
+    "chance": 2
+   },
+   {
+    "path": "A shock that makes dealers hoard cash, such as a large fund failure or a sell-off",
+    "chance": 2
+   }
+  ],
+  "distribution": {
+   "central": 9,
+   "spread": 4.5,
+   "threshold": 15,
+   "chance": 16,
+   "unit": "basis points",
+   "method": "MM-314: the Desk's reading of the three blind distributions, as the chance that the path touches the threshold inside the window, not the end value"
+  }
+ },
+ {
+  "id": "P35-05",
+  "event": "The Federal Reserve's standing repo operations take in 25 billion dollars or more of Treasury collateral on at least one day from 1 January to 31 March 2027.",
+  "date": "2027-03-31",
+  "desk": 21,
+  "market": null,
+  "market_source": "No live market on this event. Kalshi and Polymarket were searched on 30 December 2026.",
+  "why_differ": "",
+  "base_rate": "Treasury repo with the Fed reached 25 billion dollars or more on 2 days since 2025: 29.4 billion on 31 October 2025 and 31.5 billion on 31 December 2025. Since July 2026 the high was 22.75 billion on 27 November.",
+  "calendar": [
+   "2027-01-30 month end",
+   "2027-03-15 tax and coupon settlement date",
+   "2027-03-31 quarter end"
+  ],
+  "resolution_rule": "FRED series RPONTSYD (overnight repurchase agreements, Treasury securities purchased by the Federal Reserve, billions of dollars). YES if any daily value in the window is 25.000 or more. NO otherwise.",
+  "lane": "R35B",
+  "line": "FL-02",
+  "kind": "signature",
+  "methods": [
+   "TD-10",
+   "TD-12"
+  ],
+  "status": "open",
+  "failure_paths": [
+   {
+    "path": "The 31 March 2027 quarter end pulls Treasury repo at the Fed above 25 billion, as month ends reached 22 to 23 billion in late November 2026",
+    "chance": 12
+   },
+   {
+    "path": "A mid-March tax date or a large coupon settlement squeezes repo",
+    "chance": 5
+   },
+   {
+    "path": "A market shock sends dealers to the standing facility",
+    "chance": 4
+   }
+  ],
+  "distribution": {
+   "central": 15,
+   "spread": 8,
+   "threshold": 25,
+   "chance": 21,
+   "unit": "billion dollars",
+   "method": "MM-314: the Desk's reading of the three blind distributions, as the chance that the path touches the threshold inside the window, not the end value"
+  }
+ },
+ {
+  "id": "P35-06",
+  "event": "The Treasury plumbing line breaks in 2027: its break, as defined for FL-02, happens between 1 January and 31 December 2027.",
+  "date": "2027-12-31",
+  "desk": 8,
+  "market": null,
+  "market_source": "No live market on this event. Kalshi and Polymarket were searched on 30 December 2026.",
+  "why_differ": "",
+  "base_rate": "No day with SOFR 50 basis points over IORB since July 2021. The Fed last bought coupon bonds to restore market functioning in March 2020. Note and bond auctions are fully covered as a rule.",
+  "calendar": [
+   "2027-02 to 2027-03 the debt limit binds",
+   "2027-06-30 Treasury repo clearing deadline",
+   "2028-01-31 read the result"
+  ],
+  "resolution_rule": "As in the FL-02 break definition, for events from 1 January to 31 December 2027.",
+  "lane": "R35B",
+  "line": "FL-02",
+  "kind": "break",
+  "methods": [
+   "TD-03",
+   "TD-10",
+   "TD-12"
+  ],
+  "status": "open",
+  "failure_paths": [
+   {
+    "path": "Repo rates jump 50 basis points over IORB during the cash refill after a debt limit deal",
+    "chance": 3
+   },
+   {
+    "path": "The Fed buys coupon bonds to restore market functioning after leveraged funds unwind",
+    "chance": 3
+   },
+   {
+    "path": "A note or bond auction is not fully covered",
+    "chance": 1
+   },
+   {
+    "path": "A debt limit standoff past the date cash runs out disrupts settlement",
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "P35-07",
+  "event": "The 30-year Japanese government bond yield closes above 4.30 percent on any business day from 4 January to 31 March 2027.",
+  "date": "2027-03-31",
+  "desk": 36,
+  "market": null,
+  "market_source": "No live market on this event. Kalshi and Polymarket were searched on 30 December 2026.",
+  "why_differ": "",
+  "base_rate": "Since 2023, 49 percent of 62-business-day windows held a rise of more than 0.268 at some point (65 percent since 2025). The record close is 4.168 on 6 October 2026. The yield was 4.032 on 25 December 2026, and the fourth quarter range was 3.867 to 4.168.",
+  "calendar": [
+   "2027-01-22 Bank of Japan decision",
+   "2027-03-18 Bank of Japan decision (a rise priced at about 72 percent)",
+   "Monthly 30-year auctions"
+  ],
+  "resolution_rule": "Japan's Ministry of Finance daily interest rate table (jgbcme), 30-year column. YES if any value in the window is above 4.300. NO otherwise.",
+  "lane": "R35C",
+  "line": "FL-03",
+  "kind": "signature",
+  "methods": [
+   "TD-07",
+   "TD-10",
+   "TD-13"
+  ],
+  "status": "open",
+  "distribution": {
+   "central": 4.07,
+   "spread": 0.27,
+   "threshold": 4.3,
+   "chance": 36,
+   "unit": "percent",
+   "method": "MM-314: the Desk's reading of the three blind distributions, as the chance that the path touches the threshold inside the window, not the end value"
+  }
+ },
+ {
+  "id": "P35-08",
+  "event": "Japan's Ministry of Finance buys yen in the currency market (yen-buying intervention) on any day from 1 January to 30 June 2027.",
+  "date": "2027-07-31",
+  "desk": 56,
+  "market": null,
+  "market_source": "No live market on this event. Kalshi and Polymarket were searched on 30 December 2026.",
+  "why_differ": "",
+  "base_rate": "The Ministry bought yen in 10 of 71 half-years since April 1991, and in 5 of the last 10 (2022 H2, 2024 H1, 2024 H2, 2026 H1, 2026 H2). In 2026 it bought yen on 30 April, 4 May, 6 May, 30 July, 31 July and 3 August, 27.1 trillion yen in all, and none from 4 August to 28 December.",
+  "calendar": [
+   "2027-01-22 and 2027-03-18 Bank of Japan decisions",
+   "Monthly intervention totals at each month end",
+   "2027-08 quarterly daily data for April to June"
+  ],
+  "resolution_rule": "The Ministry of Finance's foreign exchange intervention data (monthly totals and daily details). YES if they show a yen purchase on any day in the window, as published by 31 July 2027. NO otherwise.",
+  "lane": "R35C",
+  "line": "FL-03",
+  "kind": "signature",
+  "methods": [
+   "TD-07",
+   "TD-12"
+  ],
+  "status": "open"
+ },
+ {
+  "id": "P35-09",
+  "event": "The Japan rates and yen line breaks in 2027: its break, as defined for FL-03, happens between 1 January and 31 December 2027.",
+  "date": "2027-12-31",
+  "desk": 27,
+  "market": null,
+  "market_source": "No live market on this event. Kalshi and Polymarket were searched on 30 December 2026.",
+  "why_differ": "",
+  "base_rate": "A yen rise of 7 percent or more within 10 business days happened in 16 episodes since 1971 (FRED daily data), 4 of them since 2000 (2008, 2016, 2020, 2024). A 20-day rise of 0.50 in the 30-year yield happened in 1 of 953 windows since 2023.",
+  "calendar": [
+   "2027-01-22, 2027-03-18 and 2027-04-28 Bank of Japan decisions",
+   "2028-01-31 read the result"
+  ],
+  "resolution_rule": "As in the FL-03 break definition, for events from 1 January to 31 December 2027.",
+  "lane": "R35C",
+  "line": "FL-03",
+  "kind": "break",
+  "methods": [
+   "TD-07",
+   "TD-03",
+   "TD-10"
+  ],
+  "status": "open"
+ },
+ {
+  "id": "P35-10",
+  "event": "In China's official data for January 2027, new home prices fall from the month before in 50 or more of the 70 large and midsize cities.",
+  "date": "2027-02-28",
+  "desk": 45,
+  "market": null,
+  "market_source": "No live market on this event. Kalshi and Polymarket were searched on 30 December 2026.",
+  "why_differ": "",
+  "base_rate": "New-home prices fell month on month in 49 of 70 cities in each of September, October and November 2026 (official tables). The threshold is 50.",
+  "calendar": [
+   "2027-01 December 2026 table",
+   "2027-02 January 2027 table"
+  ],
+  "resolution_rule": "National Bureau of Statistics release on the sales prices of commercial residential buildings in 70 cities for January 2027, table 1 (new homes, previous month = 100). YES if 50 or more cities show a value below 100.0. NO otherwise. If no January figure is published, the first release that covers January decides.",
+  "lane": "R35D",
+  "line": "FL-04",
+  "kind": "signature",
+  "methods": [
+   "TD-04",
+   "TD-13"
+  ],
+  "status": "open",
+  "distribution": {
+   "central": 49,
+   "spread": 4,
+   "threshold": 50,
+   "chance": 45,
+   "unit": "cities",
+   "method": "MM-314: the Desk's reading of the three blind distributions, as the chance that the path touches the threshold inside the window, not the end value"
+  }
+ },
+ {
+  "id": "P35-11",
+  "event": "China's 2027 government work report sets the quota of new special local government bonds above 4.4 trillion yuan.",
+  "date": "2027-03-31",
+  "desk": 40,
+  "market": null,
+  "market_source": "No live market on this event. Kalshi and Polymarket were searched on 30 December 2026.",
+  "why_differ": "",
+  "base_rate": "The new special bond quota was 3.9 trillion yuan in 2024, 4.4 trillion in 2025 and 4.4 trillion in 2026 (search reports). Only a rise above 4.4 counts.",
+  "calendar": [
+   "2027-03-05 the Premier's work report and the budget at the National People's Congress"
+  ],
+  "resolution_rule": "The government work report delivered at the National People's Congress in March 2027, or the budget report of the same session. YES if the quota for new special local government bonds for 2027 is above 4.4 trillion yuan. NO if 4.4 trillion or less.",
+  "lane": "R35D",
+  "line": "FL-04",
+  "kind": "signature",
+  "methods": [
+   "TD-10",
+   "TD-12"
+  ],
+  "status": "open",
+  "distribution": {
+   "central": 4.42,
+   "spread": 0.27,
+   "threshold": 4.4,
+   "chance": 40,
+   "unit": "trillion yuan",
+   "method": "MM-314: the Desk's reading of the three blind distributions, as the chance that the path touches the threshold inside the window, not the end value"
+  }
+ },
+ {
+  "id": "P35-12",
+  "event": "The China property and local government debt line breaks in 2027: its break, as defined for FL-04, happens between 1 January and 31 December 2027.",
+  "date": "2027-12-31",
+  "desk": 12,
+  "market": null,
+  "market_source": "No live market on this event. Kalshi and Polymarket were searched on 30 December 2026.",
+  "why_differ": "",
+  "base_rate": "No public bond payment failure beyond grace by a local government financing vehicle was found for 2024 to 2026 in this round's searches. Rescues of large mainland banks clustered in 2019 and 2020.",
+  "calendar": [
+   "2027-06-30 deadline for financing vehicles to leave the platform list (news reports)",
+   "2028-01-31 read the result"
+  ],
+  "resolution_rule": "As in the FL-04 break definition, for events from 1 January to 31 December 2027.",
+  "lane": "R35D",
+  "line": "FL-04",
+  "kind": "break",
+  "methods": [
+   "TD-01",
+   "TD-04",
+   "TD-12"
+  ],
+  "status": "open",
+  "failure_paths": [
+   {
+    "path": "A financing vehicle misses a public bond payment beyond grace as the June 2027 exit deadline pushes weak ones out",
+    "chance": 7
+   },
+   {
+    "path": "A bank that held 500 billion yuan or more is taken over or rescued after property losses",
+    "chance": 3
+   },
+   {
+    "path": "An offshore dollar bond of a financing vehicle defaults as local support thins",
+    "chance": 2
+   }
+  ]
+ },
+ {
+  "id": "P35-13",
+  "event": "The delinquency rate on US commercial real estate loans excluding farmland at all commercial banks is 1.60 percent or more for the first quarter of 2027.",
+  "date": "2027-06-15",
+  "desk": 6,
+  "market": null,
+  "market_source": "No live market on this event. Kalshi and Polymarket were searched on 30 December 2026.",
+  "why_differ": "",
+  "base_rate": "Bank delinquency on commercial property loans was 1.48 percent in the latest quarter (Phase 5 board). A first release of 1.60 needs a rise of 0.12.",
+  "calendar": [
+   "2027-05 to 2027-06 first release for 2027 Q1"
+  ],
+  "resolution_rule": "FRED series DRCRELEXFACBS (seasonally adjusted), the value for 2027Q1 in its first release. YES if 1.60 or more. NO otherwise.",
+  "lane": "R35E",
+  "line": "FL-05",
+  "kind": "signature",
+  "methods": [
+   "TD-01",
+   "TD-13"
+  ],
+  "status": "open",
+  "failure_paths": [
+   {
+    "path": "Office loans maturing in early 2027 push bank delinquency up fast",
+    "chance": 3
+   },
+   {
+    "path": "A data revision or a change in reporting lifts the first release",
+    "chance": 2
+   },
+   {
+    "path": "A recession starts early in 2027",
+    "chance": 1
+   }
+  ],
+  "distribution": {
+   "central": 1.48,
+   "spread": 0.08,
+   "threshold": 1.6,
+   "chance": 6,
+   "unit": "percent",
+   "method": "MM-314: the Desk's reading of the three blind distributions, as the chance that the path touches the threshold inside the window, not the end value"
+  }
+ },
+ {
+  "id": "P35-14",
+  "event": "Trepp's delinquency rate for office loans in US commercial mortgage bonds (CMBS) is 12.00 percent or more for March 2027.",
+  "date": "2027-04-15",
+  "desk": 43,
+  "market": null,
+  "market_source": "No live market on this event. Kalshi and Polymarket were searched on 30 December 2026.",
+  "why_differ": "",
+  "base_rate": "Trepp's office rate was 12.33 percent in October 2026 (search report). Two blind estimators read 11.87 percent for November 2026, but the month is not confirmed. The threshold is 12.00 for March 2027.",
+  "calendar": [
+   "Early each month: Trepp's report for the month before",
+   "2027-04 the March 2027 report"
+  ],
+  "resolution_rule": "Trepp's monthly CMBS delinquency report for March 2027, office rate, as published by Trepp or quoted by two news reports. YES if 12.00 or more. NO otherwise.",
+  "lane": "R35E",
+  "line": "FL-05",
+  "kind": "signature",
+  "methods": [
+   "TD-01",
+   "TD-09"
+  ],
+  "status": "open",
+  "distribution": {
+   "central": 11.9,
+   "spread": 0.6,
+   "threshold": 12.0,
+   "chance": 43,
+   "unit": "percent",
+   "method": "MM-314: the Desk's reading of the three blind distributions, as the chance that the path touches the threshold inside the window, not the end value"
+  }
+ },
+ {
+  "id": "P35-15",
+  "event": "The commercial property line breaks in 2027: its break, as defined for FL-05, happens between 1 January and 31 December 2027 (for part a, any first release published in 2027).",
+  "date": "2027-12-31",
+  "desk": 9,
+  "market": null,
+  "market_source": "No live market on this event. Kalshi and Polymarket were searched on 30 December 2026.",
+  "why_differ": "",
+  "base_rate": "US bank failures of 10 billion dollars or more: 3 in 2023 and none in 2024 to 2026. The largest 2026 failure was United Fidelity Bank, 5.92 billion dollars, on 27 November 2026 (FDIC). Bank delinquency on commercial property loans is 1.48 percent, half the 3.00 trigger.",
+  "calendar": [
+   "Quarterly delinquency releases",
+   "2028-01-31 read the result"
+  ],
+  "resolution_rule": "As in the FL-05 break definition, for events and first releases from 1 January to 31 December 2027.",
+  "lane": "R35E",
+  "line": "FL-05",
+  "kind": "break",
+  "methods": [
+   "TD-01",
+   "TD-08"
+  ],
+  "status": "open",
+  "failure_paths": [
+   {
+    "path": "A US bank with 10 billion dollars or more fails after office losses or a deposit run",
+    "chance": 5
+   },
+   {
+    "path": "Bank delinquency on commercial property loans reaches 3.00 in a 2027 first release",
+    "chance": 3
+   },
+   {
+    "path": "A recession pushes both up at once",
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "P35-16",
+  "event": "The Nasdaq Composite closes at 22,079.91 or lower (20 percent below its record close of 27,599.89 on 6 October 2026) on any day from 4 January to 30 June 2027.",
+  "date": "2027-06-30",
+  "desk": 40,
+  "market": null,
+  "market_source": "No live market on this event. Kalshi and Polymarket were searched on 30 December 2026.",
+  "why_differ": "",
+  "base_rate": "The threshold 22,079.91 is 20 percent below the 6 October 2026 high of 27,599.89. It needs an 11.5 percent fall from 24,936.33 (29 December). The low after the high was 22,617.73 on 20 November, 18.1 percent down.",
+  "calendar": [
+   "Late January to February 2027 earnings of the largest AI spenders",
+   "2027-06-30 end of window"
+  ],
+  "resolution_rule": "FRED series NASDAQCOM. YES if any daily close in the window is 22,079.91 or lower. NO otherwise.",
+  "lane": "R35F",
+  "line": "FL-06",
+  "kind": "signature",
+  "methods": [
+   "TD-05",
+   "TD-06",
+   "TD-13"
+  ],
+  "status": "open",
+  "distribution": {
+   "central": 24900,
+   "spread": 3800,
+   "threshold": 22079.91,
+   "chance": 40,
+   "unit": "index points",
+   "method": "MM-314: the Desk's reading of the three blind distributions, as the chance that the path touches the threshold inside the window, not the end value"
+  }
+ },
+ {
+  "id": "P35-17",
+  "event": "CoreWeave files for bankruptcy, or misses a payment of interest or principal on its bonds or loans beyond the grace period, between 1 January and 31 December 2027.",
+  "date": "2027-12-31",
+  "desk": 13,
+  "market": 18.5,
+  "market_source": "Polymarket, Will CoreWeave default before 2028? (bid 18, ask 19, about 164,000 dollars traded), read 30 December 2026. The narrower market on a CoreWeave bankruptcy by 31 December 2027 stood at 14.",
+  "why_differ": "The Desk sits 5.5 points below the default market. Prices on long shots run a few points high, and this market runs a year on thin volume. The Desk counts the new 4.3 billion dollar investment-grade loan of December 2026 and covenant compliance at 30 September as signs of access to money, against larger 2027 repayments (about 11 billion dollars by a secondary reading of the September filing).",
+  "base_rate": "No default by a large AI or data center borrower so far. Markets price a CoreWeave default before 2028 at 18.5 percent and a bankruptcy by the end of 2027 at 14 percent.",
+  "calendar": [
+   "2027-02 full-year results",
+   "Each quarter: filings with the debt schedule",
+   "2028-01-31 read the result"
+  ],
+  "resolution_rule": "The company's own statement or filing, a court record, or a rating firm that calls it a default. A breach of a loan rule that lenders waive does not count. YES if it happens in the window. NO otherwise.",
+  "lane": "R35F",
+  "line": "FL-06",
+  "kind": "signature",
+  "methods": [
+   "TD-01",
+   "TD-11",
+   "TD-08"
+  ],
+  "status": "open",
+  "failure_paths": [
+   {
+    "path": "CoreWeave cannot refinance the debt due in 2027 and misses a payment",
+    "chance": 6
+   },
+   {
+    "path": "A large customer cuts or cancels contracts, breaking the cash flow behind project loans",
+    "chance": 4
+   },
+   {
+    "path": "GPU rental prices fall fast, the collateral loses value and lenders stop rolling loans",
+    "chance": 2
+   },
+   {
+    "path": "A court filing to restructure before any missed payment",
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "P35-18",
+  "event": "The AI build-out line breaks in 2027: its break, as defined for FL-06, happens between 1 January and 31 December 2027.",
+  "date": "2027-12-31",
+  "desk": 27,
+  "market": null,
+  "market_source": "No live market on this event. Kalshi and Polymarket were searched on 30 December 2026.",
+  "why_differ": "",
+  "base_rate": "The Nasdaq fell 30 percent or more below its 12-month high in 2000 to 2002, 2008 and 2022. It is 9.7 percent below today. No AI or data center borrower with 5 billion dollars of debt has defaulted.",
+  "calendar": [
+   "Quarterly results of the largest AI spenders",
+   "2028-01-31 read the result"
+  ],
+  "resolution_rule": "As in the FL-06 break definition, for events from 1 January to 31 December 2027.",
+  "lane": "R35F",
+  "line": "FL-06",
+  "kind": "break",
+  "methods": [
+   "TD-05",
+   "TD-11",
+   "TD-01"
+  ],
+  "status": "open"
+ },
+ {
+  "id": "P35-19",
+  "event": "Bitcoin closes below 40,000 dollars on any day from 1 January to 31 March 2027.",
+  "date": "2027-03-31",
+  "desk": 48,
+  "market": null,
+  "market_source": "No live market on this event. Kalshi and Polymarket were searched on 30 December 2026.",
+  "why_differ": "",
+  "base_rate": "Bitcoin needs a 16.6 percent fall from 47,982.14 (29 December). Its 2026 low close was 43,023.47 on 4 December.",
+  "calendar": [
+   "2027-01-18 the US stablecoin law takes effect",
+   "2027-03-31 end of window"
+  ],
+  "resolution_rule": "FRED series CBBTCUSD (Coinbase daily close). YES if any value in the window is below 40,000.00. NO otherwise.",
+  "lane": "R35G",
+  "line": "FL-07",
+  "kind": "signature",
+  "methods": [
+   "TD-03",
+   "TD-11",
+   "TD-13"
+  ],
+  "status": "open",
+  "distribution": {
+   "central": 48000,
+   "spread": 12000,
+   "threshold": 40000,
+   "chance": 48,
+   "unit": "dollars",
+   "method": "MM-314: the Desk's reading of the three blind distributions, as the chance that the path touches the threshold inside the window, not the end value"
+  }
+ },
+ {
+  "id": "P35-20",
+  "event": "Strategy Inc. holds fewer bitcoin in its first disclosure of holdings dated on or after 31 March 2027 than in its disclosure for 31 December 2026 (or the last one before that date).",
+  "date": "2027-04-10",
+  "desk": 22,
+  "market": null,
+  "market_source": "No live market on this event. Kalshi and Polymarket were searched on 30 December 2026.",
+  "why_differ": "",
+  "base_rate": "Strategy reported bitcoin sales in 2026: 32 coins in late May, about 216 million dollars in early July and 1,638 coins on 3 August, which left 842,138 (search reports). One blind estimator's base rate, no quarter with a lower count, missed these.",
+  "calendar": [
+   "Weekly Monday filings of purchases or sales",
+   "2027-04-10 read the result"
+  ],
+  "resolution_rule": "Strategy's own press releases or filings. YES if the later count is lower. NO if it is the same or higher. If no disclosure is dated between 31 March and 10 April 2027, the first later disclosure decides.",
+  "lane": "R35G",
+  "line": "FL-07",
+  "kind": "signature",
+  "methods": [
+   "TD-11",
+   "TD-01"
+  ],
+  "status": "open",
+  "failure_paths": [
+   {
+    "path": "Strategy sells bitcoin again to pay preferred dividends or interest, as it did in May, July and August 2026",
+    "chance": 12
+   },
+   {
+    "path": "A sale for tax reasons, or to buy back stock or convertible notes while its shares trade below the value of its bitcoin",
+    "chance": 6
+   },
+   {
+    "path": "A lender or collateral call forces a sale after a large price fall",
+    "chance": 2
+   },
+   {
+    "path": "Coins move out of the count, for example into a fund, so the reported number falls",
+    "chance": 2
+   }
+  ]
+ },
+ {
+  "id": "P35-21",
+  "event": "The crypto leverage line breaks in 2027: its break, as defined for FL-07, happens between 1 January and 31 December 2027.",
+  "date": "2027-12-31",
+  "desk": 6,
+  "market": null,
+  "market_source": "No live market on this event. Kalshi and Polymarket were searched on 30 December 2026.",
+  "why_differ": "",
+  "base_rate": "USDT never closed below 0.97 in the DefiLlama daily file. USDC closed at 0.9611 once, on 12 March 2023. Strategy has not deferred a preferred dividend.",
+  "calendar": [
+   "2027-01-18 the US stablecoin law takes effect",
+   "2027-09-15 holders of Strategy's 2028 convertible notes may ask for repayment (company debt page snippet)",
+   "2028-01-31 read the result"
+  ],
+  "resolution_rule": "As in the FL-07 break definition, for events from 1 January to 31 December 2027.",
+  "lane": "R35G",
+  "line": "FL-07",
+  "kind": "break",
+  "methods": [
+   "TD-02",
+   "TD-11",
+   "TD-12"
+  ],
+  "status": "open",
+  "failure_paths": [
+   {
+    "path": "Strategy defers a preferred dividend after a long bitcoin slump",
+    "chance": 3
+   },
+   {
+    "path": "USDC or USDT closes below 0.97 after a reserve bank failure or a run, as USDC did in March 2023",
+    "chance": 2
+   },
+   {
+    "path": "Strategy misses a debt payment",
+    "chance": 1
+   }
+  ]
+ }
+]

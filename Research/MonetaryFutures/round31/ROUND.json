@@ -1,0 +1,78 @@
+{
+ "round": 31,
+ "request": "REQ-020",
+ "started": "2026-12-24T08:16:51Z",
+ "ended": "2026-12-24T09:07:24Z",
+ "gate": "required",
+ "search_budget": 50,
+ "local_languages": [
+  "zh",
+  "ru",
+  "ja"
+ ],
+ "resolution_pass": "24 December 2026: tools/early_yes.py read 98 open predictions (10 new this round), 44 with keyword leads. The top lead of each was read: none settles a prediction before its date. Most leads point to older files or to this round's own lanes. R31D-01 confirms the Fed's standing swap lines are with five central banks and no Gulf state, which fits P5-44 but does not settle it before 31 December. P21-05 stays settled NO and is held to 31 January 2027 by R-EARLY-SCORE. The items due 31 December are scored on 1 January (P20-20 still needs the IEA row read in the owner's browser).",
+ "waivers": [],
+ "disagree_none_found": "Only one market-priced event this round: P31-01 (Kalshi CHINAUSGDP-30, mid 11.5, Desk 3), a gap of 8.5 points, under the 10 point bar, with the reasons written in why_differ. Kalshi's Swift share market (KXUSDINTLPAY) is too thin to read (bid 0.22, ask 0.79) and the Desk has no December data, so no prediction was made on it. Kalshi's Fed balance sheet series answered with a rate limit twice and was not retried. No market was found for P31-02 to P31-10, so no reasoned gap of 10 points or more exists.",
+ "measured": {
+  "at": "2026-12-24T09:07:24Z",
+  "window": [
+   "2026-12-24T08:16:51Z",
+   "2026-12-24T09:07:24Z"
+  ],
+  "searches": 33,
+  "operators": 18,
+  "disconfirming": 5,
+  "non_english": 10,
+  "primary": 2,
+  "reached": 3,
+  "helpers": [],
+  "effort": [
+   {
+    "main": {
+     "steps": 175,
+     "out": 308921,
+     "thinking": 159840,
+     "in": 356,
+     "read": 44415812,
+     "w1h": 805846,
+     "w5m": 0,
+     "think_ms": 1423358,
+     "units": 1075489,
+     "by_effort": {
+      "max": 175
+     },
+     "model": "A"
+    },
+    "helpers": {
+     "units": 0,
+     "agents": 0,
+     "by_effort": {}
+    },
+    "usd": {
+     "main": 21.5,
+     "helpers_upper_bound": 0.0
+    },
+    "shares_pct": {
+     "writing": 29,
+     "re_reading": 41,
+     "cache_writes_1h": 30,
+     "cache_writes_5m": 0,
+     "fresh_input": 0
+    }
+   }
+  ],
+  "effort_lines": [
+   "Effort: main loop max on 175 steps (thinking 8.1 s a step, 52% of 0.31M written tokens were thinking), no helpers. Token cost about 22 dollars at the main model's list rate: writing 29%, re-reading the conversation 41%, cache writes 30%."
+  ]
+ },
+ "gate_result": {
+  "at": "2026-12-24T09:07:24Z",
+  "mode": "required",
+  "passed": 20,
+  "failed": [],
+  "waived": [],
+  "not_applicable": [
+   "helpers.checker-seats"
+  ]
+ }
+}

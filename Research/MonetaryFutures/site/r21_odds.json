@@ -1,0 +1,102 @@
+{
+ "R21-3": {
+  "likely": 75,
+  "headline": "About 3 in 4: automation describes how work is done, not what is produced, so it fits a satellite account rather than a fourth sector.",
+  "up": [
+   "Statistical offices build automation or AI satellite accounts across existing sectors",
+   "National accounts rules keep sectors defined by output",
+   "Studies keep finding automated output inside farming, factories and services"
+  ],
+  "down": [
+   "A statistics office adds a separate automated sector to its main accounts",
+   "A reliable way appears to measure machine output apart from human output inside a firm"
+  ],
+  "watch": "How countries apply the new UN national accounts rules, and any official AI satellite account"
+ },
+ "R21-4": {
+  "likely": 65,
+  "headline": "About 2 in 3: the arithmetic is right, but the conclusion that all new growth goes to machine owners needs four more things to be true.",
+  "up": [
+   "Prices of automated goods fall fast, so their share of value shrinks, as with food",
+   "Pension funds and public funds own a growing share of AI firms",
+   "Real pay rises even while the labor share falls"
+  ],
+  "down": [
+   "Automated goods keep their prices while output grows, so the owner share rises as the talk says",
+   "Ownership stays concentrated and real pay falls for years"
+  ],
+  "watch": "The US labor share for Q4 2026, due 4 February 2027 (P21-02, Desk 80 that it stays below 53.5%)"
+ },
+ "R21-6": {
+  "likely": 70,
+  "headline": "About 7 in 10: machines are one cause among several. Market power, trade, weaker bargaining and measurement also explain the fall in the labor share.",
+  "up": [
+   "New studies keep finding several causes at once",
+   "The share also falls in sectors with little automation",
+   "Fixes to how self-employed income is split change the size of the fall"
+  ],
+  "down": [
+   "A strong study shows automation alone explains most of the fall",
+   "The share keeps falling where market power and trade effects are small"
+  ],
+  "watch": "The US labor share for Q4 2026, due 4 February 2027 (P21-02)"
+ },
+ "R21-17": {
+  "likely": 70,
+  "headline": "About 7 in 10: the strongest case is about access and influence spending through revolving doors, contracts and campaign money. It is not proof of control.",
+  "up": [
+   "A new official count of revolving door hires in tech or finance",
+   "Records show a decision that followed a lobbying or hiring link",
+   "Political spending by large firms keeps rising in the 2028 cycle"
+  ],
+  "down": [
+   "Studies find lobbying spending does not change outcomes",
+   "Large firms lose major contracts or rulings despite heavy lobbying"
+  ],
+  "watch": "2026 lobbying totals, filed by 20 February 2027 (P21-08, Desk 55)"
+ },
+ "R21-13": {
+  "likely": 75,
+  "headline": "About 3 in 4: the numbers show where profits and lobbying money pool. They cannot show that any group controls policy.",
+  "up": [
+   "Profits stay near a record share of GDP (P21-03, Desk 60)",
+   "Many lobbying campaigns keep failing even as spending grows",
+   "Share ownership stays concentrated"
+  ],
+  "down": [
+   "Records surface of coordinated decisions across firms in different sectors, which would show more than pooling",
+   "Profits fall back toward their long average"
+  ],
+  "watch": "US corporate profits for Q4 2026, due by 31 March 2027 (P21-03 and P21-04)"
+ },
+ "R21-14": {
+  "likely": 75,
+  "headline": "About 3 in 4: if pay shrinks as a share of income, the payroll tax base grows more slowly and Social Security's finances get harder, unless the law changes.",
+  "up": [
+   "Payroll tax receipts grow more slowly than GDP in fiscal 2027",
+   "The 2027 Trustees Report moves the fund's depletion date earlier than late 2032",
+   "Income from owning keeps rising as a share of personal income"
+  ],
+  "down": [
+   "Congress taxes income from owning for Social Security or raises the wage cap",
+   "Pay grows faster than GDP again",
+   "Corporate tax receipts recover strongly"
+  ],
+  "watch": "The 2027 Social Security Trustees Report"
+ },
+ "R21-16": {
+  "likely": 70,
+  "headline": "About 7 in 10: the core answer stands. Energy is a limit, not money, and the new question is who receives the income from machines and power plants.",
+  "up": [
+   "The labor share stays below 53.5% (P21-02, Desk 80)",
+   "Profits stay near a record share of GDP (P21-03)",
+   "Income from owning keeps rising as a share of all income"
+  ],
+  "down": [
+   "The labor share climbs back above 53.5%",
+   "Real pay rises faster than output per hour for several quarters",
+   "The top 1% share of stocks falls"
+  ],
+  "watch": "The US labor share for Q4 2026, due 4 February 2027"
+ }
+}

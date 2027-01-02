@@ -1,0 +1,338 @@
+[
+ {
+  "file": "fred_RPONTSYD.csv",
+  "bytes": 101596,
+  "sha256": "7df0d7971b8a04b66b2dfd8471ac68ecf7f78935fe832549d15e59f19e38a0c9",
+  "origin": "FRED, RPONTSYD: Treasury securities taken in the Fed's overnight repo operations, daily",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RPONTSYD",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "fred_BAMLH0A3HYC_full.csv",
+  "bytes": 12803,
+  "sha256": "7ec65429ae07550c2af8f7b720f4b92dea9d6bcfc2480278d928bc622c3ff915",
+  "origin": "FRED, BAMLH0A3HYC: ICE BofA CCC and lower US high yield option-adjusted spread, daily (FRED keeps 3 years)",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A3HYC&cosd=1996-12-31",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "nbs_70city_2026-11.html",
+  "bytes": 1389286,
+  "sha256": "c8390ae95023476a27c4903d9b70e430deb72da1c00264858bcfc446f1145c87",
+  "origin": "National Bureau of Statistics of China, 70-city home prices, November 2026 (released 15 December 2026)",
+  "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966077.html",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "fred_IORB_SOFR_check.csv",
+  "bytes": 4746,
+  "sha256": "f640c8e9a6daca2f4828616309a100c83c2277154009fe66de5e8ad2b6cb4884",
+  "origin": "FRED, IORB and SOFR side by side, daily (check file)",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR,IORB&cosd=2026-10-01",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "fred_SOFR.csv",
+  "bytes": 36122,
+  "sha256": "20edc24697341270f57dd6de62e5b4eb1c6e6a01e3d4b91d452aa8539b234390",
+  "origin": "SOFR daily (FRED)",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "fred_IORB.csv",
+  "bytes": 31718,
+  "sha256": "5f9345ac8b80bfc04a573b96e9e5fa55e218f491ad7d73a10697b3d81a7946c0",
+  "origin": "Interest on reserve balances (FRED)",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "fred_WTREGEN.csv",
+  "bytes": 21728,
+  "sha256": "73bf3f2f457aacd5e657a39639d412c8fda9ce811c42acb5a2d7d291b7acc5de",
+  "origin": "Treasury General Account, weekly (FRED)",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WTREGEN",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "fred_WRESBAL.csv",
+  "bytes": 23050,
+  "sha256": "69976b75c1ed93242aba75ea87b6f2c8bbc3c285f0e25bc763d294922e32e660",
+  "origin": "Reserve balances, weekly (FRED)",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WRESBAL",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "fred_RRPONTSYD.csv",
+  "bytes": 96392,
+  "sha256": "4197ed12cc37eadbb924a65582ffa309e506bd4c04d75e44a36a92e099967b9c",
+  "origin": "Overnight reverse repo, daily (FRED)",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRPONTSYD",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "fred_DEXJPUS.csv",
+  "bytes": 257945,
+  "sha256": "effc335a691b7a37747ebe8f900a31539f977f1a8e75cd89921aad59b04c2461",
+  "origin": "Yen per dollar, daily (FRED)",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "fred_NASDAQCOM.csv",
+  "bytes": 282215,
+  "sha256": "d41f7759addc1deebf560e73bbda12c840597daa8f72841b33a27d32b956c5fc",
+  "origin": "Nasdaq Composite, daily (FRED)",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "fred_CBBTCUSD.csv",
+  "bytes": 85576,
+  "sha256": "b2590f4fbfcd57ff8de98502b391b8363c9fc30c486b76d09125f53d97b5377e",
+  "origin": "Bitcoin, Coinbase daily close (FRED)",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CBBTCUSD",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "nyfed_repo_dec2026.json",
+  "bytes": 66601,
+  "sha256": "64893f3ee097656b2eec404faeaa6ed35e5289ca45c2304645238651cb22306e",
+  "origin": "NY Fed repo and reverse repo operation results, 15 Nov to 30 Dec 2026",
+  "url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2026-11-15&endDate=2026-12-30",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "nyfed_sofr_last40.json",
+  "bytes": 9538,
+  "sha256": "48dd09312e2428b7e51deb57091060c430fa4f403543d925644d502e8a9ba1d2",
+  "origin": "NY Fed SOFR, last 40 days, with volume and percentiles",
+  "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/40.json",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "fiscal_auctions.json",
+  "bytes": 418708,
+  "sha256": "79e8fa93a253fc930af7f4a805c446b35d5c7736b20fb0f3e11c064941ecc28f",
+  "origin": "Treasury auction results, newest 120 (fiscaldata.treasury.gov)",
+  "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?sort=-auction_date&page[size]=120",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "fiscal_dts_cash.json",
+  "bytes": 21014,
+  "sha256": "f27669077eb2116d41cecea0a50733a7d370ecfbcc88373d816b43363fe176d5",
+  "origin": "Daily Treasury Statement, operating cash balance, newest 40 rows",
+  "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?sort=-record_date&page[size]=40",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "fiscal_dts_limit.json",
+  "bytes": 21843,
+  "sha256": "411cc7e875f4973c570664820fa680d55ed683a540d628e911a5842090e68f11",
+  "origin": "Daily Treasury Statement, debt subject to limit, newest 40 rows",
+  "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/debt_subject_to_limit?sort=-record_date&page[size]=40",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "mof_jgbcm.csv",
+  "bytes": 2139,
+  "sha256": "b3d2873dd047478a71d1458f584358403fea1fcd020b376272dafa250a6e9cd2",
+  "origin": "Japan MOF benchmark JGB yields, current month",
+  "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "fdic_failures.json",
+  "bytes": 9120,
+  "sha256": "7365009fc1e8847be29bd44d0bb633dbb42b2f6932081f4593fa890261f166d2",
+  "origin": "FDIC BankFind API, newest 15 bank failures",
+  "url": "https://banks.data.fdic.gov/api/failures?sort_by=FAILDATE&sort_order=DESC&limit=15&format=json",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "llama_stablecoins.json",
+  "bytes": 616654,
+  "sha256": "0c907ee05cc8ab9ac7b991b05fc5516dada7fe443a4fbf0c90c83e99a8d14594",
+  "origin": "DefiLlama stablecoin supply and prices",
+  "url": "https://stablecoins.llama.fi/stablecoins?includePrices=true",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "llama_stableprices_usdt_usdc.csv",
+  "bytes": 76706,
+  "sha256": "b1f9826015d28dcf9478b7ba899372d73daaed349bb026ecdfd8f37c701d72db",
+  "origin": "DefiLlama stablecoin daily prices, extract of the tether and usd-coin columns from the full file (d0958cda8487..., 6822233 bytes)",
+  "url": "https://stablecoins.llama.fi/stablecoinprices",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "coingecko_usdc_365.json",
+  "bytes": 37786,
+  "sha256": "81b977712453f6c82c99b97ae67c5ee86456718a37e3f7b826e65849b9044f0f",
+  "origin": "CoinGecko USDC daily price, 365 days",
+  "url": "https://api.coingecko.com/api/v3/coins/usd-coin/market_chart?vs_currency=usd&days=365&interval=daily",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "poly_coreweave.json",
+  "bytes": 976937,
+  "sha256": "1ea015e36b3303cb1e22fb85dd5c5365df4c7382a35953991d9fffd061d3eefe",
+  "origin": "Polymarket search: CoreWeave markets (price check, P35-17 and P35-18)",
+  "url": "https://gamma-api.polymarket.com/public-search?q=CoreWeave&limit_per_type=25",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "poly_bitcoin_dip.json",
+  "bytes": 1286651,
+  "sha256": "806d6f4e31ac22a8b9de915b952b7c0c3b065763cdb98529eabec92e2cf0bca3",
+  "origin": "Polymarket search: Bitcoin dip markets (price check, P35-19)",
+  "url": "https://gamma-api.polymarket.com/public-search?q=Bitcoin%20dip&limit_per_type=25",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "poly_strategy_sells.json",
+  "bytes": 18700,
+  "sha256": "3189cd420a016844e76f29294a37444279fa89b3ec9b9028eaf8cdaf802a1e98",
+  "origin": "Polymarket search: Strategy sells bitcoin markets (price check, P35-20)",
+  "url": "https://gamma-api.polymarket.com/public-search?q=MicroStrategy%20sells&limit_per_type=25",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "poly_yen.json",
+  "bytes": 11795,
+  "sha256": "fee8e83176a361372eceb75304267d6ef1d797449db42d6a4dbc5caf6ac46978",
+  "origin": "Polymarket search: yen intervention markets (price check, P35-08)",
+  "url": "https://gamma-api.polymarket.com/public-search?q=yen%20intervention&limit_per_type=25",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "poly_tether.json",
+  "bytes": 11844,
+  "sha256": "d41defeeb995df51f65bb5f1487ba7ff6364a837bdcfe91b8b2355fea67ca622",
+  "origin": "Polymarket search: stablecoin depeg markets (price check, P35-21)",
+  "url": "https://gamma-api.polymarket.com/public-search?q=Tether%20depeg&limit_per_type=25",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "poly_nasdaq.json",
+  "bytes": 811791,
+  "sha256": "6bd36ada8f2d9802e56f59137efb97575fa172be4bddb96ed0e9177faf0fe39f",
+  "origin": "Polymarket search: Nasdaq markets (price check, P35-16)",
+  "url": "https://gamma-api.polymarket.com/public-search?q=Nasdaq&limit_per_type=25",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "poly_bank_fail.json",
+  "bytes": 164271,
+  "sha256": "db52938feb3fee0a425c5b1e2bee78b4b235951e736a1b1646ddd11be92f1849",
+  "origin": "Polymarket search: US bank failure markets (price check, P35-15)",
+  "url": "https://gamma-api.polymarket.com/public-search?q=bank%20failure&limit_per_type=25",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "mof_feio_data.html",
+  "bytes": 21656,
+  "sha256": "a83cb7a2e802304f26fdf6b4584ebf49b9f1d9982ceee067038aa5017fa2106d",
+  "origin": "Japan MOF intervention records, daily data page (quarterly release)",
+  "url": "https://www.mof.go.jp/policy/international_policy/reference/feio/data/index.html",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "mof_feio_monthly.html",
+  "bytes": 25741,
+  "sha256": "6b29aa991d254427dffcc779b2fff14cffee7792461dd5a210d6cb02efb8c478",
+  "origin": "Japan MOF intervention records, monthly release page",
+  "url": "https://www.mof.go.jp/policy/international_policy/reference/feio/data/monthly/index.html",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "nbs_70city_2026-10.html",
+  "bytes": 1394220,
+  "sha256": "60f54350863d84051d561c9ca2ff9f53ca7bf1681bc60ca00e8c7229309d0e64",
+  "origin": "NBS 70-city home prices, October 2026 (released 16 Nov 2026)",
+  "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965836.html",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "nbs_70city_2026-09.html",
+  "bytes": 1394177,
+  "sha256": "b22e6f41ce64db46f45c3c06b54e930210a520909cef3fbacddd7e058c4fb011",
+  "origin": "NBS 70-city home prices, September 2026 (released 19 Oct 2026)",
+  "url": "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965609.html",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "mof_feio_all.csv",
+  "bytes": 47163,
+  "sha256": "5d3483e2ebcb339c6a3c5a1c0ff9205fcd2c12d6b96d25feef5dc3a5e8f7748f",
+  "origin": "Japan MOF intervention records, all daily data April 1991 to September 2026",
+  "url": "https://www.mof.go.jp/policy/international_policy/reference/feio/foreign_exchange_intervention_operations.csv",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "mof_feio_20261230.html",
+  "bytes": 21211,
+  "sha256": "9cfe065da3575b5c365dee15d96c9490e1aabe30f3d33c79ab59698d2425db88",
+  "origin": "Japan MOF intervention, monthly total 27 Nov to 28 Dec 2026 (released 30 Dec 2026)",
+  "url": "https://www.mof.go.jp/policy/international_policy/reference/feio/data/monthly/20261230.html",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "mof_feio_20261130.html",
+  "bytes": 21214,
+  "sha256": "d5712c6e01e2f2739bc5866df5a628980a4cf1de31102cd783477bab0474b1eb",
+  "origin": "Japan MOF intervention, monthly total 29 Oct to 26 Nov 2026",
+  "url": "https://www.mof.go.jp/policy/international_policy/reference/feio/data/monthly/20261130.html",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "mof_feio_20261030.html",
+  "bytes": 21074,
+  "sha256": "c4d88d2109ca320c75f122cd02584262c484731bf8f801b7681b5a7925ea2072",
+  "origin": "Japan MOF intervention, monthly total 29 Sep to 28 Oct 2026 (released 30 Oct 2026)",
+  "url": "https://www.mof.go.jp/policy/international_policy/reference/feio/data/monthly/20261030.html",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "fdic_failures_2000_2026.json",
+  "bytes": 87543,
+  "sha256": "6faef69a10fc388fc8f6df2f04140c6006878ee7e0eb39ac78890f27df0345f7",
+  "origin": "FDIC failed bank list, every failure from 2000 to 2026 with total assets",
+  "url": "https://banks.data.fdic.gov/api/failures?filters=FAILYR:%5B2000%20TO%202026%5D&fields=NAME,CITYST,FAILDATE,FAILYR,QBFASSET&sort_by=FAILDATE&sort_order=DESC&limit=1000&format=json",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "fred_RPONMBSD.csv",
+  "bytes": 101479,
+  "sha256": "3735f70a552a3afc035e8f118cff12409d71bee5a128493a5ece9ff14adfce74",
+  "origin": "FRED, RPONMBSD: mortgage-backed securities taken in the Fed's overnight repo operations, daily",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RPONMBSD",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "fred_RPONAGYD.csv",
+  "bytes": 101341,
+  "sha256": "2b2622be031e3efad48404276ab88af043fe63af39aa8c4cb0d413f6bbb3b4a5",
+  "origin": "FRED, RPONAGYD: agency debt taken in the Fed's overnight repo operations, daily",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RPONAGYD",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "fred_DRCRELEXFACBS.csv",
+  "bytes": 2326,
+  "sha256": "ac9969726b73b3bddc0f0a5b476b98d77993bdb9ca3771dbef823e3619ec8bab",
+  "origin": "FRED, DRCRELEXFACBS: delinquency rate on commercial real estate loans excluding farmland, all commercial banks, quarterly (fetched for the Phase 5 scan the same day)",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRCRELEXFACBS",
+  "read": "2026-12-30"
+ },
+ {
+  "file": "mof_jgb_all.csv",
+  "bytes": 1199564,
+  "sha256": "85710e5037db557a8e1a81455f477c0e07738e3b041c7dda6d7c8248eda15908",
+  "origin": "Japan Ministry of Finance, JGB yields, full daily history to 30 November 2026 (fetched for the Phase 5 scan the same day, FL5-R17)",
+  "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/historical/jgbcme_all.csv",
+  "read": "2026-12-30"
+ }
+]

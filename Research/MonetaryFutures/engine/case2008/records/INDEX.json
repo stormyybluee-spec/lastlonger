@@ -1,0 +1,460 @@
+[
+ {
+  "file": "FOMC20050630meeting.pdf",
+  "bytes": 1019219,
+  "sha256": "0417accefc06c1136452c9cbee922f2e876c8381386923253536d6025e254510",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2005-06-30 (released after a five-year lag)",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20050630meeting.pdf",
+  "read": "2026-12-27"
+ },
+ {
+  "file": "FOMC20060629meeting.pdf",
+  "bytes": 941688,
+  "sha256": "dd1bba549113d0aaa480e2b6cfa671e1f71c521185fc29e0ac267ff836cf46c8",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2006-06-29 (released after a five-year lag)",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20060629meeting.pdf",
+  "read": "2026-12-27"
+ },
+ {
+  "file": "FOMC20061212meeting.pdf",
+  "bytes": 845762,
+  "sha256": "596e89ae4ec277ea8daa6171b09a92da3231bd454570cbd2083f35cc107335ee",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2006-12-12 (released after a five-year lag)",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20061212meeting.pdf",
+  "read": "2026-12-27"
+ },
+ {
+  "file": "FOMC20070321meeting.pdf",
+  "bytes": 826015,
+  "sha256": "37e1b0b7864d4102d018ff25fae6b447449754ddb54f655e238fcb9045a46f86",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2007-03-21 (released after a five-year lag)",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20070321meeting.pdf",
+  "read": "2026-12-27"
+ },
+ {
+  "file": "FOMC20070807meeting.pdf",
+  "bytes": 556656,
+  "sha256": "0ca35cacab233ec721c61e02c404d0b10b859c06662ec204d1e42390b018c481",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2007-08-07 (released after a five-year lag)",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20070807meeting.pdf",
+  "read": "2026-12-27"
+ },
+ {
+  "file": "FOMC20070816confcall.pdf",
+  "bytes": 199575,
+  "sha256": "7c75f85cb89c179e9728c43e06b931c38ef45042af22c7057475ebe87ffbfd35",
+  "origin": "Federal Open Market Committee, transcript of the conference call of 2007-08-16 (released after a five-year lag)",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20070816confcall.pdf",
+  "read": "2026-12-27"
+ },
+ {
+  "file": "cboe_VIX_History.csv",
+  "bytes": 476338,
+  "sha256": "2613ceff9a2d3158d7a2ef0eb60f8202ae67e410cad627e13de19005b4d42354",
+  "origin": "Cboe, VIX index daily history from 1990",
+  "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+  "read": "2026-12-27"
+ },
+ {
+  "file": "fcic_report_2011.pdf",
+  "bytes": 5595383,
+  "sha256": "4ff588a66237fda69da2e08b162003716a08bce95be2e2fad0ee8c2d2825ae7c",
+  "origin": "Financial Crisis Inquiry Commission, final report, January 2011 (Government Publishing Office edition), with the dissenting views",
+  "url": "https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf",
+  "read": "2026-12-27"
+ },
+ {
+  "file": "fed_bernanke_speech_20070517.htm",
+  "bytes": 110219,
+  "sha256": "89f062e223efb439e8db716dd9570dda8936109b9993dad5c871329cda494f86",
+  "origin": "Federal Reserve, Chairman speech on the subprime mortgage market, Chicago Fed conference, 17 May 2007",
+  "url": "https://www.federalreserve.gov/newsevents/speech/bernanke20070517a.htm",
+  "read": "2026-12-27"
+ },
+ {
+  "file": "fed_bernanke_testimony_20070328.htm",
+  "bytes": 95790,
+  "sha256": "4b047b1097036cb3ed62844391c628eeb83d2e56ec84277e9bbfd133bcf09abd",
+  "origin": "Federal Reserve, Chairman testimony to the Joint Economic Committee, 28 March 2007",
+  "url": "https://www.federalreserve.gov/newsevents/testimony/bernanke20070328a.htm",
+  "read": "2026-12-27"
+ },
+ {
+  "file": "fed_chargeoff_delallsa.htm",
+  "bytes": 133611,
+  "sha256": "1a487db77a3f739f256caf3ebee4aff947a85837447060755afe7b39cdc23012",
+  "origin": "Federal Reserve, delinquency rates on loans at all commercial banks, seasonally adjusted (latest revised data)",
+  "url": "https://www.federalreserve.gov/releases/chargeoff/delallsa.htm",
+  "read": "2026-12-27"
+ },
+ {
+  "file": "fed_sloos_april2007.htm",
+  "bytes": 14246,
+  "sha256": "8c46f180021fd301194bc2c53360b48c733bb9b076d37d9b4cd19fe9af55acbc",
+  "origin": "Federal Reserve, April 2007 Senior Loan Officer Opinion Survey on Bank Lending Practices",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200705/default.htm",
+  "read": "2026-12-27"
+ },
+ {
+  "file": "fhfa_hpi_po_us_and_census.txt",
+  "bytes": 39022,
+  "sha256": "1195b3fdcc07fde13b9d354b4031fd83bfe130a1b94f4fb00e869b70e6b91491",
+  "origin": "Federal Housing Finance Agency, purchase-only house price index, United States and census divisions, quarterly (latest revised data)",
+  "url": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_us_and_census.txt",
+  "read": "2026-12-27"
+ },
+ {
+  "file": "nofilmschool_big_short_screenplay_2016.html",
+  "bytes": 199351,
+  "sha256": "2efa1e4354f3c55d1874a8254e7143a56759b028c48bb3bb88a1ea1cff5b3119",
+  "origin": "No Film School, January 2016 post pointing to the studio-hosted awards-season screenplay of the film (the studio link now redirects and was refused, see the blocked log)",
+  "url": "https://nofilmschool.com/2016/01/big-short-screenplay-available-your-consideration",
+  "read": "2026-12-27"
+ },
+ {
+  "file": "psi_anatomy_financial_collapse_2011.pdf",
+  "bytes": 5730350,
+  "sha256": "3dec3dfa693805d889836db496aa0691e7e8964427524ea8137792362cc81d84",
+  "origin": "US Senate Permanent Subcommittee on Investigations, Wall Street and the Financial Crisis: Anatomy of a Financial Collapse, majority and minority staff report, 13 April 2011",
+  "url": "https://www.hsgac.senate.gov/imo/media/doc/Financial_Crisis/FinancialCrisisReport.pdf",
+  "read": "2026-12-27"
+ },
+ {
+  "file": "ust_yields_2005.csv",
+  "bytes": 15326,
+  "sha256": "ecf2ab3d1ca1b6ee8e916fee90474028c2d1221b8d236131621ad58020db0552",
+  "origin": "US Treasury, daily par yield curve rates, 2005",
+  "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2005/all?type=daily_treasury_yield_curve&field_tdr_date_value=2005&page&_format=csv",
+  "read": "2026-12-27"
+ },
+ {
+  "file": "ust_yields_2006.csv",
+  "bytes": 16480,
+  "sha256": "cdbdcd8b32735caa453e00280232ff70c7012c055b7daf7b8cf1d9aaa8c66bfe",
+  "origin": "US Treasury, daily par yield curve rates, 2006",
+  "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2006/all?type=daily_treasury_yield_curve&field_tdr_date_value=2006&page&_format=csv",
+  "read": "2026-12-27"
+ },
+ {
+  "file": "ust_yields_2007.csv",
+  "bytes": 16650,
+  "sha256": "297f6be4059a605b1ec0f266eb7b8467c3d40504a0dd53341746223276e6e6d8",
+  "origin": "US Treasury, daily par yield curve rates, 2007",
+  "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2007/all?type=daily_treasury_yield_curve&field_tdr_date_value=2007&page&_format=csv",
+  "read": "2026-12-27"
+ },
+ {
+  "file": "ust_yields_2008.csv",
+  "bytes": 16638,
+  "sha256": "686db01584dd45f67addc243ee0c42339d491171a0e947c8f88ecac78ee0e9ea",
+  "origin": "US Treasury, daily par yield curve rates, 2008",
+  "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2008/all?type=daily_treasury_yield_curve&field_tdr_date_value=2008&page&_format=csv",
+  "read": "2026-12-27"
+ },
+ {
+  "file": "FOMC20050202meeting.pdf",
+  "bytes": 752373,
+  "sha256": "641945a3b359feab15a3ee97e5fe936776865582ca1b55897ea014ffb377cf06",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2005-02-02",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20050202meeting.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20050322meeting.pdf",
+  "bytes": 644803,
+  "sha256": "1972b2b9286dafd31ade641800c17112f699d961008c6cd8746eff33b63221bb",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2005-03-22",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20050322meeting.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20050503meeting.pdf",
+  "bytes": 572301,
+  "sha256": "a90b6af358fedef840cb91afcf2a42b276c89fa6ecefa42dcf173e687afff501",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2005-05-03",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20050503meeting.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20050809meeting.pdf",
+  "bytes": 586003,
+  "sha256": "b1bb5cf95ff221c700d69d01a22414e03c76cef2623c09b8afc5cd29b085cffc",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2005-08-09",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20050809meeting.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20050920meeting.pdf",
+  "bytes": 607778,
+  "sha256": "3f98970d95dc3fcce6e222714a63a2c5ad7579de25370b68a1ebd1373659c203",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2005-09-20",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20050920meeting.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20051101meeting.pdf",
+  "bytes": 723389,
+  "sha256": "98c9b3afa06979b1491547196a6c68cc9dd2c9de32ab00c08f6384bdee9267a4",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2005-11-01",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20051101meeting.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20051213meeting.pdf",
+  "bytes": 625980,
+  "sha256": "7a21d1d8638bfa21bc7caf8a6f10d07c9142f6b1b9ecd24b5449aa51e146f2b7",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2005-12-13",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20051213meeting.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20060131meeting.pdf",
+  "bytes": 641382,
+  "sha256": "78f10cdb1add4391982b24c173fb047407dd1b185ac8a7c12eb415377b90045d",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2006-01-31",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20060131meeting.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20060328meeting.pdf",
+  "bytes": 1090379,
+  "sha256": "a823dc81ece07f151555a6f4faff0a7178c60667126b8d3abec5d33f12becd74",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2006-03-28",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20060328meeting.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20060510meeting.pdf",
+  "bytes": 770093,
+  "sha256": "1b84d18b73038975ebf6e2804b3eccd8e29e574b5010ff6de5e383d11e2a27fe",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2006-05-10",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20060510meeting.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20060808meeting.pdf",
+  "bytes": 875132,
+  "sha256": "81e0d03aa2e072c1ba13e9d76411ca29177b39b5cc15a501ab224d99fc5dcc10",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2006-08-08",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20060808meeting.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20060920meeting.pdf",
+  "bytes": 738493,
+  "sha256": "7e15dd96b0b9fd2f24acf4ba8c86f856e252fec939b95ec472c6d4b3de03ecbf",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2006-09-20",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20060920meeting.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20061025meeting.pdf",
+  "bytes": 1149471,
+  "sha256": "5b7afe03b135c2b2b9628e433ea0cbd7a06bab18aa0e39c5caecdb0c568e81eb",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2006-10-25",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20061025meeting.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20070131meeting.pdf",
+  "bytes": 1005811,
+  "sha256": "a9be4c4bdf071c9298da38105ca69bb2d204d0d7988674466a2941b07f6738d8",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2007-01-31",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20070131meeting.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20070509meeting.pdf",
+  "bytes": 535502,
+  "sha256": "0d04efbb02cc32c637e3942803fe74b6f5589f49ef79208bdc7cbb5f4cff0793",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2007-05-09",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20070509meeting.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20070628meeting.pdf",
+  "bytes": 984193,
+  "sha256": "68d9efecec899aa0431e24923807cce7b789ea5ea088c27fba1203fe68dc8d36",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2007-06-28",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20070628meeting.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20070810confcall.pdf",
+  "bytes": 89090,
+  "sha256": "9eedf5403a0ddaa944f0e7b47e610f2e197bafe74cbbe3261e1889f9fd436a62",
+  "origin": "Federal Open Market Committee, transcript of the conference call of 2007-08-10",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20070810confcall.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20070918meeting.pdf",
+  "bytes": 1301484,
+  "sha256": "8bee1fe97cc13538ae844cdffc7d2d69eb8f548ec8a8eb2ead7eeff380a4db9f",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2007-09-18",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20070918meeting.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20071031meeting.pdf",
+  "bytes": 672282,
+  "sha256": "e48da33b3be78e8ccc39e5ce270a9f4b9f916b4ca1b4e1d4089af97caa84c7eb",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2007-10-31",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20071031meeting.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20071206confcall.pdf",
+  "bytes": 226714,
+  "sha256": "9aa177f5df5088073ddce3481a6e3f795269c78002b2077caf5ddda747a8e1ce",
+  "origin": "Federal Open Market Committee, transcript of the conference call of 2007-12-06",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20071206confcall.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20071211meeting.pdf",
+  "bytes": 583503,
+  "sha256": "36aa81e8feedfe269725221c3fe89686d2cde083d2b7a893e4a832773e398a73",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2007-12-11",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20071211meeting.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20080109confcall.pdf",
+  "bytes": 714719,
+  "sha256": "9ec40ddcdc15fd81c50488291abfe827e5fa6c185661cbcb462c9e0a3bb5f3a7",
+  "origin": "Federal Open Market Committee, transcript of the conference call of 2008-01-09",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20080109confcall.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20080121confcall.pdf",
+  "bytes": 643510,
+  "sha256": "70c1369b2062d7f5c52de95554fc57453fc8f416fa5242680616e88db92aac23",
+  "origin": "Federal Open Market Committee, transcript of the conference call of 2008-01-21",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20080121confcall.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20080130meeting.pdf",
+  "bytes": 1434549,
+  "sha256": "3fca961885cb1a7645d196bd0b0e563934c0022c044fc26a4839efdd6e0709f2",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2008-01-30",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20080130meeting.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20080310confcall.pdf",
+  "bytes": 686538,
+  "sha256": "9b56e8c3c65dc3486c09bf4c9e83f420e0956e2b04f9c8f22a00982d9bd19f71",
+  "origin": "Federal Open Market Committee, transcript of the conference call of 2008-03-10",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20080310confcall.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20080318meeting.pdf",
+  "bytes": 1035959,
+  "sha256": "5161fa214961c6fc9bd0aa5c6682ba17a3a2d9db5bc2bdb83eb7ba0fcb724528",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2008-03-18",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20080318meeting.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20080430meeting.pdf",
+  "bytes": 1367244,
+  "sha256": "d2597c1011172f7b1e0e51a210e7c31caccb119c269aa0045e8f45a7e26492d0",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2008-04-30",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20080430meeting.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20080625meeting.pdf",
+  "bytes": 1419597,
+  "sha256": "6e68fdcfa6aa70b5370f25a4e493091dad63a57904a4f5960aaf04722da9af8f",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2008-06-25",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20080625meeting.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20080805meeting.pdf",
+  "bytes": 1106152,
+  "sha256": "b0e55e961f4e4e843187384bcda3a32fd3d321812329f2e90b3e940cfff5a51a",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2008-08-05",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20080805meeting.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20080916meeting.pdf",
+  "bytes": 895730,
+  "sha256": "dcd91f1ca3b347f889b45700d9a6164239cb55bf7698537b8f224ca7a99f19e2",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2008-09-16",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20080916meeting.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20081029meeting.pdf",
+  "bytes": 1259551,
+  "sha256": "e8222d71b46936f60a4f51d4dc1381ad9afff49680e7d6de4e42a2f35ee08afa",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2008-10-29",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20081029meeting.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "FOMC20081216meeting.pdf",
+  "bytes": 1604398,
+  "sha256": "66dabb5c35be2433cf2d27401b8dcf526c3b2add6b42964534b020aaabebf98f",
+  "origin": "Federal Open Market Committee, transcript of the meeting of 2008-12-16",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20081216meeting.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (counted in fomc_keyword_counts.csv only)"
+ },
+ {
+  "file": "bis_aer2005.pdf",
+  "bytes": 6310294,
+  "sha256": "22b610c7a743fdfedd000ccddc02819ef86e6f8e76d3bf30ad738b1df814215e",
+  "origin": "Bank for International Settlements, 75th Annual Report (2004/05)",
+  "url": "https://www.bis.org/publications/aer-2005.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (short quotes in the case file only)"
+ },
+ {
+  "file": "bis_aer2007.pdf",
+  "bytes": 7512698,
+  "sha256": "6d365b15111fd8523a5c26171e3cfdebaca614ddde898fc84b44480f59a0b4d0",
+  "origin": "Bank for International Settlements, 77th Annual Report (2006/07)",
+  "url": "https://www.bis.org/publications/aer-2007.pdf",
+  "read": "2026-12-27",
+  "kept": "outside the repository (short quotes in the case file only)"
+ }
+]

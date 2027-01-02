@@ -1,0 +1,263 @@
+{
+ "theme": 2,
+ "calls": [
+  {
+   "id": "P38-201",
+   "slot": 1,
+   "kind": "waypoint",
+   "event": "The FTC's monopoly trial against Amazon in the US District Court in Seattle (FTC v. Amazon.com, Inc., case 2:23-cv-01495-JHC, Judge John H. Chun) holds its first trial day on or before 31 March 2027.",
+   "resolution_rule": "Source: the court docket, the FTC's case page for Amazon.com, Inc. (Amazon eCommerce), or a major news report of the opening. YES if the bench trial opens (opening statements or the first witness) on or before 31 March 2027. NO if by 31 March 2027 it has not opened for any reason, including a new trial date, a settlement, a dismissal or a stay.",
+   "resolution_source_url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/1910129-1910130-amazoncom-inc-amazon-ecommerce",
+   "date": "2027-03-31",
+   "driver": "decider",
+   "ladder_rung": "",
+   "calendar": [
+    "2027-01-26 California's antitrust trial against Amazon is set to open in San Francisco",
+    "2027-03-29 the FTC trial is set to open in Seattle",
+    "2027-03-31 waypoint due"
+   ],
+   "base_rate": "This case's own schedule: the trial date moved 2 times before (October 2026 to February 2027, then to 29 March 2027), and a later Amazon bid to delay was rejected. No wider base rate was gathered.",
+   "chain": [],
+   "chain_product": null,
+   "ending": "",
+   "original": null
+  },
+  {
+   "id": "P38-202",
+   "slot": 2,
+   "kind": "h6",
+   "event": "An additional duty from USTR's Section 301 action on Vietnam for structural excess capacity (proposed on 3 December 2026 at up to 35 percent) is in force for goods of Vietnam on or before 30 June 2027.",
+   "resolution_rule": "Source: Federal Register and USTR notices in the Vietnam structural excess capacity investigation (dockets USTR-2026-0740 and USTR-2026-0741), with CBP's implementing messages. YES if a final USTR action in this investigation puts an additional duty above zero into force for goods of Vietnam entered on or before 30 June 2027, at any rate, including a deal rate such as 20 percent set through this action. NO if no such duty is in force on 30 June 2027, including if the action is withdrawn, suspended, replaced by a different legal instrument, delayed past that date or blocked by a court.",
+   "resolution_source_url": "https://www.federalregister.gov/documents/2026/12/03/2026-24545/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+   "date": "2027-06-30",
+   "driver": "decider",
+   "ladder_rung": "Ladder A, rung A3 or A4 (the 14-economy duties take effect)",
+   "calendar": [
+    "2027-01-05 written comments and requests to appear are due",
+    "2027-01-10 reported end of the US and China truce",
+    "2027-01-25 public hearings begin at the US International Trade Commission",
+    "2027-06-30 due date"
+   ],
+   "base_rate": "The decider's own record in my files: 2 of 2 replacement tariff plans took effect after the court ruling of 20 February 2026, in 4 days (Section 122) and in 134 days from start to force (Section 301 on 60 economies, 12 March to 24 July 2026).",
+   "chain": [],
+   "chain_product": null,
+   "ending": "",
+   "original": null
+  },
+  {
+   "id": "P38-203",
+   "slot": 3,
+   "kind": "h6",
+   "event": "The Census Bureau's first estimate of US retail e-commerce sales for the first quarter of 2027 is 18.3 percent or more of total retail sales, seasonally adjusted, in a report published by 30 June 2027.",
+   "resolution_rule": "Source: the Census Bureau Quarterly Retail E-Commerce Sales report for the 1st Quarter 2027, the seasonally adjusted e-commerce share of total retail sales for Q1 2027 as first published. YES if 18.3 or more. NO if 18.2 or less. If no Q1 2027 figure is published by 30 June 2027, the call is void.",
+   "resolution_source_url": "https://www.census.gov/retail/ecommerce.html",
+   "date": "2027-06-30",
+   "driver": "crowd",
+   "ladder_rung": "Ladder B, rung B3 (the giants with ad and marketplace income take share)",
+   "calendar": [
+    "2027-03-31 end of the first quarter of 2027",
+    "2027-06-30 due date"
+   ],
+   "base_rate": "Two-quarter gains of 0.4 points or more in 27 of 56 windows since 2010 (pandemic windows left out) and in 10 of 15 windows since mid-2022. From 17.9 in Q3 2026 the call needs 0.4 points in two quarters.",
+   "chain": [],
+   "chain_product": null,
+   "ending": "",
+   "original": null
+  },
+  {
+   "id": "P38-204",
+   "slot": 4,
+   "kind": "twist",
+   "event": "The BLS import price index for goods from China (not seasonally adjusted) stands 6.0 percent or more above its level 12 months earlier in at least one month from January 2027 to November 2027, in data published by 31 December 2027.",
+   "resolution_rule": "Source: BLS Import and Export Price Indexes, import prices by locality of origin, China (FRED series CHNTOT). Compute the 12-month percent change for each month from January to November 2027 from the values published on or before 31 December 2027, rounded to one decimal. YES if any month shows 6.0 or more. NO otherwise. The highest since the series began in December 2003 is 5.2 (July 2008).",
+   "resolution_source_url": "https://fred.stlouisfed.org/series/CHNTOT",
+   "date": "2027-12-31",
+   "driver": "crowd",
+   "ladder_rung": "Ladder B, rung B2 (pushing back on factory prices fails)",
+   "calendar": [
+    "2027-01-10 reported end of the US and China truce",
+    "2027-01-25 Section 301 hearings begin, China among the 14 economies",
+    "2027-03-05 China's work report and budget at the National People's Congress",
+    "2027-12-31 due date"
+   ],
+   "base_rate": "0 of 262 months since 2004 showed a 12-month rise of 6.0 percent or more. The record is 5.18 percent (July 2008). November 2026 was 4.94 percent, the third highest reading.",
+   "chain": [
+    {
+     "link": "China's factory-gate prices stay above their year-earlier level in each month from January to June 2027 (they were up 5.3 percent in November 2026, R32B-11)",
+     "p": 75
+    },
+    {
+     "link": "Given that, the yuan keeps its 2026 gain of 8.9 percent against the dollar (R32C-23): in June 2027 it is within 3 percent of its end-2026 level",
+     "p": 75
+    },
+    {
+     "link": "Given both, Chinese exporters keep raising dollar prices instead of absorbing the new US tariffs, which fall harder on Vietnam (up to 35 percent) than on China (up to 20 percent net), so the index climbs about 0.35 percent a month or more for half a year and crosses 6.0 percent on a year",
+     "p": 65
+    }
+   ],
+   "chain_product": 36.6,
+   "ending": "",
+   "original": {
+    "x_hits": 0,
+    "months": "none (pattern for import or export prices from China, China exporting inflation and Chinese goods getting dearer, timeline up to 2026-12-31)",
+    "records": [
+     "t02_fred_bls_goods_import_prices_2026-11.md",
+     "t02_fr_ustr_301_vietnam_2026-12-03.md",
+     "t02_hklaw_ustr_301_excess_capacity_2026-11-25.md",
+     "R32B-11",
+     "R32C-23",
+     "R29A-07"
+    ],
+    "gap_claim": "No market prices this. The outside view gives 0 of 262 months, and the common frame is that China exports deflation, so a reader anchored there would say 5 to 15 in 100 (my judgment of the consensus). Mine is 43, about 30 points higher, because the index already rose 4.94 percent in the year to November 2026 at about 0.7 percent a month since July, factory-gate prices are up 5.3 percent, the yuan rose 8.9 percent in 2026, and the new US tariffs lean harder on Vietnam than on China."
+   }
+  },
+  {
+   "id": "P38-205",
+   "slot": 5,
+   "kind": "ending",
+   "event": "The 12-month change in the US CPI for commodities less food and energy commodities (not seasonally adjusted), for the latest month published by BLS on or before 31 December 2027, is 1.4 percent or less.",
+   "resolution_rule": "Source: the BLS CPI news release, the unadjusted 12-month percent change for commodities less food and energy commodities (series CUUR0000SACL1E), for the latest month published on or before 31 December 2027, as printed with one decimal. If BLS prints no 12-month figure for that month, compute it from the index values and round to one decimal. YES if 1.4 or less. NO if 1.5 or more. Exactly one of P38-205, P38-206 and P38-207 is YES.",
+   "resolution_source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "date": "2027-12-31",
+   "driver": "crowd",
+   "ladder_rung": "Ladder B, rungs B1 to B3 (retailers absorb the cost)",
+   "calendar": [
+    "2027-01-10 reported end of the US and China truce",
+    "2027-01-25 public hearings on the 14-economy Section 301 proposals begin",
+    "2027-06-30 the 6-month horizon",
+    "2027-07-01 the law ends de minimis for good (Public Law 119-21)",
+    "2027-12-31 due date"
+   ],
+   "base_rate": "Since 1995, when the 12-month change was between 0.2 and 1.2 percent, it was below 1.45 percent a year later in 102 of 113 cases. It was 0.69 percent in November 2026.",
+   "chain": [],
+   "chain_product": null,
+   "ending": "A",
+   "original": null
+  },
+  {
+   "id": "P38-206",
+   "slot": 6,
+   "kind": "ending",
+   "event": "The 12-month change in the US CPI for commodities less food and energy commodities (not seasonally adjusted), for the latest month published by BLS on or before 31 December 2027, is from 1.5 percent to 2.4 percent.",
+   "resolution_rule": "Source: the BLS CPI news release, the unadjusted 12-month percent change for commodities less food and energy commodities (series CUUR0000SACL1E), for the latest month published on or before 31 December 2027, as printed with one decimal. If BLS prints no 12-month figure for that month, compute it from the index values and round to one decimal. YES if from 1.5 to 2.4. NO if 1.4 or less, or 2.5 or more. Exactly one of P38-205, P38-206 and P38-207 is YES.",
+   "resolution_source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "date": "2027-12-31",
+   "driver": "crowd",
+   "ladder_rung": "Ladder B, rung B4 (selective price rises on the most-tariffed goods)",
+   "calendar": [
+    "2027-01-10 reported end of the US and China truce",
+    "2027-01-25 public hearings on the 14-economy Section 301 proposals begin",
+    "2027-06-30 the 6-month horizon",
+    "2027-07-01 the law ends de minimis for good (Public Law 119-21)",
+    "2027-12-31 due date"
+   ],
+   "base_rate": "Since 1995, from a start between 0.2 and 1.2 percent, 8 of 113 cases landed from 1.45 to 2.45 percent a year later. The 2025 tariff shock peaked at 1.54 percent.",
+   "chain": [],
+   "chain_product": null,
+   "ending": "B",
+   "original": null
+  },
+  {
+   "id": "P38-207",
+   "slot": 7,
+   "kind": "ending",
+   "event": "The 12-month change in the US CPI for commodities less food and energy commodities (not seasonally adjusted), for the latest month published by BLS on or before 31 December 2027, is 2.5 percent or more.",
+   "resolution_rule": "Source: the BLS CPI news release, the unadjusted 12-month percent change for commodities less food and energy commodities (series CUUR0000SACL1E), for the latest month published on or before 31 December 2027, as printed with one decimal. If BLS prints no 12-month figure for that month, compute it from the index values and round to one decimal. YES if 2.5 or more. NO if 2.4 or less. Exactly one of P38-205, P38-206 and P38-207 is YES.",
+   "resolution_source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "date": "2027-12-31",
+   "driver": "crowd",
+   "ladder_rung": "Ladder A, rung A4 or A5, with Ladder B, rung B5",
+   "calendar": [
+    "2027-01-10 reported end of the US and China truce",
+    "2027-01-25 public hearings on the 14-economy Section 301 proposals begin",
+    "2027-06-30 the 6-month horizon",
+    "2027-07-01 the law ends de minimis for good (Public Law 119-21)",
+    "2027-12-31 due date"
+   ],
+   "base_rate": "Since 1995, from a start between 0.2 and 1.2 percent, 3 of 113 cases reached 2.45 percent or more a year later, all from starts in August to October 2020. The last month at 2.5 percent or more was November 2022.",
+   "chain": [],
+   "chain_product": null,
+   "ending": "C",
+   "original": null
+  }
+ ],
+ "records": [
+  {
+   "file": "t02_cato_ieepa_refunds_2026-07-09.md",
+   "origin": "Cato Institute blog, 9 July 2026",
+   "url": "https://www.cato.org/blog/ieepa-refunds-update-good-progress-still-ways-go",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t02_morganlewis_section301_rebuild_2026-07-27.md",
+   "origin": "Morgan Lewis alert, 27 July 2026",
+   "url": "https://www.morganlewis.com/pubs/2026/07/us-administration-rebuilds-global-tariff-program-under-section-301",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t02_fr_deminimis_suspension_2026-06-24.md",
+   "origin": "Federal Register, CBP interim final rule, 24 June 2026",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-24/html/2026-12670.htm",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t02_nyfed_hhdc_2026q3_2026-11-10.md",
+   "origin": "Federal Reserve Bank of New York, Household Debt and Credit Report, 10 November 2026",
+   "url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t02_fred_census_ecommerce_share_2026q3.md",
+   "origin": "Census quarterly e-commerce series via FRED, data to Q3 2026",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECOMPCTSA,ECOMSA",
+   "read": "2027-01-02",
+   "how": "raw file"
+  },
+  {
+   "file": "t02_fred_bls_goods_import_prices_2026-11.md",
+   "origin": "BLS CPI, import price and PPI series via FRED, data to November 2026",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUUR0000SACL1E",
+   "read": "2027-01-02",
+   "how": "raw file"
+  },
+  {
+   "file": "t02_geekwire_ftc_amazon_trial_2026-12-24.md",
+   "origin": "GeekWire, 24 December 2026",
+   "url": "https://www.geekwire.com/2026/ftc-asks-judge-to-throw-out-amazons-customer-trust-defense-before-antitrust-trial/",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t02_hklaw_ustr_301_excess_capacity_2026-11-25.md",
+   "origin": "Holland & Knight alert, 25 November 2026",
+   "url": "https://hklaw.com/en/insights/publications/2026/11/ustr-proposes-tariffs-following-14-section-301",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t02_walmart_q3fy27_2026-11-19.md",
+   "origin": "Walmart company release, 19 November 2026",
+   "url": "https://corporate.walmart.com/news/2026/11/walmart-releases-q3-fy27-earnings",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t02_fr_ustr_301_vietnam_2026-12-03.md",
+   "origin": "Federal Register, USTR notice for Vietnam, 3 December 2026",
+   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24545/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+   "read": "2027-01-02",
+   "how": "reader"
+  },
+  {
+   "file": "t02_search_ftc_ustr_pages_2027-01-02.md",
+   "origin": "Search result titles and links, 2 January 2027",
+   "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/1910129-1910130-amazoncom-inc-amazon-ecommerce",
+   "read": "2027-01-02",
+   "how": "search result list"
+  }
+ ]
+}

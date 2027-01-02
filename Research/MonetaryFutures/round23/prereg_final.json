@@ -1,0 +1,134 @@
+[
+ {
+  "id": "P23-01",
+  "event": "Putin attends the G20 Leaders' Summit in Miami in person",
+  "date": "2026-12-15",
+  "desk": 8,
+  "market": 7,
+  "market_source": "Polymarket, Putin visits US by 31 Dec 2026, read 2026-12-02 (close, not the same question: any visit to the US counts there)",
+  "resolution_rule": "Source: the Kremlin or the White House, or matching reports by Reuters, AP and Bloomberg. YES if Putin attends in person at least one official event of the G20 Leaders' Summit in Miami (a session, the leaders' dinner or the family photo) on 14 or 15 December 2026. Video, a stand-in such as a minister, or a visit to Miami with no official summit event does not count. Boundary: an official summit event that starts on 15 December, Miami time, counts. Late rule: if the summit moves, the question follows the new date up to 2027-03-31, otherwise void. If reports still conflict on 2027-01-31, void.",
+  "lane": "R23A",
+  "status": "open"
+ },
+ {
+  "id": "P23-02",
+  "event": "Trump and Xi meet in person between 2026-12-02 and 2026-12-31",
+  "date": "2026-12-31",
+  "desk": 90,
+  "market": 96.5,
+  "market_source": "Polymarket, Will Trump meet with Xi Jinping by December 31, 2026, read 2026-12-02, thin volume",
+  "resolution_rule": "Source: a readout by China's Foreign Ministry or the White House of an in-person meeting between Trump and Xi held from 2026-12-02 to 2026-12-31. A direct talk at a summit counts if either readout calls it a meeting or talks. Phone or video calls do not count. Boundary: the date is read in local time at the meeting place, and a meeting that starts on 31 December counts. Late rule: readouts published by 2027-01-15 about a meeting inside the window count. If no such readout is published by then, the item resolves NO.",
+  "lane": "R23A",
+  "status": "open"
+ },
+ {
+  "id": "P23-03",
+  "event": "A second meeting of Xi, Putin and Trump together takes place by 2027-03-31",
+  "date": "2027-03-31",
+  "desk": 7,
+  "market": null,
+  "market_source": "none found (R23A)",
+  "resolution_rule": "Source: readouts by at least two of the White House, the Kremlin and China's Foreign Ministry of a meeting in which all three leaders take part at the same time, held from 2026-12-02 to 2027-03-31. A joint video call counts if two governments call it a meeting or talks. Being at the same summit without a joint session does not count. Boundary: a meeting on 31 March 2027 in any time zone counts. Late rule (stated otherwise): readouts published by 2027-04-07 count, then the item resolves NO on what is public.",
+  "lane": "R23A",
+  "status": "open"
+ },
+ {
+  "id": "P23-04",
+  "event": "A Russia and Ukraine ceasefire starts by 2027-03-31 and lasts at least 10 days",
+  "date": "2027-03-31",
+  "desk": 12,
+  "market": 13.5,
+  "market_source": "Polymarket, Russia x Ukraine ceasefire by March 31, 2027, read 2026-12-02",
+  "resolution_rule": "Source: announcements by both governments, or matching reports by Reuters, AP and Bloomberg. The rule is modelled on the Polymarket market of the same name as read on 2026-12-02, but the text here governs. YES if a mutually agreed general halt to direct fighting across the main front starts by 23:59 Eastern European Time on 31 March 2027 and lasts at least 10 calendar days. Local, holiday, energy-only or humanitarian pauses do not count. Boundary: a ceasefire starting on 31 March counts if it lasts 10 days. One that breaks before day 10 is NO. Late rule: the 10-day check may finish after 31 March. Settle on 2027-04-15. If reports still conflict on 2027-04-30, void.",
+  "lane": "R23A",
+  "status": "open"
+ },
+ {
+  "id": "P23-05",
+  "event": "Russian and Ukrainian delegations meet in person in a new US-mediated round by 2026-12-31",
+  "date": "2026-12-31",
+  "desk": 35,
+  "market": null,
+  "market_source": "none found (R23A)",
+  "resolution_rule": "Source: at least two of the governments of Russia, Ukraine and the US, or both Reuters and AP. YES if delegations that Russia and Ukraine each name as their negotiating delegations, at any level, meet face to face with US mediators present, anywhere, from 2026-12-02 to 2026-12-31. Meetings held only to exchange prisoners or lists, video calls, and meetings of one side with European officials do not count. Boundary: a meeting on 31 December in local time counts. Late rule: confirmations published by 2027-01-07 count. If none is published by then, the item resolves NO.",
+  "lane": "R23A",
+  "status": "open"
+ },
+ {
+  "id": "P23-06",
+  "event": "China, Russia and the US sign or adopt a written text on nuclear weapons by 2027-06-30",
+  "date": "2027-06-30",
+  "desk": 5,
+  "market": 10.95,
+  "market_source": "Polymarket, US-China-Russia nuclear deal by June 30, 2027, read 2026-12-02",
+  "resolution_rule": "Source: official texts or readouts of all three governments. The rule is modelled on the Polymarket market of the same name as read on 2026-12-02, but the text here governs. The window starts on 2026-11-25 to match that market, and nothing that qualifies happened from 25 November to 2 December 2026. YES if China, Russia and the US all sign or formally adopt one written text with a new commitment on nuclear weapons (limits, checks, test bans or use) from 2026-11-25 to 2027-06-30. It need not be legally binding. A text that only promises talks does NOT count, and neither does the 19 November 2026 declaration or a repeat of its words. Boundary: adoption on 30 June 2027 in any time zone counts. Late rule: texts published by 2027-07-15 about an adoption inside the window count. Otherwise the item resolves NO.",
+  "lane": "R23A",
+  "status": "open"
+ },
+ {
+  "id": "P23-07",
+  "event": "The US and China roll their truce again before 2027-01-11",
+  "date": "2027-01-10",
+  "desk": 80,
+  "market": 85,
+  "market_source": "Kalshi, US and China extend trade truce before 11 Jan 2027, via an aggregator snapshot of 2026-12-02, very thin volume",
+  "resolution_rule": "Source: official notices from both sides: MOFCOM or China's tariff commission, and for the US the BIS notice on the Affiliates Rule and the USTR Federal Register notice on the Section 301 ship-fee action. YES if, before 00:00 Beijing time on 11 January 2027, both extend, or replace with a longer arrangement, China's suspension of the extra 24% tariff and its pause of the October 2025 export controls, and the US pauses of the Affiliates Rule and the Section 301 ship fees. China's port-fee pause is not required. Boundary: a notice published at 23:59 Beijing time on 10 January counts. A partial or one-sided extension is NO unless the other side confirms by the deadline. Late rule: a notice dated on or before 10 January and published within 14 days after it counts. Otherwise the item resolves NO.",
+  "lane": "R23B",
+  "status": "open"
+ },
+ {
+  "id": "P23-08",
+  "event": "A final US Section 301 overcapacity tariff on Malaysian goods takes effect by 2027-06-30",
+  "date": "2027-06-30",
+  "desk": 60,
+  "market": null,
+  "market_source": "none found (R23B)",
+  "resolution_rule": "Source: the Federal Register. YES if a notice of final action in the Section 301 excess-capacity investigation names Malaysia and sets a tariff that raises the general Section 301 rate on Malaysian goods above the forced-labour rate in force at that time, with an effective date on or before 30 June 2027. A rate set by a deal counts if it meets this test. Boundary: an effective date of exactly 30 June 2027 counts. A final action on other economies only, a rate that adds nothing above the forced-labour rate, a suspension or a termination is NO. Legal clock (context, not part of the test): if the 25 November 2026 findings start the Section 305 clock, action is due within 30 days, with at most 180 more days of delay, so by about 23 June 2027. If a later final finding starts it, the limit moves to about October 2027. Late rule (stated otherwise): a notice dated on or before 30 June 2027 and published within 14 days after it counts. Otherwise the item resolves NO.",
+  "lane": "R23B",
+  "status": "open"
+ },
+ {
+  "id": "P23-09",
+  "event": "The combined general Section 301 rate on Malaysian goods is 19% or less on 2027-06-30",
+  "date": "2027-06-30",
+  "desk": 80,
+  "market": null,
+  "market_source": "none found (R23B)",
+  "resolution_rule": "Source: the US Harmonized Tariff Schedule (HTS), chapter 99 headings in force on 30 June 2027, as published by the US International Trade Commission. Read the general rate (forced labour plus any excess-capacity rate) for Malaysian goods not under Section 232. The proposed rates are totals that already count the forced-labour rate, per law firm readings, so in full the general rate would be 18%. Read with P23-08: if no final action takes effect, the rate stays at 10%, or lower after a court ruling, and this item is YES. Boundary: exactly 19.0% is YES. Higher product-specific rates do not count if the general rate is 19% or less. Late rule: if the HTS for that date is not published by 30 June 2027, wait up to 60 days, then void.",
+  "lane": "R23B",
+  "status": "open"
+ },
+ {
+  "id": "P23-10",
+  "event": "The US and Vietnam sign an Agreement on Reciprocal Trade by 2027-03-31",
+  "date": "2027-03-31",
+  "desk": 65,
+  "market": null,
+  "market_source": "none found (R23B)",
+  "resolution_rule": "Source: a White House or USTR statement that the agreement was signed. Boundary: a signing on 31 March 2027 in Washington time counts. A substantial conclusion or political statement without signature is NO. Late rule (stated otherwise): a statement published within 14 days after the deadline about a signing on or before it counts. Otherwise the item resolves NO.",
+  "lane": "R23B",
+  "status": "open"
+ },
+ {
+  "id": "P23-11",
+  "event": "Any SWIFT Global Currency Tracker edition shows the yuan at 3.5% or more of world payments",
+  "date": "2027-06-30",
+  "desk": 20,
+  "market": null,
+  "market_source": "none found (R23B)",
+  "resolution_rule": "Source: SWIFT Global Currency Tracker editions published from 2026-12-01 to 2027-06-30. Read the headline share of the yuan in world payments by value, the series that includes payments inside the euro area (3.13% for January 2026, per PIIE), for the month each edition covers as SWIFT labels it. Do not use the series that leaves out euro area payments. Boundary: 3.50% is YES, 3.49% is NO. Late rule: an edition dated on or before 30 June 2027 counts if published within 60 days after it. If SWIFT stops publishing the series, void.",
+  "lane": "R23B",
+  "status": "open"
+ },
+ {
+  "id": "P23-12",
+  "event": "Malaysia's exports to the US in January to March 2027 are above January to March 2026 in ringgit",
+  "date": "2027-04-20",
+  "desk": 92,
+  "market": null,
+  "market_source": "none found (R23B)",
+  "resolution_rule": "Source: the DOSM or MITI trade release for March 2027 (expected about 20 April 2027). Compare January to March 2027 with January to March 2026 as both are shown in that release. If it shows no January to March 2026 figure, use the first published figures for those months. This is a low bar that tests only for a sharp break. Boundary: equal values are NO. Late rule: if the release is late, wait up to 60 days after 20 April 2027, then void.",
+  "lane": "R23B",
+  "status": "open"
+ }
+]
