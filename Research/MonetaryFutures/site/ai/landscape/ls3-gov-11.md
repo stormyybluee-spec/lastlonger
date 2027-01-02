@@ -2,7 +2,7 @@
 
 Landscape, government view, part 11 of 12 (00 is the view's intro). Stack: Intelligence (graded, dated findings, told from one seat). Id: ls3-gov-11. Facts as of 2026-12-24. The same twelve themes are told in the government, business and retail views. Each [Desk: id] tag names the evidence card or round that holds the number.
 
-Web page: https://neetmonetary.netlify.app/#ls3-gov-11 . Text built 2026-12-31. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#ls3-gov-11 . Text built 2027-01-02. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Forecasts about states are only useful if they are written down first and scored later. Here is the Desk's record, including its misses.*
 
@@ -10,7 +10,7 @@ Everything in this view so far rests on readings of what governments and central
 
 ### The record so far
 
-By the latest count the Desk has registered 230 predictions. 70 have been scored and 160 are still open. Its Brier score on the 70 is 0.131. [Desk: prediction ledger] The Brier score measures error: 0 is perfect, and 0.25 is what you get by always saying 50%. Lower is better. [Desk: R26-1]
+By the latest count the Desk has registered 230 predictions. 71 have been scored and 159 are still open. Its Brier score on the 71 is 0.129. [Desk: prediction ledger] The Brier score measures error: 0 is perfect, and 0.25 is what you get by always saying 50%. Lower is better. [Desk: R26-1]
 
 An earlier audit on 58 results showed where the score comes from. On the 27 calls the Desk made near-certain, under 20% or 80% and above, it scored 0.014: all 14 low ones did not happen and all 13 high ones did. On the 31 truly uncertain ones, between 20% and 79%, it scored 0.220, only a little better than a coin. The weakest topics sat closest to the Desk's main idea: reserves and gold, at 0.251, and Fed independence, at 0.255. [Desk: R26-1]
 

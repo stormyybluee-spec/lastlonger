@@ -2,7 +2,7 @@
 
 Landscape, retail view, part 11 of 12 (00 is the view's intro). Stack: Intelligence (graded, dated findings, told from one seat). Id: ls3-ret-11. Facts as of 2026-12-24. The same twelve themes are told in the government, business and retail views. Each [Desk: id] tag names the evidence card or round that holds the number.
 
-Web page: https://neetmonetary.netlify.app/#ls3-ret-11 . Text built 2026-12-31. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#ls3-ret-11 . Text built 2027-01-02. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *Households hear forecasts every day, from banks, leaders, markets and loud voices online. The Desk keeps a public score of its own calls, misses included. That record shows what a forecast can tell a family, and what it cannot.*
 
@@ -22,7 +22,7 @@ The hard questions, the ones people most want answered, are where the Desk's rec
 
 The Desk also shows its own errors. One round's brief said 0.051 for the easy group. The checker found why: one forecast of 1% had been read as 100%. The right figure is 0.014. In the card's words, the Desk shows its own record, errors included: good on easy calls, not yet proven on hard ones. [Desk: R26-1]
 
-The latest count is larger. The Desk has registered 230 predictions, 70 of them scored and 160 still open, with a score of 0.131 on the 70. [Desk: prediction ledger]
+The latest count is larger. The Desk has registered 230 predictions, 71 of them scored and 159 still open, with a score of 0.129 on the 71. [Desk: prediction ledger]
 
 ### Where it was right, and where it was wrong
 

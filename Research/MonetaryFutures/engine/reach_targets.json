@@ -42,6 +42,24 @@
   {"id": "gdelt", "area": "News in many languages", "name": "GDELT DOC API, news search across languages", "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Bank%20Negara%22&mode=artlist&maxrecords=3&format=json"},
   {"id": "wayback-cdx", "area": "Archives", "name": "Wayback Machine CDX API", "url": "https://web.archive.org/cdx/search/cdx?url=bnm.gov.my/-/international-reserves*&limit=3&output=json&from=2026"},
   {"id": "wayback-avail", "area": "Archives", "name": "Wayback availability API", "url": "https://archive.org/wayback/available?url=fiscaldata.treasury.gov"},
-  {"id": "ofac-sdn", "area": "Sanctions", "name": "OFAC sanctions list service, SDN CSV", "url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"}
+  {"id": "ofac-sdn", "area": "Sanctions", "name": "OFAC sanctions list service, SDN CSV", "url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"},
+  {"id": "cftc-disagg", "area": "Markets", "name": "CFTC Commitments of Traders, disaggregated futures only", "url": "https://publicreporting.cftc.gov/resource/72hh-3qpy.json?$limit=1"},
+  {"id": "cftc-tff", "area": "Markets", "name": "CFTC Traders in Financial Futures, futures only", "url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json?$limit=1"},
+  {"id": "cftc-www", "area": "Markets", "name": "CFTC Commitments of Traders page", "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"},
+  {"id": "ofr-stfm", "area": "US money plumbing", "name": "OFR Short-term Funding Monitor API (repo)", "url": "https://data.financialresearch.gov/v1/metadata/mnemonics"},
+  {"id": "ofr-hfm", "area": "Markets", "name": "OFR Hedge Fund Monitor API", "url": "https://data.financialresearch.gov/hf/v1/metadata/mnemonics"},
+  {"id": "mof-jp-weekly", "area": "Japan", "name": "Japan MOF weekly international transactions in securities (CSV)", "url": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.csv"},
+  {"id": "dtcc-ppd", "area": "Markets", "name": "DTCC public price dissemination (CFTC swaps)", "url": "https://pddata.dtcc.com/ppd/cftcdashboard"},
+  {"id": "portwatch", "area": "Trade", "name": "IMF PortWatch dataset search", "url": "https://portwatch.imf.org/api/search/v1/collections/dataset/items?q=chokepoint"},
+  {"id": "opec-momr", "area": "Energy", "name": "OPEC Monthly Oil Market Report page", "url": "https://www.opec.org/monthly-oil-market-report.html"},
+  {"id": "eia-wpsr", "area": "Energy", "name": "EIA weekly US crude stocks (WPSR series page)", "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm"},
+  {"id": "eia-930", "area": "Energy", "name": "EIA-930 hourly grid monitor", "url": "https://www.eia.gov/electricity/gridmonitor/dashboard/electric_overview/US48/US48"},
+  {"id": "eia-api", "area": "Energy", "name": "EIA API v2 (needs a free key)", "url": "https://api.eia.gov/v2/"},
+  {"id": "mops-revenue", "area": "Trade", "name": "Taiwan MOPS monthly revenue, listed firms, November 2026", "url": "https://mops.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html"},
+  {"id": "census-hs", "area": "Trade", "name": "Census international trade API, imports by HS code", "url": "https://api.census.gov/data/timeseries/intltrade/imports/hs?get=GEN_VAL_MO,CTY_NAME&CTY_CODE=5830&I_COMMODITY=8471&time=2026-09"},
+  {"id": "fedreg-pi", "area": "Law and rules", "name": "Federal Register public inspection desk, current list", "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json"},
+  {"id": "govinfo-www", "area": "Law and rules", "name": "govinfo Federal Register collection page", "url": "https://www.govinfo.gov/app/collection/fr"},
+  {"id": "boj-opinions", "area": "Japan", "name": "Bank of Japan Summary of Opinions list", "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/index.htm"},
+  {"id": "fed-www", "area": "US money plumbing", "name": "Federal Reserve Board site (SLOOS)", "url": "https://www.federalreserve.gov/data/sloos.htm"}
  ]
 }

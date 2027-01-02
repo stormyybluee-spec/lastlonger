@@ -2,7 +2,7 @@
 
 Landscape, business view, part 06 of 12 (00 is the view's intro). Stack: Intelligence (graded, dated findings, told from one seat). Id: ls3-biz-06. Facts as of 2026-12-24. The same twelve themes are told in the government, business and retail views. Each [Desk: id] tag names the evidence card or round that holds the number.
 
-Web page: https://neetmonetary.netlify.app/#ls3-biz-06 . Text built 2026-12-31. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#ls3-biz-06 . Text built 2027-01-02. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *China sells abroad much of what its own buyers do not take. For firms elsewhere that means cheaper inputs, tougher rivals and tariff rates that change every few months.*
 

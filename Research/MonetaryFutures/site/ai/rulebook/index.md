@@ -1,6 +1,6 @@
 # Rulebook index (Fundamentals)
 
-One file per chapter. Read a level in order. Built 2026-12-31.
+One file per chapter. Read a level in order. Built 2027-01-02.
 
 
 ## Level 1: Foundations

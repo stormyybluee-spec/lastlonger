@@ -529,7 +529,9 @@
   "market_source": "none",
   "resolution_rule": "H.4.1 table 1 foreign official repo",
   "lane": "R5B",
-  "status": "open"
+  "status": "scored",
+  "outcome": 0,
+  "scored_on": "2027-01-02"
  },
  {
   "id": "P5-43",

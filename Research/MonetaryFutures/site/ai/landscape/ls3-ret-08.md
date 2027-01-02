@@ -2,7 +2,7 @@
 
 Landscape, retail view, part 08 of 12 (00 is the view's intro). Stack: Intelligence (graded, dated findings, told from one seat). Id: ls3-ret-08. Facts as of 2026-12-24. The same twelve themes are told in the government, business and retail views. Each [Desk: id] tag names the evidence card or round that holds the number.
 
-Web page: https://neetmonetary.netlify.app/#ls3-ret-08 . Text built 2026-12-31. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#ls3-ret-08 . Text built 2027-01-02. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *If machines do more of the work, what a household owns starts to matter as much as what it earns. The universal income idea meets one hard question: who pays?*
 

@@ -1,0 +1,479 @@
+[
+ {
+  "file": "aramco_osp_2027-01_secondary.md",
+  "bytes": 1119,
+  "sha256": "72dff2b8f6d26d0dd204e00dc4d0a65b6398ddbb71a2c23367bdc42c8efaad46",
+  "origin": "Saudi Aramco official selling prices for Asia (second-hand). Exact words or cells as returned by the web reader",
+  "url": "https://houseofsaud.com/aramco-january-2027-osp-asia-cut/",
+  "read": "2027-01-02",
+  "how": "reader-secondary"
+ },
+ {
+  "file": "boj_guideline_change_2026-12-18.pdf",
+  "bytes": 222894,
+  "sha256": "c509ddbe083a3646ecd9a7cd82a1920ad9ca539987f6e57d0e8b011a7b3d94dd",
+  "origin": "Bank of Japan, Change in the Guideline for Money Market Operations, 18 December 2026",
+  "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+  "read": "2027-01-02",
+  "how": "file"
+ },
+ {
+  "file": "boj_summary_opinions_2026-12-28.pdf",
+  "bytes": 214819,
+  "sha256": "2c5312937bfc18320190bf00d3770c63701c87d649d6f7c06d09d3b28577da35",
+  "origin": "Bank of Japan, Summary of Opinions at the Monetary Policy Meeting of 17 and 18 December 2026 (published 28 December)",
+  "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+  "read": "2027-01-02",
+  "how": "file"
+ },
+ {
+  "file": "cbc_taiwan_fx_net_2026-12-31.md",
+  "bytes": 1236,
+  "sha256": "1d106f36036cdd62cc54b654371081b46ba861aef6cc4ef895c1e7db9a735781",
+  "origin": "Taiwan central bank: net foreign exchange purchases and sales by quarter (買賣外匯淨額). Exact words or cells as returned by the web reader",
+  "url": "https://www.cbc.gov.tw/tw/lp-6305-1.html",
+  "read": "2027-01-02",
+  "how": "reader"
+ },
+ {
+  "file": "cbp_csms_70574932.md",
+  "bytes": 638,
+  "sha256": "6bc64d869edf4aa2d591f29e14c99cb7f26e83371ca77c2e2cb7e5f15ab6095b",
+  "origin": "CBP Cargo Systems Messaging Service, CSMS # 70574932 (2 December 2026). Exact words or cells as returned by the web reader",
+  "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/434e354",
+  "read": "2027-01-02",
+  "how": "reader"
+ },
+ {
+  "file": "cftc_disagg_2024_2026.json",
+  "bytes": 2111403,
+  "sha256": "c600531e915236a5d64f51aff86b26da3b89dbdd606265cda8f01194ffc16e85",
+  "origin": "CFTC Commitments of Traders, disaggregated futures only (dataset 72hh-3qpy), every contract, reports from January 2024 to 28 December 2026",
+  "url": "https://publicreporting.cftc.gov/resource/72hh-3qpy.json",
+  "read": "2027-01-02",
+  "how": "api"
+ },
+ {
+  "file": "cftc_query_urls.txt",
+  "bytes": 2188,
+  "sha256": "965aca2ffa0b66d1962e47fe7b775df95dcb535d7deb7c14d8a934d1c3157dc3",
+  "origin": "The exact CFTC query addresses used for the two files above, with the HTTP status and size of each answer",
+  "url": "https://publicreporting.cftc.gov/",
+  "read": "2027-01-02",
+  "how": "file"
+ },
+ {
+  "file": "cftc_tff_2024_2026.json",
+  "bytes": 2750414,
+  "sha256": "608b2c3ec6e6f6a9070a7a2823c5ec10a801c3cea8d6b5b6a3c6790cf68f0903",
+  "origin": "CFTC Traders in Financial Futures, futures only (dataset gpe5-46if), every contract, reports from January 2024 to 28 December 2026",
+  "url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
+  "read": "2027-01-02",
+  "how": "api"
+ },
+ {
+  "file": "dalian_msa_warning_2026-12-27_secondary.md",
+  "bytes": 668,
+  "sha256": "76e0b296b974fd576114f41f56e6ae0d245fe808a245ef58edc85dbe53c4934c",
+  "origin": "Dalian Maritime Safety Administration navigation warning, 27 December 2026 (second-hand). Exact words or cells as returned by the web reader",
+  "url": "https://www.cna.com.tw/news/acn/202612270151.aspx",
+  "read": "2027-01-02",
+  "how": "reader-secondary"
+ },
+ {
+  "file": "drc_cobalt_quota_policy.md",
+  "bytes": 747,
+  "sha256": "1b81c0ecd390971f4811a2f96767c8f289b7ec4da6c1e5e9aa7280d2417fcf34",
+  "origin": "DRC cobalt export quotas (ARECOMS Decision 004/2025), as described by the IEA policy database. Exact words or cells as returned by the web reader",
+  "url": "https://www.iea.org/policies/29138",
+  "read": "2027-01-02",
+  "how": "reader"
+ },
+ {
+  "file": "dsca_list_stale_copy.md",
+  "bytes": 637,
+  "sha256": "100ec2d3942db8d728c3f8ff09ac7d5d5c3d714e6f98f8a17d85ba21822dc460",
+  "origin": "DSCA major arms sales list: stale copy rejected. Exact words or cells as returned by the web reader",
+  "url": "https://www.dsca.mil/Press-Media/Major-Arms-Sales",
+  "read": "2027-01-02",
+  "how": "reader-secondary"
+ },
+ {
+  "file": "dtcc_ticker_cftc_rates.json",
+  "bytes": 393901,
+  "sha256": "6d6263a43d61efa27f4d701eba5281405f898a73262dad3cd19ad56fcfd707a2",
+  "origin": "DTCC public price dissemination, ticker of the newest 100 CFTC-reported interest rate swap trades (reach check, no reading taken)",
+  "url": "https://pddata.dtcc.com/ppd/api/ticker/CFTC/RATES",
+  "read": "2027-01-02",
+  "how": "api"
+ },
+ {
+  "file": "eia930_us48_daily_demand.json",
+  "bytes": 40614,
+  "sha256": "ecc5b7d442db236cf2f81259d29f740cb5397be26b4012eafaf65390c376f020",
+  "origin": "EIA-930 grid monitor's own data service on www.eia.gov (no key): Lower 48 daily demand, 1 January 2024 to 1 January 2027, Eastern time",
+  "url": "https://www.eia.gov/electricity/930-api/region_data/series_data",
+  "read": "2027-01-02",
+  "how": "api"
+ },
+ {
+  "file": "eia_wpsr_stocks_2026-12-30.htm",
+  "bytes": 36461,
+  "sha256": "5a1ee05f58c370240cd4a7cbe648ba7d74edc28460c3dedaf7e5d827596ef898",
+  "origin": "EIA Weekly Petroleum Status Report, stocks table, weeks to 25 December 2026 (released 30 December)",
+  "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+  "read": "2027-01-02",
+  "how": "file"
+ },
+ {
+  "file": "faa_notam_venezuela_a0011-26.md",
+  "bytes": 669,
+  "sha256": "c4a382a713a150e8ba1fbc57dd69fa92eec622758ce7c7451d9846e9f03093cf",
+  "origin": "FAA advisory NOTAM KICZ A0011/26 (Maiquetia FIR, Venezuela). Exact words or cells as returned by the web reader",
+  "url": "https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ-ADISORY-NOTAM-A0011_26_SVZM.pdf",
+  "read": "2027-01-02",
+  "how": "reader"
+ },
+ {
+  "file": "fr_1260h_search.json",
+  "bytes": 13759,
+  "sha256": "88c529a11c5cceea65e21a948e460ea496351e89cbf512ff94b0d198760650b4",
+  "origin": "Federal Register search for the Defense Department's Section 1260H notices (Chinese military companies)",
+  "url": "https://www.federalregister.gov/api/v1/documents.json",
+  "read": "2027-01-02",
+  "how": "api"
+ },
+ {
+  "file": "fr_fto_designations.json",
+  "bytes": 7642,
+  "sha256": "90e769dde92139a7034af960aafb2134397ec74786170e05cdd10d0620d52a5f",
+  "origin": "Federal Register search: documents from the State Department matching \"Foreign Terrorist Organization\", published on or after 1 January 2025 (21 results)",
+  "url": "https://www.federalregister.gov/api/v1/documents.json?conditions[term]=%22Foreign%20Terrorist%20Organization%22&conditions[agencies][]=state-department&conditions[publication_date][gte]=2025-01-01",
+  "read": "2027-01-02",
+  "how": "api"
+ },
+ {
+  "file": "fr_public_inspection_2026-12-31.json",
+  "bytes": 73346,
+  "sha256": "2cd170d85a2e243a3b27a628d20139ff26c1d0aa8aef4a40ef6b611b623c142e",
+  "origin": "Federal Register public inspection desk, current list (documents filed 30 and 31 December 2026 for publication on 4 January 2027)",
+  "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+  "read": "2027-01-02",
+  "how": "api"
+ },
+ {
+  "file": "fred_CHNTOT.csv",
+  "bytes": 4612,
+  "sha256": "a97cfb1a6974388a52848405971c64b8bfae6ff46f8889f307ae5555d78dad51",
+  "origin": "BLS import price index, imports from China, served by FRED",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CHNTOT",
+  "read": "2027-01-02",
+  "how": "file"
+ },
+ {
+  "file": "fred_DRSDCILM.csv",
+  "bytes": 2302,
+  "sha256": "e4fd4c3fabea18cdc6786c6b77c333a144e3fdfb3e78b34f42ef3f9d5d58cf4c",
+  "origin": "SLOOS: net share reporting stronger C&I loan demand, large and middle-market firms, served by FRED",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRSDCILM",
+  "read": "2027-01-02",
+  "how": "file"
+ },
+ {
+  "file": "fred_DRTSCILM.csv",
+  "bytes": 2380,
+  "sha256": "16134e6cc6923b8fac3d02ecef12f8290fa7e6eed89e2a89e111656682b0d489",
+  "origin": "Loan officer survey (SLOOS): net share of banks tightening C&I loan standards, large and middle-market firms, served by FRED",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRTSCILM",
+  "read": "2027-01-02",
+  "how": "file"
+ },
+ {
+  "file": "fred_DRTSCIS.csv",
+  "bytes": 2355,
+  "sha256": "e9c143cc77b32083e3decedc389eeb2b1314752a5b07da277f14ac1eeeb09baa",
+  "origin": "SLOOS: net share tightening C&I standards, small firms, served by FRED",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRTSCIS",
+  "read": "2027-01-02",
+  "how": "file"
+ },
+ {
+  "file": "fred_DRTSCLCC.csv",
+  "bytes": 1990,
+  "sha256": "ae6adfffe4bff837d92b113aa994249bdecada06fa358c3e5374dbb9623a2c47",
+  "origin": "SLOOS: net share tightening standards for credit card loans, served by FRED",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRTSCLCC",
+  "read": "2027-01-02",
+  "how": "file"
+ },
+ {
+  "file": "fred_H41RESPPALGTRFXAWNWW.csv",
+  "bytes": 16478,
+  "sha256": "8914cddf8df2b853100f026f50e58825a78049f074baaecada9881c31435875a",
+  "origin": "Federal Reserve H.4.1 table 1, repurchase agreements with foreign official accounts (FIMA repo), week average, millions of dollars, served by FRED (resolution pass for P5-42)",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=H41RESPPALGTRFXAWNWW",
+  "read": "2027-01-02",
+  "how": "file"
+ },
+ {
+  "file": "fred_IR.csv",
+  "bytes": 8616,
+  "sha256": "cc3aa1eafc4165a38b0896e1482ce333f7994071d7d3a62c5c4b956de9ae90c4",
+  "origin": "BLS import price index, all imports, served by FRED",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IR",
+  "read": "2027-01-02",
+  "how": "file"
+ },
+ {
+  "file": "fred_IREXFDFLS.csv",
+  "bytes": 3234,
+  "sha256": "b25b364591be5926589b175e0ff2f2d303a00ee1fba7220cd5ee83a32d95e3d2",
+  "origin": "BLS import price index, all imports excluding food and fuels, served by FRED",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IREXFDFLS",
+  "read": "2027-01-02",
+  "how": "file"
+ },
+ {
+  "file": "gacc_us_beef_2026_secondary.md",
+  "bytes": 994,
+  "sha256": "633a5a78fd38654db9bb91906dd486af399f7eeadc9666dd5b46d302bdbf0e2c",
+  "origin": "China customs (GACC) registrations for US beef plants in 2026 (second-hand). Exact words or cells as returned by the web reader",
+  "url": "https://www.producer.com/daily/china-renews-then-halts-licenses-for-hundreds-of-u-s-beef-exporters-amid-trump-xi-summit/",
+  "read": "2027-01-02",
+  "how": "reader-secondary"
+ },
+ {
+  "file": "govinfo_FR_2026-11571.htm",
+  "bytes": 36561,
+  "sha256": "bee3cd8660a68394b65706856bdf6f404e71a7ec72c716f7398b0a531bb9150e",
+  "origin": "Federal Register 2026-11571 (10 June 2026), Notice of Availability of Designation of Chinese Military Companies, govinfo text",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-10/html/2026-11571.htm",
+  "read": "2027-01-02",
+  "how": "file"
+ },
+ {
+  "file": "govinfo_FR_2026-22840.htm",
+  "bytes": 3710,
+  "sha256": "a73399246308d0f6d5c35cc6dff263b0a1637ee28a32258052f7f58a57f924fa",
+  "origin": "Federal Register 2026-22840 (10 November 2026), Notice of Removal of Designated Chinese Military Company, govinfo text",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22840.htm",
+  "read": "2027-01-02",
+  "how": "file"
+ },
+ {
+  "file": "govinfo_FR_2026-25537.htm",
+  "bytes": 3566,
+  "sha256": "654857af2e0e3e1bce77bdca2d93d7490d7f2317ea1298cf896c7b4126b65318",
+  "origin": "Federal Register 2026-25537 (16 December 2026), Notice of Removal of Designated Chinese Military Company, govinfo text",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/html/2026-25537.htm",
+  "read": "2027-01-02",
+  "how": "file"
+ },
+ {
+  "file": "govinfo_FR_2026-26493.htm",
+  "bytes": 3556,
+  "sha256": "3f2da808121b4aa7c385e0cb1bb88eac7fa06e09243beb0a7c1ff0fe047750df",
+  "origin": "Federal Register 2026-26493 (29 December 2026), Notice of Removal of Designated Chinese Military Company, govinfo text",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-29/html/2026-26493.htm",
+  "read": "2027-01-02",
+  "how": "file"
+ },
+ {
+  "file": "iaea_gov_2026_63.md",
+  "bytes": 970,
+  "sha256": "a54f017cbc0a79828003e7e47e09a302a1e2a8be5eed5b95dfafc72dd1e3a6fb",
+  "origin": "IAEA Board report GOV/2026/63, 13 November 2026 (Iran safeguards). Exact words or cells as returned by the web reader",
+  "url": "https://www.iranwatch.org/sites/default/files/iaea-gov-2026-63.pdf",
+  "read": "2027-01-02",
+  "how": "reader"
+ },
+ {
+  "file": "indonesia_nickel_rkab_2027_secondary.md",
+  "bytes": 616,
+  "sha256": "148ec48eedcd5c51b7c54d0d1300424be5565dedacfab8fd22832f5b6be6e1b7",
+  "origin": "Indonesia's 2027 nickel ore production plan (RKAB), as reported by the Indonesian Mining Association. Exact words or cells as returned by the web reader",
+  "url": "https://ima-api.org/rkab-2027-esdm-pangkas-produksi-bijih-nikel-maksimal-250-juta-ton/",
+  "read": "2027-01-02",
+  "how": "reader-secondary"
+ },
+ {
+  "file": "jmic_hormuz_2026-12-27_secondary.md",
+  "bytes": 786,
+  "sha256": "8a8a1c7f3ccaab9cedabedfd8e1415adef5867c6c3812d6bd9cad6db6a00f012",
+  "origin": "JMIC threat level for the Strait of Hormuz, advisory of 27 December 2026 (second-hand). Exact words or cells as returned by the web reader",
+  "url": "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724",
+  "read": "2027-01-02",
+  "how": "reader-secondary"
+ },
+ {
+  "file": "korea_exports_2026-12.md",
+  "bytes": 1383,
+  "sha256": "8e5df42ed46d2544ccbc38debca99b7ca6ccb4fe73fc355e52d0eae31bebeb21",
+  "origin": "Korea exports: December 2026 and the year 2026 (second-hand). Exact words or cells as returned by the web reader",
+  "url": "https://en.sedaily.com/economy/2027/01/01/koreas-2026-exports-hit-record-119-trillion-on-chip-boom",
+  "read": "2027-01-02",
+  "how": "reader-secondary"
+ },
+ {
+  "file": "moea_export_orders_2026-11.md",
+  "bytes": 902,
+  "sha256": "77e8c417cc9883f00fc2e2a95ebd22aee47b464829362fd1325b17fe731c6dd3",
+  "origin": "Taiwan export orders, November 2026 (Ministry of Economic Affairs). Exact words or cells as returned by the web reader",
+  "url": "https://www.moea.gov.tw/MNS/DOS_E/Publish/wHandPublish_File.ashx?pub_id=3408",
+  "read": "2027-01-02",
+  "how": "reader"
+ },
+ {
+  "file": "mof_feio_20261030e.html",
+  "bytes": 16932,
+  "sha256": "2f757327050f0081050118adbdd151d230107a6348a641779a1e16794b8aa3b5",
+  "origin": "Japan Ministry of Finance, Foreign Exchange Intervention Operations, monthly release for 29 September to 28 October 2026 (resolution pass for P5-41)",
+  "url": "https://www.mof.go.jp/english/policy/international_policy/reference/feio/monthly/20261030e.html",
+  "read": "2027-01-02",
+  "how": "file"
+ },
+ {
+  "file": "mof_feio_20261130e.html",
+  "bytes": 16925,
+  "sha256": "deeb2340a834d3b2ef1ede272d5a7750e0441dfdc1908f289d0c5ffd704c227c",
+  "origin": "Japan Ministry of Finance, Foreign Exchange Intervention Operations, monthly release for 29 October to 26 November 2026 (resolution pass for P5-41)",
+  "url": "https://www.mof.go.jp/english/policy/international_policy/reference/feio/monthly/20261130e.html",
+  "read": "2027-01-02",
+  "how": "file"
+ },
+ {
+  "file": "mof_feio_20261230e.html",
+  "bytes": 17067,
+  "sha256": "31b701206c0c2131367f603020b7795858660165d6e88d38c7b8f767a8a1071f",
+  "origin": "Japan Ministry of Finance, Foreign Exchange Intervention Operations, monthly release for 27 November to 28 December 2026 (resolution pass for P5-41)",
+  "url": "https://www.mof.go.jp/english/policy/international_policy/reference/feio/monthly/20261230e.html",
+  "read": "2027-01-02",
+  "how": "file"
+ },
+ {
+  "file": "mof_week.csv",
+  "bytes": 258957,
+  "sha256": "eedb2caee24137172621ac41ae3321ba74ff868c0fbad7ea0cf7c535fa232d13",
+  "origin": "Japan Ministry of Finance, international transactions in securities, weekly (the ministry's own CSV)",
+  "url": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.csv",
+  "read": "2027-01-02",
+  "how": "file"
+ },
+ {
+  "file": "mofcom_export_control_2026_secondary.md",
+  "bytes": 794,
+  "sha256": "42b37d362a364cd445eae5a223b9d112c4ab06f5fade18870b7d8a5f7468c04d",
+  "origin": "MOFCOM export control actions found for 2026 (second-hand). Exact words or cells as returned by the web reader",
+  "url": "https://cms.law/en/int/legal-updates/china-expands-reporting-regime-for-export-control-and-adds-14-eu-entities-to-control-list",
+  "read": "2027-01-02",
+  "how": "reader-secondary"
+ },
+ {
+  "file": "mops_refusal_2027-01-02.html",
+  "bytes": 1677,
+  "sha256": "09d611f4cbca0b15154fd2a9fd2c4555ee6ebda69b5fe21924bcdd4711059b73",
+  "origin": "Taiwan MOPS monthly revenue page for November 2026: the site's refusal page as served to this machine (no data)",
+  "url": "https://mops.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+  "read": "2027-01-02",
+  "how": "file"
+ },
+ {
+  "file": "nyfed_hhdc_2026q3.md",
+  "bytes": 787,
+  "sha256": "177d5bb09a1215550664db497989c9d0ac0a88681a62fd3eff04ed5c02af96ef",
+  "origin": "New York Fed Household Debt and Credit Report, Q3 2026. Exact words or cells as returned by the web reader",
+  "url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+  "read": "2027-01-02",
+  "how": "reader"
+ },
+ {
+  "file": "ofr_hfm_multifull.json",
+  "bytes": 153931,
+  "sha256": "091c07e5f09ec129562c5d098a345cca54ff499c402ed3d2f2597269781819af",
+  "origin": "OFR Hedge Fund Monitor: Form PF totals, repo borrowing, Treasury exposure, leverage by strategy, FICC sponsored repo, SCOOS",
+  "url": "https://data.financialresearch.gov/hf/v1/series/multifull",
+  "read": "2027-01-02",
+  "how": "api"
+ },
+ {
+  "file": "ofr_stfm_multifull.json",
+  "bytes": 554503,
+  "sha256": "17491c570a3570a0c21dd1b0e245699f77f64f696537f8aafaea27cb21900247",
+  "origin": "OFR Short-term Funding Monitor: SOFR and its percentiles, money market fund repo (with FICC and in total)",
+  "url": "https://data.financialresearch.gov/v1/series/multifull",
+  "read": "2027-01-02",
+  "how": "api"
+ },
+ {
+  "file": "ofr_stfm_prelim.json",
+  "bytes": 457453,
+  "sha256": "ba4fa718060e6a4c6176038490bc560f3749a4090450b244d85a8a33257df801",
+  "origin": "OFR Short-term Funding Monitor: preliminary DVP and tri-party repo volumes",
+  "url": "https://data.financialresearch.gov/v1/series/multifull",
+  "read": "2027-01-02",
+  "how": "api"
+ },
+ {
+  "file": "opec_momr_2026-12_secondary.md",
+  "bytes": 786,
+  "sha256": "ce07e914c66c102eb6ba857731e0b5488b0296b35e7a43af9b60e50aec7f9f72",
+  "origin": "OPEC Monthly Oil Market Report, December 2026 (second-hand). Exact words or cells as returned by the web reader",
+  "url": "https://saudigazette.com.sa/article/666951/saudi-arabia/saudi-oil-supplies-rise-to-9534-million-barrels-per-day-in-november-opec",
+  "read": "2027-01-02",
+  "how": "reader-secondary"
+ },
+ {
+  "file": "pboc_fixing_2026-12-30_secondary.md",
+  "bytes": 643,
+  "sha256": "d44b25d158f838d1ee0f6b98a6406135ed0ff5f7e205350c01dde9bfd57ac7b9",
+  "origin": "PBOC yuan midpoint of 30 December 2026 against the Reuters estimate (second-hand). Exact words or cells as returned by the web reader",
+  "url": "https://theedgemalaysia.com/node/831372",
+  "read": "2027-01-02",
+  "how": "reader-secondary"
+ },
+ {
+  "file": "pla_activity_2026-12-29_secondary.md",
+  "bytes": 782,
+  "sha256": "82b4f08547ffabbb503aa0ca598992ba475254b8a463af558007b1192be6e144",
+  "origin": "Taiwan Ministry of National Defense daily PLA count, 29 December 2026 (second-hand). Exact words or cells as returned by the web reader",
+  "url": "https://www.defconlevel.com/alert/2026-12-29-taiwan-ministry-of-national-defense-7-pla-aircraft-sorties-and-6-plan-ships-detected-around-taiwan",
+  "read": "2027-01-02",
+  "how": "reader-secondary"
+ },
+ {
+  "file": "state_travel_advisories_2026-12.md",
+  "bytes": 1022,
+  "sha256": "ca3557b00afe69fc81867633fd3d4d576cc2aea1c4eeb45f5223d8c134e8e649",
+  "origin": "US State Department travel advisories, newest first (read 2027-01-02). Exact words or cells as returned by the web reader",
+  "url": "https://travel.state.gov/traveladvisories/advisory/",
+  "read": "2027-01-02",
+  "how": "reader"
+ },
+ {
+  "file": "tsmc_revenue_2026-11.md",
+  "bytes": 570,
+  "sha256": "b4aa622338672551ec266b3edebe8e91626bdcb3a8b28ef3db3917111f6d0c57",
+  "origin": "TSMC November 2026 revenue report. Exact words or cells as returned by the web reader",
+  "url": "https://pr.tsmc.com/english/news/3361",
+  "read": "2027-01-02",
+  "how": "reader"
+ },
+ {
+  "file": "usda_wasde_2026-12.md",
+  "bytes": 903,
+  "sha256": "2a9c94ed3b7eec0264b7623095cc169d0f50d1c67935d154cbbaea8f590aaeaf",
+  "origin": "USDA WASDE 678, December 2026. Exact words or cells as returned by the web reader",
+  "url": "https://esmis.nal.usda.gov/sites/default/release-files/796182/wasde1226.txt",
+  "read": "2027-01-02",
+  "how": "reader"
+ },
+ {
+  "file": "usni_fleet_tracker_2026-12-28.md",
+  "bytes": 816,
+  "sha256": "5e5c1f10bb0f6e5b7ccc7bfcde45a7412026620843783d6d4631c31889600e8c",
+  "origin": "USNI News Fleet and Marine Tracker, 28 December 2026. Exact words or cells as returned by the web reader",
+  "url": "https://news.usni.org/2026/12/28/usni-news-fleet-and-marine-tracker-dec-28-2026",
+  "read": "2027-01-02",
+  "how": "reader"
+ }
+]

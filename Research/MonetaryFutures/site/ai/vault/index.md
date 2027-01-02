@@ -1,6 +1,6 @@
 # The Vault (Intelligence stack, background store)
 
-Built 2026-12-31. Files: https://neetmonetary.netlify.app/ai/vault/prices.csv (one row per price reading: venue, session, settle or intraday, source), https://neetmonetary.netlify.app/ai/vault/decisions.jsonl (each Desk decision with the rule ids and plan version it relied on), https://neetmonetary.netlify.app/ai/vault/rules.json (each rule with its start date and changes). Owner requests and pasted transcripts are kept in the private repo, not here.
+Built 2027-01-02. Files: https://neetmonetary.netlify.app/ai/vault/prices.csv (one row per price reading: venue, session, settle or intraday, source), https://neetmonetary.netlify.app/ai/vault/decisions.jsonl (each Desk decision with the rule ids and plan version it relied on), https://neetmonetary.netlify.app/ai/vault/rules.json (each rule with its start date and changes). Owner requests and pasted transcripts are kept in the private repo, not here.
 
 
 Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 -I tools/ask_vault.py . "your question"`.
@@ -9,19 +9,21 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 
 | kind | count |
 |---|---|
-| blocked_source | 54 |
+| blocked_source | 57 |
 | claim | 3618 |
-| decision | 164 |
+| dataset | 220 |
+| decision | 169 |
 | lead | 45 |
 | plan_version | 4 |
 | prediction | 230 |
 | price | 349 |
-| request | 35 |
+| reading | 81 |
+| request | 39 |
 | review | 188 |
-| round | 44 |
+| round | 45 |
 | rule | 50 |
 | source | 15 |
-| links | 5796 |
+| links | 5992 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 
@@ -41,6 +43,9 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 - BLK-048 (waiting on owner: Trepp's own report, and December 2026): A trade news story on Trepp's report of delinquent loans in commercial mortgage bonds for November 2026, office loans included. Ask: None needed now. The browsing chat reads Trepp's own report (browse list, pass 3)
 - BLK-050 (waiting on owner: results after the offers close. EDGAR allowed for this item only (owner, 31 Dec 2026, D-BRW-03)): Final results of the fourth quarter 2026 tender offers at large nontraded private credit funds: Blue Owl Credit Income Corp (OCIC), Blue Owl Technology Income Corp (OTIC) and Ares Strategic Income Fund (ASIF). Ask: Optional: say whether the browsing chat may open the SEC's filing pages (EDGAR) in your browser. Until then it uses the funds' own pages and press releases
 - BLK-051 (waiting on owner: the table by year in Item 2 of the same report): CoreWeave's quarterly report for the quarter ended 30 September 2026: the debt note by facility and the payments due by year. Ask: None needed now. The browsing chat reads the report from the company's own investor pages (browse list, pass 3)
+- BLK-055 (waiting on owner: a browser pass): Taiwan's Market Observation Post System (MOPS): listed companies' monthly revenue for November 2026. Ask: None needed now. A browsing chat reads MOPS in the owner's browser (browse list, pass 5)
+- BLK-056 (waiting on owner: a browser pass): OPEC's Monthly Oil Market Report of December 2026: crude oil production by secondary sources for November 2026, and the call on OPEC crude for 2027. Ask: None needed now. A browsing chat reads the report in the owner's browser (browse list, pass 5)
+- BLK-057 (waiting on owner: a browser pass): Saudi Aramco's official selling prices for January 2027 loadings (Arab Light and the other grades, to Asia). Ask: None needed now. A browsing chat reads the prices in the owner's browser (browse list, pass 5)
 
 ## Leads waiting for a round (vault/leads.jsonl, PLAN 5.10)
 
@@ -102,6 +107,94 @@ Cards made before version 5.3 are listed so they can be slimmed when next touche
 - round5/r5_data.json item R5-14: 0 visible, 10 in the whole card
 - round5/r5_data.json item R5-17: 5 visible, 10 in the whole card
 - round5/r5_data.json item R5-18: 0 visible, 9 in the whole card
+
+## Official data readings (vault/data/readings.csv, REQ-039)
+
+81 readings from 35 of the 220 catalog datasets (31 of 68 Tier 1). 59 read, 7 computed, 14 second-hand, 1 lead. A second-hand reading comes from a report that quotes the record, and a lead waits for its record to be read.
+
+| dataset | series | value | for | status | tier, depth | id |
+|---|---|---|---|---|---|---|
+| FIN-02 | Treasury futures, leveraged funds net position, six contracts, face value | -893.3 billion dollars (minus = net short) | 2026-12-28 | computed | T0 D3 | D37-001 |
+| FIN-02 | Treasury futures, asset managers net position, six contracts, face value | 1201.3 billion dollars | 2026-12-28 | computed | T0 D3 | D37-002 |
+| FIN-02 | 10-year Treasury note futures, leveraged funds net | -2696935 contracts | 2026-12-28 | read | T0 D3 | D37-003 |
+| FIN-02 | 10-year Treasury note futures, asset managers net | 3256758 contracts | 2026-12-28 | read | T0 D3 | D37-004 |
+| FIN-02 | E-mini S&P 500 futures, leveraged funds net | -435924 contracts | 2026-12-28 | read | T0 D3 | D37-005 |
+| FIN-02 | E-mini S&P 500 futures, asset managers net | 939191 contracts | 2026-12-28 | read | T0 D3 | D37-006 |
+| FIN-02 | Euro FX futures, leveraged funds net | -84354 contracts | 2026-12-28 | read | T0 D3 | D37-007 |
+| FIN-02 | Japanese yen futures, leveraged funds net | -40599 contracts | 2026-12-28 | read | T0 D3 | D37-008 |
+| FIN-02 | 3-month SOFR futures, leveraged funds net | -1954962 contracts | 2026-12-28 | read | T0 D3 | D37-009 |
+| FIN-02 | CME bitcoin futures, leveraged funds net | -4845 contracts | 2026-12-28 | read | T0 D3 | D37-010 |
+| FIN-01 | WTI crude (NYMEX) futures, managed money net | -853 contracts | 2026-12-28 | read | T0 D3 | D37-011 |
+| FIN-01 | Henry Hub natural gas (NYMEX) futures, managed money net | -226762 contracts | 2026-12-28 | read | T0 D3 | D37-012 |
+| FIN-01 | Gold (COMEX) futures, managed money net | 104473 contracts | 2026-12-28 | read | T0 D3 | D37-013 |
+| FIN-01 | Silver (COMEX) futures, managed money net | -3827 contracts | 2026-12-28 | read | T0 D3 | D37-014 |
+| FIN-01 | Platinum (NYMEX) futures, managed money net | -9282 contracts | 2026-12-28 | read | T0 D3 | D37-015 |
+| FIN-01 | Copper (COMEX) futures, managed money net | 29568 contracts | 2026-12-28 | read | T0 D3 | D37-016 |
+| FIN-01 | Corn (CBOT) futures, managed money net | -249304 contracts | 2026-12-28 | read | T0 D3 | D37-017 |
+| FIN-01 | Soybeans (CBOT) futures, managed money net | 108365 contracts | 2026-12-28 | read | T0 D3 | D37-018 |
+| FIN-01 | WTI crude (NYMEX) futures, producers and merchants net | 395202 contracts | 2026-12-28 | read | T0 D3 | D37-019 |
+| FIN-13 | SOFR (secured overnight financing rate) | 4.2 percent | 2026-12-30 | read | T3 D3 | D37-020 |
+| FIN-13 | DVP repo transaction volume, total (preliminary) | 3.233 trillion dollars | 2026-12-30 | read | T0 D3 | D37-021 |
+| FIN-13 | Tri-party repo transaction volume, total (preliminary) | 2.455 trillion dollars | 2026-12-29 | read | T0 D3 | D37-022 |
+| FIN-13 | Money market funds' repo cleared through FICC | 1.06 trillion dollars | 2026-11-30 | read | T0 D3 | D37-023 |
+| FIN-14 | Qualifying hedge funds, gross assets | 13.869 trillion dollars | 2026-09-30 | read | T0 D3 | D37-024 |
+| FIN-14 | Qualifying hedge funds, net assets | 5.573 trillion dollars | 2026-09-30 | read | T0 D3 | D37-025 |
+| FIN-14 | Qualifying hedge funds, repo borrowing | 3.246 trillion dollars | 2026-09-30 | read | T0 D3 | D37-026 |
+| FIN-14 | Qualifying hedge funds, long Treasury exposure | 2.345 trillion dollars | 2026-09-30 | read | T0 D3 | D37-027 |
+| FIN-14 | Qualifying hedge funds, short Treasury exposure | 1.477 trillion dollars | 2026-09-30 | read | T0 D3 | D37-028 |
+| FIN-14 | Relative value funds, leverage (gross asset weighted) | 24.683 times | 2026-09-30 | read | T0 D3 | D37-029 |
+| FIN-54 | FICC sponsored repo volume | 1.053 trillion dollars | 2026-10-05 | read | T0 D3 | D37-030 |
+| FIN-29 | Japanese residents' net purchases of foreign long-term bonds, one week | -13617 100 million yen (minus = net sale) | 2026-12-13 to 2026-12-19 | read | T0 D3 | D37-031 |
+| FIN-29 | Japanese residents' net purchases of foreign long-term bonds, 2026 to 19 December | -58049 100 million yen | 2026-01-01 to 2026-12-19 (50 weeks) | computed | T0 D3 | D37-032 |
+| FIN-29 | Foreign investors' net purchases of Japanese long-term bonds, 27 September to 19 December 2026 | 95092 100 million yen | 2026-09-27 to 2026-12-19 (12 weeks) | computed | T0 D3 | D37-033 |
+| FIN-29 | Foreign investors' net purchases of Japanese short-term bills, 2026 to 19 December | -219345 100 million yen | 2026-01-01 to 2026-12-19 (50 weeks) | computed | T0 D3 | D37-034 |
+| FIN-48 | Taiwan central bank net foreign exchange purchases, 2026 Q2 | -44.46 100 million US dollars (minus = net dollar sale) | 2026 Q2 | read | T0 D3 | D37-035 |
+| FIN-48 | Taiwan central bank net foreign exchange purchases, 2026 Q1 | -125.93 100 million US dollars (minus = net dollar sale) | 2026 Q1 | read | T0 D3 | D37-036 |
+| FIN-48 | Taiwan central bank net foreign exchange purchases, 2025 Q4 | -68.48 100 million US dollars (minus = net dollar sale) | 2025 Q4 | read | T0 D3 | D37-037 |
+| FIN-48 | Taiwan central bank net foreign exchange purchases, 2025 Q3 | +12.87 100 million US dollars (minus = net dollar sale) | 2025 Q3 | read | T0 D3 | D37-038 |
+| FIN-48 | Taiwan central bank net dollar purchases, 2025 | 77 100 million US dollars (about 0.8% of GDP) | 2025 | read | T2 D2 | D37-039 |
+| GEO-16 | Foreign Terrorist Organization designation notices in the Federal Register, 2026 | 8 notices | 2026-01-01 to 2026-12-31 | read | T1 D3 | D37-040 |
+| GEO-02 | US travel advisory for Cuba | Level 3: Reconsider travel advisory level | 2026-12-28 | read | T2 D3 | D37-041 |
+| GEO-02 | US travel advisories for Greenland and Denmark | Level 2: Exercise increased caution advisory level | 2026-11-23 | read | T2 D3 | D37-042 |
+| GEO-02 | US travel advisories for Iran and Iraq | Level 4: Do not travel advisory level | 2026-10-23 | read | T2 D3 | D37-043 |
+| GEO-17 | US aircraft carriers in the Arabian Sea | 2 carriers (Bush CVN-77 and Roosevelt CVN-71) | 2026-12-28 | second-hand | T4 D1 | D37-044 |
+| GEO-06 | Iran's uranium enriched up to 60%, IAEA estimate | 440.9 kilograms (estimate as of 13 June 2025) | 2025-06-13 | read | T2 D3 | D37-045 |
+| LOG-03 | JMIC threat level for the Strait of Hormuz | severe threat level | 2026-12-27 | second-hand | T4 D1 | D37-046 |
+| GEO-05 | PLA aircraft sorties detected around Taiwan in one day | 7 sorties (with 6 PLAN ships, 5 sorties across the median line) | 2026-12-28 06:00 to 2026-12-29 06:00 (UTC+8) | second-hand | T4 D1 | D37-047 |
+| GEO-04 | China navigation warning: no-entry military task in the Bohai Strait and northern Yellow Sea | 2 weeks duration (16:00 on 27 December 2026 to 16:00 on 10 January 2027) | 2026-12-27 to 2027-01-10 | second-hand | T4 D1 | D37-048 |
+| GEO-03 | FAA advisory NOTAM for Venezuela (Maiquetia FIR), the newest one found | KICZ A0011/26 notice (caution at all altitudes) | 2026-01-04 to 2026-02-02 | read | T1 D3 | D37-049 |
+| ENE-22 | US commercial crude oil stocks, excluding SPR | 428269 thousand barrels | week ending 2026-12-25 | read | T0 D3 | D37-050 |
+| ENE-07 | US Strategic Petroleum Reserve stocks | 255741 thousand barrels | week ending 2026-12-25 | read | T0 D3 | D37-051 |
+| ENE-22 | US distillate fuel oil stocks | 119384 thousand barrels | week ending 2026-12-25 | read | T0 D3 | D37-052 |
+| ENE-02 | US Lower 48 electricity demand, calendar year 2026 | 4411.5 terawatt hours | 2026 | computed | T0 D3 | D37-053 |
+| ENE-02 | US Lower 48 electricity demand, highest day of 2026 | 15.29 terawatt hours | 2026-07-02 | computed | T0 D3 | D37-054 |
+| ENE-08 | OPEC crude oil production, secondary sources | 27.663 million barrels a day (up 0.447 on October) | 2026-11 | second-hand | T4 D1 | D37-055 |
+| ENE-19 | Aramco Arab Light official selling price to Asia, January 2027 loadings | -8.00 dollars a barrel against Oman/Dubai | 2027-01 | lead | T4 D1 | D37-056 |
+| ENE-19 | Aramco Arab Light official selling price to Asia, October 2026 loadings | -2.00 dollars a barrel against Oman/Dubai | 2026-10 | second-hand | T3 D1 | D37-057 |
+| MFG-16 | DRC cobalt export quota, 2026 | 96600 tonnes (87,000 base and 9,600 strategic) | 2026 | second-hand | T4 D1 | D37-058 |
+| MFG-16 | Indonesia nickel ore production plan (RKAB), 2027 | 225 to 250 million tonnes | 2027 | second-hand | T4 D1 | D37-059 |
+| ITA-11 | Section 1260H list notice of June 2026 | FR 2026-11571 Federal Register notice (dated 5 June, published 10 June 2026) | 2026-06-10 | read | T1 D3 | D37-060 |
+| ITA-11 | 1260H removal: WuXi AppTec | removed delisting notice FR 2026-22840 | 2026-11-10 | read | T1 D3 | D37-061 |
+| ITA-11 | 1260H removal: Novogene | removed delisting notice FR 2026-25537 | 2026-12-16 | read | T1 D3 | D37-062 |
+| ITA-11 | 1260H removal: ChangXin Memory Technologies (CXMT) | removed delisting notice FR 2026-26493 | 2026-12-29 | read | T1 D3 | D37-063 |
+| ITA-01 | TSMC revenue, November 2026 | 561.91 billion New Taiwan dollars (up 63.5% on a year, down 4.3% on October) | 2026-11 | read | T0 D3 | D37-064 |
+| ITA-03 | Taiwan export orders, November 2026 | 130976 million US dollars (up 79.4% on a year) | 2026-11 | read | T0 D3 | D37-065 |
+| ITA-02 | Korea exports, December 2026 | 141.3 billion US dollars (up 103.3% on a year) | 2026-12 | second-hand | T4 D1 | D37-066 |
+| ITA-02 | Korea exports, calendar year 2026 | 1193.1 billion US dollars (up 68.2%) | 2026 | second-hand | T4 D1 | D37-067 |
+| ITA-02 | Korea exports, 1 to 20 December 2026 | 78.86 billion US dollars (up 83.5% on a year) | 2026-12-01 to 2026-12-20 | second-hand | T4 D1 | D37-068 |
+| RUL-12 | Federal Register public inspection list for 4 January 2027 | 47 documents (40 notices, 4 proposed rules and 3 rules, none a presidential document) | filed 2026-12-30 and 2026-12-31 | read | T1 D3 | D37-069 |
+| LOG-09 | Newest CBP CSMS message found | CSMS # 70574932 message (Harmonized System Update 2628, 340 tariff records) | 2026-12-02 | read | T2 D3 | D37-070 |
+| FIN-45 | Bank of Japan policy rate guideline after the 17 and 18 December 2026 meeting | around 1.5 percent (uncollateralized overnight call rate, 7-2 vote) | from 2026-12-21 | read | T1 D3 | D37-071 |
+| FIN-45 | BoJ Summary of Opinions, December 2026 meeting: reasons to hold named by members | 2 of the opinions opinions arguing to keep the rate | 2026-12-18 (meeting) | read | T2 D3 | D37-072 |
+| FIN-55 | Banks tightening standards for business loans to large and middle-market firms (net) | 1.7 percent of banks | October 2026 survey | read | T0 D3 | D37-073 |
+| RET-05 | US import price index, all imports | 154.9 index (up 9.7% on a year) | 2026-11 | read | T0 D3 | D37-074 |
+| FIN-24 | US household debt, total | 19.105 trillion dollars (up 334 billion in the quarter) | 2026 Q3 | read | T0 D2 | D37-075 |
+| FIN-24 | Mortgage balances moving into serious delinquency (90 days or more), annualised | 1.60 percent of balances (1.28 a year earlier) | 2026 Q3 | read | T0 D2 | D37-076 |
+| FOO-01 | US corn ending stocks, 2026/27 marketing year | 1858 million bushels (November 1,758, trade average 1,785) | 2026/27 | read | T2 D3 | D37-077 |
+| FOO-01 | US soybean ending stocks, 2026/27 marketing year | 300 million bushels (unchanged) | 2026/27 | read | T2 D3 | D37-078 |
+| FIN-43 | PBOC USD/CNY midpoint against the Reuters estimate | 6.6998 yuan per dollar (196 pips weaker than the estimate of 6.6802) | 2026-12-30 | second-hand | T3 D1 | D37-079 |
+| FOO-11 | US beef plants with China customs registrations extended | 425 plants (five-year extension, plus 77 new registrations from 15 May 2026) | 2026-05 | second-hand | T4 D1 | D37-080 |
+| ITA-07 | EU entities added to China's export control entity list | 14 entities | 2026-07-24 | second-hand | T4 D1 | D37-081 |
 
 ## Latest reading per instrument
 

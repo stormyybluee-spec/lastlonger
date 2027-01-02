@@ -24,7 +24,7 @@ only = set(sys.argv[sys.argv.index("--only") + 1].split(",")) if "--only" in sys
 T = json.loads((root / "engine/reach_targets.json").read_text())["targets"]
 if only:
     T = [t for t in T if t["id"] in only]
-WALL = re.compile(r"just a moment|cf-chl|attention required|access denied|request blocked|are you a robot|captcha|enable javascript and cookies|bot detection|forbidden", re.I)
+WALL = re.compile(r"just a moment|cf-chl|attention required|access denied|request blocked|are you a robot|captcha|enable javascript and cookies|bot detection|forbidden|for security reasons|can ?not be accessed", re.I)
 
 
 def probe(t):
@@ -36,7 +36,11 @@ def probe(t):
     try:
         p = subprocess.run(cmd, capture_output=True, text=True, timeout=30)
         code, size, secs = (p.stdout.split() + ["0", "0", "0"])[:3]
-        body = open(tmp, "rb").read(3000).decode("utf-8", "replace")
+        raw = open(tmp, "rb").read(3000)
+        try:
+            body = raw.decode("utf-8")
+        except UnicodeDecodeError as e:  # a character cut at the 3,000-byte mark, or a Shift-JIS (cp932) file such as the MOF CSV
+            body = raw[:e.start].decode("utf-8") if e.start >= len(raw) - 3 else raw.decode("cp932", "replace")
         err = p.stderr.strip()[:160]
     except Exception as e:
         code, size, secs, body, err = "0", "0", "0", "", str(e)[:160]

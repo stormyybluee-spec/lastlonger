@@ -1,0 +1,4867 @@
+{
+ "catalog": "engine/data_catalog.json",
+ "rows": [
+  {
+   "id": "FIN-01",
+   "theme": "FIN",
+   "tier": 1,
+   "name": "Commitments of Traders, legacy and disaggregated (commodities)",
+   "status": "record",
+   "record_links": 41,
+   "record_files": [
+    "round37/lanes/R37A-positioning.md",
+    "round37/records/INDEX.json",
+    "vault/data/readings.csv"
+   ],
+   "name_files": 9,
+   "name_examples": [
+    "quarters.json",
+    "round1/debates/Da-energy-money.md",
+    "round10/FRAME_R10.md",
+    "round11/lanes/R11B-arguments.md",
+    "round37/REDTEAM_R37.md",
+    "round37/lanes/R37A-positioning.md"
+   ],
+   "plan_files": [
+    "PLAN.md",
+    "engine/PROPOSAL_2027-01-02_FORECAST.md",
+    "engine/faultlines/FL_2026-12-30.json",
+    "engine/faultlines/FULL_2026-12-30.json"
+   ],
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-02",
+   "theme": "FIN",
+   "tier": 1,
+   "name": "Traders in Financial Futures (TFF)",
+   "status": "record",
+   "record_links": 41,
+   "record_files": [
+    "round37/lanes/R37A-positioning.md",
+    "round37/records/INDEX.json",
+    "vault/data/readings.csv"
+   ],
+   "name_files": 12,
+   "name_examples": [
+    "quarters.json",
+    "round10/FRAME_R10.md",
+    "round10/PATHFINDER_A.md",
+    "round10/lanes/R10A-data-footprints.md",
+    "round26/curiosity/C-A.md",
+    "round35/lanes/R35B-treasury-plumbing.md"
+   ],
+   "plan_files": [
+    "engine/faultlines/DIGMAP.json",
+    "engine/faultlines/DIGMAP.md",
+    "engine/faultlines/FL_2026-12-30.json",
+    "engine/faultlines/FULL_2026-12-30.json",
+    "engine/faultlines/FULL_2026-12-30.md",
+    "engine/faultlines/SCAN_2026-12-30.md"
+   ],
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-03",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "Bank Participation Report",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-04",
+   "theme": "FIN",
+   "tier": 3,
+   "name": "Commodity index traders supplement and weekly swaps report",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-05",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "LME Commitments of Traders and large position banding",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-06",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "Exchange margin changes (CME Clearing, ICE, SHFE advisories)",
+   "status": "record",
+   "record_links": 2,
+   "record_files": [
+    "claims.json",
+    "round1/lanes/L3-energy-money.md"
+   ],
+   "name_files": 1,
+   "name_examples": [
+    "round1/lanes/L5-geo-reserves.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-07",
+   "theme": "FIN",
+   "tier": 1,
+   "name": "Treasury auction results with bidder shares and tails",
+   "status": "record",
+   "record_links": 5,
+   "record_files": [
+    "claims.json",
+    "round26/lanes/R26A-rule.md",
+    "round35/records/INDEX.json",
+    "round6/VERIFY_R6.md"
+   ],
+   "name_files": 31,
+   "name_examples": [
+    "claims.json",
+    "round1/lanes/L6-expert-transcripts.md",
+    "round26/DEBATE_R26.md",
+    "round26/DRAFT_R26_FINAL.md",
+    "round26/FINAL_R26.md",
+    "round26/REVIEW_R26.md"
+   ],
+   "plan_files": [
+    "PLAN.md",
+    "engine/faultlines/DIGMAP.json",
+    "engine/faultlines/DIGMAP.md",
+    "engine/faultlines/FULL_2026-12-30.json",
+    "engine/test_bank_keys.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-08",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "Investor class auction allotments",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 5,
+   "name_examples": [
+    "round10/FRAME_R10.md",
+    "round10/PATHFINDER_A.md",
+    "round10/REDTEAM_R10.md",
+    "round10/holes/H3-04.json",
+    "round26/curiosity/C-A.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-09",
+   "theme": "FIN",
+   "tier": 1,
+   "name": "Quarterly Refunding (statement, borrowing estimates, TBAC charge and financing tables)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 38,
+   "name_examples": [
+    "claims.json",
+    "round1/debates/Db-us-strategy-reserves.json",
+    "round1/debates/Db-us-strategy-reserves.md",
+    "round1/debates/Dc-ai-debt.md",
+    "round1/lanes/L1-fed-treasury.md",
+    "round1/lanes/L2-law-regulation.md"
+   ],
+   "plan_files": [
+    "PLAN.md",
+    "engine/faultlines/FL_2026-12-30.json",
+    "engine/faultlines/FULL_2026-12-30.json",
+    "engine/faultlines/FULL_2026-12-30.md",
+    "engine/faultlines/SCAN_2026-12-30.md",
+    "engine/pilots/2026-12-25/CREATIVE_P1.json"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-10",
+   "theme": "FIN",
+   "tier": 1,
+   "name": "Daily Treasury Statement detail: customs duties and tax deposits",
+   "status": "record",
+   "record_links": 11,
+   "record_files": [
+    "claims.json",
+    "round26/lanes/R26B-forks.md",
+    "round28/lanes/R28A-plumbing.md",
+    "round35/lanes/R35B-treasury-plumbing.md",
+    "round35/records/INDEX.json",
+    "vault/prices/observations.csv"
+   ],
+   "name_files": 17,
+   "name_examples": [
+    "landscape/STORY_2026Q4_BIZ.md",
+    "landscape/STORY_2026Q4_GOV.md",
+    "landscape/STORY_2026Q4_RET.md",
+    "round1/lanes/L2-law-regulation.md",
+    "round1/lanes/L7-quant.md",
+    "round20/DRAFT_R20.md"
+   ],
+   "plan_files": [
+    "engine/faultlines/FULL_2026-12-30.json",
+    "engine/pilots/2026-12-25/CREATIVE_P1.json"
+   ],
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-11",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "Monthly Treasury Statement and CBO Monthly Budget Review",
+   "status": "record",
+   "record_links": 55,
+   "record_files": [
+    "claims.json",
+    "round1/debates/Db-us-strategy-reserves.json",
+    "round1/lanes/L1-fed-treasury.md",
+    "round1/lanes/L7-quant.md",
+    "round20/lanes/R20B-rates.md",
+    "round21/VERIFY_R21.md",
+    "round29/lanes/R29A-fence.md",
+    "round29/records/INDEX.json"
+   ],
+   "name_files": 46,
+   "name_examples": [
+    "claims.json",
+    "quarters.json",
+    "round1/RELOOP.md",
+    "round1/debates/Dc-ai-debt.md",
+    "round1/lanes/L1-fed-treasury.md",
+    "round1/lanes/L6-expert-transcripts.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-12",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "NY Fed Primary Dealer Statistics",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 3,
+   "name_examples": [
+    "claims.json",
+    "round1/debates/Db-us-strategy-reserves.md",
+    "round1/lanes/L1-fed-treasury.md"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-13",
+   "theme": "FIN",
+   "tier": 1,
+   "name": "OFR repo market data (DVP, GCF, tri-party) and the Short-term Funding Monitor",
+   "status": "record",
+   "record_links": 25,
+   "record_files": [
+    "round37/lanes/R37A-positioning.md",
+    "round37/records/INDEX.json",
+    "vault/data/readings.csv"
+   ],
+   "name_files": 20,
+   "name_examples": [
+    "claims.json",
+    "round10/PATHFINDER_A.md",
+    "round26/curiosity/C-A.md",
+    "round26/lanes/R26B-forks.md",
+    "round28/DEBATE_R28.md",
+    "round28/DRAFT_R28_FINAL.md"
+   ],
+   "plan_files": [
+    "PLAN.md",
+    "engine/PROPOSAL_2027-01-02_FORECAST.md",
+    "engine/faultlines/DIGMAP.md",
+    "engine/faultlines/FULL_2026-12-30.json",
+    "engine/faultlines/FULL_2026-12-30.md"
+   ],
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-14",
+   "theme": "FIN",
+   "tier": 1,
+   "name": "OFR Hedge Fund Monitor (Form PF aggregates)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 7,
+   "name_examples": [
+    "round10/FRAME_R10.md",
+    "round10/PATHFINDER_A.md",
+    "round10/holes/H3-01.json",
+    "round10/lanes/R10A-data-footprints.md",
+    "round37/lanes/R37A-positioning.md",
+    "round37/records/INDEX.json"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-15",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "OFR Money Market Fund Monitor (from N-MFP)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 1,
+   "name_examples": [
+    "round10/holes/H3-01.json"
+   ],
+   "plan_files": [
+    "engine/pilots/2026-12-25/CREATIVE_P1.json"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-16",
+   "theme": "FIN",
+   "tier": 1,
+   "name": "FINRA margin statistics (customer margin debt)",
+   "status": "record",
+   "record_links": 2,
+   "record_files": [
+    "claims.json",
+    "round9/lanes/R9B-how-money-moves.md"
+   ],
+   "name_files": 13,
+   "name_examples": [
+    "claims.json",
+    "round17/REDTEAM_R17.md",
+    "round9/DEBATE_R9.md",
+    "round9/DRAFT_R9.md",
+    "round9/DRAFT_R9b.md",
+    "round9/DRAFT_R9c.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-17",
+   "theme": "FIN",
+   "tier": 3,
+   "name": "FINRA short interest and Reg SHO short volume",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/MATHMAP_2006-2026.md",
+    "engine/mathmap/items.jsonl",
+    "engine/methods/M-108.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-18",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "SEC Form 13F holdings",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 11,
+   "name_examples": [
+    "claims.json",
+    "round10/FRAME_R10.md",
+    "round10/PATHFINDER_A.md",
+    "round10/holes/H1-03.json",
+    "round10/lanes/R10A-data-footprints.md",
+    "round26/lanes/R26B-forks.md"
+   ],
+   "plan_files": [
+    "PLAN.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-19",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "SEC Form 4 insider trades and 13D/13G stakes",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 1,
+   "name_examples": [
+    "round8/DEBATE_R8.md"
+   ],
+   "plan_files": [
+    "PLAN.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-20",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "FDIC Quarterly Banking Profile",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 7,
+   "name_examples": [
+    "round35/CREATIVE_R35.json",
+    "round35/blind/BLIND_R35_B.json",
+    "round36/r36_data.json",
+    "round36/records/INDEX.json",
+    "vault/curiosity.json",
+    "vault/leads.jsonl"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-21",
+   "theme": "FIN",
+   "tier": 3,
+   "name": "FFIEC Call Reports, bank by bank",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 1,
+   "name_examples": [
+    "round35/CREATIVE_R35.json"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-22",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "Federal Home Loan Bank advances",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 1,
+   "name_examples": [
+    "round35/CREATIVE_R35.json"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-23",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "Senior Credit Officer Opinion Survey (SCOOS)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 1,
+   "name_examples": [
+    "round37/records/INDEX.json"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-24",
+   "theme": "FIN",
+   "tier": 1,
+   "name": "NY Fed Household Debt and Credit Report",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 5,
+   "name_examples": [
+    "round12/lanes/R12A-history-data.md",
+    "round37/lanes/R37E-rules-calendars-households.md",
+    "round37/records/INDEX.json",
+    "vault/INDEX.md",
+    "vault/data/readings.csv"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-25",
+   "theme": "FIN",
+   "tier": 3,
+   "name": "Fed G.19 consumer credit",
+   "status": "record",
+   "record_links": 3,
+   "record_files": [
+    "claims.json",
+    "round12/lanes/R12B-law-access.md",
+    "round12/lanes/R12_LEDGER.md"
+   ],
+   "name_files": 2,
+   "name_examples": [
+    "round12/VERIFY_R12.md",
+    "round12/lanes/R12B-law-access.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-26",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "NY Fed Survey of Consumer Expectations",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-27",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "Life insurers' private credit and offshore reinsurance data",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 1,
+   "name_examples": [
+    "round35/CREATIVE_R35.json"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-28",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "Stablecoin reserve reports",
+   "status": "record",
+   "record_links": 1,
+   "record_files": [
+    "round1/lanes/L7-quant.md"
+   ],
+   "name_files": 76,
+   "name_examples": [
+    "claims.json",
+    "landscape/STORY_2026Q4_BIZ.md",
+    "landscape/STORY_2026Q4_GOV.md",
+    "landscape/archive/STORY_2026Q4_v2.md",
+    "round1/debates/Da-energy-money.md",
+    "round1/debates/Db-us-strategy-reserves.json"
+   ],
+   "plan_files": [
+    "PLAN.md",
+    "engine/PROPOSAL_2027-01-02_FORECAST.md",
+    "engine/faultlines/FL_2026-12-30.json",
+    "engine/faultlines/FULL_2026-12-30.json",
+    "engine/faultlines/FULL_2026-12-30.md",
+    "engine/faultlines/SCAN_2026-12-30.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-29",
+   "theme": "FIN",
+   "tier": 1,
+   "name": "Japan MOF weekly international transactions in securities",
+   "status": "record",
+   "record_links": 9,
+   "record_files": [
+    "round37/lanes/R37A-positioning.md",
+    "round37/records/INDEX.json",
+    "vault/data/readings.csv"
+   ],
+   "name_files": 7,
+   "name_examples": [
+    "claims.json",
+    "round1/lanes/L5-geo-reserves.md",
+    "round1/lanes/L6-expert-transcripts.md",
+    "round10/FRAME_R10.md",
+    "round35/CREATIVE_R35.json",
+    "round37/records/INDEX.json"
+   ],
+   "plan_files": [],
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-30",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "JGB auction results (20, 30 and 40 year)",
+   "status": "record",
+   "record_links": 32,
+   "record_files": [
+    "claims.json",
+    "round10/PATHFINDER_B.md",
+    "round10/holes/H2-01.json",
+    "round10/holes/H2-02.json",
+    "round20/lanes/R20B-rates.md",
+    "round35/blind/BLIND_R35_A.json",
+    "round35/blind/BLIND_R35_B.json",
+    "round35/blind/BLIND_R35_C.json"
+   ],
+   "name_files": 10,
+   "name_examples": [
+    "claims.json",
+    "round35/CREATIVE_R35.json",
+    "round35/VERIFY_R35.md",
+    "round35/blind/BLIND_R35_A.json",
+    "round35/blind/BLIND_R35_B.json",
+    "round35/blind/BLIND_R35_C.json"
+   ],
+   "plan_files": [
+    "engine/faultlines/FL_2026-12-30.json",
+    "engine/faultlines/FULL_2026-12-30.json"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-31",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "BoJ Tankan survey",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-32",
+   "theme": "FIN",
+   "tier": 3,
+   "name": "JPX trading by investor type",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 1,
+   "name_examples": [
+    "round35/CREATIVE_R35.json"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-33",
+   "theme": "FIN",
+   "tier": 3,
+   "name": "ECB TARGET balances",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 3,
+   "name_examples": [
+    "round3/decode/DCC-reset-cbdc.md",
+    "round4/lanes/R4D-money-destination.md",
+    "round5/lanes/R5E-memory-audit.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-34",
+   "theme": "FIN",
+   "tier": 1,
+   "name": "China SAFE bank FX settlement and the state banks' footprints",
+   "status": "record",
+   "record_links": 11,
+   "record_files": [
+    "claims.json",
+    "round31/lanes/R31C-leaks.md",
+    "round31/records/INDEX.json",
+    "round33/lanes/R33A-wealth-gold.md",
+    "round33/records/INDEX.json"
+   ],
+   "name_files": 1,
+   "name_examples": [
+    "round3/decode/WIF-whatif.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-35",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "China total social financing, new yuan loans, M1 and M2",
+   "status": "record",
+   "record_links": 9,
+   "record_files": [
+    "claims.json",
+    "round31/lanes/R31A-printers.md",
+    "round31/lanes/R31D-clubs.md",
+    "round31/records/INDEX.json",
+    "round5/lanes/R5B-dollar-access-asia.md"
+   ],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-36",
+   "theme": "FIN",
+   "tier": 3,
+   "name": "Stock Connect southbound and northbound flows",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 3,
+   "name_examples": [
+    "claims.json",
+    "round3/decode/WIF-whatif.md",
+    "round3/wif_group.json"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-37",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "BIS international banking and debt securities statistics",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 8,
+   "name_examples": [
+    "claims.json",
+    "round10/FRAME_R10.md",
+    "round10/holes/H1-02.json",
+    "round26/curiosity/C-A.md",
+    "round4/DEBATE_R4.md",
+    "round4/lanes/R4A-succession.md"
+   ],
+   "plan_files": [
+    "PLAN.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-38",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "BIS Triennial Survey of FX turnover",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 5,
+   "name_examples": [
+    "claims.json",
+    "round26/DEBATE_R26.md",
+    "round26/blind/RULE.md",
+    "round26/lanes/R26A-rule.md",
+    "round4/lanes/R4A-succession.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-39",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "COMEX and LBMA vault stocks, and EFP premiums",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 2,
+   "name_examples": [
+    "round1/debates/Db-us-strategy-reserves.json",
+    "vault/sources/SRC-034A.md"
+   ],
+   "plan_files": [
+    "PLAN.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-40",
+   "theme": "FIN",
+   "tier": 3,
+   "name": "Shanghai Gold Exchange withdrawals and premiums, SHFE stocks",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 2,
+   "name_examples": [
+    "claims.json",
+    "round2/lanes/R2E-rivals-intime.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FIN-41",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "Bank capital rule changes (eSLR, Basel III endgame, stress test results)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 11,
+   "name_examples": [
+    "claims.json",
+    "round1/debates/Db-us-strategy-reserves.json",
+    "round1/debates/Db-us-strategy-reserves.md",
+    "round1/debates/Dc-ai-debt.md",
+    "round1/lanes/L1-fed-treasury.md",
+    "round1/lanes/L2-law-regulation.md"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md",
+    "engine/faultlines/FL_2026-12-30.json",
+    "engine/faultlines/FULL_2026-12-30.json",
+    "engine/faultlines/FULL_2026-12-30.md",
+    "engine/faultlines/SCAN_2026-12-30.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "RET-01",
+   "theme": "RET",
+   "tier": 2,
+   "name": "Census advance retail sales and quarterly e-commerce",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 25,
+   "name_examples": [
+    "REPORT.md",
+    "claims.json",
+    "landscape/STORY_2026Q4_BIZ.md",
+    "landscape/STORY_2026Q4_GOV.md",
+    "landscape/STORY_2026Q4_RET.md",
+    "landscape/archive/STORY_2026Q4_v2.md"
+   ],
+   "plan_files": [
+    "PLAN.md",
+    "engine/MATHMAP_2006-2026.md",
+    "engine/PROPOSAL_2027-01-02_FORECAST.md",
+    "engine/mathmap/items.jsonl"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "RET-02",
+   "theme": "RET",
+   "tier": 2,
+   "name": "Chicago Fed Advance Retail Trade Summary (CARTS)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "RET-03",
+   "theme": "RET",
+   "tier": 2,
+   "name": "IRS filing season statistics",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 1,
+   "name_examples": [
+    "round1/lanes/L6-expert-transcripts.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "RET-04",
+   "theme": "RET",
+   "tier": 1,
+   "name": "Census Business Trends and Outlook Survey (BTOS)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 2,
+   "name_examples": [
+    "claims.json",
+    "round21/lanes/R21A-claims.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "RET-05",
+   "theme": "RET",
+   "tier": 1,
+   "name": "BLS import and export price indexes",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 39,
+   "name_examples": [
+    "claims.json",
+    "round18/COLDREAD_R18.md",
+    "round18/DEBATE_R18.md",
+    "round18/DRAFT_R18.md",
+    "round18/DRAFT_R18_final.md",
+    "round18/DRAFT_R18b.md"
+   ],
+   "plan_files": [
+    "PLAN.md",
+    "engine/test_bank_keys.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "RET-06",
+   "theme": "RET",
+   "tier": 2,
+   "name": "Bankruptcy filings (US Courts quarterly, Epiq monthly)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 1,
+   "name_examples": [
+    "round8/FRAME_R8.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "RET-07",
+   "theme": "RET",
+   "tier": 2,
+   "name": "SNAP participation and benefit data",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 8,
+   "name_examples": [
+    "claims.json",
+    "round1/debates/Dc-ai-debt.md",
+    "round1/debates/Dd-tiers-credit-food.md",
+    "round1/lanes/L4-labor-ai-uhi.md",
+    "round5/DEBATE_R5.md",
+    "round5/lanes/R5D-households-spread.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "RET-08",
+   "theme": "RET",
+   "tier": 2,
+   "name": "Federal student aid portfolio and collections",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 21,
+   "name_examples": [
+    "claims.json",
+    "round1/lanes/L4-labor-ai-uhi.md",
+    "round12/DEBATE_R12.md",
+    "round12/DRAFT_R12.md",
+    "round12/DRAFT_R12_final.md",
+    "round12/DRAFT_R12b.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "RET-09",
+   "theme": "RET",
+   "tier": 3,
+   "name": "Consumer surveys (University of Michigan, NFIB, Conference Board)",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "HEA-01",
+   "theme": "HEA",
+   "tier": 1,
+   "name": "Medicare Advantage Advance Notice and Rate Announcement",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 4,
+   "name_examples": [
+    "round0/calibration.md",
+    "round35/CREATIVE_R35.json",
+    "round8/lanes/R8B-flywheel-baskets.md",
+    "vault/sources/SRC-006A.md"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "HEA-02",
+   "theme": "HEA",
+   "tier": 1,
+   "name": "Medicare drug price negotiation (selected drugs and negotiated prices)",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "HEA-03",
+   "theme": "HEA",
+   "tier": 1,
+   "name": "Pharma tariff and pricing deals (Section 232 pharma, most-favoured-nation deals, TrumpRx)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 2,
+   "name_examples": [
+    "round24/lanes/R24A-world.md",
+    "vault/sources/SRC-007D.md"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "HEA-04",
+   "theme": "HEA",
+   "tier": 2,
+   "name": "Medicare Trustees Report",
+   "status": "record",
+   "record_links": 3,
+   "record_files": [
+    "claims.json",
+    "round21/REDTEAM_R21.md",
+    "round21/lanes/R21B-panel.md"
+   ],
+   "name_files": 7,
+   "name_examples": [
+    "claims.json",
+    "landscape/STORY_2026Q4_GOV.md",
+    "round21/DEBATE_R21.md",
+    "round21/DRAFT_R21.md",
+    "round21/lanes/R21B-panel.md",
+    "round21/r21_build_draft.py"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "HEA-05",
+   "theme": "HEA",
+   "tier": 2,
+   "name": "ACA marketplace enrollment and effectuated enrollment",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 1,
+   "name_examples": [
+    "round0/calibration.md"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "HEA-06",
+   "theme": "HEA",
+   "tier": 2,
+   "name": "Medicaid and CHIP enrollment",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "HEA-07",
+   "theme": "HEA",
+   "tier": 2,
+   "name": "FDA decisions: approvals, complete response letters, advisory committees, PDUFA dates",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 1,
+   "name_examples": [
+    "vault/sources/SRC-021B.md"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "HEA-08",
+   "theme": "HEA",
+   "tier": 2,
+   "name": "FDA drug shortages database",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "HEA-09",
+   "theme": "HEA",
+   "tier": 2,
+   "name": "CDC wastewater, FluView and measles counts",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "HEA-10",
+   "theme": "HEA",
+   "tier": 3,
+   "name": "CMS National Health Expenditure accounts",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "HEA-11",
+   "theme": "HEA",
+   "tier": 3,
+   "name": "NIH RePORTER grants and ClinicalTrials.gov",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 21,
+   "name_examples": [
+    "claims.json",
+    "round1/lanes/L1-fed-treasury.md",
+    "round10/BASE_RATES_CHECK.md",
+    "round16/DRAFT_R16.md",
+    "round16/DRAFT_R16_final.md",
+    "round16/DRAFT_R16b.md"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "CRE-01",
+   "theme": "CRE",
+   "tier": 2,
+   "name": "Census construction spending (C30)",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "CRE-02",
+   "theme": "CRE",
+   "tier": 2,
+   "name": "Commercial property loan stress (CMBS delinquency, bank office loans)",
+   "status": "record",
+   "record_links": 3,
+   "record_files": [
+    "vault/blocked.jsonl",
+    "vault/sources/SRC-033A.md"
+   ],
+   "name_files": 23,
+   "name_examples": [
+    "claims.json",
+    "quarters.json",
+    "round35/CREATIVE_BRIEF_R35.md",
+    "round35/CREATIVE_R35.json",
+    "round35/QUESTIONS_R35.md",
+    "round35/blind/BLIND_BRIEF_R35_A.md"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md",
+    "engine/faultlines/DIGMAP.json",
+    "engine/faultlines/DIGMAP.md",
+    "engine/faultlines/FULL_2026-12-30.json",
+    "engine/faultlines/FULL_2026-12-30.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "CRE-03",
+   "theme": "CRE",
+   "tier": 1,
+   "name": "China 70-city home prices, property investment and sales",
+   "status": "record",
+   "record_links": 62,
+   "record_files": [
+    "claims.json",
+    "round21/lanes/R21A-claims.md",
+    "round32/lanes/R32A-surplus.md",
+    "round32/lanes/R32B-home.md",
+    "round32/lanes/R32D-machines.md",
+    "round32/records/INDEX.json",
+    "round35/CREATIVE_R35.json",
+    "round35/blind/BLIND_R35_A.json"
+   ],
+   "name_files": 21,
+   "name_examples": [
+    "claims.json",
+    "landscape/archive/STORY_2026Q4_v2.md",
+    "quarters.json",
+    "round32/lanes/R32B-home.md",
+    "round35/BRIEF_R35.md",
+    "round35/CREATIVE_BRIEF_R35.md"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md",
+    "engine/faultlines/DIGMAP.json",
+    "engine/faultlines/DIGMAP.md",
+    "engine/faultlines/FL_2026-12-30.json",
+    "engine/faultlines/FULL_2026-12-30.json",
+    "engine/faultlines/FULL_2026-12-30.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "CRE-04",
+   "theme": "CRE",
+   "tier": 3,
+   "name": "Housing vacancies and homeownership (HVS)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "CRE-05",
+   "theme": "CRE",
+   "tier": 3,
+   "name": "Architecture Billings Index and Dodge Momentum Index",
+   "status": "record",
+   "record_links": 2,
+   "record_files": [
+    "claims.json",
+    "round35/lanes/R35A-private-credit.md"
+   ],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "ENE-01",
+   "theme": "ENE",
+   "tier": 2,
+   "name": "EIA weekly natural gas storage report",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "ENE-02",
+   "theme": "ENE",
+   "tier": 1,
+   "name": "EIA-930 hourly electric grid monitor",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 6,
+   "name_examples": [
+    "round37/REDTEAM_R37.md",
+    "round37/VERIFY_R37.md",
+    "round37/lanes/R37C-chokepoints-energy.md",
+    "round37/records/INDEX.json",
+    "round37/sweep_computed.json",
+    "vault/data/readings.csv"
+   ],
+   "plan_files": [],
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "ENE-03",
+   "theme": "ENE",
+   "tier": 2,
+   "name": "EIA-860M monthly generator inventory",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "ENE-04",
+   "theme": "ENE",
+   "tier": 1,
+   "name": "PJM capacity auction results and grid operators' large-load queues",
+   "status": "record",
+   "record_links": 3,
+   "record_files": [
+    "claims.json",
+    "round20/lanes/R20C-energy.md",
+    "round29/lanes/R29C-plans.md"
+   ],
+   "name_files": 30,
+   "name_examples": [
+    "claims.json",
+    "landscape/STORY_2026Q4_BIZ.md",
+    "round1/RELOOP.md",
+    "round1/debates/Da-energy-money.md",
+    "round1/debates/Dc-ai-debt.md",
+    "round1/debates/Dd-tiers-credit-food.md"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "ENE-05",
+   "theme": "ENE",
+   "tier": 2,
+   "name": "FERC dockets (large-load interconnection, pipelines, LNG)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 4,
+   "name_examples": [
+    "round1/debates/Da-energy-money.md",
+    "round1/lanes/L3-energy-money.md",
+    "round29/QUESTIONS_R29.md",
+    "round29/r29_data.json"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "ENE-06",
+   "theme": "ENE",
+   "tier": 2,
+   "name": "NERC winter and summer reliability assessments",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "ENE-07",
+   "theme": "ENE",
+   "tier": 2,
+   "name": "Strategic Petroleum Reserve levels and sale or refill notices",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 24,
+   "name_examples": [
+    "claims.json",
+    "landscape/STORY_2026Q4_BIZ.md",
+    "landscape/STORY_2026Q4_GOV.md",
+    "round1/lanes/L2-law-regulation.md",
+    "round2/lanes/R2D-founders-goods-logistics.md",
+    "round20/DRAFT_NOTES.md"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "ENE-08",
+   "theme": "ENE",
+   "tier": 1,
+   "name": "OPEC Monthly Oil Market Report (secondary-source output)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 45,
+   "name_examples": [
+    "claims.json",
+    "round0/calibration.md",
+    "round1/lanes/L3-energy-money.md",
+    "round1/lanes/L4-labor-ai-uhi.md",
+    "round10/PATHFINDER_B.md",
+    "round10/holes/H1-03.json"
+   ],
+   "plan_files": [
+    "PLAN.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "ENE-09",
+   "theme": "ENE",
+   "tier": 2,
+   "name": "IEA Oil Market Report and Gas Market Report",
+   "status": "record",
+   "record_links": 7,
+   "record_files": [
+    "vault/beliefs.json",
+    "vault/blocked.jsonl",
+    "vault/prices/observations.csv",
+    "vault/sources/SRC-030A.md",
+    "vault/sources/SRC-033A.md"
+   ],
+   "name_files": 17,
+   "name_examples": [
+    "claims.json",
+    "quarters.json",
+    "round20/DEBATE_R20.md",
+    "round20/REDTEAM_R20.md",
+    "round20/lanes/R20C-energy.md",
+    "round20/prereg.json"
+   ],
+   "plan_files": [
+    "PLAN.md",
+    "engine/PROPOSAL_2027-01-02_FORECAST.md",
+    "engine/pilots/2026-12-25/CREATIVE_BRIEF.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "ENE-10",
+   "theme": "ENE",
+   "tier": 2,
+   "name": "JODI oil and gas world databases",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "ENE-11",
+   "theme": "ENE",
+   "tier": 1,
+   "name": "Russian budget oil and gas revenue, Urals tax price, National Wealth Fund",
+   "status": "record",
+   "record_links": 13,
+   "record_files": [
+    "claims.json",
+    "round33/lanes/R33C-hidden.md",
+    "round33/records/INDEX.json",
+    "vault/beliefs.json",
+    "vault/curiosity.json"
+   ],
+   "name_files": 14,
+   "name_examples": [
+    "claims.json",
+    "landscape/STORY_2026Q4_BIZ.md",
+    "landscape/STORY_2026Q4_GOV.md",
+    "landscape/archive/STORY_2026Q4_v2.md",
+    "quarters.json",
+    "round10/PATHFINDER_B.md"
+   ],
+   "plan_files": [
+    "engine/AI_BRIEF.md",
+    "engine/pilots/2026-12-25/BLIND_BRIEF.md",
+    "engine/pilots/2026-12-25/BLIND_P1.json",
+    "engine/pilots/2026-12-25/CREATIVE_BRIEF.md",
+    "engine/pilots/2026-12-25/CREATIVE_P1.json"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "ENE-12",
+   "theme": "ENE",
+   "tier": 2,
+   "name": "EU gas storage (GIE AGSI+) and pipeline flows (ENTSOG)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "ENE-13",
+   "theme": "ENE",
+   "tier": 2,
+   "name": "China energy output and crude imports (NBS and customs)",
+   "status": "record",
+   "record_links": 75,
+   "record_files": [
+    "claims.json",
+    "round21/lanes/R21A-claims.md",
+    "round27/lanes/R27A-money.md",
+    "round32/lanes/R32A-surplus.md",
+    "round32/lanes/R32B-home.md",
+    "round32/lanes/R32D-machines.md",
+    "round32/records/INDEX.json",
+    "round35/CREATIVE_R35.json"
+   ],
+   "name_files": 28,
+   "name_examples": [
+    "REPORT.md",
+    "claims.json",
+    "landscape/STORY_2026Q4_GOV.md",
+    "landscape/archive/STORY_2026Q4_v2.md",
+    "quarters.json",
+    "round10/COLDREAD_R10.md"
+   ],
+   "plan_files": [
+    "PLAN.md",
+    "engine/PROPOSAL_2027-01-02_FORECAST.md",
+    "engine/faultlines/FULL_2026-12-30.json",
+    "engine/pilots/2026-12-25/BLIND_P1.json",
+    "engine/pilots/2026-12-25/CREATIVE_P1.json"
+   ],
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "ENE-14",
+   "theme": "ENE",
+   "tier": 2,
+   "name": "India oil imports by origin (PPAC, commerce ministry)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 1,
+   "name_examples": [
+    "round1/lanes/L5-geo-reserves.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "ENE-15",
+   "theme": "ENE",
+   "tier": 3,
+   "name": "Nuclear and uranium (NRC dockets, DOE reactor programme, uranium reports)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 8,
+   "name_examples": [
+    "claims.json",
+    "round20/lanes/R20A-scores.md",
+    "round37/lanes/R37B-footprints.md",
+    "round37/lanes/R37E-rules-calendars-households.md",
+    "round5/lanes/R5D-households-spread.md",
+    "vault/INDEX.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "ENE-16",
+   "theme": "ENE",
+   "tier": 3,
+   "name": "Rig counts",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "CAR-01",
+   "theme": "CAR",
+   "tier": 2,
+   "name": "Light vehicle sales (SAAR)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 8,
+   "name_examples": [
+    "claims.json",
+    "round1/debates/Da-energy-money.md",
+    "round1/debates/Dc-ai-debt.md",
+    "round1/lanes/L7-quant.md",
+    "round20/lanes/R20A-scores.md",
+    "round21/lanes/R21A-claims.md"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "CAR-02",
+   "theme": "CAR",
+   "tier": 2,
+   "name": "Subprime auto loan stress",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "CAR-03",
+   "theme": "CAR",
+   "tier": 2,
+   "name": "NHTSA recalls, automated vehicle rules and crash reports",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "CAR-04",
+   "theme": "CAR",
+   "tier": 2,
+   "name": "China car sales and exports (CPCA, CAAM)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 1,
+   "name_examples": [
+    "round32/REQS_R32.md"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "CAR-05",
+   "theme": "CAR",
+   "tier": 1,
+   "name": "China rare earth and magnet exports by country",
+   "status": "record",
+   "record_links": 13,
+   "record_files": [
+    "round27/lanes/R27A-money.md",
+    "vault/blocked.jsonl",
+    "vault/prices/observations.csv",
+    "vault/sources/SRC-009.md",
+    "vault/sources/SRC-030A.md",
+    "vault/sources/SRC-033A.md"
+   ],
+   "name_files": 17,
+   "name_examples": [
+    "claims.json",
+    "landscape/STORY_2026Q4_GOV.md",
+    "round2/BRIEF_R2.md",
+    "round2/DEBATE_R2.md",
+    "round2/lanes/R2E-rivals-intime.md",
+    "round2/r2_data.json"
+   ],
+   "plan_files": [
+    "engine/pilots/2026-12-25/BLIND_P1.json"
+   ],
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "CAR-06",
+   "theme": "CAR",
+   "tier": 3,
+   "name": "EU car registrations (ACEA)",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "CAR-07",
+   "theme": "CAR",
+   "tier": 2,
+   "name": "Vehicle emissions and fuel economy rules (EPA, DOT)",
+   "status": "record",
+   "record_links": 31,
+   "record_files": [
+    "claims.json",
+    "round1/lanes/L1-fed-treasury.md",
+    "round10/PATHFINDER_B.md",
+    "round10/holes/H4-04.json",
+    "round20/lanes/R20B-rates.md",
+    "round29/lanes/R29C-plans.md",
+    "round30/lanes/R30B-cryptolaw.md",
+    "round30/records/INDEX.json"
+   ],
+   "name_files": 2,
+   "name_examples": [
+    "claims.json",
+    "round3/lanes/R3C-hardware-geopolitics.md"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md",
+    "engine/faultlines/FL_2026-12-30.json",
+    "engine/faultlines/FULL_2026-12-30.json"
+   ],
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "ITA-01",
+   "theme": "ITA",
+   "tier": 1,
+   "name": "Taiwan monthly revenue filings (TSMC, Hon Hai, Quanta, Wistron, Wiwynn)",
+   "status": "record",
+   "record_links": 3,
+   "record_files": [
+    "round37/records/INDEX.json",
+    "vault/blocked.jsonl"
+   ],
+   "name_files": 5,
+   "name_examples": [
+    "round37/VERIFY_R37.md",
+    "round37/records/INDEX.json",
+    "vault/INDEX.md",
+    "vault/blocked.jsonl",
+    "vault/decisions.jsonl"
+   ],
+   "plan_files": [],
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "ITA-02",
+   "theme": "ITA",
+   "tier": 1,
+   "name": "Korea first 10 and 20 day exports (chips)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 2,
+   "name_examples": [
+    "round37/lanes/R37D-ai-chips.md",
+    "vault/data/readings.csv"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "ITA-03",
+   "theme": "ITA",
+   "tier": 1,
+   "name": "Taiwan exports and export orders",
+   "status": "record",
+   "record_links": 3,
+   "record_files": [
+    "round37/lanes/R37D-ai-chips.md",
+    "round37/records/INDEX.json",
+    "vault/data/readings.csv"
+   ],
+   "name_files": 9,
+   "name_examples": [
+    "round23/DEBATE_R23.md",
+    "round23/DRAFT_R23.md",
+    "round23/r23_build_draft.py",
+    "round23/r23_data.json",
+    "round37/VERIFY_R37.md",
+    "round37/lanes/R37D-ai-chips.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "ITA-04",
+   "theme": "ITA",
+   "tier": 2,
+   "name": "Chip industry counts (WSTS, SIA, SEMI, SEAJ)",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "ITA-05",
+   "theme": "ITA",
+   "tier": 1,
+   "name": "US trade by product code (HS 8471, 8473, 8542)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "ITA-06",
+   "theme": "ITA",
+   "tier": 1,
+   "name": "US chip export controls (Entity List, licence policy for AI chips)",
+   "status": "record",
+   "record_links": 31,
+   "record_files": [
+    "claims.json",
+    "round1/lanes/L1-fed-treasury.md",
+    "round10/PATHFINDER_B.md",
+    "round10/holes/H4-04.json",
+    "round20/lanes/R20B-rates.md",
+    "round29/lanes/R29C-plans.md",
+    "round30/lanes/R30B-cryptolaw.md",
+    "round30/records/INDEX.json"
+   ],
+   "name_files": 59,
+   "name_examples": [
+    "claims.json",
+    "landscape/STORY_2026Q4_BIZ.md",
+    "landscape/STORY_2026Q4_GOV.md",
+    "landscape/STORY_2026Q4_RET.md",
+    "landscape/archive/STORY_2026Q4_v2.md",
+    "round11/BASE_R11.md"
+   ],
+   "plan_files": [
+    "PLAN.md",
+    "engine/PROPOSAL_2027-01-02_FORECAST.md",
+    "engine/faultlines/FL_2026-12-30.json",
+    "engine/faultlines/FULL_2026-12-30.json"
+   ],
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "ITA-07",
+   "theme": "ITA",
+   "tier": 1,
+   "name": "China's counter-moves (MOFCOM export controls, unreliable entity list, SAMR probes)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 47,
+   "name_examples": [
+    "claims.json",
+    "quarters.json",
+    "round2/DEBATE_R2.md",
+    "round2/lanes/R2E-rivals-intime.md",
+    "round2/r2_data.json",
+    "round20/DEBATE_R20.md"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md",
+    "engine/pilots/2026-12-25/BLIND_BRIEF.md",
+    "engine/pilots/2026-12-25/BLIND_P1.json"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "ITA-08",
+   "theme": "ITA",
+   "tier": 1,
+   "name": "Big tech capital spending in quarterly filings",
+   "status": "record",
+   "record_links": 100,
+   "record_files": [
+    "claims.json",
+    "round2/DEBATE_R2.md",
+    "round2/lanes/R2D-founders-goods-logistics.md",
+    "round20/VERIFY_R20.md",
+    "round21/lanes/R21B-panel.md",
+    "round25/FINAL_R25.md",
+    "round25/REDTEAM_R25.md",
+    "round25/VERIFY_R25.md"
+   ],
+   "name_files": 35,
+   "name_examples": [
+    "claims.json",
+    "round1/debates/Da-energy-money.md",
+    "round1/debates/Dc-ai-debt.md",
+    "round1/debates/Dd-tiers-credit-food.md",
+    "round1/lanes/L1-fed-treasury.md",
+    "round1/lanes/L3-energy-money.md"
+   ],
+   "plan_files": [
+    "PLAN.md",
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "ITA-09",
+   "theme": "ITA",
+   "tier": 2,
+   "name": "CHIPS Act awards and US government stakes in chip firms",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 5,
+   "name_examples": [
+    "round1/debates/Dd-tiers-credit-food.md",
+    "round1/lanes/L2-law-regulation.md",
+    "round3/decode/DCA-trump.md",
+    "round3/lanes/R3B-supply-tax-uhi.md",
+    "vault/sources/SRC-007A.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "ITA-10",
+   "theme": "ITA",
+   "tier": 2,
+   "name": "AI rules (EU AI Act dates, US state laws, federal preemption)",
+   "status": "record",
+   "record_links": 7,
+   "record_files": [
+    "claims.json",
+    "round18/lanes/R18A-data.md",
+    "vault/blocked.jsonl",
+    "vault/sources/SRC-030A.md"
+   ],
+   "name_files": 5,
+   "name_examples": [
+    "claims.json",
+    "round1/lanes/L2-law-regulation.md",
+    "round3/lanes/R3B-supply-tax-uhi.md",
+    "round4/lanes/R4B-europe-fork.md",
+    "vault/sources/SRC-007A.md"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "TEL-01",
+   "theme": "TEL",
+   "tier": 2,
+   "name": "FCC spectrum auctions (AWS-3, upper C-band)",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "TEL-02",
+   "theme": "TEL",
+   "tier": 2,
+   "name": "FCC Covered List and equipment bans",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "TEL-03",
+   "theme": "TEL",
+   "tier": 2,
+   "name": "Undersea cable licences and cable damage incidents",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "TEL-04",
+   "theme": "TEL",
+   "tier": 3,
+   "name": "Broadband and satellite (NTIA BEAD, FCC and ITU satellite filings)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 7,
+   "name_examples": [
+    "claims.json",
+    "round1/lanes/L3-energy-money.md",
+    "round17/lanes/R17B-present.md",
+    "round36/VERIFY_R36.md",
+    "round36/lanes/R36C-power-energy-machines.md",
+    "vault/sources/SRC-021B.md"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "LOG-01",
+   "theme": "LOG",
+   "tier": 1,
+   "name": "IMF PortWatch (port calls and chokepoint transits)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 2,
+   "name_examples": [
+    "round26/DEBATE_R26.md",
+    "round26/lanes/R26B-forks.md"
+   ],
+   "plan_files": [],
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "LOG-02",
+   "theme": "LOG",
+   "tier": 2,
+   "name": "Panama Canal transits and draft limits, Suez Canal revenue",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "LOG-03",
+   "theme": "LOG",
+   "tier": 1,
+   "name": "Maritime security advisories (UKMTO, JMIC, MARAD)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 16,
+   "name_examples": [
+    "claims.json",
+    "round10/DEBATE_R10.md",
+    "round24/DEBATE_R24.md",
+    "round24/DRAFT_R24.md",
+    "round24/DRAFT_R24_FINAL.md",
+    "round24/REDTEAM_R24.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "LOG-04",
+   "theme": "LOG",
+   "tier": 2,
+   "name": "Port of Los Angeles and Long Beach container counts",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 1,
+   "name_examples": [
+    "round2/lanes/R2D-founders-goods-logistics.md"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "LOG-05",
+   "theme": "LOG",
+   "tier": 2,
+   "name": "US ship fees and port rules (Section 301 on China-linked ships)",
+   "status": "record",
+   "record_links": 7,
+   "record_files": [
+    "claims.json",
+    "round23/VERIFY_R23.md",
+    "round23/lanes/R23B-trade.md",
+    "round4/lanes/R4C-xthread.md"
+   ],
+   "name_files": 10,
+   "name_examples": [
+    "claims.json",
+    "round20/lanes/R20B-rates.md",
+    "round23/DEBATE_R23.md",
+    "round23/DRAFT_R23.md",
+    "round23/VERIFY_R23.md",
+    "round23/lanes/R23B-trade.md"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md",
+    "engine/pilots/2026-12-25/BLIND_P1.json"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "LOG-06",
+   "theme": "LOG",
+   "tier": 2,
+   "name": "CBP trade statistics and de minimis parcels",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 5,
+   "name_examples": [
+    "round10/holes/H4-04.json",
+    "round23/DEBATE_R23.md",
+    "round23/DRAFT_R23.md",
+    "round23/lanes/R23B-trade.md",
+    "round23/r23_build_draft.py"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "LOG-07",
+   "theme": "LOG",
+   "tier": 3,
+   "name": "Freight indexes (Drewry WCI, SCFI, Baltic Dry) and rail traffic",
+   "status": "record",
+   "record_links": 2,
+   "record_files": [
+    "claims.json",
+    "round2/lanes/R2D-founders-goods-logistics.md"
+   ],
+   "name_files": 4,
+   "name_examples": [
+    "claims.json",
+    "round2/DEBATE_R2.md",
+    "round2/lanes/R2D-founders-goods-logistics.md",
+    "round2/r2_data.json"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "LOG-08",
+   "theme": "LOG",
+   "tier": 3,
+   "name": "USDA Grain Transportation Report and river locks",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "TRV-01",
+   "theme": "TRV",
+   "tier": 2,
+   "name": "TSA checkpoint travel numbers",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "TRV-02",
+   "theme": "TRV",
+   "tier": 1,
+   "name": "International arrivals to the US (NTTO I-94) and Canadian return trips",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "TRV-03",
+   "theme": "TRV",
+   "tier": 2,
+   "name": "Asian visitor arrivals (JNTO, China holiday trips, Thailand, Malaysia)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 2,
+   "name_examples": [
+    "claims.json",
+    "round29/lanes/R29A-fence.md"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "TRV-04",
+   "theme": "TRV",
+   "tier": 2,
+   "name": "Visa rules and counts (travel bans, visa fees, H-1B fee)",
+   "status": "record",
+   "record_links": 7,
+   "record_files": [
+    "round37/lanes/R37B-footprints.md",
+    "round37/records/INDEX.json",
+    "vault/data/readings.csv"
+   ],
+   "name_files": 1,
+   "name_examples": [
+    "round4/lanes/R4D-money-destination.md"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "TRV-05",
+   "theme": "TRV",
+   "tier": 3,
+   "name": "UN Tourism barometer and hotel data",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FOO-01",
+   "theme": "FOO",
+   "tier": 1,
+   "name": "WASDE (world supply and demand estimates)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 4,
+   "name_examples": [
+    "round37/VERIFY_R37.md",
+    "round37/lanes/R37E-rules-calendars-households.md",
+    "round37/records/INDEX.json",
+    "vault/data/readings.csv"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FOO-02",
+   "theme": "FOO",
+   "tier": 1,
+   "name": "USDA export sales and daily flash sales",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 3,
+   "name_examples": [
+    "claims.json",
+    "round23/lanes/R23B-trade.md",
+    "round24/lanes/R24B-money.md"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FOO-03",
+   "theme": "FOO",
+   "tier": 2,
+   "name": "NASS crop and livestock reports (Crop Progress, Acreage, Grain Stocks, Cattle on Feed, Hogs and Pigs)",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FOO-04",
+   "theme": "FOO",
+   "tier": 2,
+   "name": "USDA Food Price Outlook",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FOO-05",
+   "theme": "FOO",
+   "tier": 2,
+   "name": "FAO Food Price Index and AMIS Market Monitor",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FOO-06",
+   "theme": "FOO",
+   "tier": 2,
+   "name": "Animal disease (bird flu, New World screwworm)",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FOO-07",
+   "theme": "FOO",
+   "tier": 2,
+   "name": "Weather risk (NOAA ENSO outlook, Drought Monitor)",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FOO-08",
+   "theme": "FOO",
+   "tier": 2,
+   "name": "China's food balance and import sources (CASDE, customs, CONAB Brazil)",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FOO-09",
+   "theme": "FOO",
+   "tier": 3,
+   "name": "World Bank commodity prices (Pink Sheet), fertiliser",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 1,
+   "name_examples": [
+    "round14/lanes/R14A-data.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "FOO-10",
+   "theme": "FOO",
+   "tier": 3,
+   "name": "Famine and food crisis warnings (FEWS NET, IPC)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 31,
+   "name_examples": [
+    "claims.json",
+    "round12/DEBATE_R12.md",
+    "round12/DRAFT_R12.md",
+    "round12/DRAFT_R12_final.md",
+    "round12/DRAFT_R12b.md",
+    "round12/DRAFT_R12c.md"
+   ],
+   "plan_files": [
+    "PLAN.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "MFG-01",
+   "theme": "MFG",
+   "tier": 2,
+   "name": "Industrial production and capacity use (G.17)",
+   "status": "record",
+   "record_links": 2,
+   "record_files": [
+    "claims.json",
+    "round3/lanes/R3B-supply-tax-uhi.md"
+   ],
+   "name_files": 11,
+   "name_examples": [
+    "claims.json",
+    "round11/lanes/R11A-history-data.md",
+    "round18/lanes/R18A-data.md",
+    "round3/DEBATE_R3.md",
+    "round3/lanes/R3B-supply-tax-uhi.md",
+    "round3/r3_data.json"
+   ],
+   "plan_files": [
+    "engine/MATHMAP_2006-2026.md",
+    "engine/PROPOSAL_2027-01-02_FORECAST.md",
+    "engine/mathmap/items.jsonl",
+    "engine/methods/M-283.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "MFG-02",
+   "theme": "MFG",
+   "tier": 2,
+   "name": "Factory orders and core capital goods orders (M3, durable goods)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 8,
+   "name_examples": [
+    "claims.json",
+    "landscape/STORY_2026Q4_BIZ.md",
+    "landscape/STORY_2026Q4_GOV.md",
+    "landscape/STORY_2026Q4_RET.md",
+    "landscape/archive/STORY_2026Q4_v2.md",
+    "round29/QUESTIONS_R29.md"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "MFG-03",
+   "theme": "MFG",
+   "tier": 2,
+   "name": "Quarterly Financial Report (profits by industry)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "MFG-04",
+   "theme": "MFG",
+   "tier": 2,
+   "name": "Regional Fed factory surveys (New York, Philadelphia, Richmond, Kansas City, Dallas)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 10,
+   "name_examples": [
+    "claims.json",
+    "round1/lanes/L2-law-regulation.md",
+    "round14/lanes/R14B-governance.md",
+    "round17/VERIFY_R17.md",
+    "round17/lanes/R17A-history.md",
+    "round3/lanes/R3A-dollar-plumbing.md"
+   ],
+   "plan_files": [
+    "engine/CASE_2008.md",
+    "engine/MATHMAP_2006-2026.md",
+    "engine/mathmap/items.jsonl",
+    "engine/mathmap/records/INDEX.json",
+    "engine/methods/M-066.md",
+    "engine/methods/M-108.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "MFG-05",
+   "theme": "MFG",
+   "tier": 1,
+   "name": "USGS Mineral Commodity Summaries and the critical minerals list",
+   "status": "record",
+   "record_links": 7,
+   "record_files": [
+    "claims.json",
+    "round3/decode/DCD-seigniorage-gold.md",
+    "round36/lanes/R36C-power-energy-machines.md",
+    "round36/records/INDEX.json"
+   ],
+   "name_files": 10,
+   "name_examples": [
+    "claims.json",
+    "round3/decode/DCD-seigniorage-gold.md",
+    "round36/QUESTIONS_R36.md",
+    "round36/REDTEAM_R36.md",
+    "round36/VERIFY_R36.md",
+    "round36/lanes/R36C-power-energy-machines.md"
+   ],
+   "plan_files": [
+    "PLAN.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "MFG-06",
+   "theme": "MFG",
+   "tier": 1,
+   "name": "Section 232 investigations and tariff proclamations",
+   "status": "record",
+   "record_links": 31,
+   "record_files": [
+    "claims.json",
+    "round1/lanes/L1-fed-treasury.md",
+    "round10/PATHFINDER_B.md",
+    "round10/holes/H4-04.json",
+    "round20/lanes/R20B-rates.md",
+    "round29/lanes/R29C-plans.md",
+    "round30/lanes/R30B-cryptolaw.md",
+    "round30/records/INDEX.json"
+   ],
+   "name_files": 17,
+   "name_examples": [
+    "claims.json",
+    "round23/DEBATE_R23.md",
+    "round23/DESK_EDITS_FINAL.md",
+    "round23/DRAFT_R23.md",
+    "round23/REDTEAM_R23.md",
+    "round23/VERIFY_R23.md"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md",
+    "engine/faultlines/FL_2026-12-30.json",
+    "engine/faultlines/FULL_2026-12-30.json"
+   ],
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "MFG-07",
+   "theme": "MFG",
+   "tier": 1,
+   "name": "US government equity stakes and state deals (golden share, Office of Strategic Capital, Defense Production Act)",
+   "status": "record",
+   "record_links": 5,
+   "record_files": [
+    "claims.json",
+    "round10/BASE_RATES_CHECK.md",
+    "round21/REDTEAM_R21.md",
+    "round3/lanes/R3B-supply-tax-uhi.md"
+   ],
+   "name_files": 13,
+   "name_examples": [
+    "claims.json",
+    "round1/lanes/L2-law-regulation.md",
+    "round1/lanes/L4-labor-ai-uhi.md",
+    "round2/lanes/R2B-uhi-collateral-world.md",
+    "round2/lanes/R2C-entry-route.md",
+    "round2/lanes/R2E-rivals-intime.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "MFG-08",
+   "theme": "MFG",
+   "tier": 1,
+   "name": "DSCA arms sale notifications",
+   "status": "record",
+   "record_links": 1,
+   "record_files": [
+    "round37/records/INDEX.json"
+   ],
+   "name_files": 9,
+   "name_examples": [
+    "round10/BASE_RATES_CHECK.md",
+    "round10/EXAM_T9.md",
+    "round10/holes/H1-04.json",
+    "round10/holes/H4-01.json",
+    "round10/holes/H4-02.json",
+    "round10/holes/H4-03.json"
+   ],
+   "plan_files": [
+    "PLAN.md",
+    "engine/BASE_RATES.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "MFG-09",
+   "theme": "MFG",
+   "tier": 1,
+   "name": "Defense contract announcements and federal spending (USAspending)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 6,
+   "name_examples": [
+    "claims.json",
+    "round21/DEBATE_R21.md",
+    "round21/REDTEAM_R21.md",
+    "round21/lanes/R21B-panel.md",
+    "round21/r21_data.json",
+    "vault/sources/SRC-006A.md"
+   ],
+   "plan_files": [
+    "PLAN.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "MFG-10",
+   "theme": "MFG",
+   "tier": 2,
+   "name": "Military spending and arms transfers (SIPRI, NATO)",
+   "status": "record",
+   "record_links": 5,
+   "record_files": [
+    "claims.json",
+    "round21/REDTEAM_R21.md",
+    "round21/VERIFY_R21.md",
+    "round21/lanes/R21B-panel.md"
+   ],
+   "name_files": 10,
+   "name_examples": [
+    "claims.json",
+    "round11/FRAME_R11.md",
+    "round21/DEBATE_R21.md",
+    "round21/DRAFT_R21.md",
+    "round21/REDTEAM_R21.md",
+    "round21/VERIFY_R21.md"
+   ],
+   "plan_files": [
+    "PLAN.md",
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "MFG-11",
+   "theme": "MFG",
+   "tier": 3,
+   "name": "Steel output and exports (worldsteel)",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "MFG-12",
+   "theme": "MFG",
+   "tier": 3,
+   "name": "Aircraft orders and deliveries",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "GEO-01",
+   "theme": "GEO",
+   "tier": 1,
+   "name": "OFAC recent actions (designations, general licences, delistings)",
+   "status": "record",
+   "record_links": 74,
+   "record_files": [
+    "claims.json",
+    "round1/debates/Db-us-strategy-reserves.json",
+    "round1/lanes/L1-fed-treasury.md",
+    "round20/VERIFY_R20.md",
+    "round20/lanes/R20A-scores.md",
+    "round20/lanes/R20B-rates.md",
+    "round28/DEBATE_R28.md",
+    "round28/lanes/R28A-plumbing.md"
+   ],
+   "name_files": 31,
+   "name_examples": [
+    "claims.json",
+    "round1/debates/Db-us-strategy-reserves.json",
+    "round1/debates/Db-us-strategy-reserves.md",
+    "round1/lanes/L2-law-regulation.md",
+    "round20/DEBATE_R20.md",
+    "round20/DRAFT_R20.md"
+   ],
+   "plan_files": [
+    "PLAN.md",
+    "engine/PROPOSAL_2027-01-02_FORECAST.md",
+    "engine/pilots/2026-12-25/BLIND_BRIEF.md",
+    "engine/pilots/2026-12-25/BLIND_P1.json"
+   ],
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "GEO-02",
+   "theme": "GEO",
+   "tier": 1,
+   "name": "State Department travel advisories and embassy departures",
+   "status": "record",
+   "record_links": 7,
+   "record_files": [
+    "round37/lanes/R37B-footprints.md",
+    "round37/records/INDEX.json",
+    "vault/data/readings.csv"
+   ],
+   "name_files": 4,
+   "name_examples": [
+    "round37/lanes/R37B-footprints.md",
+    "round37/records/INDEX.json",
+    "vault/INDEX.md",
+    "vault/data/readings.csv"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "GEO-03",
+   "theme": "GEO",
+   "tier": 1,
+   "name": "Airspace warnings and NOTAMs (FAA, EASA)",
+   "status": "record",
+   "record_links": 3,
+   "record_files": [
+    "round37/lanes/R37B-footprints.md",
+    "round37/records/INDEX.json",
+    "vault/data/readings.csv"
+   ],
+   "name_files": 4,
+   "name_examples": [
+    "round37/lanes/R37B-footprints.md",
+    "round37/records/INDEX.json",
+    "vault/INDEX.md",
+    "vault/data/readings.csv"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "GEO-04",
+   "theme": "GEO",
+   "tier": 1,
+   "name": "Navigational warnings (NGA NAVAREA and HYDROPAC, China MSA)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 3,
+   "name_examples": [
+    "round37/lanes/R37B-footprints.md",
+    "round37/records/INDEX.json",
+    "vault/data/readings.csv"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "GEO-05",
+   "theme": "GEO",
+   "tier": 1,
+   "name": "Military activity tallies (Taiwan MND daily PLA report, Japan scrambles)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 4,
+   "name_examples": [
+    "round37/lanes/R37B-footprints.md",
+    "round37/records/INDEX.json",
+    "vault/INDEX.md",
+    "vault/data/readings.csv"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "GEO-06",
+   "theme": "GEO",
+   "tier": 1,
+   "name": "IAEA reports on Iran",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 5,
+   "name_examples": [
+    "round37/REDTEAM_R37.md",
+    "round37/lanes/R37B-footprints.md",
+    "round37/records/INDEX.json",
+    "vault/INDEX.md",
+    "vault/data/readings.csv"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "GEO-07",
+   "theme": "GEO",
+   "tier": 2,
+   "name": "Conflict event data (ACLED, UCDP)",
+   "status": "record",
+   "record_links": 2,
+   "record_files": [
+    "claims.json",
+    "round4/lanes/R4D-money-destination.md"
+   ],
+   "name_files": 5,
+   "name_examples": [
+    "claims.json",
+    "round4/DEBATE_R4.md",
+    "round4/lanes/R4D-money-destination.md",
+    "round4/r4_data.json",
+    "round4/r4_landscape.json"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "GEO-08",
+   "theme": "GEO",
+   "tier": 2,
+   "name": "Satellite fire and imagery data (NASA FIRMS, Copernicus)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 2,
+   "name_examples": [
+    "round11/BASE_R11.md",
+    "vault/sources/SRC-034A.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "GEO-09",
+   "theme": "GEO",
+   "tier": 2,
+   "name": "Congress: war powers votes, NDAA provisions, CRS reports",
+   "status": "record",
+   "record_links": 14,
+   "record_files": [
+    "claims.json",
+    "round18/lanes/R18A-data.md",
+    "round23/VERIFY_R23.md",
+    "round23/lanes/R23B-trade.md",
+    "round28/lanes/R28A-plumbing.md",
+    "round31/lanes/R31D-clubs.md",
+    "round31/records/INDEX.json",
+    "vault/sources/SRC-006A.md"
+   ],
+   "name_files": 8,
+   "name_examples": [
+    "claims.json",
+    "round1/lanes/L2-law-regulation.md",
+    "round24/REDTEAM_R24.md",
+    "round24/VERIFY_R24.md",
+    "round24/lanes/R24A-world.md",
+    "round5/hsom/MC-analysis.md"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md",
+    "engine/pilots/2026-12-25/BLIND_P1.json",
+    "engine/pilots/2026-12-25/CREATIVE_P1.json"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "GEO-10",
+   "theme": "GEO",
+   "tier": 1,
+   "name": "USTR trade actions and deal texts (Section 301, National Trade Estimate, joint statements)",
+   "status": "record",
+   "record_links": 7,
+   "record_files": [
+    "claims.json",
+    "round23/VERIFY_R23.md",
+    "round23/lanes/R23B-trade.md",
+    "round4/lanes/R4C-xthread.md"
+   ],
+   "name_files": 56,
+   "name_examples": [
+    "REPORT.md",
+    "claims.json",
+    "quarters.json",
+    "round0/calibration.md",
+    "round1/lanes/L1-fed-treasury.md",
+    "round10/FRAME_R10.md"
+   ],
+   "plan_files": [
+    "PLAN.md",
+    "engine/PROPOSAL_2027-01-02_FORECAST.md",
+    "engine/pilots/2026-12-25/BLIND_BRIEF.md",
+    "engine/pilots/2026-12-25/BLIND_P1.json"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "GEO-11",
+   "theme": "GEO",
+   "tier": 2,
+   "name": "Treasury currency report (monitoring list)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 3,
+   "name_examples": [
+    "round0/calibration.md",
+    "round1/debates/Db-us-strategy-reserves.md",
+    "round1/lanes/L1-fed-treasury.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "GEO-12",
+   "theme": "GEO",
+   "tier": 2,
+   "name": "China's policy calendar (Central Economic Work Conference, Politburo, NPC, Five-Year Plan)",
+   "status": "record",
+   "record_links": 167,
+   "record_files": [
+    "claims.json",
+    "round10/PATHFINDER_B.md",
+    "round10/holes/H4-01.json",
+    "round10/holes/H4-02.json",
+    "round21/lanes/R21A-claims.md",
+    "round23/VERIFY_R23.md",
+    "round23/lanes/R23A-summits.md",
+    "round23/lanes/R23B-trade.md"
+   ],
+   "name_files": 6,
+   "name_examples": [
+    "round0/calibration.md",
+    "round3/decode/WIF-whatif.md",
+    "round33/records/INDEX.json",
+    "round35/blind/BLIND_R35_A.json",
+    "round35/blind/BLIND_R35_B.json",
+    "vault/sources/SRC-007A.md"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md",
+    "engine/faultlines/FULL_2026-12-30.json",
+    "engine/pilots/2026-12-25/BLIND_P1.json",
+    "engine/scorecards/RESOLUTION_2026-12-24.md"
+   ],
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "GEO-13",
+   "theme": "GEO",
+   "tier": 2,
+   "name": "EU Official Journal (sanctions packages, tariffs, CBAM)",
+   "status": "record",
+   "record_links": 7,
+   "record_files": [
+    "claims.json",
+    "round18/lanes/R18A-data.md",
+    "vault/blocked.jsonl",
+    "vault/sources/SRC-030A.md"
+   ],
+   "name_files": 8,
+   "name_examples": [
+    "claims.json",
+    "round23/REDTEAM_R23.md",
+    "round23/lanes/R23B-trade.md",
+    "round31/prereg.json",
+    "round34/lanes/R34B-money.md",
+    "round34/prereg.json"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "GEO-14",
+   "theme": "GEO",
+   "tier": 2,
+   "name": "Oil tanker tracking for Iran, Russia and Venezuela",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 13,
+   "name_examples": [
+    "claims.json",
+    "round10/PATHFINDER_A.md",
+    "round10/REDTEAM_R10.md",
+    "round10/VERIFY_R10.md",
+    "round10/holes/H1-01.json",
+    "round27/DEBATE_R27.md"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "RUL-01",
+   "theme": "RUL",
+   "tier": 1,
+   "name": "Lobbying disclosures (LD-2 quarterly, LD-203 contributions)",
+   "status": "record",
+   "record_links": 8,
+   "record_files": [
+    "claims.json",
+    "round21/REDTEAM_R21.md",
+    "round21/VERIFY_R21.md",
+    "round21/lanes/R21B-panel.md"
+   ],
+   "name_files": 14,
+   "name_examples": [
+    "quarters.json",
+    "round10/FRAME_R10.md",
+    "round10/PATHFINDER_B.md",
+    "round10/holes/DEAD.md",
+    "round10/holes/H4-04.json",
+    "round10/lanes/R10A-data-footprints.md"
+   ],
+   "plan_files": [
+    "PLAN.md",
+    "engine/PROPOSAL_2027-01-02_FORECAST.md",
+    "engine/pilots/2026-12-25/CREATIVE_BRIEF.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "RUL-02",
+   "theme": "RUL",
+   "tier": 1,
+   "name": "FARA filings (foreign governments' paid agents in the US)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 2,
+   "name_examples": [
+    "round10/FRAME_R10.md",
+    "round10/lanes/R10A-data-footprints.md"
+   ],
+   "plan_files": [
+    "PLAN.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "RUL-03",
+   "theme": "RUL",
+   "tier": 2,
+   "name": "Campaign finance (FEC, super PACs)",
+   "status": "record",
+   "record_links": 1,
+   "record_files": [
+    "round21/REDTEAM_R21.md"
+   ],
+   "name_files": 7,
+   "name_examples": [
+    "claims.json",
+    "round21/DEBATE_R21.md",
+    "round21/REDTEAM_R21.md",
+    "round21/r21_data.json",
+    "round3/DECODE_PANEL.md",
+    "round3/dc_data.json"
+   ],
+   "plan_files": [
+    "PLAN.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "RUL-04",
+   "theme": "RUL",
+   "tier": 2,
+   "name": "Officials' and lawmakers' stock trades (STOCK Act, OGE)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 3,
+   "name_examples": [
+    "claims.json",
+    "round1/lanes/L2-law-regulation.md",
+    "round30/lanes/R30B-cryptolaw.md"
+   ],
+   "plan_files": [
+    "PLAN.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "RUL-05",
+   "theme": "RUL",
+   "tier": 1,
+   "name": "Regulatory pipeline (OIRA review list and meeting log, Unified Agenda)",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/methods/forecasts/G5.csv"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "RUL-06",
+   "theme": "RUL",
+   "tier": 1,
+   "name": "Impoundment and spending control (GAO decisions, OMB apportionments)",
+   "status": "record",
+   "record_links": 7,
+   "record_files": [
+    "claims.json",
+    "round10/EXAM_T9.md",
+    "round10/holes/H1-04.json",
+    "round21/REDTEAM_R21.md",
+    "round9/lanes/R9B-how-money-moves.md"
+   ],
+   "name_files": 16,
+   "name_examples": [
+    "claims.json",
+    "round1/lanes/L2-law-regulation.md",
+    "round10/DEBATE_R10.md",
+    "round10/EXAM_T9.md",
+    "round10/PATHFINDER_A.md",
+    "round10/VERIFY_R10.md"
+   ],
+   "plan_files": [
+    "PLAN.md",
+    "engine/BASE_RATES.md",
+    "engine/mathmap/items.jsonl"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "RUL-07",
+   "theme": "RUL",
+   "tier": 1,
+   "name": "Enforcement records (SEC, DOJ, OFAC, BIS penalties, EU competition and DMA fines, SAMR fines)",
+   "status": "record",
+   "record_links": 3,
+   "record_files": [
+    "claims.json",
+    "round19/lanes/R19B-gate.md"
+   ],
+   "name_files": 3,
+   "name_examples": [
+    "round19/lanes/R19B-gate.md",
+    "round2/DEBATE_R2.md",
+    "round4/lanes/R4B-europe-fork.md"
+   ],
+   "plan_files": [
+    "PLAN.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "RUL-08",
+   "theme": "RUL",
+   "tier": 1,
+   "name": "Violation Tracker (corporate penalties database)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "RUL-09",
+   "theme": "RUL",
+   "tier": 2,
+   "name": "Pardons and clemency",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 5,
+   "name_examples": [
+    "claims.json",
+    "round3/DECODE_PANEL.md",
+    "round3/dc_data.json",
+    "round3/decode/DCA-trump.md",
+    "round9/CLAIMS_R9.md"
+   ],
+   "plan_files": [
+    "engine/MATHMAP_2006-2026.md",
+    "engine/mathmap/items.jsonl"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "RUL-10",
+   "theme": "RUL",
+   "tier": 2,
+   "name": "Court dockets (Supreme Court, appeals courts)",
+   "status": "record",
+   "record_links": 3,
+   "record_files": [
+    "claims.json",
+    "round1/lanes/L1-fed-treasury.md"
+   ],
+   "name_files": 69,
+   "name_examples": [
+    "claims.json",
+    "landscape/STORY_2026Q4_BIZ.md",
+    "landscape/STORY_2026Q4_GOV.md",
+    "landscape/STORY_2026Q4_RET.md",
+    "landscape/archive/STORY_2026Q4_v2.md",
+    "round1/lanes/L1-fed-treasury.md"
+   ],
+   "plan_files": [
+    "PLAN.md",
+    "engine/PROPOSAL_2027-01-02_FORECAST.md",
+    "engine/ROLES.md",
+    "engine/pilots/2026-12-25/CREATIVE_P1.json"
+   ],
+   "reach_tested": true,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "RUL-11",
+   "theme": "RUL",
+   "tier": 3,
+   "name": "Comment dockets (Regulations.gov)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "LAB-01",
+   "theme": "LAB",
+   "tier": 1,
+   "name": "BLS benchmark revision and QCEW",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 2,
+   "name_examples": [
+    "round1/debates/Dd-tiers-credit-food.md",
+    "round1/lanes/L4-labor-ai-uhi.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "LAB-02",
+   "theme": "LAB",
+   "tier": 1,
+   "name": "WARN layoff notices",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "LAB-03",
+   "theme": "LAB",
+   "tier": 1,
+   "name": "Immigration enforcement data (CBP encounters, ICE detention and removals)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 2,
+   "name_examples": [
+    "round4/lanes/R4B-europe-fork.md",
+    "round5/lanes/R5C-europe-followups.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "LAB-04",
+   "theme": "LAB",
+   "tier": 2,
+   "name": "Weekly jobless claims by state, including federal workers",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "LAB-05",
+   "theme": "LAB",
+   "tier": 2,
+   "name": "Fed Beige Book",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "LAB-06",
+   "theme": "LAB",
+   "tier": 2,
+   "name": "Nowcasts (Atlanta Fed GDPNow, NY Fed Staff Nowcast, Cleveland Fed inflation nowcast, Chicago Fed labor indicators)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 5,
+   "name_examples": [
+    "claims.json",
+    "round1/debates/Dc-ai-debt.md",
+    "round11/VERIFY_R11.md",
+    "round5/lanes/R5A-rates-fed-tax.md",
+    "vault/rules.json"
+   ],
+   "plan_files": [
+    "PLAN.md",
+    "engine/ROLES.md",
+    "engine/STUDY_2026-12-25.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "LAB-07",
+   "theme": "LAB",
+   "tier": 1,
+   "name": "Official data quality notes (shutdown gaps, sample cuts, imputation shares, ended series)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 6,
+   "name_examples": [
+    "round0/calibration.md",
+    "round1/lanes/L6-expert-transcripts.md",
+    "round11/lanes/R11A-history-data.md",
+    "round21/lanes/R21A-claims.md",
+    "round28/lanes/R28A-plumbing.md",
+    "round3/decode/DCA-trump.md"
+   ],
+   "plan_files": [
+    "PLAN.md",
+    "engine/methods/TRIAL_PLAN.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "LAB-08",
+   "theme": "LAB",
+   "tier": 3,
+   "name": "Challenger job cuts",
+   "status": "record",
+   "record_links": 2,
+   "record_files": [
+    "claims.json",
+    "round1/lanes/L4-labor-ai-uhi.md"
+   ],
+   "name_files": 13,
+   "name_examples": [
+    "claims.json",
+    "round1/debates/Dd-tiers-credit-food.md",
+    "round1/lanes/L4-labor-ai-uhi.md",
+    "round17/DEBATE_R17.md",
+    "round17/DRAFT_R17.md",
+    "round17/DRAFT_R17_final.md"
+   ],
+   "plan_files": [
+    "engine/mathmap/items.jsonl",
+    "engine/methods/M-287.md"
+   ],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "LAB-09",
+   "theme": "LAB",
+   "tier": 3,
+   "name": "NY Fed Global Supply Chain Pressure Index",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "",
+   "found_by": []
+  },
+  {
+   "id": "RUL-12",
+   "theme": "RUL",
+   "tier": 1,
+   "name": "Federal Register public inspection (documents shown before they are published)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 5,
+   "name_examples": [
+    "round37/VERIFY_R37.md",
+    "round37/lanes/R37E-rules-calendars-households.md",
+    "round37/records/INDEX.json",
+    "vault/INDEX.md",
+    "vault/data/readings.csv"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "RUL-13",
+   "theme": "RUL",
+   "tier": 2,
+   "name": "National emergency declarations and yearly continuations",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 5,
+   "name_examples": [
+    "round10/holes/H4-04.json",
+    "round23/DEBATE_R23.md",
+    "round23/DRAFT_R23.md",
+    "round23/r23_build_draft.py",
+    "round23/r23_data.json"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider"
+   ]
+  },
+  {
+   "id": "GEO-15",
+   "theme": "GEO",
+   "tier": 2,
+   "name": "War Powers reports to Congress (48-hour letters and the June and December consolidated reports)",
+   "status": "record",
+   "record_links": 14,
+   "record_files": [
+    "claims.json",
+    "round30/lanes/R30A-power.md",
+    "round30/lanes/R30B-cryptolaw.md",
+    "round30/records/INDEX.json"
+   ],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "GEO-16",
+   "theme": "GEO",
+   "tier": 1,
+   "name": "State Department designation lists and reward offers (terrorist organisations, state sponsors of terrorism, Cuba Restricted List, Rewards for Justice and narcotics rewards)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 4,
+   "name_examples": [
+    "round37/lanes/R37B-footprints.md",
+    "round37/records/INDEX.json",
+    "vault/INDEX.md",
+    "vault/data/readings.csv"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "FIN-42",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "FinCEN special measures (section 311 and the FEND Off Fentanyl Act orders)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 7,
+   "name_examples": [
+    "round1/debates/Db-us-strategy-reserves.json",
+    "round1/debates/Db-us-strategy-reserves.md",
+    "round1/lanes/L2-law-regulation.md",
+    "round3/DECODE_PANEL.md",
+    "round3/dc_data.json",
+    "round3/decode/DCC-reset-cbdc.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider"
+   ]
+  },
+  {
+   "id": "LOG-09",
+   "theme": "LOG",
+   "tier": 1,
+   "name": "CBP Cargo Systems Messaging Service (CSMS) and the tariff schedule's chapter 99 codes",
+   "status": "record",
+   "record_links": 3,
+   "record_files": [
+    "round37/lanes/R37E-rules-calendars-households.md",
+    "round37/records/INDEX.json",
+    "vault/data/readings.csv"
+   ],
+   "name_files": 13,
+   "name_examples": [
+    "claims.json",
+    "round23/DEBATE_R23.md",
+    "round23/DRAFT_R23.md",
+    "round23/VERIFY_R23.md",
+    "round23/lanes/R23B-trade.md",
+    "round23/prereg.json"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "ITA-11",
+   "theme": "ITA",
+   "tier": 1,
+   "name": "Pentagon Section 1260H list of Chinese military companies",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 7,
+   "name_examples": [
+    "round37/REDTEAM_R37.md",
+    "round37/VERIFY_R37.md",
+    "round37/lanes/R37D-ai-chips.md",
+    "round37/records/INDEX.json",
+    "vault/INDEX.md",
+    "vault/data/readings.csv"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "LOG-10",
+   "theme": "LOG",
+   "tier": 2,
+   "name": "UFLPA Entity List (forced labour import bans)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider"
+   ]
+  },
+  {
+   "id": "MFG-13",
+   "theme": "MFG",
+   "tier": 2,
+   "name": "Pentagon budget justification books and reprogramming actions",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "MFG-14",
+   "theme": "MFG",
+   "tier": 2,
+   "name": "Contract notices before awards (SAM.gov pre-solicitations, sources sought, special notices)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "MFG-15",
+   "theme": "MFG",
+   "tier": 2,
+   "name": "National Defense Stockpile plans (DLA Strategic Materials Annual Materials Plan)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "GEO-17",
+   "theme": "GEO",
+   "tier": 1,
+   "name": "Navy carrier and amphibious group positions (USNI News Fleet and Marine Tracker, Navy releases)",
+   "status": "record",
+   "record_links": 3,
+   "record_files": [
+    "round37/lanes/R37B-footprints.md",
+    "round37/records/INDEX.json",
+    "vault/data/readings.csv"
+   ],
+   "name_files": 1,
+   "name_examples": [
+    "round37/records/INDEX.json"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "ENE-17",
+   "theme": "ENE",
+   "tier": 2,
+   "name": "DOE emergency orders that keep power plants running (Federal Power Act section 202(c))",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider"
+   ]
+  },
+  {
+   "id": "ENE-18",
+   "theme": "ENE",
+   "tier": 2,
+   "name": "State lenders' commitments (DOE Loan Programs Office, EXIM, DFC)",
+   "status": "record",
+   "record_links": 2,
+   "record_files": [
+    "claims.json",
+    "round29/lanes/R29A-fence.md"
+   ],
+   "name_files": 1,
+   "name_examples": [
+    "round16/lanes/R16B-record.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "FOO-11",
+   "theme": "FOO",
+   "tier": 1,
+   "name": "China customs registrations for US food exporters (GACC)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 19,
+   "name_examples": [
+    "claims.json",
+    "round1/lanes/L5-geo-reserves.md",
+    "round10/FRAME_R10.md",
+    "round26/curiosity/C-C.md",
+    "round27/DEBATE_R27.md",
+    "round27/DRAFT_R27_FINAL.md"
+   ],
+   "plan_files": [
+    "engine/pilots/2026-12-25/BLIND_P1.json",
+    "engine/pilots/2026-12-25/CREATIVE_P1.json"
+   ],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "FOO-12",
+   "theme": "FOO",
+   "tier": 2,
+   "name": "China state reserve purchases and auctions (Sinograin, National Food and Strategic Reserves Administration)",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "FIN-43",
+   "theme": "FIN",
+   "tier": 1,
+   "name": "PBoC daily yuan fixing against market estimates (CFETS)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 4,
+   "name_examples": [
+    "round3/decode/WIF-whatif.md",
+    "round37/lanes/R37E-rules-calendars-households.md",
+    "round37/records/INDEX.json",
+    "vault/decisions.jsonl"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain",
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-44",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "China government bond quotas, issuance and land sale income (Ministry of Finance)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 3,
+   "name_examples": [
+    "claims.json",
+    "round35/blind/BLIND_R35_A.json",
+    "round35/lanes/R35D-china-property.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider"
+   ]
+  },
+  {
+   "id": "ITA-12",
+   "theme": "ITA",
+   "tier": 2,
+   "name": "China's quiet tools against single firms (Cyberspace Administration summons, security reviews, customs checks)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "FIN-45",
+   "theme": "FIN",
+   "tier": 1,
+   "name": "BoJ Summary of Opinions",
+   "status": "record",
+   "record_links": 3,
+   "record_files": [
+    "round37/lanes/R37E-rules-calendars-households.md",
+    "round37/records/INDEX.json",
+    "vault/data/readings.csv"
+   ],
+   "name_files": 6,
+   "name_examples": [
+    "round37/REDTEAM_R37.md",
+    "round37/VERIFY_R37.md",
+    "round37/lanes/R37E-rules-calendars-households.md",
+    "round37/records/INDEX.json",
+    "vault/INDEX.md",
+    "vault/data/readings.csv"
+   ],
+   "plan_files": [],
+   "reach_tested": true,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-46",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "GPIF (Japan's public pension fund) allocation and results",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "ENE-19",
+   "theme": "ENE",
+   "tier": 1,
+   "name": "Saudi Aramco official selling prices and OPEC+ compensation plans",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 8,
+   "name_examples": [
+    "round24/lanes/R24B-money.md",
+    "round37/REDTEAM_R37.md",
+    "round37/lanes/R37C-chokepoints-energy.md",
+    "round37/records/INDEX.json",
+    "vault/INDEX.md",
+    "vault/blocked.jsonl"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-47",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "RBI intervention and forward book (RBI Bulletin)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-48",
+   "theme": "FIN",
+   "tier": 1,
+   "name": "Taiwan dollar flows: central bank intervention disclosures and life insurers' hedging",
+   "status": "record",
+   "record_links": 11,
+   "record_files": [
+    "round37/lanes/R37A-positioning.md",
+    "round37/records/INDEX.json",
+    "vault/data/readings.csv"
+   ],
+   "name_files": 1,
+   "name_examples": [
+    "round0/calibration.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-49",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "Bank of Korea intervention disclosures and National Pension Service currency hedging",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-50",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "SNB intervention totals and weekly sight deposits",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "desks"
+   ]
+  },
+  {
+   "id": "GEO-18",
+   "theme": "GEO",
+   "tier": 2,
+   "name": "Cuba's power and visitor gauges (Union Electrica daily shortfall notes, ONEI visitor arrivals)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "GEO-19",
+   "theme": "GEO",
+   "tier": 2,
+   "name": "Greenland and Denmark records (mineral licences, Greenland government decisions, Danish Arctic defence packages)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "GEO-20",
+   "theme": "GEO",
+   "tier": 2,
+   "name": "UN Security Council documents and sanctions committee lists",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "MFG-16",
+   "theme": "MFG",
+   "tier": 1,
+   "name": "Mineral export quotas and bans in producer countries (DRC cobalt, Indonesia nickel, Zimbabwe lithium)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 5,
+   "name_examples": [
+    "round37/REDTEAM_R37.md",
+    "round37/lanes/R37C-chokepoints-energy.md",
+    "round37/records/INDEX.json",
+    "vault/INDEX.md",
+    "vault/data/readings.csv"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider",
+    "chain"
+   ]
+  },
+  {
+   "id": "RUL-14",
+   "theme": "RUL",
+   "tier": 2,
+   "name": "Section 232 inclusion requests (adding steel and aluminium products to the tariff list)",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider"
+   ]
+  },
+  {
+   "id": "HEA-12",
+   "theme": "HEA",
+   "tier": 2,
+   "name": "Medicare Advantage Star Ratings and risk adjustment audits (RADV)",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider"
+   ]
+  },
+  {
+   "id": "ENE-20",
+   "theme": "ENE",
+   "tier": 2,
+   "name": "Retail power prices and utility rate cases (EIA Electric Power Monthly, state utility commissions)",
+   "status": "record",
+   "record_links": 9,
+   "record_files": [
+    "claims.json",
+    "round34/lanes/R34C-energy.md",
+    "vault/blocked.jsonl",
+    "vault/prices/observations.csv",
+    "vault/sources/SRC-030A.md"
+   ],
+   "name_files": 8,
+   "name_examples": [
+    "claims.json",
+    "round1/debates/Da-energy-money.md",
+    "round1/lanes/L3-energy-money.md",
+    "round34/lanes/R34C-energy.md",
+    "vault/INDEX.md",
+    "vault/blocked.jsonl"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "decider"
+   ]
+  },
+  {
+   "id": "ENE-21",
+   "theme": "ENE",
+   "tier": 2,
+   "name": "EIA company-level crude imports",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "chain"
+   ]
+  },
+  {
+   "id": "LOG-11",
+   "theme": "LOG",
+   "tier": 2,
+   "name": "Mirror trade checks (both sides of the same trade)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 8,
+   "name_examples": [
+    "round10/FRAME_R10.md",
+    "round10/PATHFINDER_B.md",
+    "round10/holes/H4-04.json",
+    "round10/lanes/R10A-data-footprints.md",
+    "vault/leads.jsonl",
+    "vault/rechecks.jsonl"
+   ],
+   "plan_files": [
+    "PLAN.md",
+    "engine/AI_BRIEF.md",
+    "engine/ROLES.md",
+    "engine/STUDY_2026-12-25_CURIOSITY.md"
+   ],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "chain",
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-51",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "Gold moving between countries (Swiss customs gold trade by country, Hong Kong gold exports to China)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "chain",
+    "desks"
+   ]
+  },
+  {
+   "id": "GEO-21",
+   "theme": "GEO",
+   "tier": 2,
+   "name": "Tanker and airlift flights (public flight-tracking data)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 2,
+   "name_examples": [
+    "round6/APPLIED_R6.md",
+    "round6/DEBATE_R6.md"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "chain"
+   ]
+  },
+  {
+   "id": "LOG-12",
+   "theme": "LOG",
+   "tier": 2,
+   "name": "War-risk insurance listed areas (Lloyd's Market Association Joint War Committee)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 4,
+   "name_examples": [
+    "claims.json",
+    "round2/DEBATE_R2.md",
+    "round2/lanes/R2D-founders-goods-logistics.md",
+    "round2/r2_data.json"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "chain",
+    "desks"
+   ]
+  },
+  {
+   "id": "GEO-22",
+   "theme": "GEO",
+   "tier": 2,
+   "name": "Night lights from space (NASA Black Marble)",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "PLAN.md"
+   ],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "chain",
+    "desks"
+   ]
+  },
+  {
+   "id": "ITA-13",
+   "theme": "ITA",
+   "tier": 2,
+   "name": "Chipmaking tool and chip trade by origin (HS 8486 and 8542)",
+   "status": "plans only",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [
+    "engine/methods/forecasts/D1.csv",
+    "engine/methods/forecasts/G5.csv"
+   ],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "chain",
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-52",
+   "theme": "FIN",
+   "tier": 1,
+   "name": "Swap and option trade prints (DTCC public price dissemination)",
+   "status": "record",
+   "record_links": 1,
+   "record_files": [
+    "round37/records/INDEX.json"
+   ],
+   "name_files": 3,
+   "name_examples": [
+    "round37/lanes/R37A-positioning.md",
+    "round37/records/INDEX.json",
+    "vault/data/readings.csv"
+   ],
+   "plan_files": [],
+   "reach_tested": true,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-53",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "ICE Futures Europe Commitments of Traders and EU weekly position reports",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-54",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "FICC sponsored repo volumes (DTCC)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 10,
+   "name_examples": [
+    "claims.json",
+    "round10/PATHFINDER_A.md",
+    "round26/curiosity/C-A.md",
+    "round37/REDTEAM_R37.md",
+    "round37/lanes/R37A-positioning.md",
+    "round37/records/INDEX.json"
+   ],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "desks"
+   ]
+  },
+  {
+   "id": "FOO-13",
+   "theme": "FOO",
+   "tier": 2,
+   "name": "USDA attache reports (GAIN)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "desks"
+   ]
+  },
+  {
+   "id": "ITA-14",
+   "theme": "ITA",
+   "tier": 2,
+   "name": "Southeast Asia server and chip trade (Malaysia, Thailand, Vietnam)",
+   "status": "record",
+   "record_links": 101,
+   "record_files": [
+    "claims.json",
+    "round17/lanes/R17B-present.md",
+    "round20/lanes/R20C-energy.md",
+    "round21/REDTEAM_R21.md",
+    "round21/VERIFY_R21.md",
+    "round21/lanes/R21A-claims.md",
+    "round21/lanes/R21B-panel.md",
+    "round24/lanes/R24B-money.md"
+   ],
+   "name_files": 71,
+   "name_examples": [
+    "claims.json",
+    "quarters.json",
+    "round11/DEBATE_R11.md",
+    "round11/FRAME_R11.md",
+    "round11/REDTEAM_R11.md",
+    "round11/lanes/R11A-history-data.md"
+   ],
+   "plan_files": [
+    "engine/pilots/2026-12-25/CREATIVE_BRIEF.md",
+    "engine/pilots/2026-12-25/CREATIVE_P1.json"
+   ],
+   "reach_tested": true,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "desks"
+   ]
+  },
+  {
+   "id": "TEL-05",
+   "theme": "TEL",
+   "tier": 3,
+   "name": "Device filings before launch (FCC equipment authorisations and experimental licences, USPTO trademarks)",
+   "status": "never",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 0,
+   "name_examples": [],
+   "plan_files": [],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "desks"
+   ]
+  },
+  {
+   "id": "FIN-55",
+   "theme": "FIN",
+   "tier": 2,
+   "name": "Senior Loan Officer Opinion Survey (SLOOS)",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 4,
+   "name_examples": [
+    "round37/lanes/R37E-rules-calendars-households.md",
+    "round37/records/INDEX.json",
+    "vault/data/readings.csv",
+    "vault/decisions.jsonl"
+   ],
+   "plan_files": [
+    "engine/CASE_2008.md",
+    "engine/PROPOSAL_2027-01-02_FORECAST.md",
+    "engine/case2008/records/INDEX.json"
+   ],
+   "reach_tested": true,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "desks"
+   ]
+  },
+  {
+   "id": "ENE-22",
+   "theme": "ENE",
+   "tier": 2,
+   "name": "EIA Weekly Petroleum Status Report",
+   "status": "second-hand",
+   "record_links": 0,
+   "record_files": [],
+   "name_files": 3,
+   "name_examples": [
+    "round37/lanes/R37C-chokepoints-energy.md",
+    "round37/records/INDEX.json",
+    "vault/data/readings.csv"
+   ],
+   "plan_files": [
+    "engine/PROPOSAL_2027-01-02_FORECAST.md"
+   ],
+   "reach_tested": false,
+   "added": "2027-01-02 second pass (REQ-038)",
+   "found_by": [
+    "desks"
+   ]
+  }
+ ]
+}

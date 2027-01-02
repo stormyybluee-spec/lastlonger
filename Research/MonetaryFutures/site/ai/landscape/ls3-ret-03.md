@@ -2,7 +2,7 @@
 
 Landscape, retail view, part 03 of 12 (00 is the view's intro). Stack: Intelligence (graded, dated findings, told from one seat). Id: ls3-ret-03. Facts as of 2026-12-24. The same twelve themes are told in the government, business and retail views. Each [Desk: id] tag names the evidence card or round that holds the number.
 
-Web page: https://neetmonetary.netlify.app/#ls3-ret-03 . Text built 2026-12-31. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
+Web page: https://neetmonetary.netlify.app/#ls3-ret-03 . Text built 2027-01-02. Guide for AI readers: https://neetmonetary.netlify.app/llms.txt
 
 *The same savings earn very different amounts depending on where they sit. Behind every account, fund and app sit the same old assets, and the same pipes that carry dollars in a crisis.*
 

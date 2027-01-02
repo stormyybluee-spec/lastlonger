@@ -1,10 +1,63 @@
 # Quarter log: what came in and what went out, by quarter
 
-Built 2026-12-31 from the Desk's dated records (the Plan log, the request index and the scored predictions). Web page: https://neetmonetary.netlify.app/#quarter . Owner requests are listed by title only.
+Built 2027-01-02 from the Desk's dated records (the Plan log, the request index and the scored predictions). Web page: https://neetmonetary.netlify.app/#quarter . Owner requests are listed by title only.
 
-## 2027 Q1 (January to March 2027), coming next
+## 2027 Q2 (April to June 2027), coming next
 
-Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the quarter and not yet scored: 64.
+Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the quarter and not yet scored: 29.
+
+### Predictions due
+
+| Id | Due | Desk % | Event |
+|---|---|---|---|
+| P35-20 | 2027-04-10 | 22 | Strategy Inc. holds fewer bitcoin in its first disclosure of holdings dated on or after 31 March 2027 than in its disclosure for 31 December 2026 (or the last one before that date). |
+| P25-02 | 2027-04-15 | 55 | Broadcom's AI semiconductor revenue for its first quarter of fiscal 2027 (ending about 1 February 2027) is at least 21.0% of Nvidia's Data Center revenue for its fourth quarter of fiscal 2027 (ending in late January 2027). |
+| P35-14 | 2027-04-15 | 43 | Trepp's delinquency rate for office loans in US commercial mortgage bonds (CMBS) is 12.00 percent or more for March 2027. |
+| P23-12 | 2027-04-20 | 92 | Malaysia's exports to the US in January to March 2027 are above January to March 2026 in ringgit |
+| P25-01 | 2027-04-30 | 55 | Nvidia's earnings materials for the fourth quarter of fiscal 2027 (the quarter ending in late January 2027) show "Data Center" revenue above 125.0 billion dollars. |
+| P31-05 | 2027-04-30 | 75 | Forbes' 2027 World's Billionaires list counts more than 3,428 billionaires. |
+| P31-08 | 2027-04-30 | 60 | China's net errors and omissions for the whole of 2026 are positive in SAFE's balance of payments. |
+| P32-14 | 2027-04-30 | 55 | The IMF's April 2027 World Economic Outlook projects China's 2027 current account surplus at 4.0% of GDP or more. |
+| P35-02 | 2027-05-15 | 94 | Any nontraded business development company or private credit interval or tender offer fund with net assets of 5 billion dollars and up pays out less than investors asked for (proration), or suspends its offer, in a repurchase offer that expires between 1 January and 31 March 2027. |
+| P34-08 | 2027-05-31 | 40 | Eurostat's EU household electricity price for the second half of 2026 (nrg_pc_204, 2,500 to 4,999 kWh, all taxes) is below 0.2896 euros per kWh, the value for the second half of 2025. |
+| P24-05 | 2027-06-15 | 30 | A G7 or EU government blames an attack using AI tools for an outage of a critical public service lasting 24 hours or more |
+| P35-13 | 2027-06-15 | 6 | The delinquency rate on US commercial real estate loans excluding farmland at all commercial banks is 1.60 percent or more for the first quarter of 2027. |
+| P23-06 | 2027-06-30 | 5 | China, Russia and the US sign or adopt a written text on nuclear weapons by 2027-06-30 |
+| P23-08 | 2027-06-30 | 60 | A final US Section 301 overcapacity tariff on Malaysian goods takes effect by 2027-06-30 |
+| P23-09 | 2027-06-30 | 80 | The combined general Section 301 rate on Malaysian goods is 19% or less on 2027-06-30 |
+| P23-11 | 2027-06-30 | 20 | Any SWIFT Global Currency Tracker edition shows the yuan at 3.5% or more of world payments |
+| P24-04 | 2027-06-30 | 25 | The US certifies to Congress that Turkiye no longer has the S-400 |
+| P25-03 | 2027-06-30 | 35 | The Digital Infrastructure (Data Center) Bill, or another bill that requires data centres in Malaysia to report their power use or the AI chips they import, gets its first reading in the Dewan Rakyat between 24 December 2026 and 30 June 2027. |
+| P28-03 | 2027-06-30 | 40 | A law that raises, suspends or repeals the statutory debt limit, or lets the Treasury suspend it, is signed between 1 January and 30 June 2027. |
+| P29-05 | 2027-06-30 | 30 | By 30 June 2027, at least 14 of the 27 EU member states have a European Digital Identity Wallet available to the public. |
+| P30-03 | 2027-06-30 | 70 | The full Senate Banking Committee holds at least one hearing between 3 January and 30 June 2027 whose title contains crypto, digital asset, stablecoin, tokenized or World Liberty. |
+| P30-04 | 2027-06-30 | 10 | The Senate Banking Committee issues a subpoena about crypto or World Liberty Financial between 3 January and 30 June 2027. |
+| P30-06 | 2027-06-30 | 20 | A bill with 'Digital Asset Anti-Money Laundering' in its title is introduced in the 120th Congress on or before 30 June 2027. |
+| P32-10 | 2027-06-30 | 45 | By 30 June 2027 METR publishes a 50% time horizon estimate of 100 hours or more for any AI model (its standard estimate, any of its task suites). |
+| P33-12 | 2027-06-30 | 96 | Russia's central bank assets frozen in the EU stay immobilised up to 30 June 2027 (no EU decision releases them). |
+| P35-01 | 2027-06-30 | 35 | The ICE BofA CCC and lower US high yield option-adjusted spread closes at 15.00 percentage points or more on any day from 4 January to 30 June 2027. |
+| P35-16 | 2027-06-30 | 40 | The Nasdaq Composite closes at 22,079.91 or lower (20 percent below its record close of 27,599.89 on 6 October 2026) on any day from 4 January to 30 June 2027. |
+| P5-50 | 2027-06-30 | 20 | Final MOFCOM No. 48 includes a solar facilitation clause for Global South partners |
+| P5-71 | 2027-06-30 | 15 | Federal AI dividend bill with an assignment, garnishment or programmability clause introduced |
+
+## 2027 Q1 (January to March 2027)
+
+Requests in: 4. Rounds and updates out: 1. Predictions scored: 0. Due in the quarter and not yet scored: 64.
+
+### Inputs
+
+| Date | Id | Request | Status |
+|---|---|---|---|
+| 2027-01-01 | REQ-036 | Plan a storyline forecast for the next 6 and 12 months, built on the Desk rather than as a second stack | waiting on owner |
+| 2027-01-01 | REQ-037 | Audit the official data the Desk has not used yet, such as the Commitments of Traders report | waiting on owner |
+| 2027-01-01 | REQ-038 | Three or more competing explanations, an AI chat fallback for the browser, and a deeper check of the data audit | done |
+| 2027-01-02 | REQ-039 | The first data sweep of the audit's gaps | done |
+
+### Outputs
+
+| Date | Kind | Title | Summary |
+|---|---|---|---|
+| 2027-01-02 | Round (Desk) | Round 37: The first data sweep of the audit's gaps: 81 readings from 53 records (REQ-039, Vault) | The data audit of 2 January listed the official datasets the Desk had never read from the record. |
 
 ### Predictions due
 
@@ -77,7 +130,7 @@ Requests in: 0. Rounds and updates out: 0. Predictions scored: 0. Due in the qua
 
 ## 2026 Q4 (October to December 2026)
 
-Requests in: 35. Rounds and updates out: 65. Predictions scored: 70, Brier 0.131. Due in the quarter and not yet scored: 19.
+Requests in: 35. Rounds and updates out: 65. Predictions scored: 71, Brier 0.129. Due in the quarter and not yet scored: 18.
 
 ### Inputs
 
@@ -205,7 +258,6 @@ Requests in: 35. Rounds and updates out: 65. Predictions scored: 70, Brier 0.131
 | P5-23 | 2026-12-31 | 40 | Trump issues a removal order for Cook |
 | P5-25 | 2026-12-31 | 8 | Cook officially out as governor by 31 December |
 | P5-41 | 2026-12-31 | 20 | Any Japan yen-buying intervention |
-| P5-42 | 2026-12-31 | 8 | FIMA repo weekly average above $1B in any H.4.1 week |
 | P5-44 | 2026-12-31 | 7 | Public US dollar line (ESF or Fed) with a GCC state by end 2026 |
 | P5-46 | 2026-12-31 | 15 | USDT circulation reaches $200B on any day |
 | P5-47 | 2026-12-31 | 1 | Total USD stablecoins reach $500B |

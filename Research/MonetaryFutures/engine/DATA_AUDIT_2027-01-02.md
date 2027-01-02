@@ -1,4 +1,4 @@
-# Data audit (2 January 2027): the critical official data the Desk has not read yet (REQ-037, second pass REQ-038)
+# Data audit (2 January 2027): the critical official data the Desk has not read yet (REQ-037, second pass REQ-038, first sweep REQ-039)
 
 Plain English for readers aged 18 and up, with English as a second language. Every fact is dated and sourced. Not financial advice. The owner's messages are stored word for word in vault/requests/REQ-037.md and REQ-038.md (the second pass, section 12). The catalog is engine/data_catalog.json and the scan is tools/data_audit.py.
 
@@ -11,6 +11,8 @@ Of 172 critical datasets checked, the Desk reads 42 from their own source, sees 
 No list can be complete. This one is the best map of the gaps so far, and the scan re-checks it each quarter.
 
 Second pass (REQ-038, the owner's triple check). Three more passes (by decider, by the owner's Greenland, Iran, Venezuela and Cuba example against China's position, and by what professional desks read) found 48 more datasets that are more discreet than the first list: 12 Tier 1, 35 Tier 2 and 1 Tier 3. After hand checks, none of the 12 new Tier 1 datasets is read from its own source, and 25 of the 48 have never been touched. The new finds fell from 33 to 7 and then 8, so the search is converging. Section 12 has the details.
+
+First data sweep (REQ-039, Round 37, 2 January 2027). The Desk then read the gaps it could reach: 81 numbers from 53 records, touching 35 datasets. 24 were read from the record itself (20 of them Tier 1) and 11 only through reports. Counting earlier rounds, about 38 of the 68 Tier 1 datasets have now been read from their own source at least once, against about 18 before the sweep (the scan's count, checked by hand in section 13). Section 13 has the details.
 
 ## 1. What the owner asked (paraphrased, the full message is in vault/requests/REQ-037.md)
 
@@ -405,6 +407,57 @@ Found by: 1 = by decider, 2 = the owner's example, 3 = professional desks.
 - NPR, UN sanctions on Iran return, 28 September 2025: https://www.npr.org/2025/09/28/nx-s1-5555869/un-sanctions-iran
 - SEC, Treasury clearing implementation, reviewed 2 December 2026: https://sec.gov/featured-topics/treasury-clearing-implementation (opened)
 - Pakistan Today (Reuters), China's surging Indonesian crude imports mask Iranian shipments, traders say, 21 November 2025: https://profit.pakistantoday.com.pk/2025/11/21/chinas-surging-indonesian-crude-imports-mask-iranian-shipments-traders-say/
+
+## 13. First data sweep results (REQ-039)
+
+Round 37 (2 January 2027) ran the first data sweep of section 11, decision 3, after the owner said to go ahead. It read clusters A to D, then what this machine can reach of E, F, G and I, and the section 12 Tier 1 datasets. Every number went into a new table, vault/data/readings.csv, with the record file and the exact cell it came from (decision D-37-01). The round's files are in round37/: BRIEF_R37.md (what was read, in plain words), five claim tables, VERIFY_R37.md (30 checks) and REDTEAM_R37.md (23 findings).
+
+### The short answer
+
+- 81 readings from 53 records. 31 records came straight from the publishers' own APIs and files, 22 through a web reader. 66 of the 81 readings rest on the record itself or an official page about it.
+- 35 of the 220 datasets have a reading. 24 were read from the record (20 Tier 1) and 11 only through news or specialist reports (all Tier 1). The 11 stay second-hand at T4 until their records are read (D-37-02).
+- With the earlier rounds, about 38 of the 68 Tier 1 datasets have now been read from their own source at least once: the 18 the scan found before the sweep and the 20 read in it.
+
+### Read from the record (24 datasets)
+
+| cluster | datasets | what the record shows (selected, dated) |
+|---|---|---|
+| A positioning | FIN-01, FIN-02 (CFTC), FIN-13, FIN-14, FIN-54 (OFR), FIN-29 (Japan MOF), FIN-48 (Taiwan's central bank) | 28 December 2026: leveraged funds net short Treasury futures worth 893.3 billion dollars of bonds, and the most short in 10-year note futures in 156 reports. Japanese residents net sellers of foreign long-term bonds in 2026 (5.8 trillion yen to 19 December). Taiwan's central bank net sales of dollars in 2026 Q1 and Q2 |
+| B footprints | GEO-02 (travel advisories), GEO-03 (FAA notices), GEO-06 (IAEA), GEO-16 (terror designations) | 8 designation notices in 2026. Cuba at Level 3 on 28 December. The newest FAA notice found for Venezuela expired in February 2026, so the one in force is not known |
+| C chokepoints and energy | ENE-02 (EIA-930), ENE-07 (SPR), ENE-22 (EIA weekly stocks) | The oil reserve at 255.7 million barrels in the week to 25 December, down 17.7 million in five weeks. US power demand up 2.6% in 2026 |
+| D AI and chips | ITA-01 (TSMC's own release), ITA-03 (Taiwan export orders), ITA-11 (1260H list) | Three court-ordered removals from the 1260H list (WuXi AppTec, Novogene, CXMT). TSMC's November revenue up 63.5% on a year |
+| E to I | RUL-12 (public inspection), LOG-09 (CBP messages), FIN-45 (BoJ), FIN-55 (loan survey), RET-05 (import prices), FIN-24 (household debt), FOO-01 (WASDE) | The Bank of Japan at around 1.5% from 21 December, with one opinion citing a risk to US AI investment after the midterms. Import prices up 9.7% on a year in November |
+
+### Only through reports so far (11 datasets)
+
+ENE-08 (OPEC's report), ENE-19 (Aramco's selling prices, a lead), FIN-43 (the yuan midpoint), FOO-11 (China's beef plant register), GEO-04 (China's sea warnings), GEO-05 (Taiwan's PLA count), GEO-17 (carrier positions, a specialist tracker), ITA-02 (Korea's exports), ITA-07 (MOFCOM's lists), LOG-03 (the Hormuz threat level) and MFG-16 (the cobalt and nickel quotas).
+
+### What the scan says now
+
+tools/data_audit.py was run again after the sweep (engine/scorecards/DATA_AUDIT_2027-01-02_R37.json). It sorts by keywords and links, so it is a guide, not a count.
+
+| result | before the sweep | after |
+|---|---|---|
+| Read from the record | 46 | 61 |
+| Seen second-hand | 82 | 86 |
+| Named only in plans | 34 | 30 |
+| Never touched | 58 | 43 |
+| Tier 1 never touched | 17 | 3 |
+
+Hand checks of the scan's moves. Seven datasets show as second-hand although the Desk read the record through an official twin the scan does not know: EIA-930 and the weekly petroleum tables (EIA's own data pages), the terror designations, the 1260H list and the public inspection desk (the Federal Register and govinfo), the loan survey (FRED) and WASDE (USDA's own text file). Four show as read although they are not, or only in part: DSCA (a stale copy was rejected), visa rules (the travel advisory page matched the pattern), DTCC (a reach check only) and Taiwan's monthly revenue (TSMC only, MOPS refused).
+
+### Still not read, and why
+
+- Tier 1 never touched: ITA-05 (US trade by product code, the Census API needs a free key), RUL-08 (Violation Tracker) and LAB-02 (WARN layoff notices).
+- Refused by the site: MOPS (a security refusal page), OPEC (HTTP 403), the bot check on www.cftc.gov. The first two and Aramco's own prices go to the owner's browser as browse list pass 5 (BLK-055 to BLK-057).
+- Need a free key: the EIA API and the Census trade API. Keys are the owner's own sign-up (D-37-03).
+- Not on this machine's allowed list: the Federal Reserve Board, IMF PortWatch's data, Taiwan's central bank and defense ministry, Korea's trade ministry and customs service, China's customs register and fixing page, UKMTO and the Census business survey. The Desk asked for these hosts on 2 January 2027.
+
+### What changes
+
+- The Vault now has a node for every catalog dataset, linked to its readings, so the Vault can be asked what the Desk last read for each one.
+- The storyline's first issue (REQ-036) can start from these readings once the owner says go.
+- The next sweep reads the records behind the 11 second-hand datasets, the three never-touched Tier 1 datasets, and the January releases named in section 8.
 
 ## Sources checked for this audit
 

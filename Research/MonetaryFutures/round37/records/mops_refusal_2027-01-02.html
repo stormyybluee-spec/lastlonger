@@ -1,0 +1,65 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+<script type="application/javascript">
+    var contactPhone = "(02)2327-2117, (02)2327-2226";
+
+    var currentURL = window.location.href;
+
+    var connectTime = new Date();
+
+    // 格式化日期時間
+    var formattedTime = connectTime.getFullYear() + "-" +
+        String(connectTime.getMonth() + 1).padStart(2, '0') + "-" +
+        String(connectTime.getDate()).padStart(2, '0') + " " +
+        String(connectTime.getHours()).padStart(2, '0') + ":" +
+        String(connectTime.getMinutes()).padStart(2, '0') + ":" +
+        String(connectTime.getSeconds()).padStart(2, '0');
+</script>
+</head>
+
+<body>
+
+因為安全性考量，您所執行的頁面無法呈現。<BR>
+FOR SECURITY REASONS, THIS PAGE CAN NOT BE ACCESSED.<BR>
+<BR>
+
+您可以<A HREF="javascript:history.back()">回上一頁</A>繼續其他動作，
+或撥打以下電話通報問題：
+<script>document.write(contactPhone);</script>。<BR>
+
+YOU COULD GO <A HREF="javascript:history.back()">BACK</A>
+TO PREVIOUS PAGE OR CALL US FOR FURTHER HELP：
+<script>document.write(contactPhone);</script>。<BR>
+
+<BR>
+
+錯誤代碼：7641438226736816565<BR>
+
+連線網址：
+<script>
+    document.write(
+        '<a href="' + encodeURI(currentURL) + '">' +
+        currentURL + '</a>'
+    );
+</script>
+<BR>
+
+連線時間：
+<script>
+    document.write(formattedTime);
+</script>
+<BR>
+
+<script type="application/javascript">
+    function getIP(json) {
+        document.write("您的IP：", json.ip);
+    }
+</script>
+
+<script type="application/javascript"
+src="https://api.ipify.org?format=jsonp&callback=getIP">
+</script>
+</body>
+</html>

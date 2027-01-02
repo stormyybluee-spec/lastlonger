@@ -756,5 +756,24 @@
   "landed": "1. Competing hypotheses: method step 8 and idea 4.6 of engine/PROPOSAL_2027-01-02_FORECAST.md now ask for at least three explanations for any contested move, or more when many sides are involved or the evidence is thin, each scored by the evidence against it. 2. AI chat fallback: PLAN 8.7 step 3b, engine/SOURCES.md, rules R-BLOCKED-SOURCE and R-SRC-AISUMMARY, decision D-BRW-04 and the browse list rules. When the owner's browser cannot open a page or find data, Google's AI chat may be prompted as a field expert and re-prompted with new wording. Its answers stay leads until three checks pass: a named record, that record opened showing the exact words or cell, and a second independent source. It is never used to get past a login, paywall, bot check or terms, and prompts carry no private data. 3. Triple check: section 12 of engine/DATA_AUDIT_2027-01-02.md. Three passes (by decider, by the owner's Greenland, Iran, Venezuela and Cuba example against China's position, and by what professional desks read) added 48 datasets to engine/data_catalog.json (12 Tier 1, 35 Tier 2, 1 Tier 3). None of the 12 new Tier 1 datasets is read from its own source, and 25 of the 48 were never touched. New finds fell from 33 to 7 and then 8, so the search is converging. The first data sweep gains the 12 new Tier 1 datasets and a new cluster, China's quiet levers",
   "left_out": [],
   "status": "done"
+ },
+ {
+  "id": "REQ-039",
+  "date": "2027-01-02",
+  "title": "The first data sweep of the audit's gaps",
+  "asks": [
+   "Do what the data audit calls for: search and read the data it found missing, starting with the first data sweep (clusters A to D, then B, E, F, G and the new cluster I), now that the X headline timeline is done"
+  ],
+  "rounds": [
+   "round37"
+  ],
+  "landed": "Round 37 read the audit's clusters A to D, then what this machine can reach of E, F, G and I, and the Tier 1 datasets of the audit's second pass: 81 readings from 53 records, kept in a new Vault table (vault/data/readings.csv) with the record file and the exact cell behind each number. 24 datasets were read from the record and 11 only through reports, so about 38 of the 68 Tier 1 datasets have now been read from their own source at least once, against about 18 before. Every number was recomputed (round37/VERIFY_R37.md) and the round was red teamed (round37/REDTEAM_R37.md). One old prediction was scored (P5-42, No), and the 40 older decisions flagged by the new browser fallback rule were re-checked and all hold. The audit's section 13 (engine/DATA_AUDIT_2027-01-02.md) has the results",
+  "left_out": [
+   "The EIA and Census APIs need free keys, which are the owner's own sign-up",
+   "Hosts this machine's network does not open were asked for: the Federal Reserve Board, IMF PortWatch's data, Taiwan's central bank and defense ministry, Korea's trade ministry and customs, China's customs register and fixing page, UKMTO and the Census business survey",
+   "MOPS, OPEC's report and Aramco's own prices refused the machine or are not on its list, so they go to the owner's browser as browse list pass 5 (BLK-055 to BLK-057)",
+   "11 datasets are read only through reports so far, and three Tier 1 datasets are still untouched (ITA-05, RUL-08, LAB-02)"
+  ],
+  "status": "done"
  }
 ]

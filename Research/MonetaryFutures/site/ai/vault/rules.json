@@ -257,7 +257,13 @@
   "scope": [
    "claim"
   ],
-  "changes": [],
+  "changes": [
+   {
+    "version": "6.2",
+    "date": "2027-01-02",
+    "what": "Covers AI chat answers too, such as Gemini (REQ-038): T5 and depth D0 until the three checks of PLAN 8.7 step 3b pass"
+   }
+  ],
   "status": "in force"
  },
  {
@@ -347,7 +353,7 @@
  {
   "id": "R-BLOCKED-SOURCE",
   "name": "Blocked sources: when a site or PDF refuses an AI tool, try a real browser, then a browser on the owner's computer, then ask the owner for the file. Never guess the content, never treat a summary of a blocked file as the file, and never use tricks to get around a site's block. Log it in vault/blocked.jsonl",
-  "where": "PLAN.md section 8.7, engine/ROLES.md, engine/SOURCES.md",
+  "where": "PLAN.md section 8.7 (step 3b added 2027-01-02), engine/ROLES.md, engine/SOURCES.md",
   "introduced": {
    "version": "5.4",
    "date": "2026-12-23"
@@ -355,7 +361,13 @@
   "scope": [
    "source"
   ],
-  "changes": [],
+  "changes": [
+   {
+    "version": "6.2",
+    "date": "2027-01-02",
+    "what": "Step 3b added at the owner's request (REQ-038): when the owner's browser cannot open a page or the data cannot be found, Gemini in the owner's browser may be prompted as an expert, as many times as needed, to find where the record lives. Its answers are leads until three checks pass (a named record, the record opened with the exact words or cell, a second independent source). It is never used to get past a login, paywall, bot check or terms"
+   }
+  ],
   "status": "active"
  },
  {

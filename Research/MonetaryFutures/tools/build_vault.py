@@ -11,6 +11,8 @@ It keeps what the reading pages leave out:
   vault/rules.json                every rule with the version and date it began and each later change
   vault/rechecks.jsonl            re-checks done after a rule change (clears a sweep flag)
   vault/leads.jsonl               leads from X waiting for a round to read their record (PLAN 5.10). Leads, never evidence
+  vault/data/readings.csv         every number read from an official dataset, with its record file, tier and depth (REQ-039)
+  engine/data_catalog.json        the datasets the Desk should read (REQ-037, REQ-038). Each becomes a dataset node
 This script reads those, plus claims.json and every round's prereg.json, and writes:
   vault/graph.json     nodes and typed links between them (tools/ask_vault.py reads this)
   vault/INDEX.md       counts, open carry-over items, the rule-change sweep, the price diet check, latest prices
@@ -135,6 +137,37 @@ for p in prices:
     link(p["id"], "in", "round" + p["round"])
     if p["confirms"]:
         link(p["id"], "confirms", p["confirms"])
+
+# datasets (engine/data_catalog.json) and the official data readings taken from them (vault/data/readings.csv, REQ-039)
+cf = root / "engine" / "data_catalog.json"
+catalog = json.loads(cf.read_text(encoding="utf-8"))["datasets"] if cf.exists() else []
+for c in catalog:
+    if c["id"] in nodes:
+        errors.append(f"dataset {c['id']}: id already used by another node")
+    node(c["id"], "dataset", f"{c['name']} ({c['publisher']}, tier {c['tier']}, {c['cadence']}). {c['shows']}", "engine/data_catalog.json", tier=c["tier"])
+RKEYS = ("id", "dataset", "series", "value", "unit", "period", "released", "publisher", "source_url", "record", "cell", "how", "tier", "depth", "status", "round")
+RSTATUS = {"read", "computed", "second-hand", "lead"}
+rf = V / "data" / "readings.csv"
+readings = list(csv.DictReader(open(rf, encoding="utf-8"))) if rf.exists() else []
+for x in readings:
+    where = f"reading {x['id']}"
+    for k in RKEYS:
+        if not x.get(k):
+            errors.append(f"{where}: empty {k}")
+    if x["dataset"] not in {c["id"] for c in catalog}:
+        errors.append(f"{where}: dataset {x['dataset']} is not in engine/data_catalog.json")
+    if x["status"] not in RSTATUS:
+        errors.append(f"{where}: status '{x['status']}' not one of {sorted(RSTATUS)}")
+    if not (root / x["record"]).exists():
+        errors.append(f"{where}: record file {x['record']} missing")
+    if re.match(r"T[01]", x["tier"]) and x["depth"] not in ("D2", "D3"):
+        errors.append(f"{where}: a T0 or T1 reading needs depth D2 or D3 (R-DEPTH)")
+    if x["status"] in ("second-hand", "lead") and re.match(r"T[012]", x["tier"]):
+        errors.append(f"{where}: a second-hand reading or a lead is tiered T3 or below until its record is read")
+    node(x["id"], "reading", f"{x['series']}: {x['value']} {x['unit']}, for {x['period']} ({x['publisher']}, released {x['released']}, {x['status']}, {x['tier']} {x['depth']}). {x['note']}",
+         "vault/data/readings.csv", date=x["released"], status=x["status"], url=x["source_url"])
+    link(x["id"], "reads", x["dataset"])
+    link(x["id"], "in", "round" + x["round"])
 
 # rounds reserved in the plan but not yet run (PLAN.md section 10)
 for r, why in (("round19", "Level 3 chapter, the gate"), ("round22", "Level 3 chapter, the lever")):
@@ -290,6 +323,15 @@ else:
 L += ["", "## Price diet check (PLAN 8.6: at most two prices or money figures in the visible part of a Desk card, five in the whole card)", "",
       "Cards made before version 5.3 are listed so they can be slimmed when next touched.", ""]
 L += [f"- {f} item {i}: {a} visible, {b} in the whole card" for f, i, a, b in diet] or ["All Desk cards pass."]
+if readings:
+    swept = sorted({x["dataset"] for x in readings})
+    t1 = [c["id"] for c in catalog if c["tier"] == 1]
+    L += ["", "## Official data readings (vault/data/readings.csv, REQ-039)", "",
+          f"{len(readings)} readings from {len(swept)} of the {len(catalog)} catalog datasets ({sum(1 for c in t1 if c in swept)} of {len(t1)} Tier 1). "
+          + ", ".join(f"{sum(1 for x in readings if x['status'] == s)} {s}" for s in ("read", "computed", "second-hand", "lead"))
+          + ". A second-hand reading comes from a report that quotes the record, and a lead waits for its record to be read.", "",
+          "| dataset | series | value | for | status | tier, depth | id |", "|---|---|---|---|---|---|---|"]
+    L += [f"| {x['dataset']} | {x['series']} | {x['value']} {x['unit']} | {x['period']} | {x['status']} | {x['tier']} {x['depth']} | {x['id']} |" for x in readings]
 L += ["", "## Latest reading per instrument", "", "| instrument | value | kind | venue | as of | status | id |", "|---|---|---|---|---|---|---|"]
 latest = {}
 for p in prices:

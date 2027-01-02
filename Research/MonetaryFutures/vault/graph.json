@@ -1,5 +1,5 @@
 {
-"built": "2027-01-01",
+"built": "2027-01-02",
 "nodes": [
 {
 "id": "round0",
@@ -180,6 +180,12 @@
 "type": "round",
 "text": "Round 36: the X evidence, checked post by post (REQ-035)",
 "file": "round36"
+},
+{
+"id": "round37",
+"type": "round",
+"text": "Round 37: the first data sweep of the audit's gaps (REQ-039)",
+"file": "round37"
 },
 {
 "id": "round4",
@@ -726,6 +732,20 @@
 "date": "2027-01-01",
 "status": "done",
 "left_out": []
+},
+{
+"id": "REQ-039",
+"type": "request",
+"text": "The first data sweep of the audit's gaps. Asks: Do what the data audit calls for: search and read the data it found missing, starting with the first data sweep (clusters A to D, then B, E, F, G and the new cluster I), now that the X headline timeline is done. Left out: The EIA and Census APIs need free keys, which are the owner's own sign-up / Hosts this machine's network does not open were asked for: the Federal Reserve Board, IMF PortWatch's data, Taiwan's central bank and defense ministry, Korea's trade ministry and customs, China's customs register and fixing page, UKMTO and the Census business survey / MOPS, OPEC's report and Aramco's own prices refused the machine or are not on its list, so they go to the owner's browser as browse list pass 5 (BLK-055 to BLK-057) / 11 datasets are read only through reports so far, and three Tier 1 datasets are still untouched (ITA-05, RUL-08, LAB-02)",
+"file": "vault/requests/REQ-039.md",
+"date": "2027-01-02",
+"status": "done",
+"left_out": [
+"The EIA and Census APIs need free keys, which are the owner's own sign-up",
+"Hosts this machine's network does not open were asked for: the Federal Reserve Board, IMF PortWatch's data, Taiwan's central bank and defense ministry, Korea's trade ministry and customs, China's customs register and fixing page, UKMTO and the Census business survey",
+"MOPS, OPEC's report and Aramco's own prices refused the machine or are not on its list, so they go to the owner's browser as browse list pass 5 (BLK-055 to BLK-057)",
+"11 datasets are read only through reports so far, and three Tier 1 datasets are still untouched (ITA-05, RUL-08, LAB-02)"
+]
 },
 {
 "id": "SRC-004A",
@@ -31824,7 +31844,7 @@
 "text": "FIMA repo weekly average above $1B in any H.4.1 week",
 "file": "round5/prereg.json",
 "date": "2026-12-31",
-"status": "open"
+"status": "scored"
 },
 {
 "id": "P5-43",
@@ -34859,6 +34879,2275 @@
 "status": "single"
 },
 {
+"id": "FIN-01",
+"type": "dataset",
+"text": "Commitments of Traders, legacy and disaggregated (commodities) (CFTC, tier 1, weekly, Friday 15:30 New York for Tuesday positions). Who holds oil, gas, metal and grain futures, split into producers, swap dealers, managed money and others. Shows crowded bets before they unwind",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "FIN-02",
+"type": "dataset",
+"text": "Traders in Financial Futures (TFF) (CFTC, tier 1, weekly, with the COT). Asset managers, leveraged funds and dealers in Treasury, SOFR, stock index, currency and bitcoin futures. The leveraged-fund Treasury short is the footprint of the basis trade",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "FIN-03",
+"type": "dataset",
+"text": "Bank Participation Report (CFTC, tier 2, monthly). How much of each futures market (gold, silver, oil, Treasuries) big banks hold, long and short",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-04",
+"type": "dataset",
+"text": "Commodity index traders supplement and weekly swaps report (CFTC, tier 3, weekly). Index money in farm futures, swap notional by asset class",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "FIN-05",
+"type": "dataset",
+"text": "LME Commitments of Traders and large position banding (London Metal Exchange, tier 2, weekly and daily). Who holds copper, aluminium and nickel, and whether one holder dominates stocks or nearby contracts",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-06",
+"type": "dataset",
+"text": "Exchange margin changes (CME Clearing, ICE, SHFE advisories) (CME Group, ICE, Shanghai Futures Exchange, tier 2, as issued). Margin hikes force leveraged holders to sell. Silver in 2011 and several squeezes since turned on margin notices",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-07",
+"type": "dataset",
+"text": "Treasury auction results with bidder shares and tails (Treasury (TreasuryDirect, Fiscal Data), tier 1, every auction). Foreign (indirect), domestic (direct) and dealer takeup, and tails against when-issued yields. The Desk's S4 test already names auction tails",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "FIN-08",
+"type": "dataset",
+"text": "Investor class auction allotments (Treasury, tier 2, monthly). Which investor classes (foreign official, funds, pensions, banks, dealers) actually bought each Treasury auction",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-09",
+"type": "dataset",
+"text": "Quarterly Refunding (statement, borrowing estimates, TBAC charge and financing tables) (Treasury and the Treasury Borrowing Advisory Committee, tier 1, quarterly, early Feb, May, Aug, Nov). How the Treasury will finance the deficit: bill share, coupon sizes, buybacks. The Treasury's own decision, in writing, with dealer advice",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "FIN-10",
+"type": "dataset",
+"text": "Daily Treasury Statement detail: customs duties and tax deposits (Treasury (Fiscal Data), tier 1, daily). Tariff money collected day by day, and tax receipts. After the Supreme Court struck down the IEEPA tariffs on 20 Feb 2026, this daily line shows what is still collected and any refunds",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "FIN-11",
+"type": "dataset",
+"text": "Monthly Treasury Statement and CBO Monthly Budget Review (Treasury and CBO, tier 2, monthly). Deficit, interest cost and customs receipts by month",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-12",
+"type": "dataset",
+"text": "NY Fed Primary Dealer Statistics (Federal Reserve Bank of New York, tier 2, weekly, Thursday). Dealers' Treasury inventory and repo financing. Full dealer balance sheets were the stress point in March 2020 and April 2025",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-13",
+"type": "dataset",
+"text": "OFR repo market data (DVP, GCF, tri-party) and the Short-term Funding Monitor (Office of Financial Research, tier 1, daily). Repo volumes and rates by segment and tenor, where funding stress shows first",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "FIN-14",
+"type": "dataset",
+"text": "OFR Hedge Fund Monitor (Form PF aggregates) (Office of Financial Research, from SEC Form PF, tier 1, quarterly). Hedge fund leverage, repo borrowing and Treasury futures shorts: the size of the basis trade",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "FIN-15",
+"type": "dataset",
+"text": "OFR Money Market Fund Monitor (from N-MFP) (Office of Financial Research, from SEC Form N-MFP, tier 2, monthly). Where more than 7 trillion dollars of money fund cash is lent: T-bills, repo, the Fed",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-16",
+"type": "dataset",
+"text": "FINRA margin statistics (customer margin debt) (FINRA, tier 1, monthly). Borrowed money in US stock accounts. Peaks in margin debt came before the 2000, 2007 and 2021 tops",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "FIN-17",
+"type": "dataset",
+"text": "FINRA short interest and Reg SHO short volume (FINRA, tier 3, twice a month, daily). Crowded short bets in single stocks",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "FIN-18",
+"type": "dataset",
+"text": "SEC Form 13F holdings (SEC EDGAR, tier 2, quarterly, 45 days after quarter end). What big managers own, and what they sold",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-19",
+"type": "dataset",
+"text": "SEC Form 4 insider trades and 13D/13G stakes (SEC EDGAR, tier 2, daily). What company insiders and activists do with their own money",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-20",
+"type": "dataset",
+"text": "FDIC Quarterly Banking Profile (FDIC, tier 2, quarterly). Unrealised losses, problem bank count, loan quality by type",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-21",
+"type": "dataset",
+"text": "FFIEC Call Reports, bank by bank (FFIEC, tier 3, quarterly). Which banks hold which risks (office loans, securities losses, deposits)",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "FIN-22",
+"type": "dataset",
+"text": "Federal Home Loan Bank advances (FHLBank Office of Finance, tier 2, quarterly). Banks' emergency borrowing. Advances jumped before and after the 2023 failures",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-23",
+"type": "dataset",
+"text": "Senior Credit Officer Opinion Survey (SCOOS) (Federal Reserve Board, tier 2, quarterly). Dealer financing terms and margins for hedge funds and other clients",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-24",
+"type": "dataset",
+"text": "NY Fed Household Debt and Credit Report (Federal Reserve Bank of New York, tier 1, quarterly). Delinquency on cards, car loans, student loans and mortgages, by age and income area",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "FIN-25",
+"type": "dataset",
+"text": "Fed G.19 consumer credit (Federal Reserve Board, tier 3, monthly). Card and car loan growth",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "FIN-26",
+"type": "dataset",
+"text": "NY Fed Survey of Consumer Expectations (Federal Reserve Bank of New York, tier 2, monthly). Inflation, job loss and credit access expectations, from a panel",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-27",
+"type": "dataset",
+"text": "Life insurers' private credit and offshore reinsurance data (NAIC, Bermuda Monetary Authority, Fed FSR, tier 2, annual and quarterly). How much private credit sits with life insurers, and how much risk is moved to Bermuda",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-28",
+"type": "dataset",
+"text": "Stablecoin reserve reports (Issuers, under the GENIUS Act monthly disclosure rules, tier 2, monthly). T-bill holdings of the big stablecoins, a new buyer of US debt",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-29",
+"type": "dataset",
+"text": "Japan MOF weekly international transactions in securities (Japan Ministry of Finance, tier 1, weekly, Thursday). Whether Japanese money is leaving or coming home (foreign bonds and stocks), and foreign buying of JGBs. The largest creditor nation's flows",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "FIN-30",
+"type": "dataset",
+"text": "JGB auction results (20, 30 and 40 year) (Japan Ministry of Finance, tier 2, each auction). Demand for super-long JGBs, one driver of long bond yields around the world",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-31",
+"type": "dataset",
+"text": "BoJ Tankan survey (Bank of Japan, tier 2, quarterly (early Apr, Jul, Oct, mid-Dec)). Large firms' conditions, prices and plans, a main input for BoJ rate moves",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-32",
+"type": "dataset",
+"text": "JPX trading by investor type (Japan Exchange Group, tier 3, weekly). Foreign investors' net buying or selling of Japanese stocks",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "FIN-33",
+"type": "dataset",
+"text": "ECB TARGET balances (European Central Bank, tier 3, monthly). Money moving inside the euro area, a sign of capital flight",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "FIN-34",
+"type": "dataset",
+"text": "China SAFE bank FX settlement and the state banks' footprints (State Administration of Foreign Exchange, tier 1, monthly). Whether exporters convert dollars to yuan or keep them abroad, and hidden support for the yuan through state banks",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "FIN-35",
+"type": "dataset",
+"text": "China total social financing, new yuan loans, M1 and M2 (People's Bank of China, tier 2, monthly). China's credit impulse, which leads its imports and commodity demand",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-36",
+"type": "dataset",
+"text": "Stock Connect southbound and northbound flows (HKEX, tier 3, daily). Mainland money moving into Hong Kong stocks",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "FIN-37",
+"type": "dataset",
+"text": "BIS international banking and debt securities statistics (Bank for International Settlements, tier 2, quarterly). Cross-border dollar lending by country, the hidden dollar funding map",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-38",
+"type": "dataset",
+"text": "BIS Triennial Survey of FX turnover (Bank for International Settlements, tier 2, every three years (2025 survey published in late 2025)). Each currency's share of world FX trading, a hard test of yuan and dollar claims",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-39",
+"type": "dataset",
+"text": "COMEX and LBMA vault stocks, and EFP premiums (CME Group and LBMA, tier 2, daily and monthly). Where physical gold and silver sit and how tight London is. The 2025 squeezes showed up here first",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-40",
+"type": "dataset",
+"text": "Shanghai Gold Exchange withdrawals and premiums, SHFE stocks (SGE and SHFE, tier 3, weekly). Chinese physical demand for gold, silver and base metals",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "FIN-41",
+"type": "dataset",
+"text": "Bank capital rule changes (eSLR, Basel III endgame, stress test results) (Federal Reserve, FDIC, OCC, tier 2, as issued, stress tests each June). How much Treasury buying room banks get, which changes the plumbing",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "RET-01",
+"type": "dataset",
+"text": "Census advance retail sales and quarterly e-commerce (Census Bureau, tier 2, monthly, quarterly). Spending by store type and the online share",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "RET-02",
+"type": "dataset",
+"text": "Chicago Fed Advance Retail Trade Summary (CARTS) (Federal Reserve Bank of Chicago, tier 2, weekly). A nowcast of retail sales before Census, useful when official data is late",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "RET-03",
+"type": "dataset",
+"text": "IRS filing season statistics (Internal Revenue Service, tier 2, weekly, February to April). Refund counts and sizes week by week, which move spring spending",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "RET-04",
+"type": "dataset",
+"text": "Census Business Trends and Outlook Survey (BTOS) (Census Bureau, tier 1, every two weeks). Share of firms using AI, and firms' price and demand expectations, from a large official survey",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "RET-05",
+"type": "dataset",
+"text": "BLS import and export price indexes (Bureau of Labor Statistics, tier 1, monthly). Whether foreign sellers cut prices to absorb tariffs or US buyers pay them",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "RET-06",
+"type": "dataset",
+"text": "Bankruptcy filings (US Courts quarterly, Epiq monthly) (Administrative Office of the US Courts, tier 2, quarterly). Household and business distress",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "RET-07",
+"type": "dataset",
+"text": "SNAP participation and benefit data (USDA Food and Nutrition Service, tier 2, monthly). Spending power of low-income households, after the 2025 law's cuts and the November 2025 benefit lapse",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "RET-08",
+"type": "dataset",
+"text": "Federal student aid portfolio and collections (Department of Education, Federal Student Aid, tier 2, quarterly). Defaults and collections after collections restarted in 2025",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "RET-09",
+"type": "dataset",
+"text": "Consumer surveys (University of Michigan, NFIB, Conference Board) (University of Michigan, NFIB, Conference Board, tier 3, monthly). Mood, price plans and uncertainty of households and small firms",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "HEA-01",
+"type": "dataset",
+"text": "Medicare Advantage Advance Notice and Rate Announcement (CMS, tier 1, Advance Notice late Jan or early Feb, final rate early April). Payment rates for the next year for private Medicare plans, which move insurers' profits more than any headline",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "HEA-02",
+"type": "dataset",
+"text": "Medicare drug price negotiation (selected drugs and negotiated prices) (CMS, tier 1, selected list by 1 February, prices by 30 November). Which top drugs get price cuts and by how much",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "HEA-03",
+"type": "dataset",
+"text": "Pharma tariff and pricing deals (Section 232 pharma, most-favoured-nation deals, TrumpRx) (White House, Commerce, HHS, tier 1, as issued). Which drugmakers traded price cuts or US plants for tariff relief, a textbook case of rules as a bargaining chip",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "HEA-04",
+"type": "dataset",
+"text": "Medicare Trustees Report (Social Security and Medicare Trustees, tier 2, yearly, spring or summer). The year the hospital trust fund runs short, which forces deciders to act",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "HEA-05",
+"type": "dataset",
+"text": "ACA marketplace enrollment and effectuated enrollment (CMS, tier 2, weekly in open enrollment, then quarterly). How many people dropped coverage after the enhanced subsidies lapsed at the end of 2025. KFF counted about 3 million fewer enrollees in 2026",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "HEA-06",
+"type": "dataset",
+"text": "Medicaid and CHIP enrollment (CMS, tier 2, monthly). Coverage losses ahead of the 2025 law's work requirements",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "HEA-07",
+"type": "dataset",
+"text": "FDA decisions: approvals, complete response letters, advisory committees, PDUFA dates (FDA, tier 2, ongoing). Drug pipeline outcomes. FDA began publishing complete response letters in 2025",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "HEA-08",
+"type": "dataset",
+"text": "FDA drug shortages database (FDA, tier 2, ongoing). Supply stress in generic drugs, many made with Chinese and Indian inputs",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "HEA-09",
+"type": "dataset",
+"text": "CDC wastewater, FluView and measles counts (CDC, tier 2, weekly). Outbreaks before case counts rise",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "HEA-10",
+"type": "dataset",
+"text": "CMS National Health Expenditure accounts (CMS, tier 3, yearly). Health spending share of GDP and who pays",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "HEA-11",
+"type": "dataset",
+"text": "NIH RePORTER grants and ClinicalTrials.gov (NIH, tier 3, ongoing). Research money cut or moved, and trial starts and stops",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "CRE-01",
+"type": "dataset",
+"text": "Census construction spending (C30) (Census Bureau, tier 2, monthly). Spending on data centres, factories, homes and public works",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "CRE-02",
+"type": "dataset",
+"text": "Commercial property loan stress (CMBS delinquency, bank office loans) (Trepp (private), FDIC, Fed, tier 2, monthly, quarterly). Office and other property loans going bad, and which lenders hold them",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "CRE-03",
+"type": "dataset",
+"text": "China 70-city home prices, property investment and sales (National Bureau of Statistics of China, tier 1, monthly). The depth of China's property slump, which drives its steel, copper and local government finances",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "CRE-04",
+"type": "dataset",
+"text": "Housing vacancies and homeownership (HVS) (Census Bureau, tier 3, quarterly). Vacancy and ownership rates",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "CRE-05",
+"type": "dataset",
+"text": "Architecture Billings Index and Dodge Momentum Index (AIA, Dodge (private), tier 3, monthly). Non-home building plans 6 to 12 months ahead, including data centres",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "ENE-01",
+"type": "dataset",
+"text": "EIA weekly natural gas storage report (Energy Information Administration, tier 2, weekly, Thursday). The US gas buffer as LNG exports and data centres pull more gas",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "ENE-02",
+"type": "dataset",
+"text": "EIA-930 hourly electric grid monitor (Energy Information Administration, tier 1, hourly). Power demand by region, the cleanest public read of data centre load in Texas, Virginia and the PJM area",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "ENE-03",
+"type": "dataset",
+"text": "EIA-860M monthly generator inventory (Energy Information Administration, tier 2, monthly). Planned power plants, delays and retirements, against the gas turbine backlog",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "ENE-04",
+"type": "dataset",
+"text": "PJM capacity auction results and grid operators' large-load queues (PJM, ERCOT and other grid operators, tier 1, yearly auction, monthly queues). What AI data centres do to power prices and reliability. PJM's 2028/2029 auction, held in July 2026, cleared at the price cap and fell short of the reliability target (PJM results report)",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "ENE-05",
+"type": "dataset",
+"text": "FERC dockets (large-load interconnection, pipelines, LNG) (Federal Energy Regulatory Commission, tier 2, ongoing). Rules on who pays for grid links to data centres, and pipeline approvals",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "ENE-06",
+"type": "dataset",
+"text": "NERC winter and summer reliability assessments (North American Electric Reliability Corporation, tier 2, twice a year (Nov, May)). Regions at risk of blackouts",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "ENE-07",
+"type": "dataset",
+"text": "Strategic Petroleum Reserve levels and sale or refill notices (Department of Energy, tier 2, weekly and as issued). Government oil buying and selling, a decider's lever on prices",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "ENE-08",
+"type": "dataset",
+"text": "OPEC Monthly Oil Market Report (secondary-source output) (OPEC, tier 1, monthly). Each member's output by independent estimates, so who is cheating on quota or adding barrels",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "ENE-09",
+"type": "dataset",
+"text": "IEA Oil Market Report and Gas Market Report (International Energy Agency, tier 2, monthly). World oil balance and stocks, a rival view to OPEC",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "ENE-10",
+"type": "dataset",
+"text": "JODI oil and gas world databases (Joint Organisations Data Initiative, tier 2, monthly). Production, demand and stocks by country from national sources",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "ENE-11",
+"type": "dataset",
+"text": "Russian budget oil and gas revenue, Urals tax price, National Wealth Fund (Russian Ministry of Finance, tier 1, monthly). How much money sanctions and low prices take from the war budget, and how long the buffer lasts",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "ENE-12",
+"type": "dataset",
+"text": "EU gas storage (GIE AGSI+) and pipeline flows (ENTSOG) (Gas Infrastructure Europe, ENTSOG, tier 2, daily). Europe's winter gas buffer and which pipes still run",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "ENE-13",
+"type": "dataset",
+"text": "China energy output and crude imports (NBS and customs) (National Bureau of Statistics of China, China Customs, tier 2, monthly). Refinery runs, coal and power output, and crude imports by origin",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "ENE-14",
+"type": "dataset",
+"text": "India oil imports by origin (PPAC, commerce ministry) (Government of India, tier 2, monthly). Russian crude share in India, the swing buyer under US pressure",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "ENE-15",
+"type": "dataset",
+"text": "Nuclear and uranium (NRC dockets, DOE reactor programme, uranium reports) (NRC, DOE, EIA, tier 3, ongoing). Restarts, new reactor licences and fuel supply for AI power",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "ENE-16",
+"type": "dataset",
+"text": "Rig counts (Baker Hughes (private), tier 3, weekly). Drilling activity that leads US output",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "CAR-01",
+"type": "dataset",
+"text": "Light vehicle sales (SAAR) (BEA from Wards, tier 2, monthly). US car demand and the pull-forward before tariffs",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "CAR-02",
+"type": "dataset",
+"text": "Subprime auto loan stress (NY Fed, rating agencies (ABS indexes), tier 2, monthly, quarterly). Subprime car loan defaults. Two subprime car lenders, Tricolor and PrimaLend, went bankrupt in September and October 2025",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "CAR-03",
+"type": "dataset",
+"text": "NHTSA recalls, automated vehicle rules and crash reports (NHTSA, tier 2, ongoing). The rule price for robotaxis and driver assistance",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "CAR-04",
+"type": "dataset",
+"text": "China car sales and exports (CPCA, CAAM) (China Passenger Car Association, CAAM, tier 2, monthly). China's EV price war and export surge",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "CAR-05",
+"type": "dataset",
+"text": "China rare earth and magnet exports by country (China Customs (monthly detail), tier 1, monthly). Whether licences flow after the 2025 truce, the clearest read of China's main chip",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "CAR-06",
+"type": "dataset",
+"text": "EU car registrations (ACEA) (ACEA, tier 3, monthly). Chinese brands' share in Europe after EU duties",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "CAR-07",
+"type": "dataset",
+"text": "Vehicle emissions and fuel economy rules (EPA, DOT) (EPA, NHTSA via Federal Register, tier 2, as issued). The rule price for carmakers after the 2025 rollback proposals",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "ITA-01",
+"type": "dataset",
+"text": "Taiwan monthly revenue filings (TSMC, Hon Hai, Quanta, Wistron, Wiwynn) (Taiwan Stock Exchange MOPS, tier 1, monthly, by the 10th). AI chip and server demand a month before earnings, from legally required filings",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "ITA-02",
+"type": "dataset",
+"text": "Korea first 10 and 20 day exports (chips) (Korea Customs Service, tier 1, every 10 days). The earliest hard read on world chip demand each month",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "ITA-03",
+"type": "dataset",
+"text": "Taiwan exports and export orders (Taiwan Ministry of Finance, Ministry of Economic Affairs, tier 1, monthly). AI hardware orders and shipments, by product and destination",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "ITA-04",
+"type": "dataset",
+"text": "Chip industry counts (WSTS, SIA, SEMI, SEAJ) (Industry bodies, tier 2, monthly). Chip sales and chip tool orders by region",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "ITA-05",
+"type": "dataset",
+"text": "US trade by product code (HS 8471, 8473, 8542) (Census Bureau (USA Trade Online), USITC DataWeb, tier 1, monthly). AI server and chip imports by source country, which exploded in 2025 from Mexico and Taiwan",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "ITA-06",
+"type": "dataset",
+"text": "US chip export controls (Entity List, licence policy for AI chips) (Commerce Department, Bureau of Industry and Security, tier 1, as issued). Which firms and chips are cut off or let through, and at what price",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "ITA-07",
+"type": "dataset",
+"text": "China's counter-moves (MOFCOM export controls, unreliable entity list, SAMR probes) (MOFCOM, SAMR, tier 1, as issued). Beijing's answer to US chip rules: mineral licences, probes of US chip firms",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "ITA-08",
+"type": "dataset",
+"text": "Big tech capital spending in quarterly filings (SEC EDGAR (10-Q, 10-K), tier 1, quarterly). The AI build-out in dollars, firm by firm, with guidance",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "ITA-09",
+"type": "dataset",
+"text": "CHIPS Act awards and US government stakes in chip firms (Commerce Department, tier 2, as issued). Where subsidies and state ownership go",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "ITA-10",
+"type": "dataset",
+"text": "AI rules (EU AI Act dates, US state laws, federal preemption) (EU, US states, White House, tier 2, as issued). The rule price for AI firms, and who fights which rule",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "TEL-01",
+"type": "dataset",
+"text": "FCC spectrum auctions (AWS-3, upper C-band) (FCC, tier 2, as scheduled). Who buys airwaves and at what price, set by the 2025 law",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "TEL-02",
+"type": "dataset",
+"text": "FCC Covered List and equipment bans (FCC, tier 2, as issued). Chinese gear and drones pushed out of US networks",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "TEL-03",
+"type": "dataset",
+"text": "Undersea cable licences and cable damage incidents (FCC, NATO, coast guards, tier 2, as issued). Chokepoints for data, and sabotage risk in the Baltic and around Taiwan",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "TEL-04",
+"type": "dataset",
+"text": "Broadband and satellite (NTIA BEAD, FCC and ITU satellite filings) (NTIA, FCC, ITU, tier 3, as issued). Rural broadband money and the satellite share, Starlink against rivals",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "LOG-01",
+"type": "dataset",
+"text": "IMF PortWatch (port calls and chokepoint transits) (IMF with the University of Oxford, tier 1, daily data, weekly updates). Ship transits through Hormuz, Bab el-Mandeb, Suez, Panama, Malacca and others from satellite ship tracking, free",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "LOG-02",
+"type": "dataset",
+"text": "Panama Canal transits and draft limits, Suez Canal revenue (Panama Canal Authority, Suez Canal Authority, tier 2, daily, monthly). Two chokepoints that deciders fight over",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "LOG-03",
+"type": "dataset",
+"text": "Maritime security advisories (UKMTO, JMIC, MARAD) (UK Maritime Trade Operations, Joint Maritime Information Center, US Maritime Administration, tier 1, as issued). Attacks, seizures and GPS jamming in the Red Sea, Hormuz, Black Sea and the Caribbean, before insurers reprice",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "LOG-04",
+"type": "dataset",
+"text": "Port of Los Angeles and Long Beach container counts (Port authorities, tier 2, monthly). Import rush and slump around tariff dates",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "LOG-05",
+"type": "dataset",
+"text": "US ship fees and port rules (Section 301 on China-linked ships) (USTR, tier 2, as issued). Fees on China-linked ships, paused in November 2025 as part of the US and China truce (Federal Register, 13 Nov 2025)",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "LOG-06",
+"type": "dataset",
+"text": "CBP trade statistics and de minimis parcels (US Customs and Border Protection, tier 2, monthly). Duties collected and parcel volumes after de minimis ended in 2025",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "LOG-07",
+"type": "dataset",
+"text": "Freight indexes (Drewry WCI, SCFI, Baltic Dry) and rail traffic (Drewry, Shanghai Shipping Exchange, Baltic Exchange, AAR, tier 3, weekly). Shipping rates and rail loads",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "LOG-08",
+"type": "dataset",
+"text": "USDA Grain Transportation Report and river locks (USDA AMS, Army Corps of Engineers, tier 3, weekly). Barge, rail and ocean freight for farm exports",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "TRV-01",
+"type": "dataset",
+"text": "TSA checkpoint travel numbers (Transportation Security Administration, tier 2, daily). US air travel demand in real time",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "TRV-02",
+"type": "dataset",
+"text": "International arrivals to the US (NTTO I-94) and Canadian return trips (Commerce NTTO, Statistics Canada, tier 1, monthly). How politics moves travel, for example Canadian trips to the US during the 2025 tariff dispute",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "TRV-03",
+"type": "dataset",
+"text": "Asian visitor arrivals (JNTO, China holiday trips, Thailand, Malaysia) (Tourism agencies, tier 2, monthly and holiday). Travel flows as a lever, as in the 2025 China and Japan row",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "TRV-04",
+"type": "dataset",
+"text": "Visa rules and counts (travel bans, visa fees, H-1B fee) (State Department, DHS, tier 2, as issued). People flows and the price of entry, set by deciders",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "TRV-05",
+"type": "dataset",
+"text": "UN Tourism barometer and hotel data (UN Tourism, STR (private), tier 3, quarterly, weekly). World travel trends and hotel demand",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "FOO-01",
+"type": "dataset",
+"text": "WASDE (world supply and demand estimates) (USDA, tier 1, monthly). Grain, oilseed and meat balances for the US and the world",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "FOO-02",
+"type": "dataset",
+"text": "USDA export sales and daily flash sales (USDA Foreign Agricultural Service, tier 1, weekly (Thursday) and daily). Whether China buys the US soybeans promised in the 2025 deal, sale by sale",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "FOO-03",
+"type": "dataset",
+"text": "NASS crop and livestock reports (Crop Progress, Acreage, Grain Stocks, Cattle on Feed, Hogs and Pigs) (USDA NASS, tier 2, weekly and quarterly). Supply shocks in grain and meat",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FOO-04",
+"type": "dataset",
+"text": "USDA Food Price Outlook (USDA ERS, tier 2, monthly). Food inflation forecast by item (beef, eggs, coffee)",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FOO-05",
+"type": "dataset",
+"text": "FAO Food Price Index and AMIS Market Monitor (FAO, G20 AMIS, tier 2, monthly). World food prices and stocks",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FOO-06",
+"type": "dataset",
+"text": "Animal disease (bird flu, New World screwworm) (USDA APHIS, tier 2, ongoing). Egg prices, beef prices and the ban on cattle from Mexico",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FOO-07",
+"type": "dataset",
+"text": "Weather risk (NOAA ENSO outlook, Drought Monitor) (NOAA, US Drought Monitor, tier 2, monthly, weekly). La Nina and El Nino odds and drought, which move crops and power",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FOO-08",
+"type": "dataset",
+"text": "China's food balance and import sources (CASDE, customs, CONAB Brazil) (China agriculture ministry, CONAB, tier 2, monthly). Whether China buys from Brazil and Argentina instead of the US",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FOO-09",
+"type": "dataset",
+"text": "World Bank commodity prices (Pink Sheet), fertiliser (World Bank, tier 3, monthly). Fertiliser and food input prices",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "FOO-10",
+"type": "dataset",
+"text": "Famine and food crisis warnings (FEWS NET, IPC) (FEWS NET, IPC, tier 3, monthly). Food crises that drive migration and conflict",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "MFG-01",
+"type": "dataset",
+"text": "Industrial production and capacity use (G.17) (Federal Reserve Board, tier 2, monthly). Factory output and slack",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "MFG-02",
+"type": "dataset",
+"text": "Factory orders and core capital goods orders (M3, durable goods) (Census Bureau, tier 2, monthly). Business investment plans outside the big tech firms",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "MFG-03",
+"type": "dataset",
+"text": "Quarterly Financial Report (profits by industry) (Census Bureau, tier 2, quarterly). Margins of manufacturers and retailers under tariffs",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "MFG-04",
+"type": "dataset",
+"text": "Regional Fed factory surveys (New York, Philadelphia, Richmond, Kansas City, Dallas) (Regional Federal Reserve Banks, tier 2, monthly). Prices paid and received, and firms' own comments on tariffs and AI",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "MFG-05",
+"type": "dataset",
+"text": "USGS Mineral Commodity Summaries and the critical minerals list (US Geological Survey, tier 1, yearly (late January), list updated 2025). Import dependence for about 90 minerals and China's share of each, the map of chips in the mineral contest",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "MFG-06",
+"type": "dataset",
+"text": "Section 232 investigations and tariff proclamations (Commerce Department, White House, Federal Register, tier 1, as issued). Which sectors get tariffs under national security law (steel, copper, lumber, trucks, chips, drugs, minerals, aircraft, robots). A court ruling on other tariffs leaves these standing",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "MFG-07",
+"type": "dataset",
+"text": "US government equity stakes and state deals (golden share, Office of Strategic Capital, Defense Production Act) (Commerce, Defense, Energy departments, tier 1, as issued). The state as shareholder in MP Materials, Intel, Lithium Americas and others, a new decider tool",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "MFG-08",
+"type": "dataset",
+"text": "DSCA arms sale notifications (Defense Security Cooperation Agency, tier 1, as issued). Who the US arms and with what, a costly signal of intent (Taiwan, Gulf, Europe)",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "MFG-09",
+"type": "dataset",
+"text": "Defense contract announcements and federal spending (USAspending) (Department of Defense, Treasury, tier 1, daily). Where defence and other federal money actually goes: munitions, ships, missile defence",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "MFG-10",
+"type": "dataset",
+"text": "Military spending and arms transfers (SIPRI, NATO) (SIPRI, NATO, tier 2, yearly). Who arms and how fast, against the 5 percent NATO pledge of 2025",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "MFG-11",
+"type": "dataset",
+"text": "Steel output and exports (worldsteel) (World Steel Association, tier 3, monthly). China's steel glut and trade fights",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "MFG-12",
+"type": "dataset",
+"text": "Aircraft orders and deliveries (Boeing, Airbus, FAA, tier 3, monthly). Aircraft as trade deal chips and Boeing's output cap",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "GEO-01",
+"type": "dataset",
+"text": "OFAC recent actions (designations, general licences, delistings) (Treasury OFAC, tier 1, daily). The sanctions dial on Iran, Russia, Venezuela and Cuba, move by move, including quiet licences",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "GEO-02",
+"type": "dataset",
+"text": "State Department travel advisories and embassy departures (State Department, tier 1, as issued). Ordered departures of embassy staff often come before strikes or unrest",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "GEO-03",
+"type": "dataset",
+"text": "Airspace warnings and NOTAMs (FAA, EASA) (FAA, EASA, tier 1, as issued). Closures and warnings over Venezuela, Iran and other zones, often days before military action",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "GEO-04",
+"type": "dataset",
+"text": "Navigational warnings (NGA NAVAREA and HYDROPAC, China MSA) (US National Geospatial-Intelligence Agency, China Maritime Safety Administration, tier 1, daily). Sea areas closed for live fire, missile tests and exercises",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "GEO-05",
+"type": "dataset",
+"text": "Military activity tallies (Taiwan MND daily PLA report, Japan scrambles) (Taiwan Ministry of National Defense, Japan Joint Staff, tier 1, daily, quarterly). Pressure levels around Taiwan and Japan, counted the same way every day",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "GEO-06",
+"type": "dataset",
+"text": "IAEA reports on Iran (International Atomic Energy Agency, tier 1, quarterly Board reports). Enriched uranium stock, inspector access after the 2025 strikes",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "GEO-07",
+"type": "dataset",
+"text": "Conflict event data (ACLED, UCDP) (ACLED, Uppsala University, tier 2, weekly). Counts of attacks and protests by place, for base rates",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "GEO-08",
+"type": "dataset",
+"text": "Satellite fire and imagery data (NASA FIRMS, Copernicus) (NASA, EU Copernicus, tier 2, daily). Physical footprints of strikes on refineries, ports and bases",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "GEO-09",
+"type": "dataset",
+"text": "Congress: war powers votes, NDAA provisions, CRS reports (Congress, Congressional Research Service, tier 2, ongoing). Limits Congress tries to put on the executive, and how votes split",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "GEO-10",
+"type": "dataset",
+"text": "USTR trade actions and deal texts (Section 301, National Trade Estimate, joint statements) (Office of the US Trade Representative, tier 1, as issued, NTE each March). The written terms of tariff deals and the grievance list for the next fight",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "GEO-11",
+"type": "dataset",
+"text": "Treasury currency report (monitoring list) (Treasury, tier 2, twice a year). Which partners Treasury watches for currency moves, a lever in trade talks",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "GEO-12",
+"type": "dataset",
+"text": "China's policy calendar (Central Economic Work Conference, Politburo, NPC, Five-Year Plan) (Chinese state media and government, tier 2, as scheduled). Beijing's own statement of priorities and targets",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "GEO-13",
+"type": "dataset",
+"text": "EU Official Journal (sanctions packages, tariffs, CBAM) (European Union, tier 2, daily). EU rules in force, including sanctions packages and the carbon border tax from 2026",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "GEO-14",
+"type": "dataset",
+"text": "Oil tanker tracking for Iran, Russia and Venezuela (TankerTrackers, Kpler, Vortexa (private), tier 2, daily). Shadow fleet volumes, the real test of sanctions",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "RUL-01",
+"type": "dataset",
+"text": "Lobbying disclosures (LD-2 quarterly, LD-203 contributions) (Senate Office of Public Records, House Clerk, tier 1, quarterly (due 20 Jan, Apr, Jul, Oct)). Who pays to shape which rule, by bill and agency, with amounts",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "RUL-02",
+"type": "dataset",
+"text": "FARA filings (foreign governments' paid agents in the US) (Justice Department, tier 1, ongoing). Which foreign governments pay whom to lobby Washington, and for what",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "RUL-03",
+"type": "dataset",
+"text": "Campaign finance (FEC, super PACs) (Federal Election Commission, tier 2, monthly and quarterly). Money from crypto, AI, defence and other industries behind deciders",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "RUL-04",
+"type": "dataset",
+"text": "Officials' and lawmakers' stock trades (STOCK Act, OGE) (House Clerk, Senate, Office of Government Ethics, tier 2, within 45 days of a trade). What insiders do with their own money before rules change",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "RUL-05",
+"type": "dataset",
+"text": "Regulatory pipeline (OIRA review list and meeting log, Unified Agenda) (OMB Office of Information and Regulatory Affairs, tier 1, daily, agenda twice a year). Which rules are about to land and who met OIRA to change them",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "RUL-06",
+"type": "dataset",
+"text": "Impoundment and spending control (GAO decisions, OMB apportionments) (GAO, OMB, tier 1, as issued). Whether money Congress voted is spent, held back or moved",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "RUL-07",
+"type": "dataset",
+"text": "Enforcement records (SEC, DOJ, OFAC, BIS penalties, EU competition and DMA fines, SAMR fines) (Regulators in the US, EU and China, tier 1, yearly totals and case by case). The actual price of breaking rules, by regulator and year, for the rule price formula",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "RUL-08",
+"type": "dataset",
+"text": "Violation Tracker (corporate penalties database) (Good Jobs First (non-profit), tier 1, ongoing, since 2000). More than half a million penalty records by firm and agency: base rates for the rule price",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "RUL-09",
+"type": "dataset",
+"text": "Pardons and clemency (Justice Department Office of the Pardon Attorney, tier 2, as issued). The far end of the rule price: penalties removed after the fact",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "RUL-10",
+"type": "dataset",
+"text": "Court dockets (Supreme Court, appeals courts) (US courts, CourtListener, tier 2, daily). Timing of rulings on tariffs, agency powers and Fed independence",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "RUL-11",
+"type": "dataset",
+"text": "Comment dockets (Regulations.gov) (Federal agencies, tier 3, ongoing). Who argues what on a draft rule",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "LAB-01",
+"type": "dataset",
+"text": "BLS benchmark revision and QCEW (Bureau of Labor Statistics, tier 1, quarterly QCEW, preliminary benchmark each August or September). The real job count from tax records. The preliminary benchmark cut March 2025 jobs by 911,000 (BLS, 9 Sep 2025), and March 2026 jobs by 79,000 (BLS, 28 Aug 2026)",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "LAB-02",
+"type": "dataset",
+"text": "WARN layoff notices (State labour departments, tier 1, daily to weekly). Layoffs filed 60 days before they happen, firm by firm",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "LAB-03",
+"type": "dataset",
+"text": "Immigration enforcement data (CBP encounters, ICE detention and removals) (CBP, ICE, DHS, tier 1, monthly). Labour supply in building, farming and hotels, and a decider's follow-through",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "LAB-04",
+"type": "dataset",
+"text": "Weekly jobless claims by state, including federal workers (Department of Labor, tier 2, weekly). Layoffs in near real time",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "LAB-05",
+"type": "dataset",
+"text": "Fed Beige Book (Federal Reserve, tier 2, 8 times a year). Firms' own words from 12 districts on tariffs, AI and hiring",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "LAB-06",
+"type": "dataset",
+"text": "Nowcasts (Atlanta Fed GDPNow, NY Fed Staff Nowcast, Cleveland Fed inflation nowcast, Chicago Fed labor indicators) (Regional Federal Reserve Banks, tier 2, daily to weekly). Real-time reads, valuable when official data is late or missing",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "LAB-07",
+"type": "dataset",
+"text": "Official data quality notes (shutdown gaps, sample cuts, imputation shares, ended series) (BLS, Census, USDA, NOAA, tier 1, as issued). Which official numbers are weaker than they look. BLS published no October 2025 CPI and has no October 2025 household survey because of the shutdown. NOAA retired its billion-dollar disaster database and USDA ended its household food security report in 2025",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "LAB-08",
+"type": "dataset",
+"text": "Challenger job cuts (Challenger, Gray and Christmas (private), tier 3, monthly). Announced layoffs with stated reasons, including AI",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "LAB-09",
+"type": "dataset",
+"text": "NY Fed Global Supply Chain Pressure Index (Federal Reserve Bank of New York, tier 3, monthly). Supply chain strain in one number",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "RUL-12",
+"type": "dataset",
+"text": "Federal Register public inspection (documents shown before they are published) (Office of the Federal Register, tier 1, every business day). Executive orders, proclamations, tariff and sanctions notices and agency rules are filed here for public view before their official publication date, usually the business day before and sometimes several days before.",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "RUL-13",
+"type": "dataset",
+"text": "National emergency declarations and yearly continuations (White House, through the Federal Register, tier 2, when declared, and each year before the anniversary). Every new national emergency and each yearly notice that keeps an old one in force. Most US sanctions programmes rest on one.",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "GEO-15",
+"type": "dataset",
+"text": "War Powers reports to Congress (48-hour letters and the June and December consolidated reports) (White House, printed as House Documents on govinfo, tier 2, within 48 hours of sending forces into hostilities, and a consolidated report every six months). The President's letter after sending forces into hostilities, with the legal basis, place and scope, plus consolidated reports that list where US forces are deployed. The letter of 5 January 2026 reported the strikes in Venezuela on 3 January 2026 (House Document 119-124).",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "GEO-16",
+"type": "dataset",
+"text": "State Department designation lists and reward offers (terrorist organisations, state sponsors of terrorism, Cuba Restricted List, Rewards for Justice and narcotics rewards) (State Department and Justice Department, with Federal Register notices, tier 1, when changed). Who the US formally brands as a terrorist group or sponsor, and how much it offers for an arrest. The reward for Maduro was doubled to 50 million dollars on 7 August 2025 (Al Jazeera, 8 August 2025), and the Cartel de los Soles designation took effect on 24 November 2025 (Federal Register), both before the operation of 3 January 2026.",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "FIN-42",
+"type": "dataset",
+"text": "FinCEN special measures (section 311 and the FEND Off Fentanyl Act orders) (Treasury, Financial Crimes Enforcement Network, tier 2, when issued). Orders that cut named foreign banks off from US dollar payments. In June 2025 FinCEN named three Mexican institutions (CIBanco, Intercam and Vector) under its new fentanyl power, the first use of that power (FinCEN and Treasury releases).",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "LOG-09",
+"type": "dataset",
+"text": "CBP Cargo Systems Messaging Service (CSMS) and the tariff schedule's chapter 99 codes (US Customs and Border Protection, US International Trade Commission, tier 1, several a week when tariffs change). The exact customs instructions that put a tariff into force: which product codes, which start date, which exemptions and how importers claim refunds. The chapter 99 codes carry every special duty.",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "ITA-11",
+"type": "dataset",
+"text": "Pentagon Section 1260H list of Chinese military companies (Department of Defense (Department of War), with a Federal Register notice, tier 1, yearly, with additions and removals). Firms the Pentagon says work with China's military. The June 2026 update added 65 entities, including Alibaba, Baidu and BYD (WilmerHale, 11 June 2026, TechCrunch, 8 June 2026), and law firms counted 188 listed companies after the 2026 updates (HSF Kramer). A ban on direct Pentagon contracts with listed firms took effect on 30 June 2026 (Federal News Network, July 2026).",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "LOG-10",
+"type": "dataset",
+"text": "UFLPA Entity List (forced labour import bans) (Department of Homeland Security, Forced Labor Enforcement Task Force, tier 2, when updated). Companies whose goods are presumed made with forced labour and are stopped at the US border. Additions often hit Chinese suppliers of batteries, solar parts, aluminium, textiles and food.",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "MFG-13",
+"type": "dataset",
+"text": "Pentagon budget justification books and reprogramming actions (Department of Defense Comptroller, tier 2, yearly with the budget, reprogrammings during the year). The line-by-line budget, including how many missiles, shells, ships and aircraft each service plans to buy each year, and the requests to move money between accounts during the year.",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "MFG-14",
+"type": "dataset",
+"text": "Contract notices before awards (SAM.gov pre-solicitations, sources sought, special notices) (US federal contracting system (GSA), tier 2, daily). What agencies plan to buy before they buy it: market research notices, draft requirements and notices of intent to award without competition.",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "MFG-15",
+"type": "dataset",
+"text": "National Defense Stockpile plans (DLA Strategic Materials Annual Materials Plan) (Defense Logistics Agency, tier 2, each fiscal year). Which materials the US plans to buy into, or sell from, its strategic stockpile each fiscal year, with maximum quantities.",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "GEO-17",
+"type": "dataset",
+"text": "Navy carrier and amphibious group positions (USNI News Fleet and Marine Tracker, Navy releases) (USNI News, from Navy releases and public sources, tier 1, weekly). Where each aircraft carrier and amphibious group is, week by week. The Pentagon ordered the USS Gerald R. Ford to US Southern Command on 24 October 2025 (USNI News), about ten weeks before the operation of 3 January 2026.",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "ENE-17",
+"type": "dataset",
+"text": "DOE emergency orders that keep power plants running (Federal Power Act section 202(c)) (Department of Energy, tier 2, every 90 days per plant when renewed). Orders that force power plants, mostly coal, to keep running past their planned closing date. DOE has renewed its order for the Campbell coal plant in Michigan again and again, into 2026 (order 202-26-16).",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "ENE-18",
+"type": "dataset",
+"text": "State lenders' commitments (DOE Loan Programs Office, EXIM, DFC) (Department of Energy, Export-Import Bank of the United States, US International Development Finance Corporation, tier 2, when announced, with board minutes and yearly reports). Loans, guarantees and letters of interest for mines, plants and grids at home and abroad. EXIM sent a letter of interest for up to 120 million dollars for the Tanbreez rare earth project in Greenland (Reuters and the company's release, June 2025).",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FOO-11",
+"type": "dataset",
+"text": "China customs registrations for US food exporters (GACC) (General Administration of Customs of China, tier 1, when changed). Whether a US meat, dairy or seafood plant may ship to China. China let registrations for most US beef plants lapse in March 2025, and US beef sales to China fell (USDA FAS alert, Reuters, March 2025).",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "FOO-12",
+"type": "dataset",
+"text": "China state reserve purchases and auctions (Sinograin, National Food and Strategic Reserves Administration) (Sinograin, National Food and Strategic Reserves Administration, tier 2, when announced). When Beijing's reserves buy or sell soybeans, corn, wheat, pork or metals.",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-43",
+"type": "dataset",
+"text": "PBoC daily yuan fixing against market estimates (CFETS) (People's Bank of China, China Foreign Exchange Trade System, tier 1, daily, 9:15 Beijing time). The central rate the PBoC sets each morning. When the fixing is stronger or weaker than traders' model estimates (Reuters polls), Beijing is steering the yuan on purpose.",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "FIN-44",
+"type": "dataset",
+"text": "China government bond quotas, issuance and land sale income (Ministry of Finance) (China Ministry of Finance, National People's Congress, tier 2, quotas each March, issuance and fiscal data monthly). How much Beijing lets itself and local governments borrow (special treasury bonds and local special bonds), how fast they issue, and the land sale income that pays for local governments.",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "ITA-12",
+"type": "dataset",
+"text": "China's quiet tools against single firms (Cyberspace Administration summons, security reviews, customs checks) (Cyberspace Administration of China, customs and other regulators, tier 2, when announced). Security interviews, reviews and customs checks aimed at named foreign firms. The Cyberspace Administration summoned Nvidia on 31 July 2025 over its H20 chip (People's Daily, 31 July 2025).",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-45",
+"type": "dataset",
+"text": "BoJ Summary of Opinions (Bank of Japan, tier 1, about a week after each policy meeting). Unnamed views from each board member, published about a week after the meeting. It shows how many members lean toward the next hike before the vote.",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "FIN-46",
+"type": "dataset",
+"text": "GPIF (Japan's public pension fund) allocation and results (Government Pension Investment Fund, Japan, tier 2, quarterly results, target mix reviewed every five years). How the world's largest pension fund splits money between Japanese and foreign bonds and stocks, and how close it is to its targets.",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "ENE-19",
+"type": "dataset",
+"text": "Saudi Aramco official selling prices and OPEC+ compensation plans (Saudi Aramco (through news wires), OPEC Secretariat, tier 1, monthly, early each month). Aramco's price for each crude grade and region for the next month, and the OPEC+ tables of extra cuts owed by members that pumped too much.",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "FIN-47",
+"type": "dataset",
+"text": "RBI intervention and forward book (RBI Bulletin) (Reserve Bank of India, tier 2, monthly, with a lag of about two months). How many dollars the RBI bought or sold in spot and forward markets each month, and its outstanding forward position.",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-48",
+"type": "dataset",
+"text": "Taiwan dollar flows: central bank intervention disclosures and life insurers' hedging (Central Bank of the Republic of China (Taiwan), Financial Supervisory Commission, tier 1, intervention totals after the fact, insurer data monthly). The central bank reported net dollar purchases of 7.69 billion dollars for 2025 (Focus Taiwan, 28 March 2026). Taiwan's life insurers hold large foreign bond portfolios, and Bloomberg reported on 27 January 2026 that they had cut their currency hedging to the lowest level since at least 2020.",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "FIN-49",
+"type": "dataset",
+"text": "Bank of Korea intervention disclosures and National Pension Service currency hedging (Bank of Korea, National Pension Service, tier 2, intervention totals after the fact, NPS decisions when announced). The Bank of Korea publishes its net dollar buying or selling after the fact. The National Pension Service decides how much of its foreign assets to hedge and uses a currency swap line with the central bank.",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-50",
+"type": "dataset",
+"text": "SNB intervention totals and weekly sight deposits (Swiss National Bank, tier 2, interventions each quarter after the fact, sight deposits weekly). The Swiss National Bank's currency purchases or sales each quarter, and weekly sight deposits that hint at intervention in between.",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "GEO-18",
+"type": "dataset",
+"text": "Cuba's power and visitor gauges (Union Electrica daily shortfall notes, ONEI visitor arrivals) (Union Electrica (state power company), Oficina Nacional de Estadistica e Informacion, tier 2, power notes daily, visitors monthly). The state power company posts the expected gap between power demand and supply each day, and the statistics office reports visitor arrivals each month.",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "GEO-19",
+"type": "dataset",
+"text": "Greenland and Denmark records (mineral licences, Greenland government decisions, Danish Arctic defence packages) (Government of Greenland (Naalakkersuisut), Mineral Licence and Safety Authority, Danish Ministry of Defence, tier 2, when changed). Who holds licences for rare earths, uranium and other metals in Greenland, the Greenland government's decisions, and Denmark's Arctic defence spending packages.",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "GEO-20",
+"type": "dataset",
+"text": "UN Security Council documents and sanctions committee lists (United Nations, tier 2, documents daily, lists when changed). Letters, draft resolutions, vetoes, sanctions lists and expert panel reports. UN sanctions on Iran returned through the snapback process on 28 September 2025 (NPR, 28 September 2025).",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "MFG-16",
+"type": "dataset",
+"text": "Mineral export quotas and bans in producer countries (DRC cobalt, Indonesia nickel, Zimbabwe lithium) (ARECOMS (DRC), Indonesia Ministry of Energy and Mineral Resources, Government of Zimbabwe, tier 1, yearly quotas, changes when announced). Producer countries now ration their minerals. The DRC replaced its cobalt export ban with quotas in October 2025 (ARECOMS Decision 004/2025, IEA policy database). Indonesia said it would cut its 2026 nickel ore quota to about 250 million tonnes, and late approvals halted some mining in January 2026 (Argus, Jakarta Post, 4 January 2026). Zimbabwe brought its ban on lithium concentrate exports forward to February 2026 (Al Jazeera, 25 February 2026).",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "RUL-14",
+"type": "dataset",
+"text": "Section 232 inclusion requests (adding steel and aluminium products to the tariff list) (Commerce Department, Bureau of Industry and Security, tier 2, request windows during the year (the first two opened in May and September 2025)). Firms ask Commerce to add products that contain steel or aluminium to the Section 232 tariffs. Each window can end with a new list of taxed products (Federal Register, 2 May and 17 September 2025).",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "HEA-12",
+"type": "dataset",
+"text": "Medicare Advantage Star Ratings and risk adjustment audits (RADV) (CMS, tier 2, Star Ratings each October, audits yearly). Star Ratings decide bonus payments to health insurers. CMS said on 21 May 2025 that it would audit every eligible Medicare Advantage contract each payment year (CMS press release).",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "ENE-20",
+"type": "dataset",
+"text": "Retail power prices and utility rate cases (EIA Electric Power Monthly, state utility commissions) (EIA, state public utility commissions, tier 2, prices monthly, rate cases when filed). What households and firms pay for electricity by state, and the price rises utilities ask regulators for, months before bills change.",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "ENE-21",
+"type": "dataset",
+"text": "EIA company-level crude imports (Energy Information Administration, tier 2, monthly). Which US refiner imported which crude from which country each month.",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "LOG-11",
+"type": "dataset",
+"text": "Mirror trade checks (both sides of the same trade) (UN Comtrade and national customs agencies, tier 2, monthly, national data first). What one country says it exported compared with what the partner says it imported. Traders told Reuters in November 2025 that surging Chinese imports labelled as Indonesian crude were rebranded Iranian oil (Reuters via Pakistan Today, 21 November 2025), a gap that mirror checks can test.",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-51",
+"type": "dataset",
+"text": "Gold moving between countries (Swiss customs gold trade by country, Hong Kong gold exports to China) (Swiss Federal Office for Customs and Border Security (BAZG), Hong Kong Census and Statistics Department, tier 2, monthly). Where gold bars go each month from the world's main refining hub. Swiss gold exports to the US fell 99 percent in August 2025 after the tariff shock, while exports to China rose 353 percent (Kitco, 19 September 2025).",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "GEO-21",
+"type": "dataset",
+"text": "Tanker and airlift flights (public flight-tracking data) (Public ADS-B flight-tracking sites, tier 2, live). Air refuelling tankers and heavy transport planes broadcast their positions, and public sites map them.",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "LOG-12",
+"type": "dataset",
+"text": "War-risk insurance listed areas (Lloyd's Market Association Joint War Committee) (Lloyd's Market Association, Joint War Committee, tier 2, when changed). The list of sea areas where ships need extra war-risk cover.",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "GEO-22",
+"type": "dataset",
+"text": "Night lights from space (NASA Black Marble) (NASA, tier 2, daily). Night light levels over cities, ports and factories, from satellite.",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "ITA-13",
+"type": "dataset",
+"text": "Chipmaking tool and chip trade by origin (HS 8486 and 8542) (China customs, Statistics Netherlands (CBS), Japan Ministry of Finance trade statistics, tier 2, monthly). How many chipmaking machines China imports from the Netherlands and Japan each month, and its chip imports.",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-52",
+"type": "dataset",
+"text": "Swap and option trade prints (DTCC public price dissemination) (DTCC swap data repository, under CFTC rules, tier 1, shortly after each trade, with large blocks delayed). Large swap and over-the-counter option trades in rates, currencies, credit and commodities are printed publicly without names.",
+"file": "engine/data_catalog.json",
+"tier": 1
+},
+{
+"id": "FIN-53",
+"type": "dataset",
+"text": "ICE Futures Europe Commitments of Traders and EU weekly position reports (ICE Futures Europe, EU trading venues under MiFID II, tier 2, weekly). Who holds Brent, gasoil, European gas (TTF) and other European contracts, split much like the CFTC report.",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FIN-54",
+"type": "dataset",
+"text": "FICC sponsored repo volumes (DTCC) (DTCC, Fixed Income Clearing Corporation, tier 2, daily). How much repo flows through FICC's sponsored service, the pipe many hedge funds use for Treasury trades. The SEC's clearing rule applies to cash Treasury trades from 31 December 2026 and to repo from 30 June 2027 (SEC page, reviewed 2 December 2026).",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "FOO-13",
+"type": "dataset",
+"text": "USDA attache reports (GAIN) (USDA Foreign Agricultural Service, tier 2, several a day worldwide). Reports from US agricultural staff in embassies on crops, stocks, rules and trade, often with local numbers not published in English elsewhere.",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "ITA-14",
+"type": "dataset",
+"text": "Southeast Asia server and chip trade (Malaysia, Thailand, Vietnam) (Department of Statistics Malaysia and other national statistics offices, tier 2, monthly). Monthly trade in servers (HS 8471) and chips (HS 8542) from the countries that now assemble many AI servers.",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "TEL-05",
+"type": "dataset",
+"text": "Device filings before launch (FCC equipment authorisations and experimental licences, USPTO trademarks) (FCC, US Patent and Trademark Office, tier 3, daily). New phones, chips, satellites and radios need FCC approval before sale, firms test under experimental licences, and trademark filings often name a product before launch.",
+"file": "engine/data_catalog.json",
+"tier": 3
+},
+{
+"id": "FIN-55",
+"type": "dataset",
+"text": "Senior Loan Officer Opinion Survey (SLOOS) (Federal Reserve Board, tier 2, quarterly). Whether banks are tightening or easing loan standards, and seeing more or less loan demand, by loan type.",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "ENE-22",
+"type": "dataset",
+"text": "EIA Weekly Petroleum Status Report (Energy Information Administration, tier 2, weekly, usually Wednesday). US crude and fuel stocks, refinery runs, imports, exports and implied demand.",
+"file": "engine/data_catalog.json",
+"tier": 2
+},
+{
+"id": "D37-001",
+"type": "reading",
+"text": "Treasury futures, leveraged funds net position, six contracts, face value: -893.3 billion dollars (minus = net short), for 2026-12-28 (CFTC, released by 2027-01-02, computed, T0 D3). End of September 2026 -774.3, end of 2025 -1154.3. Most short in the 158 reports since January 2024: -1184.4 on 2024-11-12",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "computed",
+"url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json"
+},
+{
+"id": "D37-002",
+"type": "reading",
+"text": "Treasury futures, asset managers net position, six contracts, face value: 1201.3 billion dollars, for 2026-12-28 (CFTC, released by 2027-01-02, computed, T0 D3). End of September 2026 1087.2",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "computed",
+"url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json"
+},
+{
+"id": "D37-003",
+"type": "reading",
+"text": "10-year Treasury note futures, leveraged funds net: -2696935 contracts, for 2026-12-28 (CFTC, released by 2027-01-02, read, T0 D3). The most short in the last 156 reports (the 156-report low is -2696935). End of September 2026 -2036432",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json"
+},
+{
+"id": "D37-004",
+"type": "reading",
+"text": "10-year Treasury note futures, asset managers net: 3256758 contracts, for 2026-12-28 (CFTC, released by 2027-01-02, read, T0 D3). Rank 99 of 100 in the last 156 reports",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json"
+},
+{
+"id": "D37-005",
+"type": "reading",
+"text": "E-mini S&P 500 futures, leveraged funds net: -435924 contracts, for 2026-12-28 (CFTC, released by 2027-01-02, read, T0 D3). Four reports earlier (2026-12-08) -228878. Rank 4 of 100 (low = more short)",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json"
+},
+{
+"id": "D37-006",
+"type": "reading",
+"text": "E-mini S&P 500 futures, asset managers net: 939191 contracts, for 2026-12-28 (CFTC, released by 2027-01-02, read, T0 D3). Rank 94 of 100",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json"
+},
+{
+"id": "D37-007",
+"type": "reading",
+"text": "Euro FX futures, leveraged funds net: -84354 contracts, for 2026-12-28 (CFTC, released by 2027-01-02, read, T0 D3). The most short in the last 156 reports (high 56107). End of September 2026 -39265",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json"
+},
+{
+"id": "D37-008",
+"type": "reading",
+"text": "Japanese yen futures, leveraged funds net: -40599 contracts, for 2026-12-28 (CFTC, released by 2027-01-02, read, T0 D3). Four reports earlier (2026-12-08) -644",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json"
+},
+{
+"id": "D37-009",
+"type": "reading",
+"text": "3-month SOFR futures, leveraged funds net: -1954962 contracts, for 2026-12-28 (CFTC, released by 2027-01-02, read, T0 D3). End of September 2026 -2410343",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json"
+},
+{
+"id": "D37-010",
+"type": "reading",
+"text": "CME bitcoin futures, leveraged funds net: -4845 contracts, for 2026-12-28 (CFTC, released by 2027-01-02, read, T0 D3). -29.5% of open interest",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json"
+},
+{
+"id": "D37-011",
+"type": "reading",
+"text": "WTI crude (NYMEX) futures, managed money net: -853 contracts, for 2026-12-28 (CFTC, released by 2027-01-02, read, T0 D3). Rank 7 of 100 in the last 156 reports (low = more short). End of September 2026 79592. 156-report range -38154 to 253879",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://publicreporting.cftc.gov/resource/72hh-3qpy.json"
+},
+{
+"id": "D37-012",
+"type": "reading",
+"text": "Henry Hub natural gas (NYMEX) futures, managed money net: -226762 contracts, for 2026-12-28 (CFTC, released by 2027-01-02, read, T0 D3). Rank 4 of 100 in the last 156 reports (low = more short). End of September 2026 -132799. 156-report range -257478 to 108350",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://publicreporting.cftc.gov/resource/72hh-3qpy.json"
+},
+{
+"id": "D37-013",
+"type": "reading",
+"text": "Gold (COMEX) futures, managed money net: 104473 contracts, for 2026-12-28 (CFTC, released by 2027-01-02, read, T0 D3). Rank 44 of 100 in the last 156 reports (low = more short). End of September 2026 120318. 156-report range 34176 to 219029",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://publicreporting.cftc.gov/resource/72hh-3qpy.json"
+},
+{
+"id": "D37-014",
+"type": "reading",
+"text": "Silver (COMEX) futures, managed money net: -3827 contracts, for 2026-12-28 (CFTC, released by 2027-01-02, read, T0 D3). Rank 2 of 100 in the last 156 reports (low = more short). End of September 2026 7614. 156-report range -8983 to 49488",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://publicreporting.cftc.gov/resource/72hh-3qpy.json"
+},
+{
+"id": "D37-015",
+"type": "reading",
+"text": "Platinum (NYMEX) futures, managed money net: -9282 contracts, for 2026-12-28 (CFTC, released by 2027-01-02, read, T0 D3). Rank 4 of 100 in the last 156 reports (low = more short). End of September 2026 8256. 156-report range -20424 to 29215",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://publicreporting.cftc.gov/resource/72hh-3qpy.json"
+},
+{
+"id": "D37-016",
+"type": "reading",
+"text": "Copper (COMEX) futures, managed money net: 29568 contracts, for 2026-12-28 (CFTC, released by 2027-01-02, read, T0 D3). Rank 33 of 100 in the last 156 reports (low = more short). End of September 2026 78058. 156-report range -43928 to 82522",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://publicreporting.cftc.gov/resource/72hh-3qpy.json"
+},
+{
+"id": "D37-017",
+"type": "reading",
+"text": "Corn (CBOT) futures, managed money net: -249304 contracts, for 2026-12-28 (CFTC, released by 2027-01-02, read, T0 D3). Rank 19 of 100 in the last 156 reports (low = more short). End of September 2026 381220. 156-report range -356415 to 414460",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://publicreporting.cftc.gov/resource/72hh-3qpy.json"
+},
+{
+"id": "D37-018",
+"type": "reading",
+"text": "Soybeans (CBOT) futures, managed money net: 108365 contracts, for 2026-12-28 (CFTC, released by 2027-01-02, read, T0 D3). Rank 69 of 100 in the last 156 reports (low = more short). End of September 2026 246558. 156-report range -183145 to 265159",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://publicreporting.cftc.gov/resource/72hh-3qpy.json"
+},
+{
+"id": "D37-019",
+"type": "reading",
+"text": "WTI crude (NYMEX) futures, producers and merchants net: 395202 contracts, for 2026-12-28 (CFTC, released by 2027-01-02, read, T0 D3). Rank 99 of 100. 156-report high 399298",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://publicreporting.cftc.gov/resource/72hh-3qpy.json"
+},
+{
+"id": "D37-020",
+"type": "reading",
+"text": "SOFR (secured overnight financing rate): 4.2 percent, for 2026-12-30 (New York Fed, served by the OFR, released 2026-12-30, read, T3 D3). 99th percentile 4.29 the same day. A year earlier (2025-12-30) 3.71",
+"file": "vault/data/readings.csv",
+"date": "2026-12-30",
+"status": "read",
+"url": "https://data.financialresearch.gov/v1/series/multifull?mnemonics=FNYR-SOFR-A"
+},
+{
+"id": "D37-021",
+"type": "reading",
+"text": "DVP repo transaction volume, total (preliminary): 3.233 trillion dollars, for 2026-12-30 (OFR, released 2026-12-30, read, T0 D3). ",
+"file": "vault/data/readings.csv",
+"date": "2026-12-30",
+"status": "read",
+"url": "https://data.financialresearch.gov/v1/series/multifull?mnemonics=REPO-DVP_TV_TOT-P"
+},
+{
+"id": "D37-022",
+"type": "reading",
+"text": "Tri-party repo transaction volume, total (preliminary): 2.455 trillion dollars, for 2026-12-29 (OFR, released 2026-12-29, read, T0 D3). ",
+"file": "vault/data/readings.csv",
+"date": "2026-12-29",
+"status": "read",
+"url": "https://data.financialresearch.gov/v1/series/multifull?mnemonics=REPO-TRI_TV_TOT-P"
+},
+{
+"id": "D37-023",
+"type": "reading",
+"text": "Money market funds' repo cleared through FICC: 1.06 trillion dollars, for 2026-11-30 (OFR, released 2026-11-30, read, T0 D3). Money funds' total investments 8.629 trillion the same month (MMF-MMF_TOT-M)",
+"file": "vault/data/readings.csv",
+"date": "2026-11-30",
+"status": "read",
+"url": "https://data.financialresearch.gov/v1/series/multifull?mnemonics=MMF-MMF_RP_wFICC-M"
+},
+{
+"id": "D37-024",
+"type": "reading",
+"text": "Qualifying hedge funds, gross assets: 13.869 trillion dollars, for 2026-09-30 (OFR Hedge Fund Monitor (SEC Form PF), released by 2027-01-02, read, T0 D3). Previous quarter (2026-06-30) 13.868",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://data.financialresearch.gov/hf/v1/series/multifull?mnemonics=FPF-ALLQHF_GAV_SUM"
+},
+{
+"id": "D37-025",
+"type": "reading",
+"text": "Qualifying hedge funds, net assets: 5.573 trillion dollars, for 2026-09-30 (OFR Hedge Fund Monitor (SEC Form PF), released by 2027-01-02, read, T0 D3). Previous quarter (2026-06-30) 5.514",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://data.financialresearch.gov/hf/v1/series/multifull?mnemonics=FPF-ALLQHF_NAV_SUM"
+},
+{
+"id": "D37-026",
+"type": "reading",
+"text": "Qualifying hedge funds, repo borrowing: 3.246 trillion dollars, for 2026-09-30 (OFR Hedge Fund Monitor (SEC Form PF), released by 2027-01-02, read, T0 D3). Previous quarter (2026-06-30) 3.382",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://data.financialresearch.gov/hf/v1/series/multifull?mnemonics=FPF-BORROW_REPO_SUM"
+},
+{
+"id": "D37-027",
+"type": "reading",
+"text": "Qualifying hedge funds, long Treasury exposure: 2.345 trillion dollars, for 2026-09-30 (OFR Hedge Fund Monitor (SEC Form PF), released by 2027-01-02, read, T0 D3). Previous quarter (2026-06-30) 2.362",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://data.financialresearch.gov/hf/v1/series/multifull?mnemonics=FPF-ASSETCLASS_LTREASURY_SUM"
+},
+{
+"id": "D37-028",
+"type": "reading",
+"text": "Qualifying hedge funds, short Treasury exposure: 1.477 trillion dollars, for 2026-09-30 (OFR Hedge Fund Monitor (SEC Form PF), released by 2027-01-02, read, T0 D3). Previous quarter (2026-06-30) 1.498",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://data.financialresearch.gov/hf/v1/series/multifull?mnemonics=FPF-ASSETCLASS_STREASURY_SUM"
+},
+{
+"id": "D37-029",
+"type": "reading",
+"text": "Relative value funds, leverage (gross asset weighted): 24.683 times, for 2026-09-30 (OFR Hedge Fund Monitor (SEC Form PF), released by 2027-01-02, read, T0 D3). Previous quarter (2026-06-30) 23.305",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://data.financialresearch.gov/hf/v1/series/multifull?mnemonics=FPF-STRATEGY_RV_LEVERAGERATIO_GAVWMEAN"
+},
+{
+"id": "D37-030",
+"type": "reading",
+"text": "FICC sponsored repo volume: 1.053 trillion dollars, for 2026-10-05 (DTCC FICC, served by the OFR, released by 2027-01-02, read, T0 D3). Sponsored reverse repo 1.368 trillion the same day. The OFR series ends on 2026-10-05",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "read",
+"url": "https://data.financialresearch.gov/hf/v1/series/multifull?mnemonics=FICC-SPONSORED_REPO_VOL"
+},
+{
+"id": "D37-031",
+"type": "reading",
+"text": "Japanese residents' net purchases of foreign long-term bonds, one week: -13617 100 million yen (minus = net sale), for 2026-12-13 to 2026-12-19 (Japan Ministry of Finance, released 2026-12-24, read, T0 D3). ",
+"file": "vault/data/readings.csv",
+"date": "2026-12-24",
+"status": "read",
+"url": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.csv"
+},
+{
+"id": "D37-032",
+"type": "reading",
+"text": "Japanese residents' net purchases of foreign long-term bonds, 2026 to 19 December: -58049 100 million yen, for 2026-01-01 to 2026-12-19 (50 weeks) (Japan Ministry of Finance, released 2026-12-24, computed, T0 D3). 2025 full year 120692",
+"file": "vault/data/readings.csv",
+"date": "2026-12-24",
+"status": "computed",
+"url": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.csv"
+},
+{
+"id": "D37-033",
+"type": "reading",
+"text": "Foreign investors' net purchases of Japanese long-term bonds, 27 September to 19 December 2026: 95092 100 million yen, for 2026-09-27 to 2026-12-19 (12 weeks) (Japan Ministry of Finance, released 2026-12-24, computed, T0 D3). The same weeks of 2025 37200",
+"file": "vault/data/readings.csv",
+"date": "2026-12-24",
+"status": "computed",
+"url": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.csv"
+},
+{
+"id": "D37-034",
+"type": "reading",
+"text": "Foreign investors' net purchases of Japanese short-term bills, 2026 to 19 December: -219345 100 million yen, for 2026-01-01 to 2026-12-19 (50 weeks) (Japan Ministry of Finance, released 2026-12-24, computed, T0 D3). 2025 full year 15769",
+"file": "vault/data/readings.csv",
+"date": "2026-12-24",
+"status": "computed",
+"url": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.csv"
+},
+{
+"id": "D37-035",
+"type": "reading",
+"text": "Taiwan central bank net foreign exchange purchases, 2026 Q2: -44.46 100 million US dollars (minus = net dollar sale), for 2026 Q2 (Central Bank of the Republic of China (Taiwan), released page updated 2026-12-31, read, T0 D3). ",
+"file": "vault/data/readings.csv",
+"date": "page updated 2026-12-31",
+"status": "read",
+"url": "https://www.cbc.gov.tw/tw/lp-6305-1.html"
+},
+{
+"id": "D37-036",
+"type": "reading",
+"text": "Taiwan central bank net foreign exchange purchases, 2026 Q1: -125.93 100 million US dollars (minus = net dollar sale), for 2026 Q1 (Central Bank of the Republic of China (Taiwan), released page updated 2026-12-31, read, T0 D3). A news report of 6 October 2026 gave 125.5 for 2026 Q1. The bank's table gives 125.93",
+"file": "vault/data/readings.csv",
+"date": "page updated 2026-12-31",
+"status": "read",
+"url": "https://www.cbc.gov.tw/tw/lp-6305-1.html"
+},
+{
+"id": "D37-037",
+"type": "reading",
+"text": "Taiwan central bank net foreign exchange purchases, 2025 Q4: -68.48 100 million US dollars (minus = net dollar sale), for 2025 Q4 (Central Bank of the Republic of China (Taiwan), released page updated 2026-12-31, read, T0 D3). ",
+"file": "vault/data/readings.csv",
+"date": "page updated 2026-12-31",
+"status": "read",
+"url": "https://www.cbc.gov.tw/tw/lp-6305-1.html"
+},
+{
+"id": "D37-038",
+"type": "reading",
+"text": "Taiwan central bank net foreign exchange purchases, 2025 Q3: +12.87 100 million US dollars (minus = net dollar sale), for 2025 Q3 (Central Bank of the Republic of China (Taiwan), released page updated 2026-12-31, read, T0 D3). ",
+"file": "vault/data/readings.csv",
+"date": "page updated 2026-12-31",
+"status": "read",
+"url": "https://www.cbc.gov.tw/tw/lp-6305-1.html"
+},
+{
+"id": "D37-039",
+"type": "reading",
+"text": "Taiwan central bank net dollar purchases, 2025: 77 100 million US dollars (about 0.8% of GDP), for 2025 (Central Bank of the Republic of China (Taiwan), released 2026-07-24, read, T2 D2). ",
+"file": "vault/data/readings.csv",
+"date": "2026-07-24",
+"status": "read",
+"url": "https://www.cbc.gov.tw/tw/cp-302-192632-e0964-1.html"
+},
+{
+"id": "D37-040",
+"type": "reading",
+"text": "Foreign Terrorist Organization designation notices in the Federal Register, 2026: 8 notices, for 2026-01-01 to 2026-12-31 (State Department, Federal Register, released 2026-12-21 (latest), read, T1 D3). Lebanese Muslim Brotherhood (14 Jan), Sudanese Muslim Brotherhood (16 Mar), Primeiro Comando da Capital and Comando Vermelho (5 Jun), Chone Killers (2 Jul), Juarez Cartel and Los Viagras (16 Jul), Los Tiguerones (10 Sep), Los Lorenzanas (16 Nov), Maniac Murder Cult (21 Dec)",
+"file": "vault/data/readings.csv",
+"date": "2026-12-21 (latest)",
+"status": "read",
+"url": "https://www.federalregister.gov/api/v1/documents.json?conditions[term]=%22Foreign%20Terrorist%20Organization%22&conditions[agencies][]=state-department&conditions[publication_date][gte]=2025-01-01"
+},
+{
+"id": "D37-041",
+"type": "reading",
+"text": "US travel advisory for Cuba: Level 3: Reconsider travel advisory level, for 2026-12-28 (State Department, released 2026-12-28, read, T2 D3). The newest advisory on the list read on 2 January 2027",
+"file": "vault/data/readings.csv",
+"date": "2026-12-28",
+"status": "read",
+"url": "https://travel.state.gov/traveladvisories/advisory/"
+},
+{
+"id": "D37-042",
+"type": "reading",
+"text": "US travel advisories for Greenland and Denmark: Level 2: Exercise increased caution advisory level, for 2026-11-23 (State Department, released 2026-11-23, read, T2 D3). ",
+"file": "vault/data/readings.csv",
+"date": "2026-11-23",
+"status": "read",
+"url": "https://travel.state.gov/traveladvisories/advisory/"
+},
+{
+"id": "D37-043",
+"type": "reading",
+"text": "US travel advisories for Iran and Iraq: Level 4: Do not travel advisory level, for 2026-10-23 (State Department, released 2026-10-23, read, T2 D3). Bahrain, Israel, Jordan and Kuwait were set to Level 3 the same day, and Lebanon, Qatar, Saudi Arabia and Syria share the date",
+"file": "vault/data/readings.csv",
+"date": "2026-10-23",
+"status": "read",
+"url": "https://travel.state.gov/traveladvisories/advisory/"
+},
+{
+"id": "D37-044",
+"type": "reading",
+"text": "US aircraft carriers in the Arabian Sea: 2 carriers (Bush CVN-77 and Roosevelt CVN-71), for 2026-12-28 (USNI News (specialist press), released 2026-12-28, second-hand, T4 D1). George Washington in port at Yokosuka. Makin Island group also in the Arabian Sea. Deployed battle force 97 of 288",
+"file": "vault/data/readings.csv",
+"date": "2026-12-28",
+"status": "second-hand",
+"url": "https://news.usni.org/2026/12/28/usni-news-fleet-and-marine-tracker-dec-28-2026"
+},
+{
+"id": "D37-045",
+"type": "reading",
+"text": "Iran's uranium enriched up to 60%, IAEA estimate: 440.9 kilograms (estimate as of 13 June 2025), for 2025-06-13 (IAEA (report GOV/2026/63), released 2026-11-13, read, T2 D3). The report says the Agency lost continuity of knowledge more than a year ago and has had no access to the enrichment plants. Copy hosted by a research group, not by the IAEA",
+"file": "vault/data/readings.csv",
+"date": "2026-11-13",
+"status": "read",
+"url": "https://www.iranwatch.org/sites/default/files/iaea-gov-2026-63.pdf"
+},
+{
+"id": "D37-046",
+"type": "reading",
+"text": "JMIC threat level for the Strait of Hormuz: severe threat level, for 2026-12-27 (JMIC through UKMTO, as reported by Gulf News, released 2026-12-27, second-hand, T4 D1). 251 regional maritime security incidents since 1 March, six in the 79 hours before the advisory",
+"file": "vault/data/readings.csv",
+"date": "2026-12-27",
+"status": "second-hand",
+"url": "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724"
+},
+{
+"id": "D37-047",
+"type": "reading",
+"text": "PLA aircraft sorties detected around Taiwan in one day: 7 sorties (with 6 PLAN ships, 5 sorties across the median line), for 2026-12-28 06:00 to 2026-12-29 06:00 (UTC+8) (Taiwan Ministry of National Defense, as reported by Defcon Level, released 2026-12-29, second-hand, T4 D1). ",
+"file": "vault/data/readings.csv",
+"date": "2026-12-29",
+"status": "second-hand",
+"url": "https://www.defconlevel.com/alert/2026-12-29-taiwan-ministry-of-national-defense-7-pla-aircraft-sorties-and-6-plan-ships-detected-around-taiwan"
+},
+{
+"id": "D37-048",
+"type": "reading",
+"text": "China navigation warning: no-entry military task in the Bohai Strait and northern Yellow Sea: 2 weeks duration (16:00 on 27 December 2026 to 16:00 on 10 January 2027), for 2026-12-27 to 2027-01-10 (Dalian Maritime Safety Administration, as reported by CNA, released 2026-12-27, second-hand, T4 D1). ",
+"file": "vault/data/readings.csv",
+"date": "2026-12-27",
+"status": "second-hand",
+"url": "https://www.cna.com.tw/news/acn/202612270151.aspx"
+},
+{
+"id": "D37-049",
+"type": "reading",
+"text": "FAA advisory NOTAM for Venezuela (Maiquetia FIR), the newest one found: KICZ A0011/26 notice (caution at all altitudes), for 2026-01-04 to 2026-02-02 (FAA, released 2026-01-04, read, T1 D3). Expired on 2 February 2026. The notice in force on 2 January 2027 was not found",
+"file": "vault/data/readings.csv",
+"date": "2026-01-04",
+"status": "read",
+"url": "https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ-ADISORY-NOTAM-A0011_26_SVZM.pdf"
+},
+{
+"id": "D37-050",
+"type": "reading",
+"text": "US commercial crude oil stocks, excluding SPR: 428269 thousand barrels, for week ending 2026-12-25 (EIA Weekly Petroleum Status Report, released 2026-12-30, read, T0 D3). Previous week 423309",
+"file": "vault/data/readings.csv",
+"date": "2026-12-30",
+"status": "read",
+"url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm"
+},
+{
+"id": "D37-051",
+"type": "reading",
+"text": "US Strategic Petroleum Reserve stocks: 255741 thousand barrels, for week ending 2026-12-25 (EIA Weekly Petroleum Status Report, released 2026-12-30, read, T0 D3). Week ending 20 November 2026 273465, so down 17724 in five weeks",
+"file": "vault/data/readings.csv",
+"date": "2026-12-30",
+"status": "read",
+"url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm"
+},
+{
+"id": "D37-052",
+"type": "reading",
+"text": "US distillate fuel oil stocks: 119384 thousand barrels, for week ending 2026-12-25 (EIA Weekly Petroleum Status Report, released 2026-12-30, read, T0 D3). Previous week 115001",
+"file": "vault/data/readings.csv",
+"date": "2026-12-30",
+"status": "read",
+"url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm"
+},
+{
+"id": "D37-053",
+"type": "reading",
+"text": "US Lower 48 electricity demand, calendar year 2026: 4411.5 terawatt hours, for 2026 (EIA-930 (hourly grid monitor), released by 2027-01-02, computed, T0 D3). 2025 4298.3, so up 2.6%. Balancing authority data, later revised by EIA",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "computed",
+"url": "https://www.eia.gov/electricity/930-api/region_data/series_data"
+},
+{
+"id": "D37-054",
+"type": "reading",
+"text": "US Lower 48 electricity demand, highest day of 2026: 15.29 terawatt hours, for 2026-07-02 (EIA-930 (hourly grid monitor), released by 2027-01-02, computed, T0 D3). 2025's highest day 15.35 on 2025-07-29",
+"file": "vault/data/readings.csv",
+"date": "by 2027-01-02",
+"status": "computed",
+"url": "https://www.eia.gov/electricity/930-api/"
+},
+{
+"id": "D37-055",
+"type": "reading",
+"text": "OPEC crude oil production, secondary sources: 27.663 million barrels a day (up 0.447 on October), for 2026-11 (OPEC Monthly Oil Market Report, as reported by Saudi Gazette, released 2026-12-14 (report), second-hand, T4 D1). Saudi Arabia 9.502 million barrels a day (up 0.308). Declaration of Cooperation total 41.450 (up 0.115)",
+"file": "vault/data/readings.csv",
+"date": "2026-12-14 (report)",
+"status": "second-hand",
+"url": "https://saudigazette.com.sa/article/666951/saudi-arabia/saudi-oil-supplies-rise-to-9534-million-barrels-per-day-in-november-opec"
+},
+{
+"id": "D37-056",
+"type": "reading",
+"text": "Aramco Arab Light official selling price to Asia, January 2027 loadings: -8.00 dollars a barrel against Oman/Dubai, for 2027-01 (Saudi Aramco, as reported by House of Saud citing Argaam, released 2026-12-06 (report), lead, T4 D1). Down 1.00 from December. Not yet checked against Argaam's January article or Aramco's table",
+"file": "vault/data/readings.csv",
+"date": "2026-12-06 (report)",
+"status": "lead",
+"url": "https://houseofsaud.com/aramco-january-2027-osp-asia-cut/"
+},
+{
+"id": "D37-057",
+"type": "reading",
+"text": "Aramco Arab Light official selling price to Asia, October 2026 loadings: -2.00 dollars a barrel against Oman/Dubai, for 2026-10 (Saudi Aramco, as published by Argaam, released 2026-09-03 (report), second-hand, T3 D1). ",
+"file": "vault/data/readings.csv",
+"date": "2026-09-03 (report)",
+"status": "second-hand",
+"url": "https://www.argaam.com/en/article/articledetail/id/1934034"
+},
+{
+"id": "D37-058",
+"type": "reading",
+"text": "DRC cobalt export quota, 2026: 96600 tonnes (87,000 base and 9,600 strategic), for 2026 (ARECOMS Decision 004/2025, as described by the IEA policy database, released 2025-09-20 (decision), second-hand, T4 D1). 2027 the same, subject to quarterly adjustments",
+"file": "vault/data/readings.csv",
+"date": "2025-09-20 (decision)",
+"status": "second-hand",
+"url": "https://www.iea.org/policies/29138"
+},
+{
+"id": "D37-059",
+"type": "reading",
+"text": "Indonesia nickel ore production plan (RKAB), 2027: 225 to 250 million tonnes, for 2027 (Ministry of Energy and Mineral Resources (ESDM), as reported by the Indonesian Mining Association, released 2026-12-01 (statement), second-hand, T4 D1). 2026 realisation target 250 to 300 million tonnes",
+"file": "vault/data/readings.csv",
+"date": "2026-12-01 (statement)",
+"status": "second-hand",
+"url": "https://ima-api.org/rkab-2027-esdm-pangkas-produksi-bijih-nikel-maksimal-250-juta-ton/"
+},
+{
+"id": "D37-060",
+"type": "reading",
+"text": "Section 1260H list notice of June 2026: FR 2026-11571 Federal Register notice (dated 5 June, published 10 June 2026), for 2026-06-10 (Defense Department, released 2026-06-10, read, T1 D3). Names among others Alibaba, Baidu, BYD, CATL, ChangXin Memory (CXMT), Yangtze Memory (YMTC), Tencent, WuXi AppTec and Novogene. Removes 10 entities listed in January 2025, among them CNOOC China and COSCO Shipping Finance",
+"file": "vault/data/readings.csv",
+"date": "2026-06-10",
+"status": "read",
+"url": "https://www.govinfo.gov/content/pkg/FR-2026-06-10/html/2026-11571.htm"
+},
+{
+"id": "D37-061",
+"type": "reading",
+"text": "1260H removal: WuXi AppTec: removed delisting notice FR 2026-22840, for 2026-11-10 (Defense Department, released 2026-11-10, read, T1 D3). In compliance with the court order of 7 August 2026 that granted WuXi AppTec's motion for a preliminary injunction (the notice names the U.S. District Court of Columbia)",
+"file": "vault/data/readings.csv",
+"date": "2026-11-10",
+"status": "read",
+"url": "https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22840.htm"
+},
+{
+"id": "D37-062",
+"type": "reading",
+"text": "1260H removal: Novogene: removed delisting notice FR 2026-25537, for 2026-12-16 (Defense Department, released 2026-12-16, read, T1 D3). In compliance with the 18 August 2026 decision of the DC Circuit in Hesai Technology Co., Ltd. v. Department of Defense",
+"file": "vault/data/readings.csv",
+"date": "2026-12-16",
+"status": "read",
+"url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/html/2026-25537.htm"
+},
+{
+"id": "D37-063",
+"type": "reading",
+"text": "1260H removal: ChangXin Memory Technologies (CXMT): removed delisting notice FR 2026-26493, for 2026-12-29 (Defense Department, released 2026-12-29, read, T1 D3). Same court decision as Novogene. Notice dated 23 December 2026",
+"file": "vault/data/readings.csv",
+"date": "2026-12-29",
+"status": "read",
+"url": "https://www.govinfo.gov/content/pkg/FR-2026-12-29/html/2026-26493.htm"
+},
+{
+"id": "D37-064",
+"type": "reading",
+"text": "TSMC revenue, November 2026: 561.91 billion New Taiwan dollars (up 63.5% on a year, down 4.3% on October), for 2026-11 (TSMC, released 2026-12-10, read, T0 D3). January to November 5,047.52 billion, up 45.3%",
+"file": "vault/data/readings.csv",
+"date": "2026-12-10",
+"status": "read",
+"url": "https://pr.tsmc.com/english/news/3361"
+},
+{
+"id": "D37-065",
+"type": "reading",
+"text": "Taiwan export orders, November 2026: 130976 million US dollars (up 79.4% on a year), for 2026-11 (Ministry of Economic Affairs, released 2026-12-22 (news date), read, T0 D3). January to November 1,073,996 million (up 60.9%). The ministry expects 123.1 to 127.0 billion in December (Focus Taiwan)",
+"file": "vault/data/readings.csv",
+"date": "2026-12-22 (news date)",
+"status": "read",
+"url": "https://www.moea.gov.tw/MNS/DOS_E/Publish/wHandPublish_File.ashx?pub_id=3408"
+},
+{
+"id": "D37-066",
+"type": "reading",
+"text": "Korea exports, December 2026: 141.3 billion US dollars (up 103.3% on a year), for 2026-12 (Korea's trade ministry, as reported by Seoul Economic Daily, released 2027-01-01, second-hand, T4 D1). Chip exports 74.45 billion in December (up 258.5%)",
+"file": "vault/data/readings.csv",
+"date": "2027-01-01",
+"status": "second-hand",
+"url": "https://en.sedaily.com/economy/2027/01/01/koreas-2026-exports-hit-record-119-trillion-on-chip-boom"
+},
+{
+"id": "D37-067",
+"type": "reading",
+"text": "Korea exports, calendar year 2026: 1193.1 billion US dollars (up 68.2%), for 2026 (Korea's trade ministry, as reported by Seoul Economic Daily, released 2027-01-01, second-hand, T4 D1). Chip exports 534.2 billion (up 208%). Trade surplus 404.8 billion",
+"file": "vault/data/readings.csv",
+"date": "2027-01-01",
+"status": "second-hand",
+"url": "https://en.sedaily.com/economy/2027/01/01/koreas-2026-exports-hit-record-119-trillion-on-chip-boom"
+},
+{
+"id": "D37-068",
+"type": "reading",
+"text": "Korea exports, 1 to 20 December 2026: 78.86 billion US dollars (up 83.5% on a year), for 2026-12-01 to 2026-12-20 (Korea Customs Service, as reported by The Star, released 2026-12-21, second-hand, T4 D1). Chip exports 39.28 billion (up 237.3%)",
+"file": "vault/data/readings.csv",
+"date": "2026-12-21",
+"status": "second-hand",
+"url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/21/south-korea039s-exports-hit-record-high-in-20-days-of-december-on-semiconductor-boom"
+},
+{
+"id": "D37-069",
+"type": "reading",
+"text": "Federal Register public inspection list for 4 January 2027: 47 documents (40 notices, 4 proposed rules and 3 rules, none a presidential document), for filed 2026-12-30 and 2026-12-31 (Office of the Federal Register, released 2026-12-31, read, T1 D3). 46 are set for publication on 4 January 2027 and one carries no date. They include a USCIS notice on Temporary Protected Status for Ukraine (2026-26671, 22 pages, not read) and an NNSA uranium determination for Mo-99 production (2026-26685)",
+"file": "vault/data/readings.csv",
+"date": "2026-12-31",
+"status": "read",
+"url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json"
+},
+{
+"id": "D37-070",
+"type": "reading",
+"text": "Newest CBP CSMS message found: CSMS # 70574932 message (Harmonized System Update 2628, 340 tariff records), for 2026-12-02 (US Customs and Border Protection, released 2026-12-02, read, T2 D3). No chapter 99 change named. Not a full read of the December message list",
+"file": "vault/data/readings.csv",
+"date": "2026-12-02",
+"status": "read",
+"url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/434e354"
+},
+{
+"id": "D37-071",
+"type": "reading",
+"text": "Bank of Japan policy rate guideline after the 17 and 18 December 2026 meeting: around 1.5 percent (uncollateralized overnight call rate, 7-2 vote), for from 2026-12-21 (Bank of Japan, released 2026-12-18, read, T1 D3). Complementary deposit facility 1.5%, basic loan rate 1.75%",
+"file": "vault/data/readings.csv",
+"date": "2026-12-18",
+"status": "read",
+"url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+},
+{
+"id": "D37-072",
+"type": "reading",
+"text": "BoJ Summary of Opinions, December 2026 meeting: reasons to hold named by members: 2 of the opinions opinions arguing to keep the rate, for 2026-12-18 (meeting) (Bank of Japan, released 2026-12-28, read, T2 D3). One would wait for more wage and consumption data. The other cites 'concerns over the risk of stagnation in AI infrastructure investment in the United States following the midterm elections' and falling stock prices in Japan and abroad. The summary does not say which member wrote which opinion",
+"file": "vault/data/readings.csv",
+"date": "2026-12-28",
+"status": "read",
+"url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf"
+},
+{
+"id": "D37-073",
+"type": "reading",
+"text": "Banks tightening standards for business loans to large and middle-market firms (net): 1.7 percent of banks, for October 2026 survey (Federal Reserve Board SLOOS, served by FRED, released 2026-11, read, T0 D3). Small firms 5.1 (DRTSCIS). Credit cards 4.0 (DRTSCLCC). Demand from large and middle firms -11.7 (DRSDCILM), after 16.1 in July",
+"file": "vault/data/readings.csv",
+"date": "2026-11",
+"status": "read",
+"url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRTSCILM"
+},
+{
+"id": "D37-074",
+"type": "reading",
+"text": "US import price index, all imports: 154.9 index (up 9.7% on a year), for 2026-11 (BLS, served by FRED, released 2026-12, read, T0 D3). Excluding food and fuels 118.1 (up 7.1%). From China 101.9 (up 4.9%). Import prices leave out tariffs",
+"file": "vault/data/readings.csv",
+"date": "2026-12",
+"status": "read",
+"url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IR"
+},
+{
+"id": "D37-075",
+"type": "reading",
+"text": "US household debt, total: 19.105 trillion dollars (up 334 billion in the quarter), for 2026 Q3 (New York Fed Household Debt and Credit Report, released 2026-11-10, read, T0 D2). 5.0% of debt in some stage of delinquency, up 0.3 points",
+"file": "vault/data/readings.csv",
+"date": "2026-11-10",
+"status": "read",
+"url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110"
+},
+{
+"id": "D37-076",
+"type": "reading",
+"text": "Mortgage balances moving into serious delinquency (90 days or more), annualised: 1.60 percent of balances (1.28 a year earlier), for 2026 Q3 (New York Fed Household Debt and Credit Report, released 2026-11-10, read, T0 D2). All debt fell to 2.64 from 3.03, led by student loans (7.72 from 14.26)",
+"file": "vault/data/readings.csv",
+"date": "2026-11-10",
+"status": "read",
+"url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110"
+},
+{
+"id": "D37-077",
+"type": "reading",
+"text": "US corn ending stocks, 2026/27 marketing year: 1858 million bushels (November 1,758, trade average 1,785), for 2026/27 (USDA WASDE 678, released 2026-12-10, read, T2 D3). Exports cut to 3,175 from 3,275. Confirmed by DTN's report of 10 December 2026",
+"file": "vault/data/readings.csv",
+"date": "2026-12-10",
+"status": "read",
+"url": "https://esmis.nal.usda.gov/sites/default/release-files/796182/wasde1226.txt"
+},
+{
+"id": "D37-078",
+"type": "reading",
+"text": "US soybean ending stocks, 2026/27 marketing year: 300 million bushels (unchanged), for 2026/27 (USDA WASDE 678, released 2026-12-10, read, T2 D3). Exports 1,740, up from 1,720",
+"file": "vault/data/readings.csv",
+"date": "2026-12-10",
+"status": "read",
+"url": "https://esmis.nal.usda.gov/sites/default/release-files/796182/wasde1226.txt"
+},
+{
+"id": "D37-079",
+"type": "reading",
+"text": "PBOC USD/CNY midpoint against the Reuters estimate: 6.6998 yuan per dollar (196 pips weaker than the estimate of 6.6802), for 2026-12-30 (PBOC, as reported by The Edge (Reuters), released 2026-12-30, second-hand, T3 D1). The first fixing firmer than 6.7 since 11 July 2022",
+"file": "vault/data/readings.csv",
+"date": "2026-12-30",
+"status": "second-hand",
+"url": "https://theedgemalaysia.com/node/831372"
+},
+{
+"id": "D37-080",
+"type": "reading",
+"text": "US beef plants with China customs registrations extended: 425 plants (five-year extension, plus 77 new registrations from 15 May 2026), for 2026-05 (GACC, as reported by AgWeb citing USMEF, released 2026-05-15, second-hand, T4 D1). On 14 May 2026 the register showed the plants as effective, then expired again the same day (Western Producer, citing Reuters)",
+"file": "vault/data/readings.csv",
+"date": "2026-05-15",
+"status": "second-hand",
+"url": "https://www.agweb.com/news/livestock/beef/china-grants-5-year-extension-hundreds-u-s-beef-plant-registrations-key-trade"
+},
+{
+"id": "D37-081",
+"type": "reading",
+"text": "EU entities added to China's export control entity list: 14 entities, for 2026-07-24 (MOFCOM, as reported by CMS, released 2026-07-24, second-hand, T4 D1). A reply to the EU's listing of 14 Chinese and Hong Kong entities. No MOFCOM action dated December 2026 was found",
+"file": "vault/data/readings.csv",
+"date": "2026-07-24",
+"status": "second-hand",
+"url": "https://cms.law/en/int/legal-updates/china-expands-reporting-regime-for-export-control-and-adds-14-eu-entities-to-control-list"
+},
+{
 "id": "round22",
 "type": "round",
 "text": "Reserved, not yet run: Level 3 chapter, the lever",
@@ -37326,6 +39615,38 @@
 "plan_version": "6.2"
 },
 {
+"id": "D-37-01",
+"type": "decision",
+"text": "Numbers read from official datasets go in vault/data/readings.csv, one row per number. Each row names its catalog dataset (engine/data_catalog.json), its record file in the round's records folder, the cell or words it came from, how it was read, its tier, depth and status (read, computed, second-hand or lead). tools/build_vault.py checks every row and links it to a dataset node, one for each of the 220 catalog datasets, and vault/INDEX.md lists the readings. Why: The data audit (REQ-037) found a dataset marked have with no row citing it. A table that names the record behind each number makes a have checkable, lets any number be recomputed, and lets the Vault be asked what the Desk last read for each dataset",
+"file": "vault/decisions.jsonl",
+"date": "2027-01-02",
+"plan_version": "6.2"
+},
+{
+"id": "D-37-02",
+"type": "decision",
+"text": "A number taken from a news or specialist report that quotes an official record is tiered T4 (T3 when it is a price, such as the yuan midpoint or an official selling price), marked second-hand at depth D1, and shown as plausible until the record itself is read. Aramco's January 2027 selling prices stay a lead, because the report is three steps from Aramco's own table. Why: A report can round, misdate or mislabel a figure. Round 37 found one case: a news report gave 125.5 for Taiwan's first quarter net dollar sales where the central bank's table gives 125.93",
+"file": "vault/decisions.jsonl",
+"date": "2027-01-02",
+"plan_version": "6.2"
+},
+{
+"id": "D-37-03",
+"type": "decision",
+"text": "Where this machine meets a bot check or a refusal, the Desk reads the same record from an official twin or leaves the gap: the Federal Register's full text through govinfo.gov (as in D-34-02), the SLOOS and H.4.1 tables through FRED, and no reading from MOPS (its refusal page is kept as a record) or from the bot check on www.cftc.gov. The Desk does not use the API key written into the code of EIA's public dashboard. Free keys for the EIA and Census APIs would be the owner's own sign-up, so the Desk asks and does not create them. Why: Legal open sources only, no workaround of a block, and no account or key created without the owner (PLAN 8.7, 8.8.7)",
+"file": "vault/decisions.jsonl",
+"date": "2027-01-02",
+"plan_version": "6.2"
+},
+{
+"id": "D-37-04",
+"type": "decision",
+"text": "P5-42 (repo with foreign official accounts, the FIMA facility, above 1 billion dollars as a week average in any H.4.1 week, due 31 December 2026, Desk 8) is scored No. H.4.1's week average was 0 to 3 million dollars in every week from the week ending 28 October to the week ending 30 December 2026 (FRED series H41RESPPALGTRFXAWNWW). P5-41 (any Japanese yen-buying intervention, due 31 December 2026) stays open: the Ministry of Finance's monthly releases show zero yen from 29 September to 28 December 2026, and 29 to 31 December fall in the release due at the end of January 2027. Why: R-EARLY-SCORE scores a prediction once the record its rule names is out, and not before. P5-42 was written on 24 October 2026, so its window starts then (R-PREREG): the week of 11 February 2026, at 2,173 million dollars, came before the call",
+"file": "vault/decisions.jsonl",
+"date": "2027-01-02",
+"plan_version": "6.2"
+},
+{
 "id": "BLK-001",
 "type": "blocked_source",
 "text": "SWIFT RMB Tracker or Global Currency Tracker, September 2026 edition: the headline yuan share of world payments by value. Boundary Advisors dashboard says 3.33% for September 2026. Hechuanjie says 3.26% for August 2026. Wu Xinru says 2.93% for August 2026. They disagree, so the item is not scored on them",
@@ -37756,6 +40077,30 @@
 "file": "vault/blocked.jsonl",
 "status": "closed: read in the owner's browser (SRC-033A). BIS data portal, China private non-financial sector: credit gap -7.685 in 2026 Q2, debt service ratio 19.0. Applied to R35D-12 and card R35-4, price rows S33-006 and S33-007 (D-35-06)",
 "url": "https://www.bis.org/statistics/c_gaps.htm"
+},
+{
+"id": "BLK-055",
+"type": "blocked_source",
+"text": "Taiwan's Market Observation Post System (MOPS): listed companies' monthly revenue for November 2026. TSMC's own release for November 2026 (R37D-05). The other companies were not read",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner: a browser pass",
+"url": "https://mops.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html"
+},
+{
+"id": "BLK-056",
+"type": "blocked_source",
+"text": "OPEC's Monthly Oil Market Report of December 2026: crude oil production by secondary sources for November 2026, and the call on OPEC crude for 2027. Saudi Gazette's report of 14 December 2026 (R37C-06, T4)",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner: a browser pass",
+"url": "https://www.opec.org/monthly-oil-market-report.html"
+},
+{
+"id": "BLK-057",
+"type": "blocked_source",
+"text": "Saudi Aramco's official selling prices for January 2027 loadings (Arab Light and the other grades, to Asia). A report citing Argaam (R37C-07, lead) and Argaam's October 2026 table (R37C-08)",
+"file": "vault/blocked.jsonl",
+"status": "waiting on owner: a browser pass",
+"url": "https://www.aramco.com/"
 },
 {
 "id": "CQ-001",
@@ -38394,6 +40739,11 @@
 "from": "REQ-035",
 "rel": "fed",
 "to": "round36"
+},
+{
+"from": "REQ-039",
+"rel": "fed",
+"to": "round37"
 },
 {
 "from": "REQ-004",
@@ -59611,6 +61961,816 @@
 "to": "round28"
 },
 {
+"from": "D37-001",
+"rel": "reads",
+"to": "FIN-02"
+},
+{
+"from": "D37-001",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-002",
+"rel": "reads",
+"to": "FIN-02"
+},
+{
+"from": "D37-002",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-003",
+"rel": "reads",
+"to": "FIN-02"
+},
+{
+"from": "D37-003",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-004",
+"rel": "reads",
+"to": "FIN-02"
+},
+{
+"from": "D37-004",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-005",
+"rel": "reads",
+"to": "FIN-02"
+},
+{
+"from": "D37-005",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-006",
+"rel": "reads",
+"to": "FIN-02"
+},
+{
+"from": "D37-006",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-007",
+"rel": "reads",
+"to": "FIN-02"
+},
+{
+"from": "D37-007",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-008",
+"rel": "reads",
+"to": "FIN-02"
+},
+{
+"from": "D37-008",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-009",
+"rel": "reads",
+"to": "FIN-02"
+},
+{
+"from": "D37-009",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-010",
+"rel": "reads",
+"to": "FIN-02"
+},
+{
+"from": "D37-010",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-011",
+"rel": "reads",
+"to": "FIN-01"
+},
+{
+"from": "D37-011",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-012",
+"rel": "reads",
+"to": "FIN-01"
+},
+{
+"from": "D37-012",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-013",
+"rel": "reads",
+"to": "FIN-01"
+},
+{
+"from": "D37-013",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-014",
+"rel": "reads",
+"to": "FIN-01"
+},
+{
+"from": "D37-014",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-015",
+"rel": "reads",
+"to": "FIN-01"
+},
+{
+"from": "D37-015",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-016",
+"rel": "reads",
+"to": "FIN-01"
+},
+{
+"from": "D37-016",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-017",
+"rel": "reads",
+"to": "FIN-01"
+},
+{
+"from": "D37-017",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-018",
+"rel": "reads",
+"to": "FIN-01"
+},
+{
+"from": "D37-018",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-019",
+"rel": "reads",
+"to": "FIN-01"
+},
+{
+"from": "D37-019",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-020",
+"rel": "reads",
+"to": "FIN-13"
+},
+{
+"from": "D37-020",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-021",
+"rel": "reads",
+"to": "FIN-13"
+},
+{
+"from": "D37-021",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-022",
+"rel": "reads",
+"to": "FIN-13"
+},
+{
+"from": "D37-022",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-023",
+"rel": "reads",
+"to": "FIN-13"
+},
+{
+"from": "D37-023",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-024",
+"rel": "reads",
+"to": "FIN-14"
+},
+{
+"from": "D37-024",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-025",
+"rel": "reads",
+"to": "FIN-14"
+},
+{
+"from": "D37-025",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-026",
+"rel": "reads",
+"to": "FIN-14"
+},
+{
+"from": "D37-026",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-027",
+"rel": "reads",
+"to": "FIN-14"
+},
+{
+"from": "D37-027",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-028",
+"rel": "reads",
+"to": "FIN-14"
+},
+{
+"from": "D37-028",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-029",
+"rel": "reads",
+"to": "FIN-14"
+},
+{
+"from": "D37-029",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-030",
+"rel": "reads",
+"to": "FIN-54"
+},
+{
+"from": "D37-030",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-031",
+"rel": "reads",
+"to": "FIN-29"
+},
+{
+"from": "D37-031",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-032",
+"rel": "reads",
+"to": "FIN-29"
+},
+{
+"from": "D37-032",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-033",
+"rel": "reads",
+"to": "FIN-29"
+},
+{
+"from": "D37-033",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-034",
+"rel": "reads",
+"to": "FIN-29"
+},
+{
+"from": "D37-034",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-035",
+"rel": "reads",
+"to": "FIN-48"
+},
+{
+"from": "D37-035",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-036",
+"rel": "reads",
+"to": "FIN-48"
+},
+{
+"from": "D37-036",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-037",
+"rel": "reads",
+"to": "FIN-48"
+},
+{
+"from": "D37-037",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-038",
+"rel": "reads",
+"to": "FIN-48"
+},
+{
+"from": "D37-038",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-039",
+"rel": "reads",
+"to": "FIN-48"
+},
+{
+"from": "D37-039",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-040",
+"rel": "reads",
+"to": "GEO-16"
+},
+{
+"from": "D37-040",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-041",
+"rel": "reads",
+"to": "GEO-02"
+},
+{
+"from": "D37-041",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-042",
+"rel": "reads",
+"to": "GEO-02"
+},
+{
+"from": "D37-042",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-043",
+"rel": "reads",
+"to": "GEO-02"
+},
+{
+"from": "D37-043",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-044",
+"rel": "reads",
+"to": "GEO-17"
+},
+{
+"from": "D37-044",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-045",
+"rel": "reads",
+"to": "GEO-06"
+},
+{
+"from": "D37-045",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-046",
+"rel": "reads",
+"to": "LOG-03"
+},
+{
+"from": "D37-046",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-047",
+"rel": "reads",
+"to": "GEO-05"
+},
+{
+"from": "D37-047",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-048",
+"rel": "reads",
+"to": "GEO-04"
+},
+{
+"from": "D37-048",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-049",
+"rel": "reads",
+"to": "GEO-03"
+},
+{
+"from": "D37-049",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-050",
+"rel": "reads",
+"to": "ENE-22"
+},
+{
+"from": "D37-050",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-051",
+"rel": "reads",
+"to": "ENE-07"
+},
+{
+"from": "D37-051",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-052",
+"rel": "reads",
+"to": "ENE-22"
+},
+{
+"from": "D37-052",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-053",
+"rel": "reads",
+"to": "ENE-02"
+},
+{
+"from": "D37-053",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-054",
+"rel": "reads",
+"to": "ENE-02"
+},
+{
+"from": "D37-054",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-055",
+"rel": "reads",
+"to": "ENE-08"
+},
+{
+"from": "D37-055",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-056",
+"rel": "reads",
+"to": "ENE-19"
+},
+{
+"from": "D37-056",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-057",
+"rel": "reads",
+"to": "ENE-19"
+},
+{
+"from": "D37-057",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-058",
+"rel": "reads",
+"to": "MFG-16"
+},
+{
+"from": "D37-058",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-059",
+"rel": "reads",
+"to": "MFG-16"
+},
+{
+"from": "D37-059",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-060",
+"rel": "reads",
+"to": "ITA-11"
+},
+{
+"from": "D37-060",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-061",
+"rel": "reads",
+"to": "ITA-11"
+},
+{
+"from": "D37-061",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-062",
+"rel": "reads",
+"to": "ITA-11"
+},
+{
+"from": "D37-062",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-063",
+"rel": "reads",
+"to": "ITA-11"
+},
+{
+"from": "D37-063",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-064",
+"rel": "reads",
+"to": "ITA-01"
+},
+{
+"from": "D37-064",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-065",
+"rel": "reads",
+"to": "ITA-03"
+},
+{
+"from": "D37-065",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-066",
+"rel": "reads",
+"to": "ITA-02"
+},
+{
+"from": "D37-066",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-067",
+"rel": "reads",
+"to": "ITA-02"
+},
+{
+"from": "D37-067",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-068",
+"rel": "reads",
+"to": "ITA-02"
+},
+{
+"from": "D37-068",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-069",
+"rel": "reads",
+"to": "RUL-12"
+},
+{
+"from": "D37-069",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-070",
+"rel": "reads",
+"to": "LOG-09"
+},
+{
+"from": "D37-070",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-071",
+"rel": "reads",
+"to": "FIN-45"
+},
+{
+"from": "D37-071",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-072",
+"rel": "reads",
+"to": "FIN-45"
+},
+{
+"from": "D37-072",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-073",
+"rel": "reads",
+"to": "FIN-55"
+},
+{
+"from": "D37-073",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-074",
+"rel": "reads",
+"to": "RET-05"
+},
+{
+"from": "D37-074",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-075",
+"rel": "reads",
+"to": "FIN-24"
+},
+{
+"from": "D37-075",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-076",
+"rel": "reads",
+"to": "FIN-24"
+},
+{
+"from": "D37-076",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-077",
+"rel": "reads",
+"to": "FOO-01"
+},
+{
+"from": "D37-077",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-078",
+"rel": "reads",
+"to": "FOO-01"
+},
+{
+"from": "D37-078",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-079",
+"rel": "reads",
+"to": "FIN-43"
+},
+{
+"from": "D37-079",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-080",
+"rel": "reads",
+"to": "FOO-11"
+},
+{
+"from": "D37-080",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D37-081",
+"rel": "reads",
+"to": "ITA-07"
+},
+{
+"from": "D37-081",
+"rel": "in",
+"to": "round37"
+},
+{
 "from": "D-20-01",
 "rel": "in",
 "to": "round20"
@@ -66686,6 +69846,126 @@
 "to": "D-BRW-03"
 },
 {
+"from": "D-37-01",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D-37-01",
+"rel": "relied_on",
+"to": "R-DATED"
+},
+{
+"from": "D-37-01",
+"rel": "relied_on",
+"to": "R-DEPTH"
+},
+{
+"from": "D-37-01",
+"rel": "relied_on",
+"to": "R-QUOTE-RECORD"
+},
+{
+"from": "D-37-01",
+"rel": "relied_on",
+"to": "R-VAULT-FIRST"
+},
+{
+"from": "D-37-01",
+"rel": "used",
+"to": "REQ-039"
+},
+{
+"from": "D-37-01",
+"rel": "used",
+"to": "REQ-037"
+},
+{
+"from": "D-37-01",
+"rel": "used",
+"to": "round37"
+},
+{
+"from": "D-37-02",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D-37-02",
+"rel": "relied_on",
+"to": "R-LADDER"
+},
+{
+"from": "D-37-02",
+"rel": "relied_on",
+"to": "R-DEPTH"
+},
+{
+"from": "D-37-02",
+"rel": "relied_on",
+"to": "R-CIRCULAR"
+},
+{
+"from": "D-37-02",
+"rel": "used",
+"to": "round37"
+},
+{
+"from": "D-37-03",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D-37-03",
+"rel": "relied_on",
+"to": "R-BLOCKED-SOURCE"
+},
+{
+"from": "D-37-03",
+"rel": "relied_on",
+"to": "R-OPEN-SOURCE-ETHICS"
+},
+{
+"from": "D-37-03",
+"rel": "relied_on",
+"to": "R-API-FIRST"
+},
+{
+"from": "D-37-03",
+"rel": "used",
+"to": "round37"
+},
+{
+"from": "D-37-03",
+"rel": "used",
+"to": "D-34-02"
+},
+{
+"from": "D-37-04",
+"rel": "in",
+"to": "round37"
+},
+{
+"from": "D-37-04",
+"rel": "relied_on",
+"to": "R-EARLY-SCORE"
+},
+{
+"from": "D-37-04",
+"rel": "relied_on",
+"to": "R-PREREG"
+},
+{
+"from": "D-37-04",
+"rel": "used",
+"to": "round37"
+},
+{
+"from": "D-37-04",
+"rel": "used",
+"to": "round5"
+},
+{
 "from": "REQ-008",
 "rel": "waits_on",
 "to": "BLK-001"
@@ -66954,6 +70234,21 @@
 "from": "REQ-032",
 "rel": "waits_on",
 "to": "BLK-054"
+},
+{
+"from": "REQ-039",
+"rel": "waits_on",
+"to": "BLK-055"
+},
+{
+"from": "REQ-039",
+"rel": "waits_on",
+"to": "BLK-056"
+},
+{
+"from": "REQ-039",
+"rel": "waits_on",
+"to": "BLK-057"
 },
 {
 "from": "SRC-034A",
