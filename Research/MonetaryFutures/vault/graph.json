@@ -188,6 +188,12 @@
 "file": "round37"
 },
 {
+"id": "round38",
+"type": "round",
+"text": "Round 38 brief: the storyline forecast, issue 1 (plan)",
+"file": "round38"
+},
+{
 "id": "round4",
 "type": "round",
 "text": "Round 4 Court (R4X): cross-examination and final rulings",
@@ -712,7 +718,7 @@
 "text": "Plan a storyline forecast for the next 6 and 12 months, built on the Desk rather than as a second stack. Asks: Add a prediction section on the quarter page, under its Prediction view, written like the Landscape but in one voice, with no government, business or retail views, made at each quarter's end, starting now (January 2027) / Horizons: what the next 6 months and the next 12 months will look like (the first message said 3 and 6 months) / At each quarter's end, absorb the Evidence Desk, the Landscape and the X headline timeline, and narrate the twelve industries and geopolitical tension like a film's storyline, with a round of niche experts / Explain the chain of logic and its layers behind every bold call, so each one shows the unconnected dots it rests on. The owner's example: US moves on Greenland, Iran, Venezuela and Cuba, and China's position, read as a contest over bargaining chips / Forecast the deciders, not consensus opinion: many economists lack the information a president has, the safe consensus route would have missed moves such as Greenland and Venezuela, and most of the twelve industries are decided by businesses and governments rather than by voters or retail choices / Push each question to the extreme edge of what is possible (step 1, 2, 3 and so on), so the stack must search wider for data, and account for how governments and large firms treat rules: fines, courts, lobbyists and media make some rules a cost rather than a limit for them, and some rules are set among themselves out of public view. The expert round needs intelligence-grade reasoning and creative thinking to build each case / Entertaining on the surface, but with money down the line: a reputation at stake on every call, with game theory, anticipating more than rate moves / Cover twelve industries and geopolitics: financial services and insurance, retail and e-commerce, healthcare and medicine, construction and real estate, energy, cars and mobility, IT and AI, food and farming, manufacturing and heavy industry, telecoms, logistics and shipping, travel and tourism / Aim for original insights that could build an audience on X and improve over time, drawing on niche experts and advanced math and physics / Say honestly whether the current stack is enough, and what the Desk would do at its best to make this work / Treat the X headline timeline as what the public was told happened: the accounts relay main media and credible channels, report rather than dissect, and flood the public with it. Original insight means going past the available data to narrate what the headlines do not / Put the owner's words, word for word, into the proposal as a segment of its own / Add thirteen world-class expert prompts to the proposal, one per theme, written with the maximum of each industry's own language, because prompts in an industry's own terms make agents far better at the work. Left out: ",
 "file": "vault/requests/REQ-036.md",
 "date": "2027-01-01",
-"status": "waiting on owner",
+"status": "open",
 "left_out": []
 },
 {
@@ -746,6 +752,15 @@
 "Aramco posts no public price table, so its prices are read through Argaam and stay second-hand. The JMIC and OPEC PDFs and the customs register's row list are kept in the project's private folder, not in the public repo, because of the publishers' terms",
 "7 datasets are read only through reports so far, and three Tier 1 datasets are still untouched (ITA-05, RUL-08, LAB-02)"
 ]
+},
+{
+"id": "REQ-040",
+"type": "request",
+"text": "Go for the storyline forecast: plan, then write the prediction section. Asks: Now that the data sweep is done, write the plan for the storyline forecast proposed under REQ-036 / Then write the prediction section (the 6 and 12 month storyline on the quarter page's Prediction view) / The X headline timeline holds many data points. Whether and how to use them is the Desk's choice. Left out: ",
+"file": "vault/requests/REQ-040.md",
+"date": "2027-01-02",
+"status": "open",
+"left_out": []
 },
 {
 "id": "SRC-004A",
@@ -1300,6 +1315,69 @@
 "file": "PLAN.md section 8.10, engine/ROLES.md (Version 6.2), engine/STUDY_2026-12-25_CURIOSITY.md",
 "since": "2026-12-25",
 "version": "6.2",
+"status": "in force"
+},
+{
+"id": "R-STORY-REG",
+"type": "rule",
+"text": "Added on 2 January 2027 on the owner's go (REQ-040). Every line about the future on the storyline page points to a registered call, or sits in a box marked view, not scored",
+"file": "PLAN.md section 8.11, engine/PROPOSAL_2027-01-02_FORECAST.md, round38/BRIEF_R38.md",
+"since": "2027-01-02",
+"version": "7.1",
+"status": "in force"
+},
+{
+"id": "R-CHAIN",
+"type": "rule",
+"text": "Added on 2 January 2027 on the owner's go (REQ-040). Every bold call lists its links with the odds of each, given the one before, and the product. A chain whose product is under 50 is never called likely",
+"file": "PLAN.md section 8.11, engine/PROPOSAL_2027-01-02_FORECAST.md, round38/BRIEF_R38.md",
+"since": "2027-01-02",
+"version": "7.1",
+"status": "in force"
+},
+{
+"id": "R-ENDINGS",
+"type": "rule",
+"text": "Added on 2 January 2027 on the owner's go (REQ-040). Each storyline theme has a main storyline and two other endings that cannot both happen and cover every case, registered with odds that add up to 100, with signposts",
+"file": "PLAN.md section 8.11, engine/PROPOSAL_2027-01-02_FORECAST.md, round38/BRIEF_R38.md",
+"since": "2027-01-02",
+"version": "7.1",
+"status": "in force"
+},
+{
+"id": "R-WAYPOINT",
+"type": "rule",
+"text": "Added on 2 January 2027 on the owner's go (REQ-040). Each storyline registers a dated waypoint that is scored before its endings",
+"file": "PLAN.md section 8.11, engine/PROPOSAL_2027-01-02_FORECAST.md, round38/BRIEF_R38.md",
+"since": "2027-01-02",
+"version": "7.1",
+"status": "in force"
+},
+{
+"id": "R-DECIDER-TAG",
+"type": "rule",
+"text": "Added on 2 January 2027 on the owner's go (REQ-040). Each storyline call is tagged decider-driven or crowd-driven",
+"file": "PLAN.md section 8.11, engine/PROPOSAL_2027-01-02_FORECAST.md, round38/BRIEF_R38.md",
+"since": "2027-01-02",
+"version": "7.1",
+"status": "in force"
+},
+{
+"id": "R-ORIGINAL",
+"type": "rule",
+"text": "Added on 2 January 2027 on the owner's go (REQ-040). A twist is marked as an original insight only if its core claim is absent from the X headline timeline up to the freeze, it rests on records the headlines did not dissect, and it moves a number by 15 points or more against the market or the consensus",
+"file": "PLAN.md section 8.11, engine/PROPOSAL_2027-01-02_FORECAST.md, round38/BRIEF_R38.md",
+"since": "2027-01-02",
+"version": "7.1",
+"status": "in force"
+},
+{
+"id": "R-NARRATIVE-BASELINE",
+"type": "rule",
+"text": "Added on 2 January 2027 on the owner's go (REQ-040). The X headline timeline is a record of the public narrative, never evidence. It feeds the signal seat, the originality test and the crowd lens. Its text stays out of the repository, and only counts and test results are published",
+"file": "PLAN.md section 8.11, engine/PROPOSAL_2027-01-02_FORECAST.md, round38/BRIEF_R38.md",
+"since": "2027-01-02",
+"version": "7.1",
 "status": "in force"
 },
 {
@@ -41178,9 +41256,19 @@
 "to": "round36"
 },
 {
+"from": "REQ-036",
+"rel": "fed",
+"to": "round38"
+},
+{
 "from": "REQ-039",
 "rel": "fed",
 "to": "round37"
+},
+{
+"from": "REQ-040",
+"rel": "fed",
+"to": "round38"
 },
 {
 "from": "REQ-004",

@@ -761,5 +761,103 @@
   ],
   "changes": [],
   "status": "in force"
+ },
+ {
+  "id": "R-STORY-REG",
+  "name": "Added on 2 January 2027 on the owner's go (REQ-040). Every line about the future on the storyline page points to a registered call, or sits in a box marked view, not scored",
+  "where": "PLAN.md section 8.11, engine/PROPOSAL_2027-01-02_FORECAST.md, round38/BRIEF_R38.md",
+  "introduced": {
+   "version": "7.1",
+   "date": "2027-01-02"
+  },
+  "scope": [
+   "storyline"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-CHAIN",
+  "name": "Added on 2 January 2027 on the owner's go (REQ-040). Every bold call lists its links with the odds of each, given the one before, and the product. A chain whose product is under 50 is never called likely",
+  "where": "PLAN.md section 8.11, engine/PROPOSAL_2027-01-02_FORECAST.md, round38/BRIEF_R38.md",
+  "introduced": {
+   "version": "7.1",
+   "date": "2027-01-02"
+  },
+  "scope": [
+   "storyline"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-ENDINGS",
+  "name": "Added on 2 January 2027 on the owner's go (REQ-040). Each storyline theme has a main storyline and two other endings that cannot both happen and cover every case, registered with odds that add up to 100, with signposts",
+  "where": "PLAN.md section 8.11, engine/PROPOSAL_2027-01-02_FORECAST.md, round38/BRIEF_R38.md",
+  "introduced": {
+   "version": "7.1",
+   "date": "2027-01-02"
+  },
+  "scope": [
+   "storyline"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-WAYPOINT",
+  "name": "Added on 2 January 2027 on the owner's go (REQ-040). Each storyline registers a dated waypoint that is scored before its endings",
+  "where": "PLAN.md section 8.11, engine/PROPOSAL_2027-01-02_FORECAST.md, round38/BRIEF_R38.md",
+  "introduced": {
+   "version": "7.1",
+   "date": "2027-01-02"
+  },
+  "scope": [
+   "storyline"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-DECIDER-TAG",
+  "name": "Added on 2 January 2027 on the owner's go (REQ-040). Each storyline call is tagged decider-driven or crowd-driven",
+  "where": "PLAN.md section 8.11, engine/PROPOSAL_2027-01-02_FORECAST.md, round38/BRIEF_R38.md",
+  "introduced": {
+   "version": "7.1",
+   "date": "2027-01-02"
+  },
+  "scope": [
+   "storyline"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-ORIGINAL",
+  "name": "Added on 2 January 2027 on the owner's go (REQ-040). A twist is marked as an original insight only if its core claim is absent from the X headline timeline up to the freeze, it rests on records the headlines did not dissect, and it moves a number by 15 points or more against the market or the consensus",
+  "where": "PLAN.md section 8.11, engine/PROPOSAL_2027-01-02_FORECAST.md, round38/BRIEF_R38.md",
+  "introduced": {
+   "version": "7.1",
+   "date": "2027-01-02"
+  },
+  "scope": [
+   "storyline"
+  ],
+  "changes": [],
+  "status": "in force"
+ },
+ {
+  "id": "R-NARRATIVE-BASELINE",
+  "name": "Added on 2 January 2027 on the owner's go (REQ-040). The X headline timeline is a record of the public narrative, never evidence. It feeds the signal seat, the originality test and the crowd lens. Its text stays out of the repository, and only counts and test results are published",
+  "where": "PLAN.md section 8.11, engine/PROPOSAL_2027-01-02_FORECAST.md, round38/BRIEF_R38.md",
+  "introduced": {
+   "version": "7.1",
+   "date": "2027-01-02"
+  },
+  "scope": [
+   "storyline"
+  ],
+  "changes": [],
+  "status": "in force"
  }
 ]

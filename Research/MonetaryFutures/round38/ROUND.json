@@ -1,0 +1,14 @@
+{
+ "round": 38,
+ "request": "REQ-040",
+ "requests": ["REQ-040", "REQ-036"],
+ "started": "2027-01-02T03:31:00Z",
+ "gate": "required",
+ "tier": "full",
+ "plan_version": "7.1",
+ "search_budget": 280,
+ "local_languages": ["zh", "ja"],
+ "freeze_date": "2026-12-31",
+ "horizons": {"act1": "2027-03-31", "h6": "2027-06-30", "h12": "2027-12-31"},
+ "waivers": []
+}

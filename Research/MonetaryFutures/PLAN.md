@@ -1547,6 +1547,27 @@ One Desk-wide run in the main loop, with no helpers and no round open (`engine/p
 - Cost: 2 searches and 7 reads or data calls. Against the targets: 3 of 3 probes ended FIT or SIDE, none DROP, and two finds moved a number by 8 to 10 points.
 - Four fixes to the watch tool came out of the pilot, and the log gained side notes (listed in the results file). The settings stay until three rounds have run.
 
+## 8.11 The storyline forecast (version 7.1, 2027-01-02, in force on the owner's go, REQ-040)
+Why: the owner asked for a prediction section on the quarter page that tells the next 6 and 12 months of twelve industries and geopolitics like a film, forecasts the deciders rather than the consensus, pushes each question to the edge of the possible, and shows the chain of logic behind every bold call (REQ-036, five messages kept word for word). The design is engine/PROPOSAL_2027-01-02_FORECAST.md. The owner said go on 2 January 2027 (REQ-040) and left the use of the X headline timeline to the Desk.
+
+What it is: one layer on the Desk, not a second stack. A new issue is made at each quarter's end and shown under the Prediction view of the quarter page. Each issue has "The great game", thirteen theme sections (the cast, the chips, three acts with waypoints, the twist with its chain, two other endings, signposts) and the scoreboard. From issue 2 it opens with "Previously on", misses first.
+
+The quarter-end run (proposal section 5): freeze the inputs at the quarter's last day, the leverage and decider maps with each decider's own follow-through record, escalation ladders with capability ceilings and rule prices, the dot-finder (Vault bridges, shared inputs, quiet but real and loud but empty), thirteen theme experts with the prompts of proposal section 15, the seven lenses as blind seats, the storyline court (average log odds), the red team, register, then publish, then score. Issue 1 is Round 38 (round38/BRIEF_R38.md).
+
+| Rule id | Rule | Scope |
+|---|---|---|
+| R-STORY-REG | Every line about the future on the storyline page points to a registered call, or sits in a box marked "view, not scored" | storyline |
+| R-CHAIN | Every bold call lists its links with the odds of each, given the one before, and the product. A chain whose product is under 50 is never called likely | storyline |
+| R-ENDINGS | Each theme has a main storyline and two other endings that cannot both happen and cover every case, registered with odds that add up to 100, with signposts | storyline |
+| R-WAYPOINT | Each storyline registers a dated waypoint that is scored before its endings, so the record builds every month | storyline |
+| R-DECIDER-TAG | Each call is tagged decider-driven (a government, regulator or firm decides) or crowd-driven (voters, consumers or markets decide) | storyline |
+| R-ORIGINAL | A twist is marked as an original insight only if its core claim is absent from the X headline timeline up to the freeze, it rests on records the headlines did not dissect, and it moves a number by 15 points or more against the market or the consensus | storyline |
+| R-NARRATIVE-BASELINE | The X headline timeline is a record of the public narrative, never evidence. It feeds the signal seat, the originality test and the crowd lens. Its text stays out of the repository, and only counts and test results are published | storyline |
+
+Scoring (proposal step 8): waypoints as they fall due, the 6-month calls on 30 June, the endings on 31 December, twists as their own group, long shots (under 20) as their own group, and a paper stake of one unit at the market's price on each twist that has a market, which is a score and not a trade. After about 30 scored calls per seat, seats are weighted by their record.
+
+Gate (tools/round_gate.py, check "storyline"): every forward line on the page has a registered id or is marked "view, not scored", every id has odds, a date and a rule, every chain's product matches its links, every set of endings adds up to 100, and the page's numbers match prereg.json. The blind-first check already asks for a blind row for every new prediction.
+
 ## 9. Continuous mode
 - Every round is versioned in git on branch `claude/agent-financial-futures-framework-5s5jlr`. Each refresh is a readable diff.
 - Refresh triggers: FOMC meetings, Treasury refunding (quarterly), NY Fed FX reports, major laws, the owner's proposals.

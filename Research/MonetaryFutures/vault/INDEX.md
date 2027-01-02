@@ -15,12 +15,12 @@ Built by tools/build_vault.py. Do not edit by hand. Ask the Vault with `python3 
 | prediction | 230 |
 | price | 349 |
 | reading | 126 |
-| request | 39 |
+| request | 40 |
 | review | 188 |
-| round | 45 |
-| rule | 50 |
+| round | 46 |
+| rule | 57 |
 | source | 15 |
-| links | 6101 |
+| links | 6103 |
 
 ## Open carry-over from owner requests (what was asked but not yet done)
 

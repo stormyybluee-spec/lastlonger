@@ -724,10 +724,12 @@
    "Put the owner's words, word for word, into the proposal as a segment of its own",
    "Add thirteen world-class expert prompts to the proposal, one per theme, written with the maximum of each industry's own language, because prompts in an industry's own terms make agents far better at the work"
   ],
-  "rounds": [],
+  "rounds": [
+   "round38"
+  ],
   "landed": "2 January 2027 (Malaysia time). Answered in the Desk's chat: the engine is enough but the stack is not. The owner agreed in words to build on the Desk, not as a second stack. The storyline forecast is proposed in engine/PROPOSAL_2027-01-02_FORECAST.md: 6 and 12 month storylines on the quarter view, story on top and registered calls underneath, chain math on every bold call, a main storyline with two other endings, monthly waypoints, a leverage map, a dot-finder on the Vault graph, seven lenses run blind, a court, a red team and stricter scoring. After the owner's third message, moves are forecast from their deciders (decider maps, each decider's own follow-through record, costly moves read as signals) and consequences are scored as separate calls. After the fourth message, each big question is pushed to the edge of the possible with escalation ladders, capability ceilings and a rule price for each decider, hidden deals go through Unseen mode, and long shots are scored as their own group. After the fifth message, the proposal defines original insight by three tests against the headline timeline, carries the owner's five messages word for word (section 14), and gives thirteen expert prompts in each industry's own language with a shared contract (section 15). Nothing is in force until the owner says go",
   "left_out": [],
-  "status": "waiting on owner"
+  "status": "open"
  },
  {
   "id": "REQ-037",
@@ -775,5 +777,21 @@
    "7 datasets are read only through reports so far, and three Tier 1 datasets are still untouched (ITA-05, RUL-08, LAB-02)"
   ],
   "status": "done"
+ },
+ {
+  "id": "REQ-040",
+  "date": "2027-01-02",
+  "title": "Go for the storyline forecast: plan, then write the prediction section",
+  "asks": [
+   "Now that the data sweep is done, write the plan for the storyline forecast proposed under REQ-036",
+   "Then write the prediction section (the 6 and 12 month storyline on the quarter page's Prediction view)",
+   "The X headline timeline holds many data points. Whether and how to use them is the Desk's choice"
+  ],
+  "rounds": [
+   "round38"
+  ],
+  "status": "open",
+  "landed": "",
+  "left_out": []
  }
 ]
